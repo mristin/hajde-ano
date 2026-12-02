@@ -120,7 +120,7 @@ jobs:
       # We upload the artifacts first so that the packages are kept even if attaching
       # them to the release fails.
       - name: Upload the packages as artifacts
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           # NOTE (mristin):
           # The name must not depend on the version, as the job "notarize" refers to
@@ -165,7 +165,7 @@ jobs:
       TAG: ${{ github.event.release.tag_name || inputs.tag }}
     steps:
       - name: Download the unsigned zips
-        uses: actions/download-artifact@v4
+        uses: actions/download-artifact@v7
         with:
           name: hajde-ano-macos
           path: unsigned
@@ -292,7 +292,7 @@ jobs:
           done
 
       - name: Upload the notarized zips
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: hajde-ano-macos-notarized
           path: notarized/*.zip
