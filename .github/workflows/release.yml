@@ -272,12 +272,45 @@ jobs:
             echo "::group::Notarize $(basename "$app")"
             submission="$RUNNER_TEMP/submission.zip"
             ditto -c -k --keepParent "$app" "$submission"
-            result="$(xcrun notarytool submit "$submission" \
-              --key "$API_KEY_PATH" --key-id "$API_KEY_ID" --issuer "$API_ISSUER_ID" \
-              --wait --output-format json)"
-            echo "$result"
-            id="$(echo "$result" | plutil -extract id raw -)"
-            status="$(echo "$result" | plutil -extract status raw -)"
+            auth=(--key "$API_KEY_PATH" --key-id "$API_KEY_ID" --issuer "$API_ISSUER_ID")
+
+            # NOTE (mristin):
+            # We do not use "notarytool submit --wait" as a single timed-out request
+            # while waiting fails the whole run although Apple goes on with the
+            # submission. Instead, we submit and then poll, retrying on network errors.
+            id=""
+            for attempt in 1 2 3; do
+              if result="$(xcrun notarytool submit "$submission" "${auth[@]}" \
+                --output-format json)"; then
+                echo "$result"
+                id="$(echo "$result" | plutil -extract id raw -)"
+                break
+              fi
+              echo "::warning::Submitting failed (attempt $attempt), retrying."
+              sleep 30
+            done
+            if [ -z "$id" ]; then
+              echo "::error::Could not submit $(basename "$app") for notarization."
+              exit 1
+            fi
+
+            status="In Progress"
+            deadline=$((SECONDS + 45 * 60))
+            while [ "$status" = "In Progress" ]; do
+              if [ "$SECONDS" -ge "$deadline" ]; then
+                echo "::error::Notarization of $(basename "$app") ($id) took too long."
+                exit 1
+              fi
+              sleep 30
+              if result="$(xcrun notarytool info "$id" "${auth[@]}" \
+                --output-format json)"; then
+                status="$(echo "$result" | plutil -extract status raw -)"
+                echo "Status of $id: $status"
+              else
+                echo "::warning::Could not query the status of $id, retrying."
+              fi
+            done
+
             if [ "$status" != "Accepted" ]; then
               xcrun notarytool log "$id" \
                 --key "$API_KEY_PATH" --key-id "$API_KEY_ID" --issuer "$API_ISSUER_ID"
