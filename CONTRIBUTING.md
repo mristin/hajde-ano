@@ -181,8 +181,8 @@ python3 dev/publish.py --rid win-x64 osx-arm64 linux-x64 --version 1.2.3 \
 * `--self-test` runs the *published* executable on the given model. This verifies that
   the native libraries load from the package.
 * macOS bundles (`Hajde Ano.app`) are ad-hoc signed when built on macOS. The release
-  workflow then signs them with the Developer ID and notarizes them through the shared
-  workflow `notarize-macos.yml` of `dinamika-games/.github`.
+  workflow then signs them with the Developer ID and notarizes them (see the job
+  `notarize`).
 
 ### Releases
 

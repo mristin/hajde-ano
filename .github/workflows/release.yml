@@ -6,8 +6,7 @@ name: Release
 # README.md.
 #
 # The macOS zips are then signed with the Developer ID, notarized by Apple and attached
-# again in place of the unsigned ones by the shared workflow of Dinamika Games (see the
-# job "notarize" below).
+# again in place of the unsigned ones (see the job "notarize" below).
 #
 # You can also start the workflow by hand. Without a tag, it only tries out the
 # packaging on the branch the workflow runs on and uploads the packages as the
@@ -147,27 +146,166 @@ jobs:
           gh release upload "${RELEASE_TAG}" "${files[@]}" --clobber --repo "${{ github.repository }}"
 
   # NOTE (mristin):
-  # The notarized zips replace the unsigned macOS zips of the release. In a try-out
-  # without a tag, they are only uploaded as the artifact "hajde-ano-macos-notarized".
-  # The workflow needs the secrets MACOS_CERTIFICATE_P12_BASE64,
+  # We sign the macOS apps with the Developer ID, notarize them with Apple and staple
+  # the ticket. The notarized zips replace the unsigned macOS zips of the release. In a
+  # try-out without a tag, they are only uploaded as the artifact
+  # "hajde-ano-macos-notarized". The job needs the secrets MACOS_CERTIFICATE_P12_BASE64,
   # MACOS_CERTIFICATE_PASSWORD, APPLE_API_KEY_P8_BASE64, APPLE_API_KEY_ID and
   # APPLE_API_ISSUER_ID in this repository.
-  #
-  # We pass the secrets explicitly since "secrets: inherit" only works for reusable
-  # workflows of the same organization or enterprise, while this repository is owned
-  # by a user and the shared workflow by the organization dinamika-games.
   notarize:
     needs: package
     permissions:
       contents: write
-    uses: dinamika-games/.github/.github/workflows/notarize-macos.yml@main
-    with:
-      artifact: hajde-ano-macos
-      pattern: "*osx*.zip"
-      tag: ${{ github.event.release.tag_name || inputs.tag }}
-    secrets:
-      MACOS_CERTIFICATE_P12_BASE64: ${{ secrets.MACOS_CERTIFICATE_P12_BASE64 }}
-      MACOS_CERTIFICATE_PASSWORD: ${{ secrets.MACOS_CERTIFICATE_PASSWORD }}
-      APPLE_API_KEY_P8_BASE64: ${{ secrets.APPLE_API_KEY_P8_BASE64 }}
-      APPLE_API_KEY_ID: ${{ secrets.APPLE_API_KEY_ID }}
-      APPLE_API_ISSUER_ID: ${{ secrets.APPLE_API_ISSUER_ID }}
+    # NOTE (mristin):
+    # The arm64 runners behind macos-latest are often out of capacity; the Intel
+    # runners sign and notarize the apps for both architectures just as well.
+    runs-on: macos-15-intel
+    timeout-minutes: 60
+    env:
+      TAG: ${{ github.event.release.tag_name || inputs.tag }}
+    steps:
+      - name: Download the unsigned zips
+        uses: actions/download-artifact@v4
+        with:
+          name: hajde-ano-macos
+          path: unsigned
+
+      - name: Put the certificate and the API key in place
+        env:
+          CERTIFICATE: ${{ secrets.MACOS_CERTIFICATE_P12_BASE64 }}
+          CERTIFICATE_PASSWORD: ${{ secrets.MACOS_CERTIFICATE_PASSWORD }}
+          API_KEY: ${{ secrets.APPLE_API_KEY_P8_BASE64 }}
+        run: |
+          keychain="$RUNNER_TEMP/signing.keychain-db"
+          keychain_password="$(uuidgen)"
+
+          echo "$CERTIFICATE" | base64 --decode > "$RUNNER_TEMP/certificate.p12"
+          security create-keychain -p "$keychain_password" "$keychain"
+          security set-keychain-settings -lut 21600 "$keychain"
+          security unlock-keychain -p "$keychain_password" "$keychain"
+          security import "$RUNNER_TEMP/certificate.p12" -k "$keychain" \
+            -P "$CERTIFICATE_PASSWORD" -f pkcs12 -A -t cert
+          security set-key-partition-list -S apple-tool:,apple: \
+            -k "$keychain_password" "$keychain" >/dev/null
+          security list-keychains -d user -s "$keychain" \
+            $(security list-keychains -d user | tr -d '"')
+          rm "$RUNNER_TEMP/certificate.p12"
+
+          identity="$(security find-identity -v -p codesigning "$keychain" \
+            | grep 'Developer ID Application' | head -n 1 | awk '{print $2}')"
+          if [ -z "$identity" ]; then
+            echo "::error::The certificate is no Developer ID Application certificate."
+            exit 1
+          fi
+          echo "IDENTITY=$identity" >> "$GITHUB_ENV"
+
+          echo "$API_KEY" | base64 --decode > "$RUNNER_TEMP/api-key.p8"
+          echo "API_KEY_PATH=$RUNNER_TEMP/api-key.p8" >> "$GITHUB_ENV"
+
+      # NOTE (mristin):
+      # The hardened runtime of a .NET app needs JIT and memory that is both writable
+      # and executable. The app does not use the camera or the microphone, so we do not
+      # ask for them.
+      - name: Write the entitlements
+        run: |
+          cat > "$RUNNER_TEMP/entitlements.plist" <<'EOF'
+          <?xml version="1.0" encoding="UTF-8"?>
+          <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+          <plist version="1.0">
+          <dict>
+            <key>com.apple.security.cs.allow-jit</key><true/>
+            <key>com.apple.security.cs.allow-unsigned-executable-memory</key><true/>
+            <key>com.apple.security.cs.disable-library-validation</key><true/>
+          </dict>
+          </plist>
+          EOF
+
+      - name: Sign, notarize and staple
+        env:
+          API_KEY_ID: ${{ secrets.APPLE_API_KEY_ID }}
+          API_ISSUER_ID: ${{ secrets.APPLE_API_ISSUER_ID }}
+        run: |
+          set -euo pipefail
+          shopt -s nullglob
+          mkdir -p notarized
+          entitlements="$RUNNER_TEMP/entitlements.plist"
+          sign() {
+            codesign --force --timestamp --options runtime \
+              --entitlements "$entitlements" --sign "$IDENTITY" "$1"
+          }
+
+          zips=(unsigned/*osx*.zip)
+          if [ ${#zips[@]} -eq 0 ]; then
+            echo "::error::The artifact has no macOS zip."
+            exit 1
+          fi
+
+          for zip in "${zips[@]}"; do
+            name="$(basename "$zip")"
+            work="$RUNNER_TEMP/work/${name%.zip}"
+            rm -rf "$work" && mkdir -p "$work"
+            ditto -x -k "$zip" "$work"
+
+            app="$(find "$work" -maxdepth 2 -name '*.app' -type d | head -n 1)"
+            if [ -z "$app" ]; then
+              echo "::error::$name holds no .app."
+              exit 1
+            fi
+            echo "::group::Sign $(basename "$app") from $name"
+
+            # Inside out: first every library and executable in the app, then the
+            # nested bundles, the deepest first, and the app itself last.
+            find "$app/Contents" -type f -print0 | while IFS= read -r -d '' file; do
+              if file -b "$file" | grep -q 'Mach-O'; then
+                sign "$file"
+              fi
+            done
+            find "$app/Contents" -depth -type d \
+              \( -name '*.framework' -o -name '*.app' -o -name '*.appex' -o -name '*.bundle' \) \
+              -print0 | while IFS= read -r -d '' bundle; do
+              sign "$bundle"
+            done
+            sign "$app"
+            codesign --verify --deep --strict --verbose=2 "$app"
+            echo "::endgroup::"
+
+            echo "::group::Notarize $(basename "$app")"
+            submission="$RUNNER_TEMP/submission.zip"
+            ditto -c -k --keepParent "$app" "$submission"
+            result="$(xcrun notarytool submit "$submission" \
+              --key "$API_KEY_PATH" --key-id "$API_KEY_ID" --issuer "$API_ISSUER_ID" \
+              --wait --output-format json)"
+            echo "$result"
+            id="$(echo "$result" | plutil -extract id raw -)"
+            status="$(echo "$result" | plutil -extract status raw -)"
+            if [ "$status" != "Accepted" ]; then
+              xcrun notarytool log "$id" \
+                --key "$API_KEY_PATH" --key-id "$API_KEY_ID" --issuer "$API_ISSUER_ID"
+              echo "::error::Apple did not accept $(basename "$app"): $status."
+              exit 1
+            fi
+            xcrun stapler staple "$app"
+            spctl --assess --type execute --verbose=2 "$app"
+            echo "::endgroup::"
+
+            ditto -c -k --sequesterRsrc "$work" "notarized/$name"
+          done
+
+      - name: Upload the notarized zips
+        uses: actions/upload-artifact@v4
+        with:
+          name: hajde-ano-macos-notarized
+          path: notarized/*.zip
+          if-no-files-found: error
+
+      - name: Replace the zips of the release
+        if: env.TAG != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release upload "$TAG" notarized/*.zip --clobber --repo "$GITHUB_REPOSITORY"
+
+      - name: Clean up
+        if: always()
+        run: |
+          security delete-keychain "$RUNNER_TEMP/signing.keychain-db" || true
+          rm -f "$RUNNER_TEMP/api-key.p8"
