@@ -1,0 +1,164 @@
+name: Release
+
+# NOTE (mristin):
+# We package the application for Linux, Windows and macOS when a release is published,
+# and attach the packages to the release. The model weights are never packaged; see
+# README.md.
+#
+# The macOS zips are then signed with the Developer ID, notarized by Apple and attached
+# again in place of the unsigned ones by the shared workflow of Dinamika Games (see the
+# job "notarize" below).
+#
+# You can also start the workflow by hand. Without a tag, it only tries out the
+# packaging on the branch the workflow runs on and uploads the packages as the
+# artifacts of the workflow run. With the tag of an existing release, it builds that
+# tag and also attaches the packages to the release, e.g., to a release which was
+# published before this workflow existed.
+#
+# We use only the GitHub's own actions and the preinstalled gh command-line tool.
+
+on:
+  release:
+    types: [published]
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: "Tag of an existing release to attach the packages to (leave empty to only try out the packaging)"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+
+env:
+  DOTNET_CLI_TELEMETRY_OPTOUT: "1"
+  DOTNET_NOLOGO: "1"
+  # Avalonia build telemetry (also disabled in Directory.Build.targets).
+  AVALONIA_TELEMETRY_OPTOUT: "1"
+
+jobs:
+  package:
+    name: Package (${{ matrix.name }})
+    strategy:
+      fail-fast: false
+      matrix:
+        # NOTE (mristin):
+        # Each runner self-tests the package for its own architecture (see
+        # dev/publish.py); the other architectures are cross-published.
+        include:
+          - name: linux
+            os: ubuntu-latest
+            rids: linux-x64
+          - name: windows
+            os: windows-latest
+            rids: win-x64 win-arm64
+          - name: macos
+            # NOTE (mristin):
+            # The bundles need to be signed with codesign, so we package them on macOS.
+            os: macos-latest
+            rids: osx-arm64 osx-x64
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          # NOTE (mristin):
+          # The toy model for the self-test is in LFS.
+          lfs: true
+          # NOTE (mristin):
+          # Empty for the try-outs, in which case the branch of the run is checked out.
+          ref: ${{ github.event.release.tag_name || inputs.tag }}
+
+      - uses: actions/setup-dotnet@v5
+        with:
+          global-json-file: global.json
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+
+      - name: Determine the version and the release
+        # NOTE (mristin):
+        # Do not call the variable VERSION! MSBuild picks up the environment variables
+        # as properties (case-insensitively), so VERSION would override the version
+        # that dev/publish.py stamps.
+        shell: bash
+        env:
+          INPUT_TAG: ${{ inputs.tag }}
+          RELEASE_TAG_NAME: ${{ github.event.release.tag_name }}
+        run: |
+          if [ "${{ github.event_name }}" = "release" ]; then
+            tag="${RELEASE_TAG_NAME}"
+          else
+            tag="${INPUT_TAG}"
+          fi
+
+          if [ -n "${tag}" ]; then
+            # NOTE (mristin):
+            # dev/publish.py strips the leading "v" of tags such as v1.0.0.
+            echo "PACKAGE_VERSION=${tag}" >> "$GITHUB_ENV"
+            echo "RELEASE_TAG=${tag}" >> "$GITHUB_ENV"
+          else
+            echo "PACKAGE_VERSION=1.0.0-dev.$(git rev-parse --short HEAD)" >> "$GITHUB_ENV"
+            echo "RELEASE_TAG=" >> "$GITHUB_ENV"
+          fi
+
+      - name: Run the tests
+        run: dotnet test HajdeAno.slnx --configuration Release
+
+      - name: Publish and package
+        shell: bash
+        run: >
+          python dev/publish.py
+          --rid ${{ matrix.rids }}
+          --version "${PACKAGE_VERSION}"
+          --self-test tests/data/models/stories260K.gguf
+
+      - name: List the packages
+        shell: bash
+        run: ls -l artifacts/*.zip artifacts/*.tar.gz 2>/dev/null || true
+
+      # NOTE (mristin):
+      # We upload the artifacts first so that the packages are kept even if attaching
+      # them to the release fails.
+      - name: Upload the packages as artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          # NOTE (mristin):
+          # The name must not depend on the version, as the job "notarize" refers to
+          # the macOS artifact by name. The zips carry the version in their file names.
+          name: hajde-ano-${{ matrix.name }}
+          path: |
+            artifacts/*.zip
+            artifacts/*.tar.gz
+          if-no-files-found: error
+
+      - name: Attach the packages to the release
+        if: env.RELEASE_TAG != ''
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          shopt -s nullglob
+          files=(artifacts/*.zip artifacts/*.tar.gz)
+          if [ ${#files[@]} -eq 0 ]; then
+            echo "No packages were produced." >&2
+            exit 1
+          fi
+          gh release upload "${RELEASE_TAG}" "${files[@]}" --clobber --repo "${{ github.repository }}"
+
+  # NOTE (mristin):
+  # The notarized zips replace the unsigned macOS zips of the release. In a try-out
+  # without a tag, they are only uploaded as the artifact "hajde-ano-macos-notarized".
+  # The workflow needs the secrets MACOS_CERTIFICATE_P12_BASE64,
+  # MACOS_CERTIFICATE_PASSWORD, APPLE_API_KEY_P8_BASE64, APPLE_API_KEY_ID and
+  # APPLE_API_ISSUER_ID in this repository.
+  notarize:
+    needs: package
+    permissions:
+      contents: write
+    uses: dinamika-games/.github/.github/workflows/notarize-macos.yml@main
+    with:
+      artifact: hajde-ano-macos
+      pattern: "*osx*.zip"
+      tag: ${{ github.event.release.tag_name || inputs.tag }}
+    secrets: inherit
