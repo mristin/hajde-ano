@@ -152,6 +152,10 @@ jobs:
   # The workflow needs the secrets MACOS_CERTIFICATE_P12_BASE64,
   # MACOS_CERTIFICATE_PASSWORD, APPLE_API_KEY_P8_BASE64, APPLE_API_KEY_ID and
   # APPLE_API_ISSUER_ID in this repository.
+  #
+  # We pass the secrets explicitly since "secrets: inherit" only works for reusable
+  # workflows of the same organization or enterprise, while this repository is owned
+  # by a user and the shared workflow by the organization dinamika-games.
   notarize:
     needs: package
     permissions:
@@ -161,4 +165,9 @@ jobs:
       artifact: hajde-ano-macos
       pattern: "*osx*.zip"
       tag: ${{ github.event.release.tag_name || inputs.tag }}
-    secrets: inherit
+    secrets:
+      MACOS_CERTIFICATE_P12_BASE64: ${{ secrets.MACOS_CERTIFICATE_P12_BASE64 }}
+      MACOS_CERTIFICATE_PASSWORD: ${{ secrets.MACOS_CERTIFICATE_PASSWORD }}
+      APPLE_API_KEY_P8_BASE64: ${{ secrets.APPLE_API_KEY_P8_BASE64 }}
+      APPLE_API_KEY_ID: ${{ secrets.APPLE_API_KEY_ID }}
+      APPLE_API_ISSUER_ID: ${{ secrets.APPLE_API_ISSUER_ID }}
