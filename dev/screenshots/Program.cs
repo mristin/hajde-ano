@@ -68,10 +68,15 @@ internal static class Program
                 : Path.Combine("tests", "data", "cases", "06-musikschule.json");
         Directory.CreateDirectory(outDir);
 
-        var dataDir = Path.Combine(
-            Path.GetTempPath(),
-            "hajde-ano-screenshots-" + Guid.NewGuid().ToString("N")
-        );
+        // NOTE (mristin):
+        // The paths of the sessions and the model are visible in the screenshots, so we
+        // keep them short and readable instead of using a random folder name.
+        var dataDir = Path.Combine(Path.GetTempPath(), "hajde-ano-screenshots");
+        if (Directory.Exists(dataDir))
+        {
+            Directory.Delete(dataDir, recursive: true);
+        }
+
         try
         {
             AppBuilder
@@ -143,7 +148,18 @@ internal static class Program
         {
             ExtractorOverride = new OracleExtractor(synthetic.Expected),
         };
-        services.Settings.ModelPath = "models/Qwen3-8B-Q4_K_M.gguf";
+
+        // NOTE (mristin):
+        // The model is never loaded (see OracleExtractor), but the input screen describes
+        // the model file. A sparse file of the size of the default model takes no space.
+        var modelPath = Path.Combine(dataDir, "models", "Qwen3-8B-Q4_K_M.gguf");
+        Directory.CreateDirectory(Path.GetDirectoryName(modelPath)!);
+        using (var model = File.Create(modelPath))
+        {
+            model.SetLength(5_027_783_488);
+        }
+
+        services.Settings.ModelPath = modelPath;
 
         var window = new MainWindow { Width = Width, Height = Height };
         var main = new MainWindowViewModel(services, new NoUi());
@@ -151,7 +167,7 @@ internal static class Program
         window.Show();
 
         // 1. Session picker with a few (synthetic) recent sessions.
-        var sessionsRoot = Path.Combine(dataDir, "sessions");
+        var sessionsRoot = Path.Combine(dataDir, "Sessions");
         foreach (var name in new[] { "Mietrecht 2026", "Familie" })
         {
             Session.Create(Path.Combine(sessionsRoot, name)).Dispose();
@@ -183,11 +199,9 @@ internal static class Program
             c.Name.Contains("Musikschule", StringComparison.Ordinal)
         );
 
-        // 2. Input screen, with the confirmation shown when replacing existing text.
+        // 2. Input screen.
         workspace.Input.Text = synthetic.Documents[0];
-        await workspace.Input.NewCommand.ExecuteAsync(null);
         Capture(window, Path.Combine(outDir, "input.png"));
-        workspace.Input.CancelConfirmCommand.Execute(null);
 
         // 3. Review screen.
         await workspace.Input.DetectCommand.ExecuteAsync(null);

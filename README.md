@@ -14,19 +14,23 @@ No private text, name or mapping ever leaves your computer.
 
 ![Review: original and anonymized text side by side, with every detection highlighted](docs/screenshots/review.png)
 
-![Restore: placeholders in the AI's answer are replaced by the original values; modified placeholders are flagged](docs/screenshots/restore.png)
-
 ## How it works
 
 1. **Session.** On start, create a new session in an empty folder, open an existing
    session folder, or pick one of the recent sessions, like projects in an IDE. All cases
    of the session are stored in that folder. A new session can optionally be encrypted
    with a password, which is then asked for whenever the session is opened.
+
+   ![Start screen: create or open a session, or pick one of the recent sessions](docs/screenshots/sessions.png)
+
 2. **Cases.** Create a case, for example one per client. Each case has its own
    dictionary of entities, so the same person gets the same placeholder in every document
    of that case.
 3. **Input.** Paste the text or open a `.txt`/`.md` file, then click *Detect private
    information*.
+
+   ![Input: the text of the case, with the local model shown below it](docs/screenshots/input.png)
+
 4. **Detection** runs completely on your computer:
    * regular expressions for structured data (e-mail, phone, IBAN with checksum, AHV
      number, dates, amounts, Swiss addresses, debt-collection and court references),
@@ -42,12 +46,20 @@ No private text, name or mapping ever leaves your computer.
    are highlighted in orange and must be decided: anonymize, keep, or change the
    category. You can select any text to anonymize it manually. Copying is only possible
    after you confirm the review. If you click the copy button too early, it tells you
-   what is still missing.
+   what is still missing. (See the screenshot at the top.)
 6. **Restore.** Paste the AI's answer, or open it as a text, Markdown or Word file
    (`.docx`). Known placeholders are replaced by the original values. Unknown or
    modified placeholders (e.g. `[PERSON 1]`) are reported, never guessed. A Word
    document is restored into a copy that keeps its formatting, including headers,
    footers and footnotes.
+
+   ![Restore: placeholders in the AI's answer are replaced by the original values; modified placeholders are flagged](docs/screenshots/restore.png)
+
+7. **Entities.** The *Entities* tab lists the dictionary of the case. You can correct
+   values, add aliases and other spellings, or add entities by hand, so that they are
+   found in the next documents of the case.
+
+   ![Entities: the dictionary of the case with placeholders, values and aliases](docs/screenshots/entities.png)
 
 Placeholders are stable and human-readable:
 
@@ -77,42 +89,72 @@ nationalities and places are replaced as well.
 
    The packages are self-contained: you do **not** need .NET, Python, llama.cpp or Ollama.
 
-2. Download a model (see below) and put it into the `models/` folder next to the
-   application, or select it anywhere on disk under *Settings*.
+2. Download a model and put it into the model folder, as described in the next
+   section.
 
 ### Downloading a model
 
 The model weights are several gigabytes and are **not** included in the release
-packages. The application never downloads anything by itself. Download one of these GGUF
-files from the official Qwen repositories on Hugging Face (Apache 2.0 license):
+packages. The application never downloads anything by itself, so you download the model
+once in your browser. Pick one of these GGUF files from the official Qwen repositories on
+Hugging Face (Apache 2.0 license):
 
 | Model | Size | When to use | Download |
 |---|---:|---|---|
 | **Qwen3-8B-Q4_K_M** | 5.0 GB | Default, best recall; 16 GB RAM | [Qwen3-8B-Q4_K_M.gguf](https://huggingface.co/Qwen/Qwen3-8B-GGUF/resolve/main/Qwen3-8B-Q4_K_M.gguf) |
-| Qwen3-4B-Q4_K_M | 2.5 GB | Faster, for slower computers | [Qwen3-4B-Q4_K_M.gguf](https://huggingface.co/Qwen/Qwen3-4B-GGUF/resolve/main/Qwen3-4B-Q4_K_M.gguf) |
+| Qwen3-4B-Q4_K_M | 2.5 GB | Faster, for slower computers and Intel Macs | [Qwen3-4B-Q4_K_M.gguf](https://huggingface.co/Qwen/Qwen3-4B-GGUF/resolve/main/Qwen3-4B-Q4_K_M.gguf) |
 | Qwen3-8B-Q5_K_M | 5.9 GB | Higher precision, slower | [Qwen3-8B-Q5_K_M.gguf](https://huggingface.co/Qwen/Qwen3-8B-GGUF/resolve/main/Qwen3-8B-Q5_K_M.gguf) |
 
-Repositories: [Qwen/Qwen3-8B-GGUF](https://huggingface.co/Qwen/Qwen3-8B-GGUF),
-[Qwen/Qwen3-4B-GGUF](https://huggingface.co/Qwen/Qwen3-4B-GGUF).
+The links download the file directly. You can check the file against the SHA-256 shown
+on its page in the repositories
+[Qwen/Qwen3-8B-GGUF](https://huggingface.co/Qwen/Qwen3-8B-GGUF) and
+[Qwen/Qwen3-4B-GGUF](https://huggingface.co/Qwen/Qwen3-4B-GGUF) (click the file, then
+look for *SHA256*). Do not rename the file.
 
-Where the application looks for models:
+### Where to store the model
 
-* the path selected in *Settings*,
+Move the downloaded `.gguf` file into the model folder of your system. Create the folder
+if it does not exist yet:
+
+| System | Model folder |
+|---|---|
+| Windows | `models\` next to `HajdeAno.exe`, e.g. `C:\Tools\HajdeAno\models\Qwen3-8B-Q4_K_M.gguf` |
+| macOS | `~/.config/HajdeAno/models/`, i.e. `/Users/<you>/.config/HajdeAno/models/Qwen3-8B-Q4_K_M.gguf` |
+| Linux | `models/` next to the `HajdeAno` executable, e.g. `~/Apps/HajdeAno/models/Qwen3-8B-Q4_K_M.gguf` |
+
+On macOS, the folder `.config` is hidden in Finder: press <kbd>Cmd</kbd>+<kbd>Shift</kbd>+<kbd>G</kbd>
+and type `~/.config`, or create the folder and move the model in the Terminal:
+
+```sh
+mkdir -p ~/.config/HajdeAno/models
+mv ~/Downloads/Qwen3-8B-Q4_K_M.gguf ~/.config/HajdeAno/models/
+```
+
+Do not put the model inside `Hajde Ano.app`: changing the app bundle breaks its
+signature.
+
+Start the application. Below the text on the *Input* screen it shows the model it found
+(see the screenshot above). If you have several models, it prefers Qwen3-8B-Q4_K_M, then
+Qwen3-8B-Q5_K_M, then Qwen3-4B-Q4_K_M.
+
+Alternatively, keep the model anywhere on disk (e.g. on an external drive) and select it
+with *Browse…* under *Settings*. The application searches these folders, in this order:
+
 * `models/` next to the executable (Windows, Linux),
 * `Hajde Ano.app/Contents/Resources/models/` (macOS),
-* `models/` in the application data folder (shown in *Settings*).
+* `models/` in the application data folder: `%APPDATA%\HajdeAno\models\` on Windows,
+  `~/.config/HajdeAno/models/` on macOS and Linux,
+* `models/` in the current working directory.
+
+*Settings* lists the searched folders of your installation and every model found in them.
 
 If you have a clone of this repository, `python3 dev/download_models.py` downloads the
 default model into `models/` and verifies its SHA-256 (`--list` shows all options).
 
 ### macOS notes
 
-The macOS packages are ad-hoc signed but not notarized. On first start, macOS may refuse
-to open the app. Right-click the app and choose *Open*, or run:
-
-```sh
-xattr -dr com.apple.quarantine "/Applications/Hajde Ano.app"
-```
+The macOS packages are signed with a Developer ID and notarized by Apple, so the app
+opens without warnings.
 
 macOS 12 or newer is required. On Apple Silicon you can enable *Use GPU* in *Settings*
 for Metal acceleration. Intel Macs run CPU inference, which is slow for the 8B model, so

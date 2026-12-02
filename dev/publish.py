@@ -46,6 +46,16 @@ The application never downloads anything by itself. You can also select a model
 anywhere on disk in Settings.
 """
 
+#: On macOS, the models must not go into the app bundle, as changing the bundle breaks
+#: its signature. The application also searches ~/.config/HajdeAno/models (the
+#: application data folder of .NET on macOS).
+MODELS_README_MACOS = MODELS_README.replace(
+    "Put the GGUF model files into this folder, for example:",
+    "Do not put the models into this folder: changing Hajde Ano.app breaks its\n"
+    "signature. Put the GGUF model files into ~/.config/HajdeAno/models/ instead,\n"
+    "for example:",
+)
+
 
 def native_rid() -> str:
     """Guess the runtime identifier of this machine."""
@@ -104,12 +114,14 @@ def dotnet_publish(
         pdb.unlink()
 
 
-def add_docs(repo_root: pathlib.Path, folder: pathlib.Path) -> None:
+def add_docs(
+    repo_root: pathlib.Path, folder: pathlib.Path, models_readme: str = MODELS_README
+) -> None:
     """Add license and model instructions."""
     shutil.copy(repo_root / "LICENSE", folder / "LICENSE.txt")
     models = folder / "models"
     models.mkdir(exist_ok=True)
-    (models / "README.txt").write_text(MODELS_README, encoding="utf-8")
+    (models / "README.txt").write_text(models_readme, encoding="utf-8")
 
 
 def zip_folder(source: pathlib.Path, archive: pathlib.Path) -> None:
@@ -175,7 +187,7 @@ def package_macos(
     shutil.copy(
         repo_root / "dev" / "assets" / "hajde-ano.icns", resources / "hajde-ano.icns"
     )
-    add_docs(repo_root, resources)
+    add_docs(repo_root, resources, MODELS_README_MACOS)
 
     short_version = version.split("-")[0]
     info = {
