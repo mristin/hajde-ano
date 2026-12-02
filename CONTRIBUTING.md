@@ -180,9 +180,9 @@ python3 dev/publish.py --rid win-x64 osx-arm64 linux-x64 --version 1.2.3 \
   `HajdeAno.App.csproj` keeps only those of the target platform.
 * `--self-test` runs the *published* executable on the given model. This verifies that
   the native libraries load from the package.
-* macOS bundles (`Hajde Ano.app`) are ad-hoc signed when built on macOS. For notarized
-  distribution, set `MACOS_SIGN_IDENTITY` to a Developer ID identity in the keychain and
-  notarize the zip with `xcrun notarytool` (not automated yet).
+* macOS bundles (`Hajde Ano.app`) are ad-hoc signed when built on macOS. The release
+  workflow then signs them with the Developer ID and notarizes them through the shared
+  workflow `notarize-macos.yml` of `dinamika-games/.github`.
 
 ### Releases
 
