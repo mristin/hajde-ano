@@ -62,4 +62,4 @@ jobs:
         run: dotnet test HajdeAno.slnx --configuration Release
 
       - name: Publish for this platform and run the self-test on the published executable
-        run: python dev/publish.py --version 0.0.0-ci --self-test tests/data/models/stories260K.gguf
+        run: python dev/publish.py --version 1.0.0-ci --self-test tests/data/models/stories260K.gguf
