@@ -1,0 +1,129 @@
+{
+  "name": "train-c-144",
+  "description": "International truck driver sleeps in the cab with a tiny flat-rate expense allowance, Logistik, English. Written by hand, all data is fictional.",
+  "documents": [
+    "From: Mateusz Sadowski <m.sadowski@example.pl>\nTo: info@unia-beratung.example.ch\nSubject: Expenses for nights in truck\n\nHello,\nsorry for writing in English, my German is still weak. I work since March 2025 as truck driver for Alpen-Cargo Rhein AG in Untervaz. I drive international tours to Italy and Germany, usually 3–4 nights per week I sleep in the truck cabin. My contract says „Spesen nach Reglement“, but I never saw this regulation. I get CHF 25.– per night, nothing for meals. Colleagues from other companies get much more. My boss, Mr. Jörg Hitz, says it is normal in this business.\nCan you check if this is legal? I can send my tachograph data and payslips.\n\nBest regards,\nMateusz Sadowski\n+48 601 223 874"
+  ],
+  "expected": [
+    {
+      "text": "Mateusz Sadowski",
+      "type": "PERSON"
+    },
+    {
+      "text": "m.sadowski@example.pl",
+      "type": "EMAIL"
+    },
+    {
+      "text": "info@unia-beratung.example.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "March 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Alpen-Cargo Rhein AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Untervaz",
+      "type": "CITY"
+    },
+    {
+      "text": "Italy",
+      "type": "COUNTRY"
+    },
+    {
+      "text": "Germany",
+      "type": "COUNTRY"
+    },
+    {
+      "text": "CHF 25.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Jörg Hitz",
+      "type": "PERSON"
+    },
+    {
+      "text": "+48 601 223 874",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 6,
+        "end": 22,
+        "text": "Mateusz Sadowski",
+        "type": "PERSON"
+      },
+      {
+        "start": 24,
+        "end": 45,
+        "text": "m.sadowski@example.pl",
+        "type": "EMAIL"
+      },
+      {
+        "start": 51,
+        "end": 80,
+        "text": "info@unia-beratung.example.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 195,
+        "end": 205,
+        "text": "March 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 226,
+        "end": 246,
+        "text": "Alpen-Cargo Rhein AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 250,
+        "end": 258,
+        "text": "Untervaz",
+        "type": "CITY"
+      },
+      {
+        "start": 291,
+        "end": 296,
+        "text": "Italy",
+        "type": "COUNTRY"
+      },
+      {
+        "start": 301,
+        "end": 308,
+        "text": "Germany",
+        "type": "COUNTRY"
+      },
+      {
+        "start": 447,
+        "end": 455,
+        "text": "CHF 25.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 546,
+        "end": 555,
+        "text": "Jörg Hitz",
+        "type": "PERSON"
+      },
+      {
+        "start": 684,
+        "end": 700,
+        "text": "Mateusz Sadowski",
+        "type": "PERSON"
+      },
+      {
+        "start": 701,
+        "end": 716,
+        "text": "+48 601 223 874",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

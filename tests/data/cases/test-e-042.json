@@ -1,0 +1,199 @@
+{
+  "name": "test-e-042",
+  "description": "Social insurance ruling that a bicycle courier is an employee, not self-employed, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "Sozialversicherungsanstalt des Kantons Zürich\nAusgleichskasse\nRöntgenstrasse 17, 8087 Zürich\n\nVerfügung über die beitragsrechtliche Stellung\nVersicherte Person: Pouya Ebrahimzadeh, 756.3381.0472.15\nAuftraggeberin: Velozip Kurierplattform GmbH, Zürich\nGeschäftsnummer: BS-2026-08812\n\nSachverhalt: Herr Ebrahimzadeh liefert seit 1. Februar 2025 Mahlzeiten und Pakete mit dem E-Bike für die Velozip. Er ist über die App an Zeitfenster gebunden, die Velozip bestimmt Tarif, Route und Kleidung, kann ihn bei Ablehnung von Aufträgen sperren und rechnet direkt mit den Kunden ab. Eigene Kunden hat er keine.\n\nErwägung: Herr Ebrahimzadeh trägt kein eigenes Unternehmerrisiko und ist arbeitsorganisatorisch abhängig. Er gilt beitragsrechtlich als unselbständig Erwerbender.\n\nVerfügung: Die Velozip Kurierplattform GmbH hat für die Entgelte ab 1. Februar 2025 die paritätischen Beiträge abzurechnen. Für 2025 werden die Beiträge provisorisch auf CHF 4'317.60 festgesetzt.\n\nZürich, 20. Juli 2026\nSVA Zürich, Abteilung Beiträge, i. A. Reto Dünki"
+  ],
+  "expected": [
+    {
+      "text": "Sozialversicherungsanstalt des Kantons Zürich",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "Röntgenstrasse 17",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "8087",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Zürich",
+      "type": "CITY"
+    },
+    {
+      "text": "Pouya Ebrahimzadeh",
+      "type": "PERSON"
+    },
+    {
+      "text": "756.3381.0472.15",
+      "type": "SOCIAL_SECURITY_NUMBER"
+    },
+    {
+      "text": "Velozip Kurierplattform GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "BS-2026-08812",
+      "type": "CASE_NUMBER"
+    },
+    {
+      "text": "Ebrahimzadeh",
+      "type": "PERSON"
+    },
+    {
+      "text": "1. Februar 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Velozip",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "CHF 4'317.60",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "20. Juli 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "SVA Zürich",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "Reto Dünki",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 45,
+        "text": "Sozialversicherungsanstalt des Kantons Zürich",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 62,
+        "end": 79,
+        "text": "Röntgenstrasse 17",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 81,
+        "end": 85,
+        "text": "8087",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 86,
+        "end": 92,
+        "text": "Zürich",
+        "type": "CITY"
+      },
+      {
+        "start": 161,
+        "end": 179,
+        "text": "Pouya Ebrahimzadeh",
+        "type": "PERSON"
+      },
+      {
+        "start": 181,
+        "end": 197,
+        "text": "756.3381.0472.15",
+        "type": "SOCIAL_SECURITY_NUMBER"
+      },
+      {
+        "start": 214,
+        "end": 242,
+        "text": "Velozip Kurierplattform GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 244,
+        "end": 250,
+        "text": "Zürich",
+        "type": "CITY"
+      },
+      {
+        "start": 268,
+        "end": 281,
+        "text": "BS-2026-08812",
+        "type": "CASE_NUMBER"
+      },
+      {
+        "start": 301,
+        "end": 313,
+        "text": "Ebrahimzadeh",
+        "type": "PERSON"
+      },
+      {
+        "start": 327,
+        "end": 342,
+        "text": "1. Februar 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 388,
+        "end": 395,
+        "text": "Velozip",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 446,
+        "end": 453,
+        "text": "Velozip",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 617,
+        "end": 629,
+        "text": "Ebrahimzadeh",
+        "type": "PERSON"
+      },
+      {
+        "start": 781,
+        "end": 809,
+        "text": "Velozip Kurierplattform GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 834,
+        "end": 849,
+        "text": "1. Februar 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 936,
+        "end": 948,
+        "text": "CHF 4'317.60",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 963,
+        "end": 969,
+        "text": "Zürich",
+        "type": "CITY"
+      },
+      {
+        "start": 971,
+        "end": 984,
+        "text": "20. Juli 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 985,
+        "end": 995,
+        "text": "SVA Zürich",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 1023,
+        "end": 1033,
+        "text": "Reto Dünki",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

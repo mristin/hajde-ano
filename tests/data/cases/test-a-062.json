@@ -1,0 +1,73 @@
+{
+  "name": "test-a-062",
+  "description": "Driver charged for alleged private fuel use without proof, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "Herr Liridon Hoti, Chauffeur bei der Untersee Kühltransporte AG in Kreuzlingen, soll im August 2025 mit der Tankkarte privat getankt haben. Ohne Beleg wurden ihm dafür CHF 1'124.80 vom Lohn abgezogen. Herr Hoti sagt, die Karte bleibe immer im Fahrzeug, das auch zwei andere Fahrer benutzen."
+  ],
+  "expected": [
+    {
+      "text": "Liridon Hoti",
+      "type": "PERSON"
+    },
+    {
+      "text": "Untersee Kühltransporte AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Kreuzlingen",
+      "type": "CITY"
+    },
+    {
+      "text": "August 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 1'124.80",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Hoti",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 5,
+        "end": 17,
+        "text": "Liridon Hoti",
+        "type": "PERSON"
+      },
+      {
+        "start": 37,
+        "end": 63,
+        "text": "Untersee Kühltransporte AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 67,
+        "end": 78,
+        "text": "Kreuzlingen",
+        "type": "CITY"
+      },
+      {
+        "start": 88,
+        "end": 99,
+        "text": "August 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 168,
+        "end": 180,
+        "text": "CHF 1'124.80",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 206,
+        "end": 210,
+        "text": "Hoti",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,240 @@
+{
+  "name": "test-c-008",
+  "description": "Warehouse accident to be declared as a home accident, temp worker, Logistik, Sargans. Written by hand, all data is fictional.",
+  "documents": [
+    "Sehr geehrte Damen und Herren von Unia\nIch bin Iryna Tkachenko, die Frau von Bohdan Tkachenko. Mein Mann arbeitet im Lager von Rheintal Cargo Center AG in Sargans seit 8 Monate, über Temporärbüro FlexStaff Ost GmbH. Am 21.01.2026 ist ihm eine Palette auf den Fuss gefallen. Schichtleiter (Herr Vogt) hat gesagt er soll nach Hause gehen und sagen, es ist zu Hause passiert, sonst bekommt das Lager Probleme und er kein Vertrag mehr. Jetzt ist Fuss gebrochen, der Arzt in Walenstadt fragt wo ist Unfall passiert. Bohdan hat Angst wegen Status S. Wir sind aus Ukraine seit März 2022. Ich weiss nicht was machen.\nDanke\nIryna, 077 650 23 18",
+    "Rückruf 23.1.2026 (M. Kühne, Unia Sargans): Erklärt, dass ein Berufsunfall über den Verleiher gemeldet werden muss, Versicherer ist hier die Suva. Gegenüber dem Arzt nichts Falsches angeben. Mit Einverständnis von Bohdan schreibe ich der FlexStaff und verlange die Unfallmeldung bis 28.1.2026, sonst Meldung direkt an die Suva. Kollege Arsen hat den Unfall gesehen und ist bereit, ihn zu bestätigen."
+  ],
+  "expected": [
+    {
+      "text": "Unia",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Iryna Tkachenko",
+      "type": "PERSON"
+    },
+    {
+      "text": "Bohdan Tkachenko",
+      "type": "PERSON"
+    },
+    {
+      "text": "Rheintal Cargo Center AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Sargans",
+      "type": "CITY"
+    },
+    {
+      "text": "FlexStaff Ost GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "21.01.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Vogt",
+      "type": "PERSON"
+    },
+    {
+      "text": "Walenstadt",
+      "type": "CITY"
+    },
+    {
+      "text": "Bohdan",
+      "type": "PERSON"
+    },
+    {
+      "text": "Ukraine",
+      "type": "COUNTRY"
+    },
+    {
+      "text": "März 2022",
+      "type": "DATE"
+    },
+    {
+      "text": "Iryna",
+      "type": "PERSON"
+    },
+    {
+      "text": "077 650 23 18",
+      "type": "PHONE"
+    },
+    {
+      "text": "23.1.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "M. Kühne",
+      "type": "PERSON"
+    },
+    {
+      "text": "FlexStaff",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "28.1.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Suva",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Arsen",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 34,
+        "end": 38,
+        "text": "Unia",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 47,
+        "end": 62,
+        "text": "Iryna Tkachenko",
+        "type": "PERSON"
+      },
+      {
+        "start": 77,
+        "end": 93,
+        "text": "Bohdan Tkachenko",
+        "type": "PERSON"
+      },
+      {
+        "start": 127,
+        "end": 151,
+        "text": "Rheintal Cargo Center AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 155,
+        "end": 162,
+        "text": "Sargans",
+        "type": "CITY"
+      },
+      {
+        "start": 196,
+        "end": 214,
+        "text": "FlexStaff Ost GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 219,
+        "end": 229,
+        "text": "21.01.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 294,
+        "end": 298,
+        "text": "Vogt",
+        "type": "PERSON"
+      },
+      {
+        "start": 470,
+        "end": 480,
+        "text": "Walenstadt",
+        "type": "CITY"
+      },
+      {
+        "start": 511,
+        "end": 517,
+        "text": "Bohdan",
+        "type": "PERSON"
+      },
+      {
+        "start": 557,
+        "end": 564,
+        "text": "Ukraine",
+        "type": "COUNTRY"
+      },
+      {
+        "start": 570,
+        "end": 579,
+        "text": "März 2022",
+        "type": "DATE"
+      },
+      {
+        "start": 615,
+        "end": 620,
+        "text": "Iryna",
+        "type": "PERSON"
+      },
+      {
+        "start": 622,
+        "end": 635,
+        "text": "077 650 23 18",
+        "type": "PHONE"
+      }
+    ],
+    [
+      {
+        "start": 8,
+        "end": 17,
+        "text": "23.1.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 19,
+        "end": 27,
+        "text": "M. Kühne",
+        "type": "PERSON"
+      },
+      {
+        "start": 29,
+        "end": 33,
+        "text": "Unia",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 34,
+        "end": 41,
+        "text": "Sargans",
+        "type": "CITY"
+      },
+      {
+        "start": 141,
+        "end": 145,
+        "text": "Suva",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 214,
+        "end": 220,
+        "text": "Bohdan",
+        "type": "PERSON"
+      },
+      {
+        "start": 238,
+        "end": 247,
+        "text": "FlexStaff",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 283,
+        "end": 292,
+        "text": "28.1.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 322,
+        "end": 326,
+        "text": "Suva",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 336,
+        "end": 341,
+        "text": "Arsen",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

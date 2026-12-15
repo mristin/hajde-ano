@@ -1,0 +1,153 @@
+{
+  "name": "train-b-019-ch",
+  "description": "Reference letter refused and staff room rent deducted after moving out, Gastro, Mietschutz. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "Von: nemanja.ilic@example.com\nAn: info@seehotel-montvully.example.ch\nDatum: 2. Dezember 2026\nBetreff: Arbeitszeugnis und Abrechnung Zimmer\n\nGrüezi Frau Schwab\n\nIch habe am 31. Oktober 2026 bei Ihnen im Seehotel Mont-Vully in Murten aufgehört. Seither habe ich zweimal telefonisch nach meinem Arbeitszeugnis gefragt. Sie haben gesagt, ich bekomme «höchstens eine Arbeitsbestätigung», weil ich nicht bis zur Wintersaison geblieben bin. Nach OR habe ich Anspruch auf ein Vollzeugnis, und das brauche ich für meine Bewerbungen.\n\nAusserdem wurden mir für das Personalzimmer im Oktober noch Fr. 650.– abgezogen, obwohl ich am 20. Oktober ausgezogen bin und Sie das Zimmer schon am nächsten Tag dem neuen Commis gegeben haben. Bitte zahlen Sie mir die Hälfte zurück, Fr. 325.–, auf CH72 8080 8004 4123 9876 1 (Raiffeisen).\n\nFreundliche Grüsse\nNemanja Ilic\nTel. 077 431 08 66"
+  ],
+  "expected": [
+    {
+      "text": "nemanja.ilic@example.com",
+      "type": "EMAIL"
+    },
+    {
+      "text": "info@seehotel-montvully.example.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "2. Dezember 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Schwab",
+      "type": "PERSON"
+    },
+    {
+      "text": "31. Oktober 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Seehotel Mont-Vully",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Murten",
+      "type": "CITY"
+    },
+    {
+      "text": "Fr. 650.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "20. Oktober",
+      "type": "DATE"
+    },
+    {
+      "text": "Fr. 325.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CH72 8080 8004 4123 9876 1",
+      "type": "IBAN"
+    },
+    {
+      "text": "Raiffeisen",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Nemanja Ilic",
+      "type": "PERSON"
+    },
+    {
+      "text": "077 431 08 66",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 5,
+        "end": 29,
+        "text": "nemanja.ilic@example.com",
+        "type": "EMAIL"
+      },
+      {
+        "start": 34,
+        "end": 68,
+        "text": "info@seehotel-montvully.example.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 76,
+        "end": 92,
+        "text": "2. Dezember 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 152,
+        "end": 158,
+        "text": "Schwab",
+        "type": "PERSON"
+      },
+      {
+        "start": 172,
+        "end": 188,
+        "text": "31. Oktober 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 202,
+        "end": 221,
+        "text": "Seehotel Mont-Vully",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 225,
+        "end": 231,
+        "text": "Murten",
+        "type": "CITY"
+      },
+      {
+        "start": 585,
+        "end": 594,
+        "text": "Fr. 650.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 620,
+        "end": 631,
+        "text": "20. Oktober",
+        "type": "DATE"
+      },
+      {
+        "start": 760,
+        "end": 769,
+        "text": "Fr. 325.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 775,
+        "end": 801,
+        "text": "CH72 8080 8004 4123 9876 1",
+        "type": "IBAN"
+      },
+      {
+        "start": 803,
+        "end": 813,
+        "text": "Raiffeisen",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 836,
+        "end": 848,
+        "text": "Nemanja Ilic",
+        "type": "PERSON"
+      },
+      {
+        "start": 854,
+        "end": 867,
+        "text": "077 431 08 66",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

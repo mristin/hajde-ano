@@ -1,0 +1,149 @@
+{
+  "name": "test-a-070-ch",
+  "description": "Bartender charged for till shortages on a shared cash register, Gastro. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "Übergabe Fall Bösiger\n\nJanine Bösiger, Barkeeperin in der «Bar Neon Fox», Neugasse 59, 8005 Zürich. Betreiberin: Fox Nightlife GmbH, Geschäftsführer Dejan Ilic, von allen nur «Deki» genannt.\n\nIm Februar und März 2026 wurden ihr CHF 410.– und CHF 275.50 abgezogen, weil die Kasse am Ende der Nacht nicht stimmte. An derselben Kasse arbeiten aber jeweils drei Personen, und Deki selbst nimmt oft Bargeld für Einkäufe raus, ohne Beleg. Ein schriftlicher Mankovertrag existiert nicht.\n\nIK-Auszug ist in Ordnung, die AHV wurde bezahlt.\n\nNächste Schritte: Rückforderung der beiden Abzüge (ohne nachgewiesenes Verschulden unzulässig), Zwischenzeugnis verlangen. Sie möchte vorerst bleiben.\nKontakt: janine.boesiger@example.net"
+  ],
+  "expected": [
+    {
+      "text": "Bösiger",
+      "type": "PERSON"
+    },
+    {
+      "text": "Janine Bösiger",
+      "type": "PERSON"
+    },
+    {
+      "text": "Bar Neon Fox",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Neugasse 59",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "8005",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Zürich",
+      "type": "CITY"
+    },
+    {
+      "text": "Fox Nightlife GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Dejan Ilic",
+      "type": "PERSON"
+    },
+    {
+      "text": "Deki",
+      "type": "PERSON"
+    },
+    {
+      "text": "März 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 410.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 275.50",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "janine.boesiger@example.net",
+      "type": "EMAIL"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 14,
+        "end": 21,
+        "text": "Bösiger",
+        "type": "PERSON"
+      },
+      {
+        "start": 23,
+        "end": 37,
+        "text": "Janine Bösiger",
+        "type": "PERSON"
+      },
+      {
+        "start": 59,
+        "end": 71,
+        "text": "Bar Neon Fox",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 74,
+        "end": 85,
+        "text": "Neugasse 59",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 87,
+        "end": 91,
+        "text": "8005",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 92,
+        "end": 98,
+        "text": "Zürich",
+        "type": "CITY"
+      },
+      {
+        "start": 113,
+        "end": 131,
+        "text": "Fox Nightlife GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 149,
+        "end": 159,
+        "text": "Dejan Ilic",
+        "type": "PERSON"
+      },
+      {
+        "start": 176,
+        "end": 180,
+        "text": "Deki",
+        "type": "PERSON"
+      },
+      {
+        "start": 207,
+        "end": 216,
+        "text": "März 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 228,
+        "end": 237,
+        "text": "CHF 410.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 242,
+        "end": 252,
+        "text": "CHF 275.50",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 372,
+        "end": 376,
+        "text": "Deki",
+        "type": "PERSON"
+      },
+      {
+        "start": 692,
+        "end": 719,
+        "text": "janine.boesiger@example.net",
+        "type": "EMAIL"
+      }
+    ]
+  ]
+}

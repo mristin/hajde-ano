@@ -1,0 +1,248 @@
+{
+  "name": "train-e-012",
+  "description": "Truck driver housed in a container on the company yard with rent deducted, email in English with union reply, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "From: k.wisniewski@example.pl\nTo: zentralschweiz@unia.example.ch\nDate: 3 Nov 2025\nSubject: help please - room and salary\n\nHello,\nmy name is Krzysztof Wiśniewski, I am from Poland and I drive a truck for Transporte Gisler AG in Altdorf since April. The boss Mr. Gisler said there is accommodation. It is a container on the yard behind the workshop, Gotthardstrasse 64, with two beds. I share it with Tomasz. Every month they take 600 CHF from my salary for this. No water inside, toilet is in the workshop and is closed at night.\nNow in October Mr. Gisler said I must pay also 250 for electricity because of the heater. Is this normal in Switzerland? I don't want problems, I need the job.\nKrzysztof\n+48 601 223 874",
+    "Antwort Unia Zentralschweiz, 5. November 2025\n\nGeschätzter Herr Wiśniewski\n\nDanke für Ihre Nachricht. A short summary in English: a deduction of CHF 600 for a shared container without water is far too high; for board and lodging there are fixed values. Bitte schicken Sie uns Ihren Arbeitsvertrag und die Lohnabrechnungen ab April 2025. Wir können Sie am Samstag, 15. November, in unserem Büro in Altdorf treffen; mein Kollege Piotr Nowak spricht Polnisch.\n\nFreundliche Grüsse\nYvonne Arnold"
+  ],
+  "expected": [
+    {
+      "text": "k.wisniewski@example.pl",
+      "type": "EMAIL"
+    },
+    {
+      "text": "zentralschweiz@unia.example.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "3 Nov 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Krzysztof Wiśniewski",
+      "type": "PERSON"
+    },
+    {
+      "text": "Poland",
+      "type": "COUNTRY"
+    },
+    {
+      "text": "Transporte Gisler AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Altdorf",
+      "type": "CITY"
+    },
+    {
+      "text": "Gisler",
+      "type": "PERSON"
+    },
+    {
+      "text": "Gotthardstrasse 64",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "Tomasz",
+      "type": "PERSON"
+    },
+    {
+      "text": "600 CHF",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Switzerland",
+      "type": "COUNTRY"
+    },
+    {
+      "text": "Krzysztof",
+      "type": "PERSON"
+    },
+    {
+      "text": "+48 601 223 874",
+      "type": "PHONE"
+    },
+    {
+      "text": "Unia Zentralschweiz",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "5. November 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Wiśniewski",
+      "type": "PERSON"
+    },
+    {
+      "text": "CHF 600",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "April 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "15. November",
+      "type": "DATE"
+    },
+    {
+      "text": "Piotr Nowak",
+      "type": "PERSON"
+    },
+    {
+      "text": "Yvonne Arnold",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 6,
+        "end": 29,
+        "text": "k.wisniewski@example.pl",
+        "type": "EMAIL"
+      },
+      {
+        "start": 34,
+        "end": 64,
+        "text": "zentralschweiz@unia.example.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 71,
+        "end": 81,
+        "text": "3 Nov 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 140,
+        "end": 160,
+        "text": "Krzysztof Wiśniewski",
+        "type": "PERSON"
+      },
+      {
+        "start": 172,
+        "end": 178,
+        "text": "Poland",
+        "type": "COUNTRY"
+      },
+      {
+        "start": 203,
+        "end": 223,
+        "text": "Transporte Gisler AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 227,
+        "end": 234,
+        "text": "Altdorf",
+        "type": "CITY"
+      },
+      {
+        "start": 261,
+        "end": 267,
+        "text": "Gisler",
+        "type": "PERSON"
+      },
+      {
+        "start": 348,
+        "end": 366,
+        "text": "Gotthardstrasse 64",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 399,
+        "end": 405,
+        "text": "Tomasz",
+        "type": "PERSON"
+      },
+      {
+        "start": 429,
+        "end": 436,
+        "text": "600 CHF",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 548,
+        "end": 554,
+        "text": "Gisler",
+        "type": "PERSON"
+      },
+      {
+        "start": 637,
+        "end": 648,
+        "text": "Switzerland",
+        "type": "COUNTRY"
+      },
+      {
+        "start": 689,
+        "end": 698,
+        "text": "Krzysztof",
+        "type": "PERSON"
+      },
+      {
+        "start": 699,
+        "end": 714,
+        "text": "+48 601 223 874",
+        "type": "PHONE"
+      }
+    ],
+    [
+      {
+        "start": 8,
+        "end": 27,
+        "text": "Unia Zentralschweiz",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 29,
+        "end": 45,
+        "text": "5. November 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 64,
+        "end": 74,
+        "text": "Wiśniewski",
+        "type": "PERSON"
+      },
+      {
+        "start": 145,
+        "end": 152,
+        "text": "CHF 600",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 325,
+        "end": 335,
+        "text": "April 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 364,
+        "end": 376,
+        "text": "15. November",
+        "type": "DATE"
+      },
+      {
+        "start": 397,
+        "end": 404,
+        "text": "Altdorf",
+        "type": "CITY"
+      },
+      {
+        "start": 427,
+        "end": 438,
+        "text": "Piotr Nowak",
+        "type": "PERSON"
+      },
+      {
+        "start": 477,
+        "end": 490,
+        "text": "Yvonne Arnold",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

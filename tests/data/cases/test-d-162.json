@@ -1,0 +1,184 @@
+{
+  "name": "test-d-162",
+  "description": "Waitress's notebook entries on long days, insults, permit threats and deductions, Gastro, Carouge. Written by hand, all data is fictional.",
+  "documents": [
+    "Extraits du carnet de Mme Lúcia Margarida Simões, serveuse au Café de la Fontaine-Bleue à Carouge, remis au SIT le 8 décembre 2026 :\n\n« 3/11 – 10h à 23h30. Pause 15 min. Le patron (Stéphane) crie devant les clients : ‹ tu sers comme une vache ›. »\n« 7/11 – 9h–22h. Pas de pause. Il dit que si je me plains, il appelle ‹ l'office › pour mon permis. »\n« 14/11 – Fiche d'octobre : 182 h payées, j'ai noté 241 h. »\n« 21/11 – Stéphane me retire 50.- pour un verre cassé (pas moi, c'était Yara). »",
+    "Note SIT : « Stéphane » = M. Stéphane Pernet, gérant de Fontaine-Bleue Sàrl. Mme Simões, Portugaise, permis B."
+  ],
+  "expected": [
+    {
+      "text": "Lúcia Margarida Simões",
+      "type": "PERSON"
+    },
+    {
+      "text": "Café de la Fontaine-Bleue",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Carouge",
+      "type": "CITY"
+    },
+    {
+      "text": "SIT",
+      "type": "ORG_ABBREVIATION"
+    },
+    {
+      "text": "8 décembre 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "3/11",
+      "type": "DATE"
+    },
+    {
+      "text": "Stéphane",
+      "type": "PERSON"
+    },
+    {
+      "text": "7/11",
+      "type": "DATE"
+    },
+    {
+      "text": "14/11",
+      "type": "DATE"
+    },
+    {
+      "text": "21/11",
+      "type": "DATE"
+    },
+    {
+      "text": "Yara",
+      "type": "PERSON"
+    },
+    {
+      "text": "Stéphane Pernet",
+      "type": "PERSON"
+    },
+    {
+      "text": "Fontaine-Bleue Sàrl",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Simões",
+      "type": "PERSON"
+    },
+    {
+      "text": "Portugaise",
+      "type": "NATIONALITY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 26,
+        "end": 48,
+        "text": "Lúcia Margarida Simões",
+        "type": "PERSON"
+      },
+      {
+        "start": 62,
+        "end": 87,
+        "text": "Café de la Fontaine-Bleue",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 90,
+        "end": 97,
+        "text": "Carouge",
+        "type": "CITY"
+      },
+      {
+        "start": 108,
+        "end": 111,
+        "text": "SIT",
+        "type": "ORG_ABBREVIATION"
+      },
+      {
+        "start": 115,
+        "end": 130,
+        "text": "8 décembre 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 136,
+        "end": 140,
+        "text": "3/11",
+        "type": "DATE"
+      },
+      {
+        "start": 181,
+        "end": 189,
+        "text": "Stéphane",
+        "type": "PERSON"
+      },
+      {
+        "start": 250,
+        "end": 254,
+        "text": "7/11",
+        "type": "DATE"
+      },
+      {
+        "start": 352,
+        "end": 357,
+        "text": "14/11",
+        "type": "DATE"
+      },
+      {
+        "start": 413,
+        "end": 418,
+        "text": "21/11",
+        "type": "DATE"
+      },
+      {
+        "start": 421,
+        "end": 429,
+        "text": "Stéphane",
+        "type": "PERSON"
+      },
+      {
+        "start": 483,
+        "end": 487,
+        "text": "Yara",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 5,
+        "end": 8,
+        "text": "SIT",
+        "type": "ORG_ABBREVIATION"
+      },
+      {
+        "start": 13,
+        "end": 21,
+        "text": "Stéphane",
+        "type": "PERSON"
+      },
+      {
+        "start": 29,
+        "end": 44,
+        "text": "Stéphane Pernet",
+        "type": "PERSON"
+      },
+      {
+        "start": 56,
+        "end": 75,
+        "text": "Fontaine-Bleue Sàrl",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 81,
+        "end": 87,
+        "text": "Simões",
+        "type": "PERSON"
+      },
+      {
+        "start": 89,
+        "end": 99,
+        "text": "Portugaise",
+        "type": "NATIONALITY"
+      }
+    ]
+  ]
+}

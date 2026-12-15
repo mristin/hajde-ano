@@ -1,0 +1,135 @@
+{
+  "name": "test-c-113",
+  "description": "Age-related dismissal of a long-serving cleaner shortly before retirement, daughter's objection, Reinigung, Kriens. Written by hand, all data is fictional.",
+  "documents": [
+    "Einschreiben\nGebäudereinigung Schachen AG\nPersonalabteilung\n6010 Kriens\n\nKriens, 2. Juni 2025\n\nEinsprache gegen die Kündigung von Herrn Marcelino Yupanqui Ochoa\n\nSehr geehrte Damen und Herren\n\nIch schreibe im Namen meines Vaters, Herrn Marcelino Yupanqui Ochoa, geboren am 14.08.1963, der seit dem 1. April 2013 bei Ihnen als Reiniger in Schulen und Büros arbeitet. Am 26. Mai 2025 haben Sie ihm auf den 31. August 2025 gekündigt. Im Gespräch sagte Herr Vonarburg wörtlich: „Wir brauchen jüngere, schnellere Leute.“\nMein Vater hat in zwölf Jahren nie eine Verwarnung erhalten. Eine Kündigung nach so langer Dienstzeit, kurz vor der Pensionierung und allein wegen des Alters, ist missbräuchlich. Wir erheben hiermit Einsprache und bitten um ein Gespräch.\n\nFreundliche Grüsse\nGabriela Yupanqui, im Auftrag meines Vaters"
+  ],
+  "expected": [
+    {
+      "text": "Gebäudereinigung Schachen AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "6010",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Kriens",
+      "type": "CITY"
+    },
+    {
+      "text": "2. Juni 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Marcelino Yupanqui Ochoa",
+      "type": "PERSON"
+    },
+    {
+      "text": "14.08.1963",
+      "type": "DATE_OF_BIRTH"
+    },
+    {
+      "text": "1. April 2013",
+      "type": "DATE"
+    },
+    {
+      "text": "26. Mai 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "31. August 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Vonarburg",
+      "type": "PERSON"
+    },
+    {
+      "text": "Gabriela Yupanqui",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 13,
+        "end": 41,
+        "text": "Gebäudereinigung Schachen AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 60,
+        "end": 64,
+        "text": "6010",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 65,
+        "end": 71,
+        "text": "Kriens",
+        "type": "CITY"
+      },
+      {
+        "start": 73,
+        "end": 79,
+        "text": "Kriens",
+        "type": "CITY"
+      },
+      {
+        "start": 81,
+        "end": 93,
+        "text": "2. Juni 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 136,
+        "end": 160,
+        "text": "Marcelino Yupanqui Ochoa",
+        "type": "PERSON"
+      },
+      {
+        "start": 236,
+        "end": 260,
+        "text": "Marcelino Yupanqui Ochoa",
+        "type": "PERSON"
+      },
+      {
+        "start": 273,
+        "end": 283,
+        "text": "14.08.1963",
+        "type": "DATE_OF_BIRTH"
+      },
+      {
+        "start": 298,
+        "end": 311,
+        "text": "1. April 2013",
+        "type": "DATE"
+      },
+      {
+        "start": 369,
+        "end": 381,
+        "text": "26. Mai 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 404,
+        "end": 419,
+        "text": "31. August 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 454,
+        "end": 463,
+        "text": "Vonarburg",
+        "type": "PERSON"
+      },
+      {
+        "start": 774,
+        "end": 791,
+        "text": "Gabriela Yupanqui",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

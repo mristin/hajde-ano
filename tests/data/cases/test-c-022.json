@@ -1,0 +1,288 @@
+{
+  "name": "test-c-022",
+  "description": "Family locked out of an employer-rented flat and deposit withheld, Gastro, Grindelwald. Written by hand, all data is fictional.",
+  "documents": [
+    "[01.10.25 08:47] Elmer: Herr Kaufmann, guten morgen. mein schlüssel geht nicht mehr in die tür von wohnung. meine frau Nilda und ich stehen draussen mit die sachen von kinder\n[01.10.25 09:30] Thomas Kaufmann: Elmer, ihr seid seit gestern nicht mehr angestellt. Die Wohnung gehört zum Job. Eure Sachen sind im Keller, könnt ihr holen.\n[01.10.25 09:34] Elmer: aber wir haben mietvertrag mit Holzmatte Gastro GmbH und haben miete september schon bezahlt 1350 fr\n[01.10.25 09:36] Elmer: und das depot 2700 franken?\n[01.10.25 10:12] Thomas Kaufmann: Depot verrechne ich mit Reinigung und Schaden am Parkett. Fertig.",
+    "Aktennotiz RA Simone Brawand, 1.10.2025, 15.00 Uhr\nFamilie Huanca (Elmer, Nilda, zwei Kinder), peruanische Staatsangehörige, beide bis 30.9. im Bergrestaurant Holzmatte angestellt. Separater Mietvertrag mit der Holzmatte Gastro GmbH über die 3-Zimmer-Wohnung an der Bodmistrasse 22, 3818 Grindelwald, ohne Kündigung. Das Auswechseln des Schlosses ist verbotene Eigenmacht. Heute: Anruf bei der Kantonspolizei Bern, Posten Grindelwald; Gesuch um Besitzesschutz beim Regionalgericht Oberland vorbereitet. Familie schläft vorläufig bei Bekannten in Wilderswil."
+  ],
+  "expected": [
+    {
+      "text": "01.10.25",
+      "type": "DATE"
+    },
+    {
+      "text": "Elmer",
+      "type": "PERSON"
+    },
+    {
+      "text": "Kaufmann",
+      "type": "PERSON"
+    },
+    {
+      "text": "Nilda",
+      "type": "PERSON"
+    },
+    {
+      "text": "Thomas Kaufmann",
+      "type": "PERSON"
+    },
+    {
+      "text": "Holzmatte Gastro GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "1350 fr",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "2700 franken",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Simone Brawand",
+      "type": "PERSON"
+    },
+    {
+      "text": "1.10.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Huanca",
+      "type": "FAMILY"
+    },
+    {
+      "text": "peruanische",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "30.9.",
+      "type": "DATE"
+    },
+    {
+      "text": "Bergrestaurant Holzmatte",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Bodmistrasse 22",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "3818",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Grindelwald",
+      "type": "CITY"
+    },
+    {
+      "text": "Kantonspolizei Bern",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "Regionalgericht Oberland",
+      "type": "COURT"
+    },
+    {
+      "text": "Wilderswil",
+      "type": "CITY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 1,
+        "end": 9,
+        "text": "01.10.25",
+        "type": "DATE"
+      },
+      {
+        "start": 17,
+        "end": 22,
+        "text": "Elmer",
+        "type": "PERSON"
+      },
+      {
+        "start": 29,
+        "end": 37,
+        "text": "Kaufmann",
+        "type": "PERSON"
+      },
+      {
+        "start": 119,
+        "end": 124,
+        "text": "Nilda",
+        "type": "PERSON"
+      },
+      {
+        "start": 176,
+        "end": 184,
+        "text": "01.10.25",
+        "type": "DATE"
+      },
+      {
+        "start": 192,
+        "end": 207,
+        "text": "Thomas Kaufmann",
+        "type": "PERSON"
+      },
+      {
+        "start": 209,
+        "end": 214,
+        "text": "Elmer",
+        "type": "PERSON"
+      },
+      {
+        "start": 335,
+        "end": 343,
+        "text": "01.10.25",
+        "type": "DATE"
+      },
+      {
+        "start": 351,
+        "end": 356,
+        "text": "Elmer",
+        "type": "PERSON"
+      },
+      {
+        "start": 389,
+        "end": 410,
+        "text": "Holzmatte Gastro GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 451,
+        "end": 458,
+        "text": "1350 fr",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 460,
+        "end": 468,
+        "text": "01.10.25",
+        "type": "DATE"
+      },
+      {
+        "start": 476,
+        "end": 481,
+        "text": "Elmer",
+        "type": "PERSON"
+      },
+      {
+        "start": 497,
+        "end": 509,
+        "text": "2700 franken",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 512,
+        "end": 520,
+        "text": "01.10.25",
+        "type": "DATE"
+      },
+      {
+        "start": 528,
+        "end": 543,
+        "text": "Thomas Kaufmann",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 14,
+        "end": 28,
+        "text": "Simone Brawand",
+        "type": "PERSON"
+      },
+      {
+        "start": 30,
+        "end": 39,
+        "text": "1.10.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 59,
+        "end": 65,
+        "text": "Huanca",
+        "type": "FAMILY"
+      },
+      {
+        "start": 67,
+        "end": 72,
+        "text": "Elmer",
+        "type": "PERSON"
+      },
+      {
+        "start": 74,
+        "end": 79,
+        "text": "Nilda",
+        "type": "PERSON"
+      },
+      {
+        "start": 95,
+        "end": 106,
+        "text": "peruanische",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 135,
+        "end": 140,
+        "text": "30.9.",
+        "type": "DATE"
+      },
+      {
+        "start": 144,
+        "end": 168,
+        "text": "Bergrestaurant Holzmatte",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 211,
+        "end": 232,
+        "text": "Holzmatte Gastro GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 266,
+        "end": 281,
+        "text": "Bodmistrasse 22",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 283,
+        "end": 287,
+        "text": "3818",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 288,
+        "end": 299,
+        "text": "Grindelwald",
+        "type": "CITY"
+      },
+      {
+        "start": 394,
+        "end": 413,
+        "text": "Kantonspolizei Bern",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 422,
+        "end": 433,
+        "text": "Grindelwald",
+        "type": "CITY"
+      },
+      {
+        "start": 465,
+        "end": 489,
+        "text": "Regionalgericht Oberland",
+        "type": "COURT"
+      },
+      {
+        "start": 546,
+        "end": 556,
+        "text": "Wilderswil",
+        "type": "CITY"
+      }
+    ]
+  ]
+}

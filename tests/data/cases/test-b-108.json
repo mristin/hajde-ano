@@ -1,0 +1,176 @@
+{
+  "name": "test-b-108",
+  "description": "Split-shift breaks not counted and long days for a hotel steward, English e-mail and union reply, Gastro, Langenthal. Written by hand, all data is fictional.",
+  "documents": [
+    "From: dawit.h@example.com\nTo: langenthal@example-union.ch\nDate: 7 October 2026\nSubject: working hours hotel\n\nHello,\n\nI am Dawit Habtemichael from Eritrea, I work as steward (dishwashing and cleaning kitchen) in Hotel Oberaargauerhof in Langenthal since February 2025. Every day I start at 9:30 and finish at 23:00, but from 14:30 to 17:30 I have to stay in the hotel because the chef, Mr Ruch, can call me any time. My contract says 42 hours per week, but in reality I am in the hotel more than 60 hours. My salary is CHF 3'720 gross.\n\nIs this break counted as work? My colleague Senait says no but I am not sure. I do not speak German well yet, so English please.\n\nThank you very much,\nDawit",
+    "Dear Mr Habtemichael,\n\nthank you for your e-mail. A break of three hours is allowed in hotels and restaurants, but only if you are really free during this time. If you must stay in the hotel and be ready to work when the chef calls, this is working time and must be paid. Please write down every day when you start, when you stop and when you were called during the break. Can you come to our office on Tuesday, 13 October, at 15:00? We will look at your contract together.\n\nBest regards,\nMartina Gasser, Unia Langenthal"
+  ],
+  "expected": [
+    {
+      "text": "dawit.h@example.com",
+      "type": "EMAIL"
+    },
+    {
+      "text": "langenthal@example-union.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "7 October 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Dawit Habtemichael",
+      "type": "PERSON"
+    },
+    {
+      "text": "Eritrea",
+      "type": "COUNTRY"
+    },
+    {
+      "text": "Hotel Oberaargauerhof",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Langenthal",
+      "type": "CITY"
+    },
+    {
+      "text": "February 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Ruch",
+      "type": "PERSON"
+    },
+    {
+      "text": "CHF 3'720",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Senait",
+      "type": "PERSON"
+    },
+    {
+      "text": "Dawit",
+      "type": "PERSON"
+    },
+    {
+      "text": "Habtemichael",
+      "type": "PERSON"
+    },
+    {
+      "text": "13 October",
+      "type": "DATE"
+    },
+    {
+      "text": "Martina Gasser",
+      "type": "PERSON"
+    },
+    {
+      "text": "Unia Langenthal",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 6,
+        "end": 25,
+        "text": "dawit.h@example.com",
+        "type": "EMAIL"
+      },
+      {
+        "start": 30,
+        "end": 57,
+        "text": "langenthal@example-union.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 64,
+        "end": 78,
+        "text": "7 October 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 122,
+        "end": 140,
+        "text": "Dawit Habtemichael",
+        "type": "PERSON"
+      },
+      {
+        "start": 146,
+        "end": 153,
+        "text": "Eritrea",
+        "type": "COUNTRY"
+      },
+      {
+        "start": 211,
+        "end": 232,
+        "text": "Hotel Oberaargauerhof",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 236,
+        "end": 246,
+        "text": "Langenthal",
+        "type": "CITY"
+      },
+      {
+        "start": 253,
+        "end": 266,
+        "text": "February 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 388,
+        "end": 392,
+        "text": "Ruch",
+        "type": "PERSON"
+      },
+      {
+        "start": 518,
+        "end": 527,
+        "text": "CHF 3'720",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 580,
+        "end": 586,
+        "text": "Senait",
+        "type": "PERSON"
+      },
+      {
+        "start": 687,
+        "end": 692,
+        "text": "Dawit",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 8,
+        "end": 20,
+        "text": "Habtemichael",
+        "type": "PERSON"
+      },
+      {
+        "start": 412,
+        "end": 422,
+        "text": "13 October",
+        "type": "DATE"
+      },
+      {
+        "start": 489,
+        "end": 503,
+        "text": "Martina Gasser",
+        "type": "PERSON"
+      },
+      {
+        "start": 505,
+        "end": 520,
+        "text": "Unia Langenthal",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,189 @@
+{
+  "name": "train-d-155",
+  "description": "Daughter writes that her father's social security account shows no contributions although AHV was deducted, Gastro, Fribourg. Written by hand, all data is fictional.",
+  "documents": [
+    "Liebe Frau Piller\n\nDanke für das Telefon gestern. Wie besprochen schicke ich Ihnen die Informationen zu meinem Vater, Tekie Andom Weldu. Er ist Eritreer und spricht noch nicht so gut Deutsch, deshalb schreibe ich.\n\nMein Vater arbeitet seit Mai 2022 als Küchenhilfe im Restaurant Zum Weissen Kreuz in Freiburg. Die Firma heisst Kreuz Gastro GmbH, der Chef ist Herr Peter Riedo. Auf jeder Lohnabrechnung steht ein Abzug für AHV/IV/EO und ALV, zusammen etwa Fr. 230 pro Monat.\n\nIm Oktober hat er bei der Ausgleichskasse des Kantons Freiburg einen Auszug aus seinem individuellen Konto bestellt, weil ein Kollege das empfohlen hat. Auf dem Auszug steht für 2022 ein Einkommen, für 2023 und 2024 aber gar nichts. Seine AHV-Nummer ist 756.4419.0287.53.\n\nAls mein Vater Herrn Riedo danach gefragt hat, sagte dieser, das sei ein Fehler der Ausgleichskasse und er kümmere sich. Seitdem ist nichts passiert.\n\nIch lege den Auszug und die Lohnabrechnungen von 2023 und 2024 bei (Kopien). Können Sie bitte prüfen, was wir machen müssen? Mein Vater möchte keinen Streit, aber er will später eine richtige Rente.\n\nFreundliche Grüsse\nLuwam Tekie\nRue de Morat 19, 1700 Freiburg\nluwam.tekie@example.ch"
+  ],
+  "expected": [
+    {
+      "text": "Piller",
+      "type": "PERSON"
+    },
+    {
+      "text": "Tekie Andom Weldu",
+      "type": "PERSON"
+    },
+    {
+      "text": "Eritreer",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Mai 2022",
+      "type": "DATE"
+    },
+    {
+      "text": "Restaurant Zum Weissen Kreuz",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Freiburg",
+      "type": "CITY"
+    },
+    {
+      "text": "Kreuz Gastro GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Peter Riedo",
+      "type": "PERSON"
+    },
+    {
+      "text": "Fr. 230",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Ausgleichskasse des Kantons Freiburg",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "756.4419.0287.53",
+      "type": "SOCIAL_SECURITY_NUMBER"
+    },
+    {
+      "text": "Riedo",
+      "type": "PERSON"
+    },
+    {
+      "text": "Ausgleichskasse",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "Luwam Tekie",
+      "type": "PERSON"
+    },
+    {
+      "text": "Rue de Morat 19",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "1700",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "luwam.tekie@example.ch",
+      "type": "EMAIL"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 11,
+        "end": 17,
+        "text": "Piller",
+        "type": "PERSON"
+      },
+      {
+        "start": 118,
+        "end": 135,
+        "text": "Tekie Andom Weldu",
+        "type": "PERSON"
+      },
+      {
+        "start": 144,
+        "end": 152,
+        "text": "Eritreer",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 240,
+        "end": 248,
+        "text": "Mai 2022",
+        "type": "DATE"
+      },
+      {
+        "start": 268,
+        "end": 296,
+        "text": "Restaurant Zum Weissen Kreuz",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 300,
+        "end": 308,
+        "text": "Freiburg",
+        "type": "CITY"
+      },
+      {
+        "start": 327,
+        "end": 344,
+        "text": "Kreuz Gastro GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 364,
+        "end": 375,
+        "text": "Peter Riedo",
+        "type": "PERSON"
+      },
+      {
+        "start": 455,
+        "end": 462,
+        "text": "Fr. 230",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 501,
+        "end": 537,
+        "text": "Ausgleichskasse des Kantons Freiburg",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 729,
+        "end": 745,
+        "text": "756.4419.0287.53",
+        "type": "SOCIAL_SECURITY_NUMBER"
+      },
+      {
+        "start": 769,
+        "end": 774,
+        "text": "Riedo",
+        "type": "PERSON"
+      },
+      {
+        "start": 832,
+        "end": 847,
+        "text": "Ausgleichskasse",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 1118,
+        "end": 1129,
+        "text": "Luwam Tekie",
+        "type": "PERSON"
+      },
+      {
+        "start": 1130,
+        "end": 1145,
+        "text": "Rue de Morat 19",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 1147,
+        "end": 1151,
+        "text": "1700",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 1152,
+        "end": 1160,
+        "text": "Freiburg",
+        "type": "CITY"
+      },
+      {
+        "start": 1161,
+        "end": 1183,
+        "text": "luwam.tekie@example.ch",
+        "type": "EMAIL"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,203 @@
+{
+  "name": "test-e-037",
+  "description": "Pizza chef starts debt collection for unpaid wages and the employer files an objection, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "Beratungsnotiz Unia Zürich-Oberland, 15.6.2026\n\nHerr Matías Lizana Herrera (chilenisch, Pizzaiolo) hat bei der Pizzeria Fuoco Vivo GmbH in Uster bis 30.4.2026 gearbeitet. Ausstehend sind der Aprillohn (CHF 4'100.–) und der Anteil 13. Monatslohn (CHF 1'366.65). Auf unser Anraten hat er am 12.5.2026 beim Betreibungsamt Uster die Betreibung eingeleitet, Betreibung Nr. 20260934. Der Inhaber, Herr Salvatore Iannuzzi, hat am 2.6.2026 Rechtsvorschlag erhoben und schriftlich begründet, Herr Lizana habe „Mehl und Mozzarella für mindestens 5'000 Franken privat mitgenommen“. Dafür gibt es keinerlei Belege; eine Strafanzeige wurde nie eingereicht.\n\nNächster Schritt: Schlichtungsgesuch an das Friedensrichteramt Uster, Forderung total CHF 5'466.65 zzgl. Betreibungskosten. Zeuge für die Lohnvereinbarung: Kellner Davide Russo-Mettler."
+  ],
+  "expected": [
+    {
+      "text": "Unia Zürich-Oberland",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "15.6.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Matías Lizana Herrera",
+      "type": "PERSON"
+    },
+    {
+      "text": "chilenisch",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Pizzeria Fuoco Vivo GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Uster",
+      "type": "CITY"
+    },
+    {
+      "text": "30.4.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 4'100.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 1'366.65",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "12.5.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Betreibungsamt Uster",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "20260934",
+      "type": "DEBT_COLLECTION_REF"
+    },
+    {
+      "text": "Salvatore Iannuzzi",
+      "type": "PERSON"
+    },
+    {
+      "text": "2.6.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Lizana",
+      "type": "PERSON"
+    },
+    {
+      "text": "5'000 Franken",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Friedensrichteramt Uster",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "CHF 5'466.65",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Davide Russo-Mettler",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 15,
+        "end": 35,
+        "text": "Unia Zürich-Oberland",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 37,
+        "end": 46,
+        "text": "15.6.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 53,
+        "end": 74,
+        "text": "Matías Lizana Herrera",
+        "type": "PERSON"
+      },
+      {
+        "start": 76,
+        "end": 86,
+        "text": "chilenisch",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 111,
+        "end": 135,
+        "text": "Pizzeria Fuoco Vivo GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 139,
+        "end": 144,
+        "text": "Uster",
+        "type": "CITY"
+      },
+      {
+        "start": 149,
+        "end": 158,
+        "text": "30.4.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 202,
+        "end": 213,
+        "text": "CHF 4'100.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 246,
+        "end": 258,
+        "text": "CHF 1'366.65",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 289,
+        "end": 298,
+        "text": "12.5.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 304,
+        "end": 324,
+        "text": "Betreibungsamt Uster",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 368,
+        "end": 376,
+        "text": "20260934",
+        "type": "DEBT_COLLECTION_REF"
+      },
+      {
+        "start": 396,
+        "end": 414,
+        "text": "Salvatore Iannuzzi",
+        "type": "PERSON"
+      },
+      {
+        "start": 423,
+        "end": 431,
+        "text": "2.6.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 488,
+        "end": 494,
+        "text": "Lizana",
+        "type": "PERSON"
+      },
+      {
+        "start": 536,
+        "end": 549,
+        "text": "5'000 Franken",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 689,
+        "end": 713,
+        "text": "Friedensrichteramt Uster",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 731,
+        "end": 743,
+        "text": "CHF 5'466.65",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 809,
+        "end": 829,
+        "text": "Davide Russo-Mettler",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

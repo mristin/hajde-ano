@@ -1,0 +1,43 @@
+{
+  "name": "train-e-152",
+  "description": "Holiday pay never included in an hourly cleaner's wage, two-sentence note, Reinigung. Written by hand, all data is fictional.",
+  "documents": [
+    "Fjolla Ramadani reinigt seit 2021 im Stundenlohn für die Reinigungs-Center Emmen AG, doch auf keiner Abrechnung erscheint der Ferienzuschlag von 8.33 %. Für 2024 und 2025 schätzt sie den Ausstand auf rund CHF 3'100.–."
+  ],
+  "expected": [
+    {
+      "text": "Fjolla Ramadani",
+      "type": "PERSON"
+    },
+    {
+      "text": "Reinigungs-Center Emmen AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "CHF 3'100.–",
+      "type": "AMOUNT"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 15,
+        "text": "Fjolla Ramadani",
+        "type": "PERSON"
+      },
+      {
+        "start": 57,
+        "end": 83,
+        "text": "Reinigungs-Center Emmen AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 205,
+        "end": 216,
+        "text": "CHF 3'100.–",
+        "type": "AMOUNT"
+      }
+    ]
+  ]
+}

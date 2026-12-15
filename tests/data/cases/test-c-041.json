@@ -1,0 +1,143 @@
+{
+  "name": "test-c-041",
+  "description": "Card tips kept by the hotel and half the wage paid in an envelope, Gastro, Grindelwald. Written by hand, all data is fictional.",
+  "documents": [
+    "Sprachnachricht von Taras an seine Schwester, aus dem Ukrainischen übersetzt von Olena Ostapchuk für die Beratungsstelle, 14.2.2026:\n\n„Olenka, ich bin wieder so müde. Heute haben wir die Trinkgeldkasse gezählt, über 2'000 Franken für Januar, alles mit Karte bezahlt. Frau Rubi sagt, das Kartentrinkgeld bleibt im Hotel für Gebühren und Bruch. Wir Kellner bekommen nur das Bargeld, vielleicht 300 Franken für alle zusammen. Und mein Lohn, 3'600 Franken netto, kommt halb aufs Konto und halb in einem Couvert. Ich weiss nicht, ob das legal ist.“\n\nHinweis von Olena: Mein Bruder arbeitet seit Dezember 2025 im Hotel Mettenberg in Grindelwald, die Firma heisst Mettenberg Hotels GmbH. Er möchte anonym bleiben, bis die Saison vorbei ist."
+  ],
+  "expected": [
+    {
+      "text": "Taras",
+      "type": "PERSON"
+    },
+    {
+      "text": "Olena Ostapchuk",
+      "type": "PERSON"
+    },
+    {
+      "text": "14.2.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Olenka",
+      "type": "PERSON"
+    },
+    {
+      "text": "2'000 Franken",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Rubi",
+      "type": "PERSON"
+    },
+    {
+      "text": "300 Franken",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "3'600 Franken",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Olena",
+      "type": "PERSON"
+    },
+    {
+      "text": "Dezember 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Hotel Mettenberg",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Grindelwald",
+      "type": "CITY"
+    },
+    {
+      "text": "Mettenberg Hotels GmbH",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 20,
+        "end": 25,
+        "text": "Taras",
+        "type": "PERSON"
+      },
+      {
+        "start": 81,
+        "end": 96,
+        "text": "Olena Ostapchuk",
+        "type": "PERSON"
+      },
+      {
+        "start": 122,
+        "end": 131,
+        "text": "14.2.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 135,
+        "end": 141,
+        "text": "Olenka",
+        "type": "PERSON"
+      },
+      {
+        "start": 216,
+        "end": 229,
+        "text": "2'000 Franken",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 272,
+        "end": 276,
+        "text": "Rubi",
+        "type": "PERSON"
+      },
+      {
+        "start": 392,
+        "end": 403,
+        "text": "300 Franken",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 438,
+        "end": 451,
+        "text": "3'600 Franken",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 557,
+        "end": 562,
+        "text": "Olena",
+        "type": "PERSON"
+      },
+      {
+        "start": 590,
+        "end": 603,
+        "text": "Dezember 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 607,
+        "end": 623,
+        "text": "Hotel Mettenberg",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 627,
+        "end": 638,
+        "text": "Grindelwald",
+        "type": "CITY"
+      },
+      {
+        "start": 657,
+        "end": 679,
+        "text": "Mettenberg Hotels GmbH",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

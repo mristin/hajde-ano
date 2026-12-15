@@ -1,0 +1,250 @@
+{
+  "name": "test-d-191",
+  "description": "Brasserie manager announces a lock change on a family's staff rooms after a salary cut is refused, SMS, notes, letter and reply, Gastro and tenancy, Carouge. Written by hand, all data is fictional.",
+  "documents": [
+    "[18.11.2026 07:42] M. Ruffieux : Bonjour Carlos, la chambre doit être vide ce soir. Je passe avec un serrurier à 18h. Inutile de revenir au travail.",
+    "Permanence ASLOCA Genève, 18.11.2026, 10h : M. Carlos Quintela Rosa et son épouse, Mme Odete Quintela, Portugais, travaillent à la Brasserie de l'Octroi à Carouge (Octroi Restauration SA). Depuis quatre ans, la famille Quintela (avec leur fils Tiago, 14 ans) loge dans deux chambres au-dessus de la brasserie, rue Ancienne 33, 1227 Carouge ; un loyer de CHF 1'300.– est retenu sur le salaire de M. Quintela. Hier, M. Quintela a refusé de signer un avenant réduisant son salaire. Ce matin, il a reçu le SMS ci-dessus du gérant, M. Jean-Daniel Ruffieux. → Appel au gérant : le changement de serrure est illicite ; s'il persiste, appeler la police et déposer une requête en protection de la possession.",
+    "Recommandée et par courriel\nOctroi Restauration SA\nM. Jean-Daniel Ruffieux\n\nMonsieur,\n\nNous vous informons que M. et Mme Quintela occupent leur logement en vertu d'un bail, même oral. Toute tentative de les empêcher d'y accéder sera dénoncée. Par ailleurs, le licenciement oral de ce matin sera contesté.\n\nLudivine Perroud, ASLOCA Genève",
+    "Madame,\nc'est un logement de service, pas un appartement. Mais d'accord, il peut rester jusqu'à la fin du mois.\nJ.-D. R."
+  ],
+  "expected": [
+    {
+      "text": "18.11.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Ruffieux",
+      "type": "PERSON"
+    },
+    {
+      "text": "Carlos",
+      "type": "PERSON"
+    },
+    {
+      "text": "ASLOCA Genève",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Carlos Quintela Rosa",
+      "type": "PERSON"
+    },
+    {
+      "text": "Odete Quintela",
+      "type": "PERSON"
+    },
+    {
+      "text": "Portugais",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Brasserie de l'Octroi",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Carouge",
+      "type": "CITY"
+    },
+    {
+      "text": "Octroi Restauration SA",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Tiago",
+      "type": "PERSON"
+    },
+    {
+      "text": "rue Ancienne 33",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "1227",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "CHF 1'300.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Quintela",
+      "type": "PERSON"
+    },
+    {
+      "text": "Jean-Daniel Ruffieux",
+      "type": "PERSON"
+    },
+    {
+      "text": "Ludivine Perroud",
+      "type": "PERSON"
+    },
+    {
+      "text": "J.-D. R.",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 1,
+        "end": 11,
+        "text": "18.11.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 22,
+        "end": 30,
+        "text": "Ruffieux",
+        "type": "PERSON"
+      },
+      {
+        "start": 41,
+        "end": 47,
+        "text": "Carlos",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 11,
+        "end": 24,
+        "text": "ASLOCA Genève",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 26,
+        "end": 36,
+        "text": "18.11.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 47,
+        "end": 67,
+        "text": "Carlos Quintela Rosa",
+        "type": "PERSON"
+      },
+      {
+        "start": 87,
+        "end": 101,
+        "text": "Odete Quintela",
+        "type": "PERSON"
+      },
+      {
+        "start": 103,
+        "end": 112,
+        "text": "Portugais",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 131,
+        "end": 152,
+        "text": "Brasserie de l'Octroi",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 155,
+        "end": 162,
+        "text": "Carouge",
+        "type": "CITY"
+      },
+      {
+        "start": 164,
+        "end": 186,
+        "text": "Octroi Restauration SA",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 219,
+        "end": 227,
+        "text": "Quintela",
+        "type": "PERSON"
+      },
+      {
+        "start": 244,
+        "end": 249,
+        "text": "Tiago",
+        "type": "PERSON"
+      },
+      {
+        "start": 310,
+        "end": 325,
+        "text": "rue Ancienne 33",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 327,
+        "end": 331,
+        "text": "1227",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 332,
+        "end": 339,
+        "text": "Carouge",
+        "type": "CITY"
+      },
+      {
+        "start": 354,
+        "end": 365,
+        "text": "CHF 1'300.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 398,
+        "end": 406,
+        "text": "Quintela",
+        "type": "PERSON"
+      },
+      {
+        "start": 417,
+        "end": 425,
+        "text": "Quintela",
+        "type": "PERSON"
+      },
+      {
+        "start": 530,
+        "end": 550,
+        "text": "Jean-Daniel Ruffieux",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 28,
+        "end": 50,
+        "text": "Octroi Restauration SA",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 54,
+        "end": 74,
+        "text": "Jean-Daniel Ruffieux",
+        "type": "PERSON"
+      },
+      {
+        "start": 121,
+        "end": 129,
+        "text": "Quintela",
+        "type": "PERSON"
+      },
+      {
+        "start": 306,
+        "end": 322,
+        "text": "Ludivine Perroud",
+        "type": "PERSON"
+      },
+      {
+        "start": 324,
+        "end": 337,
+        "text": "ASLOCA Genève",
+        "type": "ORGANIZATION"
+      }
+    ],
+    [
+      {
+        "start": 112,
+        "end": 120,
+        "text": "J.-D. R.",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

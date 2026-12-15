@@ -1,0 +1,103 @@
+{
+  "name": "test-a-076",
+  "description": "Daughter writes because her mother, a long-serving dishwasher on call, gets almost no hours, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "Grüezi\n\nIch schreibe für meine Mutter, Puvaneswary Thambirajah. Sie arbeitet seit zwölf Jahren als Abwäscherin im Hotel Aussersihl Garden im Kreis 4 (Aussersihl Hotel Management AG). Früher hatte sie ein Pensum von 80 %, seit dem Besitzerwechsel hat sie nur noch einen Vertrag «auf Abruf».\n\nSeit Januar 2026 bekommt sie fast keine Einsätze mehr. Im Februar waren es sechs Stunden, der Lohn war CHF 132.–. Ihr Teamleiter, Herr Nils Ruckstuhl, sagt, sie sei «zu langsam», aber gekündigt hat ihr niemand. Meine Eltern brauchen das Geld für die Miete.\n\nMeine Mutter spricht Tamil und etwas Deutsch. Ich kann zu einem Termin mitkommen.\n\nFreundliche Grüsse\nAbinaya Thambirajah\nabinaya.t@example.ch"
+  ],
+  "expected": [
+    {
+      "text": "Puvaneswary Thambirajah",
+      "type": "PERSON"
+    },
+    {
+      "text": "Hotel Aussersihl Garden",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Kreis 4",
+      "type": "CITY"
+    },
+    {
+      "text": "Aussersihl Hotel Management AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Januar 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 132.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Nils Ruckstuhl",
+      "type": "PERSON"
+    },
+    {
+      "text": "Abinaya Thambirajah",
+      "type": "PERSON"
+    },
+    {
+      "text": "abinaya.t@example.ch",
+      "type": "EMAIL"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 39,
+        "end": 62,
+        "text": "Puvaneswary Thambirajah",
+        "type": "PERSON"
+      },
+      {
+        "start": 114,
+        "end": 137,
+        "text": "Hotel Aussersihl Garden",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 141,
+        "end": 148,
+        "text": "Kreis 4",
+        "type": "CITY"
+      },
+      {
+        "start": 150,
+        "end": 180,
+        "text": "Aussersihl Hotel Management AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 296,
+        "end": 307,
+        "text": "Januar 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 394,
+        "end": 403,
+        "text": "CHF 132.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 426,
+        "end": 440,
+        "text": "Nils Ruckstuhl",
+        "type": "PERSON"
+      },
+      {
+        "start": 651,
+        "end": 670,
+        "text": "Abinaya Thambirajah",
+        "type": "PERSON"
+      },
+      {
+        "start": 671,
+        "end": 691,
+        "text": "abinaya.t@example.ch",
+        "type": "EMAIL"
+      }
+    ]
+  ]
+}

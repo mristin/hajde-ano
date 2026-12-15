@@ -1,0 +1,53 @@
+{
+  "name": "test-d-189",
+  "description": "Long-serving buffet worker aged 59 dismissed for restructuring and replaced by young temps, Gastro, Basel. Written by hand, all data is fictional.",
+  "documents": [
+    "Frau Nyima Drolkar, 59, seit 22 Jahren Buffetmitarbeiterin im Restaurant Fährsteg in Basel, wurde am 30. Oktober 2026 wegen ‚Restrukturierung‘ entlassen; zwei Wochen später stellte der Betrieb zwei junge Aushilfen für das Buffet ein."
+  ],
+  "expected": [
+    {
+      "text": "Nyima Drolkar",
+      "type": "PERSON"
+    },
+    {
+      "text": "Restaurant Fährsteg",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Basel",
+      "type": "CITY"
+    },
+    {
+      "text": "30. Oktober 2026",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 5,
+        "end": 18,
+        "text": "Nyima Drolkar",
+        "type": "PERSON"
+      },
+      {
+        "start": 62,
+        "end": 81,
+        "text": "Restaurant Fährsteg",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 85,
+        "end": 90,
+        "text": "Basel",
+        "type": "CITY"
+      },
+      {
+        "start": 101,
+        "end": 117,
+        "text": "30. Oktober 2026",
+        "type": "DATE"
+      }
+    ]
+  ]
+}

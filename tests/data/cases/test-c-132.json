@@ -1,0 +1,168 @@
+{
+  "name": "test-c-132",
+  "description": "Daily split shifts and bus fares for the second trip of a luggage porter, Logistik, Saas-Fee. Written by hand, all data is fictional.",
+  "documents": [
+    "[17.02.26 07:02] Leo Gepäckdienst: Inma, heute 7–11 und 15–20 Uhr, Anreisetag.\n[17.02.26 07:05] Inma: otra vez partido? jeden tag 9 stunden arbeit aber 13 stunden weg von zuhause, ich wohne in Saas-Grund\n[17.02.26 07:10] Leo Gepäckdienst: Die Pause ist Freizeit, kannst ins Dorf gehen.\n[17.02.26 07:12] Inma: und das postauto? kostet 2 mal 9 franken jeden tag",
+    "Notiz, 20.2.2026: Inmaculada Rojo Benavente, Spanierin, Gepäckträgerin bei der Saastal Gepäck & Service GmbH in Saas-Fee, Chef Leo Venetz. Geteilte Dienste sind nicht verboten, aber sie muss in der Pause erreichbar bleiben (Anrufe wegen verspäteter Busse): Das ist Präsenzzeit. Die zusätzlichen Fahrkosten wegen der geteilten Dienste soll die Arbeitgeberin übernehmen. Inma schreibt die Anrufe in der Pause auf."
+  ],
+  "expected": [
+    {
+      "text": "17.02.26",
+      "type": "DATE"
+    },
+    {
+      "text": "Leo",
+      "type": "PERSON"
+    },
+    {
+      "text": "Inma",
+      "type": "PERSON"
+    },
+    {
+      "text": "Saas-Grund",
+      "type": "CITY"
+    },
+    {
+      "text": "9 franken",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "20.2.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Inmaculada Rojo Benavente",
+      "type": "PERSON"
+    },
+    {
+      "text": "Spanierin",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Saastal Gepäck & Service GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Saas-Fee",
+      "type": "CITY"
+    },
+    {
+      "text": "Leo Venetz",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 1,
+        "end": 9,
+        "text": "17.02.26",
+        "type": "DATE"
+      },
+      {
+        "start": 17,
+        "end": 20,
+        "text": "Leo",
+        "type": "PERSON"
+      },
+      {
+        "start": 35,
+        "end": 39,
+        "text": "Inma",
+        "type": "PERSON"
+      },
+      {
+        "start": 80,
+        "end": 88,
+        "text": "17.02.26",
+        "type": "DATE"
+      },
+      {
+        "start": 96,
+        "end": 100,
+        "text": "Inma",
+        "type": "PERSON"
+      },
+      {
+        "start": 193,
+        "end": 203,
+        "text": "Saas-Grund",
+        "type": "CITY"
+      },
+      {
+        "start": 205,
+        "end": 213,
+        "text": "17.02.26",
+        "type": "DATE"
+      },
+      {
+        "start": 221,
+        "end": 224,
+        "text": "Leo",
+        "type": "PERSON"
+      },
+      {
+        "start": 287,
+        "end": 295,
+        "text": "17.02.26",
+        "type": "DATE"
+      },
+      {
+        "start": 303,
+        "end": 307,
+        "text": "Inma",
+        "type": "PERSON"
+      },
+      {
+        "start": 340,
+        "end": 349,
+        "text": "9 franken",
+        "type": "AMOUNT"
+      }
+    ],
+    [
+      {
+        "start": 7,
+        "end": 16,
+        "text": "20.2.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 18,
+        "end": 43,
+        "text": "Inmaculada Rojo Benavente",
+        "type": "PERSON"
+      },
+      {
+        "start": 45,
+        "end": 54,
+        "text": "Spanierin",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 79,
+        "end": 108,
+        "text": "Saastal Gepäck & Service GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 112,
+        "end": 120,
+        "text": "Saas-Fee",
+        "type": "CITY"
+      },
+      {
+        "start": 127,
+        "end": 137,
+        "text": "Leo Venetz",
+        "type": "PERSON"
+      },
+      {
+        "start": 369,
+        "end": 373,
+        "text": "Inma",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

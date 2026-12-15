@@ -1,0 +1,119 @@
+{
+  "name": "test-e-050",
+  "description": "Friend transcribes a voice message from a home cleaner treated as self-employed by a platform, Reinigung. Written by hand, all data is fictional.",
+  "documents": [
+    "Ich habe die Sprachnachricht von meiner Freundin Ploy (richtiger Name Ploypailin Rattanakorn) für Sie aufgeschrieben, sie spricht Thai und ein wenig Englisch:\n\n„Ich putze seit einem Jahr Wohnungen über die App von Putzfee Online GmbH. Die Firma sagt, ich bin selbständig. Aber sie sagt mir, welche Wohnung, wann, wie lange, und der Kunde bezahlt die Firma, nicht mich. Ich bekomme 19 Franken pro Stunde, ohne Ferien. Letzte Woche bei einer Kundin in Küsnacht ist eine Vase kaputt gegangen. Jetzt will die Firma 480 Franken von mir. Frau Sandra Leemann vom Büro hat geschrieben, sonst bekomme ich keine Aufträge mehr.“\n\nPloy wohnt bei mir in Thalwil. Sie hat Angst, weil sie im Moment keine Bewilligung zum Arbeiten hat, sie wartet noch auf den Entscheid. Bitte rufen Sie mich an, nicht sie.\n\nPensri Lüscher-Bunnag, 044 720 18 56"
+  ],
+  "expected": [
+    {
+      "text": "Ploy",
+      "type": "PERSON"
+    },
+    {
+      "text": "Ploypailin Rattanakorn",
+      "type": "PERSON"
+    },
+    {
+      "text": "Putzfee Online GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "19 Franken",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Küsnacht",
+      "type": "CITY"
+    },
+    {
+      "text": "480 Franken",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Sandra Leemann",
+      "type": "PERSON"
+    },
+    {
+      "text": "Thalwil",
+      "type": "CITY"
+    },
+    {
+      "text": "Pensri Lüscher-Bunnag",
+      "type": "PERSON"
+    },
+    {
+      "text": "044 720 18 56",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 49,
+        "end": 53,
+        "text": "Ploy",
+        "type": "PERSON"
+      },
+      {
+        "start": 70,
+        "end": 92,
+        "text": "Ploypailin Rattanakorn",
+        "type": "PERSON"
+      },
+      {
+        "start": 214,
+        "end": 233,
+        "text": "Putzfee Online GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 381,
+        "end": 391,
+        "text": "19 Franken",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 450,
+        "end": 458,
+        "text": "Küsnacht",
+        "type": "CITY"
+      },
+      {
+        "start": 511,
+        "end": 522,
+        "text": "480 Franken",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 537,
+        "end": 551,
+        "text": "Sandra Leemann",
+        "type": "PERSON"
+      },
+      {
+        "start": 619,
+        "end": 623,
+        "text": "Ploy",
+        "type": "PERSON"
+      },
+      {
+        "start": 641,
+        "end": 648,
+        "text": "Thalwil",
+        "type": "CITY"
+      },
+      {
+        "start": 792,
+        "end": 813,
+        "text": "Pensri Lüscher-Bunnag",
+        "type": "PERSON"
+      },
+      {
+        "start": 815,
+        "end": 828,
+        "text": "044 720 18 56",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

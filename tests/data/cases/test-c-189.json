@@ -1,0 +1,200 @@
+{
+  "name": "test-c-189",
+  "description": "New night bar under a staff family flat, demand for rent reduction, Gastro, Interlaken. Written by hand, all data is fictional.",
+  "documents": [
+    "Einschreiben\nWestbahnhof Hotel GmbH\nHerrn Daniel Rubin\n3800 Interlaken\n\nInterlaken, 8. Dezember 2025\n\nMängelrüge Wohnung 1. OG\n\nSehr geehrter Herr Rubin\n\nWir wohnen mit unseren zwei Kindern in der Wohnung im 1. Obergeschoss des Hotels Westbahnhof, Miete CHF 1'690.– im Monat. Seit Sie am 1. November 2025 im Erdgeschoss die Bar Nachtfalter eröffnet haben, läuft von Donnerstag bis Samstag bis 3 Uhr laute Musik. Die Kinder können nicht schlafen, unser Sohn ist in der Schule eingeschlafen.\nWir verlangen eine Schallisolation oder eine Begrenzung der Musik bis 23 Uhr sowie eine Herabsetzung der Miete um 20 % ab 1. November 2025, bis der Mangel behoben ist.\n\nFreundliche Grüsse\nPetro und Alina Mazur",
+    "Notiz: Familie Mazur, ukrainisch; Petro arbeitet als Koch im Hotel Westbahnhof, Alina ist zu Hause mit den Kindern. Sie haben Angst, dass Petro wegen des Briefes die Stelle verliert."
+  ],
+  "expected": [
+    {
+      "text": "Westbahnhof Hotel GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Daniel Rubin",
+      "type": "PERSON"
+    },
+    {
+      "text": "3800",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Interlaken",
+      "type": "CITY"
+    },
+    {
+      "text": "8. Dezember 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Rubin",
+      "type": "PERSON"
+    },
+    {
+      "text": "Hotels Westbahnhof",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "CHF 1'690.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "1. November 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Bar Nachtfalter",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Petro",
+      "type": "PERSON"
+    },
+    {
+      "text": "Alina Mazur",
+      "type": "PERSON"
+    },
+    {
+      "text": "Mazur",
+      "type": "FAMILY"
+    },
+    {
+      "text": "ukrainisch",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Hotel Westbahnhof",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Alina",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 13,
+        "end": 35,
+        "text": "Westbahnhof Hotel GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 42,
+        "end": 54,
+        "text": "Daniel Rubin",
+        "type": "PERSON"
+      },
+      {
+        "start": 55,
+        "end": 59,
+        "text": "3800",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 60,
+        "end": 70,
+        "text": "Interlaken",
+        "type": "CITY"
+      },
+      {
+        "start": 72,
+        "end": 82,
+        "text": "Interlaken",
+        "type": "CITY"
+      },
+      {
+        "start": 84,
+        "end": 100,
+        "text": "8. Dezember 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 147,
+        "end": 152,
+        "text": "Rubin",
+        "type": "PERSON"
+      },
+      {
+        "start": 228,
+        "end": 246,
+        "text": "Hotels Westbahnhof",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 254,
+        "end": 265,
+        "text": "CHF 1'690.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 288,
+        "end": 304,
+        "text": "1. November 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 324,
+        "end": 339,
+        "text": "Bar Nachtfalter",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 612,
+        "end": 628,
+        "text": "1. November 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 678,
+        "end": 683,
+        "text": "Petro",
+        "type": "PERSON"
+      },
+      {
+        "start": 688,
+        "end": 699,
+        "text": "Alina Mazur",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 15,
+        "end": 20,
+        "text": "Mazur",
+        "type": "FAMILY"
+      },
+      {
+        "start": 22,
+        "end": 32,
+        "text": "ukrainisch",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 34,
+        "end": 39,
+        "text": "Petro",
+        "type": "PERSON"
+      },
+      {
+        "start": 61,
+        "end": 78,
+        "text": "Hotel Westbahnhof",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 80,
+        "end": 85,
+        "text": "Alina",
+        "type": "PERSON"
+      },
+      {
+        "start": 138,
+        "end": 143,
+        "text": "Petro",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

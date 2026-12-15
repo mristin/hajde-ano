@@ -1,0 +1,139 @@
+{
+  "name": "train-b-121",
+  "description": "Final wage withheld until company phone and clothes are returned although they already were, worker's e-mail, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "Von: kesete.h@example.ch\nAn: buero@boezingen-transporte.example.ch\nKopie: Unia Biel-Seeland\nDatum: 8. Dezember 2026\n\nSehr geehrter Herr Wälchli\n\nIch habe bis 30. November 2026 als Chauffeur bei der Bözingen Transporte GmbH gearbeitet. Sie haben mir den Lohn für November 2026 (CHF 4'380.– netto) nicht überwiesen und schreiben, Sie behielten ihn zurück, bis ich das Firmenhandy und die Arbeitskleider zurückgebe. Ich habe beides am 30. November 2026 um 17 Uhr im Büro bei Frau Sandra Tschanz abgegeben; sie hat mir eine Quittung geschrieben (Foto im Anhang).\n\nBitte überweisen Sie den Lohn sofort, spätestens bis 11. Dezember 2026. Ich muss meine Miete zahlen.\n\nFreundliche Grüsse\nKesete Habtezion"
+  ],
+  "expected": [
+    {
+      "text": "kesete.h@example.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "buero@boezingen-transporte.example.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "Unia Biel-Seeland",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "8. Dezember 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Wälchli",
+      "type": "PERSON"
+    },
+    {
+      "text": "30. November 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Bözingen Transporte GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "November 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 4'380.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Sandra Tschanz",
+      "type": "PERSON"
+    },
+    {
+      "text": "11. Dezember 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Kesete Habtezion",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 5,
+        "end": 24,
+        "text": "kesete.h@example.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 29,
+        "end": 66,
+        "text": "buero@boezingen-transporte.example.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 74,
+        "end": 91,
+        "text": "Unia Biel-Seeland",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 99,
+        "end": 115,
+        "text": "8. Dezember 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 136,
+        "end": 143,
+        "text": "Wälchli",
+        "type": "PERSON"
+      },
+      {
+        "start": 158,
+        "end": 175,
+        "text": "30. November 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 198,
+        "end": 222,
+        "text": "Bözingen Transporte GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 262,
+        "end": 275,
+        "text": "November 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 277,
+        "end": 288,
+        "text": "CHF 4'380.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 432,
+        "end": 449,
+        "text": "30. November 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 477,
+        "end": 491,
+        "text": "Sandra Tschanz",
+        "type": "PERSON"
+      },
+      {
+        "start": 613,
+        "end": 630,
+        "text": "11. Dezember 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 681,
+        "end": 697,
+        "text": "Kesete Habtezion",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,139 @@
+{
+  "name": "test-a-059",
+  "description": "Union colleague hands over a forewoman paid below the cleaning GAV and only half a 13th salary, Reinigung. Written by hand, all data is fictional.",
+  "documents": [
+    "Von: Sarah Grunder\nAn: Matteo Bernasconi\nBetreff: Fall Yokasta Peña Almonte – kannst du übernehmen?\n\nHoi Matteo\n\nDie Frau, von der ich dir erzählt habe: Yokasta Peña Almonte, aus der Dominikanischen Republik, arbeitet seit Jahren für die Kristall Facility Services AG, Objekt Bürohaus in Schlieren. Sie ist Vorarbeiterin, verdient aber CHF 21.30 pro Stunde – der GAV sieht für ihre Funktion deutlich mehr vor. Den 13. bekommt sie nur zur Hälfte, «wegen Teilzeit». Ihre Chefin ist Frau Nicole Bärtschi.\n\nDie Abrechnungen ab Januar 2023 hat sie mir gemailt, liegen im Ordner. Erreichbar unter 079 830 44 61, am besten auf Spanisch.\n\nDanke dir!\nSarah"
+  ],
+  "expected": [
+    {
+      "text": "Sarah Grunder",
+      "type": "PERSON"
+    },
+    {
+      "text": "Matteo Bernasconi",
+      "type": "PERSON"
+    },
+    {
+      "text": "Yokasta Peña Almonte",
+      "type": "PERSON"
+    },
+    {
+      "text": "Matteo",
+      "type": "PERSON"
+    },
+    {
+      "text": "Dominikanischen Republik",
+      "type": "COUNTRY"
+    },
+    {
+      "text": "Kristall Facility Services AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Schlieren",
+      "type": "CITY"
+    },
+    {
+      "text": "CHF 21.30",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Nicole Bärtschi",
+      "type": "PERSON"
+    },
+    {
+      "text": "Januar 2023",
+      "type": "DATE"
+    },
+    {
+      "text": "079 830 44 61",
+      "type": "PHONE"
+    },
+    {
+      "text": "Sarah",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 5,
+        "end": 18,
+        "text": "Sarah Grunder",
+        "type": "PERSON"
+      },
+      {
+        "start": 23,
+        "end": 40,
+        "text": "Matteo Bernasconi",
+        "type": "PERSON"
+      },
+      {
+        "start": 55,
+        "end": 75,
+        "text": "Yokasta Peña Almonte",
+        "type": "PERSON"
+      },
+      {
+        "start": 105,
+        "end": 111,
+        "text": "Matteo",
+        "type": "PERSON"
+      },
+      {
+        "start": 153,
+        "end": 173,
+        "text": "Yokasta Peña Almonte",
+        "type": "PERSON"
+      },
+      {
+        "start": 183,
+        "end": 207,
+        "text": "Dominikanischen Republik",
+        "type": "COUNTRY"
+      },
+      {
+        "start": 238,
+        "end": 267,
+        "text": "Kristall Facility Services AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 288,
+        "end": 297,
+        "text": "Schlieren",
+        "type": "CITY"
+      },
+      {
+        "start": 336,
+        "end": 345,
+        "text": "CHF 21.30",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 485,
+        "end": 500,
+        "text": "Nicole Bärtschi",
+        "type": "PERSON"
+      },
+      {
+        "start": 523,
+        "end": 534,
+        "text": "Januar 2023",
+        "type": "DATE"
+      },
+      {
+        "start": 591,
+        "end": 604,
+        "text": "079 830 44 61",
+        "type": "PHONE"
+      },
+      {
+        "start": 642,
+        "end": 647,
+        "text": "Sarah",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,159 @@
+{
+  "name": "test-c-111",
+  "description": "Second reminder for two unpaid monthly wages of a parcel courier, Logistik, Engelberg. Written by hand, all data is fictional.",
+  "documents": [
+    "Einschreiben\nKlosterdorf Kurier GmbH\nHerrn Stefan Feierabend\nHinterdorfstrasse 31\n6390 Engelberg\n\nEngelberg, 19. Februar 2026\n\n2. Mahnung\n\nSehr geehrter Herr Feierabend\n\nAm 30. Januar 2026 habe ich Sie bereits schriftlich gemahnt. Bis heute haben Sie mir den Lohn für Dezember 2025 (Fr. 4'210.35 netto) und Januar 2026 (Fr. 4'188.90 netto) nicht bezahlt.\nIch setze Ihnen eine letzte Frist bis 28. Februar 2026. Danach werde ich ohne weitere Ankündigung die Betreibung einleiten und das Arbeitsverhältnis wegen Zahlungsverzugs fristlos auflösen.\n\nFreundliche Grüsse\nHernando José Betancur Ossa"
+  ],
+  "expected": [
+    {
+      "text": "Klosterdorf Kurier GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Stefan Feierabend",
+      "type": "PERSON"
+    },
+    {
+      "text": "Hinterdorfstrasse 31",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "6390",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Engelberg",
+      "type": "CITY"
+    },
+    {
+      "text": "19. Februar 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Feierabend",
+      "type": "PERSON"
+    },
+    {
+      "text": "30. Januar 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Dezember 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Fr. 4'210.35",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Januar 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Fr. 4'188.90",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "28. Februar 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Hernando José Betancur Ossa",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 13,
+        "end": 36,
+        "text": "Klosterdorf Kurier GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 43,
+        "end": 60,
+        "text": "Stefan Feierabend",
+        "type": "PERSON"
+      },
+      {
+        "start": 61,
+        "end": 81,
+        "text": "Hinterdorfstrasse 31",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 82,
+        "end": 86,
+        "text": "6390",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 87,
+        "end": 96,
+        "text": "Engelberg",
+        "type": "CITY"
+      },
+      {
+        "start": 98,
+        "end": 107,
+        "text": "Engelberg",
+        "type": "CITY"
+      },
+      {
+        "start": 109,
+        "end": 125,
+        "text": "19. Februar 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 158,
+        "end": 168,
+        "text": "Feierabend",
+        "type": "PERSON"
+      },
+      {
+        "start": 173,
+        "end": 188,
+        "text": "30. Januar 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 268,
+        "end": 281,
+        "text": "Dezember 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 283,
+        "end": 295,
+        "text": "Fr. 4'210.35",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 307,
+        "end": 318,
+        "text": "Januar 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 320,
+        "end": 332,
+        "text": "Fr. 4'188.90",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 393,
+        "end": 409,
+        "text": "28. Februar 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 565,
+        "end": 592,
+        "text": "Hernando José Betancur Ossa",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

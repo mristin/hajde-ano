@@ -1,0 +1,116 @@
+{
+  "name": "train-e-030",
+  "description": "Removal worker locked out of an employer-provided room after an argument, worker's own messages, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "Hallo Herr Kälin hier ist Rojhat Doğan von Limmat Umzüge, sie haben mir karte gegeben bei die versammlung. Gestern abend ich komme nach hause in Spreitenbach und mein schlüssel geht nicht mehr. Herr Brunner hat schloss gewechselt weil ich gesagt hab ich will meine überstunden bezahlt. Meine kleider und pass sind drin!! Ich schlafe jetzt bei meine cousin Serhat in Dietikon.",
+    "Die Firma heisst Limmat Umzüge & Logistik GmbH, das zimmer ist Poststrasse 4 im 3. stock, ich zahle 700 jeden monat abzug vom lohn. Bitte rufen sie mich 079 611 08 47"
+  ],
+  "expected": [
+    {
+      "text": "Kälin",
+      "type": "PERSON"
+    },
+    {
+      "text": "Rojhat Doğan",
+      "type": "PERSON"
+    },
+    {
+      "text": "Limmat Umzüge",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Spreitenbach",
+      "type": "CITY"
+    },
+    {
+      "text": "Brunner",
+      "type": "PERSON"
+    },
+    {
+      "text": "Serhat",
+      "type": "PERSON"
+    },
+    {
+      "text": "Dietikon",
+      "type": "CITY"
+    },
+    {
+      "text": "Limmat Umzüge & Logistik GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Poststrasse 4",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "079 611 08 47",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 11,
+        "end": 16,
+        "text": "Kälin",
+        "type": "PERSON"
+      },
+      {
+        "start": 26,
+        "end": 38,
+        "text": "Rojhat Doğan",
+        "type": "PERSON"
+      },
+      {
+        "start": 43,
+        "end": 56,
+        "text": "Limmat Umzüge",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 145,
+        "end": 157,
+        "text": "Spreitenbach",
+        "type": "CITY"
+      },
+      {
+        "start": 199,
+        "end": 206,
+        "text": "Brunner",
+        "type": "PERSON"
+      },
+      {
+        "start": 356,
+        "end": 362,
+        "text": "Serhat",
+        "type": "PERSON"
+      },
+      {
+        "start": 366,
+        "end": 374,
+        "text": "Dietikon",
+        "type": "CITY"
+      }
+    ],
+    [
+      {
+        "start": 17,
+        "end": 46,
+        "text": "Limmat Umzüge & Logistik GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 63,
+        "end": 76,
+        "text": "Poststrasse 4",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 153,
+        "end": 166,
+        "text": "079 611 08 47",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

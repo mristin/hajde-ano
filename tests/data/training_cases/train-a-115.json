@@ -1,0 +1,53 @@
+{
+  "name": "train-a-115",
+  "description": "Split-shift break counted as free time although waiter is on call, short note, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "Kurzberatung 24.04.2025: Fábio Neto, Kellner im Hotel Krone Regensberg, muss während der Zimmerstunde (14–17 Uhr) im Personalraum bleiben und bei Bedarf Gäste bedienen. Die Zeit gilt laut Geschäftsführer Heinz Meier als «Pause». Wer sich im Betrieb zur Verfügung halten muss, arbeitet; Stunden ab Februar aufschreiben lassen."
+  ],
+  "expected": [
+    {
+      "text": "24.04.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Fábio Neto",
+      "type": "PERSON"
+    },
+    {
+      "text": "Hotel Krone Regensberg",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Heinz Meier",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 13,
+        "end": 23,
+        "text": "24.04.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 25,
+        "end": 35,
+        "text": "Fábio Neto",
+        "type": "PERSON"
+      },
+      {
+        "start": 48,
+        "end": 70,
+        "text": "Hotel Krone Regensberg",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 204,
+        "end": 215,
+        "text": "Heinz Meier",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,227 @@
+{
+  "name": "test-e-089",
+  "description": "Cleaner dismissed after rejecting a supervisor's advances, lawyer's letter, Reinigung. Written by hand, all data is fictional.",
+  "documents": [
+    "Rechtsanwältin Dr. Seraina Margadant\nKornhausstrasse 18, 9000 St. Gallen\n\nVorab per E-Mail: geschaeftsleitung@example-sanaclean.ch\nSanaClean Gebäudereinigung AG\nZürcherstrasse 210\n9014 St. Gallen\n\nSt. Gallen, 5. November 2026\n\nKündigung von Frau Dayana Lugo Briceño – Einsprache und Aufforderung\n\nSehr geehrte Damen und Herren\n\nFrau Lugo hat mich mit der Wahrung ihrer Interessen beauftragt.\n\nMeine Mandantin, venezolanische Staatsangehörige, reinigt seit März 2024 für Sie die Räume der Fachhochschule. Ab Juni 2026 hat ihr Vorarbeiter, Herr Ramon Eugster, ihr wiederholt anzügliche Nachrichten geschrieben und sie im Putzraum bedrängt. Frau Lugo hat dies am 30. September 2026 schriftlich bei Ihrer Personalverantwortlichen, Frau Nadja Bischof, gemeldet. Statt den Vorfall abzuklären, haben Sie ihr am 22. Oktober 2026 gekündigt. Herr Eugster ist weiterhin in seiner Funktion tätig.\n\nIch erhebe hiermit Einsprache gegen die Kündigung. Diese ist missbräuchlich. Zudem verlange ich eine Entschädigung wegen sexueller Belästigung nach dem Gleichstellungsgesetz.\n\nFreundliche Grüsse\nSeraina Margadant"
+  ],
+  "expected": [
+    {
+      "text": "Seraina Margadant",
+      "type": "PERSON"
+    },
+    {
+      "text": "Kornhausstrasse 18",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "9000",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "St. Gallen",
+      "type": "CITY"
+    },
+    {
+      "text": "geschaeftsleitung@example-sanaclean.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "SanaClean Gebäudereinigung AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Zürcherstrasse 210",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "9014",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "5. November 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Dayana Lugo Briceño",
+      "type": "PERSON"
+    },
+    {
+      "text": "Lugo",
+      "type": "PERSON"
+    },
+    {
+      "text": "venezolanische",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "März 2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Juni 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Ramon Eugster",
+      "type": "PERSON"
+    },
+    {
+      "text": "30. September 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Nadja Bischof",
+      "type": "PERSON"
+    },
+    {
+      "text": "22. Oktober 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Eugster",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 19,
+        "end": 36,
+        "text": "Seraina Margadant",
+        "type": "PERSON"
+      },
+      {
+        "start": 37,
+        "end": 55,
+        "text": "Kornhausstrasse 18",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 57,
+        "end": 61,
+        "text": "9000",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 62,
+        "end": 72,
+        "text": "St. Gallen",
+        "type": "CITY"
+      },
+      {
+        "start": 92,
+        "end": 130,
+        "text": "geschaeftsleitung@example-sanaclean.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 131,
+        "end": 160,
+        "text": "SanaClean Gebäudereinigung AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 161,
+        "end": 179,
+        "text": "Zürcherstrasse 210",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 180,
+        "end": 184,
+        "text": "9014",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 185,
+        "end": 195,
+        "text": "St. Gallen",
+        "type": "CITY"
+      },
+      {
+        "start": 197,
+        "end": 207,
+        "text": "St. Gallen",
+        "type": "CITY"
+      },
+      {
+        "start": 209,
+        "end": 225,
+        "text": "5. November 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 246,
+        "end": 265,
+        "text": "Dayana Lugo Briceño",
+        "type": "PERSON"
+      },
+      {
+        "start": 333,
+        "end": 337,
+        "text": "Lugo",
+        "type": "PERSON"
+      },
+      {
+        "start": 410,
+        "end": 424,
+        "text": "venezolanische",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 456,
+        "end": 465,
+        "text": "März 2024",
+        "type": "DATE"
+      },
+      {
+        "start": 507,
+        "end": 516,
+        "text": "Juni 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 543,
+        "end": 556,
+        "text": "Ramon Eugster",
+        "type": "PERSON"
+      },
+      {
+        "start": 643,
+        "end": 647,
+        "text": "Lugo",
+        "type": "PERSON"
+      },
+      {
+        "start": 660,
+        "end": 678,
+        "text": "30. September 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 732,
+        "end": 745,
+        "text": "Nadja Bischof",
+        "type": "PERSON"
+      },
+      {
+        "start": 804,
+        "end": 820,
+        "text": "22. Oktober 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 837,
+        "end": 844,
+        "text": "Eugster",
+        "type": "PERSON"
+      },
+      {
+        "start": 1081,
+        "end": 1098,
+        "text": "Seraina Margadant",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

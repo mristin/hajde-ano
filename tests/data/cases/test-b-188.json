@@ -1,0 +1,143 @@
+{
+  "name": "test-b-188",
+  "description": "Rent for a company flat taken both from wages and by standing order, short advice note, Logistik/Mietschutz, Pratteln. Written by hand, all data is fictional.",
+  "documents": [
+    "MV Baselland, Kurzberatung 22.6.2026: Herr Berwar Çiçek (Kurde, Lagerist bei der Längi Logistik AG, Pratteln) zahlt die Miete für seine Firmenwohnung am Rankackerweg 5 seit Januar 2026 doppelt: CHF 1'060.– werden vom Lohn abgezogen, und sein Dauerauftrag bei der Raiffeisen an die Verwaltung der Längi läuft weiter, weil ihm niemand gesagt hat, dass auf Lohnabzug umgestellt wurde. Zu viel bezahlt: CHF 6'360.–. Buchhaltung (Herr Simon Gass) verweist auf «Rückerstattung nach Jahresabschluss». Brief mit Frist 10 Tage."
+  ],
+  "expected": [
+    {
+      "text": "MV Baselland",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "22.6.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Berwar Çiçek",
+      "type": "PERSON"
+    },
+    {
+      "text": "Kurde",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Längi Logistik AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Pratteln",
+      "type": "CITY"
+    },
+    {
+      "text": "Rankackerweg 5",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "Januar 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 1'060.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Raiffeisen",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Längi",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "CHF 6'360.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Simon Gass",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 12,
+        "text": "MV Baselland",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 27,
+        "end": 36,
+        "text": "22.6.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 43,
+        "end": 55,
+        "text": "Berwar Çiçek",
+        "type": "PERSON"
+      },
+      {
+        "start": 57,
+        "end": 62,
+        "text": "Kurde",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 81,
+        "end": 98,
+        "text": "Längi Logistik AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 100,
+        "end": 108,
+        "text": "Pratteln",
+        "type": "CITY"
+      },
+      {
+        "start": 153,
+        "end": 167,
+        "text": "Rankackerweg 5",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 173,
+        "end": 184,
+        "text": "Januar 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 194,
+        "end": 205,
+        "text": "CHF 1'060.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 263,
+        "end": 273,
+        "text": "Raiffeisen",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 296,
+        "end": 301,
+        "text": "Längi",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 399,
+        "end": 410,
+        "text": "CHF 6'360.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 430,
+        "end": 440,
+        "text": "Simon Gass",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,147 @@
+{
+  "name": "train-c-105",
+  "description": "Temp agency wants its forklift driver out of the room it rents him when the assignment ends, Logistik, Mietschutz. Written by hand, all data is fictional.",
+  "documents": [
+    "Telefonnotiz 11.11.2025\nAnrufer: Bohdan Marchenko, Staplerfahrer, über die Zentral Staff AG (Schwyz) eingesetzt bei einem Getränkegrosshändler in Steinen. Die Zentral Staff vermietet ihm ein Zimmer in einer Wohnung am Dorfplatz 4 in Steinen, CHF 620.– pro Monat, Abzug vom Lohn, Depot CHF 620.– bar. Der Einsatz wurde per 14.11. beendet; die Disponentin, Frau Lea Amstad, sagt, er müsse das Zimmer am 14.11. abgeben, sonst werde es „geräumt“. Er hat keinen schriftlichen Mietvertrag, nur das Blatt „Unterkunftsregeln Zentral Staff“.\nInfo: Ein mündlicher Mietvertrag ist gültig; Kündigung braucht Formular und Frist. Er sucht ohnehin eine neue Stelle in Luzern; Ziel: Depot zurück und Zeit bis Ende November."
+  ],
+  "expected": [
+    {
+      "text": "11.11.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Bohdan Marchenko",
+      "type": "PERSON"
+    },
+    {
+      "text": "Zentral Staff AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Schwyz",
+      "type": "CITY"
+    },
+    {
+      "text": "Steinen",
+      "type": "CITY"
+    },
+    {
+      "text": "Zentral Staff",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Dorfplatz 4",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "CHF 620.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "14.11.",
+      "type": "DATE"
+    },
+    {
+      "text": "Lea Amstad",
+      "type": "PERSON"
+    },
+    {
+      "text": "Luzern",
+      "type": "CITY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 13,
+        "end": 23,
+        "text": "11.11.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 33,
+        "end": 49,
+        "text": "Bohdan Marchenko",
+        "type": "PERSON"
+      },
+      {
+        "start": 75,
+        "end": 91,
+        "text": "Zentral Staff AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 93,
+        "end": 99,
+        "text": "Schwyz",
+        "type": "CITY"
+      },
+      {
+        "start": 146,
+        "end": 153,
+        "text": "Steinen",
+        "type": "CITY"
+      },
+      {
+        "start": 159,
+        "end": 172,
+        "text": "Zentral Staff",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 218,
+        "end": 229,
+        "text": "Dorfplatz 4",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 233,
+        "end": 240,
+        "text": "Steinen",
+        "type": "CITY"
+      },
+      {
+        "start": 242,
+        "end": 251,
+        "text": "CHF 620.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 285,
+        "end": 294,
+        "text": "CHF 620.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 322,
+        "end": 328,
+        "text": "14.11.",
+        "type": "DATE"
+      },
+      {
+        "start": 360,
+        "end": 370,
+        "text": "Lea Amstad",
+        "type": "PERSON"
+      },
+      {
+        "start": 401,
+        "end": 407,
+        "text": "14.11.",
+        "type": "DATE"
+      },
+      {
+        "start": 517,
+        "end": 530,
+        "text": "Zentral Staff",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 653,
+        "end": 659,
+        "text": "Luzern",
+        "type": "CITY"
+      }
+    ]
+  ]
+}

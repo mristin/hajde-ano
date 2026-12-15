@@ -1,0 +1,115 @@
+{
+  "name": "train-c-104",
+  "description": "Waitress on a zero-hours contract suddenly called in only twice a month, Gastro, Italian. Written by hand, all data is fictional.",
+  "documents": [
+    "Gentile signor Lurati,\nmi chiamo Daniela Herrera, sono colombiana e lavoro come cameriera al Bar Sole e Luna di Castagnola. Il mio contratto dice „lavoro su chiamata, senza ore garantite“. Da maggio a settembre lavoravo 40–45 ore alla settimana, adesso in ottobre mi chiamano solo due volte, e la signora Cattaneo dice che se non sono contenta posso cercare altro. Ho sentito che dopo tanti mesi con ore regolari non possono ridurre così. È vero?\nGrazie mille,\nDaniela Herrera\nVia Cortivo 3, 6976 Castagnola\n079 418 22 05"
+  ],
+  "expected": [
+    {
+      "text": "Lurati",
+      "type": "PERSON"
+    },
+    {
+      "text": "Daniela Herrera",
+      "type": "PERSON"
+    },
+    {
+      "text": "colombiana",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Bar Sole e Luna",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Castagnola",
+      "type": "CITY"
+    },
+    {
+      "text": "Cattaneo",
+      "type": "PERSON"
+    },
+    {
+      "text": "Via Cortivo 3",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "6976",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "079 418 22 05",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 15,
+        "end": 21,
+        "text": "Lurati",
+        "type": "PERSON"
+      },
+      {
+        "start": 33,
+        "end": 48,
+        "text": "Daniela Herrera",
+        "type": "PERSON"
+      },
+      {
+        "start": 55,
+        "end": 65,
+        "text": "colombiana",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 93,
+        "end": 108,
+        "text": "Bar Sole e Luna",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 112,
+        "end": 122,
+        "text": "Castagnola",
+        "type": "CITY"
+      },
+      {
+        "start": 305,
+        "end": 313,
+        "text": "Cattaneo",
+        "type": "PERSON"
+      },
+      {
+        "start": 461,
+        "end": 476,
+        "text": "Daniela Herrera",
+        "type": "PERSON"
+      },
+      {
+        "start": 477,
+        "end": 490,
+        "text": "Via Cortivo 3",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 492,
+        "end": 496,
+        "text": "6976",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 497,
+        "end": 507,
+        "text": "Castagnola",
+        "type": "CITY"
+      },
+      {
+        "start": 508,
+        "end": 521,
+        "text": "079 418 22 05",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

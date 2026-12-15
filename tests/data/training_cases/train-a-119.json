@@ -1,0 +1,125 @@
+{
+  "name": "train-a-119",
+  "description": "Employer withholds final wage as guarantee for handheld scanner, worker's own e-mail, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "Von: Sérgio Valente <s.valente@example.pt>\nAn: info@syna-zh.example.ch\nDatum: 04.11.2025\n\nGuten Tag\n\nIch habe bei Packwerk Glattbrugg AG bis 31. Oktober gearbeitet als Kommissionierer. Mein letzte Lohn Oktober ist nicht gekommen. Die Personalbüro sagt, sie behalten 800 Franken als «Kaution» bis ich den Handscanner zurückgebe. Aber ich habe Scanner am letzten Tag Herrn Lüscher gegeben in die Hand, mit Kollege Diogo als Zeuge. Herr Lüscher sagt jetzt, er weiss nicht mehr.\n\nDer Rest vom Lohn ist auch nicht gekommen, nur ein Zettel. Was kann ich tun?\n\nVielen Dank\nSérgio Valente\nOpfikon"
+  ],
+  "expected": [
+    {
+      "text": "Sérgio Valente",
+      "type": "PERSON"
+    },
+    {
+      "text": "s.valente@example.pt",
+      "type": "EMAIL"
+    },
+    {
+      "text": "info@syna-zh.example.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "04.11.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Packwerk Glattbrugg AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "31. Oktober",
+      "type": "DATE"
+    },
+    {
+      "text": "800 Franken",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Lüscher",
+      "type": "PERSON"
+    },
+    {
+      "text": "Diogo",
+      "type": "PERSON"
+    },
+    {
+      "text": "Opfikon",
+      "type": "CITY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 5,
+        "end": 19,
+        "text": "Sérgio Valente",
+        "type": "PERSON"
+      },
+      {
+        "start": 21,
+        "end": 41,
+        "text": "s.valente@example.pt",
+        "type": "EMAIL"
+      },
+      {
+        "start": 47,
+        "end": 70,
+        "text": "info@syna-zh.example.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 78,
+        "end": 88,
+        "text": "04.11.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 114,
+        "end": 136,
+        "text": "Packwerk Glattbrugg AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 141,
+        "end": 152,
+        "text": "31. Oktober",
+        "type": "DATE"
+      },
+      {
+        "start": 266,
+        "end": 277,
+        "text": "800 Franken",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 371,
+        "end": 378,
+        "text": "Lüscher",
+        "type": "PERSON"
+      },
+      {
+        "start": 412,
+        "end": 417,
+        "text": "Diogo",
+        "type": "PERSON"
+      },
+      {
+        "start": 434,
+        "end": 441,
+        "text": "Lüscher",
+        "type": "PERSON"
+      },
+      {
+        "start": 566,
+        "end": 580,
+        "text": "Sérgio Valente",
+        "type": "PERSON"
+      },
+      {
+        "start": 581,
+        "end": 588,
+        "text": "Opfikon",
+        "type": "CITY"
+      }
+    ]
+  ]
+}

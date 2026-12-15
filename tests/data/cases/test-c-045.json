@@ -1,0 +1,178 @@
+{
+  "name": "test-c-045",
+  "description": "Rent increase for a company flat announced on a slip of paper and threatened wage deduction, Logistik, Emmen. Written by hand, all data is fictional.",
+  "documents": [
+    "Guten abend Frau Steiger, hier Percy Tito Layme. ich arbeite bei Seetaler Getränkedepot AG in Emmen als lagerist und wohne in die wohnung von der firma, Fichtenstrasse 18, 6020 Emmenbrücke. Herr Bucher hat gesagt ab januar miete ist 1'480 fr nicht mehr 1'190 fr, er schreibt nur auf zettel. und wenn ich nicht zahle, er nimmt von lohn. ist das erlaubt? wir sind 4 personen, meine frau und 2 kinder, wir sind aus Peru. gracias",
+    "Lieber Herr Layme\nEine Mietzinserhöhung ist nur gültig, wenn sie auf dem amtlichen Formular mitgeteilt und begründet wird, und zwar rechtzeitig vor Beginn der Kündigungsfrist. Ein Zettel genügt nicht. Ohne Ihre Zustimmung darf Herr Bucher die Miete auch nicht einfach vom Lohn abziehen. Bitte kommen Sie mit dem Mietvertrag am 12.12.2025 in unser Büro in Emmenbrücke.\nFreundliche Grüsse\nRegula Steiger, Unia"
+  ],
+  "expected": [
+    {
+      "text": "Steiger",
+      "type": "PERSON"
+    },
+    {
+      "text": "Percy Tito Layme",
+      "type": "PERSON"
+    },
+    {
+      "text": "Seetaler Getränkedepot AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Emmen",
+      "type": "CITY"
+    },
+    {
+      "text": "Fichtenstrasse 18",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "6020",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Emmenbrücke",
+      "type": "CITY"
+    },
+    {
+      "text": "Bucher",
+      "type": "PERSON"
+    },
+    {
+      "text": "1'480 fr",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "1'190 fr",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Peru",
+      "type": "COUNTRY"
+    },
+    {
+      "text": "Layme",
+      "type": "PERSON"
+    },
+    {
+      "text": "12.12.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Regula Steiger",
+      "type": "PERSON"
+    },
+    {
+      "text": "Unia",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 17,
+        "end": 24,
+        "text": "Steiger",
+        "type": "PERSON"
+      },
+      {
+        "start": 31,
+        "end": 47,
+        "text": "Percy Tito Layme",
+        "type": "PERSON"
+      },
+      {
+        "start": 65,
+        "end": 90,
+        "text": "Seetaler Getränkedepot AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 94,
+        "end": 99,
+        "text": "Emmen",
+        "type": "CITY"
+      },
+      {
+        "start": 153,
+        "end": 170,
+        "text": "Fichtenstrasse 18",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 172,
+        "end": 176,
+        "text": "6020",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 177,
+        "end": 188,
+        "text": "Emmenbrücke",
+        "type": "CITY"
+      },
+      {
+        "start": 195,
+        "end": 201,
+        "text": "Bucher",
+        "type": "PERSON"
+      },
+      {
+        "start": 233,
+        "end": 241,
+        "text": "1'480 fr",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 253,
+        "end": 261,
+        "text": "1'190 fr",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 412,
+        "end": 416,
+        "text": "Peru",
+        "type": "COUNTRY"
+      }
+    ],
+    [
+      {
+        "start": 12,
+        "end": 17,
+        "text": "Layme",
+        "type": "PERSON"
+      },
+      {
+        "start": 232,
+        "end": 238,
+        "text": "Bucher",
+        "type": "PERSON"
+      },
+      {
+        "start": 327,
+        "end": 337,
+        "text": "12.12.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 355,
+        "end": 366,
+        "text": "Emmenbrücke",
+        "type": "CITY"
+      },
+      {
+        "start": 387,
+        "end": 401,
+        "text": "Regula Steiger",
+        "type": "PERSON"
+      },
+      {
+        "start": 403,
+        "end": 407,
+        "text": "Unia",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

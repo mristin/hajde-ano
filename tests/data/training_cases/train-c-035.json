@@ -1,0 +1,119 @@
+{
+  "name": "train-c-035",
+  "description": "Sick dishwasher told there is no pay and no room for the ill during high season, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "SMS-Verlauf (Arbeitgeber: Pizzeria Cresta Bella, St. Moritz Bad)\n\n12.02.2025 08:14 Wilson Condori: Buenos dias señor Pedrun, ich bin krank, Fieber 39, Doktor in Samedan sagt eine Woche zu Hause. Zeugnis bringe ich morgen.\n12.02.2025 08:52 Pedrun: Wilson, in der Hochsaison krank sein geht nicht. Wer nicht kommt, bekommt auch keinen Lohn. Und das Zimmer ist für Mitarbeiter, nicht für Patienten.\n12.02.2025 09:10 Wilson Condori: Ich habe Versicherung oder? Auf Lohnzettel steht KTG 1.1%\n12.02.2025 09:31 Pedrun: Das regeln wir nach der Saison."
+  ],
+  "expected": [
+    {
+      "text": "Pizzeria Cresta Bella",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "St. Moritz Bad",
+      "type": "CITY"
+    },
+    {
+      "text": "12.02.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Wilson Condori",
+      "type": "PERSON"
+    },
+    {
+      "text": "Pedrun",
+      "type": "PERSON"
+    },
+    {
+      "text": "Samedan",
+      "type": "CITY"
+    },
+    {
+      "text": "Wilson",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 26,
+        "end": 47,
+        "text": "Pizzeria Cresta Bella",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 49,
+        "end": 63,
+        "text": "St. Moritz Bad",
+        "type": "CITY"
+      },
+      {
+        "start": 66,
+        "end": 76,
+        "text": "12.02.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 83,
+        "end": 97,
+        "text": "Wilson Condori",
+        "type": "PERSON"
+      },
+      {
+        "start": 117,
+        "end": 123,
+        "text": "Pedrun",
+        "type": "PERSON"
+      },
+      {
+        "start": 161,
+        "end": 168,
+        "text": "Samedan",
+        "type": "CITY"
+      },
+      {
+        "start": 222,
+        "end": 232,
+        "text": "12.02.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 239,
+        "end": 245,
+        "text": "Pedrun",
+        "type": "PERSON"
+      },
+      {
+        "start": 247,
+        "end": 253,
+        "text": "Wilson",
+        "type": "PERSON"
+      },
+      {
+        "start": 396,
+        "end": 406,
+        "text": "12.02.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 413,
+        "end": 427,
+        "text": "Wilson Condori",
+        "type": "PERSON"
+      },
+      {
+        "start": 487,
+        "end": 497,
+        "text": "12.02.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 504,
+        "end": 510,
+        "text": "Pedrun",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

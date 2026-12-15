@@ -1,0 +1,215 @@
+{
+  "name": "train-a-033",
+  "description": "Chat between two drivers about missing wages, misspelled names, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "Chatverlauf, von Herrn Mustafë Zeqiri an die Beratungsstelle weitergeleitet:\n\nfaton: mustafa hast du lohn bekomen?\nMustafë: nein nix. seetal sagt buchhaltung krank\nfaton: ich auch nix. schon 2 monat. zeqiri ich gehe zu gewerkschaft\nMustafë: warte. herr fischbacher hat gesagt freitag sicher\nfaton: das sagt er seit juni. ich habe 2 kinder\nMustafë: ok wir gehen zusammen. lenzburg oder aarau?\nfaton: aarau ist näher von birr\n\nNotiz Beraterin, 08.08.2024: Faton Mehmeti und Mustafë Zeqiri, beide Chauffeure bei der Seetal Spedition AG in Lenzburg, Lohn Juni und Juli ausstehend (je ca. CHF 5'200 netto). Geschäftsführer Remo Fischbacher. Abklären, ob Konkursgefahr besteht (Handelsregister, Betreibungsregisterauszug)."
+  ],
+  "expected": [
+    {
+      "text": "Mustafë Zeqiri",
+      "type": "PERSON"
+    },
+    {
+      "text": "faton",
+      "type": "PERSON"
+    },
+    {
+      "text": "mustafa",
+      "type": "PERSON"
+    },
+    {
+      "text": "Mustafë",
+      "type": "PERSON"
+    },
+    {
+      "text": "seetal",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "zeqiri",
+      "type": "PERSON"
+    },
+    {
+      "text": "fischbacher",
+      "type": "PERSON"
+    },
+    {
+      "text": "lenzburg",
+      "type": "CITY"
+    },
+    {
+      "text": "aarau",
+      "type": "CITY"
+    },
+    {
+      "text": "birr",
+      "type": "CITY"
+    },
+    {
+      "text": "08.08.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Faton Mehmeti",
+      "type": "PERSON"
+    },
+    {
+      "text": "Seetal Spedition AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Lenzburg",
+      "type": "CITY"
+    },
+    {
+      "text": "CHF 5'200",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Remo Fischbacher",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 23,
+        "end": 37,
+        "text": "Mustafë Zeqiri",
+        "type": "PERSON"
+      },
+      {
+        "start": 78,
+        "end": 83,
+        "text": "faton",
+        "type": "PERSON"
+      },
+      {
+        "start": 85,
+        "end": 92,
+        "text": "mustafa",
+        "type": "PERSON"
+      },
+      {
+        "start": 115,
+        "end": 122,
+        "text": "Mustafë",
+        "type": "PERSON"
+      },
+      {
+        "start": 134,
+        "end": 140,
+        "text": "seetal",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 164,
+        "end": 169,
+        "text": "faton",
+        "type": "PERSON"
+      },
+      {
+        "start": 200,
+        "end": 206,
+        "text": "zeqiri",
+        "type": "PERSON"
+      },
+      {
+        "start": 232,
+        "end": 239,
+        "text": "Mustafë",
+        "type": "PERSON"
+      },
+      {
+        "start": 253,
+        "end": 264,
+        "text": "fischbacher",
+        "type": "PERSON"
+      },
+      {
+        "start": 291,
+        "end": 296,
+        "text": "faton",
+        "type": "PERSON"
+      },
+      {
+        "start": 339,
+        "end": 346,
+        "text": "Mustafë",
+        "type": "PERSON"
+      },
+      {
+        "start": 371,
+        "end": 379,
+        "text": "lenzburg",
+        "type": "CITY"
+      },
+      {
+        "start": 385,
+        "end": 390,
+        "text": "aarau",
+        "type": "CITY"
+      },
+      {
+        "start": 392,
+        "end": 397,
+        "text": "faton",
+        "type": "PERSON"
+      },
+      {
+        "start": 399,
+        "end": 404,
+        "text": "aarau",
+        "type": "CITY"
+      },
+      {
+        "start": 419,
+        "end": 423,
+        "text": "birr",
+        "type": "CITY"
+      },
+      {
+        "start": 442,
+        "end": 452,
+        "text": "08.08.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 454,
+        "end": 467,
+        "text": "Faton Mehmeti",
+        "type": "PERSON"
+      },
+      {
+        "start": 472,
+        "end": 486,
+        "text": "Mustafë Zeqiri",
+        "type": "PERSON"
+      },
+      {
+        "start": 513,
+        "end": 532,
+        "text": "Seetal Spedition AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 536,
+        "end": 544,
+        "text": "Lenzburg",
+        "type": "CITY"
+      },
+      {
+        "start": 584,
+        "end": 593,
+        "text": "CHF 5'200",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 618,
+        "end": 634,
+        "text": "Remo Fischbacher",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

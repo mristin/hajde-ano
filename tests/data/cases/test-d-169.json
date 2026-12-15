@@ -1,0 +1,103 @@
+{
+  "name": "test-d-169",
+  "description": "Airport cleaner without pay because the employer let his access badge expire, Reinigung, Kloten. Written by hand, all data is fictional.",
+  "documents": [
+    "Herr Carlos Manuel Pestana, Reiniger bei der Airport Clean Team AG in Kloten, hat seit dem 4. November 2026 keinen gültigen Flughafenausweis mehr, weil die Firma vergessen hat, die Verlängerung rechtzeitig zu beantragen. Seither darf er nicht arbeiten, und die Firma zahlt keinen Lohn: ‚Ohne Badge keine Stunden‘, so die Einsatzleiterin, Frau Nadja Rüttimann. Herr Pestana (Portugiese, Ausweis C) hatte das Formular bereits am 12. Oktober 2026 ausgefüllt und im Büro abgegeben; die Verzögerung liegt eindeutig bei der Arbeitgeberin. Ausstand für November: ca. Fr. 4'100.–."
+  ],
+  "expected": [
+    {
+      "text": "Carlos Manuel Pestana",
+      "type": "PERSON"
+    },
+    {
+      "text": "Airport Clean Team AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Kloten",
+      "type": "CITY"
+    },
+    {
+      "text": "4. November 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Nadja Rüttimann",
+      "type": "PERSON"
+    },
+    {
+      "text": "Pestana",
+      "type": "PERSON"
+    },
+    {
+      "text": "Portugiese",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "12. Oktober 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Fr. 4'100.–",
+      "type": "AMOUNT"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 5,
+        "end": 26,
+        "text": "Carlos Manuel Pestana",
+        "type": "PERSON"
+      },
+      {
+        "start": 45,
+        "end": 66,
+        "text": "Airport Clean Team AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 70,
+        "end": 76,
+        "text": "Kloten",
+        "type": "CITY"
+      },
+      {
+        "start": 91,
+        "end": 107,
+        "text": "4. November 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 343,
+        "end": 358,
+        "text": "Nadja Rüttimann",
+        "type": "PERSON"
+      },
+      {
+        "start": 365,
+        "end": 372,
+        "text": "Pestana",
+        "type": "PERSON"
+      },
+      {
+        "start": 374,
+        "end": 384,
+        "text": "Portugiese",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 427,
+        "end": 443,
+        "text": "12. Oktober 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 560,
+        "end": 571,
+        "text": "Fr. 4'100.–",
+        "type": "AMOUNT"
+      }
+    ]
+  ]
+}

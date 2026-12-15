@@ -1,0 +1,244 @@
+{
+  "name": "test-d-014",
+  "description": "Courier charged for fuel and phone of the company car, WhatsApp transcript, Logistik, Basel. Written by hand, all data is fictional.",
+  "documents": [
+    "[03.11.26, 07:12] Dispo Rhyexpress: guete morge diogo, hüt tour 14 + 15, auto staht im hof\n[03.11.26, 07:13] Diogo: Bom dia. 2 tour?? is too much, yesterday i finish 21 uhr\n[03.11.26, 07:20] Dispo Rhyexpress: sorry isch so. suscht sägi em Kurt bscheid\n[03.11.26, 19:48] Diogo: Kurt take again 120 franken for diesel from my salary. and 45 for handy. why i pay handy of company??\n[04.11.26, 08:02] Dispo Rhyexpress: das muesch mit em kurt kläre nöd mit mir",
+    "Weitergeleitet am 5.11.2026 von Diogo Albuquerque Vaz an Unia Region Basel, mit der Bemerkung:\nDas ist mein Chat mit der Dispo von der Rhyexpress Kurierdienst GmbH. Kurt ist Kurt Vogt, der Chef. Seit Juni 2026 zieht er jeden Monat zwischen CHF 90.– und CHF 160.– für Diesel ab, obwohl ich das Firmenauto fahre. Ich komme aus Brasilien, aus Recife, Ausweis L."
+  ],
+  "expected": [
+    {
+      "text": "03.11.26",
+      "type": "DATE"
+    },
+    {
+      "text": "Rhyexpress",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "diogo",
+      "type": "PERSON"
+    },
+    {
+      "text": "Diogo",
+      "type": "PERSON"
+    },
+    {
+      "text": "Kurt",
+      "type": "PERSON"
+    },
+    {
+      "text": "120 franken",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "04.11.26",
+      "type": "DATE"
+    },
+    {
+      "text": "kurt",
+      "type": "PERSON"
+    },
+    {
+      "text": "5.11.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Diogo Albuquerque Vaz",
+      "type": "PERSON"
+    },
+    {
+      "text": "Unia Region Basel",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Rhyexpress Kurierdienst GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Kurt Vogt",
+      "type": "PERSON"
+    },
+    {
+      "text": "Juni 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 90.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 160.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Brasilien",
+      "type": "COUNTRY"
+    },
+    {
+      "text": "Recife",
+      "type": "CITY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 1,
+        "end": 9,
+        "text": "03.11.26",
+        "type": "DATE"
+      },
+      {
+        "start": 24,
+        "end": 34,
+        "text": "Rhyexpress",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 48,
+        "end": 53,
+        "text": "diogo",
+        "type": "PERSON"
+      },
+      {
+        "start": 92,
+        "end": 100,
+        "text": "03.11.26",
+        "type": "DATE"
+      },
+      {
+        "start": 109,
+        "end": 114,
+        "text": "Diogo",
+        "type": "PERSON"
+      },
+      {
+        "start": 174,
+        "end": 182,
+        "text": "03.11.26",
+        "type": "DATE"
+      },
+      {
+        "start": 197,
+        "end": 207,
+        "text": "Rhyexpress",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 239,
+        "end": 243,
+        "text": "Kurt",
+        "type": "PERSON"
+      },
+      {
+        "start": 253,
+        "end": 261,
+        "text": "03.11.26",
+        "type": "DATE"
+      },
+      {
+        "start": 270,
+        "end": 275,
+        "text": "Diogo",
+        "type": "PERSON"
+      },
+      {
+        "start": 277,
+        "end": 281,
+        "text": "Kurt",
+        "type": "PERSON"
+      },
+      {
+        "start": 293,
+        "end": 304,
+        "text": "120 franken",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 380,
+        "end": 388,
+        "text": "04.11.26",
+        "type": "DATE"
+      },
+      {
+        "start": 403,
+        "end": 413,
+        "text": "Rhyexpress",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 433,
+        "end": 437,
+        "text": "kurt",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 18,
+        "end": 27,
+        "text": "5.11.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 32,
+        "end": 53,
+        "text": "Diogo Albuquerque Vaz",
+        "type": "PERSON"
+      },
+      {
+        "start": 57,
+        "end": 74,
+        "text": "Unia Region Basel",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 135,
+        "end": 163,
+        "text": "Rhyexpress Kurierdienst GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 165,
+        "end": 169,
+        "text": "Kurt",
+        "type": "PERSON"
+      },
+      {
+        "start": 174,
+        "end": 183,
+        "text": "Kurt Vogt",
+        "type": "PERSON"
+      },
+      {
+        "start": 200,
+        "end": 209,
+        "text": "Juni 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 240,
+        "end": 248,
+        "text": "CHF 90.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 253,
+        "end": 262,
+        "text": "CHF 160.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 325,
+        "end": 334,
+        "text": "Brasilien",
+        "type": "COUNTRY"
+      },
+      {
+        "start": 340,
+        "end": 346,
+        "text": "Recife",
+        "type": "CITY"
+      }
+    ]
+  ]
+}

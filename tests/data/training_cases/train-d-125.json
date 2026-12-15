@@ -1,0 +1,262 @@
+{
+  "name": "train-d-125",
+  "description": "Salary advance repaid at a higher rate than agreed plus unagreed fees, e-mail and union reply, Reinigung, Fribourg. Written by hand, all data is fictional.",
+  "documents": [
+    "De: Amel Jebali <amel.jebali@example.com>\nÀ: Unia Fribourg\nDate: 25 novembre 2025\nObjet: avance sur salaire\n\nBonjour,\n\nEn juin 2025 j'ai demandé une avance de 2'000 francs à mon employeur, Nettoyages du Bourg SA, parce que ma mère était malade en Tunisie. M. Hugo Clerc m'a dit qu'on rembourse 200 francs par mois. Mais depuis juillet ils retiennent 500 francs chaque mois, et en plus 50 francs de «frais de dossier». J'ai déjà payé 2'750 francs et ils disent qu'il reste encore deux mois. Je joins mes fiches de salaire.\n\nAmel Jebali",
+    "De: Florence Andrey (Unia Fribourg)\nÀ: Amel Jebali\nDate: 27 novembre 2025\n\nBonjour Madame Jebali,\n\nD'après vos fiches, vous avez remboursé CHF 2'500.– de capital et payé CHF 250.– de «frais», au total CHF 2'750.–. L'avance de CHF 2'000.– est donc soldée depuis la fiche d'octobre, et CHF 750.– ont été retenus en trop. Des frais qui n'ont pas été convenus ne peuvent pas être facturés.\n\nNous écrivons aujourd'hui à Nettoyages du Bourg SA pour exiger le remboursement des CHF 750.– et l'arrêt immédiat des retenues.\n\nCordialement\nFlorence Andrey"
+  ],
+  "expected": [
+    {
+      "text": "Amel Jebali",
+      "type": "PERSON"
+    },
+    {
+      "text": "amel.jebali@example.com",
+      "type": "EMAIL"
+    },
+    {
+      "text": "Unia Fribourg",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "25 novembre 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "juin 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "2'000 francs",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Nettoyages du Bourg SA",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Tunisie",
+      "type": "COUNTRY"
+    },
+    {
+      "text": "Hugo Clerc",
+      "type": "PERSON"
+    },
+    {
+      "text": "200 francs",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "500 francs",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "50 francs",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "2'750 francs",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Florence Andrey",
+      "type": "PERSON"
+    },
+    {
+      "text": "27 novembre 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Jebali",
+      "type": "PERSON"
+    },
+    {
+      "text": "CHF 2'500.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 250.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 2'750.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 2'000.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 750.–",
+      "type": "AMOUNT"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 4,
+        "end": 15,
+        "text": "Amel Jebali",
+        "type": "PERSON"
+      },
+      {
+        "start": 17,
+        "end": 40,
+        "text": "amel.jebali@example.com",
+        "type": "EMAIL"
+      },
+      {
+        "start": 45,
+        "end": 58,
+        "text": "Unia Fribourg",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 65,
+        "end": 81,
+        "text": "25 novembre 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 122,
+        "end": 131,
+        "text": "juin 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 159,
+        "end": 171,
+        "text": "2'000 francs",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 189,
+        "end": 211,
+        "text": "Nettoyages du Bourg SA",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 247,
+        "end": 254,
+        "text": "Tunisie",
+        "type": "COUNTRY"
+      },
+      {
+        "start": 259,
+        "end": 269,
+        "text": "Hugo Clerc",
+        "type": "PERSON"
+      },
+      {
+        "start": 294,
+        "end": 304,
+        "text": "200 francs",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 350,
+        "end": 360,
+        "text": "500 francs",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 385,
+        "end": 394,
+        "text": "50 francs",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 433,
+        "end": 445,
+        "text": "2'750 francs",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 523,
+        "end": 534,
+        "text": "Amel Jebali",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 4,
+        "end": 19,
+        "text": "Florence Andrey",
+        "type": "PERSON"
+      },
+      {
+        "start": 21,
+        "end": 34,
+        "text": "Unia Fribourg",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 39,
+        "end": 50,
+        "text": "Amel Jebali",
+        "type": "PERSON"
+      },
+      {
+        "start": 57,
+        "end": 73,
+        "text": "27 novembre 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 90,
+        "end": 96,
+        "text": "Jebali",
+        "type": "PERSON"
+      },
+      {
+        "start": 139,
+        "end": 150,
+        "text": "CHF 2'500.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 170,
+        "end": 179,
+        "text": "CHF 250.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 201,
+        "end": 212,
+        "text": "CHF 2'750.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 226,
+        "end": 237,
+        "text": "CHF 2'000.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 284,
+        "end": 293,
+        "text": "CHF 750.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 415,
+        "end": 437,
+        "text": "Nettoyages du Bourg SA",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 471,
+        "end": 480,
+        "text": "CHF 750.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 529,
+        "end": 544,
+        "text": "Florence Andrey",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

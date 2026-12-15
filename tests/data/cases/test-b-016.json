@@ -1,0 +1,233 @@
+{
+  "name": "test-b-016",
+  "description": "Final wage collected through debt enforcement, objection by the employer's fiduciary, dossier note, Logistik, Muttenz. Written by hand, all data is fictional.",
+  "documents": [
+    "Dossier Hutterer ./. Logistikzentrum Hardwald AG\n\nHannes Hutterer, aus Kärnten (Österreich), Staplerfahrer, Austritt per 31.08.2026. Offen sind der Augustlohn und das Ferienguthaben, zusammen CHF 5'214.60 netto.\n\n22.09.26 – Mahnung durch uns, keine Reaktion.\n05.10.26 – Betreibungsbegehren beim Betreibungs- und Konkursamt Basel-Landschaft.\n14.10.26 – Zahlungsbefehl zugestellt, Betreibung Nr. 26-071482.\n16.10.26 – Rechtsvorschlag, erhoben vom Treuhänder der Hardwald, Bruno Schaub (Schaub Treuhand GmbH, Pratteln).\n\nNächster Schritt: Prüfen, ob die Austrittsabrechnung vom 31.8. als Schuldanerkennung für die provisorische Rechtsöffnung genügt. Sie ist von der Personalverantwortlichen Petra Wiedmer unterschrieben und weist den Betrag genau aus. Sonst Schlichtungsgesuch. Hannes ist inzwischen zurück in Villach, Kontakt per E-Mail: h.hutterer@example.at"
+  ],
+  "expected": [
+    {
+      "text": "Hutterer",
+      "type": "PERSON"
+    },
+    {
+      "text": "Logistikzentrum Hardwald AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Hannes Hutterer",
+      "type": "PERSON"
+    },
+    {
+      "text": "Kärnten",
+      "type": "CITY"
+    },
+    {
+      "text": "Österreich",
+      "type": "COUNTRY"
+    },
+    {
+      "text": "31.08.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 5'214.60",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "22.09.26",
+      "type": "DATE"
+    },
+    {
+      "text": "05.10.26",
+      "type": "DATE"
+    },
+    {
+      "text": "Betreibungs- und Konkursamt Basel-Landschaft",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "14.10.26",
+      "type": "DATE"
+    },
+    {
+      "text": "26-071482",
+      "type": "DEBT_COLLECTION_REF"
+    },
+    {
+      "text": "16.10.26",
+      "type": "DATE"
+    },
+    {
+      "text": "Hardwald",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Bruno Schaub",
+      "type": "PERSON"
+    },
+    {
+      "text": "Schaub Treuhand GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Pratteln",
+      "type": "CITY"
+    },
+    {
+      "text": "31.8.",
+      "type": "DATE"
+    },
+    {
+      "text": "Petra Wiedmer",
+      "type": "PERSON"
+    },
+    {
+      "text": "Hannes",
+      "type": "PERSON"
+    },
+    {
+      "text": "Villach",
+      "type": "CITY"
+    },
+    {
+      "text": "h.hutterer@example.at",
+      "type": "EMAIL"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 8,
+        "end": 16,
+        "text": "Hutterer",
+        "type": "PERSON"
+      },
+      {
+        "start": 21,
+        "end": 48,
+        "text": "Logistikzentrum Hardwald AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 50,
+        "end": 65,
+        "text": "Hannes Hutterer",
+        "type": "PERSON"
+      },
+      {
+        "start": 71,
+        "end": 78,
+        "text": "Kärnten",
+        "type": "CITY"
+      },
+      {
+        "start": 80,
+        "end": 90,
+        "text": "Österreich",
+        "type": "COUNTRY"
+      },
+      {
+        "start": 121,
+        "end": 131,
+        "text": "31.08.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 192,
+        "end": 204,
+        "text": "CHF 5'214.60",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 213,
+        "end": 221,
+        "text": "22.09.26",
+        "type": "DATE"
+      },
+      {
+        "start": 259,
+        "end": 267,
+        "text": "05.10.26",
+        "type": "DATE"
+      },
+      {
+        "start": 295,
+        "end": 339,
+        "text": "Betreibungs- und Konkursamt Basel-Landschaft",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 341,
+        "end": 349,
+        "text": "14.10.26",
+        "type": "DATE"
+      },
+      {
+        "start": 394,
+        "end": 403,
+        "text": "26-071482",
+        "type": "DEBT_COLLECTION_REF"
+      },
+      {
+        "start": 405,
+        "end": 413,
+        "text": "16.10.26",
+        "type": "DATE"
+      },
+      {
+        "start": 460,
+        "end": 468,
+        "text": "Hardwald",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 470,
+        "end": 482,
+        "text": "Bruno Schaub",
+        "type": "PERSON"
+      },
+      {
+        "start": 484,
+        "end": 504,
+        "text": "Schaub Treuhand GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 506,
+        "end": 514,
+        "text": "Pratteln",
+        "type": "CITY"
+      },
+      {
+        "start": 575,
+        "end": 580,
+        "text": "31.8.",
+        "type": "DATE"
+      },
+      {
+        "start": 688,
+        "end": 701,
+        "text": "Petra Wiedmer",
+        "type": "PERSON"
+      },
+      {
+        "start": 775,
+        "end": 781,
+        "text": "Hannes",
+        "type": "PERSON"
+      },
+      {
+        "start": 807,
+        "end": 814,
+        "text": "Villach",
+        "type": "CITY"
+      },
+      {
+        "start": 836,
+        "end": 857,
+        "text": "h.hutterer@example.at",
+        "type": "EMAIL"
+      }
+    ]
+  ]
+}

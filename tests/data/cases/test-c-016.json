@@ -1,0 +1,73 @@
+{
+  "name": "test-c-016",
+  "description": "Unpaid night office cleaning in a subcontractor chain, Reinigung, Kriens. Written by hand, all data is fictional.",
+  "documents": [
+    "Kurzer Anruf von Fiorella Ccahuana (Peru): Sie reinigt nachts Büros in Kriens für die SubClean Partner GmbH, die selbst nur Subunternehmerin der Brillant Gebäudedienste AG ist, und hat seit Oktober 2025 keinen Lohn erhalten, weil jede Firma die Verantwortung auf die andere schiebt. Sie kommt am Montag mit den Einsatzplänen vorbei."
+  ],
+  "expected": [
+    {
+      "text": "Fiorella Ccahuana",
+      "type": "PERSON"
+    },
+    {
+      "text": "Peru",
+      "type": "COUNTRY"
+    },
+    {
+      "text": "Kriens",
+      "type": "CITY"
+    },
+    {
+      "text": "SubClean Partner GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Brillant Gebäudedienste AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Oktober 2025",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 17,
+        "end": 34,
+        "text": "Fiorella Ccahuana",
+        "type": "PERSON"
+      },
+      {
+        "start": 36,
+        "end": 40,
+        "text": "Peru",
+        "type": "COUNTRY"
+      },
+      {
+        "start": 71,
+        "end": 77,
+        "text": "Kriens",
+        "type": "CITY"
+      },
+      {
+        "start": 86,
+        "end": 107,
+        "text": "SubClean Partner GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 145,
+        "end": 171,
+        "text": "Brillant Gebäudedienste AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 190,
+        "end": 202,
+        "text": "Oktober 2025",
+        "type": "DATE"
+      }
+    ]
+  ]
+}

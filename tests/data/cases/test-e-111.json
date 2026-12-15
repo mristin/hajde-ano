@@ -1,0 +1,99 @@
+{
+  "name": "test-e-111",
+  "description": "Pension fund contributions deducted from a cleaner's wage but never paid in, Reinigung. Written by hand, all data is fictional.",
+  "documents": [
+    "Betreff: BVG-Abzüge – Daryoush Nazemi\n\nLiebe Kollegin\n\nkurz zur Info für die Sprechstunde morgen: Herr Daryoush Nazemi (Iraner, Unterhaltsreiniger bei der Sauber & Schnell Gebäudedienste GmbH in Schlieren) hat von der Pensionskasse Proparis-Vorsorge einen Brief bekommen, dass für ihn seit dem 1. Januar 2025 kein einziger Beitrag eingegangen sei. Auf allen Lohnabrechnungen steht „BVG AN 4.75 %“, im Schnitt Fr. 196.– im Monat. Ich habe ihm geraten, alle Abrechnungen mitzubringen.\n\nGruss\nMarlis"
+  ],
+  "expected": [
+    {
+      "text": "Daryoush Nazemi",
+      "type": "PERSON"
+    },
+    {
+      "text": "Iraner",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Sauber & Schnell Gebäudedienste GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Schlieren",
+      "type": "CITY"
+    },
+    {
+      "text": "Proparis-Vorsorge",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "1. Januar 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Fr. 196.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Marlis",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 22,
+        "end": 37,
+        "text": "Daryoush Nazemi",
+        "type": "PERSON"
+      },
+      {
+        "start": 103,
+        "end": 118,
+        "text": "Daryoush Nazemi",
+        "type": "PERSON"
+      },
+      {
+        "start": 120,
+        "end": 126,
+        "text": "Iraner",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 155,
+        "end": 191,
+        "text": "Sauber & Schnell Gebäudedienste GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 195,
+        "end": 204,
+        "text": "Schlieren",
+        "type": "CITY"
+      },
+      {
+        "start": 232,
+        "end": 249,
+        "text": "Proparis-Vorsorge",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 294,
+        "end": 308,
+        "text": "1. Januar 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 409,
+        "end": 418,
+        "text": "Fr. 196.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 490,
+        "end": 496,
+        "text": "Marlis",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,155 @@
+{
+  "name": "test-b-074",
+  "description": "Heating broken for weeks in a flat let by the cleaning employer, WhatsApp to the tenants' association, Reinigung/Mietschutz, Muttenz. Written by hand, all data is fictional.",
+  "documents": [
+    "[02.12.26, 07:41] Zelal Arslan: Guten Morgen, ich bin Zelal Arslan, wir haben gestern telefoniert. Heizung in unsere Wohnung Birsfelderstrasse 14 in Muttenz ist seit 3 Wochen kaputt, 14 Grad im Kinderzimmer.\n[02.12.26, 07:43] Zelal Arslan: Vermieter ist Firma von mein Mann, Rhyclean GmbH, Chef Herr Sutter. Er sagt Monteur kommt nächste Woche, sagt er seit 3 Wochen\n[02.12.26, 07:44] Zelal Arslan: mein Mann Baran hat Angst zu viel reklamieren, sonst verliert er Arbeit 😔\n[02.12.26, 09:20] MV Baselland, Beratung: Guten Morgen Frau Arslan. Danke für die Fotos vom Thermometer. Wir schicken Herrn Sutter heute eine schriftliche Mängelrüge mit Frist von 5 Tagen. Bis zur Reparatur steht Ihnen eine Mietzinsreduktion zu. Bitte Elektroöfeli-Quittungen aufbewahren. Freundliche Grüsse, Monika Rentsch"
+  ],
+  "expected": [
+    {
+      "text": "02.12.26",
+      "type": "DATE"
+    },
+    {
+      "text": "Zelal Arslan",
+      "type": "PERSON"
+    },
+    {
+      "text": "Birsfelderstrasse 14",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "Muttenz",
+      "type": "CITY"
+    },
+    {
+      "text": "Rhyclean GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Sutter",
+      "type": "PERSON"
+    },
+    {
+      "text": "Baran",
+      "type": "PERSON"
+    },
+    {
+      "text": "MV Baselland",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Arslan",
+      "type": "PERSON"
+    },
+    {
+      "text": "Monika Rentsch",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 1,
+        "end": 9,
+        "text": "02.12.26",
+        "type": "DATE"
+      },
+      {
+        "start": 18,
+        "end": 30,
+        "text": "Zelal Arslan",
+        "type": "PERSON"
+      },
+      {
+        "start": 54,
+        "end": 66,
+        "text": "Zelal Arslan",
+        "type": "PERSON"
+      },
+      {
+        "start": 125,
+        "end": 145,
+        "text": "Birsfelderstrasse 14",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 149,
+        "end": 156,
+        "text": "Muttenz",
+        "type": "CITY"
+      },
+      {
+        "start": 209,
+        "end": 217,
+        "text": "02.12.26",
+        "type": "DATE"
+      },
+      {
+        "start": 226,
+        "end": 238,
+        "text": "Zelal Arslan",
+        "type": "PERSON"
+      },
+      {
+        "start": 275,
+        "end": 288,
+        "text": "Rhyclean GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 300,
+        "end": 306,
+        "text": "Sutter",
+        "type": "PERSON"
+      },
+      {
+        "start": 368,
+        "end": 376,
+        "text": "02.12.26",
+        "type": "DATE"
+      },
+      {
+        "start": 385,
+        "end": 397,
+        "text": "Zelal Arslan",
+        "type": "PERSON"
+      },
+      {
+        "start": 409,
+        "end": 414,
+        "text": "Baran",
+        "type": "PERSON"
+      },
+      {
+        "start": 474,
+        "end": 482,
+        "text": "02.12.26",
+        "type": "DATE"
+      },
+      {
+        "start": 491,
+        "end": 503,
+        "text": "MV Baselland",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 533,
+        "end": 539,
+        "text": "Arslan",
+        "type": "PERSON"
+      },
+      {
+        "start": 597,
+        "end": 603,
+        "text": "Sutter",
+        "type": "PERSON"
+      },
+      {
+        "start": 782,
+        "end": 796,
+        "text": "Monika Rentsch",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

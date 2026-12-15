@@ -1,0 +1,93 @@
+{
+  "name": "train-d-180",
+  "description": "13th salary never paid to a pizzaiolo, two sentences, Gastro, Moutier. Written by hand, all data is fictional.",
+  "documents": [
+    "Herr Redouane Tahiri, marokkanischer Pizzaiolo, hat bis Ende September 2025 in der Pizzeria Il Grottino in Moutier gearbeitet und von der Betreiberin Grottino Prévôtois Sàrl weder den 13. Monatslohn für 2024 noch den anteiligen für 2025 erhalten. Laut seiner Rechnung fehlen insgesamt 6'840 Franken; Inhaber Silvio Marchetti verweist auf «schlechte Zahlen»."
+  ],
+  "expected": [
+    {
+      "text": "Redouane Tahiri",
+      "type": "PERSON"
+    },
+    {
+      "text": "marokkanischer",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "September 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Pizzeria Il Grottino",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Moutier",
+      "type": "CITY"
+    },
+    {
+      "text": "Grottino Prévôtois Sàrl",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "6'840 Franken",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Silvio Marchetti",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 5,
+        "end": 20,
+        "text": "Redouane Tahiri",
+        "type": "PERSON"
+      },
+      {
+        "start": 22,
+        "end": 36,
+        "text": "marokkanischer",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 61,
+        "end": 75,
+        "text": "September 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 83,
+        "end": 103,
+        "text": "Pizzeria Il Grottino",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 107,
+        "end": 114,
+        "text": "Moutier",
+        "type": "CITY"
+      },
+      {
+        "start": 150,
+        "end": 173,
+        "text": "Grottino Prévôtois Sàrl",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 285,
+        "end": 298,
+        "text": "6'840 Franken",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 308,
+        "end": 324,
+        "text": "Silvio Marchetti",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,122 @@
+{
+  "name": "train-c-061",
+  "description": "Temp hotel room cleaner never paid holiday compensation, Reinigung. Written by hand, all data is fictional.",
+  "documents": [
+    "SMS von Frau Bär (Disponentin): Liebe Joana, ab nächster Woche bist du im Hotel Kapellblick eingeteilt, Zimmerreinigung, gleiche Bedingungen. Gruss Sandra Bär",
+    "Joana Martins Pinto (Portugal) arbeitet seit 14 Monaten über die Bär & Co. Personal AG als Zimmerreinigerin in verschiedenen Hotels in Luzern, im Stundenlohn Fr. 21.50. Auf keiner Abrechnung ist eine Ferienentschädigung ausgewiesen, Ferien hat sie nie bezogen. Sie verlangt Nachzahlung für die ganze Dauer. Frau Bär meint am Telefon, die Ferien seien „im Lohn inbegriffen“. Rückfrage bei der Unia, ob der GAV Personalverleih anwendbar ist."
+  ],
+  "expected": [
+    {
+      "text": "Bär",
+      "type": "PERSON"
+    },
+    {
+      "text": "Joana",
+      "type": "PERSON"
+    },
+    {
+      "text": "Hotel Kapellblick",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Sandra Bär",
+      "type": "PERSON"
+    },
+    {
+      "text": "Joana Martins Pinto",
+      "type": "PERSON"
+    },
+    {
+      "text": "Portugal",
+      "type": "COUNTRY"
+    },
+    {
+      "text": "Bär & Co. Personal AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Luzern",
+      "type": "CITY"
+    },
+    {
+      "text": "Fr. 21.50",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Unia",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 13,
+        "end": 16,
+        "text": "Bär",
+        "type": "PERSON"
+      },
+      {
+        "start": 38,
+        "end": 43,
+        "text": "Joana",
+        "type": "PERSON"
+      },
+      {
+        "start": 74,
+        "end": 91,
+        "text": "Hotel Kapellblick",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 148,
+        "end": 158,
+        "text": "Sandra Bär",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 0,
+        "end": 19,
+        "text": "Joana Martins Pinto",
+        "type": "PERSON"
+      },
+      {
+        "start": 21,
+        "end": 29,
+        "text": "Portugal",
+        "type": "COUNTRY"
+      },
+      {
+        "start": 65,
+        "end": 86,
+        "text": "Bär & Co. Personal AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 135,
+        "end": 141,
+        "text": "Luzern",
+        "type": "CITY"
+      },
+      {
+        "start": 158,
+        "end": 167,
+        "text": "Fr. 21.50",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 312,
+        "end": 315,
+        "text": "Bär",
+        "type": "PERSON"
+      },
+      {
+        "start": 392,
+        "end": 396,
+        "text": "Unia",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

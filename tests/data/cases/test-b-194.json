@@ -1,0 +1,93 @@
+{
+  "name": "test-b-194",
+  "description": "Public holidays not paid to an hourly-paid cleaner, short note, Reinigung, Grenchen. Written by hand, all data is fictional.",
+  "documents": [
+    "Kurznotiz 8.1.2026: Mehari Tesfagiorgis (Eritreer, Büroreinigung im Stundenlohn bei der Grenchner Putzteam GmbH, Chefin Yvonne Marti-Stalder) hat für den 25. und 26. Dezember 2025 sowie den 1. und 2. Januar 2026 keinen Lohn erhalten, obwohl er sonst an diesen Wochentagen fix eingeteilt ist. Feiertagsentschädigung fehlt auch auf den Abrechnungen; Nachforderung rund CHF 380.–."
+  ],
+  "expected": [
+    {
+      "text": "8.1.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Mehari Tesfagiorgis",
+      "type": "PERSON"
+    },
+    {
+      "text": "Eritreer",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Grenchner Putzteam GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Yvonne Marti-Stalder",
+      "type": "PERSON"
+    },
+    {
+      "text": "26. Dezember 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "2. Januar 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 380.–",
+      "type": "AMOUNT"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 10,
+        "end": 18,
+        "text": "8.1.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 20,
+        "end": 39,
+        "text": "Mehari Tesfagiorgis",
+        "type": "PERSON"
+      },
+      {
+        "start": 41,
+        "end": 49,
+        "text": "Eritreer",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 88,
+        "end": 111,
+        "text": "Grenchner Putzteam GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 120,
+        "end": 140,
+        "text": "Yvonne Marti-Stalder",
+        "type": "PERSON"
+      },
+      {
+        "start": 162,
+        "end": 179,
+        "text": "26. Dezember 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 197,
+        "end": 211,
+        "text": "2. Januar 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 367,
+        "end": 376,
+        "text": "CHF 380.–",
+        "type": "AMOUNT"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,133 @@
+{
+  "name": "test-c-023",
+  "description": "Dismissal during sickness of an office cleaner, Reinigung, Bellinzona, Italian and German. Written by hand, all data is fictional.",
+  "documents": [
+    "Nota telefonica, 14.05.2025: Signora Halyna Dorosh (ucraina), pulizie uffici per la Splendor Pulizie Sagl di Bellinzona. Malata dal 22 aprile con certificato medico, il 6 maggio ha ricevuto la disdetta per il 30 giugno. Chiede se è valida. Probezeit vorbei, angestellt seit Januar 2025, also läuft die Sperrfrist von 30 Tagen bis 21. Mai: Kündigung nichtig. Neue Kündigung abwarten, Termin am 20.5. mit der Unia."
+  ],
+  "expected": [
+    {
+      "text": "14.05.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Halyna Dorosh",
+      "type": "PERSON"
+    },
+    {
+      "text": "ucraina",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Splendor Pulizie Sagl",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Bellinzona",
+      "type": "CITY"
+    },
+    {
+      "text": "22 aprile",
+      "type": "DATE"
+    },
+    {
+      "text": "6 maggio",
+      "type": "DATE"
+    },
+    {
+      "text": "30 giugno",
+      "type": "DATE"
+    },
+    {
+      "text": "Januar 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "21. Mai",
+      "type": "DATE"
+    },
+    {
+      "text": "20.5.",
+      "type": "DATE"
+    },
+    {
+      "text": "Unia",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 17,
+        "end": 27,
+        "text": "14.05.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 37,
+        "end": 50,
+        "text": "Halyna Dorosh",
+        "type": "PERSON"
+      },
+      {
+        "start": 52,
+        "end": 59,
+        "text": "ucraina",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 84,
+        "end": 105,
+        "text": "Splendor Pulizie Sagl",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 109,
+        "end": 119,
+        "text": "Bellinzona",
+        "type": "CITY"
+      },
+      {
+        "start": 132,
+        "end": 141,
+        "text": "22 aprile",
+        "type": "DATE"
+      },
+      {
+        "start": 169,
+        "end": 177,
+        "text": "6 maggio",
+        "type": "DATE"
+      },
+      {
+        "start": 209,
+        "end": 218,
+        "text": "30 giugno",
+        "type": "DATE"
+      },
+      {
+        "start": 274,
+        "end": 285,
+        "text": "Januar 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 330,
+        "end": 337,
+        "text": "21. Mai",
+        "type": "DATE"
+      },
+      {
+        "start": 393,
+        "end": 398,
+        "text": "20.5.",
+        "type": "DATE"
+      },
+      {
+        "start": 407,
+        "end": 411,
+        "text": "Unia",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

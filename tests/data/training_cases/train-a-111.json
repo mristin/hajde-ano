@@ -1,0 +1,103 @@
+{
+  "name": "train-a-111",
+  "description": "Hospital night cleaner without night supplement, French union note, Reinigung. Written by hand, all data is fictional.",
+  "documents": [
+    "Unia Neuchâtel – entretien du 7 avril 2025\n\nMme Albulena Kurtishi, 31 ans, travaille de nuit (22h–6h) au nettoyage des blocs opératoires de l'hôpital, mais elle est employée par la sous-traitante Hygiène Littoral SA, à Marin-Epagnier. Depuis son engagement en septembre 2023, elle n'a jamais touché de supplément de nuit, ni de compensation en temps. Sa cheffe, Mme Anne-Laure Rochat, lui a expliqué que « le travail de nuit est compris dans le salaire horaire de 21 francs ».\n\nSon mari, M. Bekim Kurtishi, est présent et traduit quand c'est nécessaire.\n\nÀ vérifier : contrat, décomptes, autorisation de travail de nuit. Lettre de réclamation avant fin avril."
+  ],
+  "expected": [
+    {
+      "text": "Unia Neuchâtel",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "7 avril 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Albulena Kurtishi",
+      "type": "PERSON"
+    },
+    {
+      "text": "Hygiène Littoral SA",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Marin-Epagnier",
+      "type": "CITY"
+    },
+    {
+      "text": "septembre 2023",
+      "type": "DATE"
+    },
+    {
+      "text": "Anne-Laure Rochat",
+      "type": "PERSON"
+    },
+    {
+      "text": "21 francs",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Bekim Kurtishi",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 14,
+        "text": "Unia Neuchâtel",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 30,
+        "end": 42,
+        "text": "7 avril 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 48,
+        "end": 65,
+        "text": "Albulena Kurtishi",
+        "type": "PERSON"
+      },
+      {
+        "start": 196,
+        "end": 215,
+        "text": "Hygiène Littoral SA",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 219,
+        "end": 233,
+        "text": "Marin-Epagnier",
+        "type": "CITY"
+      },
+      {
+        "start": 260,
+        "end": 274,
+        "text": "septembre 2023",
+        "type": "DATE"
+      },
+      {
+        "start": 366,
+        "end": 383,
+        "text": "Anne-Laure Rochat",
+        "type": "PERSON"
+      },
+      {
+        "start": 464,
+        "end": 473,
+        "text": "21 francs",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 491,
+        "end": 505,
+        "text": "Bekim Kurtishi",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

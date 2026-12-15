@@ -1,0 +1,149 @@
+{
+  "name": "train-a-051",
+  "description": "Daughter writes in French about father's dismissal after work accident in a warehouse, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "De : Abirami Jegatheesan <abirami.jeg@example.ch>\nÀ : permanence@unia-vaud.example.ch\nObjet : licenciement de mon père\n\nBonjour,\n\nJe vous écris pour mon père, M. Jegatheesan Subramaniam, qui travaille depuis 2017 comme préparateur de commandes chez Nord Vaudois Logistique SA à Yverdon-les-Bains. Le 12 septembre 2024, il est tombé d'une échelle dans l'entrepôt et s'est cassé le poignet. La Suva paie les indemnités journalières (sinistre n° 07.44120.24.3).\n\nLe 2 décembre, alors qu'il était toujours en arrêt à 100 %, il a reçu une lettre de licenciement pour fin février 2025. Le chef de dépôt, M. Grégoire Bovet, lui a dit au téléphone que « l'entreprise ne peut pas attendre ».\n\nEst-ce que c'est permis ? Mon père parle peu le français, je peux venir avec lui un samedi.\n\nMerci beaucoup,\nAbirami Jegatheesan\n079 812 47 60"
+  ],
+  "expected": [
+    {
+      "text": "Abirami Jegatheesan",
+      "type": "PERSON"
+    },
+    {
+      "text": "abirami.jeg@example.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "permanence@unia-vaud.example.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "Jegatheesan Subramaniam",
+      "type": "PERSON"
+    },
+    {
+      "text": "Nord Vaudois Logistique SA",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Yverdon-les-Bains",
+      "type": "CITY"
+    },
+    {
+      "text": "12 septembre 2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Suva",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "07.44120.24.3",
+      "type": "CUSTOMER_NUMBER"
+    },
+    {
+      "text": "2 décembre",
+      "type": "DATE"
+    },
+    {
+      "text": "février 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Grégoire Bovet",
+      "type": "PERSON"
+    },
+    {
+      "text": "079 812 47 60",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 5,
+        "end": 24,
+        "text": "Abirami Jegatheesan",
+        "type": "PERSON"
+      },
+      {
+        "start": 26,
+        "end": 48,
+        "text": "abirami.jeg@example.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 54,
+        "end": 85,
+        "text": "permanence@unia-vaud.example.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 162,
+        "end": 185,
+        "text": "Jegatheesan Subramaniam",
+        "type": "PERSON"
+      },
+      {
+        "start": 249,
+        "end": 275,
+        "text": "Nord Vaudois Logistique SA",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 278,
+        "end": 295,
+        "text": "Yverdon-les-Bains",
+        "type": "CITY"
+      },
+      {
+        "start": 300,
+        "end": 317,
+        "text": "12 septembre 2024",
+        "type": "DATE"
+      },
+      {
+        "start": 392,
+        "end": 396,
+        "text": "Suva",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 443,
+        "end": 456,
+        "text": "07.44120.24.3",
+        "type": "CUSTOMER_NUMBER"
+      },
+      {
+        "start": 463,
+        "end": 473,
+        "text": "2 décembre",
+        "type": "DATE"
+      },
+      {
+        "start": 566,
+        "end": 578,
+        "text": "février 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 601,
+        "end": 615,
+        "text": "Grégoire Bovet",
+        "type": "PERSON"
+      },
+      {
+        "start": 793,
+        "end": 812,
+        "text": "Abirami Jegatheesan",
+        "type": "PERSON"
+      },
+      {
+        "start": 813,
+        "end": 826,
+        "text": "079 812 47 60",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

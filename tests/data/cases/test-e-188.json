@@ -1,0 +1,143 @@
+{
+  "name": "test-e-188",
+  "description": "Short e-mail from a flight catering logistics worker about missing payslips, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "Guten Tag Syna\n\nich bin Rowel Catacutan aus den Philippinen, ich arbeite im Trolley-Lager der SkyMeal Logistics AG in Bassersdorf (Beladen der Catering-Wagen für Flugzeuge). Seit Juli 2026 bekomme ich keine Lohnabrechnung mehr, nur Geld auf PostFinance-Konto, jeden Monat anders: Fr. 3'812.–, Fr. 3'190.–, Fr. 3'544.–. HR sagt „System-Problem“. Ich weiss nicht, ob AHV bezahlt ist. Mein Kollege Jhun Mercado hat das gleiche Problem.\n\nDanke\nRowel, 078 220 61 95"
+  ],
+  "expected": [
+    {
+      "text": "Syna",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Rowel Catacutan",
+      "type": "PERSON"
+    },
+    {
+      "text": "Philippinen",
+      "type": "COUNTRY"
+    },
+    {
+      "text": "SkyMeal Logistics AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Bassersdorf",
+      "type": "CITY"
+    },
+    {
+      "text": "Juli 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "PostFinance",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Jhun Mercado",
+      "type": "PERSON"
+    },
+    {
+      "text": "Rowel",
+      "type": "PERSON"
+    },
+    {
+      "text": "078 220 61 95",
+      "type": "PHONE"
+    },
+    {
+      "text": "Fr. 3'812.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Fr. 3'190.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Fr. 3'544.–",
+      "type": "AMOUNT"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 10,
+        "end": 14,
+        "text": "Syna",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 24,
+        "end": 39,
+        "text": "Rowel Catacutan",
+        "type": "PERSON"
+      },
+      {
+        "start": 48,
+        "end": 59,
+        "text": "Philippinen",
+        "type": "COUNTRY"
+      },
+      {
+        "start": 94,
+        "end": 114,
+        "text": "SkyMeal Logistics AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 118,
+        "end": 129,
+        "text": "Bassersdorf",
+        "type": "CITY"
+      },
+      {
+        "start": 179,
+        "end": 188,
+        "text": "Juli 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 241,
+        "end": 252,
+        "text": "PostFinance",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 280,
+        "end": 291,
+        "text": "Fr. 3'812.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 293,
+        "end": 304,
+        "text": "Fr. 3'190.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 306,
+        "end": 317,
+        "text": "Fr. 3'544.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 395,
+        "end": 407,
+        "text": "Jhun Mercado",
+        "type": "PERSON"
+      },
+      {
+        "start": 440,
+        "end": 445,
+        "text": "Rowel",
+        "type": "PERSON"
+      },
+      {
+        "start": 447,
+        "end": 460,
+        "text": "078 220 61 95",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

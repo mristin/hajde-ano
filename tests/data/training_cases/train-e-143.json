@@ -1,0 +1,146 @@
+{
+  "name": "train-e-143",
+  "description": "Hotel charges a cook extra for electric heating in an unheated staff room, boss's message and short advice note, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "SMS von Frau Annemarie Reust (Hotel Wispile Gstaad), 3.12.2025: «Obinna, wir haben gesehen, dass du einen Elektroofen im Zimmer hast. Ab Dezember ziehen wir 90.- Strom ab. Sonst Ofen raus.»",
+    "Notiz Unia Berner Oberland, Sprechstunde Saanen, 6.12.2025: Herr Obinna Chukwu (Koch, Nigeria) bewohnt das Personalzimmer Nr. 12 im Nebenhaus des Hotels Wispile (Wispile Hotel AG), Abzug CHF 450.– monatlich. Die Zentralheizung im Nebenhaus funktioniert seit November nicht; Temperatur im Zimmer laut Foto 11 Grad. Er hat den Ofen auf eigene Kosten gekauft. → Mangel melden, Mietzinsreduktion verlangen statt Stromzuschlag."
+  ],
+  "expected": [
+    {
+      "text": "Annemarie Reust",
+      "type": "PERSON"
+    },
+    {
+      "text": "Hotel Wispile",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Gstaad",
+      "type": "CITY"
+    },
+    {
+      "text": "3.12.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Obinna",
+      "type": "PERSON"
+    },
+    {
+      "text": "Unia Berner Oberland",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Saanen",
+      "type": "CITY"
+    },
+    {
+      "text": "6.12.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Obinna Chukwu",
+      "type": "PERSON"
+    },
+    {
+      "text": "Nigeria",
+      "type": "COUNTRY"
+    },
+    {
+      "text": "Hotels Wispile",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Wispile Hotel AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "CHF 450.–",
+      "type": "AMOUNT"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 13,
+        "end": 28,
+        "text": "Annemarie Reust",
+        "type": "PERSON"
+      },
+      {
+        "start": 30,
+        "end": 43,
+        "text": "Hotel Wispile",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 44,
+        "end": 50,
+        "text": "Gstaad",
+        "type": "CITY"
+      },
+      {
+        "start": 53,
+        "end": 62,
+        "text": "3.12.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 65,
+        "end": 71,
+        "text": "Obinna",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 6,
+        "end": 26,
+        "text": "Unia Berner Oberland",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 41,
+        "end": 47,
+        "text": "Saanen",
+        "type": "CITY"
+      },
+      {
+        "start": 49,
+        "end": 58,
+        "text": "6.12.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 65,
+        "end": 78,
+        "text": "Obinna Chukwu",
+        "type": "PERSON"
+      },
+      {
+        "start": 86,
+        "end": 93,
+        "text": "Nigeria",
+        "type": "COUNTRY"
+      },
+      {
+        "start": 146,
+        "end": 160,
+        "text": "Hotels Wispile",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 162,
+        "end": 178,
+        "text": "Wispile Hotel AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 187,
+        "end": 196,
+        "text": "CHF 450.–",
+        "type": "AMOUNT"
+      }
+    ]
+  ]
+}

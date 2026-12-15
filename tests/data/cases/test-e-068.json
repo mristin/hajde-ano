@@ -1,0 +1,211 @@
+{
+  "name": "test-e-068",
+  "description": "Two warehouse workers charged for a forklift course and shortfalls, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "Von: Jan Bach <jan.bach@example.ch>\nAn: Unia Region Biel-Seeland/Kanton Solothurn\nDatum: 3. März 2026\nBetreff: Abzüge Staplerkurs und „Fehlmengen“\n\nHallo zusammen\n\nIch (Jan Bach, 24, Schweizer) und mein Kollege Achille Fotso Kamga arbeiten seit letztem Herbst im Lager der Grenchner Teilelogistik AG (GTL). Im Januar mussten wir beide den Staplerkurs machen, weil die GTL keinen Fahrer mehr hatte. Jetzt sehen wir auf der Februar-Abrechnung je „Kurs SUVA-konform CHF 590.–“ und dazu bei Achille „Inventurdifferenz CHF 312.–“, bei mir „Inventurdifferenz CHF 287.50“. Die Fehlmengen kommen aus der Inventur vom 31.1., an der wir nicht mal dabei waren.\n\nUnser Teamleiter, Herr Reto Bachmann, meint, das sei „überall so“. Achille ist neu in der Schweiz (aus Kamerun) und traut sich nicht, etwas zu sagen, darum schreibe ich für uns beide.\n\nWie gehen wir vor? Wir sind beide seit gestern Mitglied.\n\nGruss\nJan"
+  ],
+  "expected": [
+    {
+      "text": "Jan Bach",
+      "type": "PERSON"
+    },
+    {
+      "text": "jan.bach@example.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "Unia Region Biel-Seeland/Kanton Solothurn",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "3. März 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Schweizer",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Achille Fotso Kamga",
+      "type": "PERSON"
+    },
+    {
+      "text": "Grenchner Teilelogistik AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "GTL",
+      "type": "ORG_ABBREVIATION"
+    },
+    {
+      "text": "CHF 590.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Achille",
+      "type": "PERSON"
+    },
+    {
+      "text": "CHF 312.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 287.50",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "31.1.",
+      "type": "DATE"
+    },
+    {
+      "text": "Reto Bachmann",
+      "type": "PERSON"
+    },
+    {
+      "text": "Schweiz",
+      "type": "COUNTRY"
+    },
+    {
+      "text": "Kamerun",
+      "type": "COUNTRY"
+    },
+    {
+      "text": "Jan",
+      "type": "PERSON"
+    },
+    {
+      "text": "SUVA",
+      "type": "ORG_ABBREVIATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 5,
+        "end": 13,
+        "text": "Jan Bach",
+        "type": "PERSON"
+      },
+      {
+        "start": 15,
+        "end": 34,
+        "text": "jan.bach@example.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 40,
+        "end": 81,
+        "text": "Unia Region Biel-Seeland/Kanton Solothurn",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 89,
+        "end": 101,
+        "text": "3. März 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 169,
+        "end": 177,
+        "text": "Jan Bach",
+        "type": "PERSON"
+      },
+      {
+        "start": 183,
+        "end": 192,
+        "text": "Schweizer",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 211,
+        "end": 230,
+        "text": "Achille Fotso Kamga",
+        "type": "PERSON"
+      },
+      {
+        "start": 273,
+        "end": 299,
+        "text": "Grenchner Teilelogistik AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 301,
+        "end": 304,
+        "text": "GTL",
+        "type": "ORG_ABBREVIATION"
+      },
+      {
+        "start": 368,
+        "end": 371,
+        "text": "GTL",
+        "type": "ORG_ABBREVIATION"
+      },
+      {
+        "start": 450,
+        "end": 454,
+        "text": "SUVA",
+        "type": "ORG_ABBREVIATION"
+      },
+      {
+        "start": 463,
+        "end": 472,
+        "text": "CHF 590.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 487,
+        "end": 494,
+        "text": "Achille",
+        "type": "PERSON"
+      },
+      {
+        "start": 514,
+        "end": 523,
+        "text": "CHF 312.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 553,
+        "end": 563,
+        "text": "CHF 287.50",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 609,
+        "end": 614,
+        "text": "31.1.",
+        "type": "DATE"
+      },
+      {
+        "start": 674,
+        "end": 687,
+        "text": "Reto Bachmann",
+        "type": "PERSON"
+      },
+      {
+        "start": 718,
+        "end": 725,
+        "text": "Achille",
+        "type": "PERSON"
+      },
+      {
+        "start": 741,
+        "end": 748,
+        "text": "Schweiz",
+        "type": "COUNTRY"
+      },
+      {
+        "start": 754,
+        "end": 761,
+        "text": "Kamerun",
+        "type": "COUNTRY"
+      },
+      {
+        "start": 900,
+        "end": 903,
+        "text": "Jan",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

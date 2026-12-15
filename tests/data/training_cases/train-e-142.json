@@ -1,0 +1,123 @@
+{
+  "name": "train-e-142",
+  "description": "Cleaner not paid for training days and the first month, worker's own message, Reinigung. Written by hand, all data is fictional.",
+  "documents": [
+    "Buenos días Señora Kälin, ich bin Ruth Mamani Quispe, Bolivien. Ich habe angefangen bei Lorze Reinigungsdienst GmbH in Baar am 2. Juni. Erste Woche war «Einführung», sagt Frau Iten, ist ohne Lohn. Dann Juni ganze Monat gearbeitet aber Lohn nur 1'200 Franken, sie sagt Rest kommt im Juli. Jetzt ist 15. Juli und nichts. Mein Konto Raiffeisen, ich habe Auszug. Muchas gracias, Ruth"
+  ],
+  "expected": [
+    {
+      "text": "Kälin",
+      "type": "PERSON"
+    },
+    {
+      "text": "Ruth Mamani Quispe",
+      "type": "PERSON"
+    },
+    {
+      "text": "Bolivien",
+      "type": "COUNTRY"
+    },
+    {
+      "text": "Lorze Reinigungsdienst GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Baar",
+      "type": "CITY"
+    },
+    {
+      "text": "2. Juni",
+      "type": "DATE"
+    },
+    {
+      "text": "Iten",
+      "type": "PERSON"
+    },
+    {
+      "text": "1'200 Franken",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "15. Juli",
+      "type": "DATE"
+    },
+    {
+      "text": "Raiffeisen",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Ruth",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 19,
+        "end": 24,
+        "text": "Kälin",
+        "type": "PERSON"
+      },
+      {
+        "start": 34,
+        "end": 52,
+        "text": "Ruth Mamani Quispe",
+        "type": "PERSON"
+      },
+      {
+        "start": 54,
+        "end": 62,
+        "text": "Bolivien",
+        "type": "COUNTRY"
+      },
+      {
+        "start": 88,
+        "end": 115,
+        "text": "Lorze Reinigungsdienst GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 119,
+        "end": 123,
+        "text": "Baar",
+        "type": "CITY"
+      },
+      {
+        "start": 127,
+        "end": 134,
+        "text": "2. Juni",
+        "type": "DATE"
+      },
+      {
+        "start": 176,
+        "end": 180,
+        "text": "Iten",
+        "type": "PERSON"
+      },
+      {
+        "start": 244,
+        "end": 257,
+        "text": "1'200 Franken",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 298,
+        "end": 306,
+        "text": "15. Juli",
+        "type": "DATE"
+      },
+      {
+        "start": 330,
+        "end": 340,
+        "text": "Raiffeisen",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 375,
+        "end": 379,
+        "text": "Ruth",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

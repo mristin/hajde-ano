@@ -1,0 +1,63 @@
+{
+  "name": "test-d-165",
+  "description": "Probation wage paid long after the probation period ended, Gastro, Spiez. Written by hand, all data is fictional.",
+  "documents": [
+    "Herr Lhakpa Dorje, Kellner im Hotel Seerose in Spiez, erhält seit sechs Monaten nur Fr. 3'600.– brutto – den ‚Probezeitlohn‘, wie ihm die Direktorin, Frau Ruth Gafner, erklärte; die Probezeit dauerte laut Vertrag aber nur drei Monate."
+  ],
+  "expected": [
+    {
+      "text": "Lhakpa Dorje",
+      "type": "PERSON"
+    },
+    {
+      "text": "Hotel Seerose",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Spiez",
+      "type": "CITY"
+    },
+    {
+      "text": "Fr. 3'600.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Ruth Gafner",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 5,
+        "end": 17,
+        "text": "Lhakpa Dorje",
+        "type": "PERSON"
+      },
+      {
+        "start": 30,
+        "end": 43,
+        "text": "Hotel Seerose",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 47,
+        "end": 52,
+        "text": "Spiez",
+        "type": "CITY"
+      },
+      {
+        "start": 84,
+        "end": 95,
+        "text": "Fr. 3'600.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 155,
+        "end": 166,
+        "text": "Ruth Gafner",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

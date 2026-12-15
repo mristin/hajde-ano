@@ -1,0 +1,256 @@
+{
+  "name": "test-d-047",
+  "description": "Dismissal by SMS during sick leave and unpaid wage, reminder letter, Reinigung, Bern. Written by hand, all data is fictional.",
+  "documents": [
+    "SMS vom 6.10.2026, 21:47, von +41 79 330 17 52 (Herr Daniel Schenk, Inhaber Reinigungsservice Schenk):\n‚Mariam, du bisch scho 2 wuche chrank. so geits nid. ab morn bisch entlah. schlüssel vom objekt bitte i briefchaste.‘",
+    "Mariam Konaté\nWaldmannstrasse 19\n3027 Bern\n\nEinschreiben\nReinigungsservice Schenk\nHerr Daniel Schenk\nFreiburgstrasse 230\n3008 Bern\n\nBern, 20. Oktober 2026\n\nMahnung – Lohn September und Kündigung\n\nSehr geehrter Herr Schenk\n\nSie haben mir am 6. Oktober 2026 per SMS fristlos gekündigt, während ich krankgeschrieben war (Zeugnis von Dr. Hans-Ulrich Wüthrich bis 31.10.2026). Diese Kündigung akzeptiere ich nicht. Ich biete meine Arbeit nach der Genesung wieder an.\n\nDen Lohn für September (Fr. 3'210.50) haben Sie mir noch nicht bezahlt. Bitte überweisen Sie ihn bis 31. Oktober 2026 auf mein Konto bei der BEKB (IBAN CH18 0079 0016 4428 9015 3). Sonst gehe ich an die Schlichtungsbehörde.\n\nFreundliche Grüsse\nMariam Konaté\n\n(Brief geschrieben mit Hilfe der Unia Bern)"
+  ],
+  "expected": [
+    {
+      "text": "6.10.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "+41 79 330 17 52",
+      "type": "PHONE"
+    },
+    {
+      "text": "Daniel Schenk",
+      "type": "PERSON"
+    },
+    {
+      "text": "Reinigungsservice Schenk",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Mariam",
+      "type": "PERSON"
+    },
+    {
+      "text": "Mariam Konaté",
+      "type": "PERSON"
+    },
+    {
+      "text": "Waldmannstrasse 19",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "3027",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Bern",
+      "type": "CITY"
+    },
+    {
+      "text": "Freiburgstrasse 230",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "3008",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "20. Oktober 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Schenk",
+      "type": "PERSON"
+    },
+    {
+      "text": "6. Oktober 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Hans-Ulrich Wüthrich",
+      "type": "PERSON"
+    },
+    {
+      "text": "31.10.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Fr. 3'210.50",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "31. Oktober 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "BEKB",
+      "type": "ORG_ABBREVIATION"
+    },
+    {
+      "text": "CH18 0079 0016 4428 9015 3",
+      "type": "IBAN"
+    },
+    {
+      "text": "Unia Bern",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 8,
+        "end": 17,
+        "text": "6.10.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 30,
+        "end": 46,
+        "text": "+41 79 330 17 52",
+        "type": "PHONE"
+      },
+      {
+        "start": 53,
+        "end": 66,
+        "text": "Daniel Schenk",
+        "type": "PERSON"
+      },
+      {
+        "start": 76,
+        "end": 100,
+        "text": "Reinigungsservice Schenk",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 104,
+        "end": 110,
+        "text": "Mariam",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 0,
+        "end": 13,
+        "text": "Mariam Konaté",
+        "type": "PERSON"
+      },
+      {
+        "start": 14,
+        "end": 32,
+        "text": "Waldmannstrasse 19",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 33,
+        "end": 37,
+        "text": "3027",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 38,
+        "end": 42,
+        "text": "Bern",
+        "type": "CITY"
+      },
+      {
+        "start": 57,
+        "end": 81,
+        "text": "Reinigungsservice Schenk",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 87,
+        "end": 100,
+        "text": "Daniel Schenk",
+        "type": "PERSON"
+      },
+      {
+        "start": 101,
+        "end": 120,
+        "text": "Freiburgstrasse 230",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 121,
+        "end": 125,
+        "text": "3008",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 126,
+        "end": 130,
+        "text": "Bern",
+        "type": "CITY"
+      },
+      {
+        "start": 132,
+        "end": 136,
+        "text": "Bern",
+        "type": "CITY"
+      },
+      {
+        "start": 138,
+        "end": 154,
+        "text": "20. Oktober 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 215,
+        "end": 221,
+        "text": "Schenk",
+        "type": "PERSON"
+      },
+      {
+        "start": 240,
+        "end": 255,
+        "text": "6. Oktober 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 334,
+        "end": 354,
+        "text": "Hans-Ulrich Wüthrich",
+        "type": "PERSON"
+      },
+      {
+        "start": 359,
+        "end": 369,
+        "text": "31.10.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 487,
+        "end": 499,
+        "text": "Fr. 3'210.50",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 564,
+        "end": 580,
+        "text": "31. Oktober 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 604,
+        "end": 608,
+        "text": "BEKB",
+        "type": "ORG_ABBREVIATION"
+      },
+      {
+        "start": 615,
+        "end": 641,
+        "text": "CH18 0079 0016 4428 9015 3",
+        "type": "IBAN"
+      },
+      {
+        "start": 707,
+        "end": 720,
+        "text": "Mariam Konaté",
+        "type": "PERSON"
+      },
+      {
+        "start": 755,
+        "end": 764,
+        "text": "Unia Bern",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,242 @@
+{
+  "name": "train-c-014",
+  "description": "Waiters in Lucerne ask about Sunday and holiday supplements in a team chat, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "[16.02.25 11:03] Pablo: chicos alguien hat Sonntagszuschlag bekommen?? bei mir nix\n[16.02.25 11:05] Carmen Ruiz: nein. 4 sonntag gearbeitet und null\n[16.02.25 11:06] Pablo: ich frage marcel\n[16.02.25 11:20] Marcel Achermann: Liebe Leute, Sonntagszuschläge gibt es in der Gastronomie nicht, steht nirgends. Wir zahlen korrekt nach L-GAV. Bitte solche Diskussionen nicht im Teamchat. Gruss Marcel\n[16.02.25 11:24] Carmen Ruiz: ok aber dann die Feiertage? Neujahr, Berchtoldstag?\n[16.02.25 11:31] Marcel Achermann: Feiertage werden kompensiert. Wer Fragen hat kommt zu mir ins Büro.\n[16.02.25 11:40] Pablo Sanz: carmen privat schreiben",
+    "Hinweis Unia Sekretariat Luzern: Der L-GAV kennt tatsächlich keinen Sonntagszuschlag, aber Feiertagsregelung und Ruhetage prüfen. Arbeitgeber laut Lohnabrechnung: Reussbrücke Gastro GmbH, Brasserie Reussbrücke, Luzern. Carmen und Pablo kommen am 24.2. vorbei mit den Lohnabrechnungen Oktober 2024 bis Januar 2025."
+  ],
+  "expected": [
+    {
+      "text": "16.02.25",
+      "type": "DATE"
+    },
+    {
+      "text": "Pablo",
+      "type": "PERSON"
+    },
+    {
+      "text": "Carmen Ruiz",
+      "type": "PERSON"
+    },
+    {
+      "text": "marcel",
+      "type": "PERSON"
+    },
+    {
+      "text": "Marcel Achermann",
+      "type": "PERSON"
+    },
+    {
+      "text": "Marcel",
+      "type": "PERSON"
+    },
+    {
+      "text": "Pablo Sanz",
+      "type": "PERSON"
+    },
+    {
+      "text": "carmen",
+      "type": "PERSON"
+    },
+    {
+      "text": "Unia",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Luzern",
+      "type": "CITY"
+    },
+    {
+      "text": "Reussbrücke Gastro GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Brasserie Reussbrücke",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Carmen",
+      "type": "PERSON"
+    },
+    {
+      "text": "24.2.",
+      "type": "DATE"
+    },
+    {
+      "text": "Oktober 2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Januar 2025",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 1,
+        "end": 9,
+        "text": "16.02.25",
+        "type": "DATE"
+      },
+      {
+        "start": 17,
+        "end": 22,
+        "text": "Pablo",
+        "type": "PERSON"
+      },
+      {
+        "start": 84,
+        "end": 92,
+        "text": "16.02.25",
+        "type": "DATE"
+      },
+      {
+        "start": 100,
+        "end": 111,
+        "text": "Carmen Ruiz",
+        "type": "PERSON"
+      },
+      {
+        "start": 150,
+        "end": 158,
+        "text": "16.02.25",
+        "type": "DATE"
+      },
+      {
+        "start": 166,
+        "end": 171,
+        "text": "Pablo",
+        "type": "PERSON"
+      },
+      {
+        "start": 183,
+        "end": 189,
+        "text": "marcel",
+        "type": "PERSON"
+      },
+      {
+        "start": 191,
+        "end": 199,
+        "text": "16.02.25",
+        "type": "DATE"
+      },
+      {
+        "start": 207,
+        "end": 223,
+        "text": "Marcel Achermann",
+        "type": "PERSON"
+      },
+      {
+        "start": 388,
+        "end": 394,
+        "text": "Marcel",
+        "type": "PERSON"
+      },
+      {
+        "start": 396,
+        "end": 404,
+        "text": "16.02.25",
+        "type": "DATE"
+      },
+      {
+        "start": 412,
+        "end": 423,
+        "text": "Carmen Ruiz",
+        "type": "PERSON"
+      },
+      {
+        "start": 478,
+        "end": 486,
+        "text": "16.02.25",
+        "type": "DATE"
+      },
+      {
+        "start": 494,
+        "end": 510,
+        "text": "Marcel Achermann",
+        "type": "PERSON"
+      },
+      {
+        "start": 581,
+        "end": 589,
+        "text": "16.02.25",
+        "type": "DATE"
+      },
+      {
+        "start": 597,
+        "end": 607,
+        "text": "Pablo Sanz",
+        "type": "PERSON"
+      },
+      {
+        "start": 609,
+        "end": 615,
+        "text": "carmen",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 8,
+        "end": 12,
+        "text": "Unia",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 25,
+        "end": 31,
+        "text": "Luzern",
+        "type": "CITY"
+      },
+      {
+        "start": 163,
+        "end": 186,
+        "text": "Reussbrücke Gastro GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 188,
+        "end": 209,
+        "text": "Brasserie Reussbrücke",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 211,
+        "end": 217,
+        "text": "Luzern",
+        "type": "CITY"
+      },
+      {
+        "start": 219,
+        "end": 225,
+        "text": "Carmen",
+        "type": "PERSON"
+      },
+      {
+        "start": 230,
+        "end": 235,
+        "text": "Pablo",
+        "type": "PERSON"
+      },
+      {
+        "start": 246,
+        "end": 251,
+        "text": "24.2.",
+        "type": "DATE"
+      },
+      {
+        "start": 284,
+        "end": 296,
+        "text": "Oktober 2024",
+        "type": "DATE"
+      },
+      {
+        "start": 301,
+        "end": 312,
+        "text": "Januar 2025",
+        "type": "DATE"
+      }
+    ]
+  ]
+}

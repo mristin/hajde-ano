@@ -1,0 +1,179 @@
+{
+  "name": "test-b-083",
+  "description": "Holiday pay withheld by a cleaning firm named after its owner, worker's letter, Reinigung, Liestal. Written by hand, all data is fictional.",
+  "documents": [
+    "Monika Haslinger\nWiedenhubstrasse 18\n4410 Liestal\n\nFrei Reinigungen GmbH\nz. H. Herrn Thomas Frei\nGestadeckplatz 2\n4410 Liestal\n\nLiestal, 2. Februar 2026\n\nFerienlohn 2025\n\nSehr geehrter Herr Frei\n\nIch arbeite seit März 2023 bei der Frei Reinigungen GmbH im Stundenlohn, durchschnittlich 25 Stunden pro Woche. Laut Vertrag ist der Ferienlohn «im Stundenlohn von CHF 22.50 inbegriffen». Auf meinen Lohnabrechnungen ist aber kein Ferienanteil separat ausgewiesen, und ich bekomme für die Wochen, in denen ich Ferien nehme, gar keinen Lohn. So habe ich 2025 vier Wochen Ferien ohne Lohn gemacht.\n\nDie Ferienentschädigung muss auf jeder Abrechnung als Betrag oder Prozentsatz stehen, sonst ist sie nicht bezahlt. Ich verlange darum den Ferienlohn 2025 von CHF 2'250.– (4 Wochen × 25 Std. × CHF 22.50).\n\nIch bin Österreicherin und kenne die Schweizer Regeln nicht so gut, aber die Gewerkschaft hat mir das so erklärt. Bitte zahlen Sie bis Ende Februar.\n\nFreundliche Grüsse\nMonika Haslinger"
+  ],
+  "expected": [
+    {
+      "text": "Monika Haslinger",
+      "type": "PERSON"
+    },
+    {
+      "text": "Wiedenhubstrasse 18",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "4410",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Liestal",
+      "type": "CITY"
+    },
+    {
+      "text": "Frei Reinigungen GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Thomas Frei",
+      "type": "PERSON"
+    },
+    {
+      "text": "Gestadeckplatz 2",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "2. Februar 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Frei",
+      "type": "PERSON"
+    },
+    {
+      "text": "März 2023",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 22.50",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 2'250.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Österreicherin",
+      "type": "NATIONALITY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 16,
+        "text": "Monika Haslinger",
+        "type": "PERSON"
+      },
+      {
+        "start": 17,
+        "end": 36,
+        "text": "Wiedenhubstrasse 18",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 37,
+        "end": 41,
+        "text": "4410",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 42,
+        "end": 49,
+        "text": "Liestal",
+        "type": "CITY"
+      },
+      {
+        "start": 51,
+        "end": 72,
+        "text": "Frei Reinigungen GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 85,
+        "end": 96,
+        "text": "Thomas Frei",
+        "type": "PERSON"
+      },
+      {
+        "start": 97,
+        "end": 113,
+        "text": "Gestadeckplatz 2",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 114,
+        "end": 118,
+        "text": "4410",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 119,
+        "end": 126,
+        "text": "Liestal",
+        "type": "CITY"
+      },
+      {
+        "start": 128,
+        "end": 135,
+        "text": "Liestal",
+        "type": "CITY"
+      },
+      {
+        "start": 137,
+        "end": 152,
+        "text": "2. Februar 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 190,
+        "end": 194,
+        "text": "Frei",
+        "type": "PERSON"
+      },
+      {
+        "start": 213,
+        "end": 222,
+        "text": "März 2023",
+        "type": "DATE"
+      },
+      {
+        "start": 231,
+        "end": 252,
+        "text": "Frei Reinigungen GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 360,
+        "end": 369,
+        "text": "CHF 22.50",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 750,
+        "end": 761,
+        "text": "CHF 2'250.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 784,
+        "end": 793,
+        "text": "CHF 22.50",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 805,
+        "end": 819,
+        "text": "Österreicherin",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 966,
+        "end": 982,
+        "text": "Monika Haslinger",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

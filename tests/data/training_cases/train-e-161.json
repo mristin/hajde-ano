@@ -1,0 +1,113 @@
+{
+  "name": "train-e-161",
+  "description": "Cleaning boss who rents a studio to his worker keeps the deposit and enters the flat, worker's own message in French, Reinigung. Written by hand, all data is fictional.",
+  "documents": [
+    "Bonjour Madame Gilliand,\nje suis Lumturije Haziri, je travaille nettoyage chez Brillant Ouchy Sàrl depuis 2023. Le patron M. Ferreira Tavares me loue un studio a l'avenue de Cour 112, Lausanne, 950 francs par mois. J'ai payé garantie 2850 francs en cash, pas a la banque. Maintenant je veux partir fin juin parce que il entre dans studio quand je suis pas la, il dit «c'est ma maison». Il dit garantie il garde pour peinture. Moi j'ai rien cassé. Je peux faire quoi? Mon téléphone 078 402 18 66. Merci beaucoup\nLumturije"
+  ],
+  "expected": [
+    {
+      "text": "Gilliand",
+      "type": "PERSON"
+    },
+    {
+      "text": "Lumturije Haziri",
+      "type": "PERSON"
+    },
+    {
+      "text": "Brillant Ouchy Sàrl",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Ferreira Tavares",
+      "type": "PERSON"
+    },
+    {
+      "text": "avenue de Cour 112",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "Lausanne",
+      "type": "CITY"
+    },
+    {
+      "text": "950 francs",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "2850 francs",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "078 402 18 66",
+      "type": "PHONE"
+    },
+    {
+      "text": "Lumturije",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 15,
+        "end": 23,
+        "text": "Gilliand",
+        "type": "PERSON"
+      },
+      {
+        "start": 33,
+        "end": 49,
+        "text": "Lumturije Haziri",
+        "type": "PERSON"
+      },
+      {
+        "start": 79,
+        "end": 98,
+        "text": "Brillant Ouchy Sàrl",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 125,
+        "end": 141,
+        "text": "Ferreira Tavares",
+        "type": "PERSON"
+      },
+      {
+        "start": 164,
+        "end": 182,
+        "text": "avenue de Cour 112",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 184,
+        "end": 192,
+        "text": "Lausanne",
+        "type": "CITY"
+      },
+      {
+        "start": 194,
+        "end": 204,
+        "text": "950 francs",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 234,
+        "end": 245,
+        "text": "2850 francs",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 481,
+        "end": 494,
+        "text": "078 402 18 66",
+        "type": "PHONE"
+      },
+      {
+        "start": 511,
+        "end": 520,
+        "text": "Lumturije",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,159 @@
+{
+  "name": "test-a-103-ch",
+  "description": "Union reports kitchen degreasing work without protective equipment to the labour inspectorate, Reinigung. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "An das Amt für Arbeit des Kantons Zürich\nArbeitsinspektorat\n\nZürich, 9. Juni 2025\n\nMeldung: Gesundheitsschutz bei der Nitora Industriereinigung AG, Hardstrasse 219, 8005 Zürich\n\nSehr geehrte Damen und Herren\n\nMitarbeitende der Nitora reinigen nachts Grossküchen von Spitälern und Kantinen mit stark ätzenden Fettlösern. Schutzhandschuhe, Schutzbrillen und Atemschutz werden nicht abgegeben, sondern müssen selbst gekauft werden. Zwei Mitarbeitende, Herr Jhonny Cedeno Zambrano und Frau Maritza Loor Vélez, beide aus Ecuador, haben im Mai 2025 Verätzungen an den Händen erlitten. Der Vorarbeiter, Herr Urs Gfeller, habe gesagt, man solle «halt besser aufpassen».\n\nWir bitten Sie, den Betrieb zu kontrollieren. Die beiden Betroffenen sind bereit auszusagen, möchten aber gegenüber der Firma zunächst nicht namentlich genannt werden.\n\nFreundliche Grüsse\nLucia Rehmann\nUnia Zürich-Schaffhausen, Sektor Dienstleistungen"
+  ],
+  "expected": [
+    {
+      "text": "Amt für Arbeit des Kantons Zürich",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "Zürich",
+      "type": "CITY"
+    },
+    {
+      "text": "9. Juni 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Nitora Industriereinigung AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Hardstrasse 219",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "8005",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Nitora",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Jhonny Cedeno Zambrano",
+      "type": "PERSON"
+    },
+    {
+      "text": "Maritza Loor Vélez",
+      "type": "PERSON"
+    },
+    {
+      "text": "Ecuador",
+      "type": "COUNTRY"
+    },
+    {
+      "text": "Mai 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Urs Gfeller",
+      "type": "PERSON"
+    },
+    {
+      "text": "Lucia Rehmann",
+      "type": "PERSON"
+    },
+    {
+      "text": "Unia Zürich-Schaffhausen",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 7,
+        "end": 40,
+        "text": "Amt für Arbeit des Kantons Zürich",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 61,
+        "end": 67,
+        "text": "Zürich",
+        "type": "CITY"
+      },
+      {
+        "start": 69,
+        "end": 81,
+        "text": "9. Juni 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 118,
+        "end": 146,
+        "text": "Nitora Industriereinigung AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 148,
+        "end": 163,
+        "text": "Hardstrasse 219",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 165,
+        "end": 169,
+        "text": "8005",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 170,
+        "end": 176,
+        "text": "Zürich",
+        "type": "CITY"
+      },
+      {
+        "start": 227,
+        "end": 233,
+        "text": "Nitora",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 454,
+        "end": 476,
+        "text": "Jhonny Cedeno Zambrano",
+        "type": "PERSON"
+      },
+      {
+        "start": 486,
+        "end": 504,
+        "text": "Maritza Loor Vélez",
+        "type": "PERSON"
+      },
+      {
+        "start": 516,
+        "end": 523,
+        "text": "Ecuador",
+        "type": "COUNTRY"
+      },
+      {
+        "start": 534,
+        "end": 542,
+        "text": "Mai 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 601,
+        "end": 612,
+        "text": "Urs Gfeller",
+        "type": "PERSON"
+      },
+      {
+        "start": 851,
+        "end": 864,
+        "text": "Lucia Rehmann",
+        "type": "PERSON"
+      },
+      {
+        "start": 865,
+        "end": 889,
+        "text": "Unia Zürich-Schaffhausen",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,258 @@
+{
+  "name": "train-e-105",
+  "description": "Cold-store company charges heating costs twice for a worker family's flat, caretaker chat and tenants' association note, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "Hauswart Kühlhaus: Herr Lâm, Nebenkosten 2025 Nachzahlung 960 Fr, Einzahlungsschein kommt per Post\nLâm Quang Huy: Herr Bühler ich zahle schon 220 jeden Monat Nebenkosten mit Lohnabzug??\nHauswart Kühlhaus: Das ist für Heizung. Die Nachzahlung ist auch Heizung. Fragen Sie Frau Schuler im Büro",
+    "Notiz MV Ostschweiz, Sektion Rapperswil-Jona, 20.1.2026 (Berater Fabio Zuppiger):\nHerr Lâm Quang Huy (vietnamesisch) und Frau Đinh Thị Thanh Hương, Kinder Lâm Gia Bảo (geb. 03.05.2013) und Lâm Ngọc Anh (geb. 15.08.2017), mieten eine Wohnung der Obersee Kühllogistik AG an der Neue Jonastrasse 121, 8640 Rapperswil. Herr Lâm arbeitet dort als Lagerist im Tiefkühlbereich. Akonto Nebenkosten CHF 220.– wird vom Lohn abgezogen; zusätzlich verlangt die Firma für 2025 Fr. 960.– Nachzahlung ohne Abrechnung. Hauswart Erwin Bühler und Buchhalterin Rita Schuler verweisen aufeinander. → Abrechnung mit Belegen verlangen, Zahlung vorerst zurückhalten."
+  ],
+  "expected": [
+    {
+      "text": "Lâm",
+      "type": "PERSON"
+    },
+    {
+      "text": "960 Fr",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Lâm Quang Huy",
+      "type": "PERSON"
+    },
+    {
+      "text": "Bühler",
+      "type": "PERSON"
+    },
+    {
+      "text": "Schuler",
+      "type": "PERSON"
+    },
+    {
+      "text": "MV Ostschweiz",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Rapperswil-Jona",
+      "type": "CITY"
+    },
+    {
+      "text": "20.1.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Fabio Zuppiger",
+      "type": "PERSON"
+    },
+    {
+      "text": "vietnamesisch",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Đinh Thị Thanh Hương",
+      "type": "PERSON"
+    },
+    {
+      "text": "Lâm Gia Bảo",
+      "type": "PERSON"
+    },
+    {
+      "text": "03.05.2013",
+      "type": "DATE_OF_BIRTH"
+    },
+    {
+      "text": "Lâm Ngọc Anh",
+      "type": "PERSON"
+    },
+    {
+      "text": "15.08.2017",
+      "type": "DATE_OF_BIRTH"
+    },
+    {
+      "text": "Obersee Kühllogistik AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Neue Jonastrasse 121",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "8640",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Rapperswil",
+      "type": "CITY"
+    },
+    {
+      "text": "CHF 220.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Fr. 960.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Erwin Bühler",
+      "type": "PERSON"
+    },
+    {
+      "text": "Rita Schuler",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 24,
+        "end": 27,
+        "text": "Lâm",
+        "type": "PERSON"
+      },
+      {
+        "start": 58,
+        "end": 64,
+        "text": "960 Fr",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 99,
+        "end": 112,
+        "text": "Lâm Quang Huy",
+        "type": "PERSON"
+      },
+      {
+        "start": 119,
+        "end": 125,
+        "text": "Bühler",
+        "type": "PERSON"
+      },
+      {
+        "start": 276,
+        "end": 283,
+        "text": "Schuler",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 6,
+        "end": 19,
+        "text": "MV Ostschweiz",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 29,
+        "end": 44,
+        "text": "Rapperswil-Jona",
+        "type": "CITY"
+      },
+      {
+        "start": 46,
+        "end": 55,
+        "text": "20.1.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 65,
+        "end": 79,
+        "text": "Fabio Zuppiger",
+        "type": "PERSON"
+      },
+      {
+        "start": 87,
+        "end": 100,
+        "text": "Lâm Quang Huy",
+        "type": "PERSON"
+      },
+      {
+        "start": 102,
+        "end": 115,
+        "text": "vietnamesisch",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 126,
+        "end": 146,
+        "text": "Đinh Thị Thanh Hương",
+        "type": "PERSON"
+      },
+      {
+        "start": 155,
+        "end": 166,
+        "text": "Lâm Gia Bảo",
+        "type": "PERSON"
+      },
+      {
+        "start": 173,
+        "end": 183,
+        "text": "03.05.2013",
+        "type": "DATE_OF_BIRTH"
+      },
+      {
+        "start": 189,
+        "end": 201,
+        "text": "Lâm Ngọc Anh",
+        "type": "PERSON"
+      },
+      {
+        "start": 208,
+        "end": 218,
+        "text": "15.08.2017",
+        "type": "DATE_OF_BIRTH"
+      },
+      {
+        "start": 245,
+        "end": 268,
+        "text": "Obersee Kühllogistik AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 276,
+        "end": 296,
+        "text": "Neue Jonastrasse 121",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 298,
+        "end": 302,
+        "text": "8640",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 303,
+        "end": 313,
+        "text": "Rapperswil",
+        "type": "CITY"
+      },
+      {
+        "start": 320,
+        "end": 323,
+        "text": "Lâm",
+        "type": "PERSON"
+      },
+      {
+        "start": 390,
+        "end": 399,
+        "text": "CHF 220.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 464,
+        "end": 473,
+        "text": "Fr. 960.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 512,
+        "end": 524,
+        "text": "Erwin Bühler",
+        "type": "PERSON"
+      },
+      {
+        "start": 542,
+        "end": 554,
+        "text": "Rita Schuler",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

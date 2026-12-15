@@ -1,0 +1,99 @@
+{
+  "name": "test-c-019",
+  "description": "Reference letter refused after leaving, Gastro, Appenzell. Written by hand, all data is fictional.",
+  "documents": [
+    "Sehr geehrter Herr Fässler\n\nSeit meinem Austritt am 31. Juli 2025 aus der Küche vom Landgasthof Zum Brunnenhof in Appenzell habe ich dreimal nach einem Arbeitszeugnis gefragt. Am Telefon haben Sie gesagt: „Wer im Streit geht, bekommt nichts.“ Ich habe aber ein Recht auf ein Zeugnis, auch wenn wir nicht einig waren wegen den Überstunden. Ich arbeite jetzt in St. Gallen und brauche es für die Probezeit.\nBitte schicken Sie das Zeugnis bis Ende Oktober an meine neue Adresse: Rosenbergstrasse 81, 9000 St. Gallen.\n\nMit freundlichen Grüssen\nJuan Camilo Restrepo Gaviria"
+  ],
+  "expected": [
+    {
+      "text": "Fässler",
+      "type": "PERSON"
+    },
+    {
+      "text": "31. Juli 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Landgasthof Zum Brunnenhof",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Appenzell",
+      "type": "CITY"
+    },
+    {
+      "text": "St. Gallen",
+      "type": "CITY"
+    },
+    {
+      "text": "Rosenbergstrasse 81",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "9000",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Juan Camilo Restrepo Gaviria",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 19,
+        "end": 26,
+        "text": "Fässler",
+        "type": "PERSON"
+      },
+      {
+        "start": 52,
+        "end": 65,
+        "text": "31. Juli 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 84,
+        "end": 110,
+        "text": "Landgasthof Zum Brunnenhof",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 114,
+        "end": 123,
+        "text": "Appenzell",
+        "type": "CITY"
+      },
+      {
+        "start": 360,
+        "end": 370,
+        "text": "St. Gallen",
+        "type": "CITY"
+      },
+      {
+        "start": 476,
+        "end": 495,
+        "text": "Rosenbergstrasse 81",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 497,
+        "end": 501,
+        "text": "9000",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 502,
+        "end": 512,
+        "text": "St. Gallen",
+        "type": "CITY"
+      },
+      {
+        "start": 540,
+        "end": 568,
+        "text": "Juan Camilo Restrepo Gaviria",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

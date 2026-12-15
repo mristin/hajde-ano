@@ -1,0 +1,129 @@
+{
+  "name": "test-d-103",
+  "description": "Additional utility charges for a staff flat despite a flat-rate agreement, deducted from wages, Logistik and tenancy, Zofingen. Written by hand, all data is fictional.",
+  "documents": [
+    "Kurzberatung MV Aargau, Zofingen, 13.11.2026: Herr Leandro Pires Coelho (Chauffeur bei der Rothmatt Transporte AG) legt die Nebenkostenabrechnung für seine Personalwohnung an der Mühlethalstrasse 31, 4800 Zofingen, vor: Nachforderung Fr. 1'240.– für Heizung und ‚Verwaltung‘, obwohl im Vertrag eine Pauschale von Fr. 180.– pro Monat vereinbart ist. Die Rothmatt hat den Betrag bereits vom Novemberlohn abgezogen. → Bei einer Pauschale ist keine Nachforderung zulässig; Rückforderung. Brief an Frau Esther Gloor, Buchhaltung."
+  ],
+  "expected": [
+    {
+      "text": "MV Aargau",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Zofingen",
+      "type": "CITY"
+    },
+    {
+      "text": "13.11.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Leandro Pires Coelho",
+      "type": "PERSON"
+    },
+    {
+      "text": "Rothmatt Transporte AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Mühlethalstrasse 31",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "4800",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Fr. 1'240.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Fr. 180.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Rothmatt",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Esther Gloor",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 13,
+        "end": 22,
+        "text": "MV Aargau",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 24,
+        "end": 32,
+        "text": "Zofingen",
+        "type": "CITY"
+      },
+      {
+        "start": 34,
+        "end": 44,
+        "text": "13.11.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 51,
+        "end": 71,
+        "text": "Leandro Pires Coelho",
+        "type": "PERSON"
+      },
+      {
+        "start": 91,
+        "end": 113,
+        "text": "Rothmatt Transporte AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 179,
+        "end": 198,
+        "text": "Mühlethalstrasse 31",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 200,
+        "end": 204,
+        "text": "4800",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 205,
+        "end": 213,
+        "text": "Zofingen",
+        "type": "CITY"
+      },
+      {
+        "start": 234,
+        "end": 245,
+        "text": "Fr. 1'240.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 313,
+        "end": 322,
+        "text": "Fr. 180.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 353,
+        "end": 361,
+        "text": "Rothmatt",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 498,
+        "end": 510,
+        "text": "Esther Gloor",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,166 @@
+{
+  "name": "test-e-011",
+  "description": "Forklift driver receives a payment order for alleged damage and asks about Rechtsvorschlag, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "hola guten tag, ich bin Yorman Bastidas, venezolanisch, fahre stapler bei Limmattal Cargo Handling AG in Dietikon. heute kommt gelber brief von betreibungsamt Dietikon, Zahlungsbefehl Nr. 2026/48817, 4'860.00 CHF für schaden an stapler. aber stapler war schon kaputt, das weiss auch vorarbeiter Kuster! Chef Herr Baumberger sagt wenn ich bezahle nicht dann kündigung. was muss ich machen? brief ist von 9. november. danke, Yorman",
+    "Antwort Beratungsstelle, 11.11.2026:\nGuten Tag Herr Bastidas. Sie können innert 10 Tagen ab Zustellung beim Betreibungsamt Dietikon Rechtsvorschlag erheben, einfach mündlich am Schalter oder schriftlich, ohne Begründung. Danach muss die Arbeitgeberin vor Gericht beweisen, dass Sie den Schaden verschuldet haben. Bitte bringen Sie den Zahlungsbefehl und Ihren Arbeitsvertrag am Donnerstag in unsere Sprechstunde. Gruss, Tamara Vonlanthen"
+  ],
+  "expected": [
+    {
+      "text": "Yorman Bastidas",
+      "type": "PERSON"
+    },
+    {
+      "text": "venezolanisch",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Limmattal Cargo Handling AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Dietikon",
+      "type": "CITY"
+    },
+    {
+      "text": "betreibungsamt Dietikon",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "2026/48817",
+      "type": "DEBT_COLLECTION_REF"
+    },
+    {
+      "text": "4'860.00 CHF",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Kuster",
+      "type": "PERSON"
+    },
+    {
+      "text": "Baumberger",
+      "type": "PERSON"
+    },
+    {
+      "text": "Yorman",
+      "type": "PERSON"
+    },
+    {
+      "text": "11.11.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Bastidas",
+      "type": "PERSON"
+    },
+    {
+      "text": "Betreibungsamt Dietikon",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "Tamara Vonlanthen",
+      "type": "PERSON"
+    },
+    {
+      "text": "9. november",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 24,
+        "end": 39,
+        "text": "Yorman Bastidas",
+        "type": "PERSON"
+      },
+      {
+        "start": 41,
+        "end": 54,
+        "text": "venezolanisch",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 74,
+        "end": 101,
+        "text": "Limmattal Cargo Handling AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 105,
+        "end": 113,
+        "text": "Dietikon",
+        "type": "CITY"
+      },
+      {
+        "start": 144,
+        "end": 167,
+        "text": "betreibungsamt Dietikon",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 188,
+        "end": 198,
+        "text": "2026/48817",
+        "type": "DEBT_COLLECTION_REF"
+      },
+      {
+        "start": 200,
+        "end": 212,
+        "text": "4'860.00 CHF",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 295,
+        "end": 301,
+        "text": "Kuster",
+        "type": "PERSON"
+      },
+      {
+        "start": 313,
+        "end": 323,
+        "text": "Baumberger",
+        "type": "PERSON"
+      },
+      {
+        "start": 403,
+        "end": 414,
+        "text": "9. november",
+        "type": "DATE"
+      },
+      {
+        "start": 423,
+        "end": 429,
+        "text": "Yorman",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 25,
+        "end": 35,
+        "text": "11.11.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 52,
+        "end": 60,
+        "text": "Bastidas",
+        "type": "PERSON"
+      },
+      {
+        "start": 108,
+        "end": 131,
+        "text": "Betreibungsamt Dietikon",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 420,
+        "end": 437,
+        "text": "Tamara Vonlanthen",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

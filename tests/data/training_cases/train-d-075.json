@@ -1,0 +1,185 @@
+{
+  "name": "train-d-075",
+  "description": "No loss-of-earnings insurance for a pregnant waitress on sick leave, e-mails and union note, Gastro, Geneva. Written by hand, all data is fictional.",
+  "documents": [
+    "De: Zenaida Fortes Rodrigues <zenaida.fr@example.com>\nÀ: rh@bistrot-plainpalais-example.ch\nDate: 18 avril 2024\n\nBonjour Madame Monnet,\nJe suis toujours en arrêt à 100% à cause des complications de ma grossesse, voici le nouveau certificat jusqu'au 31 mai 2024. Sur ma fiche de mars, il n'y a que la moitié du salaire. L'assurance m'a dit qu'elle n'avait rien reçu de votre part.\nMerci de me répondre.",
+    "De: Corinne Monnet, Bistrot de Plainpalais (Plainpalais Restauration SA)\nDate: 19 avril 2024\n\nMadame Fortes,\nNous n'avons pas d'assurance perte de gain, nous payons selon l'échelle bernoise. Après un an de service, cela fait trois semaines; nous avons déjà été généreux.",
+    "Note SIT: Le contrat renvoie à la CCNT, qui impose une assurance perte de gain couvrant 80% du salaire. Faute d'assurance, l'employeur doit verser lui-même ces prestations: CHF 2'940.– par mois depuis le 1er mars 2024. Lettre envoyée le 26.04.2024 (Ana Rita Lima, SIT)."
+  ],
+  "expected": [
+    {
+      "text": "Zenaida Fortes Rodrigues",
+      "type": "PERSON"
+    },
+    {
+      "text": "zenaida.fr@example.com",
+      "type": "EMAIL"
+    },
+    {
+      "text": "rh@bistrot-plainpalais-example.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "18 avril 2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Monnet",
+      "type": "PERSON"
+    },
+    {
+      "text": "31 mai 2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Corinne Monnet",
+      "type": "PERSON"
+    },
+    {
+      "text": "Bistrot de Plainpalais",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Plainpalais Restauration SA",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "19 avril 2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Fortes",
+      "type": "PERSON"
+    },
+    {
+      "text": "SIT",
+      "type": "ORG_ABBREVIATION"
+    },
+    {
+      "text": "CHF 2'940.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "1er mars 2024",
+      "type": "DATE"
+    },
+    {
+      "text": "26.04.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Ana Rita Lima",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 4,
+        "end": 28,
+        "text": "Zenaida Fortes Rodrigues",
+        "type": "PERSON"
+      },
+      {
+        "start": 30,
+        "end": 52,
+        "text": "zenaida.fr@example.com",
+        "type": "EMAIL"
+      },
+      {
+        "start": 57,
+        "end": 90,
+        "text": "rh@bistrot-plainpalais-example.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 97,
+        "end": 110,
+        "text": "18 avril 2024",
+        "type": "DATE"
+      },
+      {
+        "start": 127,
+        "end": 133,
+        "text": "Monnet",
+        "type": "PERSON"
+      },
+      {
+        "start": 248,
+        "end": 259,
+        "text": "31 mai 2024",
+        "type": "DATE"
+      }
+    ],
+    [
+      {
+        "start": 4,
+        "end": 18,
+        "text": "Corinne Monnet",
+        "type": "PERSON"
+      },
+      {
+        "start": 20,
+        "end": 42,
+        "text": "Bistrot de Plainpalais",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 44,
+        "end": 71,
+        "text": "Plainpalais Restauration SA",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 79,
+        "end": 92,
+        "text": "19 avril 2024",
+        "type": "DATE"
+      },
+      {
+        "start": 101,
+        "end": 107,
+        "text": "Fortes",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 5,
+        "end": 8,
+        "text": "SIT",
+        "type": "ORG_ABBREVIATION"
+      },
+      {
+        "start": 173,
+        "end": 184,
+        "text": "CHF 2'940.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 204,
+        "end": 217,
+        "text": "1er mars 2024",
+        "type": "DATE"
+      },
+      {
+        "start": 237,
+        "end": 247,
+        "text": "26.04.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 249,
+        "end": 262,
+        "text": "Ana Rita Lima",
+        "type": "PERSON"
+      },
+      {
+        "start": 264,
+        "end": 267,
+        "text": "SIT",
+        "type": "ORG_ABBREVIATION"
+      }
+    ]
+  ]
+}

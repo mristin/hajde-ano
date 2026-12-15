@@ -1,0 +1,215 @@
+{
+  "name": "test-c-068",
+  "description": "Van rental and damage deductions, summary dismissal and invoice to a parcel driver, Logistik, Interlaken. Written by hand, all data is fictional.",
+  "documents": [
+    "Chronologie Fall Huerta Salas\n\n3.3.2025: Erik Huerta Salas, Peruaner, beginnt als Paketfahrer bei der Jungfrau Last Mile GmbH (JLM), die für einen grossen Paketdienst die Touren im Raum Interlaken–Brienz fährt.\nMärz bis Juni 2025: „Pauschallohn“ Fr. 4'000.–, davon jeden Monat Abzug Lieferwagenmiete Fr. 650.–.\n18.6.2025: Beim Rückwärtsfahren in Ringgenberg streift er eine Gartenmauer. Ein Selbstbehalt von Fr. 1'500.– wird ihm in Raten vom Lohn abgezogen.\n31.7.2025: JLM kündigt fristlos „wegen wiederholter Schäden“.\n12.8.2025: Rechnung der JLM über Fr. 3'870.– „Restforderung Fahrzeugschaden“, unterschrieben vom Geschäftsführer Luan Berisha.\n\nBeurteilung: Den Lieferwagen muss die Arbeitgeberin stellen, die Miete darf nicht abgezogen werden. Für einen leichten Parkschaden haftet Erik höchstens eingeschränkt. Die fristlose Kündigung ist nicht gerechtfertigt; Lohn bis Ende der ordentlichen Kündigungsfrist geltend machen."
+  ],
+  "expected": [
+    {
+      "text": "Huerta Salas",
+      "type": "PERSON"
+    },
+    {
+      "text": "3.3.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Erik Huerta Salas",
+      "type": "PERSON"
+    },
+    {
+      "text": "Peruaner",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Jungfrau Last Mile GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "JLM",
+      "type": "ORG_ABBREVIATION"
+    },
+    {
+      "text": "Interlaken",
+      "type": "CITY"
+    },
+    {
+      "text": "Brienz",
+      "type": "CITY"
+    },
+    {
+      "text": "Juni 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Fr. 4'000.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Fr. 650.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "18.6.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Ringgenberg",
+      "type": "CITY"
+    },
+    {
+      "text": "Fr. 1'500.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "31.7.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "12.8.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Fr. 3'870.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Luan Berisha",
+      "type": "PERSON"
+    },
+    {
+      "text": "Erik",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 17,
+        "end": 29,
+        "text": "Huerta Salas",
+        "type": "PERSON"
+      },
+      {
+        "start": 31,
+        "end": 39,
+        "text": "3.3.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 41,
+        "end": 58,
+        "text": "Erik Huerta Salas",
+        "type": "PERSON"
+      },
+      {
+        "start": 60,
+        "end": 68,
+        "text": "Peruaner",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 102,
+        "end": 125,
+        "text": "Jungfrau Last Mile GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 127,
+        "end": 130,
+        "text": "JLM",
+        "type": "ORG_ABBREVIATION"
+      },
+      {
+        "start": 186,
+        "end": 196,
+        "text": "Interlaken",
+        "type": "CITY"
+      },
+      {
+        "start": 197,
+        "end": 203,
+        "text": "Brienz",
+        "type": "CITY"
+      },
+      {
+        "start": 220,
+        "end": 229,
+        "text": "Juni 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 246,
+        "end": 257,
+        "text": "Fr. 4'000.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 300,
+        "end": 309,
+        "text": "Fr. 650.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 311,
+        "end": 320,
+        "text": "18.6.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 346,
+        "end": 357,
+        "text": "Ringgenberg",
+        "type": "CITY"
+      },
+      {
+        "start": 408,
+        "end": 419,
+        "text": "Fr. 1'500.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 458,
+        "end": 467,
+        "text": "31.7.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 469,
+        "end": 472,
+        "text": "JLM",
+        "type": "ORG_ABBREVIATION"
+      },
+      {
+        "start": 520,
+        "end": 529,
+        "text": "12.8.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 544,
+        "end": 547,
+        "text": "JLM",
+        "type": "ORG_ABBREVIATION"
+      },
+      {
+        "start": 553,
+        "end": 564,
+        "text": "Fr. 3'870.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 633,
+        "end": 645,
+        "text": "Luan Berisha",
+        "type": "PERSON"
+      },
+      {
+        "start": 786,
+        "end": 790,
+        "text": "Erik",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

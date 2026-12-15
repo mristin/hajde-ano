@@ -1,0 +1,91 @@
+{
+  "name": "train-e-042",
+  "description": "Warehouse worker ordered to work Sundays without supplement, short WhatsApp exchange, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "Teamleiter Roger: Jegan, Sonntag 6 Uhr Inventur, alle müssen kommen\nJegan: Roger ist Sonntag mit Zuschlag? Letztes Mal nichts bekommen\nTeamleiter Roger: Inventur ist normale Arbeit. Wenn du nicht kommst, schreib ich dich bei der Bösch Distribution ab\n\n(Screenshot vom 21.6.25, Jeganathan Ratnam, Kommissionierer, Hägendorf)"
+  ],
+  "expected": [
+    {
+      "text": "Roger",
+      "type": "PERSON"
+    },
+    {
+      "text": "Jegan",
+      "type": "PERSON"
+    },
+    {
+      "text": "Bösch Distribution",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "21.6.25",
+      "type": "DATE"
+    },
+    {
+      "text": "Jeganathan Ratnam",
+      "type": "PERSON"
+    },
+    {
+      "text": "Hägendorf",
+      "type": "CITY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 11,
+        "end": 16,
+        "text": "Roger",
+        "type": "PERSON"
+      },
+      {
+        "start": 18,
+        "end": 23,
+        "text": "Jegan",
+        "type": "PERSON"
+      },
+      {
+        "start": 68,
+        "end": 73,
+        "text": "Jegan",
+        "type": "PERSON"
+      },
+      {
+        "start": 75,
+        "end": 80,
+        "text": "Roger",
+        "type": "PERSON"
+      },
+      {
+        "start": 146,
+        "end": 151,
+        "text": "Roger",
+        "type": "PERSON"
+      },
+      {
+        "start": 229,
+        "end": 247,
+        "text": "Bösch Distribution",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 268,
+        "end": 275,
+        "text": "21.6.25",
+        "type": "DATE"
+      },
+      {
+        "start": 277,
+        "end": 294,
+        "text": "Jeganathan Ratnam",
+        "type": "PERSON"
+      },
+      {
+        "start": 313,
+        "end": 322,
+        "text": "Hägendorf",
+        "type": "CITY"
+      }
+    ]
+  ]
+}

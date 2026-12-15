@@ -1,0 +1,238 @@
+{
+  "name": "test-c-114",
+  "description": "Tips kept by the owner and long closing shifts of a waitress, Gastro, Bellinzona, Italian and German. Written by hand, all data is fictional.",
+  "documents": [
+    "[11/08/25 23:58] Cova: Daniele, anche stasera chiudo io all'una. la mancia della serata dove va?\n[12/08/25 00:10] Daniele Ponzio: Le mance si dividono a fine mese, come sempre.\n[12/08/25 00:12] Cova: per luglio ho preso 60 franchi. un mese pieno con la terrazza. non è possibile\n[12/08/25 00:20] Daniele Ponzio: Allora vai a lavorare in Spagna.",
+    "Notiz Unia Bellinzona, 14.8.2025: Covadonga Fernández Arias („Cova“), Spanierin aus Oviedo, Service im Ristorante Terrazza Sole in Bellinzona, Betreiberin Terrazza Sole Sagl, Inhaber Daniele Ponzio. Im Juli 2025 über 230 Stunden, Lohn Fr. 3'900.– brutto. Das Kartentrinkgeld wird vom Inhaber eingezogen; verteilt wurden ihr für den ganzen Monat 60 Franken. Trinkgeld gehört dem Personal, Abrechnung verlangen."
+  ],
+  "expected": [
+    {
+      "text": "11/08/25",
+      "type": "DATE"
+    },
+    {
+      "text": "Cova",
+      "type": "PERSON"
+    },
+    {
+      "text": "Daniele",
+      "type": "PERSON"
+    },
+    {
+      "text": "12/08/25",
+      "type": "DATE"
+    },
+    {
+      "text": "Daniele Ponzio",
+      "type": "PERSON"
+    },
+    {
+      "text": "60 franchi",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Spagna",
+      "type": "COUNTRY"
+    },
+    {
+      "text": "Unia",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Bellinzona",
+      "type": "CITY"
+    },
+    {
+      "text": "14.8.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Covadonga Fernández Arias",
+      "type": "PERSON"
+    },
+    {
+      "text": "Spanierin",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Oviedo",
+      "type": "CITY"
+    },
+    {
+      "text": "Ristorante Terrazza Sole",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Terrazza Sole Sagl",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Juli 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Fr. 3'900.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "60 Franken",
+      "type": "AMOUNT"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 1,
+        "end": 9,
+        "text": "11/08/25",
+        "type": "DATE"
+      },
+      {
+        "start": 17,
+        "end": 21,
+        "text": "Cova",
+        "type": "PERSON"
+      },
+      {
+        "start": 23,
+        "end": 30,
+        "text": "Daniele",
+        "type": "PERSON"
+      },
+      {
+        "start": 98,
+        "end": 106,
+        "text": "12/08/25",
+        "type": "DATE"
+      },
+      {
+        "start": 114,
+        "end": 128,
+        "text": "Daniele Ponzio",
+        "type": "PERSON"
+      },
+      {
+        "start": 178,
+        "end": 186,
+        "text": "12/08/25",
+        "type": "DATE"
+      },
+      {
+        "start": 194,
+        "end": 198,
+        "text": "Cova",
+        "type": "PERSON"
+      },
+      {
+        "start": 220,
+        "end": 230,
+        "text": "60 franchi",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 280,
+        "end": 288,
+        "text": "12/08/25",
+        "type": "DATE"
+      },
+      {
+        "start": 296,
+        "end": 310,
+        "text": "Daniele Ponzio",
+        "type": "PERSON"
+      },
+      {
+        "start": 337,
+        "end": 343,
+        "text": "Spagna",
+        "type": "COUNTRY"
+      }
+    ],
+    [
+      {
+        "start": 6,
+        "end": 10,
+        "text": "Unia",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 11,
+        "end": 21,
+        "text": "Bellinzona",
+        "type": "CITY"
+      },
+      {
+        "start": 23,
+        "end": 32,
+        "text": "14.8.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 34,
+        "end": 59,
+        "text": "Covadonga Fernández Arias",
+        "type": "PERSON"
+      },
+      {
+        "start": 62,
+        "end": 66,
+        "text": "Cova",
+        "type": "PERSON"
+      },
+      {
+        "start": 70,
+        "end": 79,
+        "text": "Spanierin",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 84,
+        "end": 90,
+        "text": "Oviedo",
+        "type": "CITY"
+      },
+      {
+        "start": 103,
+        "end": 127,
+        "text": "Ristorante Terrazza Sole",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 131,
+        "end": 141,
+        "text": "Bellinzona",
+        "type": "CITY"
+      },
+      {
+        "start": 155,
+        "end": 173,
+        "text": "Terrazza Sole Sagl",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 183,
+        "end": 197,
+        "text": "Daniele Ponzio",
+        "type": "PERSON"
+      },
+      {
+        "start": 202,
+        "end": 211,
+        "text": "Juli 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 235,
+        "end": 246,
+        "text": "Fr. 3'900.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 345,
+        "end": 355,
+        "text": "60 Franken",
+        "type": "AMOUNT"
+      }
+    ]
+  ]
+}

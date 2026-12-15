@@ -1,0 +1,53 @@
+{
+  "name": "test-d-054",
+  "description": "Holidays never granted to a dishwasher, Gastro, Aarau. Written by hand, all data is fictional.",
+  "documents": [
+    "Frau Fadumo Abdi Nur, Abwäscherin im Gasthof Stern in Aarau, bekommt seit drei Jahren keine Ferien bewilligt. Der Wirt, Herr Kurt Häfliger, zahlt die Ferien angeblich ‚mit dem Lohn‘ aus, auf den Abrechnungen steht davon aber nichts."
+  ],
+  "expected": [
+    {
+      "text": "Fadumo Abdi Nur",
+      "type": "PERSON"
+    },
+    {
+      "text": "Gasthof Stern",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Aarau",
+      "type": "CITY"
+    },
+    {
+      "text": "Kurt Häfliger",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 5,
+        "end": 20,
+        "text": "Fadumo Abdi Nur",
+        "type": "PERSON"
+      },
+      {
+        "start": 37,
+        "end": 50,
+        "text": "Gasthof Stern",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 54,
+        "end": 59,
+        "text": "Aarau",
+        "type": "CITY"
+      },
+      {
+        "start": 125,
+        "end": 138,
+        "text": "Kurt Häfliger",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

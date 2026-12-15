@@ -1,0 +1,153 @@
+{
+  "name": "test-b-104-ch",
+  "description": "Rent for a staff room still deducted after the cook moved out, short reminder letter, Gastro/Mietschutz, Liestal. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "Davor Knezevic\nBurgstrasse 9\n4410 Liestal\n\nHotel Engel am Törli AG\nBuchhaltung\nRathausstrasse 1\n4410 Liestal\n\nLiestal, 5. November 2026\n\nAbzug Personalzimmer\n\nSehr geehrte Damen und Herren\n\nIch habe das Personalzimmer Nr. 21 am 30. September 2026 abgegeben, mit Bestätigung von Frau Grieder von der Réception. Seit dem 1. Oktober wohne ich an der Burgstrasse 9. Trotzdem haben Sie mir auf der Oktoberabrechnung wieder CHF 540.– «Logis» abgezogen. Bitte zahlen Sie mir das mit dem Novemberlohn zurück und hören Sie mit dem Abzug auf.\n\nFreundliche Grüsse\nDavor Knezevic, Koch"
+  ],
+  "expected": [
+    {
+      "text": "Davor Knezevic",
+      "type": "PERSON"
+    },
+    {
+      "text": "Burgstrasse 9",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "4410",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Liestal",
+      "type": "CITY"
+    },
+    {
+      "text": "Hotel Engel am Törli AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Rathausstrasse 1",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "5. November 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "30. September 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Grieder",
+      "type": "PERSON"
+    },
+    {
+      "text": "1. Oktober",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 540.–",
+      "type": "AMOUNT"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 14,
+        "text": "Davor Knezevic",
+        "type": "PERSON"
+      },
+      {
+        "start": 15,
+        "end": 28,
+        "text": "Burgstrasse 9",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 29,
+        "end": 33,
+        "text": "4410",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 34,
+        "end": 41,
+        "text": "Liestal",
+        "type": "CITY"
+      },
+      {
+        "start": 43,
+        "end": 66,
+        "text": "Hotel Engel am Törli AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 79,
+        "end": 95,
+        "text": "Rathausstrasse 1",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 96,
+        "end": 100,
+        "text": "4410",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 101,
+        "end": 108,
+        "text": "Liestal",
+        "type": "CITY"
+      },
+      {
+        "start": 110,
+        "end": 117,
+        "text": "Liestal",
+        "type": "CITY"
+      },
+      {
+        "start": 119,
+        "end": 135,
+        "text": "5. November 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 228,
+        "end": 246,
+        "text": "30. September 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 283,
+        "end": 290,
+        "text": "Grieder",
+        "type": "PERSON"
+      },
+      {
+        "start": 319,
+        "end": 329,
+        "text": "1. Oktober",
+        "type": "DATE"
+      },
+      {
+        "start": 347,
+        "end": 360,
+        "text": "Burgstrasse 9",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 418,
+        "end": 427,
+        "text": "CHF 540.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 553,
+        "end": 567,
+        "text": "Davor Knezevic",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

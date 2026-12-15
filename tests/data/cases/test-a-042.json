@@ -1,0 +1,93 @@
+{
+  "name": "test-a-042",
+  "description": "Former employer starts debt collection against a courier for van damage, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "SMS an Beratung, 03.07.25: Grüezi, ich bin Dominik Schärli, habe heute Zahlungsbefehl Nr. 2507788 vom Betreibungsamt Wettingen bekommen, mein ex Chef Rolf Gisi (Gisi Express GmbH) will 4'860.- Fr. für Unfall mit Lieferwagen. War nicht mein Fehler, Gisi hat gewusst dass Bremsen schlecht sind. Muss ich Rechtsvorschlag machen?"
+  ],
+  "expected": [
+    {
+      "text": "03.07.25",
+      "type": "DATE"
+    },
+    {
+      "text": "Dominik Schärli",
+      "type": "PERSON"
+    },
+    {
+      "text": "2507788",
+      "type": "DEBT_COLLECTION_REF"
+    },
+    {
+      "text": "Betreibungsamt Wettingen",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "Rolf Gisi",
+      "type": "PERSON"
+    },
+    {
+      "text": "Gisi Express GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "4'860.- Fr.",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Gisi",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 17,
+        "end": 25,
+        "text": "03.07.25",
+        "type": "DATE"
+      },
+      {
+        "start": 43,
+        "end": 58,
+        "text": "Dominik Schärli",
+        "type": "PERSON"
+      },
+      {
+        "start": 90,
+        "end": 97,
+        "text": "2507788",
+        "type": "DEBT_COLLECTION_REF"
+      },
+      {
+        "start": 102,
+        "end": 126,
+        "text": "Betreibungsamt Wettingen",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 150,
+        "end": 159,
+        "text": "Rolf Gisi",
+        "type": "PERSON"
+      },
+      {
+        "start": 161,
+        "end": 178,
+        "text": "Gisi Express GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 185,
+        "end": 196,
+        "text": "4'860.- Fr.",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 248,
+        "end": 252,
+        "text": "Gisi",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

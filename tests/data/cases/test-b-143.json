@@ -1,0 +1,173 @@
+{
+  "name": "test-b-143",
+  "description": "Restaurant demands repayment of 'overpaid' holiday days after the waitress resigns, reply letter, Gastro, Grenchen. Written by hand, all data is fictional.",
+  "documents": [
+    "Željka Matić\nGirardstrasse 22\n2540 Grenchen\n\nRestaurant Zum Alten Bad GmbH\nFrau Beatrice Kocher-Schild\nBadstrasse 3\n2540 Grenchen\n\nGrenchen, 18. Juni 2026\n\nIhre Rechnung vom 10. Juni 2026 über CHF 1'164.–\n\nSehr geehrte Frau Kocher-Schild\n\nSie verlangen von mir CHF 1'164.– zurück, weil ich bis zu meinem Austritt am 31. Mai 2026 angeblich sechs Ferientage zu viel bezogen habe.\n\nIch habe im Februar 2026 zwei Wochen Ferien genommen, weil Sie mir gesagt haben, ich müsse die Ferien während der Betriebsferien beziehen. Die Betriebsferien haben Sie festgelegt, nicht ich. Wenn eine Arbeitgeberin Ferien anordnet und das Arbeitsverhältnis danach endet, darf sie den zu viel bezogenen Ferienlohn nicht zurückverlangen.\n\nIch bezahle die Rechnung deshalb nicht. Bitte schicken Sie mir stattdessen endlich den Lohnausweis 2025.\n\nFreundliche Grüsse\nŽeljka Matić"
+  ],
+  "expected": [
+    {
+      "text": "Željka Matić",
+      "type": "PERSON"
+    },
+    {
+      "text": "Girardstrasse 22",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "2540",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Grenchen",
+      "type": "CITY"
+    },
+    {
+      "text": "Restaurant Zum Alten Bad GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Beatrice Kocher-Schild",
+      "type": "PERSON"
+    },
+    {
+      "text": "Badstrasse 3",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "18. Juni 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "10. Juni 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 1'164.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Kocher-Schild",
+      "type": "PERSON"
+    },
+    {
+      "text": "31. Mai 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Februar 2026",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 12,
+        "text": "Željka Matić",
+        "type": "PERSON"
+      },
+      {
+        "start": 13,
+        "end": 29,
+        "text": "Girardstrasse 22",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 30,
+        "end": 34,
+        "text": "2540",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 35,
+        "end": 43,
+        "text": "Grenchen",
+        "type": "CITY"
+      },
+      {
+        "start": 45,
+        "end": 74,
+        "text": "Restaurant Zum Alten Bad GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 80,
+        "end": 102,
+        "text": "Beatrice Kocher-Schild",
+        "type": "PERSON"
+      },
+      {
+        "start": 103,
+        "end": 115,
+        "text": "Badstrasse 3",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 116,
+        "end": 120,
+        "text": "2540",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 121,
+        "end": 129,
+        "text": "Grenchen",
+        "type": "CITY"
+      },
+      {
+        "start": 131,
+        "end": 139,
+        "text": "Grenchen",
+        "type": "CITY"
+      },
+      {
+        "start": 141,
+        "end": 154,
+        "text": "18. Juni 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 174,
+        "end": 187,
+        "text": "10. Juni 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 193,
+        "end": 204,
+        "text": "CHF 1'164.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 224,
+        "end": 237,
+        "text": "Kocher-Schild",
+        "type": "PERSON"
+      },
+      {
+        "start": 261,
+        "end": 272,
+        "text": "CHF 1'164.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 316,
+        "end": 328,
+        "text": "31. Mai 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 391,
+        "end": 403,
+        "text": "Februar 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 841,
+        "end": 853,
+        "text": "Željka Matić",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

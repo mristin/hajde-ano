@@ -1,0 +1,132 @@
+{
+  "name": "test-c-199",
+  "description": "Courier threatened with a non-compete penalty for moving to a competitor, Logistik, Rapperswil. Written by hand, all data is fictional.",
+  "documents": [
+    "Zürichsee Express Logistik AG\nGeschäftsleitung\n\nHerrn Mykhailo Prokopenko\n\nRapperswil, 12. Januar 2026\n\nKonkurrenzverbot\n\nSehr geehrter Herr Prokopenko\nWir haben erfahren, dass Sie ab 1. Februar 2026 für die Seedamm Kurier GmbH tätig sein werden. Wir erinnern Sie an das Konkurrenzverbot gemäss Ziffer 14 Ihres Arbeitsvertrages: zwei Jahre, Konventionalstrafe CHF 20'000.–. Wir behalten uns rechtliche Schritte vor.\n\nFreundliche Grüsse\nAndrea Hollenstein\nZEL",
+    "Notiz der Beraterin: Herr Prokopenko, Ukrainer, war Kurier und hatte weder Einblick in den Kundenkreis im Sinne einer engen Kundenbindung noch in Geschäftsgeheimnisse. Ein Konkurrenzverbot ist dann gar nicht verbindlich; zudem ist es für einen Kurier mit diesem Lohn übermässig. Er soll die neue Stelle antreten und uns den Vertrag schicken."
+  ],
+  "expected": [
+    {
+      "text": "Zürichsee Express Logistik AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Mykhailo Prokopenko",
+      "type": "PERSON"
+    },
+    {
+      "text": "Rapperswil",
+      "type": "CITY"
+    },
+    {
+      "text": "12. Januar 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Prokopenko",
+      "type": "PERSON"
+    },
+    {
+      "text": "1. Februar 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Seedamm Kurier GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "CHF 20'000.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Andrea Hollenstein",
+      "type": "PERSON"
+    },
+    {
+      "text": "ZEL",
+      "type": "ORG_ABBREVIATION"
+    },
+    {
+      "text": "Ukrainer",
+      "type": "NATIONALITY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 29,
+        "text": "Zürichsee Express Logistik AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 54,
+        "end": 73,
+        "text": "Mykhailo Prokopenko",
+        "type": "PERSON"
+      },
+      {
+        "start": 75,
+        "end": 85,
+        "text": "Rapperswil",
+        "type": "CITY"
+      },
+      {
+        "start": 87,
+        "end": 102,
+        "text": "12. Januar 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 141,
+        "end": 151,
+        "text": "Prokopenko",
+        "type": "PERSON"
+      },
+      {
+        "start": 184,
+        "end": 199,
+        "text": "1. Februar 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 208,
+        "end": 227,
+        "text": "Seedamm Kurier GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 360,
+        "end": 372,
+        "text": "CHF 20'000.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 436,
+        "end": 454,
+        "text": "Andrea Hollenstein",
+        "type": "PERSON"
+      },
+      {
+        "start": 455,
+        "end": 458,
+        "text": "ZEL",
+        "type": "ORG_ABBREVIATION"
+      }
+    ],
+    [
+      {
+        "start": 26,
+        "end": 36,
+        "text": "Prokopenko",
+        "type": "PERSON"
+      },
+      {
+        "start": 38,
+        "end": 46,
+        "text": "Ukrainer",
+        "type": "NATIONALITY"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "name": "train-e-083",
+  "description": "Dishwasher without payslips or contract, two-sentence note, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "Klever Chiriboga aus Ecuador wäscht seit acht Monaten im Restaurant Seehof in Zug ab, ohne Vertrag und ohne eine einzige Lohnabrechnung. Am 28.4.2025 bekam er wie immer CHF 2'200 in bar von Herrn Theo Hürlimann."
+  ],
+  "expected": [
+    {
+      "text": "Klever Chiriboga",
+      "type": "PERSON"
+    },
+    {
+      "text": "Ecuador",
+      "type": "COUNTRY"
+    },
+    {
+      "text": "Restaurant Seehof",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Zug",
+      "type": "CITY"
+    },
+    {
+      "text": "28.4.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 2'200",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Theo Hürlimann",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 16,
+        "text": "Klever Chiriboga",
+        "type": "PERSON"
+      },
+      {
+        "start": 21,
+        "end": 28,
+        "text": "Ecuador",
+        "type": "COUNTRY"
+      },
+      {
+        "start": 57,
+        "end": 74,
+        "text": "Restaurant Seehof",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 78,
+        "end": 81,
+        "text": "Zug",
+        "type": "CITY"
+      },
+      {
+        "start": 140,
+        "end": 149,
+        "text": "28.4.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 169,
+        "end": 178,
+        "text": "CHF 2'200",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 196,
+        "end": 210,
+        "text": "Theo Hürlimann",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

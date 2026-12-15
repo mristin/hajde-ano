@@ -1,0 +1,93 @@
+{
+  "name": "test-e-054",
+  "description": "Pizza delivery driver using his own car without reimbursement, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "Kurznotiz Telefonberatung 21.04.2026: Herr Saif Al-Obaidi (Iraker) liefert abends Pizzas für den Lieferdienst „Napoli Blitz“ der Calabrese Food GmbH in Emmenbrücke, mit seinem eigenen Auto. Benzin, Parkbussen und den Service zahlt er selbst, Spesen gibt es keine; im Monat kommen so rund Fr. 450 Kosten zusammen. Herr Al-Obaidi bringt am Montag Fahrtenliste und Lohnblätter vorbei."
+  ],
+  "expected": [
+    {
+      "text": "21.04.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Saif Al-Obaidi",
+      "type": "PERSON"
+    },
+    {
+      "text": "Iraker",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Napoli Blitz",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Calabrese Food GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Emmenbrücke",
+      "type": "CITY"
+    },
+    {
+      "text": "Fr. 450",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Al-Obaidi",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 26,
+        "end": 36,
+        "text": "21.04.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 43,
+        "end": 57,
+        "text": "Saif Al-Obaidi",
+        "type": "PERSON"
+      },
+      {
+        "start": 59,
+        "end": 65,
+        "text": "Iraker",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 111,
+        "end": 123,
+        "text": "Napoli Blitz",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 129,
+        "end": 148,
+        "text": "Calabrese Food GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 152,
+        "end": 163,
+        "text": "Emmenbrücke",
+        "type": "CITY"
+      },
+      {
+        "start": 288,
+        "end": 295,
+        "text": "Fr. 450",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 318,
+        "end": 327,
+        "text": "Al-Obaidi",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

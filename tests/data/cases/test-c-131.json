@@ -1,0 +1,93 @@
+{
+  "name": "test-c-131",
+  "description": "Half the wage paid in cash with a payslip for half the workload and card tips kept, Gastro, Kriens. Written by hand, all data is fictional.",
+  "documents": [
+    "Von: janine.kowalski@example.de\nBetreff: Trinkgeld und Bargeld\n\nHallo zusammen\nIch bin Deutsche, 26, und arbeite seit August 2025 im Service im Café-Bar Schweighof in Kriens. Ich arbeite voll, aber auf der Lohnabrechnung steht ein Pensum von 50 % und nur die Hälfte vom Lohn, CHF 2'150.–. Die andere Hälfte gibt mir der Chef, Herr Ćosić, am Monatsende bar in einem Couvert. Ich habe Angst, dass ich so später weniger AHV und Pensionskasse habe, und bei Krankheit bekomme ich nur die Hälfte, oder?\nAusserdem behält er das Kartentrinkgeld für „Kassendifferenzen“.\nViele Grüsse\nJanine Kowalski"
+  ],
+  "expected": [
+    {
+      "text": "janine.kowalski@example.de",
+      "type": "EMAIL"
+    },
+    {
+      "text": "Deutsche",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "August 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Café-Bar Schweighof",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Kriens",
+      "type": "CITY"
+    },
+    {
+      "text": "CHF 2'150.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Ćosić",
+      "type": "PERSON"
+    },
+    {
+      "text": "Janine Kowalski",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 5,
+        "end": 31,
+        "text": "janine.kowalski@example.de",
+        "type": "EMAIL"
+      },
+      {
+        "start": 87,
+        "end": 95,
+        "text": "Deutsche",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 118,
+        "end": 129,
+        "text": "August 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 144,
+        "end": 163,
+        "text": "Café-Bar Schweighof",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 167,
+        "end": 173,
+        "text": "Kriens",
+        "type": "CITY"
+      },
+      {
+        "start": 276,
+        "end": 287,
+        "text": "CHF 2'150.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 331,
+        "end": 336,
+        "text": "Ćosić",
+        "type": "PERSON"
+      },
+      {
+        "start": 575,
+        "end": 590,
+        "text": "Janine Kowalski",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

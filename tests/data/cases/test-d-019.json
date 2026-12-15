@@ -1,0 +1,219 @@
+{
+  "name": "test-d-019",
+  "description": "Truck driver's overtime not recorded and pressure through the residence permit, interview minutes, Logistik, Delémont. Written by hand, all data is fictional.",
+  "documents": [
+    "Procès-verbal d'audition – Syna, secrétariat de Delémont\nDate : 26 août 2026\nPersonne entendue : M. Joaquim Belchior Tavares, chauffeur poids lourd, né le 9 novembre 1979, domicilié rue de la Maltière 3, 2800 Delémont\nEmployeur : Transports Rérat & Fils SA, Courroux\n\nQ : Depuis quand travaillez-vous chez Rérat ?\nR : Depuis le 3 mars 2022. Avant, j'étais à Leiria, au Portugal.\nQ : Quels sont vos horaires ?\nR : Je pars à 4 h pour Bâle ou Bienne, je rentre vers 18 h ou 19 h. Le tachygraphe le montre. Mais sur la fiche ils mettent toujours 42 heures.\nQ : Avez-vous réclamé ?\nR : Oui, en juin. M. Lionel Rérat, le fils, m'a répondu que mon permis B doit être renouvelé l'an prochain et que « le Service de la population demande toujours l'avis du patron ». Je l'ai pris comme une menace.\nQ : Avez-vous des preuves ?\nR : J'ai les copies des disques et des photos de l'écran. Mon collègue Hélder a les mêmes problèmes.\n\nLu et approuvé : J. Belchior Tavares\nSecrétaire syndicale : Myriam Chételat"
+  ],
+  "expected": [
+    {
+      "text": "Syna",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Delémont",
+      "type": "CITY"
+    },
+    {
+      "text": "26 août 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Joaquim Belchior Tavares",
+      "type": "PERSON"
+    },
+    {
+      "text": "9 novembre 1979",
+      "type": "DATE_OF_BIRTH"
+    },
+    {
+      "text": "rue de la Maltière 3",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "2800",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Transports Rérat & Fils SA",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Courroux",
+      "type": "CITY"
+    },
+    {
+      "text": "Rérat",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "3 mars 2022",
+      "type": "DATE"
+    },
+    {
+      "text": "Leiria",
+      "type": "CITY"
+    },
+    {
+      "text": "Portugal",
+      "type": "COUNTRY"
+    },
+    {
+      "text": "Bâle",
+      "type": "CITY"
+    },
+    {
+      "text": "Bienne",
+      "type": "CITY"
+    },
+    {
+      "text": "Lionel Rérat",
+      "type": "PERSON"
+    },
+    {
+      "text": "Service de la population",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "Hélder",
+      "type": "PERSON"
+    },
+    {
+      "text": "J. Belchior Tavares",
+      "type": "PERSON"
+    },
+    {
+      "text": "Myriam Chételat",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 27,
+        "end": 31,
+        "text": "Syna",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 48,
+        "end": 56,
+        "text": "Delémont",
+        "type": "CITY"
+      },
+      {
+        "start": 64,
+        "end": 76,
+        "text": "26 août 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 100,
+        "end": 124,
+        "text": "Joaquim Belchior Tavares",
+        "type": "PERSON"
+      },
+      {
+        "start": 155,
+        "end": 170,
+        "text": "9 novembre 1979",
+        "type": "DATE_OF_BIRTH"
+      },
+      {
+        "start": 182,
+        "end": 202,
+        "text": "rue de la Maltière 3",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 204,
+        "end": 208,
+        "text": "2800",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 209,
+        "end": 217,
+        "text": "Delémont",
+        "type": "CITY"
+      },
+      {
+        "start": 230,
+        "end": 256,
+        "text": "Transports Rérat & Fils SA",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 258,
+        "end": 266,
+        "text": "Courroux",
+        "type": "CITY"
+      },
+      {
+        "start": 306,
+        "end": 311,
+        "text": "Rérat",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 328,
+        "end": 339,
+        "text": "3 mars 2022",
+        "type": "DATE"
+      },
+      {
+        "start": 358,
+        "end": 364,
+        "text": "Leiria",
+        "type": "CITY"
+      },
+      {
+        "start": 369,
+        "end": 377,
+        "text": "Portugal",
+        "type": "COUNTRY"
+      },
+      {
+        "start": 432,
+        "end": 436,
+        "text": "Bâle",
+        "type": "CITY"
+      },
+      {
+        "start": 440,
+        "end": 446,
+        "text": "Bienne",
+        "type": "CITY"
+      },
+      {
+        "start": 598,
+        "end": 610,
+        "text": "Lionel Rérat",
+        "type": "PERSON"
+      },
+      {
+        "start": 696,
+        "end": 720,
+        "text": "Service de la population",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 888,
+        "end": 894,
+        "text": "Hélder",
+        "type": "PERSON"
+      },
+      {
+        "start": 936,
+        "end": 955,
+        "text": "J. Belchior Tavares",
+        "type": "PERSON"
+      },
+      {
+        "start": 979,
+        "end": 994,
+        "text": "Myriam Chételat",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

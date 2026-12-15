@@ -1,0 +1,63 @@
+{
+  "name": "test-d-142",
+  "description": "Bicycle courier paid only for transport time, waiting time unpaid, Logistik, Bern. Written by hand, all data is fictional.",
+  "documents": [
+    "Herr Rodrigo Paixão Nunes, Velokurier bei der Aare Velokurier GmbH in Bern, wird nur für die Zeit bezahlt, in der er tatsächlich eine Sendung transportiert; die Wartezeit im Kurierlokal – oft drei Stunden pro Tag – bleibt unbezahlt. Im Oktober 2026 kam er so auf Fr. 1'980.– brutto."
+  ],
+  "expected": [
+    {
+      "text": "Rodrigo Paixão Nunes",
+      "type": "PERSON"
+    },
+    {
+      "text": "Aare Velokurier GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Bern",
+      "type": "CITY"
+    },
+    {
+      "text": "Oktober 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Fr. 1'980.–",
+      "type": "AMOUNT"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 5,
+        "end": 25,
+        "text": "Rodrigo Paixão Nunes",
+        "type": "PERSON"
+      },
+      {
+        "start": 46,
+        "end": 66,
+        "text": "Aare Velokurier GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 70,
+        "end": 74,
+        "text": "Bern",
+        "type": "CITY"
+      },
+      {
+        "start": 236,
+        "end": 248,
+        "text": "Oktober 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 263,
+        "end": 274,
+        "text": "Fr. 1'980.–",
+        "type": "AMOUNT"
+      }
+    ]
+  ]
+}

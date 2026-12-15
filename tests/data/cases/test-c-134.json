@@ -1,0 +1,126 @@
+{
+  "name": "test-c-134",
+  "description": "Unpaid training week and uniform costs deducted from a waitress, Gastro, Engelberg. Written by hand, all data is fictional.",
+  "documents": [
+    "Sehr geehrte Frau Hess\nIch habe meine erste Lohnabrechnung vom Hotel Eugenisee bekommen. Die erste Woche, vom 1. bis 7. Dezember 2025, ist nicht bezahlt, weil „Einarbeitung“. Ich habe aber schon voll im Service gearbeitet, auch am Wochenende. Im Vertrag steht Arbeitsbeginn 1. Dezember 2025.\nAusserdem sind CHF 180.– für Bluse, Hose und Schürze abgezogen. Diese Kleider muss ich tragen, ich habe sie nicht gewählt.\nBitte korrigieren Sie die Abrechnung.\nFreundliche Grüsse\nBohdana Fedoriv",
+    "Notiz der Beraterin, Unia Zentralschweiz: Frau Fedoriv, Ukrainerin, Status S, Serviceangestellte bei der Eugenisee Hospitality AG in Engelberg. Einarbeitungszeit ist Arbeitszeit. Vorgeschriebene Berufskleidung ist von der Arbeitgeberin zu stellen. Wenn keine Korrektur bis Ende Januar: Brief von uns."
+  ],
+  "expected": [
+    {
+      "text": "Hess",
+      "type": "PERSON"
+    },
+    {
+      "text": "Hotel Eugenisee",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "7. Dezember 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "1. Dezember 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 180.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Bohdana Fedoriv",
+      "type": "PERSON"
+    },
+    {
+      "text": "Unia Zentralschweiz",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Fedoriv",
+      "type": "PERSON"
+    },
+    {
+      "text": "Ukrainerin",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Eugenisee Hospitality AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Engelberg",
+      "type": "CITY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 18,
+        "end": 22,
+        "text": "Hess",
+        "type": "PERSON"
+      },
+      {
+        "start": 63,
+        "end": 78,
+        "text": "Hotel Eugenisee",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 117,
+        "end": 133,
+        "text": "7. Dezember 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 274,
+        "end": 290,
+        "text": "1. Dezember 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 307,
+        "end": 316,
+        "text": "CHF 180.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 472,
+        "end": 487,
+        "text": "Bohdana Fedoriv",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 21,
+        "end": 40,
+        "text": "Unia Zentralschweiz",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 47,
+        "end": 54,
+        "text": "Fedoriv",
+        "type": "PERSON"
+      },
+      {
+        "start": 56,
+        "end": 66,
+        "text": "Ukrainerin",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 105,
+        "end": 129,
+        "text": "Eugenisee Hospitality AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 133,
+        "end": 142,
+        "text": "Engelberg",
+        "type": "CITY"
+      }
+    ]
+  ]
+}

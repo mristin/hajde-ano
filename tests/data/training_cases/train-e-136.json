@@ -1,0 +1,204 @@
+{
+  "name": "train-e-136",
+  "description": "Cleaning boss who is also the landlord threatens eviction over a late rent payment caused by his own late wage, chat and advice note, Reinigung. Written by hand, all data is fictional.",
+  "documents": [
+    "[05.11.25 19:02] Herr Baltensperger: Joy, Miete November fehlt. Bis Freitag oder du bist draussen\n[05.11.25 19:10] Joy Adebayo: Herr Baltensperger, der Lohn Oktober ist noch nicht auf meinem Konto. Wie soll ich Miete zahlen?\n[05.11.25 19:11] Herr Baltensperger: Das eine hat mit dem anderen nichts zu tun\n[05.11.25 19:15] Joy Adebayo: Sie sind Chef und Vermieter, beides von Ihnen",
+    "Beratungsnotiz Mieterinnen- und Mieterverband Zürich, Sprechstunde Wetzikon, 7.11.2025:\nFrau Joy Adebayo, nigerianische Staatsangehörige, Reinigerin bei der Oberland Hygiene Service GmbH (Inhaber Peter Baltensperger), mietet von diesem privat eine 2-Zimmer-Wohnung an der Bahnhofstrasse 140 in Wetzikon, CHF 1'350.–. Der Oktoberlohn (ca. CHF 3'200.–) ist ausstehend. Bei Zahlungsrückstand muss der Vermieter schriftlich mit 30 Tagen Frist mahnen, bevor er kündigen kann; eine Drohung per WhatsApp genügt nicht. Gleichzeitig Lohn bei der Unia einfordern lassen."
+  ],
+  "expected": [
+    {
+      "text": "05.11.25",
+      "type": "DATE"
+    },
+    {
+      "text": "Baltensperger",
+      "type": "PERSON"
+    },
+    {
+      "text": "Joy",
+      "type": "PERSON"
+    },
+    {
+      "text": "Joy Adebayo",
+      "type": "PERSON"
+    },
+    {
+      "text": "Mieterinnen- und Mieterverband Zürich",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Wetzikon",
+      "type": "CITY"
+    },
+    {
+      "text": "7.11.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "nigerianische",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Oberland Hygiene Service GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Peter Baltensperger",
+      "type": "PERSON"
+    },
+    {
+      "text": "Bahnhofstrasse 140",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "CHF 1'350.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 3'200.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Unia",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 1,
+        "end": 9,
+        "text": "05.11.25",
+        "type": "DATE"
+      },
+      {
+        "start": 22,
+        "end": 35,
+        "text": "Baltensperger",
+        "type": "PERSON"
+      },
+      {
+        "start": 37,
+        "end": 40,
+        "text": "Joy",
+        "type": "PERSON"
+      },
+      {
+        "start": 99,
+        "end": 107,
+        "text": "05.11.25",
+        "type": "DATE"
+      },
+      {
+        "start": 115,
+        "end": 126,
+        "text": "Joy Adebayo",
+        "type": "PERSON"
+      },
+      {
+        "start": 133,
+        "end": 146,
+        "text": "Baltensperger",
+        "type": "PERSON"
+      },
+      {
+        "start": 226,
+        "end": 234,
+        "text": "05.11.25",
+        "type": "DATE"
+      },
+      {
+        "start": 247,
+        "end": 260,
+        "text": "Baltensperger",
+        "type": "PERSON"
+      },
+      {
+        "start": 306,
+        "end": 314,
+        "text": "05.11.25",
+        "type": "DATE"
+      },
+      {
+        "start": 322,
+        "end": 333,
+        "text": "Joy Adebayo",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 15,
+        "end": 52,
+        "text": "Mieterinnen- und Mieterverband Zürich",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 67,
+        "end": 75,
+        "text": "Wetzikon",
+        "type": "CITY"
+      },
+      {
+        "start": 77,
+        "end": 86,
+        "text": "7.11.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 93,
+        "end": 104,
+        "text": "Joy Adebayo",
+        "type": "PERSON"
+      },
+      {
+        "start": 106,
+        "end": 119,
+        "text": "nigerianische",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 157,
+        "end": 186,
+        "text": "Oberland Hygiene Service GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 196,
+        "end": 215,
+        "text": "Peter Baltensperger",
+        "type": "PERSON"
+      },
+      {
+        "start": 272,
+        "end": 290,
+        "text": "Bahnhofstrasse 140",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 294,
+        "end": 302,
+        "text": "Wetzikon",
+        "type": "CITY"
+      },
+      {
+        "start": 304,
+        "end": 315,
+        "text": "CHF 1'350.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 338,
+        "end": 349,
+        "text": "CHF 3'200.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 537,
+        "end": 541,
+        "text": "Unia",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

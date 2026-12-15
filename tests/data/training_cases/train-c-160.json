@@ -1,0 +1,166 @@
+{
+  "name": "train-c-160",
+  "description": "Hotel deducts tourist tax for a resident employee's staff room, Gastro, Mietschutz. Written by hand, all data is fictional.",
+  "documents": [
+    "[02.01.26 19:44] Jefferson: Herr Brantschen, auf Lohn steht neu Abzug 'Kurtaxe Personalzimmer' Fr. 2.50 pro Nacht, das ist Fr. 77.50 für Dezember?? Ich bin nicht Tourist, ich arbeite hier!\n[02.01.26 20:15] Brantschen: Die Gemeinde verlangt das für alle Übernachtungen in Beherbergungsbetrieben.\n[02.01.26 20:17] Jefferson: Aber ich habe Wohnsitz angemeldet in Zermatt, Einwohnerkontrolle hat gesagt ich bin Einwohner.",
+    "Notiz: Jefferson Quiñónez, Ecuador, Commis de cuisine im Hotel Zmutt-Lodge, Betreiberin Brantschen Hotels AG. Wohnsitz in Zermatt angemeldet seit 1.12.2025. Wer in der Gemeinde Wohnsitz hat, schuldet keine Kurtaxe → Abzug von CHF 77.50 zurückfordern, Bestätigung der Einwohnerkontrolle beilegen."
+  ],
+  "expected": [
+    {
+      "text": "02.01.26",
+      "type": "DATE"
+    },
+    {
+      "text": "Jefferson",
+      "type": "PERSON"
+    },
+    {
+      "text": "Brantschen",
+      "type": "PERSON"
+    },
+    {
+      "text": "Fr. 2.50",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Fr. 77.50",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Zermatt",
+      "type": "CITY"
+    },
+    {
+      "text": "Jefferson Quiñónez",
+      "type": "PERSON"
+    },
+    {
+      "text": "Ecuador",
+      "type": "COUNTRY"
+    },
+    {
+      "text": "Hotel Zmutt-Lodge",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Brantschen Hotels AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "1.12.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 77.50",
+      "type": "AMOUNT"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 1,
+        "end": 9,
+        "text": "02.01.26",
+        "type": "DATE"
+      },
+      {
+        "start": 17,
+        "end": 26,
+        "text": "Jefferson",
+        "type": "PERSON"
+      },
+      {
+        "start": 33,
+        "end": 43,
+        "text": "Brantschen",
+        "type": "PERSON"
+      },
+      {
+        "start": 95,
+        "end": 103,
+        "text": "Fr. 2.50",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 123,
+        "end": 132,
+        "text": "Fr. 77.50",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 190,
+        "end": 198,
+        "text": "02.01.26",
+        "type": "DATE"
+      },
+      {
+        "start": 206,
+        "end": 216,
+        "text": "Brantschen",
+        "type": "PERSON"
+      },
+      {
+        "start": 296,
+        "end": 304,
+        "text": "02.01.26",
+        "type": "DATE"
+      },
+      {
+        "start": 312,
+        "end": 321,
+        "text": "Jefferson",
+        "type": "PERSON"
+      },
+      {
+        "start": 360,
+        "end": 367,
+        "text": "Zermatt",
+        "type": "CITY"
+      }
+    ],
+    [
+      {
+        "start": 7,
+        "end": 25,
+        "text": "Jefferson Quiñónez",
+        "type": "PERSON"
+      },
+      {
+        "start": 27,
+        "end": 34,
+        "text": "Ecuador",
+        "type": "COUNTRY"
+      },
+      {
+        "start": 57,
+        "end": 74,
+        "text": "Hotel Zmutt-Lodge",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 88,
+        "end": 108,
+        "text": "Brantschen Hotels AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 122,
+        "end": 129,
+        "text": "Zermatt",
+        "type": "CITY"
+      },
+      {
+        "start": 146,
+        "end": 155,
+        "text": "1.12.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 226,
+        "end": 235,
+        "text": "CHF 77.50",
+        "type": "AMOUNT"
+      }
+    ]
+  ]
+}

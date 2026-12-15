@@ -1,0 +1,225 @@
+{
+  "name": "test-c-031",
+  "description": "Last month's wage, untaken holidays and room charged after moving out, seasonal waitress, Gastro, Engelberg. Written by hand, all data is fictional.",
+  "documents": [
+    "Von: ainhoa.garmendia@example.es\nAn: personal@truebseeblick.example.ch\nDatum: 2. Mai 2025\n\nHola Frau Christen\nDie Saison ist fertig und ich habe meinen Lohn von April noch nicht bekommen. Auch die Ferien, die ich nicht nehmen konnte (8 Tage), sind nicht bezahlt. Ausserdem sehe ich auf der letzten Abrechnung Abzug Zimmer für den ganzen April, aber ich bin am 13. April ausgezogen, weil Sie gesagt haben, das Zimmer braucht der neue Koch. Bitte korrigieren.\nSaludos, Ainhoa",
+    "Liebe Ainhoa\nDer Aprillohn wird mit der Schlussabrechnung Ende Mai ausbezahlt. Die Ferien wurden laut unseren Unterlagen bezogen (Zimmerstunden). Das Zimmer wird monatlich verrechnet, so steht es in der Hausordnung.\nFreundliche Grüsse\nSabine Christen, Personalbüro Hotel Trübseeblick",
+    "Notiz Unia Zentralschweiz, 9.5.2025: Ainhoa Garmendia Zubiri, Spanierin, Saisonvertrag vom 15.12.2024 bis 15.04.2025 als Serviceangestellte bei der Trübseeblick Hotel AG, Engelberg. Zimmerstunden sind Pausen zwischen den Diensten und keine Ferien. Der Lohn ist mit dem Ende des Arbeitsverhältnisses fällig, nicht erst Ende Mai. Forderung: Lohn April CHF 3'890.–, 8 Ferientage CHF 1'196.–, Zimmerabzug ab 14.4. anteilig CHF 285.–."
+  ],
+  "expected": [
+    {
+      "text": "ainhoa.garmendia@example.es",
+      "type": "EMAIL"
+    },
+    {
+      "text": "personal@truebseeblick.example.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "2. Mai 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Christen",
+      "type": "PERSON"
+    },
+    {
+      "text": "13. April",
+      "type": "DATE"
+    },
+    {
+      "text": "Ainhoa",
+      "type": "PERSON"
+    },
+    {
+      "text": "Sabine Christen",
+      "type": "PERSON"
+    },
+    {
+      "text": "Hotel Trübseeblick",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Unia Zentralschweiz",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "9.5.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Ainhoa Garmendia Zubiri",
+      "type": "PERSON"
+    },
+    {
+      "text": "Spanierin",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "15.12.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "15.04.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Trübseeblick Hotel AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Engelberg",
+      "type": "CITY"
+    },
+    {
+      "text": "CHF 3'890.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 1'196.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "14.4.",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 285.–",
+      "type": "AMOUNT"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 5,
+        "end": 32,
+        "text": "ainhoa.garmendia@example.es",
+        "type": "EMAIL"
+      },
+      {
+        "start": 37,
+        "end": 70,
+        "text": "personal@truebseeblick.example.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 78,
+        "end": 89,
+        "text": "2. Mai 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 101,
+        "end": 109,
+        "text": "Christen",
+        "type": "PERSON"
+      },
+      {
+        "start": 360,
+        "end": 369,
+        "text": "13. April",
+        "type": "DATE"
+      },
+      {
+        "start": 467,
+        "end": 473,
+        "text": "Ainhoa",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 6,
+        "end": 12,
+        "text": "Ainhoa",
+        "type": "PERSON"
+      },
+      {
+        "start": 235,
+        "end": 250,
+        "text": "Sabine Christen",
+        "type": "PERSON"
+      },
+      {
+        "start": 265,
+        "end": 283,
+        "text": "Hotel Trübseeblick",
+        "type": "ORGANIZATION"
+      }
+    ],
+    [
+      {
+        "start": 6,
+        "end": 25,
+        "text": "Unia Zentralschweiz",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 27,
+        "end": 35,
+        "text": "9.5.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 37,
+        "end": 60,
+        "text": "Ainhoa Garmendia Zubiri",
+        "type": "PERSON"
+      },
+      {
+        "start": 62,
+        "end": 71,
+        "text": "Spanierin",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 91,
+        "end": 101,
+        "text": "15.12.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 106,
+        "end": 116,
+        "text": "15.04.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 148,
+        "end": 169,
+        "text": "Trübseeblick Hotel AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 171,
+        "end": 180,
+        "text": "Engelberg",
+        "type": "CITY"
+      },
+      {
+        "start": 350,
+        "end": 361,
+        "text": "CHF 3'890.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 376,
+        "end": 387,
+        "text": "CHF 1'196.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 404,
+        "end": 409,
+        "text": "14.4.",
+        "type": "DATE"
+      },
+      {
+        "start": 419,
+        "end": 428,
+        "text": "CHF 285.–",
+        "type": "AMOUNT"
+      }
+    ]
+  ]
+}

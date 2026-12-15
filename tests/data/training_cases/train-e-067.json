@@ -1,0 +1,93 @@
+{
+  "name": "train-e-067",
+  "description": "Former employer starts debt collection against a cleaner for alleged damage, worker's own message, Reinigung. Written by hand, all data is fictional.",
+  "documents": [
+    "Grüezi, ich bin Azra Mehmedović, ich habe bis Sommer gearbeitet bei Putzteam Zollinger GmbH in Dübendorf. Jetzt ich habe bekommen Zahlungsbefehl von Betreibungsamt Dübendorf, Nummer 2511873, für 2'480 Franken. Grund steht «Schadenersatz Parkett». Ich habe nie kaputt gemacht! Frau Zollinger hat gesagt wenn ich nicht zahle sie sagt Migrationsamt. Ich habe schon Rechtsvorschlag gemacht am 9.10. bei Post. Ist richtig? Muss ich noch was machen?"
+  ],
+  "expected": [
+    {
+      "text": "Azra Mehmedović",
+      "type": "PERSON"
+    },
+    {
+      "text": "Putzteam Zollinger GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Dübendorf",
+      "type": "CITY"
+    },
+    {
+      "text": "Betreibungsamt Dübendorf",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "2511873",
+      "type": "DEBT_COLLECTION_REF"
+    },
+    {
+      "text": "2'480 Franken",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Zollinger",
+      "type": "PERSON"
+    },
+    {
+      "text": "9.10.",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 16,
+        "end": 31,
+        "text": "Azra Mehmedović",
+        "type": "PERSON"
+      },
+      {
+        "start": 68,
+        "end": 91,
+        "text": "Putzteam Zollinger GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 95,
+        "end": 104,
+        "text": "Dübendorf",
+        "type": "CITY"
+      },
+      {
+        "start": 149,
+        "end": 173,
+        "text": "Betreibungsamt Dübendorf",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 182,
+        "end": 189,
+        "text": "2511873",
+        "type": "DEBT_COLLECTION_REF"
+      },
+      {
+        "start": 195,
+        "end": 208,
+        "text": "2'480 Franken",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 281,
+        "end": 290,
+        "text": "Zollinger",
+        "type": "PERSON"
+      },
+      {
+        "start": 389,
+        "end": 394,
+        "text": "9.10.",
+        "type": "DATE"
+      }
+    ]
+  ]
+}

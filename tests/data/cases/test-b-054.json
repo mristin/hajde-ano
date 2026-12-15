@@ -1,0 +1,93 @@
+{
+  "name": "test-b-054",
+  "description": "Pastry chef waits months for a reference letter, short note, Gastro, Muttenz. Written by hand, all data is fictional.",
+  "documents": [
+    "Johanna Liebscher, Konditorin aus Leipzig, hat die Confiserie Wartenbergblick in Muttenz am 31. März verlassen und wartet seit acht Monaten auf ihr Arbeitszeugnis. Inhaber Bruno Strub antwortet auf ihre Mails (johanna.liebscher@example.de) nicht mehr; sie bewirbt sich in Dresden und braucht das Zeugnis dringend."
+  ],
+  "expected": [
+    {
+      "text": "Johanna Liebscher",
+      "type": "PERSON"
+    },
+    {
+      "text": "Leipzig",
+      "type": "CITY"
+    },
+    {
+      "text": "Confiserie Wartenbergblick",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Muttenz",
+      "type": "CITY"
+    },
+    {
+      "text": "31. März",
+      "type": "DATE"
+    },
+    {
+      "text": "Bruno Strub",
+      "type": "PERSON"
+    },
+    {
+      "text": "johanna.liebscher@example.de",
+      "type": "EMAIL"
+    },
+    {
+      "text": "Dresden",
+      "type": "CITY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 17,
+        "text": "Johanna Liebscher",
+        "type": "PERSON"
+      },
+      {
+        "start": 34,
+        "end": 41,
+        "text": "Leipzig",
+        "type": "CITY"
+      },
+      {
+        "start": 51,
+        "end": 77,
+        "text": "Confiserie Wartenbergblick",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 81,
+        "end": 88,
+        "text": "Muttenz",
+        "type": "CITY"
+      },
+      {
+        "start": 92,
+        "end": 100,
+        "text": "31. März",
+        "type": "DATE"
+      },
+      {
+        "start": 172,
+        "end": 183,
+        "text": "Bruno Strub",
+        "type": "PERSON"
+      },
+      {
+        "start": 210,
+        "end": 238,
+        "text": "johanna.liebscher@example.de",
+        "type": "EMAIL"
+      },
+      {
+        "start": 272,
+        "end": 279,
+        "text": "Dresden",
+        "type": "CITY"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "name": "train-e-100",
+  "description": "Cleaner dismissed while on holiday abroad, short note, Reinigung. Written by hand, all data is fictional.",
+  "documents": [
+    "Frau Sabine Köhler (deutsche Staatsangehörige) fand nach ihren Ferien am 25.8.2025 die Kündigung der Munotglanz AG im Briefkasten, eingeschrieben zugestellt am 4.8., als sie in Hamburg war. Die Monatsfrist für die Einsprache sei damit «längst abgelaufen», meint Geschäftsführer Beat Ritzmann."
+  ],
+  "expected": [
+    {
+      "text": "Sabine Köhler",
+      "type": "PERSON"
+    },
+    {
+      "text": "deutsche",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "25.8.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Munotglanz AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "4.8.",
+      "type": "DATE"
+    },
+    {
+      "text": "Hamburg",
+      "type": "CITY"
+    },
+    {
+      "text": "Beat Ritzmann",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 5,
+        "end": 18,
+        "text": "Sabine Köhler",
+        "type": "PERSON"
+      },
+      {
+        "start": 20,
+        "end": 28,
+        "text": "deutsche",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 73,
+        "end": 82,
+        "text": "25.8.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 101,
+        "end": 114,
+        "text": "Munotglanz AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 160,
+        "end": 164,
+        "text": "4.8.",
+        "type": "DATE"
+      },
+      {
+        "start": 177,
+        "end": 184,
+        "text": "Hamburg",
+        "type": "CITY"
+      },
+      {
+        "start": 278,
+        "end": 291,
+        "text": "Beat Ritzmann",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

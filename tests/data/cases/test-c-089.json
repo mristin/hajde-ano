@@ -1,0 +1,149 @@
+{
+  "name": "test-c-089",
+  "description": "Broken heating in a flat rented from the cleaning employer, defect notice, Reinigung, Bellinzona, Italian. Written by hand, all data is fictional.",
+  "documents": [
+    "Bellinzona, 12 dicembre 2025\n\nSpett.\nBrillo Ticino SA\nVia Lugano 15\n6500 Bellinzona\n\nOggetto: appartamento in Via Mirasole 8, riscaldamento guasto\n\nEgregio signor Rezzonico,\nabito con mia figlia Polina nell'appartamento che la vostra ditta mi affitta dal 1° settembre 2024. Dal 20 novembre il riscaldamento non funziona e in camera ci sono 13 gradi. Le ho telefonato tre volte. Mi ha risposto che, se non mi va bene, posso lasciare il lavoro e l'appartamento.\nLe chiedo di riparare il riscaldamento entro il 19 dicembre 2025. Altrimenti depositerò l'affitto di fr. 1'250 presso l'ufficio designato e mi rivolgerò all'autorità di conciliazione.\n\nDistinti saluti\nHalyna Kovalchuk"
+  ],
+  "expected": [
+    {
+      "text": "Bellinzona",
+      "type": "CITY"
+    },
+    {
+      "text": "12 dicembre 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Brillo Ticino SA",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Via Lugano 15",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "6500",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Via Mirasole 8",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "Rezzonico",
+      "type": "PERSON"
+    },
+    {
+      "text": "Polina",
+      "type": "PERSON"
+    },
+    {
+      "text": "1° settembre 2024",
+      "type": "DATE"
+    },
+    {
+      "text": "20 novembre",
+      "type": "DATE"
+    },
+    {
+      "text": "19 dicembre 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "fr. 1'250",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Halyna Kovalchuk",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 10,
+        "text": "Bellinzona",
+        "type": "CITY"
+      },
+      {
+        "start": 12,
+        "end": 28,
+        "text": "12 dicembre 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 37,
+        "end": 53,
+        "text": "Brillo Ticino SA",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 54,
+        "end": 67,
+        "text": "Via Lugano 15",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 68,
+        "end": 72,
+        "text": "6500",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 73,
+        "end": 83,
+        "text": "Bellinzona",
+        "type": "CITY"
+      },
+      {
+        "start": 110,
+        "end": 124,
+        "text": "Via Mirasole 8",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 163,
+        "end": 172,
+        "text": "Rezzonico",
+        "type": "PERSON"
+      },
+      {
+        "start": 195,
+        "end": 201,
+        "text": "Polina",
+        "type": "PERSON"
+      },
+      {
+        "start": 255,
+        "end": 272,
+        "text": "1° settembre 2024",
+        "type": "DATE"
+      },
+      {
+        "start": 278,
+        "end": 289,
+        "text": "20 novembre",
+        "type": "DATE"
+      },
+      {
+        "start": 508,
+        "end": 524,
+        "text": "19 dicembre 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 561,
+        "end": 570,
+        "text": "fr. 1'250",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 661,
+        "end": 677,
+        "text": "Halyna Kovalchuk",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

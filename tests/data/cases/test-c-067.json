@@ -1,0 +1,166 @@
+{
+  "name": "test-c-067",
+  "description": "Cleaner dismissed after announcing her pregnancy, her own letter, Reinigung, Crans-Montana, French. Written by hand, all data is fictional.",
+  "documents": [
+    "Montana, le 4 février 2026\n\nMadame Duc,\n\nJ'ai reçu votre lettre du 30 janvier 2026 où vous me licenciez pour le 31 mars. Je vous ai dit le 26 janvier que je suis enceinte et j'ai le certificat du Dr Pralong. Je pense que ce licenciement n'est pas valable. Je veux continuer mon travail chez Propre-Sommet Sàrl, le nettoyage des résidences sur le Haut-Plateau, comme avant.\nMerci de me répondre par écrit.\n\nRalitsa Gencheva\nChemin des Barzettes 9\n3963 Crans-Montana",
+    "Note: lettre écrite avec l'aide de mon amie Mila, parce que mon français est encore faible. Copie envoyée à Unia, secrétariat de Sierre."
+  ],
+  "expected": [
+    {
+      "text": "Montana",
+      "type": "CITY"
+    },
+    {
+      "text": "4 février 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Duc",
+      "type": "PERSON"
+    },
+    {
+      "text": "30 janvier 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "31 mars",
+      "type": "DATE"
+    },
+    {
+      "text": "26 janvier",
+      "type": "DATE"
+    },
+    {
+      "text": "Pralong",
+      "type": "PERSON"
+    },
+    {
+      "text": "Propre-Sommet Sàrl",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Ralitsa Gencheva",
+      "type": "PERSON"
+    },
+    {
+      "text": "Chemin des Barzettes 9",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "3963",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Crans-Montana",
+      "type": "CITY"
+    },
+    {
+      "text": "Mila",
+      "type": "PERSON"
+    },
+    {
+      "text": "Unia",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Sierre",
+      "type": "CITY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 7,
+        "text": "Montana",
+        "type": "CITY"
+      },
+      {
+        "start": 12,
+        "end": 26,
+        "text": "4 février 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 35,
+        "end": 38,
+        "text": "Duc",
+        "type": "PERSON"
+      },
+      {
+        "start": 67,
+        "end": 82,
+        "text": "30 janvier 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 112,
+        "end": 119,
+        "text": "31 mars",
+        "type": "DATE"
+      },
+      {
+        "start": 139,
+        "end": 149,
+        "text": "26 janvier",
+        "type": "DATE"
+      },
+      {
+        "start": 199,
+        "end": 206,
+        "text": "Pralong",
+        "type": "PERSON"
+      },
+      {
+        "start": 291,
+        "end": 309,
+        "text": "Propre-Sommet Sàrl",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 406,
+        "end": 422,
+        "text": "Ralitsa Gencheva",
+        "type": "PERSON"
+      },
+      {
+        "start": 423,
+        "end": 445,
+        "text": "Chemin des Barzettes 9",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 446,
+        "end": 450,
+        "text": "3963",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 451,
+        "end": 464,
+        "text": "Crans-Montana",
+        "type": "CITY"
+      }
+    ],
+    [
+      {
+        "start": 44,
+        "end": 48,
+        "text": "Mila",
+        "type": "PERSON"
+      },
+      {
+        "start": 108,
+        "end": 112,
+        "text": "Unia",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 129,
+        "end": 135,
+        "text": "Sierre",
+        "type": "CITY"
+      }
+    ]
+  ]
+}

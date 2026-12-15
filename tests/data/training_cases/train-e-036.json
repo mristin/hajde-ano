@@ -1,0 +1,73 @@
+{
+  "name": "train-e-036",
+  "description": "Thirteenth salary withheld from a long-serving Swiss cleaner, two-sentence note, Reinigung. Written by hand, all data is fictional.",
+  "documents": [
+    "Frau Heidi Bär (63) arbeitet seit 2009 bei der Frei & Sonne Gebäudereinigung AG in Langenthal und hat für 2024 den 13. Monatslohn von CHF 3'310.– nicht erhalten. Herr Frei habe ihr am 20.12.2024 gesagt, sie solle «froh sein, in ihrem Alter noch Arbeit zu haben»."
+  ],
+  "expected": [
+    {
+      "text": "Heidi Bär",
+      "type": "PERSON"
+    },
+    {
+      "text": "Frei & Sonne Gebäudereinigung AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Langenthal",
+      "type": "CITY"
+    },
+    {
+      "text": "CHF 3'310.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Frei",
+      "type": "PERSON"
+    },
+    {
+      "text": "20.12.2024",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 5,
+        "end": 14,
+        "text": "Heidi Bär",
+        "type": "PERSON"
+      },
+      {
+        "start": 47,
+        "end": 79,
+        "text": "Frei & Sonne Gebäudereinigung AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 83,
+        "end": 93,
+        "text": "Langenthal",
+        "type": "CITY"
+      },
+      {
+        "start": 134,
+        "end": 145,
+        "text": "CHF 3'310.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 167,
+        "end": 171,
+        "text": "Frei",
+        "type": "PERSON"
+      },
+      {
+        "start": 184,
+        "end": 194,
+        "text": "20.12.2024",
+        "type": "DATE"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "name": "test-c-080",
+  "description": "Last month's wage unpaid at season end, hotel room cleaning, Reinigung, Saas-Fee. Written by hand, all data is fictional.",
+  "documents": [
+    "Kurzanruf 24.4.2026: Gladys Ccama, Peruanerin, Zimmerreinigung für die Mittaghorn Service GmbH in Saas-Fee. Der Lohn für April 2026 ist nicht bezahlt und der Chef, Herr Burgener, nimmt das Telefon nicht mehr ab; sie fliegt am 30.4. zurück nach Lima."
+  ],
+  "expected": [
+    {
+      "text": "24.4.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Gladys Ccama",
+      "type": "PERSON"
+    },
+    {
+      "text": "Peruanerin",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Mittaghorn Service GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Saas-Fee",
+      "type": "CITY"
+    },
+    {
+      "text": "April 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Burgener",
+      "type": "PERSON"
+    },
+    {
+      "text": "30.4.",
+      "type": "DATE"
+    },
+    {
+      "text": "Lima",
+      "type": "CITY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 10,
+        "end": 19,
+        "text": "24.4.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 21,
+        "end": 33,
+        "text": "Gladys Ccama",
+        "type": "PERSON"
+      },
+      {
+        "start": 35,
+        "end": 45,
+        "text": "Peruanerin",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 71,
+        "end": 94,
+        "text": "Mittaghorn Service GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 98,
+        "end": 106,
+        "text": "Saas-Fee",
+        "type": "CITY"
+      },
+      {
+        "start": 121,
+        "end": 131,
+        "text": "April 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 169,
+        "end": 177,
+        "text": "Burgener",
+        "type": "PERSON"
+      },
+      {
+        "start": 226,
+        "end": 231,
+        "text": "30.4.",
+        "type": "DATE"
+      },
+      {
+        "start": 244,
+        "end": 248,
+        "text": "Lima",
+        "type": "CITY"
+      }
+    ]
+  ]
+}

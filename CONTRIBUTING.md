@@ -19,7 +19,8 @@ src/
 tests/
   HajdeAno.Core.Tests/  Unit tests (no model needed)
   HajdeAno.Llm.Tests/   Integration tests with a 1 MB toy model (real llama.cpp)
-  data/cases/           Synthetic, annotated case descriptions
+  data/cases/           Synthetic, annotated case descriptions (test set)
+  data/training_cases/  Synthetic, annotated cases for training a detector
   data/models/          stories260K.gguf toy model (Git LFS)
 dev/
   continuous_integration/  precommit.py, check_offline.py, ruff.toml
@@ -30,6 +31,8 @@ dev/
   download_models.py       Download GGUF models (verified by SHA-256)
   publish.py               Publish and package for Windows, macOS and Linux
   make_screenshots.py      Render and optimize the README screenshots
+  add_spans.py             Validate annotated cases and add character-offset spans
+  augment_swiss_spelling.py  Add copies with names in Swiss spelling
 docs/                      Privacy architecture, benchmarks, screenshots
 ```
 
@@ -155,6 +158,27 @@ This measures recall per category on `tests/data/cases/`, plus run time and peak
 Add new synthetic cases as JSON files there. Each `expected` entry must occur verbatim in
 a document (a unit test checks this). Record notable results in
 [docs/benchmarks.md](docs/benchmarks.md).
+
+Besides the six hand-picked cases, `tests/data/cases/` holds 1000 test cases (`test-*.json`).
+`tests/data/training_cases/` holds 1000 training cases (`train-*.json`).
+Each case was written individually, not from templates.
+They are labour-law and tenancy disputes in gastronomy, logistics and cleaning, written as advice notes, letters, court submissions, e-mails and chats, mostly in German and partly in French.
+No person and no invented company appears in both sets, so the test set measures generalization rather than memorization.
+For every case with foreign diacritics in a name, a copy `*-ch.json` has the names written as a Swiss person would write them (e.g. "Brkljacic" for "Brkljačić").
+
+Annotation conventions: amounts only with a currency, no bare years or bare month names, FAMILY is the surname without "Familie", all-capital short names are ORG_ABBREVIATION.
+Every case also has `spans`: per document, the character offsets and type of each annotated value, for training token-level models.
+After editing cases, validate them and refresh the spans and the Swiss-spelling copies:
+
+```sh
+python3 dev/augment_swiss_spelling.py --glob 'test-*.json' tests/data/cases
+python3 dev/augment_swiss_spelling.py --glob 'train-*.json' tests/data/training_cases
+python3 dev/add_spans.py --glob 'test-*.json' tests/data/cases
+python3 dev/add_spans.py --glob 'train-*.json' tests/data/training_cases
+```
+
+The default `evaluate` runs on all of `tests/data/cases/`.
+With a large model this takes long; use `--data` with a smaller folder for quick runs.
 
 ## Screenshots
 

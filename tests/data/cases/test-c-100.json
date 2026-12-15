@@ -1,0 +1,219 @@
+{
+  "name": "test-c-100",
+  "description": "Cash rent deposit kept by the cleaning company owner as landlord and offset against job claims, Reinigung, Sargans. Written by hand, all data is fictional.",
+  "documents": [
+    "Herrn Marcel Tschirky\nInhaber Tschirky Reinigungen\nRheinstrasse 9\n7320 Sargans\n\nSt. Gallen, 6. Mai 2025\n\nMietzinskaution Ehepaar Lakatos, Wohnung Malervastrasse 2, 7323 Wangs\n\nSehr geehrter Herr Tschirky\n\nHerr Imre Lakatos und Frau Edina Lakatos haben Ihnen als Vermieter am 1. April 2023 eine Kaution von CHF 3'300.– bar übergeben. Ein Sperrkonto auf ihren Namen wurde nie eröffnet, obwohl das Gesetz dies verlangt. Die Wohnung wurde am 31. März 2025 ohne Beanstandung zurückgegeben.\nSie verweigern die Rückzahlung mit dem Hinweis auf angebliche Schäden an Reinigungsmaschinen, die das Ehepaar als Ihre Angestellten verursacht haben soll. Forderungen aus dem Arbeitsverhältnis können nicht mit der Mietkaution verrechnet werden.\nWir fordern Sie auf, CHF 3'300.– bis 23. Mai 2025 zu überweisen.\n\nFreundliche Grüsse\nKarin Eberle\nMieterinnen- und Mieterverband St. Gallen"
+  ],
+  "expected": [
+    {
+      "text": "Marcel Tschirky",
+      "type": "PERSON"
+    },
+    {
+      "text": "Tschirky Reinigungen",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Rheinstrasse 9",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "7320",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Sargans",
+      "type": "CITY"
+    },
+    {
+      "text": "St. Gallen",
+      "type": "CITY"
+    },
+    {
+      "text": "6. Mai 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Ehepaar Lakatos",
+      "type": "FAMILY"
+    },
+    {
+      "text": "Malervastrasse 2",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "7323",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Wangs",
+      "type": "CITY"
+    },
+    {
+      "text": "Tschirky",
+      "type": "PERSON"
+    },
+    {
+      "text": "Imre Lakatos",
+      "type": "PERSON"
+    },
+    {
+      "text": "Edina Lakatos",
+      "type": "PERSON"
+    },
+    {
+      "text": "1. April 2023",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 3'300.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "31. März 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "23. Mai 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Karin Eberle",
+      "type": "PERSON"
+    },
+    {
+      "text": "Mieterinnen- und Mieterverband St. Gallen",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 6,
+        "end": 21,
+        "text": "Marcel Tschirky",
+        "type": "PERSON"
+      },
+      {
+        "start": 30,
+        "end": 50,
+        "text": "Tschirky Reinigungen",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 51,
+        "end": 65,
+        "text": "Rheinstrasse 9",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 66,
+        "end": 70,
+        "text": "7320",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 71,
+        "end": 78,
+        "text": "Sargans",
+        "type": "CITY"
+      },
+      {
+        "start": 80,
+        "end": 90,
+        "text": "St. Gallen",
+        "type": "CITY"
+      },
+      {
+        "start": 92,
+        "end": 103,
+        "text": "6. Mai 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 121,
+        "end": 136,
+        "text": "Ehepaar Lakatos",
+        "type": "FAMILY"
+      },
+      {
+        "start": 146,
+        "end": 162,
+        "text": "Malervastrasse 2",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 164,
+        "end": 168,
+        "text": "7323",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 169,
+        "end": 174,
+        "text": "Wangs",
+        "type": "CITY"
+      },
+      {
+        "start": 195,
+        "end": 203,
+        "text": "Tschirky",
+        "type": "PERSON"
+      },
+      {
+        "start": 210,
+        "end": 222,
+        "text": "Imre Lakatos",
+        "type": "PERSON"
+      },
+      {
+        "start": 232,
+        "end": 245,
+        "text": "Edina Lakatos",
+        "type": "PERSON"
+      },
+      {
+        "start": 275,
+        "end": 288,
+        "text": "1. April 2023",
+        "type": "DATE"
+      },
+      {
+        "start": 306,
+        "end": 317,
+        "text": "CHF 3'300.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 438,
+        "end": 451,
+        "text": "31. März 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 751,
+        "end": 762,
+        "text": "CHF 3'300.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 767,
+        "end": 779,
+        "text": "23. Mai 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 815,
+        "end": 827,
+        "text": "Karin Eberle",
+        "type": "PERSON"
+      },
+      {
+        "start": 828,
+        "end": 869,
+        "text": "Mieterinnen- und Mieterverband St. Gallen",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

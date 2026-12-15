@@ -1,0 +1,126 @@
+{
+  "name": "train-d-026",
+  "description": "Sick cleaner told to resign, sickness insurance not notified, WhatsApp in broken German, Reinigung, Neuchâtel. Written by hand, all data is fictional.",
+  "documents": [
+    "hallo frau brunner, ich bin Nilda Varela Monteiro, sie kennen mich von beratung im oktober. ich bin seit 6 wochen krank (operation knie) und chef von CleanStar sagt er zahlt nicht mehr, versicherung zahlt auch nicht weil er nicht gemeldet hat?? er sagt ich soll selber kündigen. was soll ich machen, ich muss miete 1450 franken bezahlen am 1. januar. danke viel mal. Nilda",
+    "Antwort Monika Brunner (Syna), 10.12.2025:\nLiebe Frau Varela Monteiro, bitte kündigen Sie auf keinen Fall selber. Schicken Sie mir alle Arztzeugnisse und den Arbeitsvertrag mit der CleanStar Littoral SA. Ich kläre ab, ob eine Krankentaggeldversicherung besteht und warum nichts gemeldet wurde. Ich rufe Sie morgen an."
+  ],
+  "expected": [
+    {
+      "text": "brunner",
+      "type": "PERSON"
+    },
+    {
+      "text": "Nilda Varela Monteiro",
+      "type": "PERSON"
+    },
+    {
+      "text": "CleanStar",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "1450 franken",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "1. januar",
+      "type": "DATE"
+    },
+    {
+      "text": "Nilda",
+      "type": "PERSON"
+    },
+    {
+      "text": "Monika Brunner",
+      "type": "PERSON"
+    },
+    {
+      "text": "Syna",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "10.12.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Varela Monteiro",
+      "type": "PERSON"
+    },
+    {
+      "text": "CleanStar Littoral SA",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 11,
+        "end": 18,
+        "text": "brunner",
+        "type": "PERSON"
+      },
+      {
+        "start": 28,
+        "end": 49,
+        "text": "Nilda Varela Monteiro",
+        "type": "PERSON"
+      },
+      {
+        "start": 150,
+        "end": 159,
+        "text": "CleanStar",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 315,
+        "end": 327,
+        "text": "1450 franken",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 340,
+        "end": 349,
+        "text": "1. januar",
+        "type": "DATE"
+      },
+      {
+        "start": 367,
+        "end": 372,
+        "text": "Nilda",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 8,
+        "end": 22,
+        "text": "Monika Brunner",
+        "type": "PERSON"
+      },
+      {
+        "start": 24,
+        "end": 28,
+        "text": "Syna",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 31,
+        "end": 41,
+        "text": "10.12.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 54,
+        "end": 69,
+        "text": "Varela Monteiro",
+        "type": "PERSON"
+      },
+      {
+        "start": 181,
+        "end": 202,
+        "text": "CleanStar Littoral SA",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

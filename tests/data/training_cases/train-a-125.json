@@ -1,0 +1,63 @@
+{
+  "name": "train-a-125",
+  "description": "Payslip shows fewer hours than worked, two sentences, Reinigung. Written by hand, all data is fictional.",
+  "documents": [
+    "Fjolla Rexhaj putzt jeden Abend sechs Stunden im Bürogebäude der Kunden der Optima Clean GmbH in Baden-Dättwil, abgerechnet werden aber nur vier. Sie hat seit 3. März ein Stundenheft, das ihre Nachbarin Elif Arslan, die im gleichen Objekt arbeitet, gegenzeichnet."
+  ],
+  "expected": [
+    {
+      "text": "Fjolla Rexhaj",
+      "type": "PERSON"
+    },
+    {
+      "text": "Optima Clean GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Baden-Dättwil",
+      "type": "CITY"
+    },
+    {
+      "text": "3. März",
+      "type": "DATE"
+    },
+    {
+      "text": "Elif Arslan",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 13,
+        "text": "Fjolla Rexhaj",
+        "type": "PERSON"
+      },
+      {
+        "start": 76,
+        "end": 93,
+        "text": "Optima Clean GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 97,
+        "end": 110,
+        "text": "Baden-Dättwil",
+        "type": "CITY"
+      },
+      {
+        "start": 159,
+        "end": 166,
+        "text": "3. März",
+        "type": "DATE"
+      },
+      {
+        "start": 203,
+        "end": 214,
+        "text": "Elif Arslan",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

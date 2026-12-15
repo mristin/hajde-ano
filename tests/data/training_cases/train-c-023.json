@@ -1,0 +1,182 @@
+{
+  "name": "train-c-023",
+  "description": "Hospital cleaners charged for work clothing supplied by the client, Reinigung. Written by hand, all data is fictional.",
+  "documents": [
+    "Hi Magda, hier Ania. Weisst du, bei mir haben sie wieder 85 Franken abgezogen für „Berufskleidung“, schon dritte Mal seit August. Die Hosen sind von Spital, nicht von Purclean! Ich gehe Montag zu Unia in St. Gallen, kommst du mit? Jolanta auch.",
+    "Beraterinnennotiz: Anna Kowalczyk („Ania“) und Magdalena Sikora, beide in der Spitalreinigung über die Purclean Ostschweiz GmbH eingesetzt. Abzüge Berufskleidung je CHF 85.– am 25.8., 25.9. und 25.10.2024. Die Kleidung wird vom Auftraggeber gestellt, Abzüge zurückfordern (CHF 255.– pro Person). Jolanta W. hat dieselben Abzüge, kommt nächste Woche."
+  ],
+  "expected": [
+    {
+      "text": "Magda",
+      "type": "PERSON"
+    },
+    {
+      "text": "Ania",
+      "type": "PERSON"
+    },
+    {
+      "text": "85 Franken",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Purclean",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Unia",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "St. Gallen",
+      "type": "CITY"
+    },
+    {
+      "text": "Jolanta",
+      "type": "PERSON"
+    },
+    {
+      "text": "Anna Kowalczyk",
+      "type": "PERSON"
+    },
+    {
+      "text": "Magdalena Sikora",
+      "type": "PERSON"
+    },
+    {
+      "text": "Purclean Ostschweiz GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "CHF 85.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "25.8.",
+      "type": "DATE"
+    },
+    {
+      "text": "25.9.",
+      "type": "DATE"
+    },
+    {
+      "text": "25.10.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 255.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Jolanta W.",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 3,
+        "end": 8,
+        "text": "Magda",
+        "type": "PERSON"
+      },
+      {
+        "start": 15,
+        "end": 19,
+        "text": "Ania",
+        "type": "PERSON"
+      },
+      {
+        "start": 57,
+        "end": 67,
+        "text": "85 Franken",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 167,
+        "end": 175,
+        "text": "Purclean",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 196,
+        "end": 200,
+        "text": "Unia",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 204,
+        "end": 214,
+        "text": "St. Gallen",
+        "type": "CITY"
+      },
+      {
+        "start": 231,
+        "end": 238,
+        "text": "Jolanta",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 19,
+        "end": 33,
+        "text": "Anna Kowalczyk",
+        "type": "PERSON"
+      },
+      {
+        "start": 36,
+        "end": 40,
+        "text": "Ania",
+        "type": "PERSON"
+      },
+      {
+        "start": 47,
+        "end": 63,
+        "text": "Magdalena Sikora",
+        "type": "PERSON"
+      },
+      {
+        "start": 103,
+        "end": 127,
+        "text": "Purclean Ostschweiz GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 165,
+        "end": 173,
+        "text": "CHF 85.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 177,
+        "end": 182,
+        "text": "25.8.",
+        "type": "DATE"
+      },
+      {
+        "start": 184,
+        "end": 189,
+        "text": "25.9.",
+        "type": "DATE"
+      },
+      {
+        "start": 194,
+        "end": 204,
+        "text": "25.10.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 273,
+        "end": 282,
+        "text": "CHF 255.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 296,
+        "end": 306,
+        "text": "Jolanta W.",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

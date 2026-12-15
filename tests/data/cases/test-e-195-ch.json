@@ -1,0 +1,251 @@
+{
+  "name": "test-e-195-ch",
+  "description": "Removal company withholds a worker's wage and then starts debt collection for rent on the company flat, Logistik and Mietschutz. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "Rechtsanwältin MLaw Tamara Schnyder\nPilatusstrasse 18, 6003 Luzern\n\nEinschreiben\nUmzüge Rigi & Reuss GmbH\nHerrn Adrian Bucher\nGewerbestrasse 9\n6030 Ebikon\n\nLuzern, 10. Juli 2026\n\nBetreibung Nr. 26 40882 gegen Herrn Ronald Escalona Pacheco\n\nSehr geehrter Herr Bucher\n\nIch vertrete Herrn Ronald Escalona Pacheco und seine Ehefrau, Frau Lisbeth Diaz de Escalona.\n\nSie haben meinem Mandanten, Ihrem Umzugsmitarbeiter, die Löhne für April und Mai 2026 (zusammen CHF 8'240.– netto) nicht ausbezahlt, mit der Begründung, es gebe „Probleme mit der Liquidität“. Gleichzeitig haben Sie über das Betreibungsamt Ebikon die Mietzinse für die Wohnung an der Luzernerstrasse 55 für dieselben Monate betrieben (CHF 3'100.–), obwohl Sie bis März 2026 die Miete jeweils direkt vom Lohn abgezogen hatten.\n\nMein Mandant hat Rechtsvorschlag erhoben. Er erklärt hiermit die Verrechnung der Mietforderung mit seiner höheren Lohnforderung. Ich fordere Sie auf, die Betreibung bis 24. Juli 2026 zurückzuziehen und den Restlohn von CHF 5'140.– zu überweisen. Andernfalls werden wir den Lohn beim Arbeitsgericht einklagen. Ich weise Sie zudem darauf hin, dass eine Kündigung der Wohnung als Reaktion darauf missbräuchlich wäre.\n\nFreundliche Grüsse\nTamara Schnyder"
+  ],
+  "expected": [
+    {
+      "text": "Tamara Schnyder",
+      "type": "PERSON"
+    },
+    {
+      "text": "Pilatusstrasse 18",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "6003",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Luzern",
+      "type": "CITY"
+    },
+    {
+      "text": "Umzüge Rigi & Reuss GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Adrian Bucher",
+      "type": "PERSON"
+    },
+    {
+      "text": "Gewerbestrasse 9",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "6030",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Ebikon",
+      "type": "CITY"
+    },
+    {
+      "text": "10. Juli 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "26 40882",
+      "type": "DEBT_COLLECTION_REF"
+    },
+    {
+      "text": "Ronald Escalona Pacheco",
+      "type": "PERSON"
+    },
+    {
+      "text": "Bucher",
+      "type": "PERSON"
+    },
+    {
+      "text": "Lisbeth Diaz de Escalona",
+      "type": "PERSON"
+    },
+    {
+      "text": "Mai 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 8'240.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Betreibungsamt Ebikon",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "Luzernerstrasse 55",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "CHF 3'100.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "März 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "24. Juli 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 5'140.–",
+      "type": "AMOUNT"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 20,
+        "end": 35,
+        "text": "Tamara Schnyder",
+        "type": "PERSON"
+      },
+      {
+        "start": 36,
+        "end": 53,
+        "text": "Pilatusstrasse 18",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 55,
+        "end": 59,
+        "text": "6003",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 60,
+        "end": 66,
+        "text": "Luzern",
+        "type": "CITY"
+      },
+      {
+        "start": 81,
+        "end": 105,
+        "text": "Umzüge Rigi & Reuss GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 112,
+        "end": 125,
+        "text": "Adrian Bucher",
+        "type": "PERSON"
+      },
+      {
+        "start": 126,
+        "end": 142,
+        "text": "Gewerbestrasse 9",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 143,
+        "end": 147,
+        "text": "6030",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 148,
+        "end": 154,
+        "text": "Ebikon",
+        "type": "CITY"
+      },
+      {
+        "start": 156,
+        "end": 162,
+        "text": "Luzern",
+        "type": "CITY"
+      },
+      {
+        "start": 164,
+        "end": 177,
+        "text": "10. Juli 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 194,
+        "end": 202,
+        "text": "26 40882",
+        "type": "DEBT_COLLECTION_REF"
+      },
+      {
+        "start": 215,
+        "end": 238,
+        "text": "Ronald Escalona Pacheco",
+        "type": "PERSON"
+      },
+      {
+        "start": 259,
+        "end": 265,
+        "text": "Bucher",
+        "type": "PERSON"
+      },
+      {
+        "start": 286,
+        "end": 309,
+        "text": "Ronald Escalona Pacheco",
+        "type": "PERSON"
+      },
+      {
+        "start": 334,
+        "end": 358,
+        "text": "Lisbeth Diaz de Escalona",
+        "type": "PERSON"
+      },
+      {
+        "start": 438,
+        "end": 446,
+        "text": "Mai 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 457,
+        "end": 468,
+        "text": "CHF 8'240.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 585,
+        "end": 606,
+        "text": "Betreibungsamt Ebikon",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 644,
+        "end": 662,
+        "text": "Luzernerstrasse 55",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 695,
+        "end": 706,
+        "text": "CHF 3'100.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 724,
+        "end": 733,
+        "text": "März 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 956,
+        "end": 969,
+        "text": "24. Juli 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 1006,
+        "end": 1017,
+        "text": "CHF 5'140.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 1221,
+        "end": 1236,
+        "text": "Tamara Schnyder",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

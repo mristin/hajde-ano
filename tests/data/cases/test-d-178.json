@@ -1,0 +1,83 @@
+{
+  "name": "test-d-178",
+  "description": "Fictitious cash advances recorded on a cleaner's payslips, Reinigung, Montreux. Written by hand, all data is fictional.",
+  "documents": [
+    "Les fiches de salaire de Mme Naïma Belkacemi, Marocaine, nettoyeuse chez Riviera Brillance Sàrl à Montreux, mentionnent chaque mois un « acompte versé en espèces » de CHF 400.– à CHF 600.–, qu'elle n'a jamais reçu. Elle n'a signé aucune quittance. Sa cheffe, Mme Valérie Blaser, prétend qu'elle « a oublié »."
+  ],
+  "expected": [
+    {
+      "text": "Naïma Belkacemi",
+      "type": "PERSON"
+    },
+    {
+      "text": "Marocaine",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Riviera Brillance Sàrl",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Montreux",
+      "type": "CITY"
+    },
+    {
+      "text": "CHF 400.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 600.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Valérie Blaser",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 29,
+        "end": 44,
+        "text": "Naïma Belkacemi",
+        "type": "PERSON"
+      },
+      {
+        "start": 46,
+        "end": 55,
+        "text": "Marocaine",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 73,
+        "end": 95,
+        "text": "Riviera Brillance Sàrl",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 98,
+        "end": 106,
+        "text": "Montreux",
+        "type": "CITY"
+      },
+      {
+        "start": 167,
+        "end": 176,
+        "text": "CHF 400.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 179,
+        "end": 188,
+        "text": "CHF 600.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 263,
+        "end": 277,
+        "text": "Valérie Blaser",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

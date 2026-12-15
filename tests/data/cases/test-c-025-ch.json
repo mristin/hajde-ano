@@ -1,0 +1,196 @@
+{
+  "name": "test-c-025-ch",
+  "description": "Staff flat deposit offset against a mattress, receptionist, Gastro, Ascona, English and Italian. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "Subject: deposit apartment – still no money\n\nDear Mr. Ghisletta,\nI write in English because my German is not so good. I worked in your Hotel Isolino Garni from 1 April to 31 October 2025 as a receptionist and lived in the staff apartment in Ascona, Via Borgo 40. I paid a deposit of CHF 1'800 into your account at Raiffeisen. I left the apartment clean on 2 November and your wife signed the handover paper. Now six weeks later I have nothing back.\nPlease transfer the deposit to my Hungarian account, IBAN HU42 1177 3016 1111 1018 0000 0000, until 31 December 2025.\nBest regards,\nDora Halmagyi",
+    "Gentile signora Halmagyi,\nil deposito copre la sostituzione del materasso (CHF 650) e la pulizia finale. Le restituiremo il saldo di CHF 1'150 a gennaio.\nCordiali saluti\nMauro Ghisletta, Isolino Hotel Sagl"
+  ],
+  "expected": [
+    {
+      "text": "Ghisletta",
+      "type": "PERSON"
+    },
+    {
+      "text": "Hotel Isolino Garni",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "1 April",
+      "type": "DATE"
+    },
+    {
+      "text": "31 October 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Ascona",
+      "type": "CITY"
+    },
+    {
+      "text": "Via Borgo 40",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "CHF 1'800",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Raiffeisen",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "2 November",
+      "type": "DATE"
+    },
+    {
+      "text": "Hungarian",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "HU42 1177 3016 1111 1018 0000 0000",
+      "type": "IBAN"
+    },
+    {
+      "text": "31 December 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Dora Halmagyi",
+      "type": "PERSON"
+    },
+    {
+      "text": "Halmagyi",
+      "type": "PERSON"
+    },
+    {
+      "text": "CHF 650",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 1'150",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Mauro Ghisletta",
+      "type": "PERSON"
+    },
+    {
+      "text": "Isolino Hotel Sagl",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 54,
+        "end": 63,
+        "text": "Ghisletta",
+        "type": "PERSON"
+      },
+      {
+        "start": 135,
+        "end": 154,
+        "text": "Hotel Isolino Garni",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 160,
+        "end": 167,
+        "text": "1 April",
+        "type": "DATE"
+      },
+      {
+        "start": 171,
+        "end": 186,
+        "text": "31 October 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 241,
+        "end": 247,
+        "text": "Ascona",
+        "type": "CITY"
+      },
+      {
+        "start": 249,
+        "end": 261,
+        "text": "Via Borgo 40",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 283,
+        "end": 292,
+        "text": "CHF 1'800",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 314,
+        "end": 324,
+        "text": "Raiffeisen",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 356,
+        "end": 366,
+        "text": "2 November",
+        "type": "DATE"
+      },
+      {
+        "start": 483,
+        "end": 492,
+        "text": "Hungarian",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 507,
+        "end": 541,
+        "text": "HU42 1177 3016 1111 1018 0000 0000",
+        "type": "IBAN"
+      },
+      {
+        "start": 549,
+        "end": 565,
+        "text": "31 December 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 581,
+        "end": 594,
+        "text": "Dora Halmagyi",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 16,
+        "end": 24,
+        "text": "Halmagyi",
+        "type": "PERSON"
+      },
+      {
+        "start": 75,
+        "end": 82,
+        "text": "CHF 650",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 133,
+        "end": 142,
+        "text": "CHF 1'150",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 170,
+        "end": 185,
+        "text": "Mauro Ghisletta",
+        "type": "PERSON"
+      },
+      {
+        "start": 187,
+        "end": 205,
+        "text": "Isolino Hotel Sagl",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

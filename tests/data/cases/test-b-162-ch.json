@@ -1,0 +1,83 @@
+{
+  "name": "test-b-162-ch",
+  "description": "Lodging deducted for a staff room the waitress never used, three-sentence note, Gastro/Mietschutz, Thun. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "Jovanka Saranovic, Serviceangestellte im Hotel-Restaurant Rabenfels in Thun, wohnt seit Saisonbeginn mit ihrem Partner in Hilterfingen und hat das ihr zugeteilte Personalzimmer nie bezogen; den Schlüssel hat sie am ersten Tag zurückgegeben. Trotzdem zieht ihr die Betreiberin, die Rabenfels Hotellerie GmbH, jeden Monat CHF 470.– «Logis» ab. Direktor Andreas Siegrist meint, das Zimmer sei «für sie reserviert» und darum zu bezahlen."
+  ],
+  "expected": [
+    {
+      "text": "Jovanka Saranovic",
+      "type": "PERSON"
+    },
+    {
+      "text": "Hotel-Restaurant Rabenfels",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Thun",
+      "type": "CITY"
+    },
+    {
+      "text": "Hilterfingen",
+      "type": "CITY"
+    },
+    {
+      "text": "Rabenfels Hotellerie GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "CHF 470.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Andreas Siegrist",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 17,
+        "text": "Jovanka Saranovic",
+        "type": "PERSON"
+      },
+      {
+        "start": 41,
+        "end": 67,
+        "text": "Hotel-Restaurant Rabenfels",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 71,
+        "end": 75,
+        "text": "Thun",
+        "type": "CITY"
+      },
+      {
+        "start": 122,
+        "end": 134,
+        "text": "Hilterfingen",
+        "type": "CITY"
+      },
+      {
+        "start": 281,
+        "end": 306,
+        "text": "Rabenfels Hotellerie GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 320,
+        "end": 329,
+        "text": "CHF 470.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 351,
+        "end": 367,
+        "text": "Andreas Siegrist",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

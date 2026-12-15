@@ -1,0 +1,257 @@
+{
+  "name": "test-d-039-ch",
+  "description": "Employer's false accident report to the insurer about a warehouse accident, lawyer's letter, Logistik, Zürich. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "Dr. Seraina Plüss, Rechtsanwältin\nBadenerstrasse 141, 8004 Zürich\n\nAXA Versicherungen AG\nSchadenabteilung Unfall\n8401 Winterthur\n\nZürich, 3. Dezember 2026\n\nSchaden-Nr. 26-UVG-0938817 / Ihr Versicherter: Mounir Tazi, geb. 17.02.1990\nArbeitgeberin: Limmat Cargo Handling AG, Zürich-Altstetten\n\nSehr geehrte Damen und Herren\n\nIch vertrete Herrn Tazi (marokkanischer Staatsangehöriger). Die Unfallmeldung der Arbeitgeberin vom 12. Oktober 2026 enthält gravierende Fehler: Sie gibt an, Herr Tazi sei ‚beim Absteigen vom privaten Velo‘ gestürzt. Tatsächlich kippte am 6. Oktober 2026 um ca. 14.30 Uhr in Halle 3 ein falsch beladener Rollwagen auf seinen rechten Fuss. Zeugen sind die Kollegen Adil Chraibi und Mario Juric. Der Schichtleiter, Herr Marcel Huber, hat die Meldung ausgefüllt, ohne mit Herrn Tazi zu sprechen.\n\nIch ersuche Sie, die Meldung zu berichtigen und die Taggelder ab 9. Oktober 2026 auszurichten. Beilagen: Bericht von Dr. Ruth Eggenberger, schriftliche Aussagen der Zeugen.\n\nFreundliche Grüsse\nDr. Seraina Plüss"
+  ],
+  "expected": [
+    {
+      "text": "Seraina Plüss",
+      "type": "PERSON"
+    },
+    {
+      "text": "Badenerstrasse 141",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "8004",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Zürich",
+      "type": "CITY"
+    },
+    {
+      "text": "AXA Versicherungen AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "8401",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Winterthur",
+      "type": "CITY"
+    },
+    {
+      "text": "3. Dezember 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "26-UVG-0938817",
+      "type": "CUSTOMER_NUMBER"
+    },
+    {
+      "text": "Mounir Tazi",
+      "type": "PERSON"
+    },
+    {
+      "text": "17.02.1990",
+      "type": "DATE_OF_BIRTH"
+    },
+    {
+      "text": "Limmat Cargo Handling AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Zürich-Altstetten",
+      "type": "CITY"
+    },
+    {
+      "text": "Tazi",
+      "type": "PERSON"
+    },
+    {
+      "text": "marokkanischer",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "12. Oktober 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "6. Oktober 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Adil Chraibi",
+      "type": "PERSON"
+    },
+    {
+      "text": "Mario Juric",
+      "type": "PERSON"
+    },
+    {
+      "text": "Marcel Huber",
+      "type": "PERSON"
+    },
+    {
+      "text": "9. Oktober 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Ruth Eggenberger",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 4,
+        "end": 17,
+        "text": "Seraina Plüss",
+        "type": "PERSON"
+      },
+      {
+        "start": 34,
+        "end": 52,
+        "text": "Badenerstrasse 141",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 54,
+        "end": 58,
+        "text": "8004",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 59,
+        "end": 65,
+        "text": "Zürich",
+        "type": "CITY"
+      },
+      {
+        "start": 67,
+        "end": 88,
+        "text": "AXA Versicherungen AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 113,
+        "end": 117,
+        "text": "8401",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 118,
+        "end": 128,
+        "text": "Winterthur",
+        "type": "CITY"
+      },
+      {
+        "start": 130,
+        "end": 136,
+        "text": "Zürich",
+        "type": "CITY"
+      },
+      {
+        "start": 138,
+        "end": 154,
+        "text": "3. Dezember 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 168,
+        "end": 182,
+        "text": "26-UVG-0938817",
+        "type": "CUSTOMER_NUMBER"
+      },
+      {
+        "start": 203,
+        "end": 214,
+        "text": "Mounir Tazi",
+        "type": "PERSON"
+      },
+      {
+        "start": 221,
+        "end": 231,
+        "text": "17.02.1990",
+        "type": "DATE_OF_BIRTH"
+      },
+      {
+        "start": 247,
+        "end": 271,
+        "text": "Limmat Cargo Handling AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 273,
+        "end": 290,
+        "text": "Zürich-Altstetten",
+        "type": "CITY"
+      },
+      {
+        "start": 342,
+        "end": 346,
+        "text": "Tazi",
+        "type": "PERSON"
+      },
+      {
+        "start": 348,
+        "end": 362,
+        "text": "marokkanischer",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 423,
+        "end": 439,
+        "text": "12. Oktober 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 486,
+        "end": 490,
+        "text": "Tazi",
+        "type": "PERSON"
+      },
+      {
+        "start": 562,
+        "end": 577,
+        "text": "6. Oktober 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 687,
+        "end": 699,
+        "text": "Adil Chraibi",
+        "type": "PERSON"
+      },
+      {
+        "start": 704,
+        "end": 715,
+        "text": "Mario Juric",
+        "type": "PERSON"
+      },
+      {
+        "start": 741,
+        "end": 753,
+        "text": "Marcel Huber",
+        "type": "PERSON"
+      },
+      {
+        "start": 798,
+        "end": 802,
+        "text": "Tazi",
+        "type": "PERSON"
+      },
+      {
+        "start": 882,
+        "end": 897,
+        "text": "9. Oktober 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 938,
+        "end": 954,
+        "text": "Ruth Eggenberger",
+        "type": "PERSON"
+      },
+      {
+        "start": 1014,
+        "end": 1027,
+        "text": "Seraina Plüss",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

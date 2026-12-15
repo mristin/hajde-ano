@@ -1,0 +1,83 @@
+{
+  "name": "train-a-154",
+  "description": "Water damage in staff room, owner refuses repair, short note, Mietschutz, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "MV Thurgau, Kurzauskunft 21.10.2025: Mariana Sampaio, Saisonnière im Gasthaus Drachenburg in Gottlieben, hat seit einem Rohrbruch am 12.10. Wasser im Personalzimmer und schläft auf dem Sofa einer Kollegin. Der Wirt, Herr Hanspeter Rietmann, sagt, sie solle den Schaden über ihre eigene Hausratversicherung abwickeln. Behebung ist Sache des Vermieters; bis dahin Ersatzzimmer oder Mietzinsreduktion verlangen."
+  ],
+  "expected": [
+    {
+      "text": "MV Thurgau",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "21.10.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Mariana Sampaio",
+      "type": "PERSON"
+    },
+    {
+      "text": "Gasthaus Drachenburg",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Gottlieben",
+      "type": "CITY"
+    },
+    {
+      "text": "12.10.",
+      "type": "DATE"
+    },
+    {
+      "text": "Hanspeter Rietmann",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 10,
+        "text": "MV Thurgau",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 25,
+        "end": 35,
+        "text": "21.10.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 37,
+        "end": 52,
+        "text": "Mariana Sampaio",
+        "type": "PERSON"
+      },
+      {
+        "start": 69,
+        "end": 89,
+        "text": "Gasthaus Drachenburg",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 93,
+        "end": 103,
+        "text": "Gottlieben",
+        "type": "CITY"
+      },
+      {
+        "start": 133,
+        "end": 139,
+        "text": "12.10.",
+        "type": "DATE"
+      },
+      {
+        "start": 221,
+        "end": 239,
+        "text": "Hanspeter Rietmann",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

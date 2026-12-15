@@ -1,0 +1,347 @@
+{
+  "name": "test-b-012",
+  "description": "Pregnant waitress dismissed during probation, worker's objection, employer lawyer's reply and union note, Gastro, Langenthal. Written by hand, all data is fictional.",
+  "documents": [
+    "Antonela Mikulić\nWiesenstrasse 23\n4900 Langenthal\n\nEinschreiben\nFaro Gastro GmbH\nRistorante Il Faro\nHerr Gianluca Pedrazzini\nMarktgasse 11\n4900 Langenthal\n\nLangenthal, 12. Mai 2026\n\nIhre Kündigung vom 7. Mai 2026\n\nSehr geehrter Herr Pedrazzini\n\nIch habe Ihre Kündigung erhalten. Sie wissen seit dem 28. April 2026, dass ich schwanger bin. Ich bin der Meinung, dass man während der Schwangerschaft nicht kündigen darf, und erhebe Einsprache. Ich möchte weiter bei Ihnen arbeiten.\n\nFreundliche Grüsse\nAntonela Mikulić",
+    "Matthias Zingg\nRechtsanwalt und Notar\nJurastrasse 6, 4900 Langenthal\n\nFrau Antonela Mikulić\nWiesenstrasse 23\n4900 Langenthal\n\nLangenthal, 15. Mai 2026\n\nSehr geehrte Frau Mikulić\n\nDie Faro Gastro GmbH hat mich mit der Beantwortung Ihres Schreibens beauftragt. Ihr Arbeitsverhältnis begann am 1. März 2026; vertraglich wurde eine Probezeit von drei Monaten vereinbart. Der zeitliche Kündigungsschutz während der Schwangerschaft gilt in der Probezeit nicht. Die Kündigungsfrist von sieben Tagen ist eingehalten, das Arbeitsverhältnis endete am 14. Mai 2026. Ihr Lohn bis zu diesem Datum, CHF 1'960.35 netto, wurde überwiesen.\n\nFreundliche Grüsse\nM. Zingg",
+    "Notiz S. Ramseier, Unia Langenthal, 20.5.26: Das mit der Probezeit stimmt leider. Aber: Laut Antonela hat Pedrazzini in der Küche gesagt «mit dem Bauch kannst du nicht mehr servieren». Zeugin: Köchin Ljubica (Nachname folgt). Diskriminierung nach GlG prüfen, Entschädigung bis sechs Monatslöhne möglich. Klientin ist einverstanden, Frist für Begehren notieren."
+  ],
+  "expected": [
+    {
+      "text": "Antonela Mikulić",
+      "type": "PERSON"
+    },
+    {
+      "text": "Wiesenstrasse 23",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "4900",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Langenthal",
+      "type": "CITY"
+    },
+    {
+      "text": "Faro Gastro GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Ristorante Il Faro",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Gianluca Pedrazzini",
+      "type": "PERSON"
+    },
+    {
+      "text": "Marktgasse 11",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "12. Mai 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "7. Mai 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Pedrazzini",
+      "type": "PERSON"
+    },
+    {
+      "text": "28. April 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Matthias Zingg",
+      "type": "PERSON"
+    },
+    {
+      "text": "Jurastrasse 6",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "15. Mai 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Mikulić",
+      "type": "PERSON"
+    },
+    {
+      "text": "1. März 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "14. Mai 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 1'960.35",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "M. Zingg",
+      "type": "PERSON"
+    },
+    {
+      "text": "S. Ramseier",
+      "type": "PERSON"
+    },
+    {
+      "text": "Unia Langenthal",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "20.5.26",
+      "type": "DATE"
+    },
+    {
+      "text": "Antonela",
+      "type": "PERSON"
+    },
+    {
+      "text": "Ljubica",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 16,
+        "text": "Antonela Mikulić",
+        "type": "PERSON"
+      },
+      {
+        "start": 17,
+        "end": 33,
+        "text": "Wiesenstrasse 23",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 34,
+        "end": 38,
+        "text": "4900",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 39,
+        "end": 49,
+        "text": "Langenthal",
+        "type": "CITY"
+      },
+      {
+        "start": 64,
+        "end": 80,
+        "text": "Faro Gastro GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 81,
+        "end": 99,
+        "text": "Ristorante Il Faro",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 105,
+        "end": 124,
+        "text": "Gianluca Pedrazzini",
+        "type": "PERSON"
+      },
+      {
+        "start": 125,
+        "end": 138,
+        "text": "Marktgasse 11",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 139,
+        "end": 143,
+        "text": "4900",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 144,
+        "end": 154,
+        "text": "Langenthal",
+        "type": "CITY"
+      },
+      {
+        "start": 156,
+        "end": 166,
+        "text": "Langenthal",
+        "type": "CITY"
+      },
+      {
+        "start": 168,
+        "end": 180,
+        "text": "12. Mai 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 201,
+        "end": 212,
+        "text": "7. Mai 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 233,
+        "end": 243,
+        "text": "Pedrazzini",
+        "type": "PERSON"
+      },
+      {
+        "start": 299,
+        "end": 313,
+        "text": "28. April 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 499,
+        "end": 515,
+        "text": "Antonela Mikulić",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 0,
+        "end": 14,
+        "text": "Matthias Zingg",
+        "type": "PERSON"
+      },
+      {
+        "start": 38,
+        "end": 51,
+        "text": "Jurastrasse 6",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 53,
+        "end": 57,
+        "text": "4900",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 58,
+        "end": 68,
+        "text": "Langenthal",
+        "type": "CITY"
+      },
+      {
+        "start": 75,
+        "end": 91,
+        "text": "Antonela Mikulić",
+        "type": "PERSON"
+      },
+      {
+        "start": 92,
+        "end": 108,
+        "text": "Wiesenstrasse 23",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 109,
+        "end": 113,
+        "text": "4900",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 114,
+        "end": 124,
+        "text": "Langenthal",
+        "type": "CITY"
+      },
+      {
+        "start": 126,
+        "end": 136,
+        "text": "Langenthal",
+        "type": "CITY"
+      },
+      {
+        "start": 138,
+        "end": 150,
+        "text": "15. Mai 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 170,
+        "end": 177,
+        "text": "Mikulić",
+        "type": "PERSON"
+      },
+      {
+        "start": 183,
+        "end": 199,
+        "text": "Faro Gastro GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 291,
+        "end": 303,
+        "text": "1. März 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 541,
+        "end": 553,
+        "text": "14. Mai 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 585,
+        "end": 597,
+        "text": "CHF 1'960.35",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 643,
+        "end": 651,
+        "text": "M. Zingg",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 6,
+        "end": 17,
+        "text": "S. Ramseier",
+        "type": "PERSON"
+      },
+      {
+        "start": 19,
+        "end": 34,
+        "text": "Unia Langenthal",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 36,
+        "end": 43,
+        "text": "20.5.26",
+        "type": "DATE"
+      },
+      {
+        "start": 93,
+        "end": 101,
+        "text": "Antonela",
+        "type": "PERSON"
+      },
+      {
+        "start": 106,
+        "end": 116,
+        "text": "Pedrazzini",
+        "type": "PERSON"
+      },
+      {
+        "start": 200,
+        "end": 207,
+        "text": "Ljubica",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

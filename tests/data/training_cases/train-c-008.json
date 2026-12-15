@@ -1,0 +1,275 @@
+{
+  "name": "train-c-008",
+  "description": "Deposit for a staff flat withheld after a cleaning job ended, Reinigung, Mietschutz. Written by hand, all data is fictional.",
+  "documents": [
+    "Einschreiben\n\nRosa Huamán Quispe\nRorschacher Strasse 211\n9000 St. Gallen\n\nImmo-Service Lüthi GmbH\nHerr Patrick Lüthi\nSchützengasse 5\n9001 St. Gallen\n\nSt. Gallen, 12. März 2025\n\nRückzahlung Mietzinsdepot Personalwohnung Bahnhofstrasse 9, Gossau\n\nSehr geehrter Herr Lüthi\n\nBis 31. Januar 2025 habe ich als Reinigungsmitarbeiterin bei der Sauber & Partner AG gearbeitet und in der Personalwohnung an der Bahnhofstrasse 9 in Gossau gewohnt, die Sie für die Firma verwalten. Ich habe die Wohnung am letzten Arbeitstag sauber abgegeben, ein Protokoll wurde nicht gemacht. Das Depot von CHF 2'100.– liegt auf einem Mietkautionskonto bei der Raiffeisenbank. Bitte geben Sie das Depot innert 30 Tagen frei.\n\nFreundliche Grüsse\nRosa Huamán Quispe",
+    "Sehr geehrte Frau Huamán\n\nDie Wohnung wies bei der Abgabe erhebliche Mängel auf (Schimmel im Bad, Kratzer am Parkett). Wir behalten das Depot vollumfänglich als Sicherheit zurück. Eine Freigabe erfolgt nur gegen Ihre Unterschrift auf beiliegender Saldoerklärung.\n\nMit freundlichen Grüssen\nP. Lüthi",
+    "Notiz Mieterverband St. Gallen, 2.4.25: Frau Huamán war bei uns. Kein Abgabeprotokoll, keine Mängelrüge. Schimmel war laut ihren Fotos schon beim Einzug da (Fotos vom 3.11.2023). Saldoerklärung NICHT unterschreiben. Gesuch an die Schlichtungsstelle für Mietverhältnisse St. Gallen vorbereiten."
+  ],
+  "expected": [
+    {
+      "text": "Rosa Huamán Quispe",
+      "type": "PERSON"
+    },
+    {
+      "text": "Rorschacher Strasse 211",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "9000",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "St. Gallen",
+      "type": "CITY"
+    },
+    {
+      "text": "Immo-Service Lüthi GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Patrick Lüthi",
+      "type": "PERSON"
+    },
+    {
+      "text": "Lüthi",
+      "type": "PERSON"
+    },
+    {
+      "text": "P. Lüthi",
+      "type": "PERSON"
+    },
+    {
+      "text": "Schützengasse 5",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "9001",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "12. März 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Bahnhofstrasse 9",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "Gossau",
+      "type": "CITY"
+    },
+    {
+      "text": "31. Januar 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Sauber & Partner AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "CHF 2'100.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Raiffeisenbank",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Huamán",
+      "type": "PERSON"
+    },
+    {
+      "text": "Mieterverband St. Gallen",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "2.4.25",
+      "type": "DATE"
+    },
+    {
+      "text": "3.11.2023",
+      "type": "DATE"
+    },
+    {
+      "text": "Schlichtungsstelle für Mietverhältnisse St. Gallen",
+      "type": "GOVERNMENT_AGENCY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 14,
+        "end": 32,
+        "text": "Rosa Huamán Quispe",
+        "type": "PERSON"
+      },
+      {
+        "start": 33,
+        "end": 56,
+        "text": "Rorschacher Strasse 211",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 57,
+        "end": 61,
+        "text": "9000",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 62,
+        "end": 72,
+        "text": "St. Gallen",
+        "type": "CITY"
+      },
+      {
+        "start": 74,
+        "end": 97,
+        "text": "Immo-Service Lüthi GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 103,
+        "end": 116,
+        "text": "Patrick Lüthi",
+        "type": "PERSON"
+      },
+      {
+        "start": 117,
+        "end": 132,
+        "text": "Schützengasse 5",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 133,
+        "end": 137,
+        "text": "9001",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 138,
+        "end": 148,
+        "text": "St. Gallen",
+        "type": "CITY"
+      },
+      {
+        "start": 150,
+        "end": 160,
+        "text": "St. Gallen",
+        "type": "CITY"
+      },
+      {
+        "start": 162,
+        "end": 175,
+        "text": "12. März 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 219,
+        "end": 235,
+        "text": "Bahnhofstrasse 9",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 237,
+        "end": 243,
+        "text": "Gossau",
+        "type": "CITY"
+      },
+      {
+        "start": 264,
+        "end": 269,
+        "text": "Lüthi",
+        "type": "PERSON"
+      },
+      {
+        "start": 275,
+        "end": 290,
+        "text": "31. Januar 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 336,
+        "end": 355,
+        "text": "Sauber & Partner AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 401,
+        "end": 417,
+        "text": "Bahnhofstrasse 9",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 421,
+        "end": 427,
+        "text": "Gossau",
+        "type": "CITY"
+      },
+      {
+        "start": 580,
+        "end": 591,
+        "text": "CHF 2'100.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 634,
+        "end": 648,
+        "text": "Raiffeisenbank",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 718,
+        "end": 736,
+        "text": "Rosa Huamán Quispe",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 18,
+        "end": 24,
+        "text": "Huamán",
+        "type": "PERSON"
+      },
+      {
+        "start": 289,
+        "end": 297,
+        "text": "P. Lüthi",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 6,
+        "end": 30,
+        "text": "Mieterverband St. Gallen",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 32,
+        "end": 38,
+        "text": "2.4.25",
+        "type": "DATE"
+      },
+      {
+        "start": 45,
+        "end": 51,
+        "text": "Huamán",
+        "type": "PERSON"
+      },
+      {
+        "start": 167,
+        "end": 176,
+        "text": "3.11.2023",
+        "type": "DATE"
+      },
+      {
+        "start": 230,
+        "end": 280,
+        "text": "Schlichtungsstelle für Mietverhältnisse St. Gallen",
+        "type": "GOVERNMENT_AGENCY"
+      }
+    ]
+  ]
+}

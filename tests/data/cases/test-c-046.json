@@ -1,0 +1,73 @@
+{
+  "name": "test-c-046",
+  "description": "Dismissal after asking for a written contract, reference letter refused, Reinigung, Appenzell. Written by hand, all data is fictional.",
+  "documents": [
+    "Nerea Olaizola, 41, spanische Reinigungskraft bei der Säntis Glanz GmbH in Appenzell, wurde am 7.4.2025 per Ende Mai gekündigt, eine Woche nachdem sie einen schriftlichen Arbeitsvertrag verlangt hatte. Die Chefin, Frau Brülisauer, verweigert jetzt auch das Arbeitszeugnis. Prüfen: missbräuchliche Kündigung, Frist für die Einsprache beachten."
+  ],
+  "expected": [
+    {
+      "text": "Nerea Olaizola",
+      "type": "PERSON"
+    },
+    {
+      "text": "spanische",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Säntis Glanz GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Appenzell",
+      "type": "CITY"
+    },
+    {
+      "text": "7.4.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Brülisauer",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 14,
+        "text": "Nerea Olaizola",
+        "type": "PERSON"
+      },
+      {
+        "start": 20,
+        "end": 29,
+        "text": "spanische",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 54,
+        "end": 71,
+        "text": "Säntis Glanz GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 75,
+        "end": 84,
+        "text": "Appenzell",
+        "type": "CITY"
+      },
+      {
+        "start": 95,
+        "end": 103,
+        "text": "7.4.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 219,
+        "end": 229,
+        "text": "Brülisauer",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

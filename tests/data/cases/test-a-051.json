@@ -1,0 +1,249 @@
+{
+  "name": "test-a-051",
+  "description": "Cleaner dismissed days after being named union contact, objection and employer reply, Reinigung. Written by hand, all data is fictional.",
+  "documents": [
+    "Einschreiben\n\nBurim Zeqiri\nRütistrasse 18\n5400 Baden\n\nAquaclean Gebäudereinigung AG\nPersonalabteilung\nMellingerstrasse 207\n5405 Baden-Dättwil\n\nBaden, 2. Juni 2025\n\nEinsprache gegen die Kündigung vom 27. Mai 2025\n\nSehr geehrte Damen und Herren\n\nHiermit erhebe ich Einsprache gegen die Kündigung vom 27. Mai 2025. Sie wurde mir drei Tage nachdem ich an der Betriebsversammlung als Vertrauensperson der Unia vorgestellt wurde ausgesprochen. Ich halte die Kündigung für missbräuchlich und biete meine Arbeit weiterhin an.\n\nFreundliche Grüsse\nBurim Zeqiri",
+    "Sehr geehrter Herr Zeqiri\n\nIhre Kündigung erfolgte aus betrieblichen Gründen, da wir einen Schulhausauftrag verloren haben. Sie steht in keinem Zusammenhang mit Ihrer Gewerkschaftstätigkeit. Wir halten an der Kündigung fest.\n\nFreundliche Grüsse\nAquaclean Gebäudereinigung AG\ni. A. Sandra Moser-Huwiler, HR",
+    "Notiz Unia Aargau, 20.06.2025: Laut den Kollegen Lirim und Natalia wurde der Schulhausauftrag nicht verloren; am 10.06.2025 haben zwei neue Reinigerinnen angefangen. Herr Zeqiri (kosovarischer Staatsangehöriger, seit sechs Jahren im Betrieb) möchte klagen. Klage nach Ende der Kündigungsfrist am 31.08.2025 vorbereiten, Zeugen anfragen."
+  ],
+  "expected": [
+    {
+      "text": "Burim Zeqiri",
+      "type": "PERSON"
+    },
+    {
+      "text": "Rütistrasse 18",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "5400",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Baden",
+      "type": "CITY"
+    },
+    {
+      "text": "Aquaclean Gebäudereinigung AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Mellingerstrasse 207",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "5405",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Baden-Dättwil",
+      "type": "CITY"
+    },
+    {
+      "text": "2. Juni 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "27. Mai 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Unia",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Zeqiri",
+      "type": "PERSON"
+    },
+    {
+      "text": "Sandra Moser-Huwiler",
+      "type": "PERSON"
+    },
+    {
+      "text": "Unia Aargau",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "20.06.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Lirim",
+      "type": "PERSON"
+    },
+    {
+      "text": "Natalia",
+      "type": "PERSON"
+    },
+    {
+      "text": "10.06.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "kosovarischer",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "31.08.2025",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 14,
+        "end": 26,
+        "text": "Burim Zeqiri",
+        "type": "PERSON"
+      },
+      {
+        "start": 27,
+        "end": 41,
+        "text": "Rütistrasse 18",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 42,
+        "end": 46,
+        "text": "5400",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 47,
+        "end": 52,
+        "text": "Baden",
+        "type": "CITY"
+      },
+      {
+        "start": 54,
+        "end": 83,
+        "text": "Aquaclean Gebäudereinigung AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 102,
+        "end": 122,
+        "text": "Mellingerstrasse 207",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 123,
+        "end": 127,
+        "text": "5405",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 128,
+        "end": 141,
+        "text": "Baden-Dättwil",
+        "type": "CITY"
+      },
+      {
+        "start": 143,
+        "end": 148,
+        "text": "Baden",
+        "type": "CITY"
+      },
+      {
+        "start": 150,
+        "end": 162,
+        "text": "2. Juni 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 199,
+        "end": 211,
+        "text": "27. Mai 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 298,
+        "end": 310,
+        "text": "27. Mai 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 400,
+        "end": 404,
+        "text": "Unia",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 538,
+        "end": 550,
+        "text": "Burim Zeqiri",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 19,
+        "end": 25,
+        "text": "Zeqiri",
+        "type": "PERSON"
+      },
+      {
+        "start": 245,
+        "end": 274,
+        "text": "Aquaclean Gebäudereinigung AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 281,
+        "end": 301,
+        "text": "Sandra Moser-Huwiler",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 6,
+        "end": 17,
+        "text": "Unia Aargau",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 19,
+        "end": 29,
+        "text": "20.06.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 49,
+        "end": 54,
+        "text": "Lirim",
+        "type": "PERSON"
+      },
+      {
+        "start": 59,
+        "end": 66,
+        "text": "Natalia",
+        "type": "PERSON"
+      },
+      {
+        "start": 113,
+        "end": 123,
+        "text": "10.06.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 171,
+        "end": 177,
+        "text": "Zeqiri",
+        "type": "PERSON"
+      },
+      {
+        "start": 179,
+        "end": 192,
+        "text": "kosovarischer",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 296,
+        "end": 306,
+        "text": "31.08.2025",
+        "type": "DATE"
+      }
+    ]
+  ]
+}

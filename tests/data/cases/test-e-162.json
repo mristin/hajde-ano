@@ -1,0 +1,155 @@
+{
+  "name": "test-e-162",
+  "description": "Filipino cook at a remote mountain inn works seven days a week, union e-mail, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "Von: Unia Glarus <glarus@example.ch>\nAn: Berggasthaus Fronalp GmbH, Herr Fridolin Stüssi\nDatum: 12. August 2026\nBetreff: Arbeitszeiten von Herrn Rodel Bayani\n\nSehr geehrter Herr Stüssi\n\nHerr Rodel Bayani arbeitet seit 15. Mai 2026 als Koch im Berggasthaus Fronalp oberhalb von Mollis. Wie er uns geschildert hat und wie die Fotos seiner Wochenpläne zeigen, arbeitet er seit Saisonbeginn an sieben Tagen pro Woche, von 7 bis 21 Uhr mit kurzen Pausen. Freie Tage hatte er bisher keine. Er wohnt im Personalzimmer des Gasthauses und hat keine Möglichkeit, ins Tal zu kommen, weil die Seilbahn abends nicht fährt.\n\nDas widerspricht den Vorschriften über Ruhezeit und Ruhetage. Wir fordern Sie auf, Herrn Bayani ab sofort die gesetzlichen Ruhetage zu gewähren und die bisher geleisteten Überstunden mit Zuschlag abzurechnen. Seine Kollegin, Frau Gemma Abellera, hat uns die Angaben bestätigt.\n\nFreundliche Grüsse\nKathrin Hösli, Unia Glarus"
+  ],
+  "expected": [
+    {
+      "text": "Unia Glarus",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "glarus@example.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "Berggasthaus Fronalp GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Fridolin Stüssi",
+      "type": "PERSON"
+    },
+    {
+      "text": "12. August 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Rodel Bayani",
+      "type": "PERSON"
+    },
+    {
+      "text": "Stüssi",
+      "type": "PERSON"
+    },
+    {
+      "text": "15. Mai 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Berggasthaus Fronalp",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Mollis",
+      "type": "CITY"
+    },
+    {
+      "text": "Bayani",
+      "type": "PERSON"
+    },
+    {
+      "text": "Gemma Abellera",
+      "type": "PERSON"
+    },
+    {
+      "text": "Kathrin Hösli",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 5,
+        "end": 16,
+        "text": "Unia Glarus",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 18,
+        "end": 35,
+        "text": "glarus@example.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 41,
+        "end": 66,
+        "text": "Berggasthaus Fronalp GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 73,
+        "end": 88,
+        "text": "Fridolin Stüssi",
+        "type": "PERSON"
+      },
+      {
+        "start": 96,
+        "end": 111,
+        "text": "12. August 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 145,
+        "end": 157,
+        "text": "Rodel Bayani",
+        "type": "PERSON"
+      },
+      {
+        "start": 178,
+        "end": 184,
+        "text": "Stüssi",
+        "type": "PERSON"
+      },
+      {
+        "start": 191,
+        "end": 203,
+        "text": "Rodel Bayani",
+        "type": "PERSON"
+      },
+      {
+        "start": 218,
+        "end": 230,
+        "text": "15. Mai 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 243,
+        "end": 263,
+        "text": "Berggasthaus Fronalp",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 277,
+        "end": 283,
+        "text": "Mollis",
+        "type": "CITY"
+      },
+      {
+        "start": 700,
+        "end": 706,
+        "text": "Bayani",
+        "type": "PERSON"
+      },
+      {
+        "start": 841,
+        "end": 855,
+        "text": "Gemma Abellera",
+        "type": "PERSON"
+      },
+      {
+        "start": 908,
+        "end": 921,
+        "text": "Kathrin Hösli",
+        "type": "PERSON"
+      },
+      {
+        "start": 923,
+        "end": 934,
+        "text": "Unia Glarus",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

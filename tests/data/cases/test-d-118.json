@@ -1,0 +1,53 @@
+{
+  "name": "test-d-118",
+  "description": "Staff meal deduction for a dishwasher who never gets to eat the staff meal, Gastro, Luzern. Written by hand, all data is fictional.",
+  "documents": [
+    "Herrn Arnaud Gnamien, Abwascher im Hotel-Restaurant Seebrücke in Luzern, werden jeden Monat Fr. 345.– für ‚Personalverpflegung‘ abgezogen, obwohl er wegen seiner Schicht von 15 bis 24 Uhr nie am Personalessen teilnehmen kann. Er bringt sein Essen selbst mit."
+  ],
+  "expected": [
+    {
+      "text": "Arnaud Gnamien",
+      "type": "PERSON"
+    },
+    {
+      "text": "Hotel-Restaurant Seebrücke",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Luzern",
+      "type": "CITY"
+    },
+    {
+      "text": "Fr. 345.–",
+      "type": "AMOUNT"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 6,
+        "end": 20,
+        "text": "Arnaud Gnamien",
+        "type": "PERSON"
+      },
+      {
+        "start": 35,
+        "end": 61,
+        "text": "Hotel-Restaurant Seebrücke",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 65,
+        "end": 71,
+        "text": "Luzern",
+        "type": "CITY"
+      },
+      {
+        "start": 92,
+        "end": 101,
+        "text": "Fr. 345.–",
+        "type": "AMOUNT"
+      }
+    ]
+  ]
+}

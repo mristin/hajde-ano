@@ -1,0 +1,225 @@
+{
+  "name": "test-c-062",
+  "description": "Notice on the flat above the restaurant after a wage claim, request to the rent conciliation authority, Gastro, Kriens. Written by hand, all data is fictional.",
+  "documents": [
+    "An die Schlichtungsbehörde Miete und Pacht des Kantons Luzern\n\nGesuch um Anfechtung der Kündigung, eventualiter um Erstreckung des Mietverhältnisses\n\nGesuchstellende: Javier Aldecoa Ruiz und Montserrat Bru Ferrer, Obernauerstrasse 17, 6010 Kriens\nGesuchsgegner: Giuseppe Mancuso, Inhaber der Einzelfirma „Trattoria Mancuso“, Luzernerstrasse 88, 6010 Kriens\n\nMit amtlichem Formular vom 12. Februar 2026 hat uns der Gesuchsgegner die 3½-Zimmer-Wohnung über seinem Restaurant auf den 31. Mai 2026 gekündigt. Javier arbeitet als Koch in der Trattoria, Montserrat bis letzten Herbst im Service.\nDie Kündigung kam zwei Wochen, nachdem Javier beim Gesuchsgegner Überstunden im Betrag von CHF 4'260.– schriftlich eingefordert hatte. Herr Mancuso sagte dazu wörtlich: „Wer Geld von mir will, kann auch woanders wohnen.“\nWir wohnen seit sieben Jahren in der Wohnung; unsere Tochter Laia geht in Kriens zur Schule.\n\nWir beantragen, die Kündigung als Rachekündigung aufzuheben, eventualiter das Mietverhältnis um zwei Jahre zu erstrecken.\n\nKriens, 3. März 2026\nJavier Aldecoa Ruiz, Montserrat Bru Ferrer"
+  ],
+  "expected": [
+    {
+      "text": "Schlichtungsbehörde Miete und Pacht des Kantons Luzern",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "Javier Aldecoa Ruiz",
+      "type": "PERSON"
+    },
+    {
+      "text": "Montserrat Bru Ferrer",
+      "type": "PERSON"
+    },
+    {
+      "text": "Obernauerstrasse 17",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "6010",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Kriens",
+      "type": "CITY"
+    },
+    {
+      "text": "Giuseppe Mancuso",
+      "type": "PERSON"
+    },
+    {
+      "text": "Trattoria Mancuso",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Luzernerstrasse 88",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "12. Februar 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "31. Mai 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Javier",
+      "type": "PERSON"
+    },
+    {
+      "text": "Montserrat",
+      "type": "PERSON"
+    },
+    {
+      "text": "CHF 4'260.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Mancuso",
+      "type": "PERSON"
+    },
+    {
+      "text": "Laia",
+      "type": "PERSON"
+    },
+    {
+      "text": "3. März 2026",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 7,
+        "end": 61,
+        "text": "Schlichtungsbehörde Miete und Pacht des Kantons Luzern",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 167,
+        "end": 186,
+        "text": "Javier Aldecoa Ruiz",
+        "type": "PERSON"
+      },
+      {
+        "start": 191,
+        "end": 212,
+        "text": "Montserrat Bru Ferrer",
+        "type": "PERSON"
+      },
+      {
+        "start": 214,
+        "end": 233,
+        "text": "Obernauerstrasse 17",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 235,
+        "end": 239,
+        "text": "6010",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 240,
+        "end": 246,
+        "text": "Kriens",
+        "type": "CITY"
+      },
+      {
+        "start": 262,
+        "end": 278,
+        "text": "Giuseppe Mancuso",
+        "type": "PERSON"
+      },
+      {
+        "start": 305,
+        "end": 322,
+        "text": "Trattoria Mancuso",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 325,
+        "end": 343,
+        "text": "Luzernerstrasse 88",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 345,
+        "end": 349,
+        "text": "6010",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 350,
+        "end": 356,
+        "text": "Kriens",
+        "type": "CITY"
+      },
+      {
+        "start": 385,
+        "end": 401,
+        "text": "12. Februar 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 481,
+        "end": 493,
+        "text": "31. Mai 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 505,
+        "end": 511,
+        "text": "Javier",
+        "type": "PERSON"
+      },
+      {
+        "start": 548,
+        "end": 558,
+        "text": "Montserrat",
+        "type": "PERSON"
+      },
+      {
+        "start": 629,
+        "end": 635,
+        "text": "Javier",
+        "type": "PERSON"
+      },
+      {
+        "start": 681,
+        "end": 692,
+        "text": "CHF 4'260.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 730,
+        "end": 737,
+        "text": "Mancuso",
+        "type": "PERSON"
+      },
+      {
+        "start": 872,
+        "end": 876,
+        "text": "Laia",
+        "type": "PERSON"
+      },
+      {
+        "start": 885,
+        "end": 891,
+        "text": "Kriens",
+        "type": "CITY"
+      },
+      {
+        "start": 1028,
+        "end": 1034,
+        "text": "Kriens",
+        "type": "CITY"
+      },
+      {
+        "start": 1036,
+        "end": 1048,
+        "text": "3. März 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 1049,
+        "end": 1068,
+        "text": "Javier Aldecoa Ruiz",
+        "type": "PERSON"
+      },
+      {
+        "start": 1070,
+        "end": 1091,
+        "text": "Montserrat Bru Ferrer",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

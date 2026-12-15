@@ -1,0 +1,124 @@
+{
+  "name": "test-a-109",
+  "description": "Dishwasher waiting three weeks for pay told to leave if unhappy, chat excerpt, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "Screenshot (WhatsApp), weitergeleitet von Edinaldo:\n\n[Chef Beni]: Edi, morgen 8 uhr, grosse Lieferung\n[Edinaldo]: chefe eu trabalhei até 2h hoje. quando é o pagamento? já 3 semanas\n[Chef Beni]: Lohn kommt wenn kommt. Wenn nicht passt, tschüss",
+    "Kontext: Edinaldo Ferreira Souza, Brasilianer, Abwäscher im Bistro Hohlweg im Kreis 4. Inhaber ist Benjamin Gubser, von allen «Beni» genannt. Lohn Oktober 2025 seit drei Wochen ausstehend."
+  ],
+  "expected": [
+    {
+      "text": "Edinaldo",
+      "type": "PERSON"
+    },
+    {
+      "text": "Beni",
+      "type": "PERSON"
+    },
+    {
+      "text": "Edi",
+      "type": "PERSON"
+    },
+    {
+      "text": "Edinaldo Ferreira Souza",
+      "type": "PERSON"
+    },
+    {
+      "text": "Brasilianer",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Bistro Hohlweg",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Kreis 4",
+      "type": "CITY"
+    },
+    {
+      "text": "Benjamin Gubser",
+      "type": "PERSON"
+    },
+    {
+      "text": "Oktober 2025",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 42,
+        "end": 50,
+        "text": "Edinaldo",
+        "type": "PERSON"
+      },
+      {
+        "start": 59,
+        "end": 63,
+        "text": "Beni",
+        "type": "PERSON"
+      },
+      {
+        "start": 66,
+        "end": 69,
+        "text": "Edi",
+        "type": "PERSON"
+      },
+      {
+        "start": 103,
+        "end": 111,
+        "text": "Edinaldo",
+        "type": "PERSON"
+      },
+      {
+        "start": 187,
+        "end": 191,
+        "text": "Beni",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 9,
+        "end": 32,
+        "text": "Edinaldo Ferreira Souza",
+        "type": "PERSON"
+      },
+      {
+        "start": 34,
+        "end": 45,
+        "text": "Brasilianer",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 60,
+        "end": 74,
+        "text": "Bistro Hohlweg",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 78,
+        "end": 85,
+        "text": "Kreis 4",
+        "type": "CITY"
+      },
+      {
+        "start": 99,
+        "end": 114,
+        "text": "Benjamin Gubser",
+        "type": "PERSON"
+      },
+      {
+        "start": 127,
+        "end": 131,
+        "text": "Beni",
+        "type": "PERSON"
+      },
+      {
+        "start": 147,
+        "end": 159,
+        "text": "Oktober 2025",
+        "type": "DATE"
+      }
+    ]
+  ]
+}

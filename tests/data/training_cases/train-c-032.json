@@ -1,0 +1,123 @@
+{
+  "name": "train-c-032",
+  "description": "Assistant cook in Saas-Fee paid in cash without any social insurance proof, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "Sehr geehrte Damen und Herren\n\nmein Bruder Hélder Gonçalves arbeitet seit Dezember als Hilfskoch im Restaurant Feeblick in Saas-Fee. Er bekommt jeden Monat 3200 Franken bar, ohne Lohnzettel. Die Wirtin, Frau Supersaxo, sagt, AHV und alles sei „schon abgerechnet“. Er hat aber nie einen Lohnausweis gesehen, und bei der Kantonalen Ausgleichskasse Wallis ist er nicht gemeldet. Hélder hat Angst, dass er für die Verlängerung der Bewilligung keine Belege hat. Ich wohne in Visp und kann übersetzen.\n\nMit freundlichen Grüssen\nTiago Gonçalves\ntiago.goncalves@example.com, 079 233 18 64"
+  ],
+  "expected": [
+    {
+      "text": "Hélder Gonçalves",
+      "type": "PERSON"
+    },
+    {
+      "text": "Restaurant Feeblick",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Saas-Fee",
+      "type": "CITY"
+    },
+    {
+      "text": "3200 Franken",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Supersaxo",
+      "type": "PERSON"
+    },
+    {
+      "text": "Kantonalen Ausgleichskasse Wallis",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "Hélder",
+      "type": "PERSON"
+    },
+    {
+      "text": "Visp",
+      "type": "CITY"
+    },
+    {
+      "text": "Tiago Gonçalves",
+      "type": "PERSON"
+    },
+    {
+      "text": "tiago.goncalves@example.com",
+      "type": "EMAIL"
+    },
+    {
+      "text": "079 233 18 64",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 43,
+        "end": 59,
+        "text": "Hélder Gonçalves",
+        "type": "PERSON"
+      },
+      {
+        "start": 100,
+        "end": 119,
+        "text": "Restaurant Feeblick",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 123,
+        "end": 131,
+        "text": "Saas-Fee",
+        "type": "CITY"
+      },
+      {
+        "start": 156,
+        "end": 168,
+        "text": "3200 Franken",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 208,
+        "end": 217,
+        "text": "Supersaxo",
+        "type": "PERSON"
+      },
+      {
+        "start": 319,
+        "end": 352,
+        "text": "Kantonalen Ausgleichskasse Wallis",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 376,
+        "end": 382,
+        "text": "Hélder",
+        "type": "PERSON"
+      },
+      {
+        "start": 470,
+        "end": 474,
+        "text": "Visp",
+        "type": "CITY"
+      },
+      {
+        "start": 522,
+        "end": 537,
+        "text": "Tiago Gonçalves",
+        "type": "PERSON"
+      },
+      {
+        "start": 538,
+        "end": 565,
+        "text": "tiago.goncalves@example.com",
+        "type": "EMAIL"
+      },
+      {
+        "start": 567,
+        "end": 580,
+        "text": "079 233 18 64",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,254 @@
+{
+  "name": "train-c-161",
+  "description": "Waiter charged an inflated price for a shared staff room and told to move out at short notice, Gastro, Mietschutz. Written by hand, all data is fictional.",
+  "documents": [
+    "[11.11.25 08:02] Esteban: Buenos dias Herr Steiner, ich habe Lohnabrechnung gesehen. Zimmer 680 Fr.? Ich teile Zimmer mit 2 Kollegen, Dusche auf Gang.\n[11.11.25 08:40] Reto Steiner: Das ist der Preis für alle Saisonniers, steht im Vertrag.\n[11.11.25 08:43] Esteban: Im Vertrag steht nur 'Kost und Logis nach GAV'. Mein Freund in Vitznau zahlt 345 Franken.\n[11.11.25 09:15] Reto Steiner: Wenn es dir nicht passt, kannst du ausziehen. Dann aber bis 15.11.\n[11.11.25 09:17] Esteban: Ich habe kein anderes Zimmer in Weggis. Ich frage bei der Unia.",
+    "Beratungsnotiz: Esteban Quiroga Lema, spanischer Staatsangehöriger, Bewilligung L, Kellner im Hotel Lindenquai (Lindenquai Hotel AG), Seestrasse 41, 6353 Weggis. Abzug Personalzimmer Oktober 2025: CHF 680.–, für ein Dreierzimmer weit über dem L-GAV-Ansatz. Mündliche Aufforderung zum Auszug per Chat, ohne amtliches Formular. → Schreiben an Lindenquai: Rückerstattung der Differenz seit Saisonbeginn, Auszugsfrist ist nicht gültig."
+  ],
+  "expected": [
+    {
+      "text": "11.11.25",
+      "type": "DATE"
+    },
+    {
+      "text": "Esteban",
+      "type": "PERSON"
+    },
+    {
+      "text": "Steiner",
+      "type": "PERSON"
+    },
+    {
+      "text": "680 Fr.",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Reto Steiner",
+      "type": "PERSON"
+    },
+    {
+      "text": "Vitznau",
+      "type": "CITY"
+    },
+    {
+      "text": "345 Franken",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "15.11.",
+      "type": "DATE"
+    },
+    {
+      "text": "Weggis",
+      "type": "CITY"
+    },
+    {
+      "text": "Unia",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Esteban Quiroga Lema",
+      "type": "PERSON"
+    },
+    {
+      "text": "spanischer",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Hotel Lindenquai",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Lindenquai Hotel AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Seestrasse 41",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "6353",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Oktober 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 680.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Lindenquai",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 1,
+        "end": 9,
+        "text": "11.11.25",
+        "type": "DATE"
+      },
+      {
+        "start": 17,
+        "end": 24,
+        "text": "Esteban",
+        "type": "PERSON"
+      },
+      {
+        "start": 43,
+        "end": 50,
+        "text": "Steiner",
+        "type": "PERSON"
+      },
+      {
+        "start": 92,
+        "end": 99,
+        "text": "680 Fr.",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 152,
+        "end": 160,
+        "text": "11.11.25",
+        "type": "DATE"
+      },
+      {
+        "start": 168,
+        "end": 180,
+        "text": "Reto Steiner",
+        "type": "PERSON"
+      },
+      {
+        "start": 241,
+        "end": 249,
+        "text": "11.11.25",
+        "type": "DATE"
+      },
+      {
+        "start": 257,
+        "end": 264,
+        "text": "Esteban",
+        "type": "PERSON"
+      },
+      {
+        "start": 329,
+        "end": 336,
+        "text": "Vitznau",
+        "type": "CITY"
+      },
+      {
+        "start": 343,
+        "end": 354,
+        "text": "345 Franken",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 357,
+        "end": 365,
+        "text": "11.11.25",
+        "type": "DATE"
+      },
+      {
+        "start": 373,
+        "end": 385,
+        "text": "Reto Steiner",
+        "type": "PERSON"
+      },
+      {
+        "start": 447,
+        "end": 453,
+        "text": "15.11.",
+        "type": "DATE"
+      },
+      {
+        "start": 455,
+        "end": 463,
+        "text": "11.11.25",
+        "type": "DATE"
+      },
+      {
+        "start": 471,
+        "end": 478,
+        "text": "Esteban",
+        "type": "PERSON"
+      },
+      {
+        "start": 512,
+        "end": 518,
+        "text": "Weggis",
+        "type": "CITY"
+      },
+      {
+        "start": 538,
+        "end": 542,
+        "text": "Unia",
+        "type": "ORGANIZATION"
+      }
+    ],
+    [
+      {
+        "start": 16,
+        "end": 36,
+        "text": "Esteban Quiroga Lema",
+        "type": "PERSON"
+      },
+      {
+        "start": 38,
+        "end": 48,
+        "text": "spanischer",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 94,
+        "end": 110,
+        "text": "Hotel Lindenquai",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 112,
+        "end": 131,
+        "text": "Lindenquai Hotel AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 134,
+        "end": 147,
+        "text": "Seestrasse 41",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 149,
+        "end": 153,
+        "text": "6353",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 154,
+        "end": 160,
+        "text": "Weggis",
+        "type": "CITY"
+      },
+      {
+        "start": 183,
+        "end": 195,
+        "text": "Oktober 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 197,
+        "end": 206,
+        "text": "CHF 680.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 341,
+        "end": 351,
+        "text": "Lindenquai",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

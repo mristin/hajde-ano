@@ -1,0 +1,165 @@
+{
+  "name": "test-b-138",
+  "description": "Foreman adds arbitrary charges for internet and cleaning to the company flat rent, WhatsApp to a tenants' adviser, Logistik/Mietschutz, Burgdorf. Written by hand, all data is fictional.",
+  "documents": [
+    "[11.03.26, 18:33] Semere: Guten Abend Frau Rothacher, hier Semere Tewolde, Lager Emmenpark. Sie haben gesagt ich soll alles schicken\n[11.03.26, 18:35] Semere: [Foto Lohnabrechnung Februar]\n[11.03.26, 18:36] Semere: Miete Zimmer 450, das ist im Vertrag. Aber neu Internet 50, Reinigung Treppenhaus 40, «Diverses» 35. Das hat Herr Hürlimann einfach dazu gemacht\n[11.03.26, 18:37] Semere: Internet geht nur in der Küche 😅 und Treppenhaus putzen wir selber, jeden Samstag mit Liste\n[11.03.26, 19:02] Andrea Rothacher (MV): Danke Herr Tewolde. Zusätzliche Nebenkosten dürfen nur verlangt werden, wenn sie im Mietvertrag ausdrücklich vereinbart sind. Ich schreibe der Emmenpark Logistik AG und verlange, dass die 125 Franken pro Monat ab Januar zurückerstattet werden. Bitte schicken Sie mir noch den Mietvertrag."
+  ],
+  "expected": [
+    {
+      "text": "11.03.26",
+      "type": "DATE"
+    },
+    {
+      "text": "Semere",
+      "type": "PERSON"
+    },
+    {
+      "text": "Rothacher",
+      "type": "PERSON"
+    },
+    {
+      "text": "Semere Tewolde",
+      "type": "PERSON"
+    },
+    {
+      "text": "Emmenpark",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Hürlimann",
+      "type": "PERSON"
+    },
+    {
+      "text": "Andrea Rothacher",
+      "type": "PERSON"
+    },
+    {
+      "text": "MV",
+      "type": "ORG_ABBREVIATION"
+    },
+    {
+      "text": "Tewolde",
+      "type": "PERSON"
+    },
+    {
+      "text": "Emmenpark Logistik AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "125 Franken",
+      "type": "AMOUNT"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 1,
+        "end": 9,
+        "text": "11.03.26",
+        "type": "DATE"
+      },
+      {
+        "start": 18,
+        "end": 24,
+        "text": "Semere",
+        "type": "PERSON"
+      },
+      {
+        "start": 43,
+        "end": 52,
+        "text": "Rothacher",
+        "type": "PERSON"
+      },
+      {
+        "start": 59,
+        "end": 73,
+        "text": "Semere Tewolde",
+        "type": "PERSON"
+      },
+      {
+        "start": 81,
+        "end": 90,
+        "text": "Emmenpark",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 134,
+        "end": 142,
+        "text": "11.03.26",
+        "type": "DATE"
+      },
+      {
+        "start": 151,
+        "end": 157,
+        "text": "Semere",
+        "type": "PERSON"
+      },
+      {
+        "start": 190,
+        "end": 198,
+        "text": "11.03.26",
+        "type": "DATE"
+      },
+      {
+        "start": 207,
+        "end": 213,
+        "text": "Semere",
+        "type": "PERSON"
+      },
+      {
+        "start": 329,
+        "end": 338,
+        "text": "Hürlimann",
+        "type": "PERSON"
+      },
+      {
+        "start": 361,
+        "end": 369,
+        "text": "11.03.26",
+        "type": "DATE"
+      },
+      {
+        "start": 378,
+        "end": 384,
+        "text": "Semere",
+        "type": "PERSON"
+      },
+      {
+        "start": 479,
+        "end": 487,
+        "text": "11.03.26",
+        "type": "DATE"
+      },
+      {
+        "start": 496,
+        "end": 512,
+        "text": "Andrea Rothacher",
+        "type": "PERSON"
+      },
+      {
+        "start": 514,
+        "end": 516,
+        "text": "MV",
+        "type": "ORG_ABBREVIATION"
+      },
+      {
+        "start": 530,
+        "end": 537,
+        "text": "Tewolde",
+        "type": "PERSON"
+      },
+      {
+        "start": 662,
+        "end": 683,
+        "text": "Emmenpark Logistik AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 707,
+        "end": 718,
+        "text": "125 Franken",
+        "type": "AMOUNT"
+      }
+    ]
+  ]
+}

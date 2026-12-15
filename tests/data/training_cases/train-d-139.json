@@ -1,0 +1,184 @@
+{
+  "name": "train-d-139",
+  "description": "Cleaner writes in English about a damaging work certificate, adviser replies in German, Reinigung, Lausanne. Written by hand, all data is fictional.",
+  "documents": [
+    "From: Deeqa Abdullahi Farah <deeqa.farah@example.org>\nTo: beratung@example.ch\nDate: 4 December 2025\nSubject: work certificate\n\nDear Madam or Sir,\n\nI worked as a cleaner for Lémanic Clean Team SA in Lausanne from 1 March 2022 to 31 October 2025. I asked for a work certificate and received it on 20 November 2025. It says in French that I «was often absent for health reasons» and that I «did my tasks to a satisfactory extent». I was sick only once, three weeks for an operation. In my last evaluation the supervisor, Mrs Valérie Dutoit, wrote that I am always reliable. I am applying for jobs and nobody calls back.\n\nCan you help me? I speak English and Somali, my French is basic.\n\nKind regards\nDeeqa Abdullahi Farah\n078 914 02 36",
+    "Antwort vom 8.12.2025 (Christoph Mumenthaler, Beratung auf Deutsch, mit kurzer Zusammenfassung auf Englisch)\n\nGuten Tag Frau Abdullahi Farah\n\nEin Arbeitszeugnis muss wahr und zugleich wohlwollend formuliert sein. Eine einmalige Abwesenheit von drei Wochen ist nicht erheblich und gehört nicht ins Zeugnis; die Formulierung «satisfactory extent» entspricht zudem nicht Ihrer letzten Beurteilung. Wir verlangen bei der Lémanic Clean Team SA eine Berichtigung.\n\nIn short: we will ask the company to correct the certificate. Please send us a copy of the evaluation signed by Mrs Dutoit.\n\nFreundliche Grüsse\nChristoph Mumenthaler"
+  ],
+  "expected": [
+    {
+      "text": "Deeqa Abdullahi Farah",
+      "type": "PERSON"
+    },
+    {
+      "text": "deeqa.farah@example.org",
+      "type": "EMAIL"
+    },
+    {
+      "text": "beratung@example.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "4 December 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Lémanic Clean Team SA",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Lausanne",
+      "type": "CITY"
+    },
+    {
+      "text": "1 March 2022",
+      "type": "DATE"
+    },
+    {
+      "text": "31 October 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "20 November 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Valérie Dutoit",
+      "type": "PERSON"
+    },
+    {
+      "text": "078 914 02 36",
+      "type": "PHONE"
+    },
+    {
+      "text": "8.12.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Christoph Mumenthaler",
+      "type": "PERSON"
+    },
+    {
+      "text": "Abdullahi Farah",
+      "type": "PERSON"
+    },
+    {
+      "text": "Dutoit",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 6,
+        "end": 27,
+        "text": "Deeqa Abdullahi Farah",
+        "type": "PERSON"
+      },
+      {
+        "start": 29,
+        "end": 52,
+        "text": "deeqa.farah@example.org",
+        "type": "EMAIL"
+      },
+      {
+        "start": 58,
+        "end": 77,
+        "text": "beratung@example.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 84,
+        "end": 99,
+        "text": "4 December 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 173,
+        "end": 194,
+        "text": "Lémanic Clean Team SA",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 198,
+        "end": 206,
+        "text": "Lausanne",
+        "type": "CITY"
+      },
+      {
+        "start": 212,
+        "end": 224,
+        "text": "1 March 2022",
+        "type": "DATE"
+      },
+      {
+        "start": 228,
+        "end": 243,
+        "text": "31 October 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 295,
+        "end": 311,
+        "text": "20 November 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 522,
+        "end": 536,
+        "text": "Valérie Dutoit",
+        "type": "PERSON"
+      },
+      {
+        "start": 697,
+        "end": 718,
+        "text": "Deeqa Abdullahi Farah",
+        "type": "PERSON"
+      },
+      {
+        "start": 719,
+        "end": 732,
+        "text": "078 914 02 36",
+        "type": "PHONE"
+      }
+    ],
+    [
+      {
+        "start": 12,
+        "end": 21,
+        "text": "8.12.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 23,
+        "end": 44,
+        "text": "Christoph Mumenthaler",
+        "type": "PERSON"
+      },
+      {
+        "start": 125,
+        "end": 140,
+        "text": "Abdullahi Farah",
+        "type": "PERSON"
+      },
+      {
+        "start": 417,
+        "end": 438,
+        "text": "Lémanic Clean Team SA",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 575,
+        "end": 581,
+        "text": "Dutoit",
+        "type": "PERSON"
+      },
+      {
+        "start": 603,
+        "end": 624,
+        "text": "Christoph Mumenthaler",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

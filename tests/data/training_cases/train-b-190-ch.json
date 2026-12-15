@@ -1,0 +1,155 @@
+{
+  "name": "train-b-190-ch",
+  "description": "Seasonal waiter gets no wage statement and pays an unexplained social security deduction, letter with AHV number, Gastro. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "Jovan Stevanovic\nc/o Familie Dokic\nRebgasse 9\n4058 Basel\n\nAn die Ausgleichskasse Basel-Stadt\n\nBasel, 30. November 2026\n\nAnfrage Kontoauszug\n\nSehr geehrte Damen und Herren\n\nIch arbeitete vom 1. Mai bis 30. September 2026 als Kellner im Gartenrestaurant Rheinbad Breite (Breite Sommer GmbH). Mir wurden jeden Monat CHF 380.– für «Sozialversicherungen» bar abgezogen, eine Lohnabrechnung habe ich nie erhalten. Ich möchte wissen, ob die Beiträge für mich gemeldet wurden.\n\nMeine AHV-Nummer: 756.4410.2297.63\n\nFreundliche Grüsse\nJovan Stevanovic"
+  ],
+  "expected": [
+    {
+      "text": "Jovan Stevanovic",
+      "type": "PERSON"
+    },
+    {
+      "text": "Dokic",
+      "type": "FAMILY"
+    },
+    {
+      "text": "Rebgasse 9",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "4058",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Basel",
+      "type": "CITY"
+    },
+    {
+      "text": "Ausgleichskasse Basel-Stadt",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "30. November 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "1. Mai",
+      "type": "DATE"
+    },
+    {
+      "text": "30. September 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Gartenrestaurant Rheinbad Breite",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Breite Sommer GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "CHF 380.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "756.4410.2297.63",
+      "type": "SOCIAL_SECURITY_NUMBER"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 16,
+        "text": "Jovan Stevanovic",
+        "type": "PERSON"
+      },
+      {
+        "start": 29,
+        "end": 34,
+        "text": "Dokic",
+        "type": "FAMILY"
+      },
+      {
+        "start": 35,
+        "end": 45,
+        "text": "Rebgasse 9",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 46,
+        "end": 50,
+        "text": "4058",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 51,
+        "end": 56,
+        "text": "Basel",
+        "type": "CITY"
+      },
+      {
+        "start": 65,
+        "end": 92,
+        "text": "Ausgleichskasse Basel-Stadt",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 94,
+        "end": 99,
+        "text": "Basel",
+        "type": "CITY"
+      },
+      {
+        "start": 101,
+        "end": 118,
+        "text": "30. November 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 190,
+        "end": 196,
+        "text": "1. Mai",
+        "type": "DATE"
+      },
+      {
+        "start": 201,
+        "end": 219,
+        "text": "30. September 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 235,
+        "end": 267,
+        "text": "Gartenrestaurant Rheinbad Breite",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 269,
+        "end": 287,
+        "text": "Breite Sommer GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 313,
+        "end": 322,
+        "text": "CHF 380.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 488,
+        "end": 504,
+        "text": "756.4410.2297.63",
+        "type": "SOCIAL_SECURITY_NUMBER"
+      },
+      {
+        "start": 525,
+        "end": 541,
+        "text": "Jovan Stevanovic",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,323 @@
+{
+  "name": "train-e-071",
+  "description": "Kurdish cook dismissed during sick leave and family pressured to leave staff flat, boss's messages, dismissal letter and advice note, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "WhatsApp von Herrn Reto Kissling, 11.09.2025, 22:14:\n«Ciwan, ich brauche die Wohnung für den neuen Koch ab 1. Oktober. Du bist ja eh krank. Schlüssel bitte bis Ende Monat bei Monika abgeben.»",
+    "Restaurant Krone Solothurn – Kronen Gastro Kissling GmbH\nHauptgasse 64, 4500 Solothurn\n\nKündigung\nHerrn Ciwan Arslan, Hauptgasse 64 (Personalwohnung)\n\nHiermit kündigen wir das Arbeitsverhältnis per 31. Oktober 2025.\nSolothurn, 12. September 2025\nReto Kissling, Inhaber",
+    "Beratungsnotiz Mieterverband Solothurn, 16.09.2025 (Beraterin Esther Probst):\nHerr Arslan (Kurde aus Diyarbakır, Ausweis B) ist seit 28. August 2025 wegen eines Bandscheibenvorfalls krankgeschrieben. Er wohnt mit Ehefrau Rojda Arslan und den Kindern Berivan (geb. 09.01.2018) und Azad (geb. 22.06.2022) in der Personalwohnung über dem Restaurant, Mietzins CHF 1'250.– vom Lohn abgezogen. Kündigung der Stelle fällt in die Sperrfrist (nichtig) → Weiterleitung an Unia Solothurn. Wohnung: Es liegt keine Kündigung auf amtlichem Formular vor; Familie muss nicht ausziehen. «Monika» = Monika Kissling, Ehefrau des Wirts."
+  ],
+  "expected": [
+    {
+      "text": "Reto Kissling",
+      "type": "PERSON"
+    },
+    {
+      "text": "11.09.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Ciwan",
+      "type": "PERSON"
+    },
+    {
+      "text": "1. Oktober",
+      "type": "DATE"
+    },
+    {
+      "text": "Monika",
+      "type": "PERSON"
+    },
+    {
+      "text": "Restaurant Krone Solothurn",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Kronen Gastro Kissling GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Hauptgasse 64",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "4500",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Solothurn",
+      "type": "CITY"
+    },
+    {
+      "text": "Ciwan Arslan",
+      "type": "PERSON"
+    },
+    {
+      "text": "31. Oktober 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "12. September 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Mieterverband Solothurn",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "16.09.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Esther Probst",
+      "type": "PERSON"
+    },
+    {
+      "text": "Arslan",
+      "type": "PERSON"
+    },
+    {
+      "text": "Kurde",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Diyarbakır",
+      "type": "CITY"
+    },
+    {
+      "text": "28. August 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Rojda Arslan",
+      "type": "PERSON"
+    },
+    {
+      "text": "Berivan",
+      "type": "PERSON"
+    },
+    {
+      "text": "09.01.2018",
+      "type": "DATE_OF_BIRTH"
+    },
+    {
+      "text": "Azad",
+      "type": "PERSON"
+    },
+    {
+      "text": "22.06.2022",
+      "type": "DATE_OF_BIRTH"
+    },
+    {
+      "text": "CHF 1'250.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Unia Solothurn",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Monika Kissling",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 19,
+        "end": 32,
+        "text": "Reto Kissling",
+        "type": "PERSON"
+      },
+      {
+        "start": 34,
+        "end": 44,
+        "text": "11.09.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 54,
+        "end": 59,
+        "text": "Ciwan",
+        "type": "PERSON"
+      },
+      {
+        "start": 107,
+        "end": 117,
+        "text": "1. Oktober",
+        "type": "DATE"
+      },
+      {
+        "start": 175,
+        "end": 181,
+        "text": "Monika",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 0,
+        "end": 26,
+        "text": "Restaurant Krone Solothurn",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 29,
+        "end": 56,
+        "text": "Kronen Gastro Kissling GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 57,
+        "end": 70,
+        "text": "Hauptgasse 64",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 72,
+        "end": 76,
+        "text": "4500",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 77,
+        "end": 86,
+        "text": "Solothurn",
+        "type": "CITY"
+      },
+      {
+        "start": 104,
+        "end": 116,
+        "text": "Ciwan Arslan",
+        "type": "PERSON"
+      },
+      {
+        "start": 118,
+        "end": 131,
+        "text": "Hauptgasse 64",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 198,
+        "end": 214,
+        "text": "31. Oktober 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 216,
+        "end": 225,
+        "text": "Solothurn",
+        "type": "CITY"
+      },
+      {
+        "start": 227,
+        "end": 245,
+        "text": "12. September 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 246,
+        "end": 259,
+        "text": "Reto Kissling",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 15,
+        "end": 38,
+        "text": "Mieterverband Solothurn",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 40,
+        "end": 50,
+        "text": "16.09.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 62,
+        "end": 75,
+        "text": "Esther Probst",
+        "type": "PERSON"
+      },
+      {
+        "start": 83,
+        "end": 89,
+        "text": "Arslan",
+        "type": "PERSON"
+      },
+      {
+        "start": 91,
+        "end": 96,
+        "text": "Kurde",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 101,
+        "end": 111,
+        "text": "Diyarbakır",
+        "type": "CITY"
+      },
+      {
+        "start": 133,
+        "end": 148,
+        "text": "28. August 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 221,
+        "end": 233,
+        "text": "Rojda Arslan",
+        "type": "PERSON"
+      },
+      {
+        "start": 250,
+        "end": 257,
+        "text": "Berivan",
+        "type": "PERSON"
+      },
+      {
+        "start": 264,
+        "end": 274,
+        "text": "09.01.2018",
+        "type": "DATE_OF_BIRTH"
+      },
+      {
+        "start": 280,
+        "end": 284,
+        "text": "Azad",
+        "type": "PERSON"
+      },
+      {
+        "start": 291,
+        "end": 301,
+        "text": "22.06.2022",
+        "type": "DATE_OF_BIRTH"
+      },
+      {
+        "start": 356,
+        "end": 367,
+        "text": "CHF 1'250.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 462,
+        "end": 476,
+        "text": "Unia Solothurn",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 571,
+        "end": 577,
+        "text": "Monika",
+        "type": "PERSON"
+      },
+      {
+        "start": 581,
+        "end": 596,
+        "text": "Monika Kissling",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

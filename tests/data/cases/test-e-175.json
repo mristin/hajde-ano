@@ -1,0 +1,240 @@
+{
+  "name": "test-e-175",
+  "description": "Employer withholds garnished wages without forwarding them to the debt collection office, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "Betreibungsamt Winterthur-Stadt\nLohnpfändung Nr. 2026/88314 – Schuldner: Herr Nenad Jankulovski\n\nWinterthur, 12. August 2026\n\nAn: Herrn Nenad Jankulovski, Tösstalstrasse 190, 8405 Winterthur\n\nSehr geehrter Herr Jankulovski\n\nAuf Ihre Anfrage bestätigen wir, dass bei uns seit der Pfändungsankündigung an Ihre Arbeitgeberin, die Eulachtal Transport & Logistik AG, vom 3. März 2026 keine einzige Zahlung eingegangen ist. Die gepfändete Quote beträgt CHF 640.– pro Monat. Wir haben die Arbeitgeberin heute gemahnt und auf ihre Haftung hingewiesen.\n\nFreundliche Grüsse\nBetreibungsamt Winterthur-Stadt, Sachbearbeiterin Karin Furrer",
+    "Notiz Unia Winterthur: Herr Jankulovski (Mazedonier, Lagerist) hat Lohnabrechnungen März bis Juli 2026 gebracht: Auf jeder steht „Lohnpfändung BA CHF 640.00“. Total also CHF 3'200.– abgezogen, aber nicht weitergeleitet. Seine Schuld wächst durch Zinsen weiter. Herr Stefan Rutz (Buchhaltung Eulachtal) sagt, es sei „ein Versehen“. Wir verlangen Überweisung ans Betreibungsamt bis 26.8.2026, sonst Strafanzeige."
+  ],
+  "expected": [
+    {
+      "text": "Betreibungsamt Winterthur-Stadt",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "2026/88314",
+      "type": "DEBT_COLLECTION_REF"
+    },
+    {
+      "text": "Nenad Jankulovski",
+      "type": "PERSON"
+    },
+    {
+      "text": "Winterthur",
+      "type": "CITY"
+    },
+    {
+      "text": "12. August 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Tösstalstrasse 190",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "8405",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Jankulovski",
+      "type": "PERSON"
+    },
+    {
+      "text": "Eulachtal Transport & Logistik AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "3. März 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 640.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Karin Furrer",
+      "type": "PERSON"
+    },
+    {
+      "text": "Unia Winterthur",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Mazedonier",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Juli 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 640.00",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 3'200.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Stefan Rutz",
+      "type": "PERSON"
+    },
+    {
+      "text": "Eulachtal",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "26.8.2026",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 31,
+        "text": "Betreibungsamt Winterthur-Stadt",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 49,
+        "end": 59,
+        "text": "2026/88314",
+        "type": "DEBT_COLLECTION_REF"
+      },
+      {
+        "start": 78,
+        "end": 95,
+        "text": "Nenad Jankulovski",
+        "type": "PERSON"
+      },
+      {
+        "start": 97,
+        "end": 107,
+        "text": "Winterthur",
+        "type": "CITY"
+      },
+      {
+        "start": 109,
+        "end": 124,
+        "text": "12. August 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 136,
+        "end": 153,
+        "text": "Nenad Jankulovski",
+        "type": "PERSON"
+      },
+      {
+        "start": 155,
+        "end": 173,
+        "text": "Tösstalstrasse 190",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 175,
+        "end": 179,
+        "text": "8405",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 180,
+        "end": 190,
+        "text": "Winterthur",
+        "type": "CITY"
+      },
+      {
+        "start": 211,
+        "end": 222,
+        "text": "Jankulovski",
+        "type": "PERSON"
+      },
+      {
+        "start": 327,
+        "end": 360,
+        "text": "Eulachtal Transport & Logistik AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 366,
+        "end": 378,
+        "text": "3. März 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 447,
+        "end": 456,
+        "text": "CHF 640.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 564,
+        "end": 595,
+        "text": "Betreibungsamt Winterthur-Stadt",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 614,
+        "end": 626,
+        "text": "Karin Furrer",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 6,
+        "end": 21,
+        "text": "Unia Winterthur",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 28,
+        "end": 39,
+        "text": "Jankulovski",
+        "type": "PERSON"
+      },
+      {
+        "start": 41,
+        "end": 51,
+        "text": "Mazedonier",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 93,
+        "end": 102,
+        "text": "Juli 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 146,
+        "end": 156,
+        "text": "CHF 640.00",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 170,
+        "end": 181,
+        "text": "CHF 3'200.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 266,
+        "end": 277,
+        "text": "Stefan Rutz",
+        "type": "PERSON"
+      },
+      {
+        "start": 291,
+        "end": 300,
+        "text": "Eulachtal",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 380,
+        "end": 389,
+        "text": "26.8.2026",
+        "type": "DATE"
+      }
+    ]
+  ]
+}

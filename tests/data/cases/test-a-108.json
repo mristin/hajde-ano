@@ -1,0 +1,133 @@
+{
+  "name": "test-a-108",
+  "description": "Warehouse worker dismissed while on military service, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "Übergabe an Dario (Pikett nächste Woche)\n\nFall Nicola Baumgartner, Schweizer, 23, Lagermitarbeiter bei der Logifix Schlieren AG.\n\n– Vom 09.03.2026 bis 27.03.2026 im Militärdienst (WK).\n– Kündigung datiert vom 16.03.2026, per Post an seine Wohnadresse geschickt; seine Freundin hat den Brief entgegengenommen.\n– Kündigung während des Militärdienstes ist nichtig.\n– Chef: Herr Mirko Steinemann; HR-Adresse: hr@logifix-example.ch\n– Erledigt: Brief wegen Nichtigkeit am 30.03.2026 verschickt. Antwort steht aus.\n\nNicola rechnet damit, dass sie nach Ablauf der Sperrfrist neu kündigen. Er möchte in jedem Fall ein Zwischenzeugnis. Telefon: 079 348 22 70."
+  ],
+  "expected": [
+    {
+      "text": "Dario",
+      "type": "PERSON"
+    },
+    {
+      "text": "Nicola Baumgartner",
+      "type": "PERSON"
+    },
+    {
+      "text": "Schweizer",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Logifix Schlieren AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "09.03.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "27.03.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "16.03.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Mirko Steinemann",
+      "type": "PERSON"
+    },
+    {
+      "text": "hr@logifix-example.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "30.03.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Nicola",
+      "type": "PERSON"
+    },
+    {
+      "text": "079 348 22 70",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 12,
+        "end": 17,
+        "text": "Dario",
+        "type": "PERSON"
+      },
+      {
+        "start": 47,
+        "end": 65,
+        "text": "Nicola Baumgartner",
+        "type": "PERSON"
+      },
+      {
+        "start": 67,
+        "end": 76,
+        "text": "Schweizer",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 107,
+        "end": 127,
+        "text": "Logifix Schlieren AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 136,
+        "end": 146,
+        "text": "09.03.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 151,
+        "end": 161,
+        "text": "27.03.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 209,
+        "end": 219,
+        "text": "16.03.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 375,
+        "end": 391,
+        "text": "Mirko Steinemann",
+        "type": "PERSON"
+      },
+      {
+        "start": 405,
+        "end": 426,
+        "text": "hr@logifix-example.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 466,
+        "end": 476,
+        "text": "30.03.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 509,
+        "end": 515,
+        "text": "Nicola",
+        "type": "PERSON"
+      },
+      {
+        "start": 635,
+        "end": 648,
+        "text": "079 348 22 70",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

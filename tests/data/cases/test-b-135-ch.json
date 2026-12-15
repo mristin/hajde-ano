@@ -1,0 +1,213 @@
+{
+  "name": "test-b-135-ch",
+  "description": "Wages paid weeks late every month, worker's reminder announcing he will stop working, Logistik, Grenchen. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "Einschreiben\n\nSrdan Milovanovic\nZytstrasse 12\n2540 Grenchen\n\nDreispitz Transporte GmbH\nHerr Remo Kaiser\nSolothurnstrasse 140\n2540 Grenchen\n\nGrenchen, 14. August 2026\n\nMahnung Lohn Juli 2026\n\nSehr geehrter Herr Kaiser\n\nLaut Arbeitsvertrag ist mein Lohn jeweils am 25. des Monats fällig. Seit Januar 2026 kam der Lohn nie pünktlich: Januar am 9. Februar, März am 18. April, Mai am 20. Juni. Den Lohn für Juli 2026 von CHF 4'780.– netto habe ich bis heute nicht erhalten.\n\nIch habe Miete und Krankenkasse zu bezahlen und habe wegen Ihnen schon zweimal Mahngebühren bezahlt.\n\nIch fordere Sie auf, den Julilohn bis 19. August 2026 zu überweisen. Ist der Lohn bis dann nicht auf meinem Konto, werde ich ab 20. August 2026 meine Arbeit niederlegen, bis bezahlt ist. Meinen Lohnanspruch behalte ich in dieser Zeit.\n\nFreundliche Grüsse\nSrdan Milovanovic"
+  ],
+  "expected": [
+    {
+      "text": "Srdan Milovanovic",
+      "type": "PERSON"
+    },
+    {
+      "text": "Zytstrasse 12",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "2540",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Grenchen",
+      "type": "CITY"
+    },
+    {
+      "text": "Dreispitz Transporte GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Remo Kaiser",
+      "type": "PERSON"
+    },
+    {
+      "text": "Solothurnstrasse 140",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "14. August 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Juli 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Kaiser",
+      "type": "PERSON"
+    },
+    {
+      "text": "Januar 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "9. Februar",
+      "type": "DATE"
+    },
+    {
+      "text": "18. April",
+      "type": "DATE"
+    },
+    {
+      "text": "20. Juni",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 4'780.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "19. August 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "20. August 2026",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 14,
+        "end": 31,
+        "text": "Srdan Milovanovic",
+        "type": "PERSON"
+      },
+      {
+        "start": 32,
+        "end": 45,
+        "text": "Zytstrasse 12",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 46,
+        "end": 50,
+        "text": "2540",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 51,
+        "end": 59,
+        "text": "Grenchen",
+        "type": "CITY"
+      },
+      {
+        "start": 61,
+        "end": 86,
+        "text": "Dreispitz Transporte GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 92,
+        "end": 103,
+        "text": "Remo Kaiser",
+        "type": "PERSON"
+      },
+      {
+        "start": 104,
+        "end": 124,
+        "text": "Solothurnstrasse 140",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 125,
+        "end": 129,
+        "text": "2540",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 130,
+        "end": 138,
+        "text": "Grenchen",
+        "type": "CITY"
+      },
+      {
+        "start": 140,
+        "end": 148,
+        "text": "Grenchen",
+        "type": "CITY"
+      },
+      {
+        "start": 150,
+        "end": 165,
+        "text": "14. August 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 180,
+        "end": 189,
+        "text": "Juli 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 210,
+        "end": 216,
+        "text": "Kaiser",
+        "type": "PERSON"
+      },
+      {
+        "start": 291,
+        "end": 302,
+        "text": "Januar 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 341,
+        "end": 351,
+        "text": "9. Februar",
+        "type": "DATE"
+      },
+      {
+        "start": 361,
+        "end": 370,
+        "text": "18. April",
+        "type": "DATE"
+      },
+      {
+        "start": 379,
+        "end": 387,
+        "text": "20. Juni",
+        "type": "DATE"
+      },
+      {
+        "start": 402,
+        "end": 411,
+        "text": "Juli 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 416,
+        "end": 427,
+        "text": "CHF 4'780.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 610,
+        "end": 625,
+        "text": "19. August 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 700,
+        "end": 715,
+        "text": "20. August 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 827,
+        "end": 844,
+        "text": "Srdan Milovanovic",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,307 @@
+{
+  "name": "test-b-092",
+  "description": "Waiter ordered out of a shared staff flat after a dispute, union letter, employer lawyer's reply and follow-up, Gastro/Mietschutz, Burgdorf. Written by hand, all data is fictional.",
+  "documents": [
+    "Unia Region Bern, Sekretariat Burgdorf\n\nEinschreiben\nStadtcafé Kronenplatz GmbH\nHerr Adrian Zollinger\nKronenhalde 6\n3400 Burgdorf\n\nBurgdorf, 9. März 2026\n\nPersonalwohnung Hofgutweg 3 – Herr Miloš Đurić\n\nSehr geehrter Herr Zollinger\n\nHerr Miloš Đurić wohnt seit August 2024 zusammen mit zwei Arbeitskollegen in der Personalwohnung am Hofgutweg 3. Am 4. März 2026 kam es zwischen Ihnen und Herrn Đurić zu einem Wortwechsel über die Einteilung der Sonntagsschichten. Am 5. März 2026 teilten Sie ihm per SMS mit, er habe «bis Samstag sein Zimmer zu räumen».\n\nHerr Đurić bezahlt für sein Zimmer CHF 600.– monatlich. Eine Kündigung muss mit amtlichem Formular und unter Einhaltung der Frist erfolgen. Eine Räumung ohne gerichtlichen Entscheid ist unzulässig.\n\nFreundliche Grüsse\nThomas Rüegsegger",
+    "Advokatur am Kronenplatz\nlic. iur. Petra Iseli-Gnägi\n\nBurgdorf, 18. März 2026\n\nSehr geehrter Herr Rüegsegger\n\nMein Mandant hat Herrn Đurić nicht vom Zimmer verwiesen, sondern ihm einen Wechsel in eine andere Unterkunft nahegelegt, weil die Stimmung in der Wohnung nach dem Vorfall angespannt sei. Ein Mietverhältnis im eigentlichen Sinn liegt nicht vor, die Unterkunft ist Teil des Lohns. Herr Zollinger hält aber an einer Räumung vorderhand nicht fest.\n\nFreundliche Grüsse\nP. Iseli-Gnägi",
+    "Nachtrag T. Rüegsegger, 25.3.2026: Miloš bleibt. Er hat aber den Eindruck, man suche jetzt einen Grund für eine Kündigung der Stelle. Er notiert ab sofort alle Gespräche."
+  ],
+  "expected": [
+    {
+      "text": "Unia Region Bern",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Burgdorf",
+      "type": "CITY"
+    },
+    {
+      "text": "Stadtcafé Kronenplatz GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Adrian Zollinger",
+      "type": "PERSON"
+    },
+    {
+      "text": "Kronenhalde 6",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "3400",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "9. März 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Hofgutweg 3",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "Miloš Đurić",
+      "type": "PERSON"
+    },
+    {
+      "text": "Zollinger",
+      "type": "PERSON"
+    },
+    {
+      "text": "August 2024",
+      "type": "DATE"
+    },
+    {
+      "text": "4. März 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Đurić",
+      "type": "PERSON"
+    },
+    {
+      "text": "5. März 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 600.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Thomas Rüegsegger",
+      "type": "PERSON"
+    },
+    {
+      "text": "Advokatur am Kronenplatz",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Petra Iseli-Gnägi",
+      "type": "PERSON"
+    },
+    {
+      "text": "18. März 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Rüegsegger",
+      "type": "PERSON"
+    },
+    {
+      "text": "P. Iseli-Gnägi",
+      "type": "PERSON"
+    },
+    {
+      "text": "T. Rüegsegger",
+      "type": "PERSON"
+    },
+    {
+      "text": "25.3.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Miloš",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 16,
+        "text": "Unia Region Bern",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 30,
+        "end": 38,
+        "text": "Burgdorf",
+        "type": "CITY"
+      },
+      {
+        "start": 53,
+        "end": 79,
+        "text": "Stadtcafé Kronenplatz GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 85,
+        "end": 101,
+        "text": "Adrian Zollinger",
+        "type": "PERSON"
+      },
+      {
+        "start": 102,
+        "end": 115,
+        "text": "Kronenhalde 6",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 116,
+        "end": 120,
+        "text": "3400",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 121,
+        "end": 129,
+        "text": "Burgdorf",
+        "type": "CITY"
+      },
+      {
+        "start": 131,
+        "end": 139,
+        "text": "Burgdorf",
+        "type": "CITY"
+      },
+      {
+        "start": 141,
+        "end": 153,
+        "text": "9. März 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 171,
+        "end": 182,
+        "text": "Hofgutweg 3",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 190,
+        "end": 201,
+        "text": "Miloš Đurić",
+        "type": "PERSON"
+      },
+      {
+        "start": 222,
+        "end": 231,
+        "text": "Zollinger",
+        "type": "PERSON"
+      },
+      {
+        "start": 238,
+        "end": 249,
+        "text": "Miloš Đurić",
+        "type": "PERSON"
+      },
+      {
+        "start": 261,
+        "end": 272,
+        "text": "August 2024",
+        "type": "DATE"
+      },
+      {
+        "start": 333,
+        "end": 344,
+        "text": "Hofgutweg 3",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 349,
+        "end": 361,
+        "text": "4. März 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 394,
+        "end": 399,
+        "text": "Đurić",
+        "type": "PERSON"
+      },
+      {
+        "start": 467,
+        "end": 479,
+        "text": "5. März 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 560,
+        "end": 565,
+        "text": "Đurić",
+        "type": "PERSON"
+      },
+      {
+        "start": 590,
+        "end": 599,
+        "text": "CHF 600.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 773,
+        "end": 790,
+        "text": "Thomas Rüegsegger",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 0,
+        "end": 24,
+        "text": "Advokatur am Kronenplatz",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 35,
+        "end": 52,
+        "text": "Petra Iseli-Gnägi",
+        "type": "PERSON"
+      },
+      {
+        "start": 54,
+        "end": 62,
+        "text": "Burgdorf",
+        "type": "CITY"
+      },
+      {
+        "start": 64,
+        "end": 77,
+        "text": "18. März 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 98,
+        "end": 108,
+        "text": "Rüegsegger",
+        "type": "PERSON"
+      },
+      {
+        "start": 133,
+        "end": 138,
+        "text": "Đurić",
+        "type": "PERSON"
+      },
+      {
+        "start": 394,
+        "end": 403,
+        "text": "Zollinger",
+        "type": "PERSON"
+      },
+      {
+        "start": 474,
+        "end": 488,
+        "text": "P. Iseli-Gnägi",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 9,
+        "end": 22,
+        "text": "T. Rüegsegger",
+        "type": "PERSON"
+      },
+      {
+        "start": 24,
+        "end": 33,
+        "text": "25.3.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 35,
+        "end": 40,
+        "text": "Miloš",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

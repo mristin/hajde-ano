@@ -1,0 +1,142 @@
+{
+  "name": "train-b-148",
+  "description": "Night-shift sorter injured at a machine and sent home without a doctor, SMS and callback note, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "SMS an Unia Olten, 21.11.2026, 03:12\nhallo hier ist Mohammad Hakimi. ich arbeite nacht bei Gäulog Paketzentrum in Egerkingen. heute ich habe mein finger verletzt bei sortiermaschine, viel blut. schichtleiter sagt geh nach hause und komm morgen, kein arzt. ich weiss nicht ob ich darf ins spital gehen wegen versicherung. bitte rufen mich 076 925 40 17",
+    "Rückruf am 21.11.2026, 08:15 (Bettina Käser): Herr Hakimi war in der Nacht doch noch im Spital in Olten, Schnittwunde genäht. Arbeitgeberin ist die Gäulog AG. Hinweis gegeben: Berufsunfall, die Meldung an die Suva muss die Arbeitgeberin machen, die Kosten trägt nicht er. Schichtleiter: «Sascha», Nachname unbekannt."
+  ],
+  "expected": [
+    {
+      "text": "Unia Olten",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "21.11.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Mohammad Hakimi",
+      "type": "PERSON"
+    },
+    {
+      "text": "Gäulog Paketzentrum",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Egerkingen",
+      "type": "CITY"
+    },
+    {
+      "text": "076 925 40 17",
+      "type": "PHONE"
+    },
+    {
+      "text": "Bettina Käser",
+      "type": "PERSON"
+    },
+    {
+      "text": "Hakimi",
+      "type": "PERSON"
+    },
+    {
+      "text": "Olten",
+      "type": "CITY"
+    },
+    {
+      "text": "Gäulog AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Suva",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Sascha",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 7,
+        "end": 17,
+        "text": "Unia Olten",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 19,
+        "end": 29,
+        "text": "21.11.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 52,
+        "end": 67,
+        "text": "Mohammad Hakimi",
+        "type": "PERSON"
+      },
+      {
+        "start": 91,
+        "end": 110,
+        "text": "Gäulog Paketzentrum",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 114,
+        "end": 124,
+        "text": "Egerkingen",
+        "type": "CITY"
+      },
+      {
+        "start": 338,
+        "end": 351,
+        "text": "076 925 40 17",
+        "type": "PHONE"
+      }
+    ],
+    [
+      {
+        "start": 11,
+        "end": 21,
+        "text": "21.11.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 30,
+        "end": 43,
+        "text": "Bettina Käser",
+        "type": "PERSON"
+      },
+      {
+        "start": 51,
+        "end": 57,
+        "text": "Hakimi",
+        "type": "PERSON"
+      },
+      {
+        "start": 98,
+        "end": 103,
+        "text": "Olten",
+        "type": "CITY"
+      },
+      {
+        "start": 148,
+        "end": 157,
+        "text": "Gäulog AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 209,
+        "end": 213,
+        "text": "Suva",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 288,
+        "end": 294,
+        "text": "Sascha",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

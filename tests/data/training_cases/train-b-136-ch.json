@@ -1,0 +1,165 @@
+{
+  "name": "train-b-136-ch",
+  "description": "Old-age insurance contributions deducted but never paid in, son's e-mail exchange with the union, Reinigung, French. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "De: yafet.asmelash@example.com\nÀ: info@syna-fr.example.ch\nObjet: cotisations AVS de mon père\n\nBonjour,\n\nMon père, Berhane Asmelash, travaille depuis 2019 comme nettoyeur chez Brillance Sarine Sàrl à Fribourg. Il a demandé un extrait de son compte individuel à la Caisse de compensation du canton de Fribourg: pour 2024 et 2025, aucune cotisation n'a été versée, alors que ses fiches de salaire montrent chaque mois une retenue AVS/AI/APG.\n\nLe patron, M. Raphael Dousse, dit que c'est «une erreur de la fiduciaire». Mon père a 61 ans et s'inquiète pour sa rente.\n\nMerci de votre aide,\nYafet Asmelash",
+    "Bonjour M. Asmelash,\n\nMerci pour votre message. Retenir les cotisations sans les verser est grave et peut être punissable. Nous allons écrire à Brillance Sarine Sàrl et signaler la situation à la caisse, qui peut encaisser les cotisations directement auprès de l'employeur. Pouvez-vous nous transmettre l'extrait du compte individuel du 14 novembre 2026 et le numéro AVS de votre père?\n\nCordialement,\nMélanie Brodard, Syna Fribourg",
+    "Voici le numéro: 756.4410.2297.63. L'extrait est en annexe. Yafet"
+  ],
+  "expected": [
+    {
+      "text": "yafet.asmelash@example.com",
+      "type": "EMAIL"
+    },
+    {
+      "text": "info@syna-fr.example.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "Berhane Asmelash",
+      "type": "PERSON"
+    },
+    {
+      "text": "Brillance Sarine Sàrl",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Fribourg",
+      "type": "CITY"
+    },
+    {
+      "text": "Caisse de compensation du canton de Fribourg",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "Raphael Dousse",
+      "type": "PERSON"
+    },
+    {
+      "text": "Yafet Asmelash",
+      "type": "PERSON"
+    },
+    {
+      "text": "Asmelash",
+      "type": "PERSON"
+    },
+    {
+      "text": "14 novembre 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Mélanie Brodard",
+      "type": "PERSON"
+    },
+    {
+      "text": "Syna Fribourg",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "756.4410.2297.63",
+      "type": "SOCIAL_SECURITY_NUMBER"
+    },
+    {
+      "text": "Yafet",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 4,
+        "end": 30,
+        "text": "yafet.asmelash@example.com",
+        "type": "EMAIL"
+      },
+      {
+        "start": 34,
+        "end": 57,
+        "text": "info@syna-fr.example.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 114,
+        "end": 130,
+        "text": "Berhane Asmelash",
+        "type": "PERSON"
+      },
+      {
+        "start": 175,
+        "end": 196,
+        "text": "Brillance Sarine Sàrl",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 199,
+        "end": 207,
+        "text": "Fribourg",
+        "type": "CITY"
+      },
+      {
+        "start": 263,
+        "end": 307,
+        "text": "Caisse de compensation du canton de Fribourg",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 454,
+        "end": 468,
+        "text": "Raphael Dousse",
+        "type": "PERSON"
+      },
+      {
+        "start": 584,
+        "end": 598,
+        "text": "Yafet Asmelash",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 11,
+        "end": 19,
+        "text": "Asmelash",
+        "type": "PERSON"
+      },
+      {
+        "start": 144,
+        "end": 165,
+        "text": "Brillance Sarine Sàrl",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 337,
+        "end": 353,
+        "text": "14 novembre 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 401,
+        "end": 416,
+        "text": "Mélanie Brodard",
+        "type": "PERSON"
+      },
+      {
+        "start": 418,
+        "end": 431,
+        "text": "Syna Fribourg",
+        "type": "ORGANIZATION"
+      }
+    ],
+    [
+      {
+        "start": 17,
+        "end": 33,
+        "text": "756.4410.2297.63",
+        "type": "SOCIAL_SECURITY_NUMBER"
+      },
+      {
+        "start": 60,
+        "end": 65,
+        "text": "Yafet",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

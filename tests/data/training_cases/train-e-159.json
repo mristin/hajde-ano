@@ -1,0 +1,89 @@
+{
+  "name": "train-e-159",
+  "description": "Warehouse company's caretaker claims unpaid rent already deducted from wages, short SMS exchange, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "Hauswart Schweizerhalle: Herr Ekinci, Miete Februar und März nicht bezahlt. Sonst Kündigung.\nDiyar Ekinci: Herr Jundt die Miete nimmt die Firma vom Lohn. Ich schicke Ihnen die Lohnzettel\nHauswart Schweizerhalle: Ist mir egal, bei mir ist nichts angekommen. Klären Sie das mit dem Büro von Rheinhafen Lager AG\n\n(SMS vom 8.4.2026, Muttenz)"
+  ],
+  "expected": [
+    {
+      "text": "Schweizerhalle",
+      "type": "CITY"
+    },
+    {
+      "text": "Ekinci",
+      "type": "PERSON"
+    },
+    {
+      "text": "Diyar Ekinci",
+      "type": "PERSON"
+    },
+    {
+      "text": "Jundt",
+      "type": "PERSON"
+    },
+    {
+      "text": "Rheinhafen Lager AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "8.4.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Muttenz",
+      "type": "CITY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 9,
+        "end": 23,
+        "text": "Schweizerhalle",
+        "type": "CITY"
+      },
+      {
+        "start": 30,
+        "end": 36,
+        "text": "Ekinci",
+        "type": "PERSON"
+      },
+      {
+        "start": 93,
+        "end": 105,
+        "text": "Diyar Ekinci",
+        "type": "PERSON"
+      },
+      {
+        "start": 112,
+        "end": 117,
+        "text": "Jundt",
+        "type": "PERSON"
+      },
+      {
+        "start": 196,
+        "end": 210,
+        "text": "Schweizerhalle",
+        "type": "CITY"
+      },
+      {
+        "start": 289,
+        "end": 308,
+        "text": "Rheinhafen Lager AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 319,
+        "end": 327,
+        "text": "8.4.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 329,
+        "end": 336,
+        "text": "Muttenz",
+        "type": "CITY"
+      }
+    ]
+  ]
+}

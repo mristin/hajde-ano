@@ -1,0 +1,165 @@
+{
+  "name": "test-a-096",
+  "description": "Employer offsets forklift licence costs against the final wage of a dismissed worker, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "Sehr geehrter Herr Oliveira Matos\n\nGemäss Weiterbildungsvereinbarung vom 3. Juni 2024 sind die Kosten für den Staplerausweis von CHF 1'800.– bei einem Austritt innerhalb von zwei Jahren zurückzuzahlen. Wir werden den Betrag mit Ihrem Schlusslohn verrechnen.\n\nFreundliche Grüsse\nPatricia Hunziker, Personal\nLimmatfracht Lagerlogistik AG, Schlieren",
+    "Sehr geehrte Frau Hunziker\n\nIch bestreite die Rückzahlung. Erstens haben Sie mir gekündigt (Schreiben vom 20.01.2026), nicht ich. Zweitens war der Staplerausweis Voraussetzung für die Arbeit, die Sie mir zugeteilt haben; das war keine Weiterbildung in meinem Interesse. Drittens dürfen Sie eine solche Forderung nicht einfach mit meinem Lohn verrechnen.\n\nIch erwarte den vollen Schlusslohn.\n\nFreundliche Grüsse\nTiago Oliveira Matos",
+    "Notiz 03.03.2026: Schlusslohn Februar 2026 trotzdem gekürzt: CHF 3'960.20 statt CHF 5'760.20 überwiesen. Herr Oliveira Matos (portugiesischer Staatsangehöriger) ist einverstanden mit Betreibung. Unterlagen vollständig."
+  ],
+  "expected": [
+    {
+      "text": "Oliveira Matos",
+      "type": "PERSON"
+    },
+    {
+      "text": "3. Juni 2024",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 1'800.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Patricia Hunziker",
+      "type": "PERSON"
+    },
+    {
+      "text": "Limmatfracht Lagerlogistik AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Schlieren",
+      "type": "CITY"
+    },
+    {
+      "text": "Hunziker",
+      "type": "PERSON"
+    },
+    {
+      "text": "20.01.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Tiago Oliveira Matos",
+      "type": "PERSON"
+    },
+    {
+      "text": "03.03.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Februar 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 3'960.20",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 5'760.20",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "portugiesischer",
+      "type": "NATIONALITY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 19,
+        "end": 33,
+        "text": "Oliveira Matos",
+        "type": "PERSON"
+      },
+      {
+        "start": 73,
+        "end": 85,
+        "text": "3. Juni 2024",
+        "type": "DATE"
+      },
+      {
+        "start": 129,
+        "end": 140,
+        "text": "CHF 1'800.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 278,
+        "end": 295,
+        "text": "Patricia Hunziker",
+        "type": "PERSON"
+      },
+      {
+        "start": 306,
+        "end": 335,
+        "text": "Limmatfracht Lagerlogistik AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 337,
+        "end": 346,
+        "text": "Schlieren",
+        "type": "CITY"
+      }
+    ],
+    [
+      {
+        "start": 18,
+        "end": 26,
+        "text": "Hunziker",
+        "type": "PERSON"
+      },
+      {
+        "start": 106,
+        "end": 116,
+        "text": "20.01.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 411,
+        "end": 431,
+        "text": "Tiago Oliveira Matos",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 6,
+        "end": 16,
+        "text": "03.03.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 30,
+        "end": 42,
+        "text": "Februar 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 61,
+        "end": 73,
+        "text": "CHF 3'960.20",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 80,
+        "end": 92,
+        "text": "CHF 5'760.20",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 110,
+        "end": 124,
+        "text": "Oliveira Matos",
+        "type": "PERSON"
+      },
+      {
+        "start": 126,
+        "end": 141,
+        "text": "portugiesischer",
+        "type": "NATIONALITY"
+      }
+    ]
+  ]
+}

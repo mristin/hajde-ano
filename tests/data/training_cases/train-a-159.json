@@ -1,0 +1,163 @@
+{
+  "name": "train-a-159",
+  "description": "Italian cleaner's mixed-language message about two months of missing wages, Reinigung. Written by hand, all data is fictional.",
+  "documents": [
+    "Messaggio WhatsApp an Unia Schaffhausen, 03.03.2025, 21:17\n\nBuonasera, sono Giuseppina Lo Russo, lavoro come pulitrice per la ditta Pulito Express GmbH a Schaffhausen, Chef heisst Herr Franco Esposito. Da gennaio non ho ricevuto lo stipendio, anche febbraio niente. Er sagt immer «domani, domani». Io pulisco gli uffici della Mühlentalstrasse e della Vordergasse, ogni sera dalle 18 alle 22. Ich habe keine Lohnabrechnung seit Dezember.\n\nMia figlia Martina parla bene il tedesco, può venire con me. Grazie mille.\nGiuseppina\n079 815 46 20\n\nNotiz Sekretariat (L. Zanetti), 04.03.2025: Rückruf auf Italienisch. Offen: Lohn Januar und Februar, je ca. CHF 1'950.–. Termin 07.03.2025 mit Tochter."
+  ],
+  "expected": [
+    {
+      "text": "Unia Schaffhausen",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "03.03.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Giuseppina Lo Russo",
+      "type": "PERSON"
+    },
+    {
+      "text": "Pulito Express GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Schaffhausen",
+      "type": "CITY"
+    },
+    {
+      "text": "Franco Esposito",
+      "type": "PERSON"
+    },
+    {
+      "text": "Mühlentalstrasse",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "Vordergasse",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "Martina",
+      "type": "PERSON"
+    },
+    {
+      "text": "Giuseppina",
+      "type": "PERSON"
+    },
+    {
+      "text": "079 815 46 20",
+      "type": "PHONE"
+    },
+    {
+      "text": "L. Zanetti",
+      "type": "PERSON"
+    },
+    {
+      "text": "04.03.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 1'950.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "07.03.2025",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 22,
+        "end": 39,
+        "text": "Unia Schaffhausen",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 41,
+        "end": 51,
+        "text": "03.03.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 76,
+        "end": 95,
+        "text": "Giuseppina Lo Russo",
+        "type": "PERSON"
+      },
+      {
+        "start": 132,
+        "end": 151,
+        "text": "Pulito Express GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 154,
+        "end": 166,
+        "text": "Schaffhausen",
+        "type": "CITY"
+      },
+      {
+        "start": 185,
+        "end": 200,
+        "text": "Franco Esposito",
+        "type": "PERSON"
+      },
+      {
+        "start": 326,
+        "end": 342,
+        "text": "Mühlentalstrasse",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 351,
+        "end": 362,
+        "text": "Vordergasse",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 449,
+        "end": 456,
+        "text": "Martina",
+        "type": "PERSON"
+      },
+      {
+        "start": 513,
+        "end": 523,
+        "text": "Giuseppina",
+        "type": "PERSON"
+      },
+      {
+        "start": 524,
+        "end": 537,
+        "text": "079 815 46 20",
+        "type": "PHONE"
+      },
+      {
+        "start": 558,
+        "end": 568,
+        "text": "L. Zanetti",
+        "type": "PERSON"
+      },
+      {
+        "start": 571,
+        "end": 581,
+        "text": "04.03.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 647,
+        "end": 658,
+        "text": "CHF 1'950.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 667,
+        "end": 677,
+        "text": "07.03.2025",
+        "type": "DATE"
+      }
+    ]
+  ]
+}

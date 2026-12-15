@@ -1,0 +1,177 @@
+{
+  "name": "test-d-083",
+  "description": "Forklift driver told to take holidays instead of reporting a work accident, e-mail exchange, Logistik, Meyrin. Written by hand, all data is fictional.",
+  "documents": [
+    "De : Manuel Joaquim Ferraz <mj.ferraz@example.pt>\nÀ : Unia Genève\nDate : 21.09.2026\n\nBonjour, je suis cariste chez Transit Cargo Meyrin SA. Le 1er septembre je me suis tordu le genou en descendant du chariot élévateur. Mon chef, M. Hervé Tissot, m'a dit de prendre mes vacances au lieu de faire une déclaration d'accident, sinon « la prime augmente pour tout le monde ». J'ai pris 2 semaines de vacances mais j'ai toujours mal. Est-ce normal ?\nManuel",
+    "De : Unia Genève (Delphine Jornod)\nÀ : Manuel Joaquim Ferraz\nDate : 22.09.2026\n\nBonjour Monsieur Ferraz,\nNon, ce n'est pas normal. Un accident professionnel doit être déclaré à l'assureur – pour Transit Cargo, c'est la Suva. Les jours de vacances que vous avez dû prendre doivent vous être rendus. Venez à notre permanence jeudi avec votre certificat médical ; si l'entreprise refuse, nous ferons la déclaration ensemble. Avez-vous un témoin ?",
+    "Bonjour, oui, mon collègue Edson Varela était là. Merci beaucoup. Manuel"
+  ],
+  "expected": [
+    {
+      "text": "Manuel Joaquim Ferraz",
+      "type": "PERSON"
+    },
+    {
+      "text": "mj.ferraz@example.pt",
+      "type": "EMAIL"
+    },
+    {
+      "text": "Unia Genève",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "21.09.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Transit Cargo Meyrin SA",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "1er septembre",
+      "type": "DATE"
+    },
+    {
+      "text": "Hervé Tissot",
+      "type": "PERSON"
+    },
+    {
+      "text": "Manuel",
+      "type": "PERSON"
+    },
+    {
+      "text": "Delphine Jornod",
+      "type": "PERSON"
+    },
+    {
+      "text": "22.09.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Ferraz",
+      "type": "PERSON"
+    },
+    {
+      "text": "Transit Cargo",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Suva",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Edson Varela",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 5,
+        "end": 26,
+        "text": "Manuel Joaquim Ferraz",
+        "type": "PERSON"
+      },
+      {
+        "start": 28,
+        "end": 48,
+        "text": "mj.ferraz@example.pt",
+        "type": "EMAIL"
+      },
+      {
+        "start": 54,
+        "end": 65,
+        "text": "Unia Genève",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 73,
+        "end": 83,
+        "text": "21.09.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 115,
+        "end": 138,
+        "text": "Transit Cargo Meyrin SA",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 143,
+        "end": 156,
+        "text": "1er septembre",
+        "type": "DATE"
+      },
+      {
+        "start": 232,
+        "end": 244,
+        "text": "Hervé Tissot",
+        "type": "PERSON"
+      },
+      {
+        "start": 444,
+        "end": 450,
+        "text": "Manuel",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 5,
+        "end": 16,
+        "text": "Unia Genève",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 18,
+        "end": 33,
+        "text": "Delphine Jornod",
+        "type": "PERSON"
+      },
+      {
+        "start": 39,
+        "end": 60,
+        "text": "Manuel Joaquim Ferraz",
+        "type": "PERSON"
+      },
+      {
+        "start": 68,
+        "end": 78,
+        "text": "22.09.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 97,
+        "end": 103,
+        "text": "Ferraz",
+        "type": "PERSON"
+      },
+      {
+        "start": 195,
+        "end": 208,
+        "text": "Transit Cargo",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 219,
+        "end": 223,
+        "text": "Suva",
+        "type": "ORGANIZATION"
+      }
+    ],
+    [
+      {
+        "start": 27,
+        "end": 39,
+        "text": "Edson Varela",
+        "type": "PERSON"
+      },
+      {
+        "start": 66,
+        "end": 72,
+        "text": "Manuel",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

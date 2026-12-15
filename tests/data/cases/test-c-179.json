@@ -1,0 +1,53 @@
+{
+  "name": "test-c-179",
+  "description": "On-call cleaner no longer called after asking for an hour statement, Reinigung, Bellinzona, Italian. Written by hand, all data is fictional.",
+  "documents": [
+    "Nota: La signora Hanna Shapoval, ucraina, pulisce scale e uffici per la Bellinzona Netto Sagl con un contratto «su chiamata». Da settembre 2025, dopo aver chiesto per iscritto il conteggio delle ore, non viene più chiamata; prima lavorava in media 30 ore alla settimana."
+  ],
+  "expected": [
+    {
+      "text": "Hanna Shapoval",
+      "type": "PERSON"
+    },
+    {
+      "text": "ucraina",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Bellinzona Netto Sagl",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "settembre 2025",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 17,
+        "end": 31,
+        "text": "Hanna Shapoval",
+        "type": "PERSON"
+      },
+      {
+        "start": 33,
+        "end": 40,
+        "text": "ucraina",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 72,
+        "end": 93,
+        "text": "Bellinzona Netto Sagl",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 129,
+        "end": 143,
+        "text": "settembre 2025",
+        "type": "DATE"
+      }
+    ]
+  ]
+}

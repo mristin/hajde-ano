@@ -1,0 +1,276 @@
+{
+  "name": "test-b-056-ch",
+  "description": "Caretaker dismissed and told to vacate the caretaker flat within a month, lawyer's letter and property manager's reply, Reinigung/Mietschutz, Bern-Bümpliz. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "Fürsprecherin Nora Blaser\nWaisenhausplatz 14\n3011 Bern\n\nEinschreiben\nImmoclean Hauswartungen AG\nHerr Daniel Burkhalter\nFellerstrasse 11\n3027 Bern\n\nBern, 5. Mai 2026\n\nHauswartwohnung Tscharnergut, Waldmannstrasse 25 – Herr Veselin Draskovic\n\nSehr geehrter Herr Burkhalter\n\nHerr Veselin Draskovic, montenegrinischer Staatsangehöriger, ist seit 2016 als vollamtlicher Hauswart für die Überbauung an der Waldmannstrasse angestellt und bewohnt mit seiner Familie die Hauswartwohnung im Erdgeschoss. Mit Schreiben vom 24. April 2026 haben Sie ihm auf den 31. Juli 2026 gekündigt und ihn zugleich aufgefordert, die Wohnung «bis Ende Mai» zu räumen.\n\nFür die Wohnung wird vom Lohn ein Mietzins von CHF 1'610.– abgezogen. Es handelt sich um eine mit dem Arbeitsvertrag verbundene Dienstwohnung; deren Kündigung richtet sich nach Mietrecht und bedarf des amtlichen Formulars. Die genannte Räumungsfrist ist unbeachtlich.\n\nIch ersuche Sie um Bestätigung bis zum 15. Mai 2026, dass Sie auf die Räumungsaufforderung verzichten.\n\nFreundliche Grüsse\nN. Blaser",
+    "Immoclean Hauswartungen AG\n\nSehr geehrte Frau Blaser\nDa der Nachfolger von Herrn Draskovic ab August eine Wohnung vor Ort benötigt, haben wir gestern mit amtlichem Formular auf den 30. September 2026 gekündigt. Bis dann kann die Familie Draskovic in der Wohnung bleiben.\nFreundliche Grüsse\nD. Burkhalter"
+  ],
+  "expected": [
+    {
+      "text": "Nora Blaser",
+      "type": "PERSON"
+    },
+    {
+      "text": "Waisenhausplatz 14",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "3011",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Bern",
+      "type": "CITY"
+    },
+    {
+      "text": "Immoclean Hauswartungen AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Daniel Burkhalter",
+      "type": "PERSON"
+    },
+    {
+      "text": "Fellerstrasse 11",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "3027",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "5. Mai 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Tscharnergut",
+      "type": "CITY"
+    },
+    {
+      "text": "Waldmannstrasse 25",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "Veselin Draskovic",
+      "type": "PERSON"
+    },
+    {
+      "text": "Burkhalter",
+      "type": "PERSON"
+    },
+    {
+      "text": "montenegrinischer",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "24. April 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "31. Juli 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 1'610.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "15. Mai 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "N. Blaser",
+      "type": "PERSON"
+    },
+    {
+      "text": "Blaser",
+      "type": "PERSON"
+    },
+    {
+      "text": "Draskovic",
+      "type": "PERSON"
+    },
+    {
+      "text": "30. September 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "D. Burkhalter",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 14,
+        "end": 25,
+        "text": "Nora Blaser",
+        "type": "PERSON"
+      },
+      {
+        "start": 26,
+        "end": 44,
+        "text": "Waisenhausplatz 14",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 45,
+        "end": 49,
+        "text": "3011",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 50,
+        "end": 54,
+        "text": "Bern",
+        "type": "CITY"
+      },
+      {
+        "start": 69,
+        "end": 95,
+        "text": "Immoclean Hauswartungen AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 101,
+        "end": 118,
+        "text": "Daniel Burkhalter",
+        "type": "PERSON"
+      },
+      {
+        "start": 119,
+        "end": 135,
+        "text": "Fellerstrasse 11",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 136,
+        "end": 140,
+        "text": "3027",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 141,
+        "end": 145,
+        "text": "Bern",
+        "type": "CITY"
+      },
+      {
+        "start": 147,
+        "end": 151,
+        "text": "Bern",
+        "type": "CITY"
+      },
+      {
+        "start": 153,
+        "end": 164,
+        "text": "5. Mai 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 182,
+        "end": 194,
+        "text": "Tscharnergut",
+        "type": "CITY"
+      },
+      {
+        "start": 196,
+        "end": 214,
+        "text": "Waldmannstrasse 25",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 222,
+        "end": 239,
+        "text": "Veselin Draskovic",
+        "type": "PERSON"
+      },
+      {
+        "start": 260,
+        "end": 270,
+        "text": "Burkhalter",
+        "type": "PERSON"
+      },
+      {
+        "start": 277,
+        "end": 294,
+        "text": "Veselin Draskovic",
+        "type": "PERSON"
+      },
+      {
+        "start": 296,
+        "end": 313,
+        "text": "montenegrinischer",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 512,
+        "end": 526,
+        "text": "24. April 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 549,
+        "end": 562,
+        "text": "31. Juli 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 690,
+        "end": 701,
+        "text": "CHF 1'610.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 951,
+        "end": 963,
+        "text": "15. Mai 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 1035,
+        "end": 1044,
+        "text": "N. Blaser",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 0,
+        "end": 26,
+        "text": "Immoclean Hauswartungen AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 46,
+        "end": 52,
+        "text": "Blaser",
+        "type": "PERSON"
+      },
+      {
+        "start": 81,
+        "end": 90,
+        "text": "Draskovic",
+        "type": "PERSON"
+      },
+      {
+        "start": 181,
+        "end": 199,
+        "text": "30. September 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 237,
+        "end": 246,
+        "text": "Draskovic",
+        "type": "PERSON"
+      },
+      {
+        "start": 290,
+        "end": 303,
+        "text": "D. Burkhalter",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

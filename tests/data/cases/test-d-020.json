@@ -1,0 +1,123 @@
+{
+  "name": "test-d-020",
+  "description": "Former boss and landlord starts debt collection for rent already deducted from wages, Logistik and tenancy, Olten. Written by hand, all data is fictional.",
+  "documents": [
+    "Von: Ousmane Diatta\nAn: rechtsberatung@mv-olten.example.ch\nBetreff: Zahlungsbefehl\n\nGuten Tag. Ich habe heute vom Betreibungsamt Olten-Gösgen einen Zahlungsbefehl bekommen, Betreibung Nr. 20264471, über Fr. 2'400.– für ‚Mietzins Sept./Okt.‘. Gläubiger ist mein früherer Chef Herr Hansjörg Lüscher von der Lüscher Lagerlogistik AG, der mir das Zimmer an der Aarauerstrasse 112 in Olten vermietet hat. Aber er hat mir die Miete für diese zwei Monate schon vom letzten Lohn abgezogen! Ich habe die Abrechnung noch. Muss ich Rechtsvorschlag machen, und bis wann? Der Zahlungsbefehl wurde am 9.12.2026 zugestellt.\nOusmane"
+  ],
+  "expected": [
+    {
+      "text": "Ousmane Diatta",
+      "type": "PERSON"
+    },
+    {
+      "text": "rechtsberatung@mv-olten.example.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "Betreibungsamt Olten-Gösgen",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "20264471",
+      "type": "DEBT_COLLECTION_REF"
+    },
+    {
+      "text": "Fr. 2'400.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Hansjörg Lüscher",
+      "type": "PERSON"
+    },
+    {
+      "text": "Lüscher Lagerlogistik AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Aarauerstrasse 112",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "Olten",
+      "type": "CITY"
+    },
+    {
+      "text": "9.12.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Ousmane",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 5,
+        "end": 19,
+        "text": "Ousmane Diatta",
+        "type": "PERSON"
+      },
+      {
+        "start": 24,
+        "end": 58,
+        "text": "rechtsberatung@mv-olten.example.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 114,
+        "end": 141,
+        "text": "Betreibungsamt Olten-Gösgen",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 188,
+        "end": 196,
+        "text": "20264471",
+        "type": "DEBT_COLLECTION_REF"
+      },
+      {
+        "start": 203,
+        "end": 214,
+        "text": "Fr. 2'400.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 280,
+        "end": 296,
+        "text": "Hansjörg Lüscher",
+        "type": "PERSON"
+      },
+      {
+        "start": 305,
+        "end": 329,
+        "text": "Lüscher Lagerlogistik AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 357,
+        "end": 375,
+        "text": "Aarauerstrasse 112",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 379,
+        "end": 384,
+        "text": "Olten",
+        "type": "CITY"
+      },
+      {
+        "start": 587,
+        "end": 596,
+        "text": "9.12.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 609,
+        "end": 616,
+        "text": "Ousmane",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "name": "train-e-156",
+  "description": "Night-shift sorter sends a voice-message transcript about missing night supplement, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "Transkript Sprachnachricht an die Unia Aargau, 30.1.2026, von Jefferson Mera:\n«Hola, ja, hier ist Jefferson, ich arbeite in der Nacht bei der Fricktal Sortierlogistik in Stein, von zehn bis sechs. Im Januar die Abrechnung hat keinen Nachtzuschlag, auch Dezember nicht. Der Chef, Herr Waldmeier, nein, der Schichtchef heisst Herr Brogle, sagt, der Zuschlag ist schon im Stundenlohn drin, 24.50. Aber im Vertrag steht 24.50 plus Zuschlag. Bitte rufen Sie mich zurück, 078 663 01 29.»"
+  ],
+  "expected": [
+    {
+      "text": "Unia Aargau",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "30.1.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Jefferson Mera",
+      "type": "PERSON"
+    },
+    {
+      "text": "Jefferson",
+      "type": "PERSON"
+    },
+    {
+      "text": "Fricktal Sortierlogistik",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Stein",
+      "type": "CITY"
+    },
+    {
+      "text": "Waldmeier",
+      "type": "PERSON"
+    },
+    {
+      "text": "Brogle",
+      "type": "PERSON"
+    },
+    {
+      "text": "078 663 01 29",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 34,
+        "end": 45,
+        "text": "Unia Aargau",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 47,
+        "end": 56,
+        "text": "30.1.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 62,
+        "end": 76,
+        "text": "Jefferson Mera",
+        "type": "PERSON"
+      },
+      {
+        "start": 98,
+        "end": 107,
+        "text": "Jefferson",
+        "type": "PERSON"
+      },
+      {
+        "start": 142,
+        "end": 166,
+        "text": "Fricktal Sortierlogistik",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 170,
+        "end": 175,
+        "text": "Stein",
+        "type": "CITY"
+      },
+      {
+        "start": 284,
+        "end": 293,
+        "text": "Waldmeier",
+        "type": "PERSON"
+      },
+      {
+        "start": 329,
+        "end": 335,
+        "text": "Brogle",
+        "type": "PERSON"
+      },
+      {
+        "start": 466,
+        "end": 479,
+        "text": "078 663 01 29",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

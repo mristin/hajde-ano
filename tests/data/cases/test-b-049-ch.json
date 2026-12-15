@@ -1,0 +1,213 @@
+{
+  "name": "test-b-049-ch",
+  "description": "Restaurant keeps a cook's rent deposit after he moves out, French tenant's letter, Gastro/Mietschutz, Saint-Imier. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "Rezan Polat\nRue Dr-Schwab 4\n2610 Saint-Imier\n\nRecommandé\nRestaurant de la Clef Sàrl\nMadame Josiane Chatelain-Beuret\nRue Francillon 22\n2610 Saint-Imier\n\nSaint-Imier, le 2 décembre 2026\n\nRestitution de la garantie de loyer\n\nMadame,\n\nJ'ai travaillé comme cuisinier dans votre restaurant jusqu'au 31 août 2026 et j'ai occupé le studio au-dessus de la salle jusqu'au 30 septembre 2026. À mon entrée, en mars 2024, je vous ai versé une garantie de CHF 1'800.– en espèces, contre une quittance signée par votre mari, M. Gilles Beuret.\n\nL'état des lieux de sortie s'est fait sans remarques. Malgré deux demandes orales, vous n'avez toujours pas restitué la garantie. Vous m'avez dit que vous « attendiez de voir la facture d'électricité ».\n\nJe vous prie de me rembourser CHF 1'800.– d'ici au 20 décembre 2026 sur mon compte Raiffeisen, IBAN CH37 8080 8007 2219 6604 2. Sans paiement, je m'adresserai à l'ASLOCA et à l'autorité de conciliation.\n\nVeuillez agréer, Madame, mes salutations.\n\nRezan Polat"
+  ],
+  "expected": [
+    {
+      "text": "Rezan Polat",
+      "type": "PERSON"
+    },
+    {
+      "text": "Rue Dr-Schwab 4",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "2610",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Saint-Imier",
+      "type": "CITY"
+    },
+    {
+      "text": "Restaurant de la Clef Sàrl",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Josiane Chatelain-Beuret",
+      "type": "PERSON"
+    },
+    {
+      "text": "Rue Francillon 22",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "2 décembre 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "31 août 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "30 septembre 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "mars 2024",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 1'800.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Gilles Beuret",
+      "type": "PERSON"
+    },
+    {
+      "text": "20 décembre 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Raiffeisen",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "CH37 8080 8007 2219 6604 2",
+      "type": "IBAN"
+    },
+    {
+      "text": "ASLOCA",
+      "type": "ORG_ABBREVIATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 11,
+        "text": "Rezan Polat",
+        "type": "PERSON"
+      },
+      {
+        "start": 12,
+        "end": 27,
+        "text": "Rue Dr-Schwab 4",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 28,
+        "end": 32,
+        "text": "2610",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 33,
+        "end": 44,
+        "text": "Saint-Imier",
+        "type": "CITY"
+      },
+      {
+        "start": 57,
+        "end": 83,
+        "text": "Restaurant de la Clef Sàrl",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 91,
+        "end": 115,
+        "text": "Josiane Chatelain-Beuret",
+        "type": "PERSON"
+      },
+      {
+        "start": 116,
+        "end": 133,
+        "text": "Rue Francillon 22",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 134,
+        "end": 138,
+        "text": "2610",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 139,
+        "end": 150,
+        "text": "Saint-Imier",
+        "type": "CITY"
+      },
+      {
+        "start": 152,
+        "end": 163,
+        "text": "Saint-Imier",
+        "type": "CITY"
+      },
+      {
+        "start": 168,
+        "end": 183,
+        "text": "2 décembre 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 293,
+        "end": 305,
+        "text": "31 août 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 362,
+        "end": 379,
+        "text": "30 septembre 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 398,
+        "end": 407,
+        "text": "mars 2024",
+        "type": "DATE"
+      },
+      {
+        "start": 442,
+        "end": 453,
+        "text": "CHF 1'800.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 513,
+        "end": 526,
+        "text": "Gilles Beuret",
+        "type": "PERSON"
+      },
+      {
+        "start": 763,
+        "end": 774,
+        "text": "CHF 1'800.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 784,
+        "end": 800,
+        "text": "20 décembre 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 816,
+        "end": 826,
+        "text": "Raiffeisen",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 833,
+        "end": 859,
+        "text": "CH37 8080 8007 2219 6604 2",
+        "type": "IBAN"
+      },
+      {
+        "start": 896,
+        "end": 902,
+        "text": "ASLOCA",
+        "type": "ORG_ABBREVIATION"
+      },
+      {
+        "start": 980,
+        "end": 991,
+        "text": "Rezan Polat",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

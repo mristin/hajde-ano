@@ -1,0 +1,95 @@
+{
+  "name": "test-b-043",
+  "description": "Cook's long illness not reported to the daily allowance insurer, worker's own e-mail, Gastro, Liestal. Written by hand, all data is fictional.",
+  "documents": [
+    "Betreff: Krankentaggeld – bitte um Hilfe\n\nHallo zusammen\n\nIch heisse Tobias Wendland, bin 47, Deutscher und Koch im Landgasthaus Sichtern in Liestal, Inhaber Familie Buser. Seit 17. August 2026 bin ich nach einer Operation am Rücken krankgeschrieben. Die ersten 30 Tage gab es Lohn, seitdem gar nichts. Frau Buser sagt, die Versicherung zahle nicht, ich solle mich selber melden. Ich weiss nicht mal, welche Versicherung das ist. Auf der Lohnabrechnung steht nur «KTG 0,9 %».\n\nTelefon 078 223 61 04\nGruss Tobias Wendland"
+  ],
+  "expected": [
+    {
+      "text": "Tobias Wendland",
+      "type": "PERSON"
+    },
+    {
+      "text": "Deutscher",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Landgasthaus Sichtern",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Liestal",
+      "type": "CITY"
+    },
+    {
+      "text": "17. August 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Buser",
+      "type": "PERSON"
+    },
+    {
+      "text": "078 223 61 04",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 69,
+        "end": 84,
+        "text": "Tobias Wendland",
+        "type": "PERSON"
+      },
+      {
+        "start": 94,
+        "end": 103,
+        "text": "Deutscher",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 116,
+        "end": 137,
+        "text": "Landgasthaus Sichtern",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 141,
+        "end": 148,
+        "text": "Liestal",
+        "type": "CITY"
+      },
+      {
+        "start": 166,
+        "end": 171,
+        "text": "Buser",
+        "type": "PERSON"
+      },
+      {
+        "start": 178,
+        "end": 193,
+        "text": "17. August 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 308,
+        "end": 313,
+        "text": "Buser",
+        "type": "PERSON"
+      },
+      {
+        "start": 485,
+        "end": 498,
+        "text": "078 223 61 04",
+        "type": "PHONE"
+      },
+      {
+        "start": 505,
+        "end": 520,
+        "text": "Tobias Wendland",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

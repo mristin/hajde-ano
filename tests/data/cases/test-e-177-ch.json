@@ -1,0 +1,73 @@
+{
+  "name": "test-e-177-ch",
+  "description": "Two-sentence note on a cleaner's reduced hours without notice, Reinigung. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "Frau Macarena Zuniga Bustos arbeitet seit 2020 als Reinigerin bei der Rheinfall Gebäudereinigung AG in Neuhausen und wurde ab 1.11.2026 ohne Änderungskündigung von 30 auf 18 Wochenstunden zurückgestuft. Laut ihrer Vorgesetzten, Frau Priska Gnädinger, gehe es „um die Kosten“; Lohneinbusse rund Fr. 1'100 im Monat."
+  ],
+  "expected": [
+    {
+      "text": "Macarena Zuniga Bustos",
+      "type": "PERSON"
+    },
+    {
+      "text": "Rheinfall Gebäudereinigung AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Neuhausen",
+      "type": "CITY"
+    },
+    {
+      "text": "1.11.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Priska Gnädinger",
+      "type": "PERSON"
+    },
+    {
+      "text": "Fr. 1'100",
+      "type": "AMOUNT"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 5,
+        "end": 27,
+        "text": "Macarena Zuniga Bustos",
+        "type": "PERSON"
+      },
+      {
+        "start": 70,
+        "end": 99,
+        "text": "Rheinfall Gebäudereinigung AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 103,
+        "end": 112,
+        "text": "Neuhausen",
+        "type": "CITY"
+      },
+      {
+        "start": 126,
+        "end": 135,
+        "text": "1.11.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 233,
+        "end": 249,
+        "text": "Priska Gnädinger",
+        "type": "PERSON"
+      },
+      {
+        "start": 294,
+        "end": 303,
+        "text": "Fr. 1'100",
+        "type": "AMOUNT"
+      }
+    ]
+  ]
+}

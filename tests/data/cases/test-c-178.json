@@ -1,0 +1,185 @@
+{
+  "name": "test-c-178",
+  "description": "Boss-landlord rejects a suitable replacement tenant and deducts three months' rent from the final wage, Gastro, Kriens. Written by hand, all data is fictional.",
+  "documents": [
+    "Einschreiben\nHerrn Walter Stadelmann\nRestaurant Krienbachhof\n6010 Kriens\n\nKriens, 18. August 2025\n\nWohnung Feldmühlestrasse 6, Mietzins nach Auszug\n\nSehr geehrter Herr Stadelmann\n\nWir haben die 2-Zimmer-Wohnung an der Feldmühlestrasse 6 am 31. Juli 2025 verlassen. Bereits am 20. Juni 2025 haben wir Ihnen Frau Elena Popova als Nachmieterin vorgeschlagen. Sie hat eine feste Stelle, war bereit, den Vertrag zu gleichen Bedingungen zu übernehmen, und hat alle Unterlagen eingereicht. Sie haben ohne Begründung abgelehnt.\nJetzt verlangen Sie die Miete bis 31. Oktober 2025, dreimal CHF 1'380.–, und haben diese von meinem Schlusslohn als Koch abgezogen. Da wir eine zumutbare Nachmieterin gestellt haben, sind wir von der Mietzinszahlung befreit. Bitte überweisen Sie uns den abgezogenen Betrag von CHF 4'140.– bis 5. September 2025.\n\nFreundliche Grüsse\nDimitar Kolarov und Rositsa Kolarova"
+  ],
+  "expected": [
+    {
+      "text": "Walter Stadelmann",
+      "type": "PERSON"
+    },
+    {
+      "text": "Restaurant Krienbachhof",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "6010",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Kriens",
+      "type": "CITY"
+    },
+    {
+      "text": "18. August 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Feldmühlestrasse 6",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "Stadelmann",
+      "type": "PERSON"
+    },
+    {
+      "text": "31. Juli 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "20. Juni 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Elena Popova",
+      "type": "PERSON"
+    },
+    {
+      "text": "31. Oktober 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 1'380.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 4'140.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "5. September 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Dimitar Kolarov",
+      "type": "PERSON"
+    },
+    {
+      "text": "Rositsa Kolarova",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 19,
+        "end": 36,
+        "text": "Walter Stadelmann",
+        "type": "PERSON"
+      },
+      {
+        "start": 37,
+        "end": 60,
+        "text": "Restaurant Krienbachhof",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 61,
+        "end": 65,
+        "text": "6010",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 66,
+        "end": 72,
+        "text": "Kriens",
+        "type": "CITY"
+      },
+      {
+        "start": 74,
+        "end": 80,
+        "text": "Kriens",
+        "type": "CITY"
+      },
+      {
+        "start": 82,
+        "end": 97,
+        "text": "18. August 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 107,
+        "end": 125,
+        "text": "Feldmühlestrasse 6",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 168,
+        "end": 178,
+        "text": "Stadelmann",
+        "type": "PERSON"
+      },
+      {
+        "start": 218,
+        "end": 236,
+        "text": "Feldmühlestrasse 6",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 240,
+        "end": 253,
+        "text": "31. Juli 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 276,
+        "end": 289,
+        "text": "20. Juni 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 311,
+        "end": 323,
+        "text": "Elena Popova",
+        "type": "PERSON"
+      },
+      {
+        "start": 554,
+        "end": 570,
+        "text": "31. Oktober 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 580,
+        "end": 591,
+        "text": "CHF 1'380.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 797,
+        "end": 808,
+        "text": "CHF 4'140.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 813,
+        "end": 830,
+        "text": "5. September 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 852,
+        "end": 867,
+        "text": "Dimitar Kolarov",
+        "type": "PERSON"
+      },
+      {
+        "start": 872,
+        "end": 888,
+        "text": "Rositsa Kolarova",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

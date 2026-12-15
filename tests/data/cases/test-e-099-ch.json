@@ -1,0 +1,181 @@
+{
+  "name": "test-e-099-ch",
+  "description": "Worker requests continuation of debt collection against his former employer, Logistik. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "An das Betreibungsamt Basel-Stadt\n\nFortsetzungsbegehren\n\nGläubiger: Héctor Alarcon Fuentes, Hammerstrasse 101, 4058 Basel\nSchuldnerin: Dreiländer Speditionsservice GmbH, Hafenstrasse 25, 4057 Basel\nBetreibung Nr. 26/0477213\nForderung: CHF 3'864.20 (Lohn Februar 2026) nebst Zins\n\nDer Rechtsvorschlag wurde mit Entscheid des Zivilgerichts Basel-Stadt vom 7. September 2026 (Verfahren EA.2026.1189) beseitigt. Ich verlange die Fortsetzung der Betreibung.\n\nBasel, 1. Oktober 2026\nHéctor Alarcon Fuentes"
+  ],
+  "expected": [
+    {
+      "text": "Betreibungsamt Basel-Stadt",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "Héctor Alarcon Fuentes",
+      "type": "PERSON"
+    },
+    {
+      "text": "Hammerstrasse 101",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "4058",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Basel",
+      "type": "CITY"
+    },
+    {
+      "text": "Dreiländer Speditionsservice GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Hafenstrasse 25",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "4057",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "26/0477213",
+      "type": "DEBT_COLLECTION_REF"
+    },
+    {
+      "text": "CHF 3'864.20",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Februar 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Zivilgerichts Basel-Stadt",
+      "type": "COURT"
+    },
+    {
+      "text": "7. September 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "EA.2026.1189",
+      "type": "CASE_NUMBER"
+    },
+    {
+      "text": "1. Oktober 2026",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 7,
+        "end": 33,
+        "text": "Betreibungsamt Basel-Stadt",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 68,
+        "end": 90,
+        "text": "Héctor Alarcon Fuentes",
+        "type": "PERSON"
+      },
+      {
+        "start": 92,
+        "end": 109,
+        "text": "Hammerstrasse 101",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 111,
+        "end": 115,
+        "text": "4058",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 116,
+        "end": 121,
+        "text": "Basel",
+        "type": "CITY"
+      },
+      {
+        "start": 135,
+        "end": 168,
+        "text": "Dreiländer Speditionsservice GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 170,
+        "end": 185,
+        "text": "Hafenstrasse 25",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 187,
+        "end": 191,
+        "text": "4057",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 192,
+        "end": 197,
+        "text": "Basel",
+        "type": "CITY"
+      },
+      {
+        "start": 213,
+        "end": 223,
+        "text": "26/0477213",
+        "type": "DEBT_COLLECTION_REF"
+      },
+      {
+        "start": 235,
+        "end": 247,
+        "text": "CHF 3'864.20",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 254,
+        "end": 266,
+        "text": "Februar 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 324,
+        "end": 349,
+        "text": "Zivilgerichts Basel-Stadt",
+        "type": "COURT"
+      },
+      {
+        "start": 354,
+        "end": 371,
+        "text": "7. September 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 383,
+        "end": 395,
+        "text": "EA.2026.1189",
+        "type": "CASE_NUMBER"
+      },
+      {
+        "start": 454,
+        "end": 459,
+        "text": "Basel",
+        "type": "CITY"
+      },
+      {
+        "start": 461,
+        "end": 476,
+        "text": "1. Oktober 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 477,
+        "end": 499,
+        "text": "Héctor Alarcon Fuentes",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

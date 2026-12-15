@@ -1,0 +1,63 @@
+{
+  "name": "test-d-150",
+  "description": "Asthmatic dishwasher sharing a staff room with a smoker told to find his own housing in high season, Gastro and tenancy, Arosa. Written by hand, all data is fictional.",
+  "documents": [
+    "Herr Abdirizak Hussein Dualeh, Abwascher im Hotel Weisshornblick Arosa, teilt das Personalzimmer mit zwei Kollegen, von denen einer im Zimmer raucht; er selbst hat Asthma. Als er sich bei der Personalchefin, Frau Corina Hartmann, beschwerte, sagte sie, er könne ‚ja ausziehen und selbst etwas suchen‘ – in Arosa mitten in der Hochsaison unmöglich. Für das Zimmer werden ihm Fr. 590.– pro Monat abgezogen."
+  ],
+  "expected": [
+    {
+      "text": "Abdirizak Hussein Dualeh",
+      "type": "PERSON"
+    },
+    {
+      "text": "Hotel Weisshornblick Arosa",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Corina Hartmann",
+      "type": "PERSON"
+    },
+    {
+      "text": "Arosa",
+      "type": "CITY"
+    },
+    {
+      "text": "Fr. 590.–",
+      "type": "AMOUNT"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 5,
+        "end": 29,
+        "text": "Abdirizak Hussein Dualeh",
+        "type": "PERSON"
+      },
+      {
+        "start": 44,
+        "end": 70,
+        "text": "Hotel Weisshornblick Arosa",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 213,
+        "end": 228,
+        "text": "Corina Hartmann",
+        "type": "PERSON"
+      },
+      {
+        "start": 306,
+        "end": 311,
+        "text": "Arosa",
+        "type": "CITY"
+      },
+      {
+        "start": 374,
+        "end": 383,
+        "text": "Fr. 590.–",
+        "type": "AMOUNT"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,132 @@
+{
+  "name": "test-c-073",
+  "description": "No rest days for weeks and a late wage, holiday flat cleaning, Reinigung, Ascona. Written by hand, all data is fictional.",
+  "documents": [
+    "Nachricht von Hajnalka an ihre Freundin Kinga, mit Einverständnis an die Beratung weitergeleitet:\n„Kinga, seit 3 Wochen kein freier Tag. Jeden Tag Ferienwohnungen in Ascona und Losone, Samstag 12 Wohnungen. Frau Bianchi von der Pulizie Maggia Sagl sagt, im Sommer gibt es keinen Ruhetag, è la stagione. Lohn Juni noch nicht da, sie sagt am 10. Juli. Ich bin so kaputt.“",
+    "Notiz der Beraterin: Hajnalka Vörös, ungarisch, Bewilligung L, angestellt seit 1.5.2025. Ein wöchentlicher Ruhetag ist auch in der Saison Pflicht. Termin nächste Woche in Locarno, sie bringt ihre Einsatzpläne mit."
+  ],
+  "expected": [
+    {
+      "text": "Hajnalka",
+      "type": "PERSON"
+    },
+    {
+      "text": "Kinga",
+      "type": "PERSON"
+    },
+    {
+      "text": "Ascona",
+      "type": "CITY"
+    },
+    {
+      "text": "Losone",
+      "type": "CITY"
+    },
+    {
+      "text": "Bianchi",
+      "type": "PERSON"
+    },
+    {
+      "text": "Pulizie Maggia Sagl",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "10. Juli",
+      "type": "DATE"
+    },
+    {
+      "text": "Hajnalka Vörös",
+      "type": "PERSON"
+    },
+    {
+      "text": "ungarisch",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "1.5.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Locarno",
+      "type": "CITY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 14,
+        "end": 22,
+        "text": "Hajnalka",
+        "type": "PERSON"
+      },
+      {
+        "start": 40,
+        "end": 45,
+        "text": "Kinga",
+        "type": "PERSON"
+      },
+      {
+        "start": 99,
+        "end": 104,
+        "text": "Kinga",
+        "type": "PERSON"
+      },
+      {
+        "start": 166,
+        "end": 172,
+        "text": "Ascona",
+        "type": "CITY"
+      },
+      {
+        "start": 177,
+        "end": 183,
+        "text": "Losone",
+        "type": "CITY"
+      },
+      {
+        "start": 212,
+        "end": 219,
+        "text": "Bianchi",
+        "type": "PERSON"
+      },
+      {
+        "start": 228,
+        "end": 247,
+        "text": "Pulizie Maggia Sagl",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 340,
+        "end": 348,
+        "text": "10. Juli",
+        "type": "DATE"
+      }
+    ],
+    [
+      {
+        "start": 21,
+        "end": 35,
+        "text": "Hajnalka Vörös",
+        "type": "PERSON"
+      },
+      {
+        "start": 37,
+        "end": 46,
+        "text": "ungarisch",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 79,
+        "end": 87,
+        "text": "1.5.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 171,
+        "end": 178,
+        "text": "Locarno",
+        "type": "CITY"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "name": "test-d-073",
+  "description": "Holiday supplement and waiting time not paid to a part-time school cleaner, e-mail, Reinigung, Nyon. Written by hand, all data is fictional.",
+  "documents": [
+    "De : Coumba Ndiaye Fall <coumba.nf@example.ch>\nÀ : permanence@unia-nyon.example.ch\nObjet : vacances et heures d'attente\n\nBonjour,\nJe suis sénégalaise et je travaille comme nettoyeuse pour trois employeurs. Le problème, c'est avec Éclat Lémanique Sàrl à Nyon (chef : M. Bertrand Cuénod). Je suis payée à l'heure, CHF 22.50, mais sur la fiche il n'y a pas le supplément vacances, et on me dit que c'est « inclus ». En plus, le soir je dois attendre devant l'école que la dernière classe finisse, souvent 45 minutes, et ce temps n'est pas payé. Ma fiche d'octobre 2026 : 64 heures, CHF 1'440.– brut. Est-ce que c'est correct ?\nMerci, Coumba"
+  ],
+  "expected": [
+    {
+      "text": "Coumba Ndiaye Fall",
+      "type": "PERSON"
+    },
+    {
+      "text": "coumba.nf@example.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "permanence@unia-nyon.example.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "sénégalaise",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Éclat Lémanique Sàrl",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Nyon",
+      "type": "CITY"
+    },
+    {
+      "text": "Bertrand Cuénod",
+      "type": "PERSON"
+    },
+    {
+      "text": "CHF 22.50",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "octobre 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 1'440.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Coumba",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 5,
+        "end": 23,
+        "text": "Coumba Ndiaye Fall",
+        "type": "PERSON"
+      },
+      {
+        "start": 25,
+        "end": 45,
+        "text": "coumba.nf@example.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 51,
+        "end": 82,
+        "text": "permanence@unia-nyon.example.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 138,
+        "end": 149,
+        "text": "sénégalaise",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 230,
+        "end": 250,
+        "text": "Éclat Lémanique Sàrl",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 253,
+        "end": 257,
+        "text": "Nyon",
+        "type": "CITY"
+      },
+      {
+        "start": 269,
+        "end": 284,
+        "text": "Bertrand Cuénod",
+        "type": "PERSON"
+      },
+      {
+        "start": 312,
+        "end": 321,
+        "text": "CHF 22.50",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 553,
+        "end": 565,
+        "text": "octobre 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 579,
+        "end": 590,
+        "text": "CHF 1'440.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 631,
+        "end": 637,
+        "text": "Coumba",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

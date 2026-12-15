@@ -1,0 +1,113 @@
+{
+  "name": "test-a-121",
+  "description": "Office cleaner not paid for travel time between three sites in one evening, Reinigung. Written by hand, all data is fictional.",
+  "documents": [
+    "Beratungsnotiz 06.05.2026\n\nFrau Hodan Warsame Abdi, somalische Staatsangehörige (Ausweis F), reinigt für die Sauberkeit Plus GmbH jeden Abend drei Büroobjekte im Kreis 4 und im Kreis 5. Zwischen den Objekten fährt sie mit dem Tram, insgesamt rund 50 Minuten pro Abend. Bezahlt werden nur die Stunden in den Objekten.\n\nLaut ihren Notizen kommen von Januar bis April 2026 rund 70 Stunden Wegzeit zusammen. Die Disponentin, Frau Andrea Wyss, sagt, das sei «Privatzeit».\n\nHinweis an Frau Warsame Abdi: Die Zeit zwischen zwei Einsatzorten gilt als Arbeitszeit. Sie soll weiter notieren, auch die Tramverbindungen.\nNächster Schritt: Forderung an die Sauberkeit Plus, Frist 30 Tage."
+  ],
+  "expected": [
+    {
+      "text": "06.05.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Hodan Warsame Abdi",
+      "type": "PERSON"
+    },
+    {
+      "text": "somalische",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Sauberkeit Plus GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Kreis 4",
+      "type": "CITY"
+    },
+    {
+      "text": "Kreis 5",
+      "type": "CITY"
+    },
+    {
+      "text": "April 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Andrea Wyss",
+      "type": "PERSON"
+    },
+    {
+      "text": "Warsame Abdi",
+      "type": "PERSON"
+    },
+    {
+      "text": "Sauberkeit Plus",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 15,
+        "end": 25,
+        "text": "06.05.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 32,
+        "end": 50,
+        "text": "Hodan Warsame Abdi",
+        "type": "PERSON"
+      },
+      {
+        "start": 52,
+        "end": 62,
+        "text": "somalische",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 109,
+        "end": 129,
+        "text": "Sauberkeit Plus GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 162,
+        "end": 169,
+        "text": "Kreis 4",
+        "type": "CITY"
+      },
+      {
+        "start": 177,
+        "end": 184,
+        "text": "Kreis 5",
+        "type": "CITY"
+      },
+      {
+        "start": 359,
+        "end": 369,
+        "text": "April 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 426,
+        "end": 437,
+        "text": "Andrea Wyss",
+        "type": "PERSON"
+      },
+      {
+        "start": 484,
+        "end": 496,
+        "text": "Warsame Abdi",
+        "type": "PERSON"
+      },
+      {
+        "start": 644,
+        "end": 659,
+        "text": "Sauberkeit Plus",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,238 @@
+{
+  "name": "test-c-018",
+  "description": "Bogus self-employment of an e-bike courier with deductions for phone and battery, Logistik, Rapperswil. Written by hand, all data is fictional.",
+  "documents": [
+    "Chat mit Disponent, exportiert von Maksym:\nMo 06.10.2025 07:12 – Dispo Lukas: Maksym heute Tour Jona-Kempraten + Eschenbach, 48 Stopps. Handy-Pauschale diesen Monat Fr. 45 und Akku-Miete Fr. 60 wie immer.\nMo 06.10.2025 07:15 – Maksym: Lukas, warum ich zahle Akku? ich bin angestellt oder nicht\nMo 06.10.2025 07:31 – Dispo Lukas: Du bist Partner, nicht angestellt. Steht im Rahmenvertrag mit VeloFlux. Du stellst Rechnung.\nMo 06.10.2025 07:33 – Maksym: aber ich habe fixe schicht, jacke von euch, und ich darf nie nein sagen\nMo 06.10.2025 18:02 – Maksym: 48 stopps fertig. 11 stunden.\nMo 06.10.2025 18:40 – Dispo Lukas: Danke. Rechnung bitte bis Freitag an buchhaltung@veloflux.example.ch",
+    "Notiz Gewerkschaftsberatung, 9.10.2025: Maksym Savchuk, Schutzstatus S, fährt seit Juli 2025 vom Kurierhub in Rapperswil aus für die VeloFlux Kurier GmbH. Fixe Schichten, Dienstkleidung, Weisungen, kein eigenes Unternehmerrisiko: klare Merkmale eines Arbeitsverhältnisses. Nach Abzug von Akku, Handy und Versicherung kommt er laut seinen eigenen Rechnungen auf etwa Fr. 17.40 pro Stunde."
+  ],
+  "expected": [
+    {
+      "text": "Maksym",
+      "type": "PERSON"
+    },
+    {
+      "text": "06.10.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Lukas",
+      "type": "PERSON"
+    },
+    {
+      "text": "Jona-Kempraten",
+      "type": "CITY"
+    },
+    {
+      "text": "Eschenbach",
+      "type": "CITY"
+    },
+    {
+      "text": "Fr. 45",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Fr. 60",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "VeloFlux",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "buchhaltung@veloflux.example.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "9.10.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Maksym Savchuk",
+      "type": "PERSON"
+    },
+    {
+      "text": "Juli 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Rapperswil",
+      "type": "CITY"
+    },
+    {
+      "text": "VeloFlux Kurier GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Fr. 17.40",
+      "type": "AMOUNT"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 35,
+        "end": 41,
+        "text": "Maksym",
+        "type": "PERSON"
+      },
+      {
+        "start": 46,
+        "end": 56,
+        "text": "06.10.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 71,
+        "end": 76,
+        "text": "Lukas",
+        "type": "PERSON"
+      },
+      {
+        "start": 78,
+        "end": 84,
+        "text": "Maksym",
+        "type": "PERSON"
+      },
+      {
+        "start": 96,
+        "end": 110,
+        "text": "Jona-Kempraten",
+        "type": "CITY"
+      },
+      {
+        "start": 113,
+        "end": 123,
+        "text": "Eschenbach",
+        "type": "CITY"
+      },
+      {
+        "start": 165,
+        "end": 171,
+        "text": "Fr. 45",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 187,
+        "end": 193,
+        "text": "Fr. 60",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 208,
+        "end": 218,
+        "text": "06.10.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 227,
+        "end": 233,
+        "text": "Maksym",
+        "type": "PERSON"
+      },
+      {
+        "start": 235,
+        "end": 240,
+        "text": "Lukas",
+        "type": "PERSON"
+      },
+      {
+        "start": 297,
+        "end": 307,
+        "text": "06.10.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 322,
+        "end": 327,
+        "text": "Lukas",
+        "type": "PERSON"
+      },
+      {
+        "start": 391,
+        "end": 399,
+        "text": "VeloFlux",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 425,
+        "end": 435,
+        "text": "06.10.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 444,
+        "end": 450,
+        "text": "Maksym",
+        "type": "PERSON"
+      },
+      {
+        "start": 527,
+        "end": 537,
+        "text": "06.10.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 546,
+        "end": 552,
+        "text": "Maksym",
+        "type": "PERSON"
+      },
+      {
+        "start": 587,
+        "end": 597,
+        "text": "06.10.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 612,
+        "end": 617,
+        "text": "Lukas",
+        "type": "PERSON"
+      },
+      {
+        "start": 656,
+        "end": 687,
+        "text": "buchhaltung@veloflux.example.ch",
+        "type": "EMAIL"
+      }
+    ],
+    [
+      {
+        "start": 29,
+        "end": 38,
+        "text": "9.10.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 40,
+        "end": 54,
+        "text": "Maksym Savchuk",
+        "type": "PERSON"
+      },
+      {
+        "start": 83,
+        "end": 92,
+        "text": "Juli 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 110,
+        "end": 120,
+        "text": "Rapperswil",
+        "type": "CITY"
+      },
+      {
+        "start": 133,
+        "end": 153,
+        "text": "VeloFlux Kurier GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 366,
+        "end": 375,
+        "text": "Fr. 17.40",
+        "type": "AMOUNT"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,237 @@
+{
+  "name": "test-a-149",
+  "description": "Settlement negotiation by e-mail for a dismissed parcel driver, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "Von: Corsin Caflisch (Unia Zürich-Schaffhausen)\nAn: Monique Tobler, HR, Paketwerk Nord AG\nDatum: 12.05.2026\nBetreff: Hicham Bouzidi – Vorschlag\n\nSehr geehrte Frau Tobler\n\nZur Erledigung aller Ansprüche von Herrn Bouzidi schlagen wir vor: CHF 9'500.– netto per Saldo (Überstunden und Spesen), Arbeitszeugnis gemäss unserem Entwurf, Freistellung bis Ende der Kündigungsfrist am 30.06.2026.\n\nFreundliche Grüsse\nCorsin Caflisch",
+    "Sehr geehrter Herr Caflisch\n\nWir bieten CHF 6'000.– brutto. Mit dem Zeugnisentwurf sind wir einverstanden, eine Freistellung kommt nicht in Frage, da wir in der Disposition in Oerlikon Personal brauchen.\n\nFreundliche Grüsse\nMonique Tobler",
+    "Telefonnotiz 20.05.2026: Herr Bouzidi (marokkanischer Staatsangehöriger) akzeptiert den Kompromiss von CHF 7'800.– netto und Freistellung ab 01.06.2026. Unterzeichnung am 22.05.2026. Zahlung auf sein Konto bei der ZKB, IBAN CH47 0070 0110 0052 4183 6."
+  ],
+  "expected": [
+    {
+      "text": "Corsin Caflisch",
+      "type": "PERSON"
+    },
+    {
+      "text": "Unia Zürich-Schaffhausen",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Monique Tobler",
+      "type": "PERSON"
+    },
+    {
+      "text": "Paketwerk Nord AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "12.05.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Hicham Bouzidi",
+      "type": "PERSON"
+    },
+    {
+      "text": "Tobler",
+      "type": "PERSON"
+    },
+    {
+      "text": "Bouzidi",
+      "type": "PERSON"
+    },
+    {
+      "text": "CHF 9'500.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "30.06.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Caflisch",
+      "type": "PERSON"
+    },
+    {
+      "text": "CHF 6'000.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Oerlikon",
+      "type": "CITY"
+    },
+    {
+      "text": "20.05.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "marokkanischer",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "CHF 7'800.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "01.06.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "22.05.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "ZKB",
+      "type": "ORG_ABBREVIATION"
+    },
+    {
+      "text": "CH47 0070 0110 0052 4183 6",
+      "type": "IBAN"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 5,
+        "end": 20,
+        "text": "Corsin Caflisch",
+        "type": "PERSON"
+      },
+      {
+        "start": 22,
+        "end": 46,
+        "text": "Unia Zürich-Schaffhausen",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 52,
+        "end": 66,
+        "text": "Monique Tobler",
+        "type": "PERSON"
+      },
+      {
+        "start": 72,
+        "end": 89,
+        "text": "Paketwerk Nord AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 97,
+        "end": 107,
+        "text": "12.05.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 117,
+        "end": 131,
+        "text": "Hicham Bouzidi",
+        "type": "PERSON"
+      },
+      {
+        "start": 163,
+        "end": 169,
+        "text": "Tobler",
+        "type": "PERSON"
+      },
+      {
+        "start": 212,
+        "end": 219,
+        "text": "Bouzidi",
+        "type": "PERSON"
+      },
+      {
+        "start": 238,
+        "end": 249,
+        "text": "CHF 9'500.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 376,
+        "end": 386,
+        "text": "30.06.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 408,
+        "end": 423,
+        "text": "Corsin Caflisch",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 19,
+        "end": 27,
+        "text": "Caflisch",
+        "type": "PERSON"
+      },
+      {
+        "start": 40,
+        "end": 51,
+        "text": "CHF 6'000.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 176,
+        "end": 184,
+        "text": "Oerlikon",
+        "type": "CITY"
+      },
+      {
+        "start": 224,
+        "end": 238,
+        "text": "Monique Tobler",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 13,
+        "end": 23,
+        "text": "20.05.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 30,
+        "end": 37,
+        "text": "Bouzidi",
+        "type": "PERSON"
+      },
+      {
+        "start": 39,
+        "end": 53,
+        "text": "marokkanischer",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 103,
+        "end": 114,
+        "text": "CHF 7'800.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 141,
+        "end": 151,
+        "text": "01.06.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 171,
+        "end": 181,
+        "text": "22.05.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 214,
+        "end": 217,
+        "text": "ZKB",
+        "type": "ORG_ABBREVIATION"
+      },
+      {
+        "start": 224,
+        "end": 250,
+        "text": "CH47 0070 0110 0052 4183 6",
+        "type": "IBAN"
+      }
+    ]
+  ]
+}

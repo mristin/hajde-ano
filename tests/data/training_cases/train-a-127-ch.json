@@ -1,0 +1,223 @@
+{
+  "name": "train-a-127-ch",
+  "description": "Driver demands meal allowances, reminder letter, reply and note, Logistik. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "Mahnung\n\nAn: Eulach Frachtdienst AG, Personalabteilung, Hegmattenstrasse 24, 8404 Winterthur\nVon: Luis Filipe Macedo, Schlosstalstrasse 139, 8408 Winterthur\n\nWinterthur, 10. Juni 2025\n\nSehr geehrte Damen und Herren\n\nIch habe Ihnen am 2. Mai 2025 meine Spesenabrechnungen für Januar bis April 2025 eingereicht. Laut Spesenreglement erhalte ich bei Touren mit Mittag auswärts CHF 25.– pro Tag. Für die 71 Tage im Zeitraum macht das CHF 1'775.–. Bis heute wurde nichts bezahlt.\n\nIch fordere Sie auf, den Betrag bis 30. Juni 2025 zu überweisen.\n\nFreundliche Grüsse\nLuis Filipe Macedo",
+    "Sehr geehrter Herr Macedo\n\nSpesen werden nur bei Touren über 12 Stunden ausgerichtet. Ihre Touren waren kürzer. Die Forderung wird abgelehnt.\n\nMit freundlichen Grüssen\nE. Wäspi, Personal",
+    "Notiz Unia Winterthur, 08.07.2025: Im Spesenreglement (Version 2023, liegt vor) steht nichts von 12 Stunden, nur «bei auswärtiger Verpflegung». Macedo legt Tourenblätter vor: Abfahrt 06:00, Rückkehr meist 15:30. Wäspi anrufen, dann Schlichtung."
+  ],
+  "expected": [
+    {
+      "text": "Eulach Frachtdienst AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Hegmattenstrasse 24",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "8404",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Winterthur",
+      "type": "CITY"
+    },
+    {
+      "text": "Luis Filipe Macedo",
+      "type": "PERSON"
+    },
+    {
+      "text": "Schlosstalstrasse 139",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "8408",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "10. Juni 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "2. Mai 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "April 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 25.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 1'775.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "30. Juni 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Macedo",
+      "type": "PERSON"
+    },
+    {
+      "text": "E. Wäspi",
+      "type": "PERSON"
+    },
+    {
+      "text": "Unia Winterthur",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "08.07.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Wäspi",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 13,
+        "end": 35,
+        "text": "Eulach Frachtdienst AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 56,
+        "end": 75,
+        "text": "Hegmattenstrasse 24",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 77,
+        "end": 81,
+        "text": "8404",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 82,
+        "end": 92,
+        "text": "Winterthur",
+        "type": "CITY"
+      },
+      {
+        "start": 98,
+        "end": 116,
+        "text": "Luis Filipe Macedo",
+        "type": "PERSON"
+      },
+      {
+        "start": 118,
+        "end": 139,
+        "text": "Schlosstalstrasse 139",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 141,
+        "end": 145,
+        "text": "8408",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 146,
+        "end": 156,
+        "text": "Winterthur",
+        "type": "CITY"
+      },
+      {
+        "start": 158,
+        "end": 168,
+        "text": "Winterthur",
+        "type": "CITY"
+      },
+      {
+        "start": 170,
+        "end": 183,
+        "text": "10. Juni 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 234,
+        "end": 245,
+        "text": "2. Mai 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 286,
+        "end": 296,
+        "text": "April 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 374,
+        "end": 382,
+        "text": "CHF 25.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 430,
+        "end": 441,
+        "text": "CHF 1'775.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 512,
+        "end": 525,
+        "text": "30. Juni 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 561,
+        "end": 579,
+        "text": "Luis Filipe Macedo",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 19,
+        "end": 25,
+        "text": "Macedo",
+        "type": "PERSON"
+      },
+      {
+        "start": 168,
+        "end": 176,
+        "text": "E. Wäspi",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 6,
+        "end": 21,
+        "text": "Unia Winterthur",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 23,
+        "end": 33,
+        "text": "08.07.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 144,
+        "end": 150,
+        "text": "Macedo",
+        "type": "PERSON"
+      },
+      {
+        "start": 212,
+        "end": 217,
+        "text": "Wäspi",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

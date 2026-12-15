@@ -1,0 +1,136 @@
+{
+  "name": "test-e-077",
+  "description": "Lawyer explains sick pay to a hospital cleaner in simple German and she replies, Reinigung. Written by hand, all data is fictional.",
+  "documents": [
+    "Liebe Frau Ristovska\n\nIch habe heute mit der Personalabteilung der Hygienis Spitalservice AG telefoniert. Sie sind seit dem 2. Februar 2026 krank. Die Firma hat eine Krankentaggeldversicherung bei der Helvetia. Diese bezahlt 80 % Ihres Lohnes, also ungefähr CHF 3'020.– im Monat. Die Firma hat die Krankmeldung aber erst gestern gemacht. Deshalb haben Sie für Februar und März noch kein Geld bekommen. Das Geld kommt jetzt, aber vielleicht erst in zwei bis drei Wochen.\n\nWichtig: Schicken Sie jeden Monat das neue Arztzeugnis an Frau Monika Strebel (Personal) und eine Kopie an mich.\n\nHerzliche Grüsse\nlic. iur. Beatrice Wyler, Advokatur am Rhein, Rheinfelden",
+    "Sehr geehrte Frau Wyler, danke vielmals!! Ich habe schon gedacht ich bekomme nichts mehr und muss Wohnung verlassen. Mein Mann Vlatko hat auch kein Arbeit jetzt. Ich schicke Zeugnis morgen. Freundliche Grüsse, Lidija Ristovska"
+  ],
+  "expected": [
+    {
+      "text": "Ristovska",
+      "type": "PERSON"
+    },
+    {
+      "text": "Hygienis Spitalservice AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "2. Februar 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Helvetia",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "CHF 3'020.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Monika Strebel",
+      "type": "PERSON"
+    },
+    {
+      "text": "Beatrice Wyler",
+      "type": "PERSON"
+    },
+    {
+      "text": "Advokatur am Rhein",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Rheinfelden",
+      "type": "CITY"
+    },
+    {
+      "text": "Wyler",
+      "type": "PERSON"
+    },
+    {
+      "text": "Vlatko",
+      "type": "PERSON"
+    },
+    {
+      "text": "Lidija Ristovska",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 11,
+        "end": 20,
+        "text": "Ristovska",
+        "type": "PERSON"
+      },
+      {
+        "start": 67,
+        "end": 92,
+        "text": "Hygienis Spitalservice AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 124,
+        "end": 139,
+        "text": "2. Februar 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 201,
+        "end": 209,
+        "text": "Helvetia",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 258,
+        "end": 269,
+        "text": "CHF 3'020.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 534,
+        "end": 548,
+        "text": "Monika Strebel",
+        "type": "PERSON"
+      },
+      {
+        "start": 612,
+        "end": 626,
+        "text": "Beatrice Wyler",
+        "type": "PERSON"
+      },
+      {
+        "start": 628,
+        "end": 646,
+        "text": "Advokatur am Rhein",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 648,
+        "end": 659,
+        "text": "Rheinfelden",
+        "type": "CITY"
+      }
+    ],
+    [
+      {
+        "start": 18,
+        "end": 23,
+        "text": "Wyler",
+        "type": "PERSON"
+      },
+      {
+        "start": 127,
+        "end": 133,
+        "text": "Vlatko",
+        "type": "PERSON"
+      },
+      {
+        "start": 210,
+        "end": 226,
+        "text": "Lidija Ristovska",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

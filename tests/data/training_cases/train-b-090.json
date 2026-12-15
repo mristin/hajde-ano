@@ -1,0 +1,202 @@
+{
+  "name": "train-b-090",
+  "description": "Dishwasher's belongings put outside and lock changed after summary dismissal, police report and union note, Gastro, Mietschutz. Written by hand, all data is fictional.",
+  "documents": [
+    "Kantonspolizei Bern – Auszug Ereignisbericht\nJournal-Nr. KAPO 26/114770\n\nEreignis vom 21.11.2026, 19:45 Uhr, Moosstrasse 11, 3063 Ittigen (Personalhaus)\n\nDie Patrouille wurde von Herrn Farid Ahmadzai, afghanischer Staatsangehöriger, gerufen. Er gab an, bei der Rückkehr von der Arbeit seine persönlichen Sachen in Abfallsäcken vor dem Personalhaus vorgefunden zu haben; das Schloss seines Zimmers sei ausgewechselt worden. Der telefonisch kontaktierte Geschäftsführer der Grauholz Hotelbetriebe AG, Herr Lorenz Bigler, erklärte, Herr Ahmadzai sei am Vortag fristlos entlassen worden und habe kein Recht mehr auf das Zimmer. Die Parteien wurden auf den Zivilweg verwiesen. Herr Ahmadzai übernachtete bei einem Bekannten in Bern.",
+    "Unia Bern, 23.11.2026: Farid war drei Jahre Abwascher im Hotel Grauholz. Fristlos entlassen, weil er sich weigerte, nach einer Doppelschicht noch die Wäscherei zu machen. Für das Zimmer wurden ihm Fr. 600 pro Monat abgezogen. Sofortmassnahmen: Wiedereinräumung des Zimmers verlangen (Frist 24.11., 12 Uhr), fristlose Entlassung anfechten, Lohn bis Ende der ordentlichen Kündigungsfrist fordern."
+  ],
+  "expected": [
+    {
+      "text": "Kantonspolizei Bern",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "KAPO 26/114770",
+      "type": "CASE_NUMBER"
+    },
+    {
+      "text": "21.11.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Moosstrasse 11",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "3063",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Ittigen",
+      "type": "CITY"
+    },
+    {
+      "text": "Farid Ahmadzai",
+      "type": "PERSON"
+    },
+    {
+      "text": "afghanischer",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Grauholz Hotelbetriebe AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Lorenz Bigler",
+      "type": "PERSON"
+    },
+    {
+      "text": "Ahmadzai",
+      "type": "PERSON"
+    },
+    {
+      "text": "Bern",
+      "type": "CITY"
+    },
+    {
+      "text": "Unia Bern",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "23.11.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Farid",
+      "type": "PERSON"
+    },
+    {
+      "text": "Hotel Grauholz",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Fr. 600",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "24.11.",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 19,
+        "text": "Kantonspolizei Bern",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 57,
+        "end": 71,
+        "text": "KAPO 26/114770",
+        "type": "CASE_NUMBER"
+      },
+      {
+        "start": 86,
+        "end": 96,
+        "text": "21.11.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 109,
+        "end": 123,
+        "text": "Moosstrasse 11",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 125,
+        "end": 129,
+        "text": "3063",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 130,
+        "end": 137,
+        "text": "Ittigen",
+        "type": "CITY"
+      },
+      {
+        "start": 185,
+        "end": 199,
+        "text": "Farid Ahmadzai",
+        "type": "PERSON"
+      },
+      {
+        "start": 201,
+        "end": 213,
+        "text": "afghanischer",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 472,
+        "end": 497,
+        "text": "Grauholz Hotelbetriebe AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 504,
+        "end": 517,
+        "text": "Lorenz Bigler",
+        "type": "PERSON"
+      },
+      {
+        "start": 534,
+        "end": 542,
+        "text": "Ahmadzai",
+        "type": "PERSON"
+      },
+      {
+        "start": 677,
+        "end": 685,
+        "text": "Ahmadzai",
+        "type": "PERSON"
+      },
+      {
+        "start": 722,
+        "end": 726,
+        "text": "Bern",
+        "type": "CITY"
+      }
+    ],
+    [
+      {
+        "start": 0,
+        "end": 9,
+        "text": "Unia Bern",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 11,
+        "end": 21,
+        "text": "23.11.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 23,
+        "end": 28,
+        "text": "Farid",
+        "type": "PERSON"
+      },
+      {
+        "start": 57,
+        "end": 71,
+        "text": "Hotel Grauholz",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 197,
+        "end": 204,
+        "text": "Fr. 600",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 290,
+        "end": 296,
+        "text": "24.11.",
+        "type": "DATE"
+      }
+    ]
+  ]
+}

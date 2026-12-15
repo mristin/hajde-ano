@@ -1,0 +1,83 @@
+{
+  "name": "test-c-128",
+  "description": "13th salary refused as allegedly seasonal, voice message, Gastro, Ascona, Italian and German. Written by hand, all data is fictional.",
+  "documents": [
+    "Messaggio vocale trascritto, 10.12.2025: «Buongiorno, sono Mariana Tkach, ucraina. Lavoro al Ristorante Riva Bella ad Ascona. Il padrone, il signor Tettamanti, non mi ha pagato la tredicesima l'anno scorso e dice che quest'anno idem, perché il contratto è stagionale. Ich habe aber Vertrag für ganzes Jahr, unbefristet. Grazie, il mio numero è 079 640 28 17.»"
+  ],
+  "expected": [
+    {
+      "text": "10.12.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Mariana Tkach",
+      "type": "PERSON"
+    },
+    {
+      "text": "ucraina",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Ristorante Riva Bella",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Ascona",
+      "type": "CITY"
+    },
+    {
+      "text": "Tettamanti",
+      "type": "PERSON"
+    },
+    {
+      "text": "079 640 28 17",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 29,
+        "end": 39,
+        "text": "10.12.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 59,
+        "end": 72,
+        "text": "Mariana Tkach",
+        "type": "PERSON"
+      },
+      {
+        "start": 74,
+        "end": 81,
+        "text": "ucraina",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 93,
+        "end": 114,
+        "text": "Ristorante Riva Bella",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 118,
+        "end": 124,
+        "text": "Ascona",
+        "type": "CITY"
+      },
+      {
+        "start": 148,
+        "end": 158,
+        "text": "Tettamanti",
+        "type": "PERSON"
+      },
+      {
+        "start": 344,
+        "end": 357,
+        "text": "079 640 28 17",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

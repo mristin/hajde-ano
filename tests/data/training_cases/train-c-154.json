@@ -1,0 +1,98 @@
+{
+  "name": "train-c-154",
+  "description": "Service charge billed to guests but kept by the restaurant, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "Kinga: Hi Frau Camenzind, auf Rechnung steht 'inkl. 3 % Servicegeld', wo geht das hin? Wir bekommen nichts.\nHeidi Camenzind: Das Servicegeld ist für Bruch und Reinigung der Tischwäsche. Steht so im Betriebsreglement.\nKinga: Ich habe Reglement nie bekommen.\nHeidi Camenzind: Liegt im Büro, kannst du jederzeit anschauen.",
+    "Notiz: Kinga Wilk, Servicemitarbeiterin im Restaurant Fischerstube in Gersau, Betreiberin Fischerstube Camenzind GmbH. Das Servicegeld wird den Gästen als Bedienungszuschlag ausgewiesen → klären, ob es dem Personal zusteht. Reglement kopieren lassen."
+  ],
+  "expected": [
+    {
+      "text": "Kinga",
+      "type": "PERSON"
+    },
+    {
+      "text": "Camenzind",
+      "type": "PERSON"
+    },
+    {
+      "text": "Heidi Camenzind",
+      "type": "PERSON"
+    },
+    {
+      "text": "Kinga Wilk",
+      "type": "PERSON"
+    },
+    {
+      "text": "Restaurant Fischerstube",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Gersau",
+      "type": "CITY"
+    },
+    {
+      "text": "Fischerstube Camenzind GmbH",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 5,
+        "text": "Kinga",
+        "type": "PERSON"
+      },
+      {
+        "start": 15,
+        "end": 24,
+        "text": "Camenzind",
+        "type": "PERSON"
+      },
+      {
+        "start": 108,
+        "end": 123,
+        "text": "Heidi Camenzind",
+        "type": "PERSON"
+      },
+      {
+        "start": 217,
+        "end": 222,
+        "text": "Kinga",
+        "type": "PERSON"
+      },
+      {
+        "start": 257,
+        "end": 272,
+        "text": "Heidi Camenzind",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 7,
+        "end": 17,
+        "text": "Kinga Wilk",
+        "type": "PERSON"
+      },
+      {
+        "start": 43,
+        "end": 66,
+        "text": "Restaurant Fischerstube",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 70,
+        "end": 76,
+        "text": "Gersau",
+        "type": "CITY"
+      },
+      {
+        "start": 90,
+        "end": 117,
+        "text": "Fischerstube Camenzind GmbH",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

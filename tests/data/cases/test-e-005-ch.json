@@ -1,0 +1,73 @@
+{
+  "name": "test-e-005-ch",
+  "description": "Short phone note on deductions for lost keys, Reinigung. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "Frau Yulimar Castaneda Briceno (aus Venezuela) meldet, dass ihr die Brillant Clean GmbH in Schaffhausen seit drei Monaten je CHF 120.– für „verlorene Schlüssel“ vom Lohn abzieht. Sie hat nie einen Schlüssel verloren und bittet bis Freitag um Rückruf auf 078 614 22 90."
+  ],
+  "expected": [
+    {
+      "text": "Yulimar Castaneda Briceno",
+      "type": "PERSON"
+    },
+    {
+      "text": "Venezuela",
+      "type": "COUNTRY"
+    },
+    {
+      "text": "Brillant Clean GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Schaffhausen",
+      "type": "CITY"
+    },
+    {
+      "text": "CHF 120.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "078 614 22 90",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 5,
+        "end": 30,
+        "text": "Yulimar Castaneda Briceno",
+        "type": "PERSON"
+      },
+      {
+        "start": 36,
+        "end": 45,
+        "text": "Venezuela",
+        "type": "COUNTRY"
+      },
+      {
+        "start": 68,
+        "end": 87,
+        "text": "Brillant Clean GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 91,
+        "end": 103,
+        "text": "Schaffhausen",
+        "type": "CITY"
+      },
+      {
+        "start": 125,
+        "end": 134,
+        "text": "CHF 120.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 254,
+        "end": 267,
+        "text": "078 614 22 90",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

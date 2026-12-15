@@ -1,0 +1,247 @@
+{
+  "name": "test-b-141",
+  "description": "Furniture surcharge and damage charges added to a company flat rent, tenants' association letter, Reinigung/Mietschutz, Muttenz. Written by hand, all data is fictional.",
+  "documents": [
+    "Mieterinnen- und Mieterverband Baselland\n\nEinschreiben\nPolygon Reinigung & Unterhalt AG\nFrau Sabrina Erismann\nSt. Jakobs-Strasse 110\n4132 Muttenz\n\nLiestal, 26. Januar 2026\n\nMöblierte Wohnung Rothausweg 2, Mieter Herr Andrija Šćepanović\n\nSehr geehrte Frau Erismann\n\nHerr Andrija Šćepanović, montenegrinischer Staatsangehöriger, Reinigungsmitarbeiter bei Ihnen seit 2022, mietet von der Polygon die möblierte 1½-Zimmer-Wohnung am Rothausweg 2. Laut Mietvertrag beträgt der Nettomietzins CHF 850.–, dazu kommt ein «Möblierungszuschlag» von CHF 250.–.\n\nDie Möblierung besteht aus einem Bett, einem Tisch, zwei Stühlen und einem Schrank, dessen Tür seit Einzug fehlt. Ein Zuschlag von CHF 250.– pro Monat, also CHF 3'000.– pro Jahr, für Möbel im Neuwert von höchstens CHF 1'200.– ist offensichtlich übersetzt. Zudem haben Sie ihm im Dezember 2025 CHF 380.– «Ersatz Schranktür» vom Lohn abgezogen – für einen Schaden, der schon bei Einzug bestand.\n\nWir verlangen die Herabsetzung des Möblierungszuschlags auf CHF 60.– sowie die Rückzahlung der CHF 380.–.\n\nFreundliche Grüsse\nPhilipp Graf, Rechtsberater"
+  ],
+  "expected": [
+    {
+      "text": "Mieterinnen- und Mieterverband Baselland",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Polygon Reinigung & Unterhalt AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Sabrina Erismann",
+      "type": "PERSON"
+    },
+    {
+      "text": "St. Jakobs-Strasse 110",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "4132",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Muttenz",
+      "type": "CITY"
+    },
+    {
+      "text": "Liestal",
+      "type": "CITY"
+    },
+    {
+      "text": "26. Januar 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Rothausweg 2",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "Andrija Šćepanović",
+      "type": "PERSON"
+    },
+    {
+      "text": "Erismann",
+      "type": "PERSON"
+    },
+    {
+      "text": "montenegrinischer",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Polygon",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "CHF 850.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 250.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 3'000.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 1'200.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Dezember 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 380.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 60.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Philipp Graf",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 40,
+        "text": "Mieterinnen- und Mieterverband Baselland",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 55,
+        "end": 87,
+        "text": "Polygon Reinigung & Unterhalt AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 93,
+        "end": 109,
+        "text": "Sabrina Erismann",
+        "type": "PERSON"
+      },
+      {
+        "start": 110,
+        "end": 132,
+        "text": "St. Jakobs-Strasse 110",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 133,
+        "end": 137,
+        "text": "4132",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 138,
+        "end": 145,
+        "text": "Muttenz",
+        "type": "CITY"
+      },
+      {
+        "start": 147,
+        "end": 154,
+        "text": "Liestal",
+        "type": "CITY"
+      },
+      {
+        "start": 156,
+        "end": 171,
+        "text": "26. Januar 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 191,
+        "end": 203,
+        "text": "Rothausweg 2",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 217,
+        "end": 235,
+        "text": "Andrija Šćepanović",
+        "type": "PERSON"
+      },
+      {
+        "start": 255,
+        "end": 263,
+        "text": "Erismann",
+        "type": "PERSON"
+      },
+      {
+        "start": 270,
+        "end": 288,
+        "text": "Andrija Šćepanović",
+        "type": "PERSON"
+      },
+      {
+        "start": 290,
+        "end": 307,
+        "text": "montenegrinischer",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 385,
+        "end": 392,
+        "text": "Polygon",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 428,
+        "end": 440,
+        "text": "Rothausweg 2",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 485,
+        "end": 494,
+        "text": "CHF 850.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 537,
+        "end": 546,
+        "text": "CHF 250.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 680,
+        "end": 689,
+        "text": "CHF 250.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 706,
+        "end": 717,
+        "text": "CHF 3'000.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 763,
+        "end": 774,
+        "text": "CHF 1'200.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 828,
+        "end": 841,
+        "text": "Dezember 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 842,
+        "end": 851,
+        "text": "CHF 380.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 1003,
+        "end": 1011,
+        "text": "CHF 60.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 1038,
+        "end": 1047,
+        "text": "CHF 380.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 1069,
+        "end": 1081,
+        "text": "Philipp Graf",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

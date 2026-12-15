@@ -1,0 +1,125 @@
+{
+  "name": "train-a-046",
+  "description": "Cleaner receives a deliberately negative work reference, Reinigung. Written by hand, all data is fictional.",
+  "documents": [
+    "Von: Daniela Pires <daniela.pires@example.ch>\nAn: beratung@unia-aargau.example.ch\nGesendet: Mittwoch, 19. März 2025\nBetreff: Arbeitszeugnis\n\nGuten Tag\n\nIch habe sechs Jahre bei der Aare Gebäudeservice AG in Aarau gearbeitet, zuletzt als Gruppenleiterin. Im Januar habe ich gekündigt, weil ich eine Stelle im Kantonsspital bekommen habe. Mein Chef, Herr Thomas Siegrist, war darüber sehr verärgert.\n\nJetzt habe ich das Zeugnis bekommen. Dort steht unter anderem: «Sie war stets bemüht, die Erwartungen zu erfüllen» und «Ihr Verhalten gegenüber Vorgesetzten gab gelegentlich Anlass zu Gesprächen». Meine Gruppe wird gar nicht erwähnt. In sechs Jahren hatte ich nie eine Abmahnung, im letzten Mitarbeitergespräch (Mai 2024) war alles «sehr gut».\n\nKann ich verlangen, dass das geändert wird? Ich habe das Mitarbeitergespräch noch schriftlich.\n\nViele Grüsse\nDaniela Pires\nRohrerstrasse 12, 5000 Aarau"
+  ],
+  "expected": [
+    {
+      "text": "Daniela Pires",
+      "type": "PERSON"
+    },
+    {
+      "text": "daniela.pires@example.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "beratung@unia-aargau.example.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "19. März 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Aare Gebäudeservice AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Aarau",
+      "type": "CITY"
+    },
+    {
+      "text": "Thomas Siegrist",
+      "type": "PERSON"
+    },
+    {
+      "text": "Mai 2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Rohrerstrasse 12",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "5000",
+      "type": "POSTAL_CODE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 5,
+        "end": 18,
+        "text": "Daniela Pires",
+        "type": "PERSON"
+      },
+      {
+        "start": 20,
+        "end": 44,
+        "text": "daniela.pires@example.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 50,
+        "end": 81,
+        "text": "beratung@unia-aargau.example.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 102,
+        "end": 115,
+        "text": "19. März 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 181,
+        "end": 203,
+        "text": "Aare Gebäudeservice AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 207,
+        "end": 212,
+        "text": "Aarau",
+        "type": "CITY"
+      },
+      {
+        "start": 353,
+        "end": 368,
+        "text": "Thomas Siegrist",
+        "type": "PERSON"
+      },
+      {
+        "start": 711,
+        "end": 719,
+        "text": "Mai 2024",
+        "type": "DATE"
+      },
+      {
+        "start": 853,
+        "end": 866,
+        "text": "Daniela Pires",
+        "type": "PERSON"
+      },
+      {
+        "start": 867,
+        "end": 883,
+        "text": "Rohrerstrasse 12",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 885,
+        "end": 889,
+        "text": "5000",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 890,
+        "end": 895,
+        "text": "Aarau",
+        "type": "CITY"
+      }
+    ]
+  ]
+}

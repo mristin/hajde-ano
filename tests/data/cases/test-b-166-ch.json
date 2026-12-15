@@ -1,0 +1,73 @@
+{
+  "name": "test-b-166-ch",
+  "description": "Holiday entitlement cut because of sick leave, short note, Logistik, Pratteln. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "Notiz 25.11.2026: Der Lagerist Dragoslav Simic (Serbe) war 2026 wegen eines Bandscheibenvorfalls insgesamt sieben Wochen arbeitsunfähig. Die Lagerfirma Netzibodenlogistik AG in Pratteln hat ihm deshalb das Ferienguthaben für 2026 um zehn Tage gekürzt. Zulässig wäre eine Kürzung bei unverschuldeter Krankheit erst ab dem zweiten vollen Monat Abwesenheit, und auch dann nur um einen Zwölftel pro Monat – also höchstens um gut zwei Tage. Brief an HR, Frau Claudia Spinnler-Graf, folgt."
+  ],
+  "expected": [
+    {
+      "text": "25.11.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Dragoslav Simic",
+      "type": "PERSON"
+    },
+    {
+      "text": "Serbe",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Netzibodenlogistik AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Pratteln",
+      "type": "CITY"
+    },
+    {
+      "text": "Claudia Spinnler-Graf",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 6,
+        "end": 16,
+        "text": "25.11.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 31,
+        "end": 46,
+        "text": "Dragoslav Simic",
+        "type": "PERSON"
+      },
+      {
+        "start": 48,
+        "end": 53,
+        "text": "Serbe",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 152,
+        "end": 173,
+        "text": "Netzibodenlogistik AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 177,
+        "end": 185,
+        "text": "Pratteln",
+        "type": "CITY"
+      },
+      {
+        "start": 454,
+        "end": 475,
+        "text": "Claudia Spinnler-Graf",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

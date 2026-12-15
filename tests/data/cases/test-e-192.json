@@ -1,0 +1,155 @@
+{
+  "name": "test-e-192",
+  "description": "Employer falsely tells the unemployment office a driver resigned, causing penalty days, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "Von: Fatjon Lika <fatjon.lika@example.al>\nAn: Unia Thun\nDatum: 25.11.2026\n\nGuten Tag, ich bin Fatjon Lika aus Albanien, ich war Chauffeur bei der Simmental Kurier & Transport GmbH in Spiez bis 31.10.2026. Der Chef Herr Martin Hari hat mir am 29.9. gekündigt, mündlich und dann per SMS. Jetzt schreibt das RAV Spiez, die Firma hat gesagt, ich habe selber gekündigt, und ich bekomme 31 Einstelltage. Ich habe die SMS noch: „Fatjon, ab November brauche ich dich nicht mehr. Hari“. Bitte helfen, ich habe zwei Kinder und kein Geld.\nFatjon Lika"
+  ],
+  "expected": [
+    {
+      "text": "Fatjon Lika",
+      "type": "PERSON"
+    },
+    {
+      "text": "fatjon.lika@example.al",
+      "type": "EMAIL"
+    },
+    {
+      "text": "Unia Thun",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "25.11.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Albanien",
+      "type": "COUNTRY"
+    },
+    {
+      "text": "Simmental Kurier & Transport GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Spiez",
+      "type": "CITY"
+    },
+    {
+      "text": "31.10.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Martin Hari",
+      "type": "PERSON"
+    },
+    {
+      "text": "29.9.",
+      "type": "DATE"
+    },
+    {
+      "text": "RAV Spiez",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "Fatjon",
+      "type": "PERSON"
+    },
+    {
+      "text": "Hari",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 5,
+        "end": 16,
+        "text": "Fatjon Lika",
+        "type": "PERSON"
+      },
+      {
+        "start": 18,
+        "end": 40,
+        "text": "fatjon.lika@example.al",
+        "type": "EMAIL"
+      },
+      {
+        "start": 46,
+        "end": 55,
+        "text": "Unia Thun",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 63,
+        "end": 73,
+        "text": "25.11.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 94,
+        "end": 105,
+        "text": "Fatjon Lika",
+        "type": "PERSON"
+      },
+      {
+        "start": 110,
+        "end": 118,
+        "text": "Albanien",
+        "type": "COUNTRY"
+      },
+      {
+        "start": 146,
+        "end": 179,
+        "text": "Simmental Kurier & Transport GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 183,
+        "end": 188,
+        "text": "Spiez",
+        "type": "CITY"
+      },
+      {
+        "start": 193,
+        "end": 203,
+        "text": "31.10.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 219,
+        "end": 230,
+        "text": "Martin Hari",
+        "type": "PERSON"
+      },
+      {
+        "start": 242,
+        "end": 247,
+        "text": "29.9.",
+        "type": "DATE"
+      },
+      {
+        "start": 305,
+        "end": 314,
+        "text": "RAV Spiez",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 422,
+        "end": 428,
+        "text": "Fatjon",
+        "type": "PERSON"
+      },
+      {
+        "start": 471,
+        "end": 475,
+        "text": "Hari",
+        "type": "PERSON"
+      },
+      {
+        "start": 528,
+        "end": 539,
+        "text": "Fatjon Lika",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

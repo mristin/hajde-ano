@@ -1,0 +1,158 @@
+{
+  "name": "test-b-067",
+  "description": "Compensation office finds no contributions paid for a part-time cleaner, office letter and worker's note, Reinigung, Pratteln. Written by hand, all data is fictional.",
+  "documents": [
+    "SVA Basel-Landschaft\nAusgleichskasse\n\nFrau Katharina Oberdorfer\nSchauenburgerstrasse 5\n4133 Pratteln\n\nBinningen, 7. Oktober 2026\n\nIhr Gesuch um Auszug aus dem individuellen Konto\n\nSehr geehrte Frau Oberdorfer\n\nWie gewünscht stellen wir Ihnen den IK-Auszug zu. Für die Jahre 2024 und 2025 sind keine Einkommen der Arbeitgeberin Rapidclean Basel GmbH verbucht. Die Arbeitgeberin ist bei uns seit 2023 angeschlossen, hat aber für diese Jahre keine Lohnbescheinigungen eingereicht. Wir haben ein Verfahren eingeleitet. Bitte senden Sie uns Kopien Ihrer Lohnabrechnungen und Lohnausweise.\n\nFreundliche Grüsse\nSVA Basel-Landschaft",
+    "Handschriftlich auf der Rückseite, Frau Oberdorfer an die Gewerkschaft: «Auf jeder Abrechnung steht AHV 5,3 % abgezogen, ich arbeite 18 Std. pro Woche seit April 2024, Lohn ca. 1'600 Fr. Chef ist Herr Gashi. Ich bin Deutsche, 61, will nicht im Alter weniger Rente wegen dem!»"
+  ],
+  "expected": [
+    {
+      "text": "SVA Basel-Landschaft",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "Katharina Oberdorfer",
+      "type": "PERSON"
+    },
+    {
+      "text": "Schauenburgerstrasse 5",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "4133",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Pratteln",
+      "type": "CITY"
+    },
+    {
+      "text": "Binningen",
+      "type": "CITY"
+    },
+    {
+      "text": "7. Oktober 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Oberdorfer",
+      "type": "PERSON"
+    },
+    {
+      "text": "Rapidclean Basel GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "April 2024",
+      "type": "DATE"
+    },
+    {
+      "text": "1'600 Fr.",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Gashi",
+      "type": "PERSON"
+    },
+    {
+      "text": "Deutsche",
+      "type": "NATIONALITY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 20,
+        "text": "SVA Basel-Landschaft",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 43,
+        "end": 63,
+        "text": "Katharina Oberdorfer",
+        "type": "PERSON"
+      },
+      {
+        "start": 64,
+        "end": 86,
+        "text": "Schauenburgerstrasse 5",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 87,
+        "end": 91,
+        "text": "4133",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 92,
+        "end": 100,
+        "text": "Pratteln",
+        "type": "CITY"
+      },
+      {
+        "start": 102,
+        "end": 111,
+        "text": "Binningen",
+        "type": "CITY"
+      },
+      {
+        "start": 113,
+        "end": 128,
+        "text": "7. Oktober 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 198,
+        "end": 208,
+        "text": "Oberdorfer",
+        "type": "PERSON"
+      },
+      {
+        "start": 327,
+        "end": 348,
+        "text": "Rapidclean Basel GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 604,
+        "end": 624,
+        "text": "SVA Basel-Landschaft",
+        "type": "GOVERNMENT_AGENCY"
+      }
+    ],
+    [
+      {
+        "start": 40,
+        "end": 50,
+        "text": "Oberdorfer",
+        "type": "PERSON"
+      },
+      {
+        "start": 156,
+        "end": 166,
+        "text": "April 2024",
+        "type": "DATE"
+      },
+      {
+        "start": 177,
+        "end": 186,
+        "text": "1'600 Fr.",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 201,
+        "end": 206,
+        "text": "Gashi",
+        "type": "PERSON"
+      },
+      {
+        "start": 216,
+        "end": 224,
+        "text": "Deutsche",
+        "type": "NATIONALITY"
+      }
+    ]
+  ]
+}

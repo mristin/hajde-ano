@@ -1,0 +1,182 @@
+{
+  "name": "test-c-086-ch",
+  "description": "Dismissal with probation notice period although probation was over, after refusing work on a day off, Logistik, Grindelwald. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "Grindelwald Gepäck & Transfer GmbH\nHerrn Manuel Jesus Carmona Vela\nGrundweg 4\n3818 Grindelwald\n\nGrindelwald, 28. Januar 2026\n\nKündigung\n\nSehr geehrter Herr Carmona\nHiermit kündigen wir das Arbeitsverhältnis unter Einhaltung der Kündigungsfrist von 7 Tagen während der Probezeit auf den 4. Februar 2026. Leider hat sich gezeigt, dass Sie nicht die nötige Flexibilität mitbringen.\n\nFreundliche Grüsse\nChristian Bohren, Geschäftsführer",
+    "Notiz von Manuel, für die Beratung: Die Probezeit war schon lange vorbei! Ich habe am 1. November 2025 angefangen, Probezeit ist 1 Monat laut Vertrag. Ich bringe Gepäck vom Bahnhof zu den Hotels und zurück. Am 25. Januar ich habe gesagt, ich kann nicht an meinem freien Tag arbeiten, weil ich Arzttermin in Interlaken habe. Herr Bohren hat gesagt: Das wirst du bereuen. Ich komme aus Sevilla und das ist meine erste Saison in der Schweiz."
+  ],
+  "expected": [
+    {
+      "text": "Grindelwald Gepäck & Transfer GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Manuel Jesus Carmona Vela",
+      "type": "PERSON"
+    },
+    {
+      "text": "Grundweg 4",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "3818",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Grindelwald",
+      "type": "CITY"
+    },
+    {
+      "text": "28. Januar 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Carmona",
+      "type": "PERSON"
+    },
+    {
+      "text": "4. Februar 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Christian Bohren",
+      "type": "PERSON"
+    },
+    {
+      "text": "Manuel",
+      "type": "PERSON"
+    },
+    {
+      "text": "1. November 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "25. Januar",
+      "type": "DATE"
+    },
+    {
+      "text": "Interlaken",
+      "type": "CITY"
+    },
+    {
+      "text": "Bohren",
+      "type": "PERSON"
+    },
+    {
+      "text": "Sevilla",
+      "type": "CITY"
+    },
+    {
+      "text": "Schweiz",
+      "type": "COUNTRY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 34,
+        "text": "Grindelwald Gepäck & Transfer GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 41,
+        "end": 66,
+        "text": "Manuel Jesus Carmona Vela",
+        "type": "PERSON"
+      },
+      {
+        "start": 67,
+        "end": 77,
+        "text": "Grundweg 4",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 78,
+        "end": 82,
+        "text": "3818",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 83,
+        "end": 94,
+        "text": "Grindelwald",
+        "type": "CITY"
+      },
+      {
+        "start": 96,
+        "end": 107,
+        "text": "Grindelwald",
+        "type": "CITY"
+      },
+      {
+        "start": 109,
+        "end": 124,
+        "text": "28. Januar 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 156,
+        "end": 163,
+        "text": "Carmona",
+        "type": "PERSON"
+      },
+      {
+        "start": 286,
+        "end": 301,
+        "text": "4. Februar 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 399,
+        "end": 415,
+        "text": "Christian Bohren",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 10,
+        "end": 16,
+        "text": "Manuel",
+        "type": "PERSON"
+      },
+      {
+        "start": 86,
+        "end": 102,
+        "text": "1. November 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 210,
+        "end": 220,
+        "text": "25. Januar",
+        "type": "DATE"
+      },
+      {
+        "start": 307,
+        "end": 317,
+        "text": "Interlaken",
+        "type": "CITY"
+      },
+      {
+        "start": 329,
+        "end": 335,
+        "text": "Bohren",
+        "type": "PERSON"
+      },
+      {
+        "start": 384,
+        "end": 391,
+        "text": "Sevilla",
+        "type": "CITY"
+      },
+      {
+        "start": 430,
+        "end": 437,
+        "text": "Schweiz",
+        "type": "COUNTRY"
+      }
+    ]
+  ]
+}

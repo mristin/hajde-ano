@@ -1,0 +1,159 @@
+{
+  "name": "test-c-056",
+  "description": "Former employer starts debt collection against a cleaner for a broken glass door, Reinigung, Kriens. Written by hand, all data is fictional.",
+  "documents": [
+    "Telefonnotiz 30.4.2026\nYokasta Reynoso, dominikanisch, hat einen Zahlungsbefehl erhalten: Betreibung Nr. 26-031177 des Betreibungsamtes Kriens, Gläubigerin ist die Clean & Fit Services GmbH, ihre frühere Arbeitgeberin (Reinigung von Fitnessstudios in Kriens und Horw). Forderung CHF 2'150.–, Grund „Schadenersatz Glastür Studio Horw“.\nSie hat die Tür nicht beschädigt, es war ein Kunde; der Studioleiter, Herr Portmann, weiss das.\nZustellung am 28.4.2026, Rechtsvorschlag also bis spätestens 8.5.2026. Mit ihr den Rechtsvorschlag ausgefüllt, sie bringt ihn heute noch zur Post.\nDie Lohnabrechnung März 2026 ist auch noch offen, separat abklären."
+  ],
+  "expected": [
+    {
+      "text": "30.4.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Yokasta Reynoso",
+      "type": "PERSON"
+    },
+    {
+      "text": "dominikanisch",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "26-031177",
+      "type": "DEBT_COLLECTION_REF"
+    },
+    {
+      "text": "Betreibungsamtes Kriens",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "Clean & Fit Services GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Kriens",
+      "type": "CITY"
+    },
+    {
+      "text": "Horw",
+      "type": "CITY"
+    },
+    {
+      "text": "CHF 2'150.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Portmann",
+      "type": "PERSON"
+    },
+    {
+      "text": "28.4.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "8.5.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "März 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Post",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 13,
+        "end": 22,
+        "text": "30.4.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 23,
+        "end": 38,
+        "text": "Yokasta Reynoso",
+        "type": "PERSON"
+      },
+      {
+        "start": 40,
+        "end": 53,
+        "text": "dominikanisch",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 105,
+        "end": 114,
+        "text": "26-031177",
+        "type": "DEBT_COLLECTION_REF"
+      },
+      {
+        "start": 119,
+        "end": 142,
+        "text": "Betreibungsamtes Kriens",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 164,
+        "end": 189,
+        "text": "Clean & Fit Services GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 251,
+        "end": 257,
+        "text": "Kriens",
+        "type": "CITY"
+      },
+      {
+        "start": 262,
+        "end": 266,
+        "text": "Horw",
+        "type": "CITY"
+      },
+      {
+        "start": 279,
+        "end": 290,
+        "text": "CHF 2'150.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 328,
+        "end": 332,
+        "text": "Horw",
+        "type": "CITY"
+      },
+      {
+        "start": 410,
+        "end": 418,
+        "text": "Portmann",
+        "type": "PERSON"
+      },
+      {
+        "start": 445,
+        "end": 454,
+        "text": "28.4.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 492,
+        "end": 500,
+        "text": "8.5.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 572,
+        "end": 576,
+        "text": "Post",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 597,
+        "end": 606,
+        "text": "März 2026",
+        "type": "DATE"
+      }
+    ]
+  ]
+}

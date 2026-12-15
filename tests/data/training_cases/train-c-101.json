@@ -1,0 +1,178 @@
+{
+  "name": "train-c-101",
+  "description": "Transport worker's overtime 'compensated in winter' but never actually compensated, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "[08.09.25 06:12] Thiago: bom dia hr. wolf, ich habe wieder 11 stunden gestern, wann bezahlen überstunden?\n[08.09.25 06:40] Beat Wolf: Thiago, Überstunden werden im Winter kompensiert wenn weniger los ist. Steht im Vertrag.\n[08.09.25 06:41] Thiago: letzter winter ich habe nur 2 tage frei bekommen, und 140 stunden waren offen\n[08.09.25 07:15] Beat Wolf: Wir reden am Freitag.\n[12.09.25 17:30] Thiago: hr wolff sie waren nicht da am freitag",
+    "Notiz Unia Luzern: Thiago Rocha Nunes, Lagermitarbeiter und Chauffeur bei der Wolf Transporte AG, Littau. Offene Überstunden laut eigener Liste: 140 h aus dem Vorjahr, 96 h im laufenden Jahr bis August. Wolfs Argument „Kompensation im Winter“ hält nicht, wenn keine Kompensation stattfindet. Forderung mit 25 % Zuschlag stellen."
+  ],
+  "expected": [
+    {
+      "text": "08.09.25",
+      "type": "DATE"
+    },
+    {
+      "text": "12.09.25",
+      "type": "DATE"
+    },
+    {
+      "text": "Thiago",
+      "type": "PERSON"
+    },
+    {
+      "text": "wolf",
+      "type": "PERSON"
+    },
+    {
+      "text": "Beat Wolf",
+      "type": "PERSON"
+    },
+    {
+      "text": "wolff",
+      "type": "PERSON"
+    },
+    {
+      "text": "Unia",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Luzern",
+      "type": "CITY"
+    },
+    {
+      "text": "Thiago Rocha Nunes",
+      "type": "PERSON"
+    },
+    {
+      "text": "Wolf Transporte AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Littau",
+      "type": "CITY"
+    },
+    {
+      "text": "Wolfs",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 1,
+        "end": 9,
+        "text": "08.09.25",
+        "type": "DATE"
+      },
+      {
+        "start": 17,
+        "end": 23,
+        "text": "Thiago",
+        "type": "PERSON"
+      },
+      {
+        "start": 37,
+        "end": 41,
+        "text": "wolf",
+        "type": "PERSON"
+      },
+      {
+        "start": 107,
+        "end": 115,
+        "text": "08.09.25",
+        "type": "DATE"
+      },
+      {
+        "start": 123,
+        "end": 132,
+        "text": "Beat Wolf",
+        "type": "PERSON"
+      },
+      {
+        "start": 134,
+        "end": 140,
+        "text": "Thiago",
+        "type": "PERSON"
+      },
+      {
+        "start": 224,
+        "end": 232,
+        "text": "08.09.25",
+        "type": "DATE"
+      },
+      {
+        "start": 240,
+        "end": 246,
+        "text": "Thiago",
+        "type": "PERSON"
+      },
+      {
+        "start": 327,
+        "end": 335,
+        "text": "08.09.25",
+        "type": "DATE"
+      },
+      {
+        "start": 343,
+        "end": 352,
+        "text": "Beat Wolf",
+        "type": "PERSON"
+      },
+      {
+        "start": 377,
+        "end": 385,
+        "text": "12.09.25",
+        "type": "DATE"
+      },
+      {
+        "start": 393,
+        "end": 399,
+        "text": "Thiago",
+        "type": "PERSON"
+      },
+      {
+        "start": 404,
+        "end": 409,
+        "text": "wolff",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 6,
+        "end": 10,
+        "text": "Unia",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 11,
+        "end": 17,
+        "text": "Luzern",
+        "type": "CITY"
+      },
+      {
+        "start": 19,
+        "end": 37,
+        "text": "Thiago Rocha Nunes",
+        "type": "PERSON"
+      },
+      {
+        "start": 78,
+        "end": 96,
+        "text": "Wolf Transporte AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 98,
+        "end": 104,
+        "text": "Littau",
+        "type": "CITY"
+      },
+      {
+        "start": 203,
+        "end": 208,
+        "text": "Wolfs",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

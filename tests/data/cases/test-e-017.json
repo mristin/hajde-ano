@@ -1,0 +1,185 @@
+{
+  "name": "test-e-017",
+  "description": "Daughter writes for her father, a caretaker-cleaner who must leave the caretaker flat after dismissal, Reinigung and Mietschutz. Written by hand, all data is fictional.",
+  "documents": [
+    "Betreff: Mein Vater muss aus der Hauswartwohnung – bitte um Termin\n\nSehr geehrte Damen und Herren vom Mieterverband Zug\n\nIch schreibe für meinen Vater, Getachew Wolde, weil sein Deutsch nicht so gut ist. Ich bin seine Tochter Hiwot Getachew, 19 Jahre alt. Mein Vater ist aus Äthiopien und arbeitet seit 2015 als Hauswart und Reiniger für die Zugerland Immobilien-Service AG. Wir wohnen als Familie (Vater, Mutter Almaz, ich und mein Bruder Natnael, geb. 4.9.2012) in der Hauswartwohnung an der Chamerstrasse 152 in Zug.\n\nAm 3. November hat die Firma meinem Vater gekündigt, auf Ende Januar 2027. Im gleichen Brief steht, dass wir die Wohnung am gleichen Tag verlassen müssen, weil sie „Dienstwohnung“ ist. Es gibt aber einen separaten Mietvertrag mit der Verwaltung Hug & Partner, und meine Mutter hat auch unterschrieben. Mein Bruder geht hier zur Schule und wir finden in Zug nichts unter 2'800 Franken.\n\nDürfen die das? Wir möchten so schnell wie möglich vorbeikommen. Mein Vater kann nur am Vormittag.\n\nFreundliche Grüsse\nHiwot Getachew\nhiwot.g@example.com, 077 448 90 12"
+  ],
+  "expected": [
+    {
+      "text": "Mieterverband Zug",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Getachew Wolde",
+      "type": "PERSON"
+    },
+    {
+      "text": "Hiwot Getachew",
+      "type": "PERSON"
+    },
+    {
+      "text": "Äthiopien",
+      "type": "COUNTRY"
+    },
+    {
+      "text": "Zugerland Immobilien-Service AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Almaz",
+      "type": "PERSON"
+    },
+    {
+      "text": "Natnael",
+      "type": "PERSON"
+    },
+    {
+      "text": "4.9.2012",
+      "type": "DATE_OF_BIRTH"
+    },
+    {
+      "text": "Chamerstrasse 152",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "Zug",
+      "type": "CITY"
+    },
+    {
+      "text": "Januar 2027",
+      "type": "DATE"
+    },
+    {
+      "text": "Hug & Partner",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "2'800 Franken",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "hiwot.g@example.com",
+      "type": "EMAIL"
+    },
+    {
+      "text": "077 448 90 12",
+      "type": "PHONE"
+    },
+    {
+      "text": "3. November",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 102,
+        "end": 119,
+        "text": "Mieterverband Zug",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 152,
+        "end": 166,
+        "text": "Getachew Wolde",
+        "type": "PERSON"
+      },
+      {
+        "start": 226,
+        "end": 240,
+        "text": "Hiwot Getachew",
+        "type": "PERSON"
+      },
+      {
+        "start": 275,
+        "end": 284,
+        "text": "Äthiopien",
+        "type": "COUNTRY"
+      },
+      {
+        "start": 342,
+        "end": 373,
+        "text": "Zugerland Immobilien-Service AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 413,
+        "end": 418,
+        "text": "Almaz",
+        "type": "PERSON"
+      },
+      {
+        "start": 440,
+        "end": 447,
+        "text": "Natnael",
+        "type": "PERSON"
+      },
+      {
+        "start": 454,
+        "end": 462,
+        "text": "4.9.2012",
+        "type": "DATE_OF_BIRTH"
+      },
+      {
+        "start": 494,
+        "end": 511,
+        "text": "Chamerstrasse 152",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 515,
+        "end": 518,
+        "text": "Zug",
+        "type": "CITY"
+      },
+      {
+        "start": 524,
+        "end": 535,
+        "text": "3. November",
+        "type": "DATE"
+      },
+      {
+        "start": 583,
+        "end": 594,
+        "text": "Januar 2027",
+        "type": "DATE"
+      },
+      {
+        "start": 766,
+        "end": 779,
+        "text": "Hug & Partner",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 874,
+        "end": 877,
+        "text": "Zug",
+        "type": "CITY"
+      },
+      {
+        "start": 891,
+        "end": 904,
+        "text": "2'800 Franken",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 1026,
+        "end": 1040,
+        "text": "Hiwot Getachew",
+        "type": "PERSON"
+      },
+      {
+        "start": 1041,
+        "end": 1060,
+        "text": "hiwot.g@example.com",
+        "type": "EMAIL"
+      },
+      {
+        "start": 1062,
+        "end": 1075,
+        "text": "077 448 90 12",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,163 @@
+{
+  "name": "train-c-053-ch",
+  "description": "Event cleaners worked 14-hour days during a congress week and were charged for container beds, Reinigung, Mietschutz. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "Betreff: Arbeit Kongresswoche und Container\n\nHallo Frau Brändli von Unia,\nmein Name ist Montserrat Vidal Puig, ich bin aus Barcelona. Ich habe gearbeitet vom 12. Januar 2026 bis 26. Januar 2026 für die Firma ProNet Event Cleaning AG beim Kongresszentrum und in Hotels in Davos. Wir haben jeden Tag 13 oder 14 Stunden gemacht, kein freier Tag. Bezahlt ist nur 8,5 Stunden pro Tag nach Vertrag, also 119 Stunden. Ich habe aufgeschrieben: 187 Stunden.\nWir haben geschlafen in Container beim Werkhof in Davos Frauenkirch, 4 Personen pro Container, ohne Dusche, Dusche war in andere Container. Dafür die Firma hat 35 Franken pro Nacht abgezogen, total 490 Franken!\nDer Chef von Einsatz war Herr Gasser, er sagt Kongresswoche ist Ausnahme und alle wissen das.\nMeine Kollegin Nuria Soler hat gleiche Problem.\nVielen Dank, Montserrat\nTel. +34 612 448 190"
+  ],
+  "expected": [
+    {
+      "text": "Brändli",
+      "type": "PERSON"
+    },
+    {
+      "text": "Unia",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Montserrat Vidal Puig",
+      "type": "PERSON"
+    },
+    {
+      "text": "Barcelona",
+      "type": "CITY"
+    },
+    {
+      "text": "12. Januar 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "26. Januar 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "ProNet Event Cleaning AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Davos",
+      "type": "CITY"
+    },
+    {
+      "text": "Davos Frauenkirch",
+      "type": "CITY"
+    },
+    {
+      "text": "35 Franken",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "490 Franken",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Gasser",
+      "type": "PERSON"
+    },
+    {
+      "text": "Nuria Soler",
+      "type": "PERSON"
+    },
+    {
+      "text": "Montserrat",
+      "type": "PERSON"
+    },
+    {
+      "text": "+34 612 448 190",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 56,
+        "end": 63,
+        "text": "Brändli",
+        "type": "PERSON"
+      },
+      {
+        "start": 68,
+        "end": 72,
+        "text": "Unia",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 88,
+        "end": 109,
+        "text": "Montserrat Vidal Puig",
+        "type": "PERSON"
+      },
+      {
+        "start": 123,
+        "end": 132,
+        "text": "Barcelona",
+        "type": "CITY"
+      },
+      {
+        "start": 158,
+        "end": 173,
+        "text": "12. Januar 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 178,
+        "end": 193,
+        "text": "26. Januar 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 208,
+        "end": 232,
+        "text": "ProNet Event Cleaning AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 271,
+        "end": 276,
+        "text": "Davos",
+        "type": "CITY"
+      },
+      {
+        "start": 499,
+        "end": 516,
+        "text": "Davos Frauenkirch",
+        "type": "CITY"
+      },
+      {
+        "start": 609,
+        "end": 619,
+        "text": "35 Franken",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 647,
+        "end": 658,
+        "text": "490 Franken",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 690,
+        "end": 696,
+        "text": "Gasser",
+        "type": "PERSON"
+      },
+      {
+        "start": 769,
+        "end": 780,
+        "text": "Nuria Soler",
+        "type": "PERSON"
+      },
+      {
+        "start": 815,
+        "end": 825,
+        "text": "Montserrat",
+        "type": "PERSON"
+      },
+      {
+        "start": 831,
+        "end": 846,
+        "text": "+34 612 448 190",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

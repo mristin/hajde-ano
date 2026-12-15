@@ -1,0 +1,136 @@
+{
+  "name": "test-c-182",
+  "description": "Paternity leave refused in the busy season and the allowance kept by the company, Logistik, Kriens. Written by hand, all data is fictional.",
+  "documents": [
+    "Von: oleh.martyniuk@example.com\nBetreff: Vaterschaftsurlaub\n\nGuten Tag\nMeine Frau hat am 3. April 2026 unsere Tochter Zlata geboren. Ich arbeite als Chauffeur bei der Kuonimatt Logistik AG in Kriens und wollte zwei Wochen Vaterschaftsurlaub nehmen. Herr Thalmann sagt, im April ist zu viel Arbeit, ich kann einzelne Tage nehmen, „wenn es passt“, und das Geld von der Ausgleichskasse bekommt sowieso die Firma.\nIst das korrekt?\nOleh Martyniuk",
+    "Antwort Syna Luzern, 10.4.2026: Lieber Herr Martyniuk, Sie haben Anspruch auf zwei Wochen Vaterschaftsurlaub innert sechs Monaten nach der Geburt, also bis 3. Oktober 2026. Sie dürfen die Tage auch einzeln beziehen, aber Sie bestimmen das zusammen mit der Firma und nicht nur nach ihren Wünschen. Die Entschädigung von 80 % des Lohnes zahlt die Ausgleichskasse an die Arbeitgeberin, die sie Ihnen weitergeben muss."
+  ],
+  "expected": [
+    {
+      "text": "oleh.martyniuk@example.com",
+      "type": "EMAIL"
+    },
+    {
+      "text": "3. April 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Zlata",
+      "type": "PERSON"
+    },
+    {
+      "text": "Kuonimatt Logistik AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Kriens",
+      "type": "CITY"
+    },
+    {
+      "text": "Thalmann",
+      "type": "PERSON"
+    },
+    {
+      "text": "Oleh Martyniuk",
+      "type": "PERSON"
+    },
+    {
+      "text": "Syna",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Luzern",
+      "type": "CITY"
+    },
+    {
+      "text": "10.4.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Martyniuk",
+      "type": "PERSON"
+    },
+    {
+      "text": "3. Oktober 2026",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 5,
+        "end": 31,
+        "text": "oleh.martyniuk@example.com",
+        "type": "EMAIL"
+      },
+      {
+        "start": 89,
+        "end": 102,
+        "text": "3. April 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 118,
+        "end": 123,
+        "text": "Zlata",
+        "type": "PERSON"
+      },
+      {
+        "start": 167,
+        "end": 188,
+        "text": "Kuonimatt Logistik AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 192,
+        "end": 198,
+        "text": "Kriens",
+        "type": "CITY"
+      },
+      {
+        "start": 254,
+        "end": 262,
+        "text": "Thalmann",
+        "type": "PERSON"
+      },
+      {
+        "start": 427,
+        "end": 441,
+        "text": "Oleh Martyniuk",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 8,
+        "end": 12,
+        "text": "Syna",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 13,
+        "end": 19,
+        "text": "Luzern",
+        "type": "CITY"
+      },
+      {
+        "start": 21,
+        "end": 30,
+        "text": "10.4.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 44,
+        "end": 53,
+        "text": "Martyniuk",
+        "type": "PERSON"
+      },
+      {
+        "start": 156,
+        "end": 171,
+        "text": "3. Oktober 2026",
+        "type": "DATE"
+      }
+    ]
+  ]
+}

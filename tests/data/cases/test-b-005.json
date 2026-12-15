@@ -1,0 +1,203 @@
+{
+  "name": "test-b-005",
+  "description": "Unpaid overtime and missing reference letter, Schlichtungsgesuch by the worker, Gastro, Liestal. Written by hand, all data is fictional.",
+  "documents": [
+    "Schlichtungsgesuch\n\nAn die Schlichtungsstelle für Arbeitsstreitigkeiten Basel-Landschaft, Liestal\n\nGesuchsteller: Florian Gschwandtner, österreichischer Staatsangehöriger, Rheinstrasse 31a, 4410 Liestal\n\nGesuchsgegnerin: Gasthaus zum Roten Kater, Einzelfirma, Inhaberin Elsbeth Tschudin-Mangold, Kasernenstrasse 8, 4410 Liestal\n\nRechtsbegehren\n1. Die Gesuchsgegnerin sei zu verpflichten, dem Gesuchsteller CHF 6'742.50 brutto nebst 5 % Zins seit 31. Juli 2026 zu bezahlen.\n2. Die Gesuchsgegnerin sei zu verpflichten, dem Gesuchsteller ein vollständiges Arbeitszeugnis auszustellen.\n\nBegründung\nIch habe von März 2025 bis Juli 2026 als Chef de rang im Roten Kater gearbeitet. Laut meinen eigenen Aufzeichnungen, die ich jeden Abend im Handy notiert habe, kommen 268 Überstunden zusammen, die nie kompensiert oder ausbezahlt wurden. Frau Tschudin-Mangold sagt, Überstunden seien «im Service normal» und mit dem Trinkgeld abgegolten. Ein Arbeitszeugnis hat sie mir trotz zwei Anfragen nicht gegeben.\n\nLiestal, 9. September 2026\nFlorian Gschwandtner\n\nBeilagen: Arbeitsvertrag, Lohnabrechnungen, Stundenliste"
+  ],
+  "expected": [
+    {
+      "text": "Schlichtungsstelle für Arbeitsstreitigkeiten Basel-Landschaft",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "Liestal",
+      "type": "CITY"
+    },
+    {
+      "text": "Florian Gschwandtner",
+      "type": "PERSON"
+    },
+    {
+      "text": "österreichischer",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Rheinstrasse 31a",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "4410",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Gasthaus zum Roten Kater",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Elsbeth Tschudin-Mangold",
+      "type": "PERSON"
+    },
+    {
+      "text": "Kasernenstrasse 8",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "CHF 6'742.50",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "31. Juli 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "März 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Juli 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Roten Kater",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Tschudin-Mangold",
+      "type": "PERSON"
+    },
+    {
+      "text": "9. September 2026",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 27,
+        "end": 88,
+        "text": "Schlichtungsstelle für Arbeitsstreitigkeiten Basel-Landschaft",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 90,
+        "end": 97,
+        "text": "Liestal",
+        "type": "CITY"
+      },
+      {
+        "start": 114,
+        "end": 134,
+        "text": "Florian Gschwandtner",
+        "type": "PERSON"
+      },
+      {
+        "start": 136,
+        "end": 152,
+        "text": "österreichischer",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 172,
+        "end": 188,
+        "text": "Rheinstrasse 31a",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 190,
+        "end": 194,
+        "text": "4410",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 195,
+        "end": 202,
+        "text": "Liestal",
+        "type": "CITY"
+      },
+      {
+        "start": 221,
+        "end": 245,
+        "text": "Gasthaus zum Roten Kater",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 270,
+        "end": 294,
+        "text": "Elsbeth Tschudin-Mangold",
+        "type": "PERSON"
+      },
+      {
+        "start": 296,
+        "end": 313,
+        "text": "Kasernenstrasse 8",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 315,
+        "end": 319,
+        "text": "4410",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 320,
+        "end": 327,
+        "text": "Liestal",
+        "type": "CITY"
+      },
+      {
+        "start": 406,
+        "end": 418,
+        "text": "CHF 6'742.50",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 446,
+        "end": 459,
+        "text": "31. Juli 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 607,
+        "end": 616,
+        "text": "März 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 621,
+        "end": 630,
+        "text": "Juli 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 651,
+        "end": 662,
+        "text": "Roten Kater",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 836,
+        "end": 852,
+        "text": "Tschudin-Mangold",
+        "type": "PERSON"
+      },
+      {
+        "start": 998,
+        "end": 1005,
+        "text": "Liestal",
+        "type": "CITY"
+      },
+      {
+        "start": 1007,
+        "end": 1024,
+        "text": "9. September 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 1025,
+        "end": 1045,
+        "text": "Florian Gschwandtner",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

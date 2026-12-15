@@ -1,0 +1,123 @@
+{
+  "name": "test-d-158",
+  "description": "Loading and travel time between depot and building sites not paid to a driver's mate, Logistik, Delémont. Written by hand, all data is fictional.",
+  "documents": [
+    "Fiche Syna Delémont, 23.10.2026 – M. Ahmed Nuur Galaal, Somalien, aide-chauffeur chez Transports Courtemelon Sàrl. Chaque jour, il doit être au dépôt de Courrendlin à 5 h 30 pour charger, puis le camion part vers des chantiers à Bienne ou à Moutier ; le décompte ne compte les heures qu'à partir de l'arrivée sur le chantier. Il estime le temps non payé à 1 h 45 par jour, soit environ CHF 900.– par mois. Le patron, M. Thierry Kohler, dit que c'est « l'usage dans la branche ». → Lettre et calcul rétroactif sur douze mois."
+  ],
+  "expected": [
+    {
+      "text": "Syna",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Delémont",
+      "type": "CITY"
+    },
+    {
+      "text": "23.10.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Ahmed Nuur Galaal",
+      "type": "PERSON"
+    },
+    {
+      "text": "Somalien",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Transports Courtemelon Sàrl",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Courrendlin",
+      "type": "CITY"
+    },
+    {
+      "text": "Bienne",
+      "type": "CITY"
+    },
+    {
+      "text": "Moutier",
+      "type": "CITY"
+    },
+    {
+      "text": "CHF 900.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Thierry Kohler",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 6,
+        "end": 10,
+        "text": "Syna",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 11,
+        "end": 19,
+        "text": "Delémont",
+        "type": "CITY"
+      },
+      {
+        "start": 21,
+        "end": 31,
+        "text": "23.10.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 37,
+        "end": 54,
+        "text": "Ahmed Nuur Galaal",
+        "type": "PERSON"
+      },
+      {
+        "start": 56,
+        "end": 64,
+        "text": "Somalien",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 86,
+        "end": 113,
+        "text": "Transports Courtemelon Sàrl",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 153,
+        "end": 164,
+        "text": "Courrendlin",
+        "type": "CITY"
+      },
+      {
+        "start": 229,
+        "end": 235,
+        "text": "Bienne",
+        "type": "CITY"
+      },
+      {
+        "start": 241,
+        "end": 248,
+        "text": "Moutier",
+        "type": "CITY"
+      },
+      {
+        "start": 386,
+        "end": 395,
+        "text": "CHF 900.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 420,
+        "end": 434,
+        "text": "Thierry Kohler",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

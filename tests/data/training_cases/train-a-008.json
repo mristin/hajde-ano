@@ -1,0 +1,293 @@
+{
+  "name": "train-a-008",
+  "description": "Claim for unpaid 13th salary and reply from hotel, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "EINSCHREIBEN\n\nHotel Limmatquelle Baden\nThermal Hospitality AG\nz. Hd. Frau Corinne Baumgartner, HR\nBäderstrasse 17\n5400 Baden\n\nZürich, 18. Februar 2025\n\nForderung 13. Monatslohn 2024 – Frau Mirela Hoxha\n\nSehr geehrte Frau Baumgartner\n\nWir vertreten die Interessen von Frau Mirela Hoxha, die vom 1. März 2023 bis 31. Dezember 2024 als Zimmermädchen in Ihrem Hotel angestellt war. Gemäss L-GAV hat sie Anspruch auf den 13. Monatslohn, anteilsmässig für das Jahr 2024 auf CHF 4'016.65 brutto. Dieser Betrag wurde mit der Schlussabrechnung nicht ausbezahlt.\n\nWir fordern Sie auf, den Betrag bis 10. März 2025 auf das Konto von Frau Hoxha, IBAN CH44 0900 0000 8721 6634 1, zu überweisen.\n\nFreundliche Grüsse\nMarkus Lehner, Gewerkschaftssekretär Unia Region Zürich-Schaffhausen",
+    "Sehr geehrter Herr Lehner\n\nFrau Hoxha hat im Dezember eine Gratifikation von Fr. 500 erhalten, damit ist der 13. Monatslohn abgegolten. Zudem hat sie Arbeitskleidung nicht zurückgegeben, wofür wir Fr. 180 verrechnen.\n\nMit freundlichen Grüssen\nC. Baumgartner\nThermal Hospitality AG",
+    "Notiz Lehner, 06.03.2025: Gratifikation ist nicht gleich 13. ML, L-GAV ist zwingend. Mirela sagt, Kleidung wurde am letzten Arbeitstag an der Réception abgegeben, Kollegin Fatime kann es bezeugen. Schlichtungsgesuch vorbereiten."
+  ],
+  "expected": [
+    {
+      "text": "Hotel Limmatquelle Baden",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Thermal Hospitality AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Corinne Baumgartner",
+      "type": "PERSON"
+    },
+    {
+      "text": "Bäderstrasse 17",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "5400",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Baden",
+      "type": "CITY"
+    },
+    {
+      "text": "Zürich",
+      "type": "CITY"
+    },
+    {
+      "text": "18. Februar 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Mirela Hoxha",
+      "type": "PERSON"
+    },
+    {
+      "text": "Baumgartner",
+      "type": "PERSON"
+    },
+    {
+      "text": "1. März 2023",
+      "type": "DATE"
+    },
+    {
+      "text": "31. Dezember 2024",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 4'016.65",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "10. März 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Hoxha",
+      "type": "PERSON"
+    },
+    {
+      "text": "CH44 0900 0000 8721 6634 1",
+      "type": "IBAN"
+    },
+    {
+      "text": "Markus Lehner",
+      "type": "PERSON"
+    },
+    {
+      "text": "Unia Region Zürich-Schaffhausen",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Lehner",
+      "type": "PERSON"
+    },
+    {
+      "text": "Fr. 500",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Fr. 180",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "C. Baumgartner",
+      "type": "PERSON"
+    },
+    {
+      "text": "06.03.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Mirela",
+      "type": "PERSON"
+    },
+    {
+      "text": "Fatime",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 14,
+        "end": 38,
+        "text": "Hotel Limmatquelle Baden",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 39,
+        "end": 61,
+        "text": "Thermal Hospitality AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 74,
+        "end": 93,
+        "text": "Corinne Baumgartner",
+        "type": "PERSON"
+      },
+      {
+        "start": 98,
+        "end": 113,
+        "text": "Bäderstrasse 17",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 114,
+        "end": 118,
+        "text": "5400",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 119,
+        "end": 124,
+        "text": "Baden",
+        "type": "CITY"
+      },
+      {
+        "start": 126,
+        "end": 132,
+        "text": "Zürich",
+        "type": "CITY"
+      },
+      {
+        "start": 134,
+        "end": 150,
+        "text": "18. Februar 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 189,
+        "end": 201,
+        "text": "Mirela Hoxha",
+        "type": "PERSON"
+      },
+      {
+        "start": 221,
+        "end": 232,
+        "text": "Baumgartner",
+        "type": "PERSON"
+      },
+      {
+        "start": 272,
+        "end": 284,
+        "text": "Mirela Hoxha",
+        "type": "PERSON"
+      },
+      {
+        "start": 294,
+        "end": 306,
+        "text": "1. März 2023",
+        "type": "DATE"
+      },
+      {
+        "start": 311,
+        "end": 328,
+        "text": "31. Dezember 2024",
+        "type": "DATE"
+      },
+      {
+        "start": 468,
+        "end": 480,
+        "text": "CHF 4'016.65",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 590,
+        "end": 603,
+        "text": "10. März 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 627,
+        "end": 632,
+        "text": "Hoxha",
+        "type": "PERSON"
+      },
+      {
+        "start": 639,
+        "end": 665,
+        "text": "CH44 0900 0000 8721 6634 1",
+        "type": "IBAN"
+      },
+      {
+        "start": 702,
+        "end": 715,
+        "text": "Markus Lehner",
+        "type": "PERSON"
+      },
+      {
+        "start": 739,
+        "end": 770,
+        "text": "Unia Region Zürich-Schaffhausen",
+        "type": "ORGANIZATION"
+      }
+    ],
+    [
+      {
+        "start": 19,
+        "end": 25,
+        "text": "Lehner",
+        "type": "PERSON"
+      },
+      {
+        "start": 32,
+        "end": 37,
+        "text": "Hoxha",
+        "type": "PERSON"
+      },
+      {
+        "start": 77,
+        "end": 84,
+        "text": "Fr. 500",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 197,
+        "end": 204,
+        "text": "Fr. 180",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 243,
+        "end": 257,
+        "text": "C. Baumgartner",
+        "type": "PERSON"
+      },
+      {
+        "start": 258,
+        "end": 280,
+        "text": "Thermal Hospitality AG",
+        "type": "ORGANIZATION"
+      }
+    ],
+    [
+      {
+        "start": 6,
+        "end": 12,
+        "text": "Lehner",
+        "type": "PERSON"
+      },
+      {
+        "start": 14,
+        "end": 24,
+        "text": "06.03.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 85,
+        "end": 91,
+        "text": "Mirela",
+        "type": "PERSON"
+      },
+      {
+        "start": 172,
+        "end": 178,
+        "text": "Fatime",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

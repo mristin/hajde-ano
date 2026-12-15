@@ -1,0 +1,205 @@
+{
+  "name": "train-d-009",
+  "description": "Rental deposit withheld by the property manager, tenancy of a night cleaner, Lausanne. Written by hand, all data is fictional.",
+  "documents": [
+    "Lausanne, le 2 décembre 2025\n\nRégie Monnier & Fils SA\nAvenue d'Ouchy 44\n1006 Lausanne\n\nObjet: restitution de la garantie de loyer – appartement Chemin de Bellerive 3, 2e étage\n\nMadame, Monsieur,\n\nJ'ai quitté l'appartement le 30 septembre 2025 après l'état des lieux avec votre collaboratrice, Mme Isabelle Gavillet. Aucun défaut n'a été noté. Vous m'aviez promis de libérer la garantie de CHF 2'760.– déposée auprès de SwissCaution (contrat no 448-219-07). Deux mois plus tard je n'ai rien reçu, et maintenant vous me réclamez CHF 1'200.– pour de la « peinture », alors que j'ai habité là seulement deux ans.\n\nJe travaille comme nettoyeuse de nuit et je ne peux pas attendre cet argent indéfiniment. Je vous prie de libérer la garantie d'ici au 16 décembre 2025, faute de quoi je m'adresserai à l'ASLOCA.\n\nSalutations\n\nSelam Tesfay Gebru\nRue de Genève 85, 1004 Lausanne\nselam.gebru@example.ch"
+  ],
+  "expected": [
+    {
+      "text": "Lausanne",
+      "type": "CITY"
+    },
+    {
+      "text": "2 décembre 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Régie Monnier & Fils SA",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Avenue d'Ouchy 44",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "1006",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Chemin de Bellerive 3",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "30 septembre 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Isabelle Gavillet",
+      "type": "PERSON"
+    },
+    {
+      "text": "CHF 2'760.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "SwissCaution",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "448-219-07",
+      "type": "CUSTOMER_NUMBER"
+    },
+    {
+      "text": "CHF 1'200.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "16 décembre 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "ASLOCA",
+      "type": "ORG_ABBREVIATION"
+    },
+    {
+      "text": "Selam Tesfay Gebru",
+      "type": "PERSON"
+    },
+    {
+      "text": "Rue de Genève 85",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "1004",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "selam.gebru@example.ch",
+      "type": "EMAIL"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 8,
+        "text": "Lausanne",
+        "type": "CITY"
+      },
+      {
+        "start": 13,
+        "end": 28,
+        "text": "2 décembre 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 30,
+        "end": 53,
+        "text": "Régie Monnier & Fils SA",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 54,
+        "end": 71,
+        "text": "Avenue d'Ouchy 44",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 72,
+        "end": 76,
+        "text": "1006",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 77,
+        "end": 85,
+        "text": "Lausanne",
+        "type": "CITY"
+      },
+      {
+        "start": 144,
+        "end": 165,
+        "text": "Chemin de Bellerive 3",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 225,
+        "end": 242,
+        "text": "30 septembre 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 297,
+        "end": 314,
+        "text": "Isabelle Gavillet",
+        "type": "PERSON"
+      },
+      {
+        "start": 389,
+        "end": 400,
+        "text": "CHF 2'760.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 419,
+        "end": 431,
+        "text": "SwissCaution",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 444,
+        "end": 454,
+        "text": "448-219-07",
+        "type": "CUSTOMER_NUMBER"
+      },
+      {
+        "start": 527,
+        "end": 538,
+        "text": "CHF 1'200.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 745,
+        "end": 761,
+        "text": "16 décembre 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 797,
+        "end": 803,
+        "text": "ASLOCA",
+        "type": "ORG_ABBREVIATION"
+      },
+      {
+        "start": 819,
+        "end": 837,
+        "text": "Selam Tesfay Gebru",
+        "type": "PERSON"
+      },
+      {
+        "start": 838,
+        "end": 854,
+        "text": "Rue de Genève 85",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 856,
+        "end": 860,
+        "text": "1004",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 861,
+        "end": 869,
+        "text": "Lausanne",
+        "type": "CITY"
+      },
+      {
+        "start": 870,
+        "end": 892,
+        "text": "selam.gebru@example.ch",
+        "type": "EMAIL"
+      }
+    ]
+  ]
+}
