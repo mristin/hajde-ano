@@ -742,6 +742,122 @@ public sealed class PdfAnonymizerTests
         Assert.Equal("Liebe [PERSON_2_FIRST]", PdfTextReader.Read(output).Text);
     }
 
+    // Regression tests for an OCR'd scan (synthetic re-creations of what it showed).
+
+    [Fact]
+    public void Adjacent_values_on_a_slightly_rotated_scan_line_do_not_mix()
+    {
+        // Word by word, as OCR places them: the angles differ slightly (0.004 and 0.006
+        // rad), so they must still count as one line, and the long placeholder of the
+        // postal code must stop before the next one.
+        var pdf = Document(
+            Secret,
+            "BT /F1 9 Tf 0.99998 0.006 -0.006 0.99998 72 700 Tm (8000) Tj ET\n"
+                + "BT /F1 9 Tf 0.99999 0.004 -0.004 0.99999 96 700.15 Tm (Zuerich) Tj ET\n"
+                + "BT /F1 9 Tf 1 0 0 1 72 680 Tm (Weiter im Text.) Tj ET"
+        );
+
+        var (output, _) = Anonymize(pdf, ("8000", "[POSTAL_CODE_2]"), ("Zuerich", "[PERSON_4]"));
+
+        Assert.Equal(
+            "[POSTAL_CODE_2] [PERSON_4]\n\nWeiter im Text.",
+            PdfTextReader.Read(output).Text
+        );
+        AssertNoOverlap(output);
+    }
+
+    [Fact]
+    public void A_placeholder_stops_before_a_word_whose_box_overlaps_the_value()
+    {
+        // OCR word boxes overlap: "Kunde" starts 1 pt before "Muster" ends.
+        var width = PdfAnonymizer.HelveticaWidth("Muster") / 1000 * 10;
+        var pdf = Document(
+            Secret,
+            "BT /F1 10 Tf 1 0 0 1 72 700 Tm (Muster) Tj ET\n"
+                + $"BT /F1 10 Tf 1 0 0 1 {(72 + width - 1).ToString(System.Globalization.CultureInfo.InvariantCulture)} 700 Tm (Kunde) Tj ET"
+        );
+
+        var (output, _) = Anonymize(pdf, ("Muster", "[CASE_ID_4]"));
+
+        Assert.Equal(
+            "[CASE_ID_4]Kunde",
+            PdfTextReader.Read(output).Text.Replace(" ", "", StringComparison.Ordinal)
+        );
+        AssertNoOverlap(output);
+    }
+
+    [Fact]
+    public void A_speck_of_tiny_text_does_not_split_the_line_it_is_on()
+    {
+        // A tiny glyph (OCR noise) on the baseline first, then a slightly sloping line.
+        var pdf = Document(
+            Secret,
+            "BT /F1 1 Tf 1 0 0 1 500 700.4 Tm (.) Tj ET\n"
+                + "BT /F1 6 Tf 1 0 0 1 72 700.2 Tm (Frau) Tj ET\n"
+                + "BT /F1 6 Tf 1 0 0 1 90 699.9 Tm (Zora) Tj ET\n"
+                + "BT /F1 6 Tf 1 0 0 1 108 699.8 Tm (Blumenthal) Tj ET"
+        );
+
+        Assert.StartsWith(
+            "Frau Zora Blumenthal",
+            PdfTextReader.Read(pdf).Text,
+            StringComparison.Ordinal
+        );
+    }
+
+    [Fact]
+    public void A_replaced_amount_is_not_found_in_the_numbers_of_the_drawing_operators()
+    {
+        // "0.001 Tc" contains "0.00", but is not the amount: no false alarm.
+        var pdf = Document(Secret, "BT /F1 10 Tf 0.001 Tc 72 700 Td (Saldo CHF 0.00 offen) Tj ET");
+
+        var (output, _) = Anonymize(pdf, ("0.00", "[AMOUNT_1]"));
+
+        Assert.Equal("Saldo CHF [AMOUNT_1] offen", PdfTextReader.Read(output).Text);
+        Assert.True(PdfAnonymizer.ContainsValue("x 0.00 y", "0.00"));
+        Assert.False(PdfAnonymizer.ContainsValue("x 10.0045 y", "0.00"));
+        Assert.True(PdfAnonymizer.ContainsValue("zora0.00", "0.00"));
+    }
+
+    [Fact]
+    public void Placeholders_in_an_ocr_layer_have_the_size_of_the_printed_text()
+    {
+        // OCR layers give the line height as font size and compress the letters: they
+        // advance by about a third of the font size.
+        var pdf = Document(
+            Secret,
+            "BT /F1 12 Tf 70 Tz 3 Tr 72 700 Td (Herr Ivo Kessler, Bern) Tj ET"
+        );
+
+        var (output, _) = Anonymize(pdf, ("Ivo Kessler", "[PERSON_1]"));
+
+        var bracket = Letters(output).First(l => l.Value == "[");
+        Assert.InRange(bracket.PointSize, 6, 9);
+        Assert.Equal("Herr [PERSON_1], Bern", PdfTextReader.Read(output).Text);
+    }
+
+    [Fact]
+    public void A_placeholder_at_the_end_of_a_line_is_not_stretched()
+    {
+        var pdf = Document(
+            Secret,
+            "BT /F1 10 Tf 72 700 Td (Firma Versicherungs-Gesellschaft Muster AG) Tj ET"
+        );
+
+        var (output, _) = Anonymize(pdf, ("Versicherungs-Gesellschaft Muster AG", "[ORG_2]"));
+
+        var letters = Letters(output)
+            .Where(l => l.FontName?.Contains("Helvetica", StringComparison.Ordinal) == true)
+            .ToList();
+        var first = letters.First(l => l.Value == "[");
+        var last = letters.Last(l => l.Value == "]");
+        Assert.Equal(
+            PdfAnonymizer.HelveticaWidth("[ORG_2]") / 1000 * 10,
+            last.EndBaseLine.X - first.StartBaseLine.X,
+            0.5
+        );
+    }
+
     [Fact]
     public void Placeholders_fit_into_tight_table_cells()
     {

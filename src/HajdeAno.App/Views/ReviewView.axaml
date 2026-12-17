@@ -229,11 +229,20 @@
                     />
                     <Button
                         DockPanel.Dock="Right"
-                        Content="{Binding NextUndecidedLabel}"
+                        Content="Next ›"
                         Command="{Binding NextUndecidedCommand}"
                         Classes="accent"
                         Padding="8,2"
-                        ToolTip.Tip="Go to the next entity that still needs your decision (orange) and show it in the text"
+                        ToolTip.Tip="The next entity that still needs your decision (orange), shown in the document"
+                    />
+                    <Button
+                        DockPanel.Dock="Right"
+                        Content="‹ Previous"
+                        Command="{Binding PreviousUndecidedCommand}"
+                        Classes="accent"
+                        Padding="8,2"
+                        Margin="0,0,4,0"
+                        ToolTip.Tip="The previous entity that still needs your decision (orange), shown in the document"
                     />
                     <TextBlock Classes="h2" Text="Detected entities" VerticalAlignment="Center" />
                 </DockPanel>

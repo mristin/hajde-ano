@@ -201,7 +201,22 @@ public sealed class PdfPageView : Control
     protected override void OnPointerPressed(PointerPressedEventArgs e)
     {
         base.OnPointerPressed(e);
-        if (Page is not { } page || !e.GetCurrentPoint(this).Properties.IsLeftButtonPressed)
+        if (Page is not { } page)
+        {
+            return;
+        }
+
+        if (e.GetCurrentPoint(this).Properties.IsRightButtonPressed)
+        {
+            if (ShowMenu(page, MarkAt(e.GetPosition(this))))
+            {
+                e.Handled = true;
+            }
+
+            return;
+        }
+
+        if (!e.GetCurrentPoint(this).Properties.IsLeftButtonPressed)
         {
             return;
         }
@@ -233,6 +248,39 @@ public sealed class PdfPageView : Control
         _dragging = false;
         e.Pointer.Capture(null);
         e.Handled = true;
+    }
+
+    /// <summary>
+    /// The menu of a right-click: copy the marked (or selected) text; remove the marked
+    /// occurrence from its document. Not shown if neither is possible.
+    /// </summary>
+    private bool ShowMenu(PdfPageViewModel page, PageMark? mark)
+    {
+        var text = page.TextToCopy(mark);
+        var canRemove = mark?.Detection is not null && page.CanRemoveMarks;
+        if (text is null && !canRemove)
+        {
+            return false;
+        }
+
+        var copy = new MenuItem { Header = "Copy", IsEnabled = text is not null };
+        copy.Click += (_, _) => page.Copy(text!);
+        var remove = new MenuItem { Header = "Remove", IsEnabled = canRemove };
+        ToolTip.SetTip(remove, "Remove this occurrence only: it stays as it is here");
+        remove.Click += (_, _) => page.Remove(mark!);
+
+        // Set while it is open only: a right-click elsewhere must not offer it.
+        var menu = new ContextMenu { ItemsSource = new[] { copy, remove } };
+        menu.Closed += (_, _) =>
+        {
+            if (ContextMenu == menu)
+            {
+                ContextMenu = null;
+            }
+        };
+        ContextMenu = menu;
+        menu.Open(this);
+        return true;
     }
 
     /// <summary>Scroll so that the outlined mark is in view, with some room around it.</summary>

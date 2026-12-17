@@ -9,7 +9,7 @@ using HajdeAno.Core.Llm;
 
 namespace HajdeAno.App.Tests;
 
-/// <summary>"Next to decide" goes through the entities that still need a decision.</summary>
+/// <summary>"Next" and "Previous" goes through the entities that still need a decision.</summary>
 public sealed class NextUndecidedTests : IDisposable
 {
     private readonly string _root = Path.Combine(
@@ -79,13 +79,12 @@ public sealed class NextUndecidedTests : IDisposable
                 var undecided = review.Groups.Where(g => g.IsPendingReview).ToList();
                 Assert.Equal(2, undecided.Count);
                 Assert.Equal(2, review.PendingCount);
-                Assert.Equal("Next to decide (2) ›", review.NextUndecidedLabel);
 
                 Dispatcher.UIThread.RunJobs();
                 var button = window
                     .GetVisualDescendants()
                     .OfType<Button>()
-                    .Single(b => b.Content as string == review.NextUndecidedLabel);
+                    .Single(b => b.Content as string == "Next ›");
                 Assert.True(button.IsEffectivelyEnabled);
 
                 // From nothing selected: the first undecided one, shown in the text.
@@ -100,6 +99,12 @@ public sealed class NextUndecidedTests : IDisposable
                 review.NextUndecidedCommand.Execute(null);
                 Assert.Same(undecided[0], review.SelectedGroup);
 
+                // Backwards, around the start.
+                review.PreviousUndecidedCommand.Execute(null);
+                Assert.Same(undecided[1], review.SelectedGroup);
+                review.PreviousUndecidedCommand.Execute(null);
+                Assert.Same(undecided[0], review.SelectedGroup);
+
                 // A decided entity is skipped; from a decided one, the next undecided one.
                 undecided[0].IsKept = true;
                 Assert.Equal(1, review.PendingCount);
@@ -110,6 +115,7 @@ public sealed class NextUndecidedTests : IDisposable
                 // Nothing left to decide: disabled.
                 undecided[1].WillAnonymize = true;
                 Assert.False(review.NextUndecidedCommand.CanExecute(null));
+                Assert.False(review.PreviousUndecidedCommand.CanExecute(null));
                 Dispatcher.UIThread.RunJobs();
                 Assert.False(button.IsEffectivelyEnabled);
 

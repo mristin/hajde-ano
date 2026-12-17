@@ -234,6 +234,18 @@ public sealed class PdfPreviewTests : IDisposable
                 // A drag over a mark does not select its entity.
                 Assert.Same(group, review.SelectedGroup);
 
+                // Right-click on the selection: "Copy" copies it; "Remove" needs a mark.
+                window.MouseDown(to, MouseButton.Right);
+                window.MouseUp(to, MouseButton.Right);
+                var menu = Assert.IsType<ContextMenu>(view.ContextMenu);
+                var items = menu.ItemsSource!.Cast<MenuItem>().ToList();
+                Assert.True(items[0].IsEnabled);
+                Assert.False(items[1].IsEnabled);
+                items[0]
+                    .RaiseEvent(new Avalonia.Interactivity.RoutedEventArgs(MenuItem.ClickEvent));
+                menu.Close();
+                Assert.Equal("bestreitet", ui.Clipboard);
+
                 review.AnonymizeSelectionCommand.Execute(null);
                 Assert.Empty(original.Pages[2].Selection);
                 Assert.Contains(review.Groups, g => g.Text == "bestreitet" && g.WillAnonymize);

@@ -232,7 +232,14 @@ public static class PdfAnonymizer
                 {
                     var (px, py) = frame.ToPage(x0, y);
                     plan.Placeholders.Add(
-                        new PlaceholderPlan(r.Placeholder, px, py, angle, size, x1 - x0)
+                        new PlaceholderPlan(
+                            r.Placeholder,
+                            px,
+                            py,
+                            angle,
+                            VisibleSize(page, letters, size, angle, frame, y),
+                            x1 - x0
+                        )
                     );
                     first = false;
                 }
@@ -344,7 +351,7 @@ public static class PdfAnonymizer
 
         // Each placeholder in the frame of its line: start, baseline, where the next kept
         // text on the line starts, and where the next column starts.
-        var items = plan
+        var unsorted = plan
             .Placeholders.Select(ph =>
             {
                 var frame = new PdfArea(page.Number, ph.Angle, 0, 0, 0, 0);
@@ -389,9 +396,32 @@ public static class PdfAnonymizer
 
                 return (Ph: ph, Frame: frame, X: x, Y: y, Kept: kept, Barrier: barrier);
             })
-            .OrderBy(i => Math.Round(i.Ph.Angle, 2))
-            .ThenByDescending(i => i.Y)
-            .ThenBy(i => i.X)
+            .OrderByDescending(i => i.Y)
+            .ToList();
+
+        // Group into lines, left to right. Directions only nearly agree in scans (a
+        // slightly rotated page gives angles of 0.00 and 0.01), so lines are found with a
+        // tolerance, not by the exact angle: neighbours on a line must know of each other.
+        var lineGroups = new List<List<int>>();
+        for (var i = 0; i < unsorted.Count; i++)
+        {
+            var line = lineGroups.FirstOrDefault(g =>
+                SameDirection(unsorted[g[0]].Ph.Angle, unsorted[i].Ph.Angle)
+                && Math.Abs(unsorted[g[0]].Y - unsorted[i].Y)
+                    < 0.5 * Math.Min(unsorted[g[0]].Ph.Size, unsorted[i].Ph.Size)
+            );
+            if (line is null)
+            {
+                lineGroups.Add([i]);
+            }
+            else
+            {
+                line.Add(i);
+            }
+        }
+
+        var items = lineGroups
+            .SelectMany(g => g.Select(i => unsorted[i]).OrderBy(i => i.X))
             .ToList();
 
         var result = new Dictionary<PlaceholderPlan, PlaceholderPlan>();
@@ -435,15 +465,46 @@ public static class PdfAnonymizer
             var columnMargin = (PdfTextReader.ColumnGap + 0.5) * size;
             var end =
                 next - valueEnd > WordSpace * size ? next - columnMargin : next - (Gap * size);
-            end = Math.Max(Math.Min(end, last.Barrier - columnMargin), valueEnd);
+            // At least the value itself, unless the next word starts inside it (OCR word
+            // boxes overlap): then up to that word, never over it (touching it, as a comma
+            // after a name does, is fine; a gap would be read as a space).
+            end = Math.Max(
+                Math.Min(end, last.Barrier - columnMargin),
+                Math.Min(valueEnd, next - (0.02 * size))
+            );
 
             // Natural layout: each at its value (or after the previous one), stretched over
             // its value if shorter.
-            var widths = run.Select(i =>
-                {
-                    var ph = items[i].Ph;
-                    return ph.Natural <= 0 || ph.Natural >= ph.Width ? ph.Natural : ph.Width;
-                })
+            // A placeholder shorter than its value is stretched only as far as needed: up
+            // to the next text if it touched the value (a gap would be read as a space, e.g.
+            // before a comma), else so far that the gap stays a word gap and is not read
+            // as a column break; at the end of a line or before another column, not at all.
+            var widths = run.Select(
+                    (i, j) =>
+                    {
+                        var item = items[i];
+                        var ph = item.Ph;
+                        if (ph.Natural <= 0 || ph.Natural >= ph.Width)
+                        {
+                            return ph.Natural;
+                        }
+
+                        var after = j + 1 < run.Count ? items[run[j + 1]].X : next;
+                        var gap = after - (item.X + ph.Width);
+                        if (double.IsPositiveInfinity(after) || gap > WordSpace * ph.Size)
+                        {
+                            return ph.Natural; // The end of a line or of a column.
+                        }
+
+                        return gap < PdfTextReader.WordGap * ph.Size
+                            ? ph.Width
+                            : Math.Clamp(
+                                after - item.X - (WordSpace * ph.Size),
+                                ph.Natural,
+                                ph.Width
+                            );
+                    }
+                )
                 .ToList();
             var positions = new List<double>();
             var cursor = double.NegativeInfinity;
@@ -517,6 +578,49 @@ public static class PdfAnonymizer
     {
         var (_, baseline) = area.ToFrame(l.StartBaseLine.X, l.StartBaseLine.Y);
         return baseline >= area.Y0 && baseline <= (area.Y0 + area.Y1) / 2;
+    }
+
+    /// <summary>
+    /// The size of the text as it is seen, for the placeholder. OCR text layers (Tesseract's
+    /// GlyphLessFont) give the height of the whole line as font size, about twice the size
+    /// of the printed text: a placeholder of that size would overlap the lines around it.
+    /// The letters of a line advance by about half the font size, so the size is at most
+    /// twice the median advance of the letters on the line, where that is clearly smaller.
+    /// </summary>
+    private static double VisibleSize(
+        Page page,
+        List<Letter> value,
+        double size,
+        double angle,
+        PdfArea frame,
+        double y
+    )
+    {
+        var advances = page
+            .Letters.Where(l =>
+                !string.IsNullOrWhiteSpace(l.Value)
+                && Math.Abs(Math.IEEERemainder(PdfTextReader.AngleOf(l) - angle, 2 * Math.PI))
+                    < 10 * Math.PI / 180
+                && Math.Abs(frame.ToFrame(l.StartBaseLine.X, l.StartBaseLine.Y).Y - y) < 0.3 * size
+            )
+            .Concat(value)
+            .Select(l =>
+            {
+                var (sx, _) = frame.ToFrame(l.StartBaseLine.X, l.StartBaseLine.Y);
+                var (ex, _) = frame.ToFrame(l.EndBaseLine.X, l.EndBaseLine.Y);
+                return ex - sx;
+            })
+            .Where(a => a > 0)
+            .ToList();
+        if (advances.Count < 3)
+        {
+            return size;
+        }
+
+        // Only where the font size is clearly too large (OCR layers): for normal text the
+        // estimate scatters around the font size, which is right as it is.
+        var visible = 2 * Median(advances);
+        return visible < 0.75 * size ? Math.Max(visible, 0.4 * size) : size;
     }
 
     private static double Size(Letter l) =>
@@ -1394,7 +1498,7 @@ public static class PdfAnonymizer
             foreach (var chunk in RawText(document))
             {
                 var flat = Normalize(chunk);
-                if (raw.Any(v => flat.Contains(v, StringComparison.Ordinal)))
+                if (raw.Any(v => ContainsValue(flat, v)))
                 {
                     throw new PdfAnonymizationException(
                         "Verification failed: a replaced value is still contained in the data of the anonymized PDF. No file was written."
@@ -1402,6 +1506,39 @@ public static class PdfAnonymizer
                 }
             }
         }
+    }
+
+    /// <summary>
+    /// Whether the (normalized) data contains the value. A value without letters (an
+    /// amount, a date, a number) only counts where it stands alone: content streams are
+    /// full of numbers, and "0.00" is part of "10.0045" without being that amount.
+    /// </summary>
+    internal static bool ContainsValue(string data, string value)
+    {
+        if (value.Any(char.IsLetter))
+        {
+            return data.Contains(value, StringComparison.Ordinal);
+        }
+
+        static bool PartOfNumber(char c) => char.IsDigit(c) || c is '.' or ',' or '\'' or '-';
+
+        for (
+            var i = data.IndexOf(value, StringComparison.Ordinal);
+            i >= 0;
+            i = data.IndexOf(value, i + 1, StringComparison.Ordinal)
+        )
+        {
+            var end = i + value.Length;
+            if (
+                (i == 0 || !PartOfNumber(data[i - 1]))
+                && (end == data.Length || !PartOfNumber(data[end]))
+            )
+            {
+                return true;
+            }
+        }
+
+        return false;
     }
 
     private static int Count(string haystack, string needle)

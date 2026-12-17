@@ -405,6 +405,9 @@ public sealed partial class ReviewViewModel(WorkspaceViewModel workspace) : View
             {
                 document.Pages = PdfPagesViewModel.Open(pdf);
                 document.Pages.MarkClicked = mark => ShowDetection(mark.Detection);
+                document.Pages.MarkRemoveRequested = mark => RemoveOccurrence(mark.Detection);
+                // Copying text of the original stays on this computer (the clipboard).
+                document.Pages.CopyRequested = text => _ = workspace.Ui.SetClipboardTextAsync(text);
                 if (document.PdfText is { } pdfText && pdfText.Text == document.Text)
                 {
                     // Text selected on the pages is the selection to anonymize by hand.
@@ -581,6 +584,33 @@ public sealed partial class ReviewViewModel(WorkspaceViewModel workspace) : View
     private static partial System.Text.RegularExpressions.Regex PlaceholderPattern();
 
     /// <summary>A mark on a page was clicked: show its entity in the list and outline it.</summary>
+    /// <summary>
+    /// Remove one occurrence (a span) from its document: it stays there as it is, not
+    /// marked. Unlike "Keep in clear", this is only this span: the decision about the
+    /// entity stays for its other occurrences (e.g. a word that is a name only here).
+    /// </summary>
+    public void RemoveOccurrence(Detection? detection)
+    {
+        var document = Documents.FirstOrDefault(d =>
+            detection is not null && d.Detections.Contains(detection)
+        );
+        if (document is null)
+        {
+            return;
+        }
+
+        HasUnexportedDecisions = true;
+        document.Detections = document.Detections.Where(d => d != detection).ToList();
+        if (_current == detection)
+        {
+            _current = null;
+        }
+
+        Message =
+            $"Removed this occurrence of \"{detection!.Text}\": it stays as it is in the document.";
+        Rebuild();
+    }
+
     private void ShowDetection(Detection? detection)
     {
         if (detection is null)
@@ -700,12 +730,11 @@ public sealed partial class ReviewViewModel(WorkspaceViewModel workspace) : View
         nameof(CopyCommand),
         nameof(SavePdfCommand),
         nameof(SaveAllCommand),
-        nameof(NextUndecidedCommand)
+        nameof(NextUndecidedCommand),
+        nameof(PreviousUndecidedCommand)
     )]
-    [NotifyPropertyChangedFor(nameof(ReviewSummary), nameof(NextUndecidedLabel))]
+    [NotifyPropertyChangedFor(nameof(ReviewSummary))]
     private int _pendingCount;
-
-    public string NextUndecidedLabel => $"Next to decide ({PendingCount}) ›";
 
     private bool HasUndecided() => PendingCount > 0;
 
@@ -714,12 +743,23 @@ public sealed partial class ReviewViewModel(WorkspaceViewModel workspace) : View
     /// list (wrapping around), and show its first occurrence.
     /// </summary>
     [RelayCommand(CanExecute = nameof(HasUndecided))]
-    private void NextUndecided()
+    private void NextUndecided() => GoToUndecided(1);
+
+    /// <summary>The same as <see cref="NextUndecided"/>, backwards.</summary>
+    [RelayCommand(CanExecute = nameof(HasUndecided))]
+    private void PreviousUndecided() => GoToUndecided(-1);
+
+    private void GoToUndecided(int step)
     {
-        var start = SelectedGroup is { } selected ? Groups.IndexOf(selected) : -1;
+        var start =
+            SelectedGroup is { } selected ? Groups.IndexOf(selected)
+            : step > 0 ? -1
+            : Groups.Count;
         for (var i = 1; i <= Groups.Count; i++)
         {
-            var group = Groups[(start + i + Groups.Count) % Groups.Count];
+            var group = Groups[
+                (((start + (i * step)) % Groups.Count) + Groups.Count) % Groups.Count
+            ];
             if (group.IsPendingReview)
             {
                 group.ShowFirstCommand.Execute(null);

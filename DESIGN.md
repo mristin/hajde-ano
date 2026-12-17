@@ -784,8 +784,10 @@ The extracted text of a PDF is not stored; it is recomputed from the PDF.
   mark on a page shows its entity in the list. Entity cards use the colours of the marks
   (green: will be anonymized; orange: undecided; no fill: kept in clear); the decision is
   a pair of radio buttons, *Anonymize* and *Keep in clear*, neither chosen while it is
-  open. *Next to decide* selects the next undecided entity after the selected one
-  (wrapping) and shows it. Text can be selected on the original pages by dragging (it
+  open. *‹ Previous* / *Next ›* select the previous/next undecided entity from the
+  selected one (wrapping) and show it. A right-click on the original pages offers *Copy*
+  (the marked or selected text, to the clipboard) and *Remove* (that one occurrence of a
+  mark leaves its document: orthogonal to the decision about the entity). Text can be selected on the original pages by dragging (it
   snaps to whole words) and anonymized like a selection in the text. Detecting again
   replaces the review, so it asks first (decisions reach the case only on export).
 * While a detection runs, the documents of the case cannot change (no adding, removing,

@@ -402,6 +402,29 @@ public static class PdfTextReader
     private static double Distance(double x0, double y0, double x1, double y1) =>
         Math.Sqrt(((x1 - x0) * (x1 - x0)) + ((y1 - y0) * (y1 - y0)));
 
+    /// <summary>Glyphs on (about) the same baseline, while lines are built.</summary>
+    private sealed class Row(double top)
+    {
+        private double _sumY;
+        private double _sumSize;
+
+        /// <summary>The baseline of the first glyph (rows are made in descending order).</summary>
+        public double Top { get; } = top;
+
+        public List<Glyph> Glyphs { get; } = [];
+
+        public double Y => _sumY / Glyphs.Count;
+
+        public double Size => _sumSize / Glyphs.Count;
+
+        public void Add(Glyph g)
+        {
+            Glyphs.Add(g);
+            _sumY += g.Y;
+            _sumSize += g.Size;
+        }
+    }
+
     /// <summary>
     /// Build lines from glyphs: glyphs on the same baseline form a row; a row is split
     /// where a wide gap separates columns. Duplicated glyphs (simulated bold) are dropped.
@@ -411,25 +434,39 @@ public static class PdfTextReader
         // Rows: sort by baseline (top first) and join glyphs whose baseline is close to the
         // row's baseline, relative to the smaller font size (tolerates superscripts and
         // the jitter of OCR word boxes).
-        var rows = new List<(double Y, double Size, List<Glyph> Glyphs)>();
+        // Every row is a candidate (not only the latest ones): on a slightly rotated scan,
+        // the baseline of a line rises along it, and rows of other small text elsewhere on
+        // the page can come in between in the order by baseline. A row is represented by
+        // the average baseline and size of its glyphs, not by its first glyph (which may be
+        // a speck of OCR noise of a tiny size).
+        var rows = new List<Row>();
         foreach (var g in glyphs.OrderByDescending(g => g.Y).ThenBy(g => g.X0))
         {
-            var joined = false;
-            for (var r = rows.Count - 1; r >= 0 && r >= rows.Count - 3; r--)
+            Row? best = null;
+            var bestDistance = double.PositiveInfinity;
+            for (var r = rows.Count - 1; r >= 0; r--)
             {
                 var row = rows[r];
-                if (Math.Abs(row.Y - g.Y) <= 0.45 * Math.Min(row.Size, g.Size))
+                if (row.Top - g.Y > 2 * Math.Max(row.Size, g.Size))
                 {
-                    row.Glyphs.Add(g);
-                    joined = true;
-                    break;
+                    break; // Rows are in descending order of their first baseline.
+                }
+
+                var distance = Math.Abs(row.Y - g.Y);
+                if (distance <= 0.45 * Math.Min(row.Size, g.Size) && distance < bestDistance)
+                {
+                    best = row;
+                    bestDistance = distance;
                 }
             }
 
-            if (!joined)
+            if (best is null)
             {
-                rows.Add((g.Y, g.Size, [g]));
+                best = new Row(g.Y);
+                rows.Add(best);
             }
+
+            best.Add(g);
         }
 
         var lines = new List<(List<Glyph> Glyphs, int Row)>();

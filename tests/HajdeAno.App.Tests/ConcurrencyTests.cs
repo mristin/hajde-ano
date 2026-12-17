@@ -1,3 +1,4 @@
+using Avalonia;
 using Avalonia.Controls;
 using Avalonia.Headless;
 using Avalonia.Threading;
@@ -438,6 +439,87 @@ public sealed class ConcurrencyTests : IDisposable
                 await input.DetectCommand.ExecuteAsync(null);
                 Assert.DoesNotContain("lost", input.ConfirmQuestion, StringComparison.Ordinal);
                 input.CancelConfirmCommand.Execute(null);
+                return true;
+            },
+            CancellationToken.None
+        );
+    }
+
+    [Fact]
+    public async Task Right_click_removes_one_occurrence_and_keeps_the_others()
+    {
+        using var session = HeadlessUnitTestSession.StartNew(typeof(TestAppBuilder));
+        await session.Dispatch(
+            async () =>
+            {
+                using var f = await CaseAsync();
+                f.Extractor.Release();
+                await f.Input.DetectCommand.ExecuteAsync(null);
+                var review = f.Review;
+                review.SelectedDocument = review.Documents.Single(d => d.IsPdf);
+                Settle(f.Window);
+                var pages = review.OriginalPages!;
+                var group = review.Groups.Single(g => g.Text == Names[0]);
+                Assert.Equal(2, group.Count);
+
+                // Page 2 holds the second occurrence; right-click its mark.
+                pages.Pages[1].Acquire();
+                review.PageZoom = ReviewViewModel.ZoomOptions[0];
+                group.ShowNextCommand.Execute(null);
+                group.ShowNextCommand.Execute(null);
+                await Until(f.Window, () =>
+                    f
+                        .Window.GetVisualDescendants()
+                        .OfType<HajdeAno.App.Controls.PdfPageView>()
+                        .Any(v => v.DataContext == pages.Pages[1] && v.IsEffectivelyVisible)
+                );
+                var view = f
+                    .Window.GetVisualDescendants()
+                    .OfType<HajdeAno.App.Controls.PdfPageView>()
+                    .Single(v => v.DataContext == pages.Pages[1] && v.IsEffectivelyVisible);
+                var mark = pages.Pages[1].Marks.Single(m => m.Detection?.Text == Names[0]);
+                var zoom = view.Bounds.Width / pages.Pages[1].Geometry.Width;
+                var center = new Avalonia.Point(
+                    mark.Points.Average(p => p.X) * zoom,
+                    mark.Points.Average(p => p.Y) * zoom
+                );
+                var at = view.TranslatePoint(center, f.Window)!.Value;
+                f.Window.MouseMove(at);
+                f.Window.MouseDown(at, Avalonia.Input.MouseButton.Right);
+                f.Window.MouseUp(at, Avalonia.Input.MouseButton.Right);
+                Settle(f.Window);
+                var menu = Assert.IsType<ContextMenu>(view.ContextMenu);
+                Assert.True(menu.IsOpen);
+                var items = menu.ItemsSource!.Cast<MenuItem>().ToList();
+                Assert.Equal(["Copy", "Remove"], items.Select(i => i.Header as string));
+                Assert.All(items, i => Assert.True(i.IsEnabled));
+
+                // Copy: the marked text.
+                items[0]
+                    .RaiseEvent(new Avalonia.Interactivity.RoutedEventArgs(MenuItem.ClickEvent));
+                Assert.Equal(Names[0], f.Ui.Clipboard);
+                // Remove: this occurrence.
+                items[1]
+                    .RaiseEvent(new Avalonia.Interactivity.RoutedEventArgs(MenuItem.ClickEvent));
+                menu.Close();
+                Settle(f.Window);
+
+                // Only that occurrence is gone; the entity keeps its other one, anonymized.
+                var after = review.Groups.Single(g => g.Text == Names[0]);
+                Assert.Equal(1, after.Count);
+                Assert.True(after.WillAnonymize);
+                Assert.Empty(pages.Pages[1].Marks);
+                Assert.Single(pages.Pages[0].Marks, m => m.Detection?.Text == Names[0]);
+                Assert.Equal(1, Count(review.AnonymizedText, Names[0]));
+                Assert.True(review.HasUnexportedDecisions);
+                Assert.Null(view.ContextMenu);
+
+                // A right-click outside of a mark, with nothing selected, offers nothing.
+                f.Window.MouseDown(
+                    view.TranslatePoint(new Avalonia.Point(5, 5), f.Window)!.Value,
+                    Avalonia.Input.MouseButton.Right
+                );
+                Assert.Null(view.ContextMenu);
                 return true;
             },
             CancellationToken.None

@@ -42,6 +42,8 @@ flowchart LR
   next to it. The text of a PDF is read from the PDF itself and never stored separately.
 * All documents of a case are **analyzed together** with one case dictionary, so a name
   found in one document is replaced in all of them with the same placeholder.
+* **Copy** in the right-click menu of a PDF page copies original text (a name) to the
+  clipboard, on request only; only *Copy anonymized text* is meant for ChatGPT.
 * **PDF previews** are drawn in-process by PDFium (the build without JavaScript), from
   memory: no file is written for them, and the drawn pages are kept in memory only while
   they are visible. The anonymized PDF shown in the review is made in memory as well.

@@ -81,6 +81,21 @@ public sealed partial class PdfPageViewModel : ViewModelBase
 
     internal void Clicked(PageMark mark) => _owner.Click(mark);
 
+    /// <summary>A mark can be removed from its document (right-click; the original only).</summary>
+    public bool CanRemoveMarks => _owner.MarkRemoveRequested is not null;
+
+    /// <summary>
+    /// What "Copy" (right-click) copies: the text of the mark, else the selected text;
+    /// null if there is nothing.
+    /// </summary>
+    public string? TextToCopy(PageMark? mark) => mark?.Detection?.Text ?? _owner.SelectedText;
+
+    /// <summary>Copy a text (to the clipboard, by the owner).</summary>
+    public void Copy(string text) => _owner.CopyRequested?.Invoke(text);
+
+    /// <summary>Remove the occurrence of a mark from its document.</summary>
+    public void Remove(PageMark mark) => _owner.MarkRemoveRequested?.Invoke(mark);
+
     /// <summary>The selected text on this page (one area per line), in pixels.</summary>
     [ObservableProperty]
     private IReadOnlyList<IReadOnlyList<Point>> _selection = [];
@@ -233,6 +248,7 @@ public sealed class PdfPagesViewModel : IDisposable
     /// <summary>Show a selection on the pages (empty: none).</summary>
     public void ShowSelection(int start, int end)
     {
+        _selection = (start, end);
         var byPage = Pages.ToDictionary(p => p.Number, _ => new List<IReadOnlyList<Point>>());
         if (Text is { } text && end > start)
         {
@@ -264,6 +280,20 @@ public sealed class PdfPagesViewModel : IDisposable
     public Action<PageMark>? MarkClicked { get; set; }
 
     internal void Click(PageMark mark) => MarkClicked?.Invoke(mark);
+
+    /// <summary>Called when the user copies text from a page (right-click, "Copy").</summary>
+    public Action<string>? CopyRequested { get; set; }
+
+    private (int Start, int End) _selection;
+
+    /// <summary>The text selected on the pages, if any.</summary>
+    public string? SelectedText =>
+        Text is { } text && _selection.End > _selection.Start && _selection.End <= text.Text.Length
+            ? text.Text[_selection.Start.._selection.End]
+            : null;
+
+    /// <summary>Called when the user asks to remove the occurrence of a mark (right-click).</summary>
+    public Action<PageMark>? MarkRemoveRequested { get; set; }
 
     /// <summary>
     /// Mark text on the pages: every range of a text of this PDF (or of a PDF with the same
