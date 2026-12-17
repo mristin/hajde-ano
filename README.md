@@ -81,6 +81,7 @@ In *strict privacy mode* (the default), indirect identifiers such as dates, amou
      Unzip and move `Hajde Ano.app` to *Applications*.
    * Linux: `HajdeAno-<version>-linux-x64.tar.gz`.
      Extract and run `HajdeAno/HajdeAno`.
+     To get Hajde Ano with its icon in the application menu and the dock, run `HajdeAno/install-desktop-entry.sh` once (it only writes to your home directory; `--uninstall` removes the entry again).
 
    The packages are self-contained and include the model: you do **not** need to download a model, nor install .NET or Python.
 

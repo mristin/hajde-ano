@@ -40,5 +40,11 @@ internal static class Program
 
     // Also used by the visual designer and the screenshot tool.
     public static AppBuilder BuildAvaloniaApp() =>
-        AppBuilder.Configure<App>().UsePlatformDetect().WithInterFont();
+        AppBuilder
+            .Configure<App>()
+            .UsePlatformDetect()
+            .WithInterFont()
+            // The window class links the window to the menu entry (and its icon) on Linux;
+            // it must match StartupWMClass in dev/assets/linux/install-desktop-entry.sh.
+            .With(new X11PlatformOptions { WmClass = "HajdeAno" });
 }

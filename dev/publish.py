@@ -6,7 +6,8 @@ Produces, in the output directory:
 
 * ``HajdeAno-<version>-win-x64.zip`` (and ``win-arm64``): portable folder,
 * ``HajdeAno-<version>-osx-arm64.zip`` (and ``osx-x64``): zipped ``Hajde Ano.app`` bundle,
-* ``HajdeAno-<version>-linux-x64.tar.gz``: portable folder.
+* ``HajdeAno-<version>-linux-x64.tar.gz``: portable folder, with the icon and a script
+  that adds the application to the menu of the user.
 
 The detection model (``ner/``) is included, so nothing needs to be downloaded.
 """
@@ -126,6 +127,16 @@ def package_portable(
         archive = out / f"{EXE_NAME}-{version}-{rid}.zip"
         zip_folder(staging, archive)
     else:
+        # Linux shows window icons through a menu entry; the script installs one.
+        shutil.copy(
+            repo_root / "src" / "HajdeAno.App" / "Assets" / "hajde-ano.png",
+            staging / "hajde-ano.png",
+        )
+        script = staging / "install-desktop-entry.sh"
+        shutil.copy(
+            repo_root / "dev" / "assets" / "linux" / "install-desktop-entry.sh", script
+        )
+        script.chmod(0o755)
         archive = out / f"{EXE_NAME}-{version}-{rid}.tar.gz"
         with tarfile.open(archive, "w:gz") as tf:
             tf.add(staging, arcname=EXE_NAME)
