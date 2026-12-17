@@ -1,0 +1,83 @@
+{
+  "name": "test-e-153",
+  "description": "Two-sentence note on a final settlement receipt signed under pressure, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "Herr Reinaldo Carrero Tovar (Venezolaner) musste am letzten Arbeitstag, dem 31.12.2025, bei der Mittelland Paketexpress GmbH in Lyss eine „Saldoquittung“ unterschreiben, sonst hätte ihm Herr Jonas Marti das Dezembergehalt nicht ausgehändigt. Offen sind trotzdem 64 Überstunden und 6 Ferientage, zusammen rund CHF 2'950.–."
+  ],
+  "expected": [
+    {
+      "text": "Reinaldo Carrero Tovar",
+      "type": "PERSON"
+    },
+    {
+      "text": "Venezolaner",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "31.12.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Mittelland Paketexpress GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Lyss",
+      "type": "CITY"
+    },
+    {
+      "text": "Jonas Marti",
+      "type": "PERSON"
+    },
+    {
+      "text": "CHF 2'950.–",
+      "type": "AMOUNT"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 5,
+        "end": 27,
+        "text": "Reinaldo Carrero Tovar",
+        "type": "PERSON"
+      },
+      {
+        "start": 29,
+        "end": 40,
+        "text": "Venezolaner",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 76,
+        "end": 86,
+        "text": "31.12.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 96,
+        "end": 124,
+        "text": "Mittelland Paketexpress GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 128,
+        "end": 132,
+        "text": "Lyss",
+        "type": "CITY"
+      },
+      {
+        "start": 191,
+        "end": 202,
+        "text": "Jonas Marti",
+        "type": "PERSON"
+      },
+      {
+        "start": 309,
+        "end": 320,
+        "text": "CHF 2'950.–",
+        "type": "AMOUNT"
+      }
+    ]
+  ]
+}

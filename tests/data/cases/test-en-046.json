@@ -1,0 +1,103 @@
+{
+  "name": "test-en-046",
+  "description": "Short WhatsApp chat in imperfect English between two kitchen workers about an unpaid Christmas shift, Gastro, English. Written by hand, all data is fictional.",
+  "documents": [
+    "[24.12.24, 22:58] kofi: bro did u get paid the 13th month?? nothing on my account\n[24.12.24, 23:01] Marcin W.: no. also the 3 extra nights for the christmas party at the Zunfthaus, nada\n[24.12.24, 23:02] kofi: Ursula said boss pays after new year\n[24.12.24, 23:04] Marcin W.: last year he say same thing and paid in march lol. i go to syna on 6.1."
+  ],
+  "expected": [
+    {
+      "text": "24.12.24",
+      "type": "DATE"
+    },
+    {
+      "text": "kofi",
+      "type": "PERSON"
+    },
+    {
+      "text": "Marcin W.",
+      "type": "PERSON"
+    },
+    {
+      "text": "Ursula",
+      "type": "PERSON"
+    },
+    {
+      "text": "syna",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "6.1.",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 1,
+        "end": 9,
+        "text": "24.12.24",
+        "type": "DATE"
+      },
+      {
+        "start": 18,
+        "end": 22,
+        "text": "kofi",
+        "type": "PERSON"
+      },
+      {
+        "start": 83,
+        "end": 91,
+        "text": "24.12.24",
+        "type": "DATE"
+      },
+      {
+        "start": 100,
+        "end": 109,
+        "text": "Marcin W.",
+        "type": "PERSON"
+      },
+      {
+        "start": 187,
+        "end": 195,
+        "text": "24.12.24",
+        "type": "DATE"
+      },
+      {
+        "start": 204,
+        "end": 208,
+        "text": "kofi",
+        "type": "PERSON"
+      },
+      {
+        "start": 210,
+        "end": 216,
+        "text": "Ursula",
+        "type": "PERSON"
+      },
+      {
+        "start": 248,
+        "end": 256,
+        "text": "24.12.24",
+        "type": "DATE"
+      },
+      {
+        "start": 265,
+        "end": 274,
+        "text": "Marcin W.",
+        "type": "PERSON"
+      },
+      {
+        "start": 335,
+        "end": 339,
+        "text": "syna",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 343,
+        "end": 347,
+        "text": "6.1.",
+        "type": "DATE"
+      }
+    ]
+  ]
+}

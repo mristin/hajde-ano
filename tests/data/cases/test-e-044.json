@@ -1,0 +1,83 @@
+{
+  "name": "test-e-044",
+  "description": "Very short note on a payment order for work clothes, Reinigung. Written by hand, all data is fictional.",
+  "documents": [
+    "Frau Drita Lleshi hat von ihrer früheren Arbeitgeberin, der Fleckweg Reinigungen GmbH in Kreuzlingen, einen Zahlungsbefehl über Fr. 386.40 für „nicht retournierte Arbeitskleidung“ erhalten (Betr.-Nr. 61224, Betreibungsamt Kreuzlingen). Sie hat die Kleider am 28.2.2026 im Büro abgegeben und heute Rechtsvorschlag erhoben."
+  ],
+  "expected": [
+    {
+      "text": "Drita Lleshi",
+      "type": "PERSON"
+    },
+    {
+      "text": "Fleckweg Reinigungen GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Kreuzlingen",
+      "type": "CITY"
+    },
+    {
+      "text": "Fr. 386.40",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "61224",
+      "type": "DEBT_COLLECTION_REF"
+    },
+    {
+      "text": "Betreibungsamt Kreuzlingen",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "28.2.2026",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 5,
+        "end": 17,
+        "text": "Drita Lleshi",
+        "type": "PERSON"
+      },
+      {
+        "start": 60,
+        "end": 85,
+        "text": "Fleckweg Reinigungen GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 89,
+        "end": 100,
+        "text": "Kreuzlingen",
+        "type": "CITY"
+      },
+      {
+        "start": 128,
+        "end": 138,
+        "text": "Fr. 386.40",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 200,
+        "end": 205,
+        "text": "61224",
+        "type": "DEBT_COLLECTION_REF"
+      },
+      {
+        "start": 207,
+        "end": 233,
+        "text": "Betreibungsamt Kreuzlingen",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 259,
+        "end": 268,
+        "text": "28.2.2026",
+        "type": "DATE"
+      }
+    ]
+  ]
+}

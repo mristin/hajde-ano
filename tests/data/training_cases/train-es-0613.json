@@ -1,0 +1,273 @@
+{
+  "name": "train-es-0613",
+  "description": "Lawyer letter demanding hourly pay for delivery rider, platform reply and note, Logistik, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Abogados Rüegg & Vincenz\nPostgasse 9, 7000 Coira\n\nA la atención de: Bündner Gourmet Taxi GmbH, Sra. Ladina Cadruvi\nQuaderstrasse 22, 7000 Coira\n\nCoira, 17.06.2025\n\nNuestro cliente: Sr. Matías Nahuel Barrionuevo\n\nSra. Cadruvi:\n\nNuestro cliente repartió pedidos de restaurantes para su empresa entre el 01.12.2024 y el 31.05.2025 con su propio coche. Ustedes le pagaban CHF 5.– por entrega más CHF 0.40 por kilómetro, sin seguros sociales. Su empresa fijaba los turnos de viernes a domingo y le prohibía trabajar para competidores.\n\nReclamamos el salario mínimo por hora de trabajo efectivo y tiempo de espera, en total CHF 7'455.–, más vacaciones. Plazo: 15 de julio de 2025.\n\nDr. Gion-Andri Vincenz",
+    "Sr. Vincenz:\n\nEl Sr. Barrionuevo podía rechazar pedidos y tenía otros clientes. Rechazamos la reclamación.\n\nLadina Cadruvi, gerente",
+    "Nota GAV 22.07.2025: Matías dice que nunca rechazó, temía perder los fines de semana. Pedir extracto del Ausgleichskasse Graubünden y preparar demanda ante la Schlichtungsbehörde Plessur."
+  ],
+  "expected": [
+    {
+      "text": "Abogados Rüegg & Vincenz",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Postgasse 9",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "7000",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Coira",
+      "type": "CITY"
+    },
+    {
+      "text": "Bündner Gourmet Taxi GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Ladina Cadruvi",
+      "type": "PERSON"
+    },
+    {
+      "text": "Quaderstrasse 22",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "17.06.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Matías Nahuel Barrionuevo",
+      "type": "PERSON"
+    },
+    {
+      "text": "Cadruvi",
+      "type": "PERSON"
+    },
+    {
+      "text": "01.12.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "31.05.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 5.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 0.40",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 7'455.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "15 de julio de 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Gion-Andri Vincenz",
+      "type": "PERSON"
+    },
+    {
+      "text": "Vincenz",
+      "type": "PERSON"
+    },
+    {
+      "text": "Barrionuevo",
+      "type": "PERSON"
+    },
+    {
+      "text": "22.07.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Matías",
+      "type": "PERSON"
+    },
+    {
+      "text": "Ausgleichskasse Graubünden",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "Schlichtungsbehörde Plessur",
+      "type": "GOVERNMENT_AGENCY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 24,
+        "text": "Abogados Rüegg & Vincenz",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 25,
+        "end": 36,
+        "text": "Postgasse 9",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 38,
+        "end": 42,
+        "text": "7000",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 43,
+        "end": 48,
+        "text": "Coira",
+        "type": "CITY"
+      },
+      {
+        "start": 68,
+        "end": 93,
+        "text": "Bündner Gourmet Taxi GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 100,
+        "end": 114,
+        "text": "Ladina Cadruvi",
+        "type": "PERSON"
+      },
+      {
+        "start": 115,
+        "end": 131,
+        "text": "Quaderstrasse 22",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 133,
+        "end": 137,
+        "text": "7000",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 138,
+        "end": 143,
+        "text": "Coira",
+        "type": "CITY"
+      },
+      {
+        "start": 145,
+        "end": 150,
+        "text": "Coira",
+        "type": "CITY"
+      },
+      {
+        "start": 152,
+        "end": 162,
+        "text": "17.06.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 185,
+        "end": 210,
+        "text": "Matías Nahuel Barrionuevo",
+        "type": "PERSON"
+      },
+      {
+        "start": 217,
+        "end": 224,
+        "text": "Cadruvi",
+        "type": "PERSON"
+      },
+      {
+        "start": 301,
+        "end": 311,
+        "text": "01.12.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 317,
+        "end": 327,
+        "text": "31.05.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 368,
+        "end": 375,
+        "text": "CHF 5.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 392,
+        "end": 400,
+        "text": "CHF 0.40",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 618,
+        "end": 629,
+        "text": "CHF 7'455.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 654,
+        "end": 673,
+        "text": "15 de julio de 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 680,
+        "end": 698,
+        "text": "Gion-Andri Vincenz",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 4,
+        "end": 11,
+        "text": "Vincenz",
+        "type": "PERSON"
+      },
+      {
+        "start": 21,
+        "end": 32,
+        "text": "Barrionuevo",
+        "type": "PERSON"
+      },
+      {
+        "start": 108,
+        "end": 122,
+        "text": "Ladina Cadruvi",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 9,
+        "end": 19,
+        "text": "22.07.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 21,
+        "end": 27,
+        "text": "Matías",
+        "type": "PERSON"
+      },
+      {
+        "start": 105,
+        "end": 131,
+        "text": "Ausgleichskasse Graubünden",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 159,
+        "end": 186,
+        "text": "Schlichtungsbehörde Plessur",
+        "type": "GOVERNMENT_AGENCY"
+      }
+    ]
+  ]
+}

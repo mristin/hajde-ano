@@ -1,0 +1,186 @@
+{
+  "name": "train-es-0978",
+  "description": "Two documents: insolvency fund decision (translated) and counsellor's explanation to the worker, logistics, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Traducción – Arbeitslosenkasse des Kantons St. Gallen\nDecisión sobre la indemnización por insolvencia\nN.º de expediente: IE-2025-01147\n\nAsegurado: Sr. Jhonatan Ospina Moncada, AHV 756.4410.2873.65\nEmpleador: Transrhein Logistik AG in Liquidation, Widnau\n\nSe concede la indemnización por insolvencia por los salarios de noviembre y diciembre de 2024 por un total bruto de CHF 9'312.–. Tras las deducciones sociales se pagarán CHF 8'204.60 en la cuenta CH58 0900 0000 8571 2234 6.\nNo se reconoce la gratificación del 13.º salario del año anterior, porque se refiere a un periodo fuera de los últimos cuatro meses.\n\nSt. Gallen, 11.03.2025",
+    "Jhonatan, te explico la decisión en corto: la caja te paga noviembre y diciembre, la plata llega en unos días a tu cuenta de PostFinance. Lo del 13.º salario de 2023 no entra en el fondo, pero lo podemos inscribir en la quiebra ante el Konkursamt Rheintal. No es seguro que se cobre. Si quieres, te acompaño el martes 18.03.2025. – Nelly (Unia St. Gallen)"
+  ],
+  "expected": [
+    {
+      "text": "Arbeitslosenkasse des Kantons St. Gallen",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "IE-2025-01147",
+      "type": "CASE_NUMBER"
+    },
+    {
+      "text": "Jhonatan Ospina Moncada",
+      "type": "PERSON"
+    },
+    {
+      "text": "756.4410.2873.65",
+      "type": "SOCIAL_SECURITY_NUMBER"
+    },
+    {
+      "text": "Transrhein Logistik AG in Liquidation",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Widnau",
+      "type": "CITY"
+    },
+    {
+      "text": "CHF 9'312.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 8'204.60",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CH58 0900 0000 8571 2234 6",
+      "type": "IBAN"
+    },
+    {
+      "text": "St. Gallen",
+      "type": "CITY"
+    },
+    {
+      "text": "11.03.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Jhonatan",
+      "type": "PERSON"
+    },
+    {
+      "text": "PostFinance",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Konkursamt Rheintal",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "18.03.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Nelly",
+      "type": "PERSON"
+    },
+    {
+      "text": "Unia St. Gallen",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 13,
+        "end": 53,
+        "text": "Arbeitslosenkasse des Kantons St. Gallen",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 121,
+        "end": 134,
+        "text": "IE-2025-01147",
+        "type": "CASE_NUMBER"
+      },
+      {
+        "start": 151,
+        "end": 174,
+        "text": "Jhonatan Ospina Moncada",
+        "type": "PERSON"
+      },
+      {
+        "start": 180,
+        "end": 196,
+        "text": "756.4410.2873.65",
+        "type": "SOCIAL_SECURITY_NUMBER"
+      },
+      {
+        "start": 208,
+        "end": 245,
+        "text": "Transrhein Logistik AG in Liquidation",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 247,
+        "end": 253,
+        "text": "Widnau",
+        "type": "CITY"
+      },
+      {
+        "start": 371,
+        "end": 382,
+        "text": "CHF 9'312.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 425,
+        "end": 437,
+        "text": "CHF 8'204.60",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 451,
+        "end": 477,
+        "text": "CH58 0900 0000 8571 2234 6",
+        "type": "IBAN"
+      },
+      {
+        "start": 613,
+        "end": 623,
+        "text": "St. Gallen",
+        "type": "CITY"
+      },
+      {
+        "start": 625,
+        "end": 635,
+        "text": "11.03.2025",
+        "type": "DATE"
+      }
+    ],
+    [
+      {
+        "start": 0,
+        "end": 8,
+        "text": "Jhonatan",
+        "type": "PERSON"
+      },
+      {
+        "start": 125,
+        "end": 136,
+        "text": "PostFinance",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 236,
+        "end": 255,
+        "text": "Konkursamt Rheintal",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 318,
+        "end": 328,
+        "text": "18.03.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 332,
+        "end": 337,
+        "text": "Nelly",
+        "type": "PERSON"
+      },
+      {
+        "start": 339,
+        "end": 354,
+        "text": "Unia St. Gallen",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

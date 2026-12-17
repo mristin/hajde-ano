@@ -1,0 +1,136 @@
+{
+  "name": "train-en-0275",
+  "description": "Employer's letter giving notice during probation and worker's English reply, Reinigung, two documents. Written by hand, all data is fictional.",
+  "documents": [
+    "Dear Mr Babatunde,\n\nWe hereby terminate your employment during the probation period with seven days' notice, i.e. on 14 February 2025. Your final salary will be paid to your account.\n\nShinyDays Reinigungen GmbH\nRegula Spörri",
+    "Dear Ms Spörri,\n\nI received your letter. My probation period was one month according to the contract, starting 2 January 2025. It ended on 1 February 2025, so your letter of 7 February comes too late for seven days notice. The normal notice of one month applies, so my job ends 31 March 2025. Please correct this and pay my salary until then.\n\nAlso I am still owed CHF 312.50 for the deep cleaning at Bahnhofplatz in January.\n\nSincerely,\nOlumide Babatunde\nIBAN CH61 0839 0035 4417 2009 8"
+  ],
+  "expected": [
+    {
+      "text": "Babatunde",
+      "type": "PERSON"
+    },
+    {
+      "text": "14 February 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "ShinyDays Reinigungen GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Regula Spörri",
+      "type": "PERSON"
+    },
+    {
+      "text": "Spörri",
+      "type": "PERSON"
+    },
+    {
+      "text": "2 January 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "1 February 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "7 February",
+      "type": "DATE"
+    },
+    {
+      "text": "31 March 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 312.50",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Olumide Babatunde",
+      "type": "PERSON"
+    },
+    {
+      "text": "CH61 0839 0035 4417 2009 8",
+      "type": "IBAN"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 8,
+        "end": 17,
+        "text": "Babatunde",
+        "type": "PERSON"
+      },
+      {
+        "start": 117,
+        "end": 133,
+        "text": "14 February 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 184,
+        "end": 210,
+        "text": "ShinyDays Reinigungen GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 211,
+        "end": 224,
+        "text": "Regula Spörri",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 8,
+        "end": 14,
+        "text": "Spörri",
+        "type": "PERSON"
+      },
+      {
+        "start": 111,
+        "end": 125,
+        "text": "2 January 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 139,
+        "end": 154,
+        "text": "1 February 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 174,
+        "end": 184,
+        "text": "7 February",
+        "type": "DATE"
+      },
+      {
+        "start": 278,
+        "end": 291,
+        "text": "31 March 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 365,
+        "end": 375,
+        "text": "CHF 312.50",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 438,
+        "end": 455,
+        "text": "Olumide Babatunde",
+        "type": "PERSON"
+      },
+      {
+        "start": 461,
+        "end": 487,
+        "text": "CH61 0839 0035 4417 2009 8",
+        "type": "IBAN"
+      }
+    ]
+  ]
+}

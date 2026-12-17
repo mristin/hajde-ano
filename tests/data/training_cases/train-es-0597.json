@@ -1,0 +1,151 @@
+{
+  "name": "train-es-0597",
+  "description": "Three short documents: cleaner's SMS, supervisor reply and counsellor note on sick-leave dismissal threat, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "SMS 07/05/2025 07:02 – Sra. Ritter, buenos días, estoy con fiebre, no puedo ir hoy al edificio de oficinas Bärenpark Tower en Wankdorf. Mañana llevo certificado. Odalys",
+    "SMS 07/05/2025 07:40 – Odalys, ya es la segunda vez en dos meses. Si mañana no vienes buscamos a otra persona. B. Ritter, Nettoyage Express Bern",
+    "Nota 08.05.2025, consultorio Femmes Migrantes Bern (Y. Larrea): la Sra. Odalys Fonseca Rivero está en el segundo año de servicio, protección contra el despido durante enfermedad de 90 días. Explicarle que un despido durante la baja sería nulo. Pedir certificado médico desde el 07.05.2025."
+  ],
+  "expected": [
+    {
+      "text": "07/05/2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Ritter",
+      "type": "PERSON"
+    },
+    {
+      "text": "Bärenpark Tower",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Wankdorf",
+      "type": "CITY"
+    },
+    {
+      "text": "Odalys",
+      "type": "PERSON"
+    },
+    {
+      "text": "B. Ritter",
+      "type": "PERSON"
+    },
+    {
+      "text": "Nettoyage Express Bern",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "08.05.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Femmes Migrantes Bern",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Y. Larrea",
+      "type": "PERSON"
+    },
+    {
+      "text": "Odalys Fonseca Rivero",
+      "type": "PERSON"
+    },
+    {
+      "text": "07.05.2025",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 4,
+        "end": 14,
+        "text": "07/05/2025",
+        "type": "DATE"
+      },
+      {
+        "start": 28,
+        "end": 34,
+        "text": "Ritter",
+        "type": "PERSON"
+      },
+      {
+        "start": 107,
+        "end": 122,
+        "text": "Bärenpark Tower",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 126,
+        "end": 134,
+        "text": "Wankdorf",
+        "type": "CITY"
+      },
+      {
+        "start": 162,
+        "end": 168,
+        "text": "Odalys",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 4,
+        "end": 14,
+        "text": "07/05/2025",
+        "type": "DATE"
+      },
+      {
+        "start": 23,
+        "end": 29,
+        "text": "Odalys",
+        "type": "PERSON"
+      },
+      {
+        "start": 111,
+        "end": 120,
+        "text": "B. Ritter",
+        "type": "PERSON"
+      },
+      {
+        "start": 122,
+        "end": 144,
+        "text": "Nettoyage Express Bern",
+        "type": "ORGANIZATION"
+      }
+    ],
+    [
+      {
+        "start": 5,
+        "end": 15,
+        "text": "08.05.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 29,
+        "end": 50,
+        "text": "Femmes Migrantes Bern",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 52,
+        "end": 61,
+        "text": "Y. Larrea",
+        "type": "PERSON"
+      },
+      {
+        "start": 72,
+        "end": 93,
+        "text": "Odalys Fonseca Rivero",
+        "type": "PERSON"
+      },
+      {
+        "start": 278,
+        "end": 288,
+        "text": "07.05.2025",
+        "type": "DATE"
+      }
+    ]
+  ]
+}

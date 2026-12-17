@@ -1,0 +1,113 @@
+{
+  "name": "test-en-152",
+  "description": "WhatsApp from a cleaner about mould in the room rented from her employer, English, Reinigung. Written by hand, all data is fictional.",
+  "documents": [
+    "[09:14] Rosalind: hi mrs Keller its Rosalind from the cleaning team. the room you rent me above the office has black mould again on the wall near the window, my daughter is coughing\n[09:15] Rosalind: i send photos. please can somebody come before christmas\n[11:02] Brigitte Keller: Hi Rosalind, I will tell Mr Fankhauser from Glanzwerk. Open the window every morning, that helps.\n[11:05] Rosalind: i open every day!! its the wall, water comes in. i pay 950 francs for this\n[11:06] Rosalind: my friend says i can go to Mieterverband Luzern"
+  ],
+  "expected": [
+    {
+      "text": "Rosalind",
+      "type": "PERSON"
+    },
+    {
+      "text": "Keller",
+      "type": "PERSON"
+    },
+    {
+      "text": "Brigitte Keller",
+      "type": "PERSON"
+    },
+    {
+      "text": "Fankhauser",
+      "type": "PERSON"
+    },
+    {
+      "text": "Glanzwerk",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "950 francs",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Mieterverband Luzern",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 8,
+        "end": 16,
+        "text": "Rosalind",
+        "type": "PERSON"
+      },
+      {
+        "start": 25,
+        "end": 31,
+        "text": "Keller",
+        "type": "PERSON"
+      },
+      {
+        "start": 36,
+        "end": 44,
+        "text": "Rosalind",
+        "type": "PERSON"
+      },
+      {
+        "start": 190,
+        "end": 198,
+        "text": "Rosalind",
+        "type": "PERSON"
+      },
+      {
+        "start": 265,
+        "end": 280,
+        "text": "Brigitte Keller",
+        "type": "PERSON"
+      },
+      {
+        "start": 285,
+        "end": 293,
+        "text": "Rosalind",
+        "type": "PERSON"
+      },
+      {
+        "start": 310,
+        "end": 320,
+        "text": "Fankhauser",
+        "type": "PERSON"
+      },
+      {
+        "start": 326,
+        "end": 335,
+        "text": "Glanzwerk",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 388,
+        "end": 396,
+        "text": "Rosalind",
+        "type": "PERSON"
+      },
+      {
+        "start": 453,
+        "end": 463,
+        "text": "950 francs",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 481,
+        "end": 489,
+        "text": "Rosalind",
+        "type": "PERSON"
+      },
+      {
+        "start": 518,
+        "end": 538,
+        "text": "Mieterverband Luzern",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

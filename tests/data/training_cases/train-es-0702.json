@@ -1,0 +1,177 @@
+{
+  "name": "train-es-0702",
+  "description": "WhatsApp chat, pregnant waitress dismissed after probation, Gastro, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "[09:12] Yessenia: hola Marisol, perdon q te escriba tan temprano\n[09:12] Yessenia: el señor Ammann me dio la carta de despido ayer, dice q es por \"reorganizacion\"\n[09:13] Yessenia: pero le dije el lunes q estoy embarazada de 3 meses 😢\n[09:20] Marisol Quintanilla (Syna): Tranquila Yessenia. ¿Desde cuándo trabajas en el Café Rheinblick?\n[09:21] Yessenia: desde 1 de junio del año pasado, el periodo de prueba ya paso\n[09:24] Marisol Quintanilla (Syna): Entonces el despido durante el embarazo es nulo (art. 336c CO). Guarda la carta y el certificado médico. Mándame foto de las dos cosas.\n[09:25] Yessenia: ok. la carta es del 18.11.2024\n[09:26] Marisol Quintanilla (Syna): Perfecto. Hoy mismo escribo a Gastro Rheinfall GmbH. Ven el jueves a la oficina de Schaffhausen, Vordergasse 34."
+  ],
+  "expected": [
+    {
+      "text": "Yessenia",
+      "type": "PERSON"
+    },
+    {
+      "text": "Marisol",
+      "type": "PERSON"
+    },
+    {
+      "text": "Ammann",
+      "type": "PERSON"
+    },
+    {
+      "text": "Marisol Quintanilla",
+      "type": "PERSON"
+    },
+    {
+      "text": "Syna",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Café Rheinblick",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "1 de junio",
+      "type": "DATE"
+    },
+    {
+      "text": "18.11.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Gastro Rheinfall GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Schaffhausen",
+      "type": "CITY"
+    },
+    {
+      "text": "Vordergasse 34",
+      "type": "ADDRESS"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 8,
+        "end": 16,
+        "text": "Yessenia",
+        "type": "PERSON"
+      },
+      {
+        "start": 23,
+        "end": 30,
+        "text": "Marisol",
+        "type": "PERSON"
+      },
+      {
+        "start": 73,
+        "end": 81,
+        "text": "Yessenia",
+        "type": "PERSON"
+      },
+      {
+        "start": 92,
+        "end": 98,
+        "text": "Ammann",
+        "type": "PERSON"
+      },
+      {
+        "start": 171,
+        "end": 179,
+        "text": "Yessenia",
+        "type": "PERSON"
+      },
+      {
+        "start": 243,
+        "end": 262,
+        "text": "Marisol Quintanilla",
+        "type": "PERSON"
+      },
+      {
+        "start": 264,
+        "end": 268,
+        "text": "Syna",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 281,
+        "end": 289,
+        "text": "Yessenia",
+        "type": "PERSON"
+      },
+      {
+        "start": 320,
+        "end": 335,
+        "text": "Café Rheinblick",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 345,
+        "end": 353,
+        "text": "Yessenia",
+        "type": "PERSON"
+      },
+      {
+        "start": 361,
+        "end": 371,
+        "text": "1 de junio",
+        "type": "DATE"
+      },
+      {
+        "start": 425,
+        "end": 444,
+        "text": "Marisol Quintanilla",
+        "type": "PERSON"
+      },
+      {
+        "start": 446,
+        "end": 450,
+        "text": "Syna",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 597,
+        "end": 605,
+        "text": "Yessenia",
+        "type": "PERSON"
+      },
+      {
+        "start": 627,
+        "end": 637,
+        "text": "18.11.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 646,
+        "end": 665,
+        "text": "Marisol Quintanilla",
+        "type": "PERSON"
+      },
+      {
+        "start": 667,
+        "end": 671,
+        "text": "Syna",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 704,
+        "end": 725,
+        "text": "Gastro Rheinfall GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 757,
+        "end": 769,
+        "text": "Schaffhausen",
+        "type": "CITY"
+      },
+      {
+        "start": 771,
+        "end": 785,
+        "text": "Vordergasse 34",
+        "type": "ADDRESS"
+      }
+    ]
+  ]
+}

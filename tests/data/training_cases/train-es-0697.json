@@ -1,0 +1,199 @@
+{
+  "name": "train-es-0697",
+  "description": "Rent increase notice, tenant's objection and landlord reply about a stepped rent, three documents, tenancy, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Resumen en español del formulario oficial (traducción de cortesía)\nArrendadora: Grosspeter Immobilien AG, Basel\nInquilino: Sr. Osvaldo Benavides Carrión, Hammerstrasse 101, 4058 Basilea\nAlquiler actual: CHF 1'280.– · Nuevo alquiler: CHF 1'380.– desde el 01.10.2024\nMotivo: «escalonamiento según el contrato» y «aumento de los gastos de mantenimiento».\nFecha del aviso: 20.06.2024",
+    "Basilea, 10 de julio de 2024\nA Grosspeter Immobilien AG\nNo acepto el aumento. Mi contrato tiene un alquiler escalonado: ya en enero subió CHF 50.–. Con alquiler escalonado no se puede aumentar además por gastos de mantenimiento. Pido que retiren el aumento.\nOsvaldo Benavides Carrión",
+    "Sehr geehrter Herr Benavides\nSie haben recht, die Erhöhung wegen Unterhaltskosten ist bei einer Staffelmiete nicht zulässig. Wir ziehen die Mietzinserhöhung per 01.10.2024 zurück. Die nächste Staffel gilt wie vereinbart ab 01.01.2025.\nFreundliche Grüsse\nSimone Haldimann, Grosspeter Immobilien AG"
+  ],
+  "expected": [
+    {
+      "text": "Grosspeter Immobilien AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Basel",
+      "type": "CITY"
+    },
+    {
+      "text": "Osvaldo Benavides Carrión",
+      "type": "PERSON"
+    },
+    {
+      "text": "Hammerstrasse 101",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "4058",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Basilea",
+      "type": "CITY"
+    },
+    {
+      "text": "CHF 1'280.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 1'380.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "01.10.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "20.06.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "10 de julio de 2024",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 50.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Benavides",
+      "type": "PERSON"
+    },
+    {
+      "text": "01.01.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Simone Haldimann",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 80,
+        "end": 104,
+        "text": "Grosspeter Immobilien AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 106,
+        "end": 111,
+        "text": "Basel",
+        "type": "CITY"
+      },
+      {
+        "start": 127,
+        "end": 152,
+        "text": "Osvaldo Benavides Carrión",
+        "type": "PERSON"
+      },
+      {
+        "start": 154,
+        "end": 171,
+        "text": "Hammerstrasse 101",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 173,
+        "end": 177,
+        "text": "4058",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 178,
+        "end": 185,
+        "text": "Basilea",
+        "type": "CITY"
+      },
+      {
+        "start": 203,
+        "end": 214,
+        "text": "CHF 1'280.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 233,
+        "end": 244,
+        "text": "CHF 1'380.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 254,
+        "end": 264,
+        "text": "01.10.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 369,
+        "end": 379,
+        "text": "20.06.2024",
+        "type": "DATE"
+      }
+    ],
+    [
+      {
+        "start": 0,
+        "end": 7,
+        "text": "Basilea",
+        "type": "CITY"
+      },
+      {
+        "start": 9,
+        "end": 28,
+        "text": "10 de julio de 2024",
+        "type": "DATE"
+      },
+      {
+        "start": 31,
+        "end": 55,
+        "text": "Grosspeter Immobilien AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 138,
+        "end": 146,
+        "text": "CHF 50.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 258,
+        "end": 283,
+        "text": "Osvaldo Benavides Carrión",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 19,
+        "end": 28,
+        "text": "Benavides",
+        "type": "PERSON"
+      },
+      {
+        "start": 161,
+        "end": 171,
+        "text": "01.10.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 223,
+        "end": 233,
+        "text": "01.01.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 254,
+        "end": 270,
+        "text": "Simone Haldimann",
+        "type": "PERSON"
+      },
+      {
+        "start": 272,
+        "end": 296,
+        "text": "Grosspeter Immobilien AG",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

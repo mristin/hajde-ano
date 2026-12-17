@@ -1,0 +1,81 @@
+{
+  "name": "train-m-102",
+  "description": "WhatsApp from a delivery driver about unpaid waiting time at the depot, Logistik, worker's own German. Written by hand, all data is fictional.",
+  "documents": [
+    "[07.10.25, 21:14] Kerem: hallo frau zbinden, heute wieder 2 stunde gewartet im depot bis lastwagen kommt. chef sagt warten ist keine arbeit, wird nicht bezahlt\n[07.10.25, 21:15] Kerem: in app von Tarvo Kurier GmbH steht nur 6 stunden aber ich war 8.5 stunden dort\n[07.10.25, 21:31] Sabrina Zbinden: Danke Kerem. Wartezeit im Depot auf Anweisung ist Arbeitszeit. Machen Sie bitte jeden Tag ein Foto von der Uhr, wenn Sie ankommen und gehen.\n[07.10.25, 21:33] Kerem: ok mach ich. kollege mustafa auch gleiche problem"
+  ],
+  "expected": [
+    {
+      "text": "Kerem",
+      "type": "PERSON"
+    },
+    {
+      "text": "zbinden",
+      "type": "PERSON"
+    },
+    {
+      "text": "Tarvo Kurier GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Sabrina Zbinden",
+      "type": "PERSON"
+    },
+    {
+      "text": "mustafa",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 18,
+        "end": 23,
+        "text": "Kerem",
+        "type": "PERSON"
+      },
+      {
+        "start": 36,
+        "end": 43,
+        "text": "zbinden",
+        "type": "PERSON"
+      },
+      {
+        "start": 178,
+        "end": 183,
+        "text": "Kerem",
+        "type": "PERSON"
+      },
+      {
+        "start": 196,
+        "end": 213,
+        "text": "Tarvo Kurier GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 282,
+        "end": 297,
+        "text": "Sabrina Zbinden",
+        "type": "PERSON"
+      },
+      {
+        "start": 305,
+        "end": 310,
+        "text": "Kerem",
+        "type": "PERSON"
+      },
+      {
+        "start": 458,
+        "end": 463,
+        "text": "Kerem",
+        "type": "PERSON"
+      },
+      {
+        "start": 486,
+        "end": 493,
+        "text": "mustafa",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

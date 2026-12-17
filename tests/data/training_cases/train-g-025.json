@@ -1,0 +1,53 @@
+{
+  "name": "train-g-025",
+  "description": "Two-line SMS from a warehouse worker cancelling an appointment. Written by hand, all data is fictional.",
+  "documents": [
+    "Grüezi Frau Lüthi, kann morgen 14 Uhr nicht kommen, Schicht wurde geändert bei Rhylog. Geht auch 9.3.? Gruss Zoran Mitrevski"
+  ],
+  "expected": [
+    {
+      "text": "Lüthi",
+      "type": "PERSON"
+    },
+    {
+      "text": "Rhylog",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "9.3.",
+      "type": "DATE"
+    },
+    {
+      "text": "Zoran Mitrevski",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 12,
+        "end": 17,
+        "text": "Lüthi",
+        "type": "PERSON"
+      },
+      {
+        "start": 79,
+        "end": 85,
+        "text": "Rhylog",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 97,
+        "end": 101,
+        "text": "9.3.",
+        "type": "DATE"
+      },
+      {
+        "start": 109,
+        "end": 124,
+        "text": "Zoran Mitrevski",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

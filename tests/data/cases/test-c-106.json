@@ -1,0 +1,175 @@
+{
+  "name": "test-c-106",
+  "description": "Cleaning site manager told her overtime is covered by a management salary, Reinigung, Rapperswil. Written by hand, all data is fictional.",
+  "documents": [
+    "Von: s.bach@example.ch\nAn: personal@glanzmeister.example.ch\nBetreff: Überzeit als Objektleiterin\n\nGuten Tag Herr Stern\n\nSeit ich im März 2025 die Objektleitung für die Schulhäuser in Rapperswil und Jona übernommen habe, arbeite ich regelmässig 50 Stunden pro Woche: Einsatzpläne, Springerdienste, Abnahmen mit den Hauswarten. Mein Lohn von Fr. 5'200.– ist gleich geblieben, eine Funktionszulage gibt es nicht. Bis Ende September 2025 komme ich auf 164 Überstunden.\nIch bitte Sie, diese Stunden mit dem nächsten Lohn abzurechnen.\n\nFreundliche Grüsse\nSandra Bach",
+    "Liebe Frau Bach\nAls Kadermitarbeiterin ist bei Ihnen die Überzeit mit dem Lohn abgegolten. Eine Auszahlung ist daher nicht möglich.\nFreundliche Grüsse\nMatthias Stern, HR, Glanzmeister Gebäudepflege AG",
+    "Einschätzung Unia, 21.10.2025: Frau Bach (Schweizerin, 48) ist Objektleiterin ohne Personalverantwortung über das Budget und ohne Weisungsbefugnis gegenüber der Geschäftsleitung, also keine leitende Angestellte im Sinne des Arbeitsgesetzes. Im Arbeitsvertrag steht nichts über eine Abgeltung von Überstunden. Forderung der 164 Stunden mit Zuschlag vorbereiten."
+  ],
+  "expected": [
+    {
+      "text": "s.bach@example.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "personal@glanzmeister.example.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "Stern",
+      "type": "PERSON"
+    },
+    {
+      "text": "März 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Rapperswil",
+      "type": "CITY"
+    },
+    {
+      "text": "Jona",
+      "type": "CITY"
+    },
+    {
+      "text": "Fr. 5'200.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "September 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Sandra Bach",
+      "type": "PERSON"
+    },
+    {
+      "text": "Bach",
+      "type": "PERSON"
+    },
+    {
+      "text": "Matthias Stern",
+      "type": "PERSON"
+    },
+    {
+      "text": "Glanzmeister Gebäudepflege AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Unia",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "21.10.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Schweizerin",
+      "type": "NATIONALITY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 5,
+        "end": 22,
+        "text": "s.bach@example.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 27,
+        "end": 59,
+        "text": "personal@glanzmeister.example.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 113,
+        "end": 118,
+        "text": "Stern",
+        "type": "PERSON"
+      },
+      {
+        "start": 132,
+        "end": 141,
+        "text": "März 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 183,
+        "end": 193,
+        "text": "Rapperswil",
+        "type": "CITY"
+      },
+      {
+        "start": 198,
+        "end": 202,
+        "text": "Jona",
+        "type": "CITY"
+      },
+      {
+        "start": 340,
+        "end": 351,
+        "text": "Fr. 5'200.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 419,
+        "end": 433,
+        "text": "September 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 549,
+        "end": 560,
+        "text": "Sandra Bach",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 11,
+        "end": 15,
+        "text": "Bach",
+        "type": "PERSON"
+      },
+      {
+        "start": 151,
+        "end": 165,
+        "text": "Matthias Stern",
+        "type": "PERSON"
+      },
+      {
+        "start": 171,
+        "end": 200,
+        "text": "Glanzmeister Gebäudepflege AG",
+        "type": "ORGANIZATION"
+      }
+    ],
+    [
+      {
+        "start": 13,
+        "end": 17,
+        "text": "Unia",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 19,
+        "end": 29,
+        "text": "21.10.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 36,
+        "end": 40,
+        "text": "Bach",
+        "type": "PERSON"
+      },
+      {
+        "start": 42,
+        "end": 53,
+        "text": "Schweizerin",
+        "type": "NATIONALITY"
+      }
+    ]
+  ]
+}

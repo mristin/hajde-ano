@@ -1,0 +1,173 @@
+{
+  "name": "test-es-469",
+  "description": "Union advice note on a temporary agency worker sued in debt collection for an advance, logistics, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Nota de asesoramiento – Unia – secretariado regional Solothurn\nFecha: 21 de marzo de 2025\nPersona: Sr. Ulises Galarza Pino, chileno, AHV 756.4417.2093.58, tel. +41 77 461 08 92\n\nEl Sr. Galarza trabajó por la agencia temporal Jobpilot Personal AG como preparador de pedidos en un almacén de Grenchen. La agencia le dio un anticipo de CHF 800.– en enero; según él, ya se lo descontaron en dos nóminas. Ahora la agencia ha iniciado una Betreibung de CHF 1'250.– (anticipo más «gastos administrativos») a través de la Betreibungsamt Region Solothurn, referencia 95-25-004417.\n\nRechtsvorschlag hecho el 19.03.2025 por él mismo. Pedimos a la agencia la cuenta detallada; plazo 4.4.2025. Si mantienen la Betreibung, irán ellos a la conciliación y nosotros contestamos allí."
+  ],
+  "expected": [
+    {
+      "text": "Unia",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Solothurn",
+      "type": "CITY"
+    },
+    {
+      "text": "21 de marzo de 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Ulises Galarza Pino",
+      "type": "PERSON"
+    },
+    {
+      "text": "chileno",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "756.4417.2093.58",
+      "type": "SOCIAL_SECURITY_NUMBER"
+    },
+    {
+      "text": "+41 77 461 08 92",
+      "type": "PHONE"
+    },
+    {
+      "text": "Galarza",
+      "type": "PERSON"
+    },
+    {
+      "text": "Jobpilot Personal AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Grenchen",
+      "type": "CITY"
+    },
+    {
+      "text": "CHF 800.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 1'250.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Betreibungsamt Region Solothurn",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "95-25-004417",
+      "type": "DEBT_COLLECTION_REF"
+    },
+    {
+      "text": "19.03.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "4.4.2025",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 24,
+        "end": 28,
+        "text": "Unia",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 53,
+        "end": 62,
+        "text": "Solothurn",
+        "type": "CITY"
+      },
+      {
+        "start": 70,
+        "end": 89,
+        "text": "21 de marzo de 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 103,
+        "end": 122,
+        "text": "Ulises Galarza Pino",
+        "type": "PERSON"
+      },
+      {
+        "start": 124,
+        "end": 131,
+        "text": "chileno",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 137,
+        "end": 153,
+        "text": "756.4417.2093.58",
+        "type": "SOCIAL_SECURITY_NUMBER"
+      },
+      {
+        "start": 160,
+        "end": 176,
+        "text": "+41 77 461 08 92",
+        "type": "PHONE"
+      },
+      {
+        "start": 185,
+        "end": 192,
+        "text": "Galarza",
+        "type": "PERSON"
+      },
+      {
+        "start": 225,
+        "end": 245,
+        "text": "Jobpilot Personal AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 290,
+        "end": 298,
+        "text": "Grenchen",
+        "type": "CITY"
+      },
+      {
+        "start": 333,
+        "end": 342,
+        "text": "CHF 800.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 447,
+        "end": 458,
+        "text": "CHF 1'250.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 514,
+        "end": 545,
+        "text": "Betreibungsamt Region Solothurn",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 558,
+        "end": 570,
+        "text": "95-25-004417",
+        "type": "DEBT_COLLECTION_REF"
+      },
+      {
+        "start": 598,
+        "end": 608,
+        "text": "19.03.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 671,
+        "end": 679,
+        "text": "4.4.2025",
+        "type": "DATE"
+      }
+    ]
+  ]
+}

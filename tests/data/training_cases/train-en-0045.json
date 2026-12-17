@@ -1,0 +1,156 @@
+{
+  "name": "train-en-0045",
+  "description": "Overtime calculation sent to a client and the client's answer, Gastro, English. Written by hand, all data is fictional.",
+  "documents": [
+    "Dear Mr Batbayar,\n\nAttached is the calculation of your overtime at Restaurant Hafenkante Rapperswil (Hafenkante Rapperswil Gastronomie GmbH):\n\n- period: 01.04.2023 – 31.12.2024\n- hours worked according to your records: 4,212\n- contractual hours: 3,528\n- overtime: 684 hours\n- hourly wage: CHF 24.10, plus 25 %: CHF 30.13\n- claim: CHF 20,608.92 gross\n\nPlease check the numbers. If correct, we send the demand letter on 10 February 2025.\n\nRegards\nNoemi Abderhalden, Unia Rapperswil-Jona",
+    "hello ms Abderhalden, numbers are right but in December 2023 i was 1 week sick, please take out. thank you very much. Ganbold Batbayar"
+  ],
+  "expected": [
+    {
+      "text": "Batbayar",
+      "type": "PERSON"
+    },
+    {
+      "text": "Restaurant Hafenkante Rapperswil",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Hafenkante Rapperswil Gastronomie GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "01.04.2023",
+      "type": "DATE"
+    },
+    {
+      "text": "31.12.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 24.10",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 30.13",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 20,608.92",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "10 February 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Noemi Abderhalden",
+      "type": "PERSON"
+    },
+    {
+      "text": "Unia Rapperswil-Jona",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Abderhalden",
+      "type": "PERSON"
+    },
+    {
+      "text": "December 2023",
+      "type": "DATE"
+    },
+    {
+      "text": "Ganbold Batbayar",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 8,
+        "end": 16,
+        "text": "Batbayar",
+        "type": "PERSON"
+      },
+      {
+        "start": 67,
+        "end": 99,
+        "text": "Restaurant Hafenkante Rapperswil",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 101,
+        "end": 139,
+        "text": "Hafenkante Rapperswil Gastronomie GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 153,
+        "end": 163,
+        "text": "01.04.2023",
+        "type": "DATE"
+      },
+      {
+        "start": 166,
+        "end": 176,
+        "text": "31.12.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 289,
+        "end": 298,
+        "text": "CHF 24.10",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 311,
+        "end": 320,
+        "text": "CHF 30.13",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 330,
+        "end": 343,
+        "text": "CHF 20,608.92",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 418,
+        "end": 434,
+        "text": "10 February 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 445,
+        "end": 462,
+        "text": "Noemi Abderhalden",
+        "type": "PERSON"
+      },
+      {
+        "start": 464,
+        "end": 484,
+        "text": "Unia Rapperswil-Jona",
+        "type": "ORGANIZATION"
+      }
+    ],
+    [
+      {
+        "start": 9,
+        "end": 20,
+        "text": "Abderhalden",
+        "type": "PERSON"
+      },
+      {
+        "start": 47,
+        "end": 60,
+        "text": "December 2023",
+        "type": "DATE"
+      },
+      {
+        "start": 118,
+        "end": 134,
+        "text": "Ganbold Batbayar",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

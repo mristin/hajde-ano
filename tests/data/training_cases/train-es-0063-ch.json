@@ -1,0 +1,135 @@
+{
+  "name": "train-es-0063-ch",
+  "description": "Chat between two cleaners about a family that does not pay holidays, private household, Reinigung, Spanish with Swiss German words. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "Rocio: oye kathe, tu sigues donde los Hächler en Küsnacht?\nKatherine: si, martes y jueves. pq?\nRocio: me ofrecieron ir los viernes, la señora me dijo 28 la hora\nKatherine: ojo que no pagan Ferien. en verano se fueron 5 semanas a Portugal y no me pagaron nada esas semanas\nRocio: en serio?? eso no se puede\nKatherine: la familia Hächler dice que si no trabajo no cobro. y el Lohnausweis nunca me lo dieron\nRocio: anda al sindicato, la Unia tiene asesoría en español los miércoles\nKatherine: ya, voy el 14.05 con mi hermana"
+  ],
+  "expected": [
+    {
+      "text": "Rocio",
+      "type": "PERSON"
+    },
+    {
+      "text": "kathe",
+      "type": "PERSON"
+    },
+    {
+      "text": "Hächler",
+      "type": "FAMILY"
+    },
+    {
+      "text": "Küsnacht",
+      "type": "CITY"
+    },
+    {
+      "text": "Katherine",
+      "type": "PERSON"
+    },
+    {
+      "text": "Unia",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "14.05",
+      "type": "DATE"
+    },
+    {
+      "text": "Portugal",
+      "type": "COUNTRY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 5,
+        "text": "Rocio",
+        "type": "PERSON"
+      },
+      {
+        "start": 11,
+        "end": 16,
+        "text": "kathe",
+        "type": "PERSON"
+      },
+      {
+        "start": 38,
+        "end": 45,
+        "text": "Hächler",
+        "type": "FAMILY"
+      },
+      {
+        "start": 49,
+        "end": 57,
+        "text": "Küsnacht",
+        "type": "CITY"
+      },
+      {
+        "start": 59,
+        "end": 68,
+        "text": "Katherine",
+        "type": "PERSON"
+      },
+      {
+        "start": 95,
+        "end": 100,
+        "text": "Rocio",
+        "type": "PERSON"
+      },
+      {
+        "start": 161,
+        "end": 170,
+        "text": "Katherine",
+        "type": "PERSON"
+      },
+      {
+        "start": 229,
+        "end": 237,
+        "text": "Portugal",
+        "type": "COUNTRY"
+      },
+      {
+        "start": 272,
+        "end": 277,
+        "text": "Rocio",
+        "type": "PERSON"
+      },
+      {
+        "start": 306,
+        "end": 315,
+        "text": "Katherine",
+        "type": "PERSON"
+      },
+      {
+        "start": 328,
+        "end": 335,
+        "text": "Hächler",
+        "type": "FAMILY"
+      },
+      {
+        "start": 405,
+        "end": 410,
+        "text": "Rocio",
+        "type": "PERSON"
+      },
+      {
+        "start": 434,
+        "end": 438,
+        "text": "Unia",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 479,
+        "end": 488,
+        "text": "Katherine",
+        "type": "PERSON"
+      },
+      {
+        "start": 501,
+        "end": 506,
+        "text": "14.05",
+        "type": "DATE"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,149 @@
+{
+  "name": "test-en-146",
+  "description": "English translation of a payment order of a temp agency against a former warehouse worker for a wage advance, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "Payment order (English translation for the debtor)\nBetreibungsamt Bern-Mittelland\nPayment order no. 25 118 406\n\nDebtor: Lwazi Mabuza-Pfister, Freiburgstrasse 251, 3018 Bern\nCreditor: Aaretal Temporärpersonal AG, Laupenstrasse 8, 3008 Bern\n\nClaim: CHF 1,500 plus interest at 5 % since 01.05.2025\nCosts of this order: CHF 53.30\nReason given by the creditor: \"salary advance not repaid\"\n\nIf you dispute the claim, you can file an objection orally or in writing with the office within ten days of delivery.\n\nDelivered on 17.06.2025"
+  ],
+  "expected": [
+    {
+      "text": "Betreibungsamt Bern-Mittelland",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "25 118 406",
+      "type": "DEBT_COLLECTION_REF"
+    },
+    {
+      "text": "Lwazi Mabuza-Pfister",
+      "type": "PERSON"
+    },
+    {
+      "text": "Freiburgstrasse 251",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "3018",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Bern",
+      "type": "CITY"
+    },
+    {
+      "text": "Aaretal Temporärpersonal AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Laupenstrasse 8",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "3008",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "CHF 1,500",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "01.05.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 53.30",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "17.06.2025",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 51,
+        "end": 81,
+        "text": "Betreibungsamt Bern-Mittelland",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 100,
+        "end": 110,
+        "text": "25 118 406",
+        "type": "DEBT_COLLECTION_REF"
+      },
+      {
+        "start": 120,
+        "end": 140,
+        "text": "Lwazi Mabuza-Pfister",
+        "type": "PERSON"
+      },
+      {
+        "start": 142,
+        "end": 161,
+        "text": "Freiburgstrasse 251",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 163,
+        "end": 167,
+        "text": "3018",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 168,
+        "end": 172,
+        "text": "Bern",
+        "type": "CITY"
+      },
+      {
+        "start": 183,
+        "end": 210,
+        "text": "Aaretal Temporärpersonal AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 212,
+        "end": 227,
+        "text": "Laupenstrasse 8",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 229,
+        "end": 233,
+        "text": "3008",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 234,
+        "end": 238,
+        "text": "Bern",
+        "type": "CITY"
+      },
+      {
+        "start": 247,
+        "end": 256,
+        "text": "CHF 1,500",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 284,
+        "end": 294,
+        "text": "01.05.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 316,
+        "end": 325,
+        "text": "CHF 53.30",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 517,
+        "end": 527,
+        "text": "17.06.2025",
+        "type": "DATE"
+      }
+    ]
+  ]
+}

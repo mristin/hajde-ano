@@ -1,0 +1,149 @@
+{
+  "name": "train-es-0685",
+  "description": "Chat between tenant and union counsellor about mould and a cleaning job, tenancy, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Chat Telegram\n\nMaricela Pinto: hola Sr. Duarte, es Maricela, la de la limpieza en Spitalreinigung Nordwest. Le escribo por otra cosa, el piso\nMaricela Pinto: hay moho detrás del armario y en la ventana, la Verwaltung vino y dijo q es culpa mia por secar ropa adentro\nCristóbal Duarte: Hola Maricela. ¿Tiene secador en el sótano o lavandería con tumbler?\nMaricela Pinto: no, solo un cuarto para colgar y siempre está lleno de los otros\nCristóbal Duarte: Entonces no es solo culpa suya. Mida la humedad unos días (higrómetro, 15 francos en Coop) y anote. Haga fotos con fecha.\nMaricela Pinto: ok. la administración es Liestal Wohnen GmbH, el Sr. Strub\nCristóbal Duarte: Bien, el jueves 27.03. a las 17h preparamos juntos la carta. Traiga el contrato."
+  ],
+  "expected": [
+    {
+      "text": "Maricela Pinto",
+      "type": "PERSON"
+    },
+    {
+      "text": "Duarte",
+      "type": "PERSON"
+    },
+    {
+      "text": "Maricela",
+      "type": "PERSON"
+    },
+    {
+      "text": "Spitalreinigung Nordwest",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Cristóbal Duarte",
+      "type": "PERSON"
+    },
+    {
+      "text": "15 francos",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Coop",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Liestal Wohnen GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Strub",
+      "type": "PERSON"
+    },
+    {
+      "text": "27.03.",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 15,
+        "end": 29,
+        "text": "Maricela Pinto",
+        "type": "PERSON"
+      },
+      {
+        "start": 40,
+        "end": 46,
+        "text": "Duarte",
+        "type": "PERSON"
+      },
+      {
+        "start": 51,
+        "end": 59,
+        "text": "Maricela",
+        "type": "PERSON"
+      },
+      {
+        "start": 82,
+        "end": 106,
+        "text": "Spitalreinigung Nordwest",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 142,
+        "end": 156,
+        "text": "Maricela Pinto",
+        "type": "PERSON"
+      },
+      {
+        "start": 267,
+        "end": 283,
+        "text": "Cristóbal Duarte",
+        "type": "PERSON"
+      },
+      {
+        "start": 290,
+        "end": 298,
+        "text": "Maricela",
+        "type": "PERSON"
+      },
+      {
+        "start": 354,
+        "end": 368,
+        "text": "Maricela Pinto",
+        "type": "PERSON"
+      },
+      {
+        "start": 435,
+        "end": 451,
+        "text": "Cristóbal Duarte",
+        "type": "PERSON"
+      },
+      {
+        "start": 524,
+        "end": 534,
+        "text": "15 francos",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 538,
+        "end": 542,
+        "text": "Coop",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 575,
+        "end": 589,
+        "text": "Maricela Pinto",
+        "type": "PERSON"
+      },
+      {
+        "start": 616,
+        "end": 635,
+        "text": "Liestal Wohnen GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 644,
+        "end": 649,
+        "text": "Strub",
+        "type": "PERSON"
+      },
+      {
+        "start": 650,
+        "end": 666,
+        "text": "Cristóbal Duarte",
+        "type": "PERSON"
+      },
+      {
+        "start": 684,
+        "end": 690,
+        "text": "27.03.",
+        "type": "DATE"
+      }
+    ]
+  ]
+}

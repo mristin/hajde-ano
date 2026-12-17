@@ -1,0 +1,115 @@
+{
+  "name": "train-k-013",
+  "description": "Chat: housekeeper living with her employers' family is told to work despite sick note, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "Chat Beratungsstelle, 04.03.2025\n\nLuana Bezerra: hallo frau kuster, die arzt hat mich wieder 2 wochen krank geschrieben, rücken. aber familie Odermatt sagt ich muss trotzdem morgen frühstück machen für die gäste, ich wohne ja bei ihnen\nDaniela Kuster: Hallo Luana. Wenn Sie zu 100 % krankgeschrieben sind, müssen Sie nicht arbeiten. Haben Sie das Zeugnis abgegeben?\nLuana Bezerra: ja am 3.3. dem chef gegeben. er sagt dann zahlt er kein lohn für märz und ich soll ein zimmer suchen\nDaniela Kuster: Bitte nicht ausziehen und nichts unterschreiben. Bringen Sie mir das Zeugnis und den Arbeitsvertrag am Donnerstag ins Büro an der Stansstaderstrasse 18 in Stans."
+  ],
+  "expected": [
+    {
+      "text": "04.03.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Luana Bezerra",
+      "type": "PERSON"
+    },
+    {
+      "text": "kuster",
+      "type": "PERSON"
+    },
+    {
+      "text": "Odermatt",
+      "type": "FAMILY"
+    },
+    {
+      "text": "Daniela Kuster",
+      "type": "PERSON"
+    },
+    {
+      "text": "Luana",
+      "type": "PERSON"
+    },
+    {
+      "text": "3.3.",
+      "type": "DATE"
+    },
+    {
+      "text": "Stansstaderstrasse 18",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "Stans",
+      "type": "CITY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 22,
+        "end": 32,
+        "text": "04.03.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 34,
+        "end": 47,
+        "text": "Luana Bezerra",
+        "type": "PERSON"
+      },
+      {
+        "start": 60,
+        "end": 66,
+        "text": "kuster",
+        "type": "PERSON"
+      },
+      {
+        "start": 142,
+        "end": 150,
+        "text": "Odermatt",
+        "type": "FAMILY"
+      },
+      {
+        "start": 236,
+        "end": 250,
+        "text": "Daniela Kuster",
+        "type": "PERSON"
+      },
+      {
+        "start": 258,
+        "end": 263,
+        "text": "Luana",
+        "type": "PERSON"
+      },
+      {
+        "start": 366,
+        "end": 379,
+        "text": "Luana Bezerra",
+        "type": "PERSON"
+      },
+      {
+        "start": 387,
+        "end": 391,
+        "text": "3.3.",
+        "type": "DATE"
+      },
+      {
+        "start": 482,
+        "end": 496,
+        "text": "Daniela Kuster",
+        "type": "PERSON"
+      },
+      {
+        "start": 628,
+        "end": 649,
+        "text": "Stansstaderstrasse 18",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 653,
+        "end": 658,
+        "text": "Stans",
+        "type": "CITY"
+      }
+    ]
+  ]
+}

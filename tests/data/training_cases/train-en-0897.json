@@ -1,0 +1,139 @@
+{
+  "name": "train-en-0897",
+  "description": "Chat between a counsellor and a Cameroonian berry picker in the Zurich Weinland about piece rates, agriculture, English Written by hand, all data is fictional.",
+  "documents": [
+    "Counsellor (Sabine): Good morning Mr Ekwalla, I got your photo of the pay list. They pay per kilo?\nEmmanuel Ekwalla Mbappé: yes madam, 1.20 per kilo strawberries. When rain there is no picking and no money\nCounsellor (Sabine): How many hours did you work in June?\nEmmanuel Ekwalla Mbappé: around 210 hours. They pay me only CHF 2'480 for June\nCounsellor (Sabine): That is under the minimum of the standard contract. Who is the employer exactly?\nEmmanuel Ekwalla Mbappé: Beerenhof Marthalen, the boss is Mr Keller-Spörri, Andelfingerstrasse 40 Marthalen\nCounsellor (Sabine): OK. I will prepare a letter. Please keep writing down your hours every day, with date.\nEmmanuel Ekwalla Mbappé: thank you, I start today 08.07.2025"
+  ],
+  "expected": [
+    {
+      "text": "Sabine",
+      "type": "PERSON"
+    },
+    {
+      "text": "Ekwalla",
+      "type": "PERSON"
+    },
+    {
+      "text": "Emmanuel Ekwalla Mbappé",
+      "type": "PERSON"
+    },
+    {
+      "text": "CHF 2'480",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Beerenhof Marthalen",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Keller-Spörri",
+      "type": "PERSON"
+    },
+    {
+      "text": "Andelfingerstrasse 40",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "Marthalen",
+      "type": "CITY"
+    },
+    {
+      "text": "08.07.2025",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 12,
+        "end": 18,
+        "text": "Sabine",
+        "type": "PERSON"
+      },
+      {
+        "start": 37,
+        "end": 44,
+        "text": "Ekwalla",
+        "type": "PERSON"
+      },
+      {
+        "start": 99,
+        "end": 122,
+        "text": "Emmanuel Ekwalla Mbappé",
+        "type": "PERSON"
+      },
+      {
+        "start": 218,
+        "end": 224,
+        "text": "Sabine",
+        "type": "PERSON"
+      },
+      {
+        "start": 264,
+        "end": 287,
+        "text": "Emmanuel Ekwalla Mbappé",
+        "type": "PERSON"
+      },
+      {
+        "start": 324,
+        "end": 333,
+        "text": "CHF 2'480",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 355,
+        "end": 361,
+        "text": "Sabine",
+        "type": "PERSON"
+      },
+      {
+        "start": 445,
+        "end": 468,
+        "text": "Emmanuel Ekwalla Mbappé",
+        "type": "PERSON"
+      },
+      {
+        "start": 470,
+        "end": 489,
+        "text": "Beerenhof Marthalen",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 506,
+        "end": 519,
+        "text": "Keller-Spörri",
+        "type": "PERSON"
+      },
+      {
+        "start": 521,
+        "end": 542,
+        "text": "Andelfingerstrasse 40",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 543,
+        "end": 552,
+        "text": "Marthalen",
+        "type": "CITY"
+      },
+      {
+        "start": 565,
+        "end": 571,
+        "text": "Sabine",
+        "type": "PERSON"
+      },
+      {
+        "start": 661,
+        "end": 684,
+        "text": "Emmanuel Ekwalla Mbappé",
+        "type": "PERSON"
+      },
+      {
+        "start": 711,
+        "end": 721,
+        "text": "08.07.2025",
+        "type": "DATE"
+      }
+    ]
+  ]
+}

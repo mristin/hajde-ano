@@ -1,0 +1,246 @@
+{
+  "name": "train-es-0178-ch",
+  "description": "Employer letter demanding repair costs after a staff flat was vacated, with worker's objection, two documents, Spanish, Reinigung. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "Sauber Plus Gebäudereinigung AG\nGewerbestrasse 8\n9500 Wil SG\n\nSra. Jenifer Paola Tenorio\nc/o Lilian Mejia\nObere Bahnhofstrasse 30\n9500 Wil SG\n\nWil, 20 de diciembre de 2024\n\nFactura n.º SP-24-1197\n\nPor daños en el piso de personal de la Toggenburgerstrasse 15 tras su salida el 30.11.2024:\n– pintura completa del salón y el dormitorio: CHF 1'480.–\n– sustitución del parquet dañado: CHF 920.–\n– limpieza final: CHF 380.–\nTotal: CHF 2'780.–\n\nA pagar en 30 días. A falta de pago, iniciaremos la ejecución.\n\nM. Schönenberger, administración",
+    "Wil, 03.01.2025\n\nSr./Sra. Schönenberger:\n\nNo acepto la factura SP-24-1197. Viví en el piso cinco años; la pintura se desgasta con el uso normal y no la tengo que pagar. El parquet ya tenía las marcas al entrar, está en el acta de entrada del 01.10.2019. La limpieza la hice yo misma.\n\nJenifer Paola Tenorio"
+  ],
+  "expected": [
+    {
+      "text": "Sauber Plus Gebäudereinigung AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Gewerbestrasse 8",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "9500",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Wil SG",
+      "type": "CITY"
+    },
+    {
+      "text": "Jenifer Paola Tenorio",
+      "type": "PERSON"
+    },
+    {
+      "text": "Lilian Mejia",
+      "type": "PERSON"
+    },
+    {
+      "text": "Obere Bahnhofstrasse 30",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "Wil",
+      "type": "CITY"
+    },
+    {
+      "text": "20 de diciembre de 2024",
+      "type": "DATE"
+    },
+    {
+      "text": "SP-24-1197",
+      "type": "CUSTOMER_NUMBER"
+    },
+    {
+      "text": "Toggenburgerstrasse 15",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "30.11.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 1'480.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 920.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 380.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 2'780.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "M. Schönenberger",
+      "type": "PERSON"
+    },
+    {
+      "text": "03.01.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Schönenberger",
+      "type": "PERSON"
+    },
+    {
+      "text": "01.10.2019",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 31,
+        "text": "Sauber Plus Gebäudereinigung AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 32,
+        "end": 48,
+        "text": "Gewerbestrasse 8",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 49,
+        "end": 53,
+        "text": "9500",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 54,
+        "end": 60,
+        "text": "Wil SG",
+        "type": "CITY"
+      },
+      {
+        "start": 67,
+        "end": 88,
+        "text": "Jenifer Paola Tenorio",
+        "type": "PERSON"
+      },
+      {
+        "start": 93,
+        "end": 105,
+        "text": "Lilian Mejia",
+        "type": "PERSON"
+      },
+      {
+        "start": 106,
+        "end": 129,
+        "text": "Obere Bahnhofstrasse 30",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 130,
+        "end": 134,
+        "text": "9500",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 135,
+        "end": 141,
+        "text": "Wil SG",
+        "type": "CITY"
+      },
+      {
+        "start": 143,
+        "end": 146,
+        "text": "Wil",
+        "type": "CITY"
+      },
+      {
+        "start": 148,
+        "end": 171,
+        "text": "20 de diciembre de 2024",
+        "type": "DATE"
+      },
+      {
+        "start": 185,
+        "end": 195,
+        "text": "SP-24-1197",
+        "type": "CUSTOMER_NUMBER"
+      },
+      {
+        "start": 236,
+        "end": 258,
+        "text": "Toggenburgerstrasse 15",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 277,
+        "end": 287,
+        "text": "30.11.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 335,
+        "end": 346,
+        "text": "CHF 1'480.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 381,
+        "end": 390,
+        "text": "CHF 920.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 409,
+        "end": 418,
+        "text": "CHF 380.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 426,
+        "end": 437,
+        "text": "CHF 2'780.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 503,
+        "end": 519,
+        "text": "M. Schönenberger",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 0,
+        "end": 3,
+        "text": "Wil",
+        "type": "CITY"
+      },
+      {
+        "start": 5,
+        "end": 15,
+        "text": "03.01.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 26,
+        "end": 39,
+        "text": "Schönenberger",
+        "type": "PERSON"
+      },
+      {
+        "start": 63,
+        "end": 73,
+        "text": "SP-24-1197",
+        "type": "CUSTOMER_NUMBER"
+      },
+      {
+        "start": 242,
+        "end": 252,
+        "text": "01.10.2019",
+        "type": "DATE"
+      },
+      {
+        "start": 285,
+        "end": 306,
+        "text": "Jenifer Paola Tenorio",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

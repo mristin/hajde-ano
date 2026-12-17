@@ -1,0 +1,83 @@
+{
+  "name": "train-n-064",
+  "description": "Short SMS asking for a work certificate, Gastro, Italian. Written by hand, all data is fictional.",
+  "documents": [
+    "Buongiorno sig.ra Pedrazzini, sono Giulia Sassi-Ferrara. Ho finito il 31.10 al Grotto alla Cascina. Il certificato di lavoro non è ancora arrivato e il 20 novembre ho un colloquio a Bellinzona. Me lo può mandare per email? giulia.sassi@bluewin.ch Grazie!"
+  ],
+  "expected": [
+    {
+      "text": "Pedrazzini",
+      "type": "PERSON"
+    },
+    {
+      "text": "Giulia Sassi-Ferrara",
+      "type": "PERSON"
+    },
+    {
+      "text": "31.10",
+      "type": "DATE"
+    },
+    {
+      "text": "Grotto alla Cascina",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "20 novembre",
+      "type": "DATE"
+    },
+    {
+      "text": "Bellinzona",
+      "type": "CITY"
+    },
+    {
+      "text": "giulia.sassi@bluewin.ch",
+      "type": "EMAIL"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 18,
+        "end": 28,
+        "text": "Pedrazzini",
+        "type": "PERSON"
+      },
+      {
+        "start": 35,
+        "end": 55,
+        "text": "Giulia Sassi-Ferrara",
+        "type": "PERSON"
+      },
+      {
+        "start": 70,
+        "end": 75,
+        "text": "31.10",
+        "type": "DATE"
+      },
+      {
+        "start": 79,
+        "end": 98,
+        "text": "Grotto alla Cascina",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 152,
+        "end": 163,
+        "text": "20 novembre",
+        "type": "DATE"
+      },
+      {
+        "start": 182,
+        "end": 192,
+        "text": "Bellinzona",
+        "type": "CITY"
+      },
+      {
+        "start": 223,
+        "end": 246,
+        "text": "giulia.sassi@bluewin.ch",
+        "type": "EMAIL"
+      }
+    ]
+  ]
+}

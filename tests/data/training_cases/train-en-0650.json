@@ -1,0 +1,63 @@
+{
+  "name": "train-en-0650",
+  "description": "Thank-you message after settlement with delivery platform, very short, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "Dear Mr Castelberg, I got the CHF 2,450 from Snackroute today, 14.07.2025. Thank you so much for your help! Fatoumata"
+  ],
+  "expected": [
+    {
+      "text": "Castelberg",
+      "type": "PERSON"
+    },
+    {
+      "text": "CHF 2,450",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Snackroute",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "14.07.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Fatoumata",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 8,
+        "end": 18,
+        "text": "Castelberg",
+        "type": "PERSON"
+      },
+      {
+        "start": 30,
+        "end": 39,
+        "text": "CHF 2,450",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 45,
+        "end": 55,
+        "text": "Snackroute",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 63,
+        "end": 73,
+        "text": "14.07.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 108,
+        "end": 117,
+        "text": "Fatoumata",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

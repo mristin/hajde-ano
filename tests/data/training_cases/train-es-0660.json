@@ -1,0 +1,153 @@
+{
+  "name": "train-es-0660",
+  "description": "Intake form on a rent increase after renovation in Ticino, tenancy, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "FORMULARIO DE PRIMERA CONSULTA\nAssociazione Svizzera Inquilini – sezione Bellinzona\n\nNombre y apellidos: Maribel Sotomayor Arrieta\nFecha de nacimiento: 03.08.1979\nNacionalidad: española\nDirección: Via Lugano 14, 6500 Bellinzona\nTeléfono: 091 825 43 17\nArrendador / administración: Fiduciaria Castelgrande SA\n\nMotivo de la consulta (escrito por la clienta): Despues de cambiar la cocina y el baño me suben el alquiler de CHF 1'050.– a CHF 1'390.– desde el 1.7.2025. La carta llego el 28.04.2025. Durante las obras estuve 5 semanas sin cocina y nadie me rebajó nada. Quiero saber si es legal tanto aumento.\n\nFirma: M. Sotomayor"
+  ],
+  "expected": [
+    {
+      "text": "Associazione Svizzera Inquilini – sezione Bellinzona",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Maribel Sotomayor Arrieta",
+      "type": "PERSON"
+    },
+    {
+      "text": "03.08.1979",
+      "type": "DATE_OF_BIRTH"
+    },
+    {
+      "text": "española",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Via Lugano 14",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "6500",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Bellinzona",
+      "type": "CITY"
+    },
+    {
+      "text": "091 825 43 17",
+      "type": "PHONE"
+    },
+    {
+      "text": "Fiduciaria Castelgrande SA",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "CHF 1'050.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 1'390.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "1.7.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "28.04.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "M. Sotomayor",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 31,
+        "end": 83,
+        "text": "Associazione Svizzera Inquilini – sezione Bellinzona",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 105,
+        "end": 130,
+        "text": "Maribel Sotomayor Arrieta",
+        "type": "PERSON"
+      },
+      {
+        "start": 152,
+        "end": 162,
+        "text": "03.08.1979",
+        "type": "DATE_OF_BIRTH"
+      },
+      {
+        "start": 177,
+        "end": 185,
+        "text": "española",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 197,
+        "end": 210,
+        "text": "Via Lugano 14",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 212,
+        "end": 216,
+        "text": "6500",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 217,
+        "end": 227,
+        "text": "Bellinzona",
+        "type": "CITY"
+      },
+      {
+        "start": 238,
+        "end": 251,
+        "text": "091 825 43 17",
+        "type": "PHONE"
+      },
+      {
+        "start": 281,
+        "end": 307,
+        "text": "Fiduciaria Castelgrande SA",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 420,
+        "end": 431,
+        "text": "CHF 1'050.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 434,
+        "end": 445,
+        "text": "CHF 1'390.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 455,
+        "end": 463,
+        "text": "1.7.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 483,
+        "end": 493,
+        "text": "28.04.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 613,
+        "end": 625,
+        "text": "M. Sotomayor",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

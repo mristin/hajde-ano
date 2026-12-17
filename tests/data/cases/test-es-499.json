@@ -1,0 +1,153 @@
+{
+  "name": "test-es-499",
+  "description": "Union e-mail summarising a labour court appeal outcome to a driver, logistics, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Asunto: Obergericht – buenas noticias\n\nHola Sr. Anselmo Paredes:\n\nEl Obergericht des Kantons Thurgau ha rechazado el recurso de Thurgauer Frischdienst AG contra la sentencia del Bezirksgericht Frauenfeld (Arbeitsgericht) del 12.05.2025. La empresa tiene que pagarle los CHF 7'215.– de horas extra y la indemnización de CHF 3'000.–. La decisión es del 3.11.2025, expediente ZBR.2025.41.\n\nLa empresa puede todavía ir al Bundesgericht, pero lo veo poco probable. Si en 30 días no han pagado, iniciamos la Betreibung.\n\nUn abrazo,\nVirginia Sepúlveda\nUnia Thurgau, 071 626 80 19"
+  ],
+  "expected": [
+    {
+      "text": "Anselmo Paredes",
+      "type": "PERSON"
+    },
+    {
+      "text": "Obergericht des Kantons Thurgau",
+      "type": "COURT"
+    },
+    {
+      "text": "Obergericht",
+      "type": "COURT"
+    },
+    {
+      "text": "Thurgauer Frischdienst AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Bezirksgericht Frauenfeld",
+      "type": "COURT"
+    },
+    {
+      "text": "12.05.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 7'215.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 3'000.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "3.11.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "ZBR.2025.41",
+      "type": "CASE_NUMBER"
+    },
+    {
+      "text": "Bundesgericht",
+      "type": "COURT"
+    },
+    {
+      "text": "Virginia Sepúlveda",
+      "type": "PERSON"
+    },
+    {
+      "text": "Unia Thurgau",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "071 626 80 19",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 8,
+        "end": 19,
+        "text": "Obergericht",
+        "type": "COURT"
+      },
+      {
+        "start": 48,
+        "end": 63,
+        "text": "Anselmo Paredes",
+        "type": "PERSON"
+      },
+      {
+        "start": 69,
+        "end": 100,
+        "text": "Obergericht des Kantons Thurgau",
+        "type": "COURT"
+      },
+      {
+        "start": 128,
+        "end": 153,
+        "text": "Thurgauer Frischdienst AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 178,
+        "end": 203,
+        "text": "Bezirksgericht Frauenfeld",
+        "type": "COURT"
+      },
+      {
+        "start": 225,
+        "end": 235,
+        "text": "12.05.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 270,
+        "end": 281,
+        "text": "CHF 7'215.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 319,
+        "end": 330,
+        "text": "CHF 3'000.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 351,
+        "end": 360,
+        "text": "3.11.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 373,
+        "end": 384,
+        "text": "ZBR.2025.41",
+        "type": "CASE_NUMBER"
+      },
+      {
+        "start": 418,
+        "end": 431,
+        "text": "Bundesgericht",
+        "type": "COURT"
+      },
+      {
+        "start": 526,
+        "end": 544,
+        "text": "Virginia Sepúlveda",
+        "type": "PERSON"
+      },
+      {
+        "start": 545,
+        "end": 557,
+        "text": "Unia Thurgau",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 559,
+        "end": 572,
+        "text": "071 626 80 19",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

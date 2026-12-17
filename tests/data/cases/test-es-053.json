@@ -1,0 +1,241 @@
+{
+  "name": "test-es-053",
+  "description": "Subcontractor chain in office cleaning, unpaid wages, letter from Catholic mission, Reinigung, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Misión Católica de Lengua Española de Basilea\nRheingasse 51, 4058 Basilea\n\nBasilea, 22 de enero de 2025\n\nA la atención de:\nPristina Clean GmbH\nSr. Valmir Rexhepi\nGüterstrasse 140\n4053 Basilea\n\nAsunto: salarios pendientes de la Sra. Nayeli Huarachi Colque\n\nEstimado Sr. Rexhepi:\n\nLe escribimos en nombre de la Sra. Nayeli Huarachi Colque, de nacionalidad boliviana, que limpió para su empresa las oficinas de la Novartis Campus Service AG entre el 4 de noviembre y el 20 de diciembre de 2024. La Sra. Huarachi nos explica que su empresa trabaja como subcontratista de Rheinblick Gebäudereinigung AG y que nunca recibió contrato escrito.\n\nHasta hoy no ha cobrado los salarios de diciembre, en total CHF 2'364.80 netos según sus propias anotaciones. Le rogamos que transfiera este importe a su cuenta IBAN CH71 0077 0254 3318 9024 6 hasta el 7 de febrero de 2025. De lo contrario, nos dirigiremos también a la empresa principal, que según el CCT responde solidariamente.\n\nAtentamente,\nP. Ignacio Lasarte Etxeberria\nMisión Católica"
+  ],
+  "expected": [
+    {
+      "text": "Misión Católica de Lengua Española de Basilea",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Rheingasse 51",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "4058",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Basilea",
+      "type": "CITY"
+    },
+    {
+      "text": "22 de enero de 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Pristina Clean GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Valmir Rexhepi",
+      "type": "PERSON"
+    },
+    {
+      "text": "Güterstrasse 140",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "4053",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Rexhepi",
+      "type": "PERSON"
+    },
+    {
+      "text": "Nayeli Huarachi Colque",
+      "type": "PERSON"
+    },
+    {
+      "text": "boliviana",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Novartis Campus Service AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "4 de noviembre",
+      "type": "DATE"
+    },
+    {
+      "text": "20 de diciembre de 2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Huarachi",
+      "type": "PERSON"
+    },
+    {
+      "text": "Rheinblick Gebäudereinigung AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "CHF 2'364.80",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CH71 0077 0254 3318 9024 6",
+      "type": "IBAN"
+    },
+    {
+      "text": "7 de febrero de 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Ignacio Lasarte Etxeberria",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 45,
+        "text": "Misión Católica de Lengua Española de Basilea",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 46,
+        "end": 59,
+        "text": "Rheingasse 51",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 61,
+        "end": 65,
+        "text": "4058",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 66,
+        "end": 73,
+        "text": "Basilea",
+        "type": "CITY"
+      },
+      {
+        "start": 75,
+        "end": 82,
+        "text": "Basilea",
+        "type": "CITY"
+      },
+      {
+        "start": 84,
+        "end": 103,
+        "text": "22 de enero de 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 123,
+        "end": 142,
+        "text": "Pristina Clean GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 147,
+        "end": 161,
+        "text": "Valmir Rexhepi",
+        "type": "PERSON"
+      },
+      {
+        "start": 162,
+        "end": 178,
+        "text": "Güterstrasse 140",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 179,
+        "end": 183,
+        "text": "4053",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 184,
+        "end": 191,
+        "text": "Basilea",
+        "type": "CITY"
+      },
+      {
+        "start": 232,
+        "end": 254,
+        "text": "Nayeli Huarachi Colque",
+        "type": "PERSON"
+      },
+      {
+        "start": 269,
+        "end": 276,
+        "text": "Rexhepi",
+        "type": "PERSON"
+      },
+      {
+        "start": 314,
+        "end": 336,
+        "text": "Nayeli Huarachi Colque",
+        "type": "PERSON"
+      },
+      {
+        "start": 354,
+        "end": 363,
+        "text": "boliviana",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 411,
+        "end": 437,
+        "text": "Novartis Campus Service AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 447,
+        "end": 461,
+        "text": "4 de noviembre",
+        "type": "DATE"
+      },
+      {
+        "start": 467,
+        "end": 490,
+        "text": "20 de diciembre de 2024",
+        "type": "DATE"
+      },
+      {
+        "start": 500,
+        "end": 508,
+        "text": "Huarachi",
+        "type": "PERSON"
+      },
+      {
+        "start": 567,
+        "end": 597,
+        "text": "Rheinblick Gebäudereinigung AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 697,
+        "end": 709,
+        "text": "CHF 2'364.80",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 803,
+        "end": 829,
+        "text": "CH71 0077 0254 3318 9024 6",
+        "type": "IBAN"
+      },
+      {
+        "start": 839,
+        "end": 859,
+        "text": "7 de febrero de 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 985,
+        "end": 1011,
+        "text": "Ignacio Lasarte Etxeberria",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

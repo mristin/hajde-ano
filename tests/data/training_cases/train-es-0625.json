@@ -1,0 +1,136 @@
+{
+  "name": "train-es-0625",
+  "description": "Delivery platform terms change notice and rider's question, two documents, Logistik, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Notificación de la app (traducción automática al español)\n\nHola, Brayan:\nA partir del 1 de abril de 2025 cambiamos nuestro modelo de remuneración en Lausana. La tarifa por pedido se calculará según la distancia (mín. CHF 4.20). Como socio independiente de Gourmanda Switzerland SA, eres libre de aceptar o rechazar estos cambios. Si continúas conectándote, aceptas las nuevas condiciones.\nEquipo Gourmanda",
+    "Correo de Brayan Steven Lugo Pardo a la asesora del SSP Vaud, 20.03.2025:\n\nHola Sra. Rochat, le reenvío lo que me llegó. Con esto voy a ganar menos de 15 francos la hora. ¿Es legal que lo cambien así? Yo trabajo 45 horas a la semana solo para ellos. Mi número AVS es 756.9013.4428.51 por si lo necesita."
+  ],
+  "expected": [
+    {
+      "text": "Brayan",
+      "type": "PERSON"
+    },
+    {
+      "text": "1 de abril de 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Lausana",
+      "type": "CITY"
+    },
+    {
+      "text": "CHF 4.20",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Gourmanda Switzerland SA",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Gourmanda",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Brayan Steven Lugo Pardo",
+      "type": "PERSON"
+    },
+    {
+      "text": "SSP Vaud",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "20.03.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Rochat",
+      "type": "PERSON"
+    },
+    {
+      "text": "15 francos",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "756.9013.4428.51",
+      "type": "SOCIAL_SECURITY_NUMBER"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 65,
+        "end": 71,
+        "text": "Brayan",
+        "type": "PERSON"
+      },
+      {
+        "start": 86,
+        "end": 104,
+        "text": "1 de abril de 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 149,
+        "end": 156,
+        "text": "Lausana",
+        "type": "CITY"
+      },
+      {
+        "start": 217,
+        "end": 225,
+        "text": "CHF 4.20",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 256,
+        "end": 280,
+        "text": "Gourmanda Switzerland SA",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 396,
+        "end": 405,
+        "text": "Gourmanda",
+        "type": "ORGANIZATION"
+      }
+    ],
+    [
+      {
+        "start": 10,
+        "end": 34,
+        "text": "Brayan Steven Lugo Pardo",
+        "type": "PERSON"
+      },
+      {
+        "start": 52,
+        "end": 60,
+        "text": "SSP Vaud",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 62,
+        "end": 72,
+        "text": "20.03.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 85,
+        "end": 91,
+        "text": "Rochat",
+        "type": "PERSON"
+      },
+      {
+        "start": 151,
+        "end": 161,
+        "text": "15 francos",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 267,
+        "end": 283,
+        "text": "756.9013.4428.51",
+        "type": "SOCIAL_SECURITY_NUMBER"
+      }
+    ]
+  ]
+}

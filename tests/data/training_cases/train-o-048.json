@@ -1,0 +1,73 @@
+{
+  "name": "train-o-048",
+  "description": "Spanish-German message from cook asking counsellor about Erstreckung, imperfect German, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "Hola Señora Wyss, soy Javier Antonio Riquelme Aranda de la consulta del martes. Ich habe jetzt Brief bekommen mit Formular vom Kanton, Kündigung Wohnung auf 30.4. Wohnung ist von Gasthof Sarnersee-Ufer wo ich Koch war. Sie haben gesagt Erstreckung ist möglich, wie lange ich habe Zeit für das? Brief ist gekommen am 22. Januar. Muchas gracias, Javier"
+  ],
+  "expected": [
+    {
+      "text": "Wyss",
+      "type": "PERSON"
+    },
+    {
+      "text": "Javier Antonio Riquelme Aranda",
+      "type": "PERSON"
+    },
+    {
+      "text": "30.4.",
+      "type": "DATE"
+    },
+    {
+      "text": "Gasthof Sarnersee-Ufer",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "22. Januar",
+      "type": "DATE"
+    },
+    {
+      "text": "Javier",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 12,
+        "end": 16,
+        "text": "Wyss",
+        "type": "PERSON"
+      },
+      {
+        "start": 22,
+        "end": 52,
+        "text": "Javier Antonio Riquelme Aranda",
+        "type": "PERSON"
+      },
+      {
+        "start": 157,
+        "end": 162,
+        "text": "30.4.",
+        "type": "DATE"
+      },
+      {
+        "start": 179,
+        "end": 201,
+        "text": "Gasthof Sarnersee-Ufer",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 316,
+        "end": 326,
+        "text": "22. Januar",
+        "type": "DATE"
+      },
+      {
+        "start": 344,
+        "end": 350,
+        "text": "Javier",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

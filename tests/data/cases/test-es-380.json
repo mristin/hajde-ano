@@ -1,0 +1,103 @@
+{
+  "name": "test-es-380",
+  "description": "Brief file note on cherry picker without contract, Spanish, harvest. Written by hand, all data is fictional.",
+  "documents": [
+    "Nota telefónica 03.07.2024 – llamó Yolanda Quisbert (boliviana). Recoge cerezas en Hof Vögtli, Hochwald SO, desde el 17.06. Sin contrato, pagan 18 francos la hora en efectivo. Pide saber si tiene seguro de accidentes. Devolver llamada: 077 913 48 26. – E. Bärtschi"
+  ],
+  "expected": [
+    {
+      "text": "03.07.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Yolanda Quisbert",
+      "type": "PERSON"
+    },
+    {
+      "text": "boliviana",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Hof Vögtli",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Hochwald SO",
+      "type": "CITY"
+    },
+    {
+      "text": "17.06.",
+      "type": "DATE"
+    },
+    {
+      "text": "18 francos",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "077 913 48 26",
+      "type": "PHONE"
+    },
+    {
+      "text": "E. Bärtschi",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 16,
+        "end": 26,
+        "text": "03.07.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 35,
+        "end": 51,
+        "text": "Yolanda Quisbert",
+        "type": "PERSON"
+      },
+      {
+        "start": 53,
+        "end": 62,
+        "text": "boliviana",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 83,
+        "end": 93,
+        "text": "Hof Vögtli",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 95,
+        "end": 106,
+        "text": "Hochwald SO",
+        "type": "CITY"
+      },
+      {
+        "start": 117,
+        "end": 123,
+        "text": "17.06.",
+        "type": "DATE"
+      },
+      {
+        "start": 144,
+        "end": 154,
+        "text": "18 francos",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 236,
+        "end": 249,
+        "text": "077 913 48 26",
+        "type": "PHONE"
+      },
+      {
+        "start": 253,
+        "end": 264,
+        "text": "E. Bärtschi",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

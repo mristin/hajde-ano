@@ -1,0 +1,83 @@
+{
+  "name": "train-en-0076",
+  "description": "Cleaner asks former household employer for a work certificate, e-mail, Hauswirtschaft, English. Written by hand, all data is fictional.",
+  "documents": [
+    "Dear Mrs Etter-Grob,\n\nI worked for you from 2019 until 31.05.2025 as cleaner in your house. I am now applying for a job with Hygienix Spitalreinigung AG and they ask for a work certificate. I asked you two times by phone but nothing came. Please could you send the certificate to my new address: Feldeggstrasse 70, 8008 Zürich.\n\nThank you very much and best wishes to your family.\nNokuthula Moyo-Dube"
+  ],
+  "expected": [
+    {
+      "text": "Etter-Grob",
+      "type": "PERSON"
+    },
+    {
+      "text": "31.05.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Hygienix Spitalreinigung AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Feldeggstrasse 70",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "8008",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Zürich",
+      "type": "CITY"
+    },
+    {
+      "text": "Nokuthula Moyo-Dube",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 9,
+        "end": 19,
+        "text": "Etter-Grob",
+        "type": "PERSON"
+      },
+      {
+        "start": 55,
+        "end": 65,
+        "text": "31.05.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 125,
+        "end": 152,
+        "text": "Hygienix Spitalreinigung AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 296,
+        "end": 313,
+        "text": "Feldeggstrasse 70",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 315,
+        "end": 319,
+        "text": "8008",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 320,
+        "end": 326,
+        "text": "Zürich",
+        "type": "CITY"
+      },
+      {
+        "start": 381,
+        "end": 400,
+        "text": "Nokuthula Moyo-Dube",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

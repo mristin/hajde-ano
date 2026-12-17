@@ -1,0 +1,254 @@
+{
+  "name": "train-en-0574",
+  "description": "Office cleaner's wage seizure, letter from the debt collection office in English translation, plus client e-mail. Written by hand, all data is fictional.",
+  "documents": [
+    "Betreibungsamt Basel-Stadt\nAeschenvorstadt 56, 4051 Basel\n(English translation provided by the Sozialberatung)\n\nNotice of wage seizure – Pfändungsurkunde\nDebtor: Mr Abdullahi Warsame Hirsi, Hammerstrasse 32, 4058 Basel\nCreditor: Kredifix Finanz AG\nSeizure no. 22114587, Betreibung no. 24-31877\n\nYour employer, Reinigungsteam Dreiland GmbH, is instructed to transfer from your monthly wage every amount above CHF 2,460.– (minimum living amount) to the Betreibungsamt Basel-Stadt from 1 March 2025 until the debt of CHF 6,812.45 including costs is paid.\n\nBasel, 12 February 2025",
+    "From: abdullahi.hirsi@bluewin.ch\nTo: sozialberatung@heks-basel.ch\nHello Ms Zurbriggen, I got this letter. My rent is CHF 1,350 and I pay alone for my two kids, Dreiland pays me CHF 3,600 netto. How can I live? Also the minimum, they did not count the children. Please help, Abdullahi"
+  ],
+  "expected": [
+    {
+      "text": "Betreibungsamt Basel-Stadt",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "Aeschenvorstadt 56",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "4051",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Abdullahi Warsame Hirsi",
+      "type": "PERSON"
+    },
+    {
+      "text": "Hammerstrasse 32",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "4058",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Basel",
+      "type": "CITY"
+    },
+    {
+      "text": "Kredifix Finanz AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "22114587",
+      "type": "DEBT_COLLECTION_REF"
+    },
+    {
+      "text": "24-31877",
+      "type": "DEBT_COLLECTION_REF"
+    },
+    {
+      "text": "Reinigungsteam Dreiland GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "CHF 2,460.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "1 March 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 6,812.45",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "12 February 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "abdullahi.hirsi@bluewin.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "sozialberatung@heks-basel.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "Zurbriggen",
+      "type": "PERSON"
+    },
+    {
+      "text": "CHF 1,350",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Dreiland",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "CHF 3,600",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Abdullahi",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 26,
+        "text": "Betreibungsamt Basel-Stadt",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 27,
+        "end": 45,
+        "text": "Aeschenvorstadt 56",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 47,
+        "end": 51,
+        "text": "4051",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 52,
+        "end": 57,
+        "text": "Basel",
+        "type": "CITY"
+      },
+      {
+        "start": 165,
+        "end": 188,
+        "text": "Abdullahi Warsame Hirsi",
+        "type": "PERSON"
+      },
+      {
+        "start": 190,
+        "end": 206,
+        "text": "Hammerstrasse 32",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 208,
+        "end": 212,
+        "text": "4058",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 213,
+        "end": 218,
+        "text": "Basel",
+        "type": "CITY"
+      },
+      {
+        "start": 229,
+        "end": 247,
+        "text": "Kredifix Finanz AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 260,
+        "end": 268,
+        "text": "22114587",
+        "type": "DEBT_COLLECTION_REF"
+      },
+      {
+        "start": 285,
+        "end": 293,
+        "text": "24-31877",
+        "type": "DEBT_COLLECTION_REF"
+      },
+      {
+        "start": 310,
+        "end": 338,
+        "text": "Reinigungsteam Dreiland GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 408,
+        "end": 419,
+        "text": "CHF 2,460.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 451,
+        "end": 477,
+        "text": "Betreibungsamt Basel-Stadt",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 483,
+        "end": 495,
+        "text": "1 March 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 514,
+        "end": 526,
+        "text": "CHF 6,812.45",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 553,
+        "end": 558,
+        "text": "Basel",
+        "type": "CITY"
+      },
+      {
+        "start": 560,
+        "end": 576,
+        "text": "12 February 2025",
+        "type": "DATE"
+      }
+    ],
+    [
+      {
+        "start": 6,
+        "end": 32,
+        "text": "abdullahi.hirsi@bluewin.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 37,
+        "end": 65,
+        "text": "sozialberatung@heks-basel.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 75,
+        "end": 85,
+        "text": "Zurbriggen",
+        "type": "PERSON"
+      },
+      {
+        "start": 117,
+        "end": 126,
+        "text": "CHF 1,350",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 160,
+        "end": 168,
+        "text": "Dreiland",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 177,
+        "end": 186,
+        "text": "CHF 3,600",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 274,
+        "end": 283,
+        "text": "Abdullahi",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

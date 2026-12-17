@@ -1,0 +1,165 @@
+{
+  "name": "test-es-302-ch",
+  "description": "WhatsApp chat of a nanny dismissed without notice by Zurich family, domestic work, Spanish. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "[09:12] Daniela Restrepo: hola Sr. Ospina buenos dias, perdone que le escriba tan temprano\n[09:12] Daniela Restrepo: la señora Furrer me dijo ayer q no vuelva mas, q ya no necesitan niñera\n[09:13] Daniela Restrepo: sin aviso ni nada, yo cuidaba a los niños desde el 1 de septiembre\n[09:20] Hernan Ospina (Unia): Buenos días Daniela. ¿Tiene contrato escrito? ¿Cuánto le pagaban?\n[09:24] Daniela Restrepo: no hay contrato, me pagaban 22 francos la hora en efectivo, 25 horas por semana\n[09:25] Daniela Restrepo: y me deben todavia lo de octubre, como 2200 francos\n[09:31] Hernan Ospina (Unia): Venga el jueves a la oficina en Zúrich, Strassburgstrasse 11. Traiga mensajes con la Sra. Furrer y lo que haya anotado de horas."
+  ],
+  "expected": [
+    {
+      "text": "Daniela Restrepo",
+      "type": "PERSON"
+    },
+    {
+      "text": "Ospina",
+      "type": "PERSON"
+    },
+    {
+      "text": "Furrer",
+      "type": "PERSON"
+    },
+    {
+      "text": "1 de septiembre",
+      "type": "DATE"
+    },
+    {
+      "text": "Hernan Ospina",
+      "type": "PERSON"
+    },
+    {
+      "text": "Unia",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Daniela",
+      "type": "PERSON"
+    },
+    {
+      "text": "22 francos",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "2200 francos",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Zúrich",
+      "type": "CITY"
+    },
+    {
+      "text": "Strassburgstrasse 11",
+      "type": "ADDRESS"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 8,
+        "end": 24,
+        "text": "Daniela Restrepo",
+        "type": "PERSON"
+      },
+      {
+        "start": 35,
+        "end": 41,
+        "text": "Ospina",
+        "type": "PERSON"
+      },
+      {
+        "start": 99,
+        "end": 115,
+        "text": "Daniela Restrepo",
+        "type": "PERSON"
+      },
+      {
+        "start": 127,
+        "end": 133,
+        "text": "Furrer",
+        "type": "PERSON"
+      },
+      {
+        "start": 197,
+        "end": 213,
+        "text": "Daniela Restrepo",
+        "type": "PERSON"
+      },
+      {
+        "start": 266,
+        "end": 281,
+        "text": "1 de septiembre",
+        "type": "DATE"
+      },
+      {
+        "start": 290,
+        "end": 303,
+        "text": "Hernan Ospina",
+        "type": "PERSON"
+      },
+      {
+        "start": 305,
+        "end": 309,
+        "text": "Unia",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 324,
+        "end": 331,
+        "text": "Daniela",
+        "type": "PERSON"
+      },
+      {
+        "start": 386,
+        "end": 402,
+        "text": "Daniela Restrepo",
+        "type": "PERSON"
+      },
+      {
+        "start": 432,
+        "end": 442,
+        "text": "22 francos",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 492,
+        "end": 508,
+        "text": "Daniela Restrepo",
+        "type": "PERSON"
+      },
+      {
+        "start": 549,
+        "end": 561,
+        "text": "2200 francos",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 570,
+        "end": 583,
+        "text": "Hernan Ospina",
+        "type": "PERSON"
+      },
+      {
+        "start": 585,
+        "end": 589,
+        "text": "Unia",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 624,
+        "end": 630,
+        "text": "Zúrich",
+        "type": "CITY"
+      },
+      {
+        "start": 632,
+        "end": 652,
+        "text": "Strassburgstrasse 11",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 682,
+        "end": 688,
+        "text": "Furrer",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

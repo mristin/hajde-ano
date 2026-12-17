@@ -1,0 +1,115 @@
+{
+  "name": "train-es-0302",
+  "description": "WhatsApp chat of a nanny with her employer family about unpaid overtime, domestic work, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "[09/10/2024 21:14] Yesenia: buenas noches señora, perdone que le escriba tan tarde. este mes trabaje 4 sabados con los niños y en el sueldo no aparece nada\n[09/10/2024 21:30] Claudine Rochat: Bonsoir Yesenia, les samedis étaient compris dans le forfait, on en avait parlé\n[09/10/2024 21:33] Yesenia: no señora, usted me dijo que los sabados se pagan aparte 25 francos la hora\n[09/10/2024 21:41] Claudine Rochat: On en parle demain avec mon mari. Bonne nuit\n[10/10/2024 08:02] Yesenia: ok gracias. son 32 horas, o sea 800 francos"
+  ],
+  "expected": [
+    {
+      "text": "09/10/2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Yesenia",
+      "type": "PERSON"
+    },
+    {
+      "text": "Claudine Rochat",
+      "type": "PERSON"
+    },
+    {
+      "text": "25 francos",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "10/10/2024",
+      "type": "DATE"
+    },
+    {
+      "text": "800 francos",
+      "type": "AMOUNT"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 1,
+        "end": 11,
+        "text": "09/10/2024",
+        "type": "DATE"
+      },
+      {
+        "start": 19,
+        "end": 26,
+        "text": "Yesenia",
+        "type": "PERSON"
+      },
+      {
+        "start": 157,
+        "end": 167,
+        "text": "09/10/2024",
+        "type": "DATE"
+      },
+      {
+        "start": 175,
+        "end": 190,
+        "text": "Claudine Rochat",
+        "type": "PERSON"
+      },
+      {
+        "start": 200,
+        "end": 207,
+        "text": "Yesenia",
+        "type": "PERSON"
+      },
+      {
+        "start": 273,
+        "end": 283,
+        "text": "09/10/2024",
+        "type": "DATE"
+      },
+      {
+        "start": 291,
+        "end": 298,
+        "text": "Yesenia",
+        "type": "PERSON"
+      },
+      {
+        "start": 357,
+        "end": 367,
+        "text": "25 francos",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 377,
+        "end": 387,
+        "text": "09/10/2024",
+        "type": "DATE"
+      },
+      {
+        "start": 395,
+        "end": 410,
+        "text": "Claudine Rochat",
+        "type": "PERSON"
+      },
+      {
+        "start": 458,
+        "end": 468,
+        "text": "10/10/2024",
+        "type": "DATE"
+      },
+      {
+        "start": 476,
+        "end": 483,
+        "text": "Yesenia",
+        "type": "PERSON"
+      },
+      {
+        "start": 517,
+        "end": 528,
+        "text": "800 francos",
+        "type": "AMOUNT"
+      }
+    ]
+  ]
+}

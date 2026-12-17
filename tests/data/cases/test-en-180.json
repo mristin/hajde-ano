@@ -1,0 +1,161 @@
+{
+  "name": "test-en-180",
+  "description": "Three documents: notice of a service flat, tenant's objection, and union note, English, Reinigung. Written by hand, all data is fictional.",
+  "documents": [
+    "Dear Ms Shrestha\n\nYour cleaning contract ends on 28 February 2026. We therefore ask you to leave the studio at Pilatusstrasse 44, 6003 Luzern, on the same date.\n\nKind regards\nSpiegelglanz Reusstal AG\nFranziska Amrein",
+    "Dear Ms Amrein\n\nI do not agree. My lease for the studio says notice is three months, to the end of a month, with the official form. I did not receive any form. I will stay and pay the rent of CHF 1,090 as usual.\n\nKind regards\nSunita Shrestha",
+    "Note Unia Zentralschweiz, 16.02.2026: Ms Shrestha's objection is correct. Lease runs at least until 31.05.2026 even with a valid notice now. Follow up with Amrein if they insist."
+  ],
+  "expected": [
+    {
+      "text": "Shrestha",
+      "type": "PERSON"
+    },
+    {
+      "text": "28 February 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Pilatusstrasse 44",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "6003",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Luzern",
+      "type": "CITY"
+    },
+    {
+      "text": "Spiegelglanz Reusstal AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Franziska Amrein",
+      "type": "PERSON"
+    },
+    {
+      "text": "Amrein",
+      "type": "PERSON"
+    },
+    {
+      "text": "CHF 1,090",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Sunita Shrestha",
+      "type": "PERSON"
+    },
+    {
+      "text": "Unia Zentralschweiz",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "16.02.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "31.05.2026",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 8,
+        "end": 16,
+        "text": "Shrestha",
+        "type": "PERSON"
+      },
+      {
+        "start": 49,
+        "end": 65,
+        "text": "28 February 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 111,
+        "end": 128,
+        "text": "Pilatusstrasse 44",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 130,
+        "end": 134,
+        "text": "6003",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 135,
+        "end": 141,
+        "text": "Luzern",
+        "type": "CITY"
+      },
+      {
+        "start": 175,
+        "end": 199,
+        "text": "Spiegelglanz Reusstal AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 200,
+        "end": 216,
+        "text": "Franziska Amrein",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 8,
+        "end": 14,
+        "text": "Amrein",
+        "type": "PERSON"
+      },
+      {
+        "start": 192,
+        "end": 201,
+        "text": "CHF 1,090",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 226,
+        "end": 241,
+        "text": "Sunita Shrestha",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 5,
+        "end": 24,
+        "text": "Unia Zentralschweiz",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 26,
+        "end": 36,
+        "text": "16.02.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 41,
+        "end": 49,
+        "text": "Shrestha",
+        "type": "PERSON"
+      },
+      {
+        "start": 100,
+        "end": 110,
+        "text": "31.05.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 156,
+        "end": 162,
+        "text": "Amrein",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

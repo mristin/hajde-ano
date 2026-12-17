@@ -1,0 +1,123 @@
+{
+  "name": "test-es-060",
+  "description": "Counsellor e-mail to client about holiday pay included in hourly wage, Reinigung, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Hola Carmen:\n\nHe revisado las nóminas que me mandaste de Hygiaclean SA. En todas pone «salario por hora CHF 22.40, vacaciones incluidas», pero no indica cuánto es el suplemento de vacaciones. Eso no es válido: tiene que figurar por separado en el contrato y en cada nómina. Como no figura, puedes reclamar las vacaciones de los últimos años.\n\nCon 22 días hábiles al año serían aproximadamente CHF 1'750.– por año. Lo hablamos el jueves 16 de enero a las 18 h en la oficina de la Rue de Carouge 22, en Ginebra. Trae, si puedes, el contrato y la carta del Sr. Moret.\n\nUn abrazo,\nBeatriz Olmedo\nSIT – Syndicat interprofessionnel de travailleuses et travailleurs"
+  ],
+  "expected": [
+    {
+      "text": "Carmen",
+      "type": "PERSON"
+    },
+    {
+      "text": "Hygiaclean SA",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "CHF 22.40",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 1'750.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "16 de enero",
+      "type": "DATE"
+    },
+    {
+      "text": "Rue de Carouge 22",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "Ginebra",
+      "type": "CITY"
+    },
+    {
+      "text": "Moret",
+      "type": "PERSON"
+    },
+    {
+      "text": "Beatriz Olmedo",
+      "type": "PERSON"
+    },
+    {
+      "text": "SIT",
+      "type": "ORG_ABBREVIATION"
+    },
+    {
+      "text": "Syndicat interprofessionnel de travailleuses et travailleurs",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 5,
+        "end": 11,
+        "text": "Carmen",
+        "type": "PERSON"
+      },
+      {
+        "start": 57,
+        "end": 70,
+        "text": "Hygiaclean SA",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 104,
+        "end": 113,
+        "text": "CHF 22.40",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 393,
+        "end": 404,
+        "text": "CHF 1'750.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 436,
+        "end": 447,
+        "text": "16 de enero",
+        "type": "DATE"
+      },
+      {
+        "start": 479,
+        "end": 496,
+        "text": "Rue de Carouge 22",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 501,
+        "end": 508,
+        "text": "Ginebra",
+        "type": "CITY"
+      },
+      {
+        "start": 558,
+        "end": 563,
+        "text": "Moret",
+        "type": "PERSON"
+      },
+      {
+        "start": 577,
+        "end": 591,
+        "text": "Beatriz Olmedo",
+        "type": "PERSON"
+      },
+      {
+        "start": 592,
+        "end": 595,
+        "text": "SIT",
+        "type": "ORG_ABBREVIATION"
+      },
+      {
+        "start": 598,
+        "end": 658,
+        "text": "Syndicat interprofessionnel de travailleuses et travailleurs",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

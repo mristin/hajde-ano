@@ -1,0 +1,136 @@
+{
+  "name": "test-es-108-ch",
+  "description": "E-mail from a counsellor to a courier on bogus self-employment, reply of the courier, Spanish, Logistik. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "Asunto: Tu situación con Rapidobox\n\nHola Sebastian:\n\nHe revisado el \"contrato de colaboración\" que firmaste con Rapidobox Sàrl en Ginebra. Aunque te llaman autónomo, la empresa fija tus rutas, horarios y te obliga a llevar su uniforme. Eso indica un contrato de trabajo. Te recomiendo pedir a la Caisse cantonale genevoise de compensation una decisión sobre tu estatus.\n\nUn saludo,\nMathilde Pochon-Rey\nSIT – Syndicat interprofessionnel de travailleuses et travailleurs",
+    "Hola Mathilde, gracias. Ya mandé la carta. Desde el 02/12/2024 no me dan rutas, creo que es por eso. Me deben las dos últimas semanas, unos 1.100 francos. Sebastian Ocampo"
+  ],
+  "expected": [
+    {
+      "text": "Rapidobox",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Sebastian",
+      "type": "PERSON"
+    },
+    {
+      "text": "Rapidobox Sàrl",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Ginebra",
+      "type": "CITY"
+    },
+    {
+      "text": "Caisse cantonale genevoise de compensation",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "Mathilde Pochon-Rey",
+      "type": "PERSON"
+    },
+    {
+      "text": "SIT",
+      "type": "ORG_ABBREVIATION"
+    },
+    {
+      "text": "Syndicat interprofessionnel de travailleuses et travailleurs",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Mathilde",
+      "type": "PERSON"
+    },
+    {
+      "text": "02/12/2024",
+      "type": "DATE"
+    },
+    {
+      "text": "1.100 francos",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Sebastian Ocampo",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 25,
+        "end": 34,
+        "text": "Rapidobox",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 41,
+        "end": 50,
+        "text": "Sebastian",
+        "type": "PERSON"
+      },
+      {
+        "start": 112,
+        "end": 126,
+        "text": "Rapidobox Sàrl",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 130,
+        "end": 137,
+        "text": "Ginebra",
+        "type": "CITY"
+      },
+      {
+        "start": 296,
+        "end": 338,
+        "text": "Caisse cantonale genevoise de compensation",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 382,
+        "end": 401,
+        "text": "Mathilde Pochon-Rey",
+        "type": "PERSON"
+      },
+      {
+        "start": 402,
+        "end": 405,
+        "text": "SIT",
+        "type": "ORG_ABBREVIATION"
+      },
+      {
+        "start": 408,
+        "end": 468,
+        "text": "Syndicat interprofessionnel de travailleuses et travailleurs",
+        "type": "ORGANIZATION"
+      }
+    ],
+    [
+      {
+        "start": 5,
+        "end": 13,
+        "text": "Mathilde",
+        "type": "PERSON"
+      },
+      {
+        "start": 52,
+        "end": 62,
+        "text": "02/12/2024",
+        "type": "DATE"
+      },
+      {
+        "start": 140,
+        "end": 153,
+        "text": "1.100 francos",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 155,
+        "end": 171,
+        "text": "Sebastian Ocampo",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

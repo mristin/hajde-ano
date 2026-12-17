@@ -1,0 +1,103 @@
+{
+  "name": "train-es-0395",
+  "description": "Road construction worker's working time over the limit in summer, timesheet complaint email, Spanish, construction. Written by hand, all data is fictional.",
+  "documents": [
+    "De: Edwin Caicedo <edwin.caicedo.r@hotmail.com>\nPara: info.mendrisio@ocst.ch\nFecha: 29/07/2025\n\nBuenas, trabajo en asfaltado para Pavimentazioni Vedeggio SA en la autopista cerca de Mendrisio. En julio hicimos turnos de 11 y 12 horas con calor y solo nos pagan 9 horas por día, lo demás dicen que es \"tiempo de viaje\" desde el depósito de Taverne. ¿El viaje no es trabajo? El capataz, Sig. Mattia Ghisletta, dice que así lo hacen todos.\nEdwin"
+  ],
+  "expected": [
+    {
+      "text": "Edwin Caicedo",
+      "type": "PERSON"
+    },
+    {
+      "text": "edwin.caicedo.r@hotmail.com",
+      "type": "EMAIL"
+    },
+    {
+      "text": "info.mendrisio@ocst.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "29/07/2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Pavimentazioni Vedeggio SA",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Mendrisio",
+      "type": "CITY"
+    },
+    {
+      "text": "Taverne",
+      "type": "CITY"
+    },
+    {
+      "text": "Mattia Ghisletta",
+      "type": "PERSON"
+    },
+    {
+      "text": "Edwin",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 4,
+        "end": 17,
+        "text": "Edwin Caicedo",
+        "type": "PERSON"
+      },
+      {
+        "start": 19,
+        "end": 46,
+        "text": "edwin.caicedo.r@hotmail.com",
+        "type": "EMAIL"
+      },
+      {
+        "start": 54,
+        "end": 76,
+        "text": "info.mendrisio@ocst.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 84,
+        "end": 94,
+        "text": "29/07/2025",
+        "type": "DATE"
+      },
+      {
+        "start": 130,
+        "end": 156,
+        "text": "Pavimentazioni Vedeggio SA",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 182,
+        "end": 191,
+        "text": "Mendrisio",
+        "type": "CITY"
+      },
+      {
+        "start": 339,
+        "end": 346,
+        "text": "Taverne",
+        "type": "CITY"
+      },
+      {
+        "start": 390,
+        "end": 406,
+        "text": "Mattia Ghisletta",
+        "type": "PERSON"
+      },
+      {
+        "start": 437,
+        "end": 442,
+        "text": "Edwin",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

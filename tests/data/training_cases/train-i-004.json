@@ -1,0 +1,73 @@
+{
+  "name": "train-i-004",
+  "description": "Short SMS about deposit not returned after leaving staff room, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "Hallo Herr Odermatt, ich bin seit 31.8. weg aus dem Zimmer über der Pizzeria Da Corrado, alles sauber gemacht. Wann bekomme ich die Kaution Fr. 900.- zurück? Ist jetzt 2 Monate. Gruss Thiago Moreira Saldanha, 076 331 08 52"
+  ],
+  "expected": [
+    {
+      "text": "Odermatt",
+      "type": "PERSON"
+    },
+    {
+      "text": "31.8.",
+      "type": "DATE"
+    },
+    {
+      "text": "Pizzeria Da Corrado",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Fr. 900.-",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Thiago Moreira Saldanha",
+      "type": "PERSON"
+    },
+    {
+      "text": "076 331 08 52",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 11,
+        "end": 19,
+        "text": "Odermatt",
+        "type": "PERSON"
+      },
+      {
+        "start": 34,
+        "end": 39,
+        "text": "31.8.",
+        "type": "DATE"
+      },
+      {
+        "start": 68,
+        "end": 87,
+        "text": "Pizzeria Da Corrado",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 140,
+        "end": 149,
+        "text": "Fr. 900.-",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 184,
+        "end": 207,
+        "text": "Thiago Moreira Saldanha",
+        "type": "PERSON"
+      },
+      {
+        "start": 209,
+        "end": 222,
+        "text": "076 331 08 52",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

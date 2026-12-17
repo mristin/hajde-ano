@@ -1,0 +1,163 @@
+{
+  "name": "test-es-478",
+  "description": "Form-like intake for a tenancy conciliation request filled in with a counsellor, cleaning, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "FORMULARIO DE ADMISIÓN – Servicio de asesoramiento jurídico, Pfarrei St. Anton Wettingen\n\nNombre: Rocío del Carmen Saavedra Lillo\nFecha de nacimiento: 03.09.1975\nNacionalidad: chilena\nDirección: Landstrasse 102, 5430 Wettingen\nTeléfono: 077 819 34 50\nCorreo: rociosaavedra75@bluewin.ch\nEmpleador / arrendador: Reinigungsteam Limmatspitz GmbH (piso de empresa)\nAlquiler mensual: CHF 1'180.–\nProblema: reparación de humedad pedida desde el 15.10.2024, nada hecho; quiere consignar el alquiler.\nAutoridad: Schlichtungsbehörde Mietrecht Bezirk Baden\nAtendido por: Ximena Robledo, 11.12.2024"
+  ],
+  "expected": [
+    {
+      "text": "Pfarrei St. Anton Wettingen",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Rocío del Carmen Saavedra Lillo",
+      "type": "PERSON"
+    },
+    {
+      "text": "03.09.1975",
+      "type": "DATE_OF_BIRTH"
+    },
+    {
+      "text": "chilena",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Landstrasse 102",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "5430",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Wettingen",
+      "type": "CITY"
+    },
+    {
+      "text": "077 819 34 50",
+      "type": "PHONE"
+    },
+    {
+      "text": "rociosaavedra75@bluewin.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "Reinigungsteam Limmatspitz GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "CHF 1'180.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "15.10.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Schlichtungsbehörde Mietrecht Bezirk Baden",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "Ximena Robledo",
+      "type": "PERSON"
+    },
+    {
+      "text": "11.12.2024",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 61,
+        "end": 88,
+        "text": "Pfarrei St. Anton Wettingen",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 98,
+        "end": 129,
+        "text": "Rocío del Carmen Saavedra Lillo",
+        "type": "PERSON"
+      },
+      {
+        "start": 151,
+        "end": 161,
+        "text": "03.09.1975",
+        "type": "DATE_OF_BIRTH"
+      },
+      {
+        "start": 176,
+        "end": 183,
+        "text": "chilena",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 195,
+        "end": 210,
+        "text": "Landstrasse 102",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 212,
+        "end": 216,
+        "text": "5430",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 217,
+        "end": 226,
+        "text": "Wettingen",
+        "type": "CITY"
+      },
+      {
+        "start": 237,
+        "end": 250,
+        "text": "077 819 34 50",
+        "type": "PHONE"
+      },
+      {
+        "start": 259,
+        "end": 285,
+        "text": "rociosaavedra75@bluewin.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 310,
+        "end": 341,
+        "text": "Reinigungsteam Limmatspitz GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 378,
+        "end": 389,
+        "text": "CHF 1'180.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 438,
+        "end": 448,
+        "text": "15.10.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 503,
+        "end": 545,
+        "text": "Schlichtungsbehörde Mietrecht Bezirk Baden",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 560,
+        "end": 574,
+        "text": "Ximena Robledo",
+        "type": "PERSON"
+      },
+      {
+        "start": 576,
+        "end": 586,
+        "text": "11.12.2024",
+        "type": "DATE"
+      }
+    ]
+  ]
+}

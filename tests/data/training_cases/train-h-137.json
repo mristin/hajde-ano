@@ -1,0 +1,81 @@
+{
+  "name": "train-h-137",
+  "description": "Messenger chat offering undeclared chalet cleaning, French. Written by hand, all data is fictional.",
+  "documents": [
+    "Chat Facebook Messenger, 11.04.2026\n\nRukiye: Bonjour vous cherchez toujours femme de ménage pour les appartements à Crans-Montana?\nMarc-Antoine Berthod: oui, 3 chalets, chaque samedi. 20.- de l'heure cash, pas de papiers nécessaires 😉\nRukiye: c'est pas déclaré? et si je tombe?\nMarc-Antoine Berthod: tout le monde fait comme ça ici. Vous voulez ou pas?\nRukiye: je réfléchis merci"
+  ],
+  "expected": [
+    {
+      "text": "11.04.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Rukiye",
+      "type": "PERSON"
+    },
+    {
+      "text": "Crans-Montana",
+      "type": "CITY"
+    },
+    {
+      "text": "Marc-Antoine Berthod",
+      "type": "PERSON"
+    },
+    {
+      "text": "20.-",
+      "type": "AMOUNT"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 25,
+        "end": 35,
+        "text": "11.04.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 37,
+        "end": 43,
+        "text": "Rukiye",
+        "type": "PERSON"
+      },
+      {
+        "start": 116,
+        "end": 129,
+        "text": "Crans-Montana",
+        "type": "CITY"
+      },
+      {
+        "start": 131,
+        "end": 151,
+        "text": "Marc-Antoine Berthod",
+        "type": "PERSON"
+      },
+      {
+        "start": 184,
+        "end": 188,
+        "text": "20.-",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 235,
+        "end": 241,
+        "text": "Rukiye",
+        "type": "PERSON"
+      },
+      {
+        "start": 278,
+        "end": 298,
+        "text": "Marc-Antoine Berthod",
+        "type": "PERSON"
+      },
+      {
+        "start": 353,
+        "end": 359,
+        "text": "Rukiye",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

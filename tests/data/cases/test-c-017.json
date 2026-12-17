@@ -1,0 +1,214 @@
+{
+  "name": "test-c-017",
+  "description": "Early eviction from a staff room before contract end, Gastro, Crans-Montana, French. Written by hand, all data is fictional.",
+  "documents": [
+    "De: begona.urrutia@example.es\nÀ: permanence@asloca-vs.example.ch\nObjet: chambre du personnel, on me met dehors\n\nBonjour, je m'appelle Begoña Urrutia Lasa, je suis espagnole et je travaille comme commis de cuisine à l'Hôtel des Bisses à Crans-Montana depuis le 5 décembre 2024. L'hôtel appartient à la société Haut-Plateau Hôtellerie SA. Je loue une chambre du personnel à la rue du Prado 12, on me retient 480 francs par mois sur le salaire. Le 3 mars le chef du personnel, M. Bagnoud, m'a dit que la saison finit plus tôt à cause du manque de neige et que je dois quitter la chambre le 10 mars. Mais mon contrat est jusqu'au 13 avril 2025. Je n'ai nulle part où aller. Est-ce qu'il peut faire ça?\nMerci beaucoup\nBegoña, 079 803 66 41",
+    "Madame,\nUn congé pour une chambre meublée doit être donné par écrit et respecter le délai légal; une simple annonce orale pour le 10 mars n'est pas valable. Votre contrat de travail court par ailleurs jusqu'au 13 avril 2025 et le salaire reste dû jusqu'à cette date. Nous écrivons aujourd'hui à Haut-Plateau Hôtellerie SA. Gardez la clé et ne signez rien.\nSandrine Theytaz, juriste, ASLOCA"
+  ],
+  "expected": [
+    {
+      "text": "begona.urrutia@example.es",
+      "type": "EMAIL"
+    },
+    {
+      "text": "permanence@asloca-vs.example.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "Begoña Urrutia Lasa",
+      "type": "PERSON"
+    },
+    {
+      "text": "espagnole",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Hôtel des Bisses",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Crans-Montana",
+      "type": "CITY"
+    },
+    {
+      "text": "5 décembre 2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Haut-Plateau Hôtellerie SA",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "rue du Prado 12",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "480 francs",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "3 mars",
+      "type": "DATE"
+    },
+    {
+      "text": "Bagnoud",
+      "type": "PERSON"
+    },
+    {
+      "text": "10 mars",
+      "type": "DATE"
+    },
+    {
+      "text": "13 avril 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Begoña",
+      "type": "PERSON"
+    },
+    {
+      "text": "079 803 66 41",
+      "type": "PHONE"
+    },
+    {
+      "text": "Sandrine Theytaz",
+      "type": "PERSON"
+    },
+    {
+      "text": "ASLOCA",
+      "type": "ORG_ABBREVIATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 4,
+        "end": 29,
+        "text": "begona.urrutia@example.es",
+        "type": "EMAIL"
+      },
+      {
+        "start": 33,
+        "end": 64,
+        "text": "permanence@asloca-vs.example.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 134,
+        "end": 153,
+        "text": "Begoña Urrutia Lasa",
+        "type": "PERSON"
+      },
+      {
+        "start": 163,
+        "end": 172,
+        "text": "espagnole",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 217,
+        "end": 233,
+        "text": "Hôtel des Bisses",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 236,
+        "end": 249,
+        "text": "Crans-Montana",
+        "type": "CITY"
+      },
+      {
+        "start": 260,
+        "end": 275,
+        "text": "5 décembre 2024",
+        "type": "DATE"
+      },
+      {
+        "start": 309,
+        "end": 335,
+        "text": "Haut-Plateau Hôtellerie SA",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 375,
+        "end": 390,
+        "text": "rue du Prado 12",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 406,
+        "end": 416,
+        "text": "480 francs",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 445,
+        "end": 451,
+        "text": "3 mars",
+        "type": "DATE"
+      },
+      {
+        "start": 477,
+        "end": 484,
+        "text": "Bagnoud",
+        "type": "PERSON"
+      },
+      {
+        "start": 587,
+        "end": 594,
+        "text": "10 mars",
+        "type": "DATE"
+      },
+      {
+        "start": 626,
+        "end": 639,
+        "text": "13 avril 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 713,
+        "end": 719,
+        "text": "Begoña",
+        "type": "PERSON"
+      },
+      {
+        "start": 721,
+        "end": 734,
+        "text": "079 803 66 41",
+        "type": "PHONE"
+      }
+    ],
+    [
+      {
+        "start": 130,
+        "end": 137,
+        "text": "10 mars",
+        "type": "DATE"
+      },
+      {
+        "start": 210,
+        "end": 223,
+        "text": "13 avril 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 295,
+        "end": 321,
+        "text": "Haut-Plateau Hôtellerie SA",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 356,
+        "end": 372,
+        "text": "Sandrine Theytaz",
+        "type": "PERSON"
+      },
+      {
+        "start": 383,
+        "end": 389,
+        "text": "ASLOCA",
+        "type": "ORG_ABBREVIATION"
+      }
+    ]
+  ]
+}

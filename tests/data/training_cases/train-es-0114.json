@@ -1,0 +1,83 @@
+{
+  "name": "train-es-0114",
+  "description": "WhatsApp messages from a temp worker to her counsellor about a missing work permit renewal, Logistik and migration, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Sra Pilar buenos dias, perdone que le escriba tan temprano. La agencia Tempocasa Zug me dice que no me pueden dar mas misiones porque mi permiso B se vence el 28/02/2025 y el Amt für Migration und Integration todavía no me contesta. Yo mande todo en noviembre. El numero del permiso es B-ZG-4417820. Tengo miedo de quedarme sin trabajo y sin papeles. Me puede ayudar a llamar? Mi celular 079 902 33 71. Gracias, Yuleidy Marcano"
+  ],
+  "expected": [
+    {
+      "text": "Pilar",
+      "type": "PERSON"
+    },
+    {
+      "text": "Tempocasa Zug",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "28/02/2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Amt für Migration und Integration",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "B-ZG-4417820",
+      "type": "PERMIT_NUMBER"
+    },
+    {
+      "text": "079 902 33 71",
+      "type": "PHONE"
+    },
+    {
+      "text": "Yuleidy Marcano",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 4,
+        "end": 9,
+        "text": "Pilar",
+        "type": "PERSON"
+      },
+      {
+        "start": 71,
+        "end": 84,
+        "text": "Tempocasa Zug",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 159,
+        "end": 169,
+        "text": "28/02/2025",
+        "type": "DATE"
+      },
+      {
+        "start": 175,
+        "end": 208,
+        "text": "Amt für Migration und Integration",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 286,
+        "end": 298,
+        "text": "B-ZG-4417820",
+        "type": "PERMIT_NUMBER"
+      },
+      {
+        "start": 388,
+        "end": 401,
+        "text": "079 902 33 71",
+        "type": "PHONE"
+      },
+      {
+        "start": 412,
+        "end": 427,
+        "text": "Yuleidy Marcano",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

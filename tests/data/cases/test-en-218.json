@@ -1,0 +1,77 @@
+{
+  "name": "test-en-218",
+  "description": "SMS exchange between parcel sorter and team leader about sick note on first day, Logistik, imperfect English. Written by hand, all data is fictional.",
+  "documents": [
+    "Joy Achieng: good morning Mr Huber, i have high fever today cannot come to the hub\nHuber (Paketbasis Gäu): need doctor paper from day 1 otherwise unpaid\nJoy Achieng: but the contract says from day 3?? i cannot see a doctor today it is sunday\nHuber (Paketbasis Gäu): rules from management. ok bring it tuesday latest 18.03."
+  ],
+  "expected": [
+    {
+      "text": "Joy Achieng",
+      "type": "PERSON"
+    },
+    {
+      "text": "Huber",
+      "type": "PERSON"
+    },
+    {
+      "text": "Paketbasis Gäu",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "18.03.",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 11,
+        "text": "Joy Achieng",
+        "type": "PERSON"
+      },
+      {
+        "start": 29,
+        "end": 34,
+        "text": "Huber",
+        "type": "PERSON"
+      },
+      {
+        "start": 83,
+        "end": 88,
+        "text": "Huber",
+        "type": "PERSON"
+      },
+      {
+        "start": 90,
+        "end": 104,
+        "text": "Paketbasis Gäu",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 153,
+        "end": 164,
+        "text": "Joy Achieng",
+        "type": "PERSON"
+      },
+      {
+        "start": 242,
+        "end": 247,
+        "text": "Huber",
+        "type": "PERSON"
+      },
+      {
+        "start": 249,
+        "end": 263,
+        "text": "Paketbasis Gäu",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 316,
+        "end": 322,
+        "text": "18.03.",
+        "type": "DATE"
+      }
+    ]
+  ]
+}

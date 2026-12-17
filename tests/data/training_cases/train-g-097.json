@@ -1,0 +1,149 @@
+{
+  "name": "train-g-097",
+  "description": "Three documents: warning letter, rider's reply, and union note, food delivery in St. Gallen, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "Verwarnung\n\nLieber Ahmad\n\nAm 14.10.2025 hast du eine Bestellung (Nr. 88-31207) mit über 40 Minuten Verspätung ausgeliefert, der Kunde hat sich beschwert. Dies ist die zweite Verwarnung. Bei einem weiteren Vorfall müssen wir die Zusammenarbeit beenden.\n\nGallenkost Delivery GmbH, Teamlead Riders, Nina Mettler",
+    "Hallo Nina\nam 14.10. war ich 25 min im Restaurant Kantonal-Wok Neugasse am warten bis essen fertig. das kann ich beweisen mit App GPS. ich bin nicht schuld. bitte verwarnung zurück nehmen.\nAhmad Sharifi",
+    "Unia St. Gallen, Notiz 20.10.2025 (T. Bösch): Verwarnung bei «Zusammenarbeit beenden» deutet auf Scheinselbständigkeit hin. Herr Sharifi hat Arbeitsvertrag mit 20 h/Woche, also Kündigungsschutz. GPS-Screenshots gesichert."
+  ],
+  "expected": [
+    {
+      "text": "Ahmad",
+      "type": "PERSON"
+    },
+    {
+      "text": "14.10.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "88-31207",
+      "type": "CUSTOMER_NUMBER"
+    },
+    {
+      "text": "Gallenkost Delivery GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Nina Mettler",
+      "type": "PERSON"
+    },
+    {
+      "text": "Nina",
+      "type": "PERSON"
+    },
+    {
+      "text": "14.10.",
+      "type": "DATE"
+    },
+    {
+      "text": "Kantonal-Wok Neugasse",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Ahmad Sharifi",
+      "type": "PERSON"
+    },
+    {
+      "text": "Unia St. Gallen",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "20.10.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "T. Bösch",
+      "type": "PERSON"
+    },
+    {
+      "text": "Sharifi",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 19,
+        "end": 24,
+        "text": "Ahmad",
+        "type": "PERSON"
+      },
+      {
+        "start": 29,
+        "end": 39,
+        "text": "14.10.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 69,
+        "end": 77,
+        "text": "88-31207",
+        "type": "CUSTOMER_NUMBER"
+      },
+      {
+        "start": 253,
+        "end": 277,
+        "text": "Gallenkost Delivery GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 296,
+        "end": 308,
+        "text": "Nina Mettler",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 6,
+        "end": 10,
+        "text": "Nina",
+        "type": "PERSON"
+      },
+      {
+        "start": 14,
+        "end": 20,
+        "text": "14.10.",
+        "type": "DATE"
+      },
+      {
+        "start": 50,
+        "end": 71,
+        "text": "Kantonal-Wok Neugasse",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 189,
+        "end": 202,
+        "text": "Ahmad Sharifi",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 0,
+        "end": 15,
+        "text": "Unia St. Gallen",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 23,
+        "end": 33,
+        "text": "20.10.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 35,
+        "end": 43,
+        "text": "T. Bösch",
+        "type": "PERSON"
+      },
+      {
+        "start": 129,
+        "end": 136,
+        "text": "Sharifi",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

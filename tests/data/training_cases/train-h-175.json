@@ -1,0 +1,123 @@
+{
+  "name": "train-h-175",
+  "description": "French e-mail exchange between a cleaner in Baden and an Aargau counselling service, final wage deduction, French. Written by hand, all data is fictional.",
+  "documents": [
+    "De : clarisse.mbarga@yahoo.fr\nÀ : info@beratung-arbeit-ag.ch\nDate : 16.09.2025\nObjet : retenue sur mon dernier salaire\n\nBonjour,\n\nJe m'appelle Clarisse Mbarga Essomba, je suis camerounaise et j'ai travaillé jusqu'au 31 août comme nettoyeuse chez Aquaclean Limmat GmbH à Baden, dans les magasins de la Badstrasse. Sur mon dernier salaire, ils ont retenu CHF 540.– pour «formation non terminée». Je n'ai jamais signé de contrat de formation.\n\nMon chef s'appelle M. Kevin Obrist. Pouvez-vous m'aider ? Je parle un peu allemand mais pas assez pour écrire.\n\nMerci,\nClarisse"
+  ],
+  "expected": [
+    {
+      "text": "clarisse.mbarga@yahoo.fr",
+      "type": "EMAIL"
+    },
+    {
+      "text": "info@beratung-arbeit-ag.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "16.09.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Clarisse Mbarga Essomba",
+      "type": "PERSON"
+    },
+    {
+      "text": "camerounaise",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "31 août",
+      "type": "DATE"
+    },
+    {
+      "text": "Aquaclean Limmat GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Baden",
+      "type": "CITY"
+    },
+    {
+      "text": "CHF 540.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Kevin Obrist",
+      "type": "PERSON"
+    },
+    {
+      "text": "Clarisse",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 5,
+        "end": 29,
+        "text": "clarisse.mbarga@yahoo.fr",
+        "type": "EMAIL"
+      },
+      {
+        "start": 34,
+        "end": 60,
+        "text": "info@beratung-arbeit-ag.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 68,
+        "end": 78,
+        "text": "16.09.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 143,
+        "end": 166,
+        "text": "Clarisse Mbarga Essomba",
+        "type": "PERSON"
+      },
+      {
+        "start": 176,
+        "end": 188,
+        "text": "camerounaise",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 216,
+        "end": 223,
+        "text": "31 août",
+        "type": "DATE"
+      },
+      {
+        "start": 246,
+        "end": 267,
+        "text": "Aquaclean Limmat GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 270,
+        "end": 275,
+        "text": "Baden",
+        "type": "CITY"
+      },
+      {
+        "start": 353,
+        "end": 362,
+        "text": "CHF 540.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 463,
+        "end": 475,
+        "text": "Kevin Obrist",
+        "type": "PERSON"
+      },
+      {
+        "start": 560,
+        "end": 568,
+        "text": "Clarisse",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

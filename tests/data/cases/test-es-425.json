@@ -1,0 +1,103 @@
+{
+  "name": "test-es-425",
+  "description": "E-mail from a Spanish warehouse worker about hours not counted by a temp agency app, logistics, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Asunto: horas que faltan en la app\n\nBuenos días señor Lüthi,\n\nle escribo otra vez por las horas. En la app de StaffNow Schweiz solo aparecen 128 horas en enero pero yo hice 151, tengo fotos del reloj de fichar del almacén de Galaxus en Wohlen. La diferencia son 23 horas, a CHF 26.80 son CHF 616.40.\n\nMi número de personal es SN-0047729. Por favor corríjalo antes del pago del 25.02.\n\nSaludos,\nJosé Manuel Cantabrana Ruiz"
+  ],
+  "expected": [
+    {
+      "text": "Lüthi",
+      "type": "PERSON"
+    },
+    {
+      "text": "StaffNow Schweiz",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Galaxus",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Wohlen",
+      "type": "CITY"
+    },
+    {
+      "text": "CHF 26.80",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 616.40",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "SN-0047729",
+      "type": "CUSTOMER_NUMBER"
+    },
+    {
+      "text": "25.02",
+      "type": "DATE"
+    },
+    {
+      "text": "José Manuel Cantabrana Ruiz",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 54,
+        "end": 59,
+        "text": "Lüthi",
+        "type": "PERSON"
+      },
+      {
+        "start": 110,
+        "end": 126,
+        "text": "StaffNow Schweiz",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 225,
+        "end": 232,
+        "text": "Galaxus",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 236,
+        "end": 242,
+        "text": "Wohlen",
+        "type": "CITY"
+      },
+      {
+        "start": 274,
+        "end": 283,
+        "text": "CHF 26.80",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 288,
+        "end": 298,
+        "text": "CHF 616.40",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 326,
+        "end": 336,
+        "text": "SN-0047729",
+        "type": "CUSTOMER_NUMBER"
+      },
+      {
+        "start": 377,
+        "end": 382,
+        "text": "25.02",
+        "type": "DATE"
+      },
+      {
+        "start": 394,
+        "end": 421,
+        "text": "José Manuel Cantabrana Ruiz",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

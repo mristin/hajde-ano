@@ -1,0 +1,129 @@
+{
+  "name": "train-g-152",
+  "description": "WhatsApp chat of a supermarket night picker in Rotkreuz about a cancelled shift and docked pay, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "[22:14] Mehmet Ali: hoi Dragana, hast du auch sms bekommen von schichtleiter?\n[22:15] Dragana: ja, morgen keine nacht schicht, weil lastwagen aus Härkingen kommt nicht\n[22:15] Mehmet Ali: aber sie zahlen nicht oder? letzte mal haben 4 stunde abgezogen\n[22:17] Dragana: frag Gubser im büro, er sagt immer \"ist kurzarbeit\" aber wir haben kein kurzarbeit\n[22:18] Mehmet Ali: ich geh morgen zu Syna in Zug, die sind Dienstag offen\n[22:19] Dragana: nimm mein lohnzettel auch mit, ich bin auch -Fr. 112.80 im november\n[22:20] Mehmet Ali: ok schick foto. FrischKette Verteilzentrum Rotkreuz ist so schlimm geworden"
+  ],
+  "expected": [
+    {
+      "text": "Mehmet Ali",
+      "type": "PERSON"
+    },
+    {
+      "text": "Dragana",
+      "type": "PERSON"
+    },
+    {
+      "text": "Härkingen",
+      "type": "CITY"
+    },
+    {
+      "text": "Gubser",
+      "type": "PERSON"
+    },
+    {
+      "text": "Syna",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Zug",
+      "type": "CITY"
+    },
+    {
+      "text": "Fr. 112.80",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "FrischKette Verteilzentrum Rotkreuz",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 8,
+        "end": 18,
+        "text": "Mehmet Ali",
+        "type": "PERSON"
+      },
+      {
+        "start": 24,
+        "end": 31,
+        "text": "Dragana",
+        "type": "PERSON"
+      },
+      {
+        "start": 86,
+        "end": 93,
+        "text": "Dragana",
+        "type": "PERSON"
+      },
+      {
+        "start": 146,
+        "end": 155,
+        "text": "Härkingen",
+        "type": "CITY"
+      },
+      {
+        "start": 176,
+        "end": 186,
+        "text": "Mehmet Ali",
+        "type": "PERSON"
+      },
+      {
+        "start": 260,
+        "end": 267,
+        "text": "Dragana",
+        "type": "PERSON"
+      },
+      {
+        "start": 274,
+        "end": 280,
+        "text": "Gubser",
+        "type": "PERSON"
+      },
+      {
+        "start": 360,
+        "end": 370,
+        "text": "Mehmet Ali",
+        "type": "PERSON"
+      },
+      {
+        "start": 390,
+        "end": 394,
+        "text": "Syna",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 398,
+        "end": 401,
+        "text": "Zug",
+        "type": "CITY"
+      },
+      {
+        "start": 435,
+        "end": 442,
+        "text": "Dragana",
+        "type": "PERSON"
+      },
+      {
+        "start": 489,
+        "end": 499,
+        "text": "Fr. 112.80",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 520,
+        "end": 530,
+        "text": "Mehmet Ali",
+        "type": "PERSON"
+      },
+      {
+        "start": 548,
+        "end": 583,
+        "text": "FrischKette Verteilzentrum Rotkreuz",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

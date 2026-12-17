@@ -1,0 +1,83 @@
+{
+  "name": "train-es-0393",
+  "description": "Short email of a carpenter requesting his work certificate from a timber construction firm, Spanish, construction. Written by hand, all data is fictional.",
+  "documents": [
+    "Estimados señores de Holzbau Emmental Röthlisberger AG:\n\nTrabajé con ustedes como carpintero desde el 4 de septiembre de 2022 hasta el 31 de enero de 2025. Les pido por favor un certificado de trabajo completo (Arbeitszeugnis) a mi dirección: Bernstrasse 41, 3400 Burgdorf.\n\nSaludos cordiales\nEzequiel Pallarols"
+  ],
+  "expected": [
+    {
+      "text": "Holzbau Emmental Röthlisberger AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "4 de septiembre de 2022",
+      "type": "DATE"
+    },
+    {
+      "text": "31 de enero de 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Bernstrasse 41",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "3400",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Burgdorf",
+      "type": "CITY"
+    },
+    {
+      "text": "Ezequiel Pallarols",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 21,
+        "end": 54,
+        "text": "Holzbau Emmental Röthlisberger AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 102,
+        "end": 125,
+        "text": "4 de septiembre de 2022",
+        "type": "DATE"
+      },
+      {
+        "start": 135,
+        "end": 154,
+        "text": "31 de enero de 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 243,
+        "end": 257,
+        "text": "Bernstrasse 41",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 259,
+        "end": 263,
+        "text": "3400",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 264,
+        "end": 272,
+        "text": "Burgdorf",
+        "type": "CITY"
+      },
+      {
+        "start": 293,
+        "end": 311,
+        "text": "Ezequiel Pallarols",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

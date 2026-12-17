@@ -1,0 +1,149 @@
+{
+  "name": "train-es-0326",
+  "description": "Carer recruited via online platform asks about fees and permit, e-mail, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Asunto: oferta de trabajo como cuidadora en Suiza\n\nBuenos días, me llamo Fernanda Aguirre Lozano y soy de Cochabamba. Vivo en Madrid desde 2016 y tengo pasaporte español. Encontré en la página www.helvetia-carejobs.ch una oferta de \"cuidadora interna en Zug, 4'500 CHF netos\". La empresa se llama Cura24 Vermittlung AG y me pide que pague 1'200 euros por adelantado para \"tramitar el permiso\".\n\n¿Es normal pagar eso? ¿Necesito un permiso para trabajar en Suiza si soy española?\n\nMuchas gracias,\nFernanda\n+34 622 418 093"
+  ],
+  "expected": [
+    {
+      "text": "Suiza",
+      "type": "COUNTRY"
+    },
+    {
+      "text": "Fernanda Aguirre Lozano",
+      "type": "PERSON"
+    },
+    {
+      "text": "Cochabamba",
+      "type": "CITY"
+    },
+    {
+      "text": "Madrid",
+      "type": "CITY"
+    },
+    {
+      "text": "español",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "www.helvetia-carejobs.ch",
+      "type": "URL"
+    },
+    {
+      "text": "Zug",
+      "type": "CITY"
+    },
+    {
+      "text": "4'500 CHF",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Cura24 Vermittlung AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "1'200 euros",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "española",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Fernanda",
+      "type": "PERSON"
+    },
+    {
+      "text": "+34 622 418 093",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 44,
+        "end": 49,
+        "text": "Suiza",
+        "type": "COUNTRY"
+      },
+      {
+        "start": 73,
+        "end": 96,
+        "text": "Fernanda Aguirre Lozano",
+        "type": "PERSON"
+      },
+      {
+        "start": 106,
+        "end": 116,
+        "text": "Cochabamba",
+        "type": "CITY"
+      },
+      {
+        "start": 126,
+        "end": 132,
+        "text": "Madrid",
+        "type": "CITY"
+      },
+      {
+        "start": 162,
+        "end": 169,
+        "text": "español",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 193,
+        "end": 217,
+        "text": "www.helvetia-carejobs.ch",
+        "type": "URL"
+      },
+      {
+        "start": 254,
+        "end": 257,
+        "text": "Zug",
+        "type": "CITY"
+      },
+      {
+        "start": 259,
+        "end": 268,
+        "text": "4'500 CHF",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 297,
+        "end": 318,
+        "text": "Cura24 Vermittlung AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 339,
+        "end": 350,
+        "text": "1'200 euros",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 455,
+        "end": 460,
+        "text": "Suiza",
+        "type": "COUNTRY"
+      },
+      {
+        "start": 468,
+        "end": 476,
+        "text": "española",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 495,
+        "end": 503,
+        "text": "Fernanda",
+        "type": "PERSON"
+      },
+      {
+        "start": 504,
+        "end": 519,
+        "text": "+34 622 418 093",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

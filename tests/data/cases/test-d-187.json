@@ -1,0 +1,119 @@
+{
+  "name": "test-d-187",
+  "description": "Site manager underreports a cleaner's hours and forges her signature on time sheets, Reinigung, Grenchen. Written by hand, all data is fictional.",
+  "documents": [
+    "Notiz Syna, Büro Grenchen, 26.11.2026: Frau Saloua Mekki, Reinigerin bei der Uhrenstadt Reinigungen GmbH (Objekte in Grenchen und Lengnau), zeigt Kopien ihrer Stundenrapporte für September und Oktober 2026. Auf den Rapporten, die der Objektleiter, Herr Daniel Affolter, ans Büro weitergibt, sind pro Woche 6 bis 9 Stunden weniger eingetragen als in ihren eigenen Notizen – und die Unterschrift ‚S. Mekki‘ darauf stammt nicht von ihr. Differenz rund 60 Stunden, also etwa Fr. 1'500.–. → Strafanzeige wegen Urkundenfälschung prüfen; Lohnforderung schriftlich stellen."
+  ],
+  "expected": [
+    {
+      "text": "Syna",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Grenchen",
+      "type": "CITY"
+    },
+    {
+      "text": "26.11.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Saloua Mekki",
+      "type": "PERSON"
+    },
+    {
+      "text": "Uhrenstadt Reinigungen GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Lengnau",
+      "type": "CITY"
+    },
+    {
+      "text": "Oktober 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Daniel Affolter",
+      "type": "PERSON"
+    },
+    {
+      "text": "S. Mekki",
+      "type": "PERSON"
+    },
+    {
+      "text": "Fr. 1'500.–",
+      "type": "AMOUNT"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 6,
+        "end": 10,
+        "text": "Syna",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 17,
+        "end": 25,
+        "text": "Grenchen",
+        "type": "CITY"
+      },
+      {
+        "start": 27,
+        "end": 37,
+        "text": "26.11.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 44,
+        "end": 56,
+        "text": "Saloua Mekki",
+        "type": "PERSON"
+      },
+      {
+        "start": 77,
+        "end": 104,
+        "text": "Uhrenstadt Reinigungen GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 117,
+        "end": 125,
+        "text": "Grenchen",
+        "type": "CITY"
+      },
+      {
+        "start": 130,
+        "end": 137,
+        "text": "Lengnau",
+        "type": "CITY"
+      },
+      {
+        "start": 193,
+        "end": 205,
+        "text": "Oktober 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 253,
+        "end": 268,
+        "text": "Daniel Affolter",
+        "type": "PERSON"
+      },
+      {
+        "start": 395,
+        "end": 403,
+        "text": "S. Mekki",
+        "type": "PERSON"
+      },
+      {
+        "start": 471,
+        "end": 482,
+        "text": "Fr. 1'500.–",
+        "type": "AMOUNT"
+      }
+    ]
+  ]
+}

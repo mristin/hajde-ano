@@ -1,0 +1,184 @@
+{
+  "name": "train-j-154",
+  "description": "Employment reference with coded negative phrases, plus advisor note, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "Hotel Bergkristall Lenk\nKristall Hotellerie AG · Rawilstrasse 15 · 3775 Lenk im Simmental\n\nARBEITSZEUGNIS\n\nHerr Kumaravel Sivanesan, geboren am 11.08.1991, war vom 1. Dezember 2022 bis 30. April 2025 in unserem Hotel als Commis de cuisine tätig.\n\nZu seinen Aufgaben gehörten die Vorbereitung der Kalten Küche, die Mithilfe am Frühstücksbuffet sowie die Reinigung der Küchengeräte.\n\nHerr Sivanesan bemühte sich, die ihm übertragenen Arbeiten zu erledigen. Er war stets pünktlich. Sein Verhalten gegenüber Vorgesetzten war korrekt.\n\nHerr Sivanesan verlässt uns auf eigenen Wunsch. Wir wünschen ihm für die Zukunft alles Gute.\n\nLenk, 30. April 2025\nCorinne Wäfler-Zbinden, Direktorin",
+    "Notiz Beratung, 14.05.2025, Ziegler:\nKumar bringt das Zeugnis. «Bemühte sich» und fehlende Bewertung der Leistung sind klar negativ. Er hat zudem nicht selbst gekündigt, sondern wurde nach Saisonende nicht weiterbeschäftigt. Berichtigung verlangen, Entwurf mit «stets zu unserer vollen Zufriedenheit» beilegen. Tel. Kumar 078 314 62 09."
+  ],
+  "expected": [
+    {
+      "text": "Hotel Bergkristall Lenk",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Kristall Hotellerie AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Rawilstrasse 15",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "3775",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Lenk im Simmental",
+      "type": "CITY"
+    },
+    {
+      "text": "Kumaravel Sivanesan",
+      "type": "PERSON"
+    },
+    {
+      "text": "11.08.1991",
+      "type": "DATE_OF_BIRTH"
+    },
+    {
+      "text": "1. Dezember 2022",
+      "type": "DATE"
+    },
+    {
+      "text": "30. April 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Sivanesan",
+      "type": "PERSON"
+    },
+    {
+      "text": "Corinne Wäfler-Zbinden",
+      "type": "PERSON"
+    },
+    {
+      "text": "14.05.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Ziegler",
+      "type": "PERSON"
+    },
+    {
+      "text": "Kumar",
+      "type": "PERSON"
+    },
+    {
+      "text": "078 314 62 09",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 23,
+        "text": "Hotel Bergkristall Lenk",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 24,
+        "end": 46,
+        "text": "Kristall Hotellerie AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 49,
+        "end": 64,
+        "text": "Rawilstrasse 15",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 67,
+        "end": 71,
+        "text": "3775",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 72,
+        "end": 89,
+        "text": "Lenk im Simmental",
+        "type": "CITY"
+      },
+      {
+        "start": 112,
+        "end": 131,
+        "text": "Kumaravel Sivanesan",
+        "type": "PERSON"
+      },
+      {
+        "start": 144,
+        "end": 154,
+        "text": "11.08.1991",
+        "type": "DATE_OF_BIRTH"
+      },
+      {
+        "start": 164,
+        "end": 180,
+        "text": "1. Dezember 2022",
+        "type": "DATE"
+      },
+      {
+        "start": 185,
+        "end": 199,
+        "text": "30. April 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 387,
+        "end": 396,
+        "text": "Sivanesan",
+        "type": "PERSON"
+      },
+      {
+        "start": 536,
+        "end": 545,
+        "text": "Sivanesan",
+        "type": "PERSON"
+      },
+      {
+        "start": 631,
+        "end": 645,
+        "text": "30. April 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 646,
+        "end": 668,
+        "text": "Corinne Wäfler-Zbinden",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 16,
+        "end": 26,
+        "text": "14.05.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 28,
+        "end": 35,
+        "text": "Ziegler",
+        "type": "PERSON"
+      },
+      {
+        "start": 37,
+        "end": 42,
+        "text": "Kumar",
+        "type": "PERSON"
+      },
+      {
+        "start": 316,
+        "end": 321,
+        "text": "Kumar",
+        "type": "PERSON"
+      },
+      {
+        "start": 322,
+        "end": 335,
+        "text": "078 314 62 09",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

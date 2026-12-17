@@ -1,0 +1,165 @@
+{
+  "name": "train-a-165",
+  "description": "Courier's room rented from employer must be left with job end, French e-mail, Mietschutz, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "De : Ricardo Jorge Alves <rj.alves@example.pt>\nÀ : info@asloca-fribourg.example.ch\nDate : 2 décembre 2025\nObjet : chambre et travail\n\nBonjour,\n\nJe suis livreur chez Sarine Courrier Sàrl à Givisiez depuis 2023. Le patron, M. Stéphane Clerc, me loue aussi une chambre dans sa maison, Route du Jura 40, à 600 francs par mois, payés en liquide. J'ai donné ma démission pour le 31 décembre parce que j'ai trouvé un meilleur poste à Bulle.\n\nHier, M. Clerc m'a dit que je dois aussi rendre la chambre le 31 décembre, et que la caution de 600 francs sert à « repeindre ». Je voulais garder la chambre jusqu'à fin février, le temps de trouver un appartement.\n\nEst-ce qu'il peut faire ça ? Il n'y a pas de contrat écrit.\n\nMerci,\nRicardo Alves\n076 715 28 40"
+  ],
+  "expected": [
+    {
+      "text": "Ricardo Jorge Alves",
+      "type": "PERSON"
+    },
+    {
+      "text": "rj.alves@example.pt",
+      "type": "EMAIL"
+    },
+    {
+      "text": "info@asloca-fribourg.example.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "2 décembre 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Sarine Courrier Sàrl",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Givisiez",
+      "type": "CITY"
+    },
+    {
+      "text": "Stéphane Clerc",
+      "type": "PERSON"
+    },
+    {
+      "text": "Route du Jura 40",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "600 francs",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "31 décembre",
+      "type": "DATE"
+    },
+    {
+      "text": "Bulle",
+      "type": "CITY"
+    },
+    {
+      "text": "Clerc",
+      "type": "PERSON"
+    },
+    {
+      "text": "Ricardo Alves",
+      "type": "PERSON"
+    },
+    {
+      "text": "076 715 28 40",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 5,
+        "end": 24,
+        "text": "Ricardo Jorge Alves",
+        "type": "PERSON"
+      },
+      {
+        "start": 26,
+        "end": 45,
+        "text": "rj.alves@example.pt",
+        "type": "EMAIL"
+      },
+      {
+        "start": 51,
+        "end": 82,
+        "text": "info@asloca-fribourg.example.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 90,
+        "end": 105,
+        "text": "2 décembre 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 165,
+        "end": 185,
+        "text": "Sarine Courrier Sàrl",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 188,
+        "end": 196,
+        "text": "Givisiez",
+        "type": "CITY"
+      },
+      {
+        "start": 224,
+        "end": 238,
+        "text": "Stéphane Clerc",
+        "type": "PERSON"
+      },
+      {
+        "start": 282,
+        "end": 298,
+        "text": "Route du Jura 40",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 302,
+        "end": 312,
+        "text": "600 francs",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 373,
+        "end": 384,
+        "text": "31 décembre",
+        "type": "DATE"
+      },
+      {
+        "start": 427,
+        "end": 432,
+        "text": "Bulle",
+        "type": "CITY"
+      },
+      {
+        "start": 444,
+        "end": 449,
+        "text": "Clerc",
+        "type": "PERSON"
+      },
+      {
+        "start": 497,
+        "end": 508,
+        "text": "31 décembre",
+        "type": "DATE"
+      },
+      {
+        "start": 531,
+        "end": 541,
+        "text": "600 francs",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 719,
+        "end": 732,
+        "text": "Ricardo Alves",
+        "type": "PERSON"
+      },
+      {
+        "start": 733,
+        "end": 746,
+        "text": "076 715 28 40",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

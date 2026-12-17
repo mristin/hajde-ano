@@ -1,0 +1,179 @@
+{
+  "name": "train-c-072",
+  "description": "Cook charged board and lodging on his payslip and rent by the hotel's sister company, Gastro, Mietschutz. Written by hand, all data is fictional.",
+  "documents": [
+    "Von: Paweł Grabowski\nAn: personal@hertensteinblick.example.ch\nBetreff: Miete Personalwohnung doppelt\n\nGuten Tag Frau Lustenberger\nIch habe gesehen, auf Lohn Mai ist Abzug „Logis“ Fr. 650.– und gleichzeitig ich habe Rechnung bekommen von Immobilien Seegarten AG für Wohnung Hertensteinstrasse 8, auch Fr. 650.–. Ich bezahle nicht zwei Mal für gleiche Wohnung. Bitte korrigieren.\nDanke, Paweł Grabowski, Koch",
+    "Sehr geehrter Herr Grabowski\nDer Abzug auf dem Lohn betrifft Verpflegung und Logis gemäss L-GAV, die Rechnung der Immobilien Seegarten AG die Miete der Wohnung. Das ist korrekt so, da Sie die Wohnung direkt gemietet haben.\nFreundliche Grüsse\nPetra Lustenberger, HR, Hotel Hertensteinblick, Weggis",
+    "Notiz Mieterinnen- und Mieterverband Luzern, 12.6.2025: Herr Grabowski bezieht kein Essen im Betrieb (Spätschicht, isst zu Hause) – Abzug „Logis“ ohne Unterkunft unzulässig, Verpflegung nur für tatsächlich bezogene Mahlzeiten. Mietvertrag mit der Immobilien Seegarten AG prüfen: Vermieterin ist Schwesterfirma des Hotels (gleicher VR, Herr Josef Zimmermann)."
+  ],
+  "expected": [
+    {
+      "text": "Paweł Grabowski",
+      "type": "PERSON"
+    },
+    {
+      "text": "personal@hertensteinblick.example.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "Lustenberger",
+      "type": "PERSON"
+    },
+    {
+      "text": "Fr. 650.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Immobilien Seegarten AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Hertensteinstrasse 8",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "Grabowski",
+      "type": "PERSON"
+    },
+    {
+      "text": "Petra Lustenberger",
+      "type": "PERSON"
+    },
+    {
+      "text": "Hotel Hertensteinblick",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Weggis",
+      "type": "CITY"
+    },
+    {
+      "text": "Mieterinnen- und Mieterverband Luzern",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "12.6.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Josef Zimmermann",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 5,
+        "end": 20,
+        "text": "Paweł Grabowski",
+        "type": "PERSON"
+      },
+      {
+        "start": 25,
+        "end": 61,
+        "text": "personal@hertensteinblick.example.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 117,
+        "end": 129,
+        "text": "Lustenberger",
+        "type": "PERSON"
+      },
+      {
+        "start": 179,
+        "end": 188,
+        "text": "Fr. 650.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 237,
+        "end": 260,
+        "text": "Immobilien Seegarten AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 273,
+        "end": 293,
+        "text": "Hertensteinstrasse 8",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 300,
+        "end": 309,
+        "text": "Fr. 650.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 385,
+        "end": 400,
+        "text": "Paweł Grabowski",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 19,
+        "end": 28,
+        "text": "Grabowski",
+        "type": "PERSON"
+      },
+      {
+        "start": 114,
+        "end": 137,
+        "text": "Immobilien Seegarten AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 242,
+        "end": 260,
+        "text": "Petra Lustenberger",
+        "type": "PERSON"
+      },
+      {
+        "start": 266,
+        "end": 288,
+        "text": "Hotel Hertensteinblick",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 290,
+        "end": 296,
+        "text": "Weggis",
+        "type": "CITY"
+      }
+    ],
+    [
+      {
+        "start": 6,
+        "end": 43,
+        "text": "Mieterinnen- und Mieterverband Luzern",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 45,
+        "end": 54,
+        "text": "12.6.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 61,
+        "end": 70,
+        "text": "Grabowski",
+        "type": "PERSON"
+      },
+      {
+        "start": 247,
+        "end": 270,
+        "text": "Immobilien Seegarten AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 340,
+        "end": 356,
+        "text": "Josef Zimmermann",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,194 @@
+{
+  "name": "test-c-075",
+  "description": "Eight warehouse workers in a three-room flat provided by a subcontractor, fire hazards, Logistik, Emmen, English. Written by hand, all data is fictional.",
+  "documents": [
+    "Subject: 8 people in 3 rooms – please help\n\nHello,\nmy name is Andrii Palamarchuk. I work in the warehouse of Reusstal Kühllogistik AG in Emmen, but I am employed by the subcontractor TopCrew Logistics GmbH. TopCrew gives us an apartment at Neuhüslistrasse 5, 6032 Emmen. We are 8 men in 3 rooms, bunk beds, one bathroom. Each of us pays CHF 550 from the salary, so CHF 4'400 for one apartment!\nThe smoke detector was removed, and we heat with electric heaters on extension cables. When I complained to Mr. Hodžić from TopCrew, he said I can sleep on the street.\nCan somebody from the municipality check this?\nAndrii, +41 76 902 33 18",
+    "Notiz Beratungsstelle, 19.1.2026: Herr Palamarchuk (Ukraine, Status S) ist einverstanden, dass wir die Feuerpolizei der Gemeinde Emmen informieren. Mietrechtlich: Untermietzins von CHF 4'400 für eine 3-Zimmer-Wohnung ist offensichtlich übersetzt; die Bewohner sollen ihre Lohnabrechnungen mit den Abzügen sammeln."
+  ],
+  "expected": [
+    {
+      "text": "Andrii Palamarchuk",
+      "type": "PERSON"
+    },
+    {
+      "text": "Reusstal Kühllogistik AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Emmen",
+      "type": "CITY"
+    },
+    {
+      "text": "TopCrew Logistics GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "TopCrew",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Neuhüslistrasse 5",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "6032",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "CHF 550",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 4'400",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Hodžić",
+      "type": "PERSON"
+    },
+    {
+      "text": "Andrii",
+      "type": "PERSON"
+    },
+    {
+      "text": "+41 76 902 33 18",
+      "type": "PHONE"
+    },
+    {
+      "text": "19.1.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Palamarchuk",
+      "type": "PERSON"
+    },
+    {
+      "text": "Ukraine",
+      "type": "COUNTRY"
+    },
+    {
+      "text": "Feuerpolizei der Gemeinde Emmen",
+      "type": "GOVERNMENT_AGENCY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 62,
+        "end": 80,
+        "text": "Andrii Palamarchuk",
+        "type": "PERSON"
+      },
+      {
+        "start": 109,
+        "end": 133,
+        "text": "Reusstal Kühllogistik AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 137,
+        "end": 142,
+        "text": "Emmen",
+        "type": "CITY"
+      },
+      {
+        "start": 183,
+        "end": 205,
+        "text": "TopCrew Logistics GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 207,
+        "end": 214,
+        "text": "TopCrew",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 240,
+        "end": 257,
+        "text": "Neuhüslistrasse 5",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 259,
+        "end": 263,
+        "text": "6032",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 264,
+        "end": 269,
+        "text": "Emmen",
+        "type": "CITY"
+      },
+      {
+        "start": 337,
+        "end": 344,
+        "text": "CHF 550",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 365,
+        "end": 374,
+        "text": "CHF 4'400",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 506,
+        "end": 512,
+        "text": "Hodžić",
+        "type": "PERSON"
+      },
+      {
+        "start": 518,
+        "end": 525,
+        "text": "TopCrew",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 609,
+        "end": 615,
+        "text": "Andrii",
+        "type": "PERSON"
+      },
+      {
+        "start": 617,
+        "end": 633,
+        "text": "+41 76 902 33 18",
+        "type": "PHONE"
+      }
+    ],
+    [
+      {
+        "start": 23,
+        "end": 32,
+        "text": "19.1.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 39,
+        "end": 50,
+        "text": "Palamarchuk",
+        "type": "PERSON"
+      },
+      {
+        "start": 52,
+        "end": 59,
+        "text": "Ukraine",
+        "type": "COUNTRY"
+      },
+      {
+        "start": 103,
+        "end": 134,
+        "text": "Feuerpolizei der Gemeinde Emmen",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 181,
+        "end": 190,
+        "text": "CHF 4'400",
+        "type": "AMOUNT"
+      }
+    ]
+  ]
+}

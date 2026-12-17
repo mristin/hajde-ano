@@ -1,0 +1,103 @@
+{
+  "name": "test-es-093-ch",
+  "description": "Cleaner asks for wage statement after change of subcontractor, short e-mail, Reinigung, Spanish. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "Estimada Sra. Kaufmann-Ruch:\n\nDesde el 1 de enero de 2025 la limpieza del edificio de Aaretal Versicherungen AG en Ittigen ya no la hace Aareclean Pro AG sino su empresa, Bernina Gebäudeservice GmbH. Nos dijeron que pasábamos todos con las mismas condiciones, pero a mí me pagan ahora CHF 1.20 menos por hora y no me han reconocido la antigüedad de 6 años. Le pido por escrito mi contrato nuevo y la nómina de enero desglosada.\n\nSaludos,\nAlba Lucia Henao\nTel. 076 205 74 91"
+  ],
+  "expected": [
+    {
+      "text": "Kaufmann-Ruch",
+      "type": "PERSON"
+    },
+    {
+      "text": "1 de enero de 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Aaretal Versicherungen AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Ittigen",
+      "type": "CITY"
+    },
+    {
+      "text": "Aareclean Pro AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Bernina Gebäudeservice GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "CHF 1.20",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Alba Lucia Henao",
+      "type": "PERSON"
+    },
+    {
+      "text": "076 205 74 91",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 14,
+        "end": 27,
+        "text": "Kaufmann-Ruch",
+        "type": "PERSON"
+      },
+      {
+        "start": 39,
+        "end": 57,
+        "text": "1 de enero de 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 86,
+        "end": 111,
+        "text": "Aaretal Versicherungen AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 115,
+        "end": 122,
+        "text": "Ittigen",
+        "type": "CITY"
+      },
+      {
+        "start": 137,
+        "end": 153,
+        "text": "Aareclean Pro AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 171,
+        "end": 198,
+        "text": "Bernina Gebäudeservice GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 285,
+        "end": 293,
+        "text": "CHF 1.20",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 438,
+        "end": 454,
+        "text": "Alba Lucia Henao",
+        "type": "PERSON"
+      },
+      {
+        "start": 460,
+        "end": 473,
+        "text": "076 205 74 91",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "name": "test-en-367",
+  "description": "Berry farmer cancels picking for rain and promises cash pay, short SMS, harvest, English. Written by hand, all data is fictional.",
+  "documents": [
+    "Hi Rosa, no picking tomorrow, rain. Come Thursday 6am. Payment for last week on Friday in cash. Greetings Ruedi Aeschlimann, Beerenhof Gürbetal"
+  ],
+  "expected": [
+    {
+      "text": "Rosa",
+      "type": "PERSON"
+    },
+    {
+      "text": "Ruedi Aeschlimann",
+      "type": "PERSON"
+    },
+    {
+      "text": "Beerenhof Gürbetal",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 3,
+        "end": 7,
+        "text": "Rosa",
+        "type": "PERSON"
+      },
+      {
+        "start": 106,
+        "end": 123,
+        "text": "Ruedi Aeschlimann",
+        "type": "PERSON"
+      },
+      {
+        "start": 125,
+        "end": 143,
+        "text": "Beerenhof Gürbetal",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

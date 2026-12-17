@@ -1,0 +1,178 @@
+{
+  "name": "train-es-0774",
+  "description": "E-mail exchange about a pregnant employee demoted after announcing pregnancy, Logistik, Spanish, two documents. Written by hand, all data is fictional.",
+  "documents": [
+    "De: lorena.castiblanco@bluewin.ch\nPara: info@frauenberatung-bern.ch\nFecha: 15.07.2025\n\nBuenos días, trabajo como jefa de equipo en el centro de distribución de Alpina Versand AG en Ostermundigen. El 23.06.2025 informé a mi jefe de que estoy embarazada. Una semana después me quitaron la jefatura y el suplemento de CHF 450.– al mes y me pusieron a escanear paquetes. Mi jefe, Sr. Remo Zbinden, dice que es «por mi bien». ¿Es legal?\n\nLorena Castiblanco",
+    "De: info@frauenberatung-bern.ch\nPara: lorena.castiblanco@bluewin.ch\nFecha: 16.07.2025\n\nEstimada Sra. Castiblanco:\n\nNo, la degradación por embarazo es una discriminación prohibida (art. 3 LEg). Durante el embarazo tiene además protección contra el despido. Le proponemos una cita el 22.07.2025 a las 10:00 en la Effingerstrasse 55, Bern. Traiga contrato y nóminas.\n\nSaludos\nRegula Moser"
+  ],
+  "expected": [
+    {
+      "text": "lorena.castiblanco@bluewin.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "info@frauenberatung-bern.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "15.07.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Alpina Versand AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Ostermundigen",
+      "type": "CITY"
+    },
+    {
+      "text": "23.06.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 450.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Remo Zbinden",
+      "type": "PERSON"
+    },
+    {
+      "text": "Lorena Castiblanco",
+      "type": "PERSON"
+    },
+    {
+      "text": "16.07.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Castiblanco",
+      "type": "PERSON"
+    },
+    {
+      "text": "22.07.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Effingerstrasse 55",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "Bern",
+      "type": "CITY"
+    },
+    {
+      "text": "Regula Moser",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 4,
+        "end": 33,
+        "text": "lorena.castiblanco@bluewin.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 40,
+        "end": 67,
+        "text": "info@frauenberatung-bern.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 75,
+        "end": 85,
+        "text": "15.07.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 160,
+        "end": 177,
+        "text": "Alpina Versand AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 181,
+        "end": 194,
+        "text": "Ostermundigen",
+        "type": "CITY"
+      },
+      {
+        "start": 199,
+        "end": 209,
+        "text": "23.06.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 315,
+        "end": 324,
+        "text": "CHF 450.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 380,
+        "end": 392,
+        "text": "Remo Zbinden",
+        "type": "PERSON"
+      },
+      {
+        "start": 433,
+        "end": 451,
+        "text": "Lorena Castiblanco",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 4,
+        "end": 31,
+        "text": "info@frauenberatung-bern.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 38,
+        "end": 67,
+        "text": "lorena.castiblanco@bluewin.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 75,
+        "end": 85,
+        "text": "16.07.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 101,
+        "end": 112,
+        "text": "Castiblanco",
+        "type": "PERSON"
+      },
+      {
+        "start": 282,
+        "end": 292,
+        "text": "22.07.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 311,
+        "end": 329,
+        "text": "Effingerstrasse 55",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 331,
+        "end": 335,
+        "text": "Bern",
+        "type": "CITY"
+      },
+      {
+        "start": 373,
+        "end": 385,
+        "text": "Regula Moser",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

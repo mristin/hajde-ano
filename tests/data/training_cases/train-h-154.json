@@ -1,0 +1,63 @@
+{
+  "name": "train-h-154",
+  "description": "Short SMS from a supermarket cleaner about missing wages, Reinigung. Written by hand, all data is fictional.",
+  "documents": [
+    "Hallo Herr Signer, hier ist Wanchai vom Sauber-Team Migros-Filiale Frauenfeld. Lohn August immer noch nicht da, Chef Herr Kälin sagt nächste Woche. Das ist jetzt das dritte Mal. Was soll ich machen? Meine Nummer 076 318 05 47"
+  ],
+  "expected": [
+    {
+      "text": "Signer",
+      "type": "PERSON"
+    },
+    {
+      "text": "Wanchai",
+      "type": "PERSON"
+    },
+    {
+      "text": "Frauenfeld",
+      "type": "CITY"
+    },
+    {
+      "text": "Kälin",
+      "type": "PERSON"
+    },
+    {
+      "text": "076 318 05 47",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 11,
+        "end": 17,
+        "text": "Signer",
+        "type": "PERSON"
+      },
+      {
+        "start": 28,
+        "end": 35,
+        "text": "Wanchai",
+        "type": "PERSON"
+      },
+      {
+        "start": 67,
+        "end": 77,
+        "text": "Frauenfeld",
+        "type": "CITY"
+      },
+      {
+        "start": 122,
+        "end": 127,
+        "text": "Kälin",
+        "type": "PERSON"
+      },
+      {
+        "start": 212,
+        "end": 225,
+        "text": "076 318 05 47",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

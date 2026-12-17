@@ -1,0 +1,63 @@
+{
+  "name": "test-d-174",
+  "description": "Minor apprentice working late nights at a burger restaurant, Gastro, Vernier. Written by hand, all data is fictional.",
+  "documents": [
+    "M. Désiré N'Goran, 17 ans, Ivoirien, équipier chez Burger Factory Vernier SA, a travaillé plusieurs soirs jusqu'à 1 h du matin en octobre 2026, alors qu'il est mineur et suit l'école le matin. Son manager, M. Jordan Mettraux, lui a répondu que « tout le monde fait ça »."
+  ],
+  "expected": [
+    {
+      "text": "Désiré N'Goran",
+      "type": "PERSON"
+    },
+    {
+      "text": "Ivoirien",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Burger Factory Vernier SA",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "octobre 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Jordan Mettraux",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 3,
+        "end": 17,
+        "text": "Désiré N'Goran",
+        "type": "PERSON"
+      },
+      {
+        "start": 27,
+        "end": 35,
+        "text": "Ivoirien",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 51,
+        "end": 76,
+        "text": "Burger Factory Vernier SA",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 130,
+        "end": 142,
+        "text": "octobre 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 209,
+        "end": 224,
+        "text": "Jordan Mettraux",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

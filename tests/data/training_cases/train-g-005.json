@@ -1,0 +1,174 @@
+{
+  "name": "train-g-005",
+  "description": "Temporary worker at a Rhine port grain silo, two documents: SMS and advice note, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "SMS von Wanjiru, 11.08.2025, 21:47:\nHallo Frau Imhof, Agentur sagt morgen keine Arbeit mehr im Silo Birsfelden. Kein Grund. Ich habe noch 2 Wochen Lohn offen. Was soll ich machen? Wanjiru Kamau",
+    "Telefonnotiz Imhof, Beratungsstelle für Migrantinnen Baselland, 12.08.2025\n\nFrau Wanjiru Kamau (kenianisch, Ausweis B) war über die Temporärfirma Flexpower Personal AG im Getreidesilo der Auhafen Speicher AG eingesetzt. Einsatz endete ohne Ankündigung. Offen: Lohn 28.07.–08.08.2025, ca. CHF 2'140.– netto. Gemäss GAV Personalverleih gilt während der ersten drei Monate eine Kündigungsfrist von zwei Arbeitstagen; diese wurde nicht eingehalten. Lohnforderung an Flexpower Personal AG, Filiale Liestal, schicken."
+  ],
+  "expected": [
+    {
+      "text": "Wanjiru",
+      "type": "PERSON"
+    },
+    {
+      "text": "11.08.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Imhof",
+      "type": "PERSON"
+    },
+    {
+      "text": "Birsfelden",
+      "type": "CITY"
+    },
+    {
+      "text": "Wanjiru Kamau",
+      "type": "PERSON"
+    },
+    {
+      "text": "Beratungsstelle für Migrantinnen Baselland",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "12.08.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "kenianisch",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Flexpower Personal AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Auhafen Speicher AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "28.07.",
+      "type": "DATE"
+    },
+    {
+      "text": "08.08.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 2'140.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Liestal",
+      "type": "CITY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 8,
+        "end": 15,
+        "text": "Wanjiru",
+        "type": "PERSON"
+      },
+      {
+        "start": 17,
+        "end": 27,
+        "text": "11.08.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 47,
+        "end": 52,
+        "text": "Imhof",
+        "type": "PERSON"
+      },
+      {
+        "start": 100,
+        "end": 110,
+        "text": "Birsfelden",
+        "type": "CITY"
+      },
+      {
+        "start": 180,
+        "end": 193,
+        "text": "Wanjiru Kamau",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 13,
+        "end": 18,
+        "text": "Imhof",
+        "type": "PERSON"
+      },
+      {
+        "start": 20,
+        "end": 62,
+        "text": "Beratungsstelle für Migrantinnen Baselland",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 64,
+        "end": 74,
+        "text": "12.08.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 81,
+        "end": 94,
+        "text": "Wanjiru Kamau",
+        "type": "PERSON"
+      },
+      {
+        "start": 96,
+        "end": 106,
+        "text": "kenianisch",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 146,
+        "end": 167,
+        "text": "Flexpower Personal AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 188,
+        "end": 207,
+        "text": "Auhafen Speicher AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 265,
+        "end": 271,
+        "text": "28.07.",
+        "type": "DATE"
+      },
+      {
+        "start": 272,
+        "end": 282,
+        "text": "08.08.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 288,
+        "end": 299,
+        "text": "CHF 2'140.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 462,
+        "end": 483,
+        "text": "Flexpower Personal AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 493,
+        "end": 500,
+        "text": "Liestal",
+        "type": "CITY"
+      }
+    ]
+  ]
+}

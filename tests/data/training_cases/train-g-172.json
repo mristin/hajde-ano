@@ -1,0 +1,125 @@
+{
+  "name": "train-g-172",
+  "description": "Letter in imperfect German from a Kurdish warehouse worker in Emmen asking for his certificate, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "Emmenbrücke, 14.1.2025\n\nAn Firma Sonnenberg Lagerlogistik AG\nHerr Lustenberger\n\nSehr geehrte Herr Lustenberger\n\nich habe bei Ihnen gearbeitet von 1.3.2022 bis 30.11.2024 im Lager Emmen als Staplerfahrer. Ich habe 2 mal gefragt für Arbeitszeugnis aber nichts bekommen. Ich brauche für neue Stelle und für RAV.\n\nBitte schicken Sie Zeugnis an meine Adresse: Gerliswilstrasse 88, 6020 Emmenbrücke.\n\nDanke und freundliche Grüsse\nSerhat Aydemir"
+  ],
+  "expected": [
+    {
+      "text": "Emmenbrücke",
+      "type": "CITY"
+    },
+    {
+      "text": "14.1.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Sonnenberg Lagerlogistik AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Lustenberger",
+      "type": "PERSON"
+    },
+    {
+      "text": "1.3.2022",
+      "type": "DATE"
+    },
+    {
+      "text": "30.11.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Emmen",
+      "type": "CITY"
+    },
+    {
+      "text": "Gerliswilstrasse 88",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "6020",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Serhat Aydemir",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 11,
+        "text": "Emmenbrücke",
+        "type": "CITY"
+      },
+      {
+        "start": 13,
+        "end": 22,
+        "text": "14.1.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 33,
+        "end": 60,
+        "text": "Sonnenberg Lagerlogistik AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 66,
+        "end": 78,
+        "text": "Lustenberger",
+        "type": "PERSON"
+      },
+      {
+        "start": 98,
+        "end": 110,
+        "text": "Lustenberger",
+        "type": "PERSON"
+      },
+      {
+        "start": 146,
+        "end": 154,
+        "text": "1.3.2022",
+        "type": "DATE"
+      },
+      {
+        "start": 159,
+        "end": 169,
+        "text": "30.11.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 179,
+        "end": 184,
+        "text": "Emmen",
+        "type": "CITY"
+      },
+      {
+        "start": 355,
+        "end": 374,
+        "text": "Gerliswilstrasse 88",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 376,
+        "end": 380,
+        "text": "6020",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 381,
+        "end": 392,
+        "text": "Emmenbrücke",
+        "type": "CITY"
+      },
+      {
+        "start": 424,
+        "end": 438,
+        "text": "Serhat Aydemir",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

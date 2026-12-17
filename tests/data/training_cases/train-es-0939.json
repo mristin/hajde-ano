@@ -1,0 +1,129 @@
+{
+  "name": "train-es-0939",
+  "description": "WhatsApp messages from worker asking about reunification of fiancee, cleaning, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Hola Lic. Montaño, soy Brayan Cuéllar, el de la limpieza en Spotless Airport Services en Kloten. Mi novia Yurany está en Medellín y nos queremos casar. ¿Es mejor casarnos aquí o en Colombia para que ella pueda venir? Yo tengo permiso C. Gano 4'050 brutos. Gracias 🙏\n\n---\n\nHola Brayan. Si se casan en Colombia, después pides la reagrupación en el Migrationsamt Zürich. Si quieren casarse aquí, ella pide una visa para preparar el matrimonio. Las dos cosas funcionan; lo importante es que tengas un piso adecuado y no recibas ayuda social. Pasa el martes 18 de marzo y lo vemos. Saludos, Renata Montaño"
+  ],
+  "expected": [
+    {
+      "text": "Montaño",
+      "type": "PERSON"
+    },
+    {
+      "text": "Brayan Cuéllar",
+      "type": "PERSON"
+    },
+    {
+      "text": "Spotless Airport Services",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Kloten",
+      "type": "CITY"
+    },
+    {
+      "text": "Yurany",
+      "type": "PERSON"
+    },
+    {
+      "text": "Medellín",
+      "type": "CITY"
+    },
+    {
+      "text": "Colombia",
+      "type": "COUNTRY"
+    },
+    {
+      "text": "Brayan",
+      "type": "PERSON"
+    },
+    {
+      "text": "Migrationsamt Zürich",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "18 de marzo",
+      "type": "DATE"
+    },
+    {
+      "text": "Renata Montaño",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 10,
+        "end": 17,
+        "text": "Montaño",
+        "type": "PERSON"
+      },
+      {
+        "start": 23,
+        "end": 37,
+        "text": "Brayan Cuéllar",
+        "type": "PERSON"
+      },
+      {
+        "start": 60,
+        "end": 85,
+        "text": "Spotless Airport Services",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 89,
+        "end": 95,
+        "text": "Kloten",
+        "type": "CITY"
+      },
+      {
+        "start": 106,
+        "end": 112,
+        "text": "Yurany",
+        "type": "PERSON"
+      },
+      {
+        "start": 121,
+        "end": 129,
+        "text": "Medellín",
+        "type": "CITY"
+      },
+      {
+        "start": 181,
+        "end": 189,
+        "text": "Colombia",
+        "type": "COUNTRY"
+      },
+      {
+        "start": 277,
+        "end": 283,
+        "text": "Brayan",
+        "type": "PERSON"
+      },
+      {
+        "start": 300,
+        "end": 308,
+        "text": "Colombia",
+        "type": "COUNTRY"
+      },
+      {
+        "start": 346,
+        "end": 366,
+        "text": "Migrationsamt Zürich",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 553,
+        "end": 564,
+        "text": "18 de marzo",
+        "type": "DATE"
+      },
+      {
+        "start": 586,
+        "end": 600,
+        "text": "Renata Montaño",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

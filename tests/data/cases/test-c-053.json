@@ -1,0 +1,113 @@
+{
+  "name": "test-c-053",
+  "description": "Summary dismissal over alleged missing cash at a bank branch, Reinigung, Bellinzona. Written by hand, all data is fictional.",
+  "documents": [
+    "Buongiorno Unia,\nich heisse Yanina Huarcaya Rojas, ich bin Peruanerin und wohne in Sementina. Ich putze seit 2 Jahre jeden Abend die Filiale von einer Bank in Bellinzona für die Pulimax Ticino SA. Am 2 marzo mein Chef Signor Lurati hat mich fristlos entlassen, er sagt es fehlt Geld aus einer Schublade, 200 franchi. Ich habe nie eine Schublade geöffnet!! Es gibt Kamera. Er will mir den Lohn von Februar nicht zahlen und sagt er macht Anzeige bei Polizei. Ich habe Angst. Was kann ich tun?\nTel 076 455 19 02"
+  ],
+  "expected": [
+    {
+      "text": "Unia",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Yanina Huarcaya Rojas",
+      "type": "PERSON"
+    },
+    {
+      "text": "Peruanerin",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Sementina",
+      "type": "CITY"
+    },
+    {
+      "text": "Bellinzona",
+      "type": "CITY"
+    },
+    {
+      "text": "Pulimax Ticino SA",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "2 marzo",
+      "type": "DATE"
+    },
+    {
+      "text": "Lurati",
+      "type": "PERSON"
+    },
+    {
+      "text": "200 franchi",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "076 455 19 02",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 11,
+        "end": 15,
+        "text": "Unia",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 28,
+        "end": 49,
+        "text": "Yanina Huarcaya Rojas",
+        "type": "PERSON"
+      },
+      {
+        "start": 59,
+        "end": 69,
+        "text": "Peruanerin",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 83,
+        "end": 92,
+        "text": "Sementina",
+        "type": "CITY"
+      },
+      {
+        "start": 159,
+        "end": 169,
+        "text": "Bellinzona",
+        "type": "CITY"
+      },
+      {
+        "start": 178,
+        "end": 195,
+        "text": "Pulimax Ticino SA",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 200,
+        "end": 207,
+        "text": "2 marzo",
+        "type": "DATE"
+      },
+      {
+        "start": 225,
+        "end": 231,
+        "text": "Lurati",
+        "type": "PERSON"
+      },
+      {
+        "start": 304,
+        "end": 315,
+        "text": "200 franchi",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 495,
+        "end": 508,
+        "text": "076 455 19 02",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

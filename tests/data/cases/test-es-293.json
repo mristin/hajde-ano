@@ -1,0 +1,149 @@
+{
+  "name": "test-es-293",
+  "description": "Brothers working in a car wash and cleaning firm dismissed, advice note, Reinigung, Spanish, family. Written by hand, all data is fictional.",
+  "documents": [
+    "Registro de consulta – Centre Social Protestant Neuchâtel, 04.12.2024\n\nLos hermanos Zambrano Iturralde, venezolanos con permiso F, limpiaban coches y oficinas para Éclat Multiservices Sàrl en La Chaux-de-Fonds. El 29.11.2024 el patrón, Sr. Yannick Huguenin, les dijo que ya no había trabajo y que no volvieran. No recibieron carta.\n\nUn despido oral es válido, pero el plazo de preaviso se aplica igualmente. Ambos trabajan allí desde febrero de 2024: primer año, un mes de preaviso para el final de un mes. Contrato termina el 31.01.2025. Salario por hora CHF 22.50, unas 38 horas semanales cada uno.\n\nComo tienen permiso F, informar también al Service des migrations del cantón del cambio de empleo. Teléfono de contacto de los Zambrano Iturralde: 078 233 90 41."
+  ],
+  "expected": [
+    {
+      "text": "Centre Social Protestant Neuchâtel",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "04.12.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Zambrano Iturralde",
+      "type": "FAMILY"
+    },
+    {
+      "text": "venezolanos",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Éclat Multiservices Sàrl",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "La Chaux-de-Fonds",
+      "type": "CITY"
+    },
+    {
+      "text": "29.11.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Yannick Huguenin",
+      "type": "PERSON"
+    },
+    {
+      "text": "febrero de 2024",
+      "type": "DATE"
+    },
+    {
+      "text": "31.01.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 22.50",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Service des migrations",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "078 233 90 41",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 23,
+        "end": 57,
+        "text": "Centre Social Protestant Neuchâtel",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 59,
+        "end": 69,
+        "text": "04.12.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 84,
+        "end": 102,
+        "text": "Zambrano Iturralde",
+        "type": "FAMILY"
+      },
+      {
+        "start": 104,
+        "end": 115,
+        "text": "venezolanos",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 164,
+        "end": 188,
+        "text": "Éclat Multiservices Sàrl",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 192,
+        "end": 209,
+        "text": "La Chaux-de-Fonds",
+        "type": "CITY"
+      },
+      {
+        "start": 214,
+        "end": 224,
+        "text": "29.11.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 240,
+        "end": 256,
+        "text": "Yannick Huguenin",
+        "type": "PERSON"
+      },
+      {
+        "start": 434,
+        "end": 449,
+        "text": "febrero de 2024",
+        "type": "DATE"
+      },
+      {
+        "start": 527,
+        "end": 537,
+        "text": "31.01.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 556,
+        "end": 565,
+        "text": "CHF 22.50",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 645,
+        "end": 667,
+        "text": "Service des migrations",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 729,
+        "end": 747,
+        "text": "Zambrano Iturralde",
+        "type": "FAMILY"
+      },
+      {
+        "start": 749,
+        "end": 762,
+        "text": "078 233 90 41",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

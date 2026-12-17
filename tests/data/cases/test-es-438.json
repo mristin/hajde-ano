@@ -1,0 +1,73 @@
+{
+  "name": "test-es-438",
+  "description": "Very short file note on a lost residence permit card, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "03/02/2025 – Sra. Wendy Paucar perdió su tarjeta de permiso B (n.º S 0094417). La empresa Hygienix Rein AG no le paga el sueldo hasta que traiga copia. Ayudarla a pedir duplicado en el Migrationsamt Thurgau, Frauenfeld."
+  ],
+  "expected": [
+    {
+      "text": "03/02/2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Wendy Paucar",
+      "type": "PERSON"
+    },
+    {
+      "text": "S 0094417",
+      "type": "PERMIT_NUMBER"
+    },
+    {
+      "text": "Hygienix Rein AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Migrationsamt Thurgau",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "Frauenfeld",
+      "type": "CITY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 10,
+        "text": "03/02/2025",
+        "type": "DATE"
+      },
+      {
+        "start": 18,
+        "end": 30,
+        "text": "Wendy Paucar",
+        "type": "PERSON"
+      },
+      {
+        "start": 67,
+        "end": 76,
+        "text": "S 0094417",
+        "type": "PERMIT_NUMBER"
+      },
+      {
+        "start": 90,
+        "end": 106,
+        "text": "Hygienix Rein AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 185,
+        "end": 206,
+        "text": "Migrationsamt Thurgau",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 208,
+        "end": 218,
+        "text": "Frauenfeld",
+        "type": "CITY"
+      }
+    ]
+  ]
+}

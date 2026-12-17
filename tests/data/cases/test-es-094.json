@@ -1,0 +1,193 @@
+{
+  "name": "test-es-094",
+  "description": "Debt collection against cleaning company for unpaid final salary, Reinigung, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Nota de expediente – Syna, oficina de Olten, 07.07.2025\n\nEl Sr. Wilson Andrés Mosquera, colombiano, nacido el 30.11.1975, trabajó hasta el 30.04.2025 para Jura Blitz Reinigung GmbH en Grenchen. La empresa no pagó el salario final ni las vacaciones pendientes (en total CHF 4'611.20).\n\nEl 21.05.2025 se presentó la solicitud de ejecución en el Betreibungsamt Region Solothurn. Número de ejecución: 25-118407. La empresa formuló oposición (Rechtsvorschlag) el 03.06.2025.\n\nPróximo paso: solicitud de conciliación ante el Friedensrichteramt Grenchen-Bettlach para levantar la oposición. Cuenta del Sr. Mosquera: CH05 8080 8001 4472 9930 2 (Raiffeisen)."
+  ],
+  "expected": [
+    {
+      "text": "Syna",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Olten",
+      "type": "CITY"
+    },
+    {
+      "text": "07.07.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Wilson Andrés Mosquera",
+      "type": "PERSON"
+    },
+    {
+      "text": "colombiano",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "30.11.1975",
+      "type": "DATE_OF_BIRTH"
+    },
+    {
+      "text": "30.04.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Jura Blitz Reinigung GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Grenchen",
+      "type": "CITY"
+    },
+    {
+      "text": "CHF 4'611.20",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "21.05.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Betreibungsamt Region Solothurn",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "25-118407",
+      "type": "DEBT_COLLECTION_REF"
+    },
+    {
+      "text": "03.06.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Friedensrichteramt Grenchen-Bettlach",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "Mosquera",
+      "type": "PERSON"
+    },
+    {
+      "text": "CH05 8080 8001 4472 9930 2",
+      "type": "IBAN"
+    },
+    {
+      "text": "Raiffeisen",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 21,
+        "end": 25,
+        "text": "Syna",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 38,
+        "end": 43,
+        "text": "Olten",
+        "type": "CITY"
+      },
+      {
+        "start": 45,
+        "end": 55,
+        "text": "07.07.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 64,
+        "end": 86,
+        "text": "Wilson Andrés Mosquera",
+        "type": "PERSON"
+      },
+      {
+        "start": 88,
+        "end": 98,
+        "text": "colombiano",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 110,
+        "end": 120,
+        "text": "30.11.1975",
+        "type": "DATE_OF_BIRTH"
+      },
+      {
+        "start": 139,
+        "end": 149,
+        "text": "30.04.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 155,
+        "end": 180,
+        "text": "Jura Blitz Reinigung GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 184,
+        "end": 192,
+        "text": "Grenchen",
+        "type": "CITY"
+      },
+      {
+        "start": 269,
+        "end": 281,
+        "text": "CHF 4'611.20",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 288,
+        "end": 298,
+        "text": "21.05.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 343,
+        "end": 374,
+        "text": "Betreibungsamt Region Solothurn",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 397,
+        "end": 406,
+        "text": "25-118407",
+        "type": "DEBT_COLLECTION_REF"
+      },
+      {
+        "start": 458,
+        "end": 468,
+        "text": "03.06.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 519,
+        "end": 555,
+        "text": "Friedensrichteramt Grenchen-Bettlach",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 599,
+        "end": 607,
+        "text": "Mosquera",
+        "type": "PERSON"
+      },
+      {
+        "start": 609,
+        "end": 635,
+        "text": "CH05 8080 8001 4472 9930 2",
+        "type": "IBAN"
+      },
+      {
+        "start": 637,
+        "end": 647,
+        "text": "Raiffeisen",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

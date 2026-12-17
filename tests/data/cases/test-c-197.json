@@ -1,0 +1,192 @@
+{
+  "name": "test-c-197",
+  "description": "Water and heating switched off in a staff house after the season while a cleaner still rents her room, Reinigung, Grindelwald. Written by hand, all data is fictional.",
+  "documents": [
+    "[02.05.25 09:14] Hausmeister Hansjörg: Info: Ab Montag werden im Personalhaus Wasser und Heizung abgestellt, Saison vorbei.\n[02.05.25 09:20] Nuria: Hansjörg, ich wohne hier bis 31. Mai, Mietvertrag! ich putze noch die Ferienwohnungen für die Firma\n[02.05.25 09:45] Hausmeister Hansjörg: Befehl von Herrn Wenger. Ich kann nichts machen.",
+    "Notiz, 3.5.2025: Nuria Castells Bosch, Spanierin aus Girona, Reinigerin bei der Wenger Ferienwohnungsservice GmbH in Grindelwald. Zimmer im Personalhaus am Endweg 3, 3818 Grindelwald, Mietvertrag bis 31.5.2025. Die Vermieterin muss die Sache in gebrauchstauglichem Zustand erhalten; Wasser und Heizung abzustellen ist unzulässig. Heute Brief an Herrn Wenger per E-Mail und Einschreiben."
+  ],
+  "expected": [
+    {
+      "text": "02.05.25",
+      "type": "DATE"
+    },
+    {
+      "text": "Hansjörg",
+      "type": "PERSON"
+    },
+    {
+      "text": "Nuria",
+      "type": "PERSON"
+    },
+    {
+      "text": "31. Mai",
+      "type": "DATE"
+    },
+    {
+      "text": "Wenger",
+      "type": "PERSON"
+    },
+    {
+      "text": "3.5.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Nuria Castells Bosch",
+      "type": "PERSON"
+    },
+    {
+      "text": "Spanierin",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Girona",
+      "type": "CITY"
+    },
+    {
+      "text": "Wenger Ferienwohnungsservice GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Grindelwald",
+      "type": "CITY"
+    },
+    {
+      "text": "Endweg 3",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "3818",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "31.5.2025",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 1,
+        "end": 9,
+        "text": "02.05.25",
+        "type": "DATE"
+      },
+      {
+        "start": 29,
+        "end": 37,
+        "text": "Hansjörg",
+        "type": "PERSON"
+      },
+      {
+        "start": 125,
+        "end": 133,
+        "text": "02.05.25",
+        "type": "DATE"
+      },
+      {
+        "start": 141,
+        "end": 146,
+        "text": "Nuria",
+        "type": "PERSON"
+      },
+      {
+        "start": 148,
+        "end": 156,
+        "text": "Hansjörg",
+        "type": "PERSON"
+      },
+      {
+        "start": 177,
+        "end": 184,
+        "text": "31. Mai",
+        "type": "DATE"
+      },
+      {
+        "start": 249,
+        "end": 257,
+        "text": "02.05.25",
+        "type": "DATE"
+      },
+      {
+        "start": 277,
+        "end": 285,
+        "text": "Hansjörg",
+        "type": "PERSON"
+      },
+      {
+        "start": 304,
+        "end": 310,
+        "text": "Wenger",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 7,
+        "end": 15,
+        "text": "3.5.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 17,
+        "end": 37,
+        "text": "Nuria Castells Bosch",
+        "type": "PERSON"
+      },
+      {
+        "start": 39,
+        "end": 48,
+        "text": "Spanierin",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 53,
+        "end": 59,
+        "text": "Girona",
+        "type": "CITY"
+      },
+      {
+        "start": 80,
+        "end": 113,
+        "text": "Wenger Ferienwohnungsservice GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 117,
+        "end": 128,
+        "text": "Grindelwald",
+        "type": "CITY"
+      },
+      {
+        "start": 156,
+        "end": 164,
+        "text": "Endweg 3",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 166,
+        "end": 170,
+        "text": "3818",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 171,
+        "end": 182,
+        "text": "Grindelwald",
+        "type": "CITY"
+      },
+      {
+        "start": 200,
+        "end": 209,
+        "text": "31.5.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 351,
+        "end": 357,
+        "text": "Wenger",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

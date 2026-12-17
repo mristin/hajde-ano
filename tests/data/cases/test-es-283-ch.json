@@ -1,0 +1,93 @@
+{
+  "name": "test-es-283-ch",
+  "description": "Short file note: dismissal letter received during holidays, Gastro, Spanish. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "Nota rápida 03.09.2024 (L. Ospina): El Sr. Ramiro Castaneda estaba de vacaciones en Málaga cuando llegó la carta de despido de la Brasserie Seefeld GmbH (fechada 12.08.2024). La recogió en el correo al volver el 26.08. Ojo: el plazo empieza a correr cuando la carta llega a su esfera de recepción, no cuando la lee. Contrato termina igualmente el 31.10.2024. Revisar vacaciones restantes."
+  ],
+  "expected": [
+    {
+      "text": "03.09.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "L. Ospina",
+      "type": "PERSON"
+    },
+    {
+      "text": "Ramiro Castaneda",
+      "type": "PERSON"
+    },
+    {
+      "text": "Málaga",
+      "type": "CITY"
+    },
+    {
+      "text": "Brasserie Seefeld GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "12.08.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "26.08.",
+      "type": "DATE"
+    },
+    {
+      "text": "31.10.2024",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 12,
+        "end": 22,
+        "text": "03.09.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 24,
+        "end": 33,
+        "text": "L. Ospina",
+        "type": "PERSON"
+      },
+      {
+        "start": 43,
+        "end": 59,
+        "text": "Ramiro Castaneda",
+        "type": "PERSON"
+      },
+      {
+        "start": 84,
+        "end": 90,
+        "text": "Málaga",
+        "type": "CITY"
+      },
+      {
+        "start": 130,
+        "end": 152,
+        "text": "Brasserie Seefeld GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 162,
+        "end": 172,
+        "text": "12.08.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 212,
+        "end": 218,
+        "text": "26.08.",
+        "type": "DATE"
+      },
+      {
+        "start": 347,
+        "end": 357,
+        "text": "31.10.2024",
+        "type": "DATE"
+      }
+    ]
+  ]
+}

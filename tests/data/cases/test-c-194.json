@@ -1,0 +1,63 @@
+{
+  "name": "test-c-194",
+  "description": "Pizza cook works 60 hours a week on a 42-hour contract, Gastro, Kriens, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "SMS an Unia, 23:58: hola soy Keila, cocina en la Pizzeria Amalfi en Kriens. trabajo 6 dias, 60 horas, contrato dice 42. pago 3'700 franken. ayuda por favor"
+  ],
+  "expected": [
+    {
+      "text": "Unia",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Keila",
+      "type": "PERSON"
+    },
+    {
+      "text": "Pizzeria Amalfi",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Kriens",
+      "type": "CITY"
+    },
+    {
+      "text": "3'700 franken",
+      "type": "AMOUNT"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 7,
+        "end": 11,
+        "text": "Unia",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 29,
+        "end": 34,
+        "text": "Keila",
+        "type": "PERSON"
+      },
+      {
+        "start": 49,
+        "end": 64,
+        "text": "Pizzeria Amalfi",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 68,
+        "end": 74,
+        "text": "Kriens",
+        "type": "CITY"
+      },
+      {
+        "start": 125,
+        "end": 138,
+        "text": "3'700 franken",
+        "type": "AMOUNT"
+      }
+    ]
+  ]
+}

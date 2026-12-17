@@ -1,0 +1,73 @@
+{
+  "name": "test-en-122",
+  "description": "WhatsApp of a truck driver fined for driving time violations ordered by the boss, Logistik, English. Written by hand, all data is fictional.",
+  "documents": [
+    "hi marlene its kofi. police stopped me today with the truck near Andelfingen, 14 hours driving no proper break, boss said drive or no job. now fine 600 chf for me?? company is Alpenblick Spedition. i have the messages from boss. pls call 076 553 98 12"
+  ],
+  "expected": [
+    {
+      "text": "marlene",
+      "type": "PERSON"
+    },
+    {
+      "text": "kofi",
+      "type": "PERSON"
+    },
+    {
+      "text": "Andelfingen",
+      "type": "CITY"
+    },
+    {
+      "text": "600 chf",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Alpenblick Spedition",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "076 553 98 12",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 3,
+        "end": 10,
+        "text": "marlene",
+        "type": "PERSON"
+      },
+      {
+        "start": 15,
+        "end": 19,
+        "text": "kofi",
+        "type": "PERSON"
+      },
+      {
+        "start": 65,
+        "end": 76,
+        "text": "Andelfingen",
+        "type": "CITY"
+      },
+      {
+        "start": 148,
+        "end": 155,
+        "text": "600 chf",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 176,
+        "end": 196,
+        "text": "Alpenblick Spedition",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 238,
+        "end": 251,
+        "text": "076 553 98 12",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

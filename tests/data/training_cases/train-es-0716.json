@@ -1,0 +1,188 @@
+{
+  "name": "train-es-0716",
+  "description": "Lawyer letter, dismissal of a logistics clerk during maternity protection period is void, plus employer reply, Logistik, Spanish translation. Written by hand, all data is fictional.",
+  "documents": [
+    "Ginebra, 8 de julio de 2025\n\nTransports Salève Logistique SA\nA la atención de M. Olivier Duchoud\nChemin du Pont-du-Centenaire 110\n1228 Plan-les-Ouates\n\nDespido de la Sra. Valentina Cifuentes Arango\n\nMuy señor mío:\n\nMi clienta dio a luz el 19.04.2025. El 30.06.2025 ustedes le enviaron una carta de despido. Según el art. 336c CO, el despido notificado durante las 16 semanas siguientes al parto es nulo. La Sra. Cifuentes ofrece formalmente su trabajo a partir del fin del permiso de maternidad.\n\nAtentamente,\nMe Sophie Grandjean-Rochat, abogada",
+    "Respuesta (traducida), 14.07.2025:\n\nMe Grandjean-Rochat, tomamos nota. Retiramos la carta del 30.06.2025. La Sra. Cifuentes puede retomar su puesto en el depósito el 11.08.2025. O. Duchoud"
+  ],
+  "expected": [
+    {
+      "text": "Ginebra",
+      "type": "CITY"
+    },
+    {
+      "text": "8 de julio de 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Transports Salève Logistique SA",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Olivier Duchoud",
+      "type": "PERSON"
+    },
+    {
+      "text": "Chemin du Pont-du-Centenaire 110",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "1228",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Plan-les-Ouates",
+      "type": "CITY"
+    },
+    {
+      "text": "Valentina Cifuentes Arango",
+      "type": "PERSON"
+    },
+    {
+      "text": "19.04.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "30.06.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Cifuentes",
+      "type": "PERSON"
+    },
+    {
+      "text": "Sophie Grandjean-Rochat",
+      "type": "PERSON"
+    },
+    {
+      "text": "14.07.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Grandjean-Rochat",
+      "type": "PERSON"
+    },
+    {
+      "text": "11.08.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "O. Duchoud",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 7,
+        "text": "Ginebra",
+        "type": "CITY"
+      },
+      {
+        "start": 9,
+        "end": 27,
+        "text": "8 de julio de 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 29,
+        "end": 60,
+        "text": "Transports Salève Logistique SA",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 81,
+        "end": 96,
+        "text": "Olivier Duchoud",
+        "type": "PERSON"
+      },
+      {
+        "start": 97,
+        "end": 129,
+        "text": "Chemin du Pont-du-Centenaire 110",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 130,
+        "end": 134,
+        "text": "1228",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 135,
+        "end": 150,
+        "text": "Plan-les-Ouates",
+        "type": "CITY"
+      },
+      {
+        "start": 171,
+        "end": 197,
+        "text": "Valentina Cifuentes Arango",
+        "type": "PERSON"
+      },
+      {
+        "start": 239,
+        "end": 249,
+        "text": "19.04.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 254,
+        "end": 264,
+        "text": "30.06.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 412,
+        "end": 421,
+        "text": "Cifuentes",
+        "type": "PERSON"
+      },
+      {
+        "start": 513,
+        "end": 536,
+        "text": "Sophie Grandjean-Rochat",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 23,
+        "end": 33,
+        "text": "14.07.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 39,
+        "end": 55,
+        "text": "Grandjean-Rochat",
+        "type": "PERSON"
+      },
+      {
+        "start": 94,
+        "end": 104,
+        "text": "30.06.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 114,
+        "end": 123,
+        "text": "Cifuentes",
+        "type": "PERSON"
+      },
+      {
+        "start": 166,
+        "end": 176,
+        "text": "11.08.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 178,
+        "end": 188,
+        "text": "O. Duchoud",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

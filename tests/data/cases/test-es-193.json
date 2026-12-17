@@ -1,0 +1,126 @@
+{
+  "name": "test-es-193",
+  "description": "Translated labour inspection report on overcrowded staff rooms and a worker's message, country inn, Gastro, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Extracto del informe de inspección (traducción) – Arbeitsinspektorat des Kantons Thurgau, expediente AI-TG-2024-0592, visita del 16.10.2024\n\nEmpresa: Landgasthaus Untersee GmbH, Seestrasse 81, 8268 Mannenbach-Salenstein\n\nConstataciones en la casa del personal: tres empleados duermen en una habitación de 11 m²; falta ventilación en el baño; extintor vencido. Se ordena reducir la ocupación a dos personas por habitación y reparar la ventilación hasta el 15.12.2024.",
+    "Sra. Hostettler ya vino la inspección!! ahora el jefe dice que uno de nosotros tiene que buscar otro lugar y que nos va a cobrar igual CHF 390 a cada uno. Yo no me quiero ir. Rubén"
+  ],
+  "expected": [
+    {
+      "text": "Arbeitsinspektorat des Kantons Thurgau",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "AI-TG-2024-0592",
+      "type": "CASE_NUMBER"
+    },
+    {
+      "text": "16.10.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Landgasthaus Untersee GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Seestrasse 81",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "8268",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Mannenbach-Salenstein",
+      "type": "CITY"
+    },
+    {
+      "text": "15.12.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Hostettler",
+      "type": "PERSON"
+    },
+    {
+      "text": "CHF 390",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Rubén",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 50,
+        "end": 88,
+        "text": "Arbeitsinspektorat des Kantons Thurgau",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 101,
+        "end": 116,
+        "text": "AI-TG-2024-0592",
+        "type": "CASE_NUMBER"
+      },
+      {
+        "start": 129,
+        "end": 139,
+        "text": "16.10.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 150,
+        "end": 176,
+        "text": "Landgasthaus Untersee GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 178,
+        "end": 191,
+        "text": "Seestrasse 81",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 193,
+        "end": 197,
+        "text": "8268",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 198,
+        "end": 219,
+        "text": "Mannenbach-Salenstein",
+        "type": "CITY"
+      },
+      {
+        "start": 455,
+        "end": 465,
+        "text": "15.12.2024",
+        "type": "DATE"
+      }
+    ],
+    [
+      {
+        "start": 5,
+        "end": 15,
+        "text": "Hostettler",
+        "type": "PERSON"
+      },
+      {
+        "start": 135,
+        "end": 142,
+        "text": "CHF 390",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 175,
+        "end": 180,
+        "text": "Rubén",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

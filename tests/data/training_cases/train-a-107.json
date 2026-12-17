@@ -1,0 +1,245 @@
+{
+  "name": "train-a-107",
+  "description": "Lawyer demands reference and contests dismissal reason, employer replies, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "Von: Dr. iur. Michael Kunz <m.kunz@anwaelte-wil.example.ch>\nAn: personal@hinterthurgau-logistik.example.ch\nDatum: 12. August 2025\nBetreff: Herr Joaquim Barbosa – Arbeitszeugnis und Kündigungsgrund\n\nSehr geehrte Frau Bischofberger\n\nIn obgenannter Sache zeige ich an, dass mich Herr Joaquim Barbosa mandatiert hat. Ihr Unternehmen hat das Arbeitsverhältnis am 30. Juni 2025 auf den 31. August 2025 gekündigt. Herr Barbosa hat am 2. Juli eine schriftliche Begründung verlangt, die bis heute aussteht. Ich ersuche Sie, die Begründung sowie ein Zwischenzeugnis innert zehn Tagen zuzustellen.\n\nFreundliche Grüsse\nMichael Kunz",
+    "Von: Andrea Bischofberger\nAn: Dr. Michael Kunz\nDatum: 19. August 2025\n\nSehr geehrter Herr Dr. Kunz\n\nDie Kündigung erfolgte aus wirtschaftlichen Gründen, da der Standort Münchwilen der Hinterthurgau Logistik AG reorganisiert wird. Das Zwischenzeugnis erhalten Sie beiliegend.\n\nFreundliche Grüsse\nA. Bischofberger, HR",
+    "Notiz Kunz, 20.08.2025: Barbosa sagt, in seiner Abteilung seien seit Juni zwei neue Temporäre (über Adecco) eingestellt worden. Wirtschaftliche Gründe deshalb fraglich. Zeugnis ok, ausser Satz zu «Belastbarkeit». Mit Barbosa besprechen, ob wir Missbräuchlichkeit geltend machen (Einsprache vor 31.08.!)."
+  ],
+  "expected": [
+    {
+      "text": "Michael Kunz",
+      "type": "PERSON"
+    },
+    {
+      "text": "m.kunz@anwaelte-wil.example.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "personal@hinterthurgau-logistik.example.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "12. August 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Joaquim Barbosa",
+      "type": "PERSON"
+    },
+    {
+      "text": "Bischofberger",
+      "type": "PERSON"
+    },
+    {
+      "text": "30. Juni 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "31. August 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Barbosa",
+      "type": "PERSON"
+    },
+    {
+      "text": "2. Juli",
+      "type": "DATE"
+    },
+    {
+      "text": "Andrea Bischofberger",
+      "type": "PERSON"
+    },
+    {
+      "text": "19. August 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Kunz",
+      "type": "PERSON"
+    },
+    {
+      "text": "Münchwilen",
+      "type": "CITY"
+    },
+    {
+      "text": "Hinterthurgau Logistik AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "A. Bischofberger",
+      "type": "PERSON"
+    },
+    {
+      "text": "20.08.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Adecco",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "31.08.",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 14,
+        "end": 26,
+        "text": "Michael Kunz",
+        "type": "PERSON"
+      },
+      {
+        "start": 28,
+        "end": 58,
+        "text": "m.kunz@anwaelte-wil.example.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 64,
+        "end": 106,
+        "text": "personal@hinterthurgau-logistik.example.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 114,
+        "end": 129,
+        "text": "12. August 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 144,
+        "end": 159,
+        "text": "Joaquim Barbosa",
+        "type": "PERSON"
+      },
+      {
+        "start": 216,
+        "end": 229,
+        "text": "Bischofberger",
+        "type": "PERSON"
+      },
+      {
+        "start": 281,
+        "end": 296,
+        "text": "Joaquim Barbosa",
+        "type": "PERSON"
+      },
+      {
+        "start": 358,
+        "end": 371,
+        "text": "30. Juni 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 380,
+        "end": 395,
+        "text": "31. August 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 412,
+        "end": 419,
+        "text": "Barbosa",
+        "type": "PERSON"
+      },
+      {
+        "start": 427,
+        "end": 434,
+        "text": "2. Juli",
+        "type": "DATE"
+      },
+      {
+        "start": 607,
+        "end": 619,
+        "text": "Michael Kunz",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 5,
+        "end": 25,
+        "text": "Andrea Bischofberger",
+        "type": "PERSON"
+      },
+      {
+        "start": 34,
+        "end": 46,
+        "text": "Michael Kunz",
+        "type": "PERSON"
+      },
+      {
+        "start": 54,
+        "end": 69,
+        "text": "19. August 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 94,
+        "end": 98,
+        "text": "Kunz",
+        "type": "PERSON"
+      },
+      {
+        "start": 169,
+        "end": 179,
+        "text": "Münchwilen",
+        "type": "CITY"
+      },
+      {
+        "start": 184,
+        "end": 209,
+        "text": "Hinterthurgau Logistik AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 295,
+        "end": 311,
+        "text": "A. Bischofberger",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 6,
+        "end": 10,
+        "text": "Kunz",
+        "type": "PERSON"
+      },
+      {
+        "start": 12,
+        "end": 22,
+        "text": "20.08.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 24,
+        "end": 31,
+        "text": "Barbosa",
+        "type": "PERSON"
+      },
+      {
+        "start": 100,
+        "end": 106,
+        "text": "Adecco",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 217,
+        "end": 224,
+        "text": "Barbosa",
+        "type": "PERSON"
+      },
+      {
+        "start": 294,
+        "end": 300,
+        "text": "31.08.",
+        "type": "DATE"
+      }
+    ]
+  ]
+}

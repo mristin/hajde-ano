@@ -1,0 +1,113 @@
+{
+  "name": "train-es-0725",
+  "description": "E-mail to HR, holidays cut because of paternity leave, cleaning company, Reinigung, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "De: wilson.cabrera.p@outlook.com\nPara: hr@cleanpoint-ostschweiz.ch\nFecha: 12.06.2025\nAsunto: Vacaciones reducidas\n\nBuenos días Sra. Kesseli:\n\nEn mi nómina de mayo veo que me han quitado 10 días de vacaciones con la nota «Vaterschaftsurlaub». Tomé el permiso de paternidad del 07.04.2025 al 18.04.2025 por el nacimiento de mi hija.\n\nEl permiso de paternidad no se puede descontar de las vacaciones (art. 329b CO). Además, la Ausgleichskasse ya pagó a CleanPoint Ostschweiz GmbH CHF 1'536.– por esos días.\n\nLes pido corregir el saldo de vacaciones a 25 días.\n\nGracias,\nWilson Cabrera Pazmiño\nObjeto: limpieza de la estación de Wil"
+  ],
+  "expected": [
+    {
+      "text": "wilson.cabrera.p@outlook.com",
+      "type": "EMAIL"
+    },
+    {
+      "text": "hr@cleanpoint-ostschweiz.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "12.06.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Kesseli",
+      "type": "PERSON"
+    },
+    {
+      "text": "07.04.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "18.04.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "CleanPoint Ostschweiz GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "CHF 1'536.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Wilson Cabrera Pazmiño",
+      "type": "PERSON"
+    },
+    {
+      "text": "Wil",
+      "type": "CITY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 4,
+        "end": 32,
+        "text": "wilson.cabrera.p@outlook.com",
+        "type": "EMAIL"
+      },
+      {
+        "start": 39,
+        "end": 66,
+        "text": "hr@cleanpoint-ostschweiz.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 74,
+        "end": 84,
+        "text": "12.06.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 132,
+        "end": 139,
+        "text": "Kesseli",
+        "type": "PERSON"
+      },
+      {
+        "start": 276,
+        "end": 286,
+        "text": "07.04.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 290,
+        "end": 300,
+        "text": "18.04.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 450,
+        "end": 476,
+        "text": "CleanPoint Ostschweiz GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 477,
+        "end": 488,
+        "text": "CHF 1'536.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 567,
+        "end": 589,
+        "text": "Wilson Cabrera Pazmiño",
+        "type": "PERSON"
+      },
+      {
+        "start": 625,
+        "end": 628,
+        "text": "Wil",
+        "type": "CITY"
+      }
+    ]
+  ]
+}

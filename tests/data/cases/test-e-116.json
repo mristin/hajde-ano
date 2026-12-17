@@ -1,0 +1,183 @@
+{
+  "name": "test-e-116",
+  "description": "Lowercase chat between a courier and his dispatcher about unpaid waiting time, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "[08.06.26 05:58] ndzana: bonjour sandro, ich warte schon 1 stunde im depot, ware nicht da\n[08.06.26 06:03] Sandro Dispo: wartezeit zahlen wir nicht, steht im vertrag. tour startet wenn ware kommt\n[08.06.26 06:04] ndzana: aber ich muss hier sein um 5 uhr sonst abzug\n[08.06.26 06:10] Sandro Dispo: regeln vom chef, sprich mit herr Pfister\n\nNotiz Unia Bern, 10.6.2026: Herr Ghislain Ndzana Owona (Kamerun) fährt für die Expresszustellung Gürbetal GmbH in Belp. Disponent ist Herr Sandro Vögeli, Geschäftsführer Herr Adrian Pfister. Wartezeiten im Depot laut seinen Notizen im Mai 2026 total 19 Stunden."
+  ],
+  "expected": [
+    {
+      "text": "08.06.26",
+      "type": "DATE"
+    },
+    {
+      "text": "ndzana",
+      "type": "PERSON"
+    },
+    {
+      "text": "sandro",
+      "type": "PERSON"
+    },
+    {
+      "text": "Sandro Dispo",
+      "type": "PERSON"
+    },
+    {
+      "text": "Pfister",
+      "type": "PERSON"
+    },
+    {
+      "text": "Unia Bern",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "10.6.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Ghislain Ndzana Owona",
+      "type": "PERSON"
+    },
+    {
+      "text": "Kamerun",
+      "type": "COUNTRY"
+    },
+    {
+      "text": "Expresszustellung Gürbetal GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Belp",
+      "type": "CITY"
+    },
+    {
+      "text": "Sandro Vögeli",
+      "type": "PERSON"
+    },
+    {
+      "text": "Adrian Pfister",
+      "type": "PERSON"
+    },
+    {
+      "text": "Mai 2026",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 1,
+        "end": 9,
+        "text": "08.06.26",
+        "type": "DATE"
+      },
+      {
+        "start": 17,
+        "end": 23,
+        "text": "ndzana",
+        "type": "PERSON"
+      },
+      {
+        "start": 33,
+        "end": 39,
+        "text": "sandro",
+        "type": "PERSON"
+      },
+      {
+        "start": 91,
+        "end": 99,
+        "text": "08.06.26",
+        "type": "DATE"
+      },
+      {
+        "start": 107,
+        "end": 119,
+        "text": "Sandro Dispo",
+        "type": "PERSON"
+      },
+      {
+        "start": 197,
+        "end": 205,
+        "text": "08.06.26",
+        "type": "DATE"
+      },
+      {
+        "start": 213,
+        "end": 219,
+        "text": "ndzana",
+        "type": "PERSON"
+      },
+      {
+        "start": 267,
+        "end": 275,
+        "text": "08.06.26",
+        "type": "DATE"
+      },
+      {
+        "start": 283,
+        "end": 295,
+        "text": "Sandro Dispo",
+        "type": "PERSON"
+      },
+      {
+        "start": 330,
+        "end": 337,
+        "text": "Pfister",
+        "type": "PERSON"
+      },
+      {
+        "start": 345,
+        "end": 354,
+        "text": "Unia Bern",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 356,
+        "end": 365,
+        "text": "10.6.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 372,
+        "end": 393,
+        "text": "Ghislain Ndzana Owona",
+        "type": "PERSON"
+      },
+      {
+        "start": 395,
+        "end": 402,
+        "text": "Kamerun",
+        "type": "COUNTRY"
+      },
+      {
+        "start": 418,
+        "end": 449,
+        "text": "Expresszustellung Gürbetal GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 453,
+        "end": 457,
+        "text": "Belp",
+        "type": "CITY"
+      },
+      {
+        "start": 478,
+        "end": 491,
+        "text": "Sandro Vögeli",
+        "type": "PERSON"
+      },
+      {
+        "start": 514,
+        "end": 528,
+        "text": "Adrian Pfister",
+        "type": "PERSON"
+      },
+      {
+        "start": 574,
+        "end": 582,
+        "text": "Mai 2026",
+        "type": "DATE"
+      }
+    ]
+  ]
+}

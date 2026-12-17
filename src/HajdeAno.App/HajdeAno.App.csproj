@@ -22,29 +22,6 @@
   </ItemGroup>
   <ItemGroup>
     <ProjectReference Include="..\HajdeAno.Core\HajdeAno.Core.csproj" />
-    <ProjectReference Include="..\HajdeAno.Llm\HajdeAno.Llm.csproj" />
+    <ProjectReference Include="..\HajdeAno.Ner\HajdeAno.Ner.csproj" />
   </ItemGroup>
-
-  <!--
-    LLamaSharp ships llama.cpp as content files under runtimes/<rid>/native/ and probes
-    them relative to the executable. Keep only the libraries of the target runtime and
-    exclude them from the single-file bundle so that they are placed next to the
-    executable (the "distribute alongside" option of DESIGN.md).
-  -->
-  <Target
-    Name="HajdeAnoLlamaNatives"
-    AfterTargets="ComputeResolvedFilesToPublishList"
-    Condition="'$(RuntimeIdentifier)' != ''"
-  >
-    <ItemGroup>
-      <_HajdeAnoOtherNative
-        Include="@(ResolvedFileToPublish)"
-        Condition="$([System.Text.RegularExpressions.Regex]::IsMatch('%(ResolvedFileToPublish.RelativePath)', '^runtimes[\\/]+')) and !$([System.Text.RegularExpressions.Regex]::IsMatch('%(ResolvedFileToPublish.RelativePath)', '^runtimes[\\/]+$(RuntimeIdentifier)[\\/]'))"
-      />
-      <ResolvedFileToPublish Remove="@(_HajdeAnoOtherNative)" />
-      <ResolvedFileToPublish Condition="$([System.Text.RegularExpressions.Regex]::IsMatch('%(ResolvedFileToPublish.RelativePath)', '^runtimes[\\/]+$(RuntimeIdentifier)[\\/]'))">
-        <ExcludeFromSingleFile>true</ExcludeFromSingleFile>
-      </ResolvedFileToPublish>
-    </ItemGroup>
-  </Target>
 </Project>

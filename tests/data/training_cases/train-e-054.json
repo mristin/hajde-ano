@@ -1,0 +1,93 @@
+{
+  "name": "train-e-054",
+  "description": "Cook charged for a staff room he must share with the owner's nephew, worker's own message, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "Guten tag, mein name ist Suthan Mahendran, ich arbeite koch im Restaurant Seepark in Thun. Chef ist Herr Andreas Lehmann. Er nimmt mir 650 Fr für zimmer im dachstock an Frutigenstrasse 12, aber im zimmer schlaft auch sein neffe Kevin, der arbeitet nicht bei uns. Wenn ich sage das ist nicht korrekt er sagt ich kann gehen. Ist 650 für halbe zimmer erlaubt? Danke, Suthan"
+  ],
+  "expected": [
+    {
+      "text": "Suthan Mahendran",
+      "type": "PERSON"
+    },
+    {
+      "text": "Restaurant Seepark",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Thun",
+      "type": "CITY"
+    },
+    {
+      "text": "Andreas Lehmann",
+      "type": "PERSON"
+    },
+    {
+      "text": "650 Fr",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Frutigenstrasse 12",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "Kevin",
+      "type": "PERSON"
+    },
+    {
+      "text": "Suthan",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 25,
+        "end": 41,
+        "text": "Suthan Mahendran",
+        "type": "PERSON"
+      },
+      {
+        "start": 63,
+        "end": 81,
+        "text": "Restaurant Seepark",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 85,
+        "end": 89,
+        "text": "Thun",
+        "type": "CITY"
+      },
+      {
+        "start": 105,
+        "end": 120,
+        "text": "Andreas Lehmann",
+        "type": "PERSON"
+      },
+      {
+        "start": 135,
+        "end": 141,
+        "text": "650 Fr",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 169,
+        "end": 187,
+        "text": "Frutigenstrasse 12",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 228,
+        "end": 233,
+        "text": "Kevin",
+        "type": "PERSON"
+      },
+      {
+        "start": 364,
+        "end": 370,
+        "text": "Suthan",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

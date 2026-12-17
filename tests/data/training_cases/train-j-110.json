@@ -1,0 +1,160 @@
+{
+  "name": "train-j-110",
+  "description": "Night-shift group chat in German and English plus union phone note on overtime, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "Gruppe «Nachtschicht Hub Härkingen»\n[22:03] Dispo Sandro: Heute 2 Leute fehlen. Wer bleibt bis 6?\n[22:05] Oksana: I can but last month extra hours not paid\n[22:06] Dispo Sandro: Reklamationen an HR, nicht hier.\n[22:06] Taras Melnyk: HR not answering since 3 weeks. email to hr@paketwerk-mittelland.ch no reply\n[22:10] Dispo Sandro: Wer nicht bleibt, morgen nicht kommen. Basta.\n[22:11] Oksana: ok I stay 😞",
+    "Telefonnotiz Unia Solothurn, 12.05.2025\n\nOksana Hrytsenko (ukrainische Staatsangehörige, Status S) meldet sich wegen unbezahlter Überstunden bei der Paketwerk Mittelland AG in Härkingen. Sie schätzt ca. 38 Stunden seit Februar, Stundenlohn Fr. 27.50. Kollege Taras hat dasselbe Problem. Screenshot des Gruppenchats erhalten. Termin vor Ort vereinbaren, Dolmetscherin nicht nötig (Englisch geht)."
+  ],
+  "expected": [
+    {
+      "text": "Härkingen",
+      "type": "CITY"
+    },
+    {
+      "text": "Sandro",
+      "type": "PERSON"
+    },
+    {
+      "text": "Oksana",
+      "type": "PERSON"
+    },
+    {
+      "text": "Taras Melnyk",
+      "type": "PERSON"
+    },
+    {
+      "text": "hr@paketwerk-mittelland.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "Unia Solothurn",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "12.05.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Oksana Hrytsenko",
+      "type": "PERSON"
+    },
+    {
+      "text": "ukrainische",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Paketwerk Mittelland AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Fr. 27.50",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Taras",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 25,
+        "end": 34,
+        "text": "Härkingen",
+        "type": "CITY"
+      },
+      {
+        "start": 50,
+        "end": 56,
+        "text": "Sandro",
+        "type": "PERSON"
+      },
+      {
+        "start": 106,
+        "end": 112,
+        "text": "Oksana",
+        "type": "PERSON"
+      },
+      {
+        "start": 170,
+        "end": 176,
+        "text": "Sandro",
+        "type": "PERSON"
+      },
+      {
+        "start": 219,
+        "end": 231,
+        "text": "Taras Melnyk",
+        "type": "PERSON"
+      },
+      {
+        "start": 274,
+        "end": 300,
+        "text": "hr@paketwerk-mittelland.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 324,
+        "end": 330,
+        "text": "Sandro",
+        "type": "PERSON"
+      },
+      {
+        "start": 386,
+        "end": 392,
+        "text": "Oksana",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 13,
+        "end": 27,
+        "text": "Unia Solothurn",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 29,
+        "end": 39,
+        "text": "12.05.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 41,
+        "end": 57,
+        "text": "Oksana Hrytsenko",
+        "type": "PERSON"
+      },
+      {
+        "start": 59,
+        "end": 70,
+        "text": "ukrainische",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 149,
+        "end": 172,
+        "text": "Paketwerk Mittelland AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 176,
+        "end": 185,
+        "text": "Härkingen",
+        "type": "CITY"
+      },
+      {
+        "start": 240,
+        "end": 249,
+        "text": "Fr. 27.50",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 259,
+        "end": 264,
+        "text": "Taras",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "name": "test-a-072",
+  "description": "Boss announces by SMS a wage deduction for a vase a client says was broken, Reinigung. Written by hand, all data is fictional.",
+  "documents": [
+    "SMS an Natalija Vuković, 04.02.26, 19:52:\n«Natalija, Kundin Frau Brunschwiler sagt Vase kaputt im Wohnzimmer. 350 Fr ziehe ich dir vom Lohn ab. Gruss Kurt, Hausperle Uster GmbH»"
+  ],
+  "expected": [
+    {
+      "text": "Natalija Vuković",
+      "type": "PERSON"
+    },
+    {
+      "text": "04.02.26",
+      "type": "DATE"
+    },
+    {
+      "text": "Natalija",
+      "type": "PERSON"
+    },
+    {
+      "text": "Brunschwiler",
+      "type": "PERSON"
+    },
+    {
+      "text": "350 Fr",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Kurt",
+      "type": "PERSON"
+    },
+    {
+      "text": "Hausperle Uster GmbH",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 7,
+        "end": 23,
+        "text": "Natalija Vuković",
+        "type": "PERSON"
+      },
+      {
+        "start": 25,
+        "end": 33,
+        "text": "04.02.26",
+        "type": "DATE"
+      },
+      {
+        "start": 43,
+        "end": 51,
+        "text": "Natalija",
+        "type": "PERSON"
+      },
+      {
+        "start": 65,
+        "end": 77,
+        "text": "Brunschwiler",
+        "type": "PERSON"
+      },
+      {
+        "start": 110,
+        "end": 116,
+        "text": "350 Fr",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 150,
+        "end": 154,
+        "text": "Kurt",
+        "type": "PERSON"
+      },
+      {
+        "start": 156,
+        "end": 176,
+        "text": "Hausperle Uster GmbH",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

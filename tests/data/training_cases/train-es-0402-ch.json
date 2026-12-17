@@ -1,0 +1,175 @@
+{
+  "name": "train-es-0402-ch",
+  "description": "WhatsApp chat about a permit renewal and missing salary statement, cleaning, Spanish. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "[09:12] Wilmer: buenas doña Rocio, la oficina de migración de Lausanne me pide los ultimos 6 recibos de sueldo para renovar el permiso B\n[09:13] Wilmer: pero el patrón de Brillo Net Services Sàrl no me da el de enero\n[09:20] Rocio Benavides (CSP): Hola Wilmer. ¿Le pidió por escrito?\n[09:21] Wilmer: no solo de palabra al señor Gendre\n[09:24] Rocio Benavides (CSP): Mándele un mail hoy y póngame en copia: r.benavides@csp-vd.ch. El plazo del Service de la population es el 15.03.2025, ¿no?\n[09:25] Wilmer: si el 15 de marzo\n[09:26] Wilmer: gracias, mañana le paso la carta del SPOP"
+  ],
+  "expected": [
+    {
+      "text": "Wilmer",
+      "type": "PERSON"
+    },
+    {
+      "text": "Rocio",
+      "type": "PERSON"
+    },
+    {
+      "text": "Lausanne",
+      "type": "CITY"
+    },
+    {
+      "text": "Brillo Net Services Sàrl",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Rocio Benavides",
+      "type": "PERSON"
+    },
+    {
+      "text": "CSP",
+      "type": "ORG_ABBREVIATION"
+    },
+    {
+      "text": "Gendre",
+      "type": "PERSON"
+    },
+    {
+      "text": "r.benavides@csp-vd.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "Service de la population",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "15.03.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "15 de marzo",
+      "type": "DATE"
+    },
+    {
+      "text": "SPOP",
+      "type": "ORG_ABBREVIATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 8,
+        "end": 14,
+        "text": "Wilmer",
+        "type": "PERSON"
+      },
+      {
+        "start": 28,
+        "end": 33,
+        "text": "Rocio",
+        "type": "PERSON"
+      },
+      {
+        "start": 62,
+        "end": 70,
+        "text": "Lausanne",
+        "type": "CITY"
+      },
+      {
+        "start": 145,
+        "end": 151,
+        "text": "Wilmer",
+        "type": "PERSON"
+      },
+      {
+        "start": 171,
+        "end": 195,
+        "text": "Brillo Net Services Sàrl",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 225,
+        "end": 240,
+        "text": "Rocio Benavides",
+        "type": "PERSON"
+      },
+      {
+        "start": 242,
+        "end": 245,
+        "text": "CSP",
+        "type": "ORG_ABBREVIATION"
+      },
+      {
+        "start": 253,
+        "end": 259,
+        "text": "Wilmer",
+        "type": "PERSON"
+      },
+      {
+        "start": 292,
+        "end": 298,
+        "text": "Wilmer",
+        "type": "PERSON"
+      },
+      {
+        "start": 328,
+        "end": 334,
+        "text": "Gendre",
+        "type": "PERSON"
+      },
+      {
+        "start": 343,
+        "end": 358,
+        "text": "Rocio Benavides",
+        "type": "PERSON"
+      },
+      {
+        "start": 360,
+        "end": 363,
+        "text": "CSP",
+        "type": "ORG_ABBREVIATION"
+      },
+      {
+        "start": 406,
+        "end": 427,
+        "text": "r.benavides@csp-vd.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 442,
+        "end": 466,
+        "text": "Service de la population",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 473,
+        "end": 483,
+        "text": "15.03.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 498,
+        "end": 504,
+        "text": "Wilmer",
+        "type": "PERSON"
+      },
+      {
+        "start": 512,
+        "end": 523,
+        "text": "15 de marzo",
+        "type": "DATE"
+      },
+      {
+        "start": 532,
+        "end": 538,
+        "text": "Wilmer",
+        "type": "PERSON"
+      },
+      {
+        "start": 577,
+        "end": 581,
+        "text": "SPOP",
+        "type": "ORG_ABBREVIATION"
+      }
+    ]
+  ]
+}

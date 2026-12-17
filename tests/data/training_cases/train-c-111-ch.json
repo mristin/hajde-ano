@@ -1,0 +1,176 @@
+{
+  "name": "train-c-111-ch",
+  "description": "Supervisor shortens a hotel room cleaner's recorded hours after the fact, Reinigung. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "[14.03.25 22:10] Lorena Cuenca: Buenas noches Frau Schnyder, ich habe gesehen in App meine Stunden von Montag ist geändert, ich war 7 Stunden, jetzt steht 5,5. Wer hat das gemacht?\n[14.03.25 22:31] Brigitta Schnyder: Hallo Lorena. Die Objektleitung hat die Zeiten nach Vorgabe vom Kunden angepasst. Für das Hotel sind 5,5 Stunden kalkuliert.\n[14.03.25 22:33] Lorena Cuenca: Aber ich war da 7 Stunden!! 42 Zimmer, Abreise. Das ist nicht möglich in 5,5.\n[14.03.25 22:35] Brigitta Schnyder: Dann musst du schneller werden.\n\nWeitergeleitet an Kollegin: Pamela, die schnider hat wieder meine Stunden geändert, bei dir auch??",
+    "Notiz: Lorena Cuenca Jaramillo (Ecuador), Zimmerreinigung im Hotel Reussperle über die Hotelclean Zentralschweiz AG in Kriens. Nachträgliche Änderung der elektronischen Zeiterfassung durch die Vorgesetzte; Screenshots vor und nach der Änderung vorhanden. Kollegin Pamela Yanez ebenfalls betroffen."
+  ],
+  "expected": [
+    {
+      "text": "14.03.25",
+      "type": "DATE"
+    },
+    {
+      "text": "Lorena Cuenca",
+      "type": "PERSON"
+    },
+    {
+      "text": "Schnyder",
+      "type": "PERSON"
+    },
+    {
+      "text": "Brigitta Schnyder",
+      "type": "PERSON"
+    },
+    {
+      "text": "Lorena",
+      "type": "PERSON"
+    },
+    {
+      "text": "Pamela",
+      "type": "PERSON"
+    },
+    {
+      "text": "schnider",
+      "type": "PERSON"
+    },
+    {
+      "text": "Lorena Cuenca Jaramillo",
+      "type": "PERSON"
+    },
+    {
+      "text": "Ecuador",
+      "type": "COUNTRY"
+    },
+    {
+      "text": "Hotel Reussperle",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Hotelclean Zentralschweiz AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Kriens",
+      "type": "CITY"
+    },
+    {
+      "text": "Pamela Yanez",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 1,
+        "end": 9,
+        "text": "14.03.25",
+        "type": "DATE"
+      },
+      {
+        "start": 17,
+        "end": 30,
+        "text": "Lorena Cuenca",
+        "type": "PERSON"
+      },
+      {
+        "start": 51,
+        "end": 59,
+        "text": "Schnyder",
+        "type": "PERSON"
+      },
+      {
+        "start": 182,
+        "end": 190,
+        "text": "14.03.25",
+        "type": "DATE"
+      },
+      {
+        "start": 198,
+        "end": 215,
+        "text": "Brigitta Schnyder",
+        "type": "PERSON"
+      },
+      {
+        "start": 223,
+        "end": 229,
+        "text": "Lorena",
+        "type": "PERSON"
+      },
+      {
+        "start": 343,
+        "end": 351,
+        "text": "14.03.25",
+        "type": "DATE"
+      },
+      {
+        "start": 359,
+        "end": 372,
+        "text": "Lorena Cuenca",
+        "type": "PERSON"
+      },
+      {
+        "start": 453,
+        "end": 461,
+        "text": "14.03.25",
+        "type": "DATE"
+      },
+      {
+        "start": 469,
+        "end": 486,
+        "text": "Brigitta Schnyder",
+        "type": "PERSON"
+      },
+      {
+        "start": 549,
+        "end": 555,
+        "text": "Pamela",
+        "type": "PERSON"
+      },
+      {
+        "start": 561,
+        "end": 569,
+        "text": "schnider",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 7,
+        "end": 30,
+        "text": "Lorena Cuenca Jaramillo",
+        "type": "PERSON"
+      },
+      {
+        "start": 32,
+        "end": 39,
+        "text": "Ecuador",
+        "type": "COUNTRY"
+      },
+      {
+        "start": 61,
+        "end": 77,
+        "text": "Hotel Reussperle",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 87,
+        "end": 115,
+        "text": "Hotelclean Zentralschweiz AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 119,
+        "end": 125,
+        "text": "Kriens",
+        "type": "CITY"
+      },
+      {
+        "start": 264,
+        "end": 276,
+        "text": "Pamela Yanez",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "name": "test-es-341",
+  "description": "Overnight stand-by of carer in assisted living, union advice on night allowance, care work, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Resumen de llamada – VPOD Bern, 19/08/2024\n\nLlamó el Sr. Ezequiel Barrionuevo, argentino, que trabaja para Lebenshaus Aare GmbH en Münsingen como acompañante de personas mayores en pisos asistidos. Hace dos noches por semana de guardia («Pikett») en la oficina del edificio, de 22:00 a 7:00. La empresa le paga CHF 60 fijos por noche, aunque casi siempre tiene que intervenir.\n\nSe le explica que el tiempo de intervención es tiempo de trabajo completo y que hay que pagar suplemento nocturno. Debe anotar cada intervención con hora.\n\nCorreo: e.barrionuevo@posteo.ch"
+  ],
+  "expected": [
+    {
+      "text": "VPOD Bern",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "19/08/2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Ezequiel Barrionuevo",
+      "type": "PERSON"
+    },
+    {
+      "text": "argentino",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Lebenshaus Aare GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Münsingen",
+      "type": "CITY"
+    },
+    {
+      "text": "CHF 60",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "e.barrionuevo@posteo.ch",
+      "type": "EMAIL"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 21,
+        "end": 30,
+        "text": "VPOD Bern",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 32,
+        "end": 42,
+        "text": "19/08/2024",
+        "type": "DATE"
+      },
+      {
+        "start": 57,
+        "end": 77,
+        "text": "Ezequiel Barrionuevo",
+        "type": "PERSON"
+      },
+      {
+        "start": 79,
+        "end": 88,
+        "text": "argentino",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 107,
+        "end": 127,
+        "text": "Lebenshaus Aare GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 131,
+        "end": 140,
+        "text": "Münsingen",
+        "type": "CITY"
+      },
+      {
+        "start": 311,
+        "end": 317,
+        "text": "CHF 60",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 542,
+        "end": 565,
+        "text": "e.barrionuevo@posteo.ch",
+        "type": "EMAIL"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,190 @@
+{
+  "name": "test-d-070",
+  "description": "Holiday flat cleaner paid a flat rate per apartment without travel time or payslips, SMS and note, Reinigung, Montreux. Written by hand, all data is fictional.",
+  "documents": [
+    "[Riviera Homes] Bonjour Débora, demain 6 apparts : Glion x2, Territet x3, Clarens x1. Check-out 10h, check-in 15h. Forfait 35.- par appart comme d'hab. Merci ! Sabrina",
+    "Note Unia Vaud, Montreux, 4.10.2026 : Mme Débora Antunes Freire, Brésilienne, nettoie depuis plus d'un an des appartements de vacances pour Riviera Homes Conciergerie Sàrl (gérante : Mme Sabrina Vuadens). Elle est payée 35 francs par appartement, quel que soit le temps passé : un 4 pièces à Glion lui prend parfois 3 heures, sans compter les trajets en bus entre Territet, Glion et Clarens, jamais payés. Elle reçoit un « décompte », mais aucune fiche de salaire avec déductions sociales. Calcul à faire sur la base de ses relevés de septembre 2026 (elle note ses heures dans un carnet)."
+  ],
+  "expected": [
+    {
+      "text": "Riviera Homes",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Débora",
+      "type": "PERSON"
+    },
+    {
+      "text": "Glion",
+      "type": "CITY"
+    },
+    {
+      "text": "Territet",
+      "type": "CITY"
+    },
+    {
+      "text": "Clarens",
+      "type": "CITY"
+    },
+    {
+      "text": "Sabrina",
+      "type": "PERSON"
+    },
+    {
+      "text": "Unia Vaud",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Montreux",
+      "type": "CITY"
+    },
+    {
+      "text": "4.10.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Débora Antunes Freire",
+      "type": "PERSON"
+    },
+    {
+      "text": "Brésilienne",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Riviera Homes Conciergerie Sàrl",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Sabrina Vuadens",
+      "type": "PERSON"
+    },
+    {
+      "text": "35 francs",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "septembre 2026",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 1,
+        "end": 14,
+        "text": "Riviera Homes",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 24,
+        "end": 30,
+        "text": "Débora",
+        "type": "PERSON"
+      },
+      {
+        "start": 51,
+        "end": 56,
+        "text": "Glion",
+        "type": "CITY"
+      },
+      {
+        "start": 61,
+        "end": 69,
+        "text": "Territet",
+        "type": "CITY"
+      },
+      {
+        "start": 74,
+        "end": 81,
+        "text": "Clarens",
+        "type": "CITY"
+      },
+      {
+        "start": 160,
+        "end": 167,
+        "text": "Sabrina",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 5,
+        "end": 14,
+        "text": "Unia Vaud",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 16,
+        "end": 24,
+        "text": "Montreux",
+        "type": "CITY"
+      },
+      {
+        "start": 26,
+        "end": 35,
+        "text": "4.10.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 42,
+        "end": 63,
+        "text": "Débora Antunes Freire",
+        "type": "PERSON"
+      },
+      {
+        "start": 65,
+        "end": 76,
+        "text": "Brésilienne",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 140,
+        "end": 171,
+        "text": "Riviera Homes Conciergerie Sàrl",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 187,
+        "end": 202,
+        "text": "Sabrina Vuadens",
+        "type": "PERSON"
+      },
+      {
+        "start": 220,
+        "end": 229,
+        "text": "35 francs",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 292,
+        "end": 297,
+        "text": "Glion",
+        "type": "CITY"
+      },
+      {
+        "start": 364,
+        "end": 372,
+        "text": "Territet",
+        "type": "CITY"
+      },
+      {
+        "start": 374,
+        "end": 379,
+        "text": "Glion",
+        "type": "CITY"
+      },
+      {
+        "start": 383,
+        "end": 390,
+        "text": "Clarens",
+        "type": "CITY"
+      },
+      {
+        "start": 535,
+        "end": 549,
+        "text": "septembre 2026",
+        "type": "DATE"
+      }
+    ]
+  ]
+}

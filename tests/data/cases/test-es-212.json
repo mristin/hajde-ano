@@ -1,0 +1,163 @@
+{
+  "name": "test-es-212",
+  "description": "Warehouse worker on long-term sick leave, IV registration and end of Krankentaggeld after 720 days, file note, Logistik, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Expediente AL-2025-0317 – Centro de asesoría para migrantes, Berna\n\nCliente: Héctor Sigüenza Lobo, 51 años, hondureño, permiso C.\nEmpleador: Lagerlogistik Wankdorf AG (hasta el 31.03.2025).\n\nEstá de baja por depresión grave desde el 18.04.2023. La aseguradora colectiva de indemnización diaria, Berna Kollektiv Versicherung, le pagó el 80 % durante 720 días; el último pago corresponde al 07.04.2025. Hay inscripción en la IV-Stelle Kanton Bern desde octubre de 2023, aún sin decisión.\n\nProblema: sin ingresos desde abril. Su esposa trabaja a tiempo parcial en limpieza (aprox. CHF 1'900.– al mes). Alquiler: CHF 1'640.–.\n\nA hacer: solicitud de prestaciones complementarias provisionales; carta a la IV-Stelle para acelerar; contactar con el Sozialdienst Bern para ayuda transitoria."
+  ],
+  "expected": [
+    {
+      "text": "AL-2025-0317",
+      "type": "CASE_NUMBER"
+    },
+    {
+      "text": "Berna",
+      "type": "CITY"
+    },
+    {
+      "text": "Héctor Sigüenza Lobo",
+      "type": "PERSON"
+    },
+    {
+      "text": "hondureño",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Lagerlogistik Wankdorf AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "31.03.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "18.04.2023",
+      "type": "DATE"
+    },
+    {
+      "text": "Berna Kollektiv Versicherung",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "07.04.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "IV-Stelle Kanton Bern",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "IV-Stelle",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "octubre de 2023",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 1'900.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 1'640.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Sozialdienst Bern",
+      "type": "GOVERNMENT_AGENCY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 11,
+        "end": 23,
+        "text": "AL-2025-0317",
+        "type": "CASE_NUMBER"
+      },
+      {
+        "start": 61,
+        "end": 66,
+        "text": "Berna",
+        "type": "CITY"
+      },
+      {
+        "start": 77,
+        "end": 97,
+        "text": "Héctor Sigüenza Lobo",
+        "type": "PERSON"
+      },
+      {
+        "start": 108,
+        "end": 117,
+        "text": "hondureño",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 141,
+        "end": 166,
+        "text": "Lagerlogistik Wankdorf AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 177,
+        "end": 187,
+        "text": "31.03.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 233,
+        "end": 243,
+        "text": "18.04.2023",
+        "type": "DATE"
+      },
+      {
+        "start": 295,
+        "end": 323,
+        "text": "Berna Kollektiv Versicherung",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 389,
+        "end": 399,
+        "text": "07.04.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 423,
+        "end": 444,
+        "text": "IV-Stelle Kanton Bern",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 451,
+        "end": 466,
+        "text": "octubre de 2023",
+        "type": "DATE"
+      },
+      {
+        "start": 578,
+        "end": 589,
+        "text": "CHF 1'900.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 609,
+        "end": 620,
+        "text": "CHF 1'640.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 700,
+        "end": 709,
+        "text": "IV-Stelle",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 742,
+        "end": 759,
+        "text": "Sozialdienst Bern",
+        "type": "GOVERNMENT_AGENCY"
+      }
+    ]
+  ]
+}

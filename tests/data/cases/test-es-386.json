@@ -1,0 +1,126 @@
+{
+  "name": "test-es-386",
+  "description": "Seasonal ski lift worker's permit question, Spanish e-mail and migration office reply, seasonal, two documents. Written by hand, all data is fictional.",
+  "documents": [
+    "Asunto: renovación permiso L – temporada de invierno\n\nBuenos días,\nsoy Joaquín Altamirano Rey, uruguayo con pasaporte italiano. Trabajo cada invierno en los remontes de Bergbahnen Flumserberg AG. Mi permiso L n.º L-0471-2209 vence el 15.04.2025. ¿Necesito pedir uno nuevo para la próxima temporada o se renueva solo?\n\nGracias,\nJoaquín\njoaquin.altamirano@outlook.com",
+    "Migrationsamt des Kantons St. Gallen, 03.04.2025\n\nSehr geehrter Herr Altamirano\n\nFür die nächste Saison muss Ihr Arbeitgeber ein neues Gesuch einreichen. Die Bewilligung wird nicht automatisch verlängert.\n\nFreundliche Grüsse\nSachbearbeitung Aufenthalt"
+  ],
+  "expected": [
+    {
+      "text": "Joaquín Altamirano Rey",
+      "type": "PERSON"
+    },
+    {
+      "text": "uruguayo",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "italiano",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Bergbahnen Flumserberg AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "L-0471-2209",
+      "type": "PERMIT_NUMBER"
+    },
+    {
+      "text": "15.04.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Joaquín",
+      "type": "PERSON"
+    },
+    {
+      "text": "joaquin.altamirano@outlook.com",
+      "type": "EMAIL"
+    },
+    {
+      "text": "Migrationsamt des Kantons St. Gallen",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "03.04.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Altamirano",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 71,
+        "end": 93,
+        "text": "Joaquín Altamirano Rey",
+        "type": "PERSON"
+      },
+      {
+        "start": 95,
+        "end": 103,
+        "text": "uruguayo",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 118,
+        "end": 126,
+        "text": "italiano",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 169,
+        "end": 194,
+        "text": "Bergbahnen Flumserberg AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 213,
+        "end": 224,
+        "text": "L-0471-2209",
+        "type": "PERMIT_NUMBER"
+      },
+      {
+        "start": 234,
+        "end": 244,
+        "text": "15.04.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 327,
+        "end": 334,
+        "text": "Joaquín",
+        "type": "PERSON"
+      },
+      {
+        "start": 335,
+        "end": 365,
+        "text": "joaquin.altamirano@outlook.com",
+        "type": "EMAIL"
+      }
+    ],
+    [
+      {
+        "start": 0,
+        "end": 36,
+        "text": "Migrationsamt des Kantons St. Gallen",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 38,
+        "end": 48,
+        "text": "03.04.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 69,
+        "end": 79,
+        "text": "Altamirano",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

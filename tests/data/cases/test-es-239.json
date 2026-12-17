@@ -1,0 +1,53 @@
+{
+  "name": "test-es-239",
+  "description": "Short WhatsApp asking about sick pay for a cleaning worker paid by the hour, Reinigung, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Hola doña Mercedes 🙏 trabajo por horas en casas particulares y para Haushalt-Hilfe Ostschweiz, estoy con gripe fuerte desde el lunes. Me pagan algo si no voy? Gano 27 francos la hora. Mi nombre es Dulce María Yánez"
+  ],
+  "expected": [
+    {
+      "text": "Mercedes",
+      "type": "PERSON"
+    },
+    {
+      "text": "Haushalt-Hilfe Ostschweiz",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "27 francos",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Dulce María Yánez",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 10,
+        "end": 18,
+        "text": "Mercedes",
+        "type": "PERSON"
+      },
+      {
+        "start": 68,
+        "end": 93,
+        "text": "Haushalt-Hilfe Ostschweiz",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 164,
+        "end": 174,
+        "text": "27 francos",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 197,
+        "end": 214,
+        "text": "Dulce María Yánez",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "name": "test-en-278",
+  "description": "LinkedIn-style message of a Nigerian logistics coordinator about dismissal after maternity leave, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "Hello Mr Vogt,\n\nI was given your contact by a colleague at the Kaufmännischer Verband. I returned from maternity leave on 3 February 2025 to my job as dispatch coordinator at Alpenfracht AG in Pratteln. On 10 June 2025 (exactly 18 weeks after the birth of my son on 7 February 2025, as they told me) I received notice to 31 August. I suspect they waited until the protection period ended. They have already hired my replacement, who did my job during my leave. Can I do anything about this?\n\nKind regards,\nNgozi Okonkwo-Bamidele\n+41 78 903 55 12"
+  ],
+  "expected": [
+    {
+      "text": "Vogt",
+      "type": "PERSON"
+    },
+    {
+      "text": "Kaufmännischer Verband",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "3 February 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Alpenfracht AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Pratteln",
+      "type": "CITY"
+    },
+    {
+      "text": "10 June 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "7 February 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "31 August",
+      "type": "DATE"
+    },
+    {
+      "text": "Ngozi Okonkwo-Bamidele",
+      "type": "PERSON"
+    },
+    {
+      "text": "+41 78 903 55 12",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 9,
+        "end": 13,
+        "text": "Vogt",
+        "type": "PERSON"
+      },
+      {
+        "start": 63,
+        "end": 85,
+        "text": "Kaufmännischer Verband",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 122,
+        "end": 137,
+        "text": "3 February 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 175,
+        "end": 189,
+        "text": "Alpenfracht AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 193,
+        "end": 201,
+        "text": "Pratteln",
+        "type": "CITY"
+      },
+      {
+        "start": 206,
+        "end": 218,
+        "text": "10 June 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 266,
+        "end": 281,
+        "text": "7 February 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 321,
+        "end": 330,
+        "text": "31 August",
+        "type": "DATE"
+      },
+      {
+        "start": 506,
+        "end": 528,
+        "text": "Ngozi Okonkwo-Bamidele",
+        "type": "PERSON"
+      },
+      {
+        "start": 529,
+        "end": 545,
+        "text": "+41 78 903 55 12",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

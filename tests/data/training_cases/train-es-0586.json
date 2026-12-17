@@ -1,0 +1,143 @@
+{
+  "name": "train-es-0586",
+  "description": "Email to union about cleaning agency withholding deposit for staff room, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "De: nelson.chimbo@yahoo.es\nPara: beratung@syna.ch\nAsunto: depósito de la habitación\n\nHola, me llamo Nelson Chimbo Guamán. Trabajé para la agencia Proclean Temporär AG limpiando el hotel Seerose en Lugano-Paradiso. La agencia me alquiló una habitación en la Via Geretta 8 y me pidió 800 francos de depósito. Me fui el 15 de octubre de 2024 y entregué la habitación limpia, la Sra. Valsangiacomo lo vio. Ya pasaron tres meses y no me devuelven nada. Mi cuenta: CH12 0483 5022 9918 4100 0 (Credit Suisse).\n\nGracias\nNelson"
+  ],
+  "expected": [
+    {
+      "text": "nelson.chimbo@yahoo.es",
+      "type": "EMAIL"
+    },
+    {
+      "text": "beratung@syna.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "Nelson Chimbo Guamán",
+      "type": "PERSON"
+    },
+    {
+      "text": "Proclean Temporär AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "hotel Seerose",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Lugano-Paradiso",
+      "type": "CITY"
+    },
+    {
+      "text": "Via Geretta 8",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "800 francos",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "15 de octubre de 2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Valsangiacomo",
+      "type": "PERSON"
+    },
+    {
+      "text": "CH12 0483 5022 9918 4100 0",
+      "type": "IBAN"
+    },
+    {
+      "text": "Credit Suisse",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Nelson",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 4,
+        "end": 26,
+        "text": "nelson.chimbo@yahoo.es",
+        "type": "EMAIL"
+      },
+      {
+        "start": 33,
+        "end": 49,
+        "text": "beratung@syna.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 100,
+        "end": 120,
+        "text": "Nelson Chimbo Guamán",
+        "type": "PERSON"
+      },
+      {
+        "start": 146,
+        "end": 166,
+        "text": "Proclean Temporär AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 180,
+        "end": 193,
+        "text": "hotel Seerose",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 197,
+        "end": 212,
+        "text": "Lugano-Paradiso",
+        "type": "CITY"
+      },
+      {
+        "start": 257,
+        "end": 270,
+        "text": "Via Geretta 8",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 282,
+        "end": 293,
+        "text": "800 francos",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 317,
+        "end": 338,
+        "text": "15 de octubre de 2024",
+        "type": "DATE"
+      },
+      {
+        "start": 380,
+        "end": 393,
+        "text": "Valsangiacomo",
+        "type": "PERSON"
+      },
+      {
+        "start": 459,
+        "end": 485,
+        "text": "CH12 0483 5022 9918 4100 0",
+        "type": "IBAN"
+      },
+      {
+        "start": 487,
+        "end": 500,
+        "text": "Credit Suisse",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 512,
+        "end": 518,
+        "text": "Nelson",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

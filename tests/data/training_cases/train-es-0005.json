@@ -1,0 +1,53 @@
+{
+  "name": "train-es-0005",
+  "description": "SMS from employer refusing overtime pay, short, Gastro, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Hola Brayan, las horas extras de navidad ya se compensaron con los días libres de enero. No hay nada más que pagar. Si no te gusta puedes buscar otro sitio. Saludos, Fabienne – Pizzeria Il Torchio, Wil"
+  ],
+  "expected": [
+    {
+      "text": "Brayan",
+      "type": "PERSON"
+    },
+    {
+      "text": "Fabienne",
+      "type": "PERSON"
+    },
+    {
+      "text": "Pizzeria Il Torchio",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Wil",
+      "type": "CITY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 5,
+        "end": 11,
+        "text": "Brayan",
+        "type": "PERSON"
+      },
+      {
+        "start": 166,
+        "end": 174,
+        "text": "Fabienne",
+        "type": "PERSON"
+      },
+      {
+        "start": 177,
+        "end": 196,
+        "text": "Pizzeria Il Torchio",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 198,
+        "end": 201,
+        "text": "Wil",
+        "type": "CITY"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,133 @@
+{
+  "name": "test-es-050",
+  "description": "Court judgment summary in Spanish on overtime claim of a kitchen worker, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "Resumen en español de la sentencia del Tribunal des prud'hommes de l'arrondissement de Lausanne, 18 de marzo de 2025, causa TPH/2024/882\n\nDemandante: Sr. Rigoberto Chalco Yépez. Demandada: Brasserie Sous-Gare Lausanne Sàrl.\n\nEl tribunal reconoce que el demandante trabajó 241 horas extra entre el 1.3.2023 y el 31.8.2024. Las capturas de pantalla de los mensajes del gerente, Sr. Yannick Bovay, demuestran que las horas fueron ordenadas.\n\nLa demandada debe pagar CHF 7'048.25 brutos más 5 % de interés desde el 1.9.2024, y CHF 1'200.– en concepto de costas.\n\nLa sentencia puede recurrirse ante el Tribunal cantonal dentro de 30 días."
+  ],
+  "expected": [
+    {
+      "text": "Tribunal des prud'hommes de l'arrondissement de Lausanne",
+      "type": "COURT"
+    },
+    {
+      "text": "18 de marzo de 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "TPH/2024/882",
+      "type": "CASE_NUMBER"
+    },
+    {
+      "text": "Rigoberto Chalco Yépez",
+      "type": "PERSON"
+    },
+    {
+      "text": "Brasserie Sous-Gare Lausanne Sàrl",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "1.3.2023",
+      "type": "DATE"
+    },
+    {
+      "text": "31.8.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Yannick Bovay",
+      "type": "PERSON"
+    },
+    {
+      "text": "CHF 7'048.25",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "1.9.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 1'200.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Tribunal cantonal",
+      "type": "COURT"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 39,
+        "end": 95,
+        "text": "Tribunal des prud'hommes de l'arrondissement de Lausanne",
+        "type": "COURT"
+      },
+      {
+        "start": 97,
+        "end": 116,
+        "text": "18 de marzo de 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 124,
+        "end": 136,
+        "text": "TPH/2024/882",
+        "type": "CASE_NUMBER"
+      },
+      {
+        "start": 154,
+        "end": 176,
+        "text": "Rigoberto Chalco Yépez",
+        "type": "PERSON"
+      },
+      {
+        "start": 189,
+        "end": 222,
+        "text": "Brasserie Sous-Gare Lausanne Sàrl",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 297,
+        "end": 305,
+        "text": "1.3.2023",
+        "type": "DATE"
+      },
+      {
+        "start": 311,
+        "end": 320,
+        "text": "31.8.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 380,
+        "end": 393,
+        "text": "Yannick Bovay",
+        "type": "PERSON"
+      },
+      {
+        "start": 463,
+        "end": 475,
+        "text": "CHF 7'048.25",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 511,
+        "end": 519,
+        "text": "1.9.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 523,
+        "end": 534,
+        "text": "CHF 1'200.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 597,
+        "end": 614,
+        "text": "Tribunal cantonal",
+        "type": "COURT"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "name": "test-en-055",
+  "description": "SMS from cleaner about night surcharge, short, English, Reinigung. Written by hand, all data is fictional.",
+  "documents": [
+    "Hello Mr Zgraggen, this is Priyanka from the night team at Migros Brunnmatt. Since 1.10. we start at 23:00 not 21:00 but there is no night supplement on my September and October salary. Can you check pls? 078 903 11 54"
+  ],
+  "expected": [
+    {
+      "text": "Zgraggen",
+      "type": "PERSON"
+    },
+    {
+      "text": "Priyanka",
+      "type": "PERSON"
+    },
+    {
+      "text": "1.10.",
+      "type": "DATE"
+    },
+    {
+      "text": "078 903 11 54",
+      "type": "PHONE"
+    },
+    {
+      "text": "Migros Brunnmatt",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 9,
+        "end": 17,
+        "text": "Zgraggen",
+        "type": "PERSON"
+      },
+      {
+        "start": 27,
+        "end": 35,
+        "text": "Priyanka",
+        "type": "PERSON"
+      },
+      {
+        "start": 59,
+        "end": 75,
+        "text": "Migros Brunnmatt",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 83,
+        "end": 88,
+        "text": "1.10.",
+        "type": "DATE"
+      },
+      {
+        "start": 205,
+        "end": 218,
+        "text": "078 903 11 54",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

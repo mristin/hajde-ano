@@ -1,0 +1,43 @@
+{
+  "name": "train-h-056",
+  "description": "Short SMS from a cleaner to her supervisor about sick leave, Reinigung, imperfect German. Written by hand, all data is fictional.",
+  "documents": [
+    "Guten morgen Herr Zbinden, ich bin krank, fieber 39. Kann heute nicht Schule Wankdorf putzen. Arztzeugnis bringe ich morgen. Grüsse Gülsüm Aydoğdu"
+  ],
+  "expected": [
+    {
+      "text": "Zbinden",
+      "type": "PERSON"
+    },
+    {
+      "text": "Gülsüm Aydoğdu",
+      "type": "PERSON"
+    },
+    {
+      "text": "Schule Wankdorf",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 18,
+        "end": 25,
+        "text": "Zbinden",
+        "type": "PERSON"
+      },
+      {
+        "start": 70,
+        "end": 85,
+        "text": "Schule Wankdorf",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 132,
+        "end": 146,
+        "text": "Gülsüm Aydoğdu",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

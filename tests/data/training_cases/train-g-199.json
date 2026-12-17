@@ -1,0 +1,113 @@
+{
+  "name": "train-g-199",
+  "description": "Turkish-German chat between a construction site logistics helper and his foreman in Luzern about a fall and no Suva report, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "Polier Remo: Cem, wie geht's dem Fuss?\nCem: geschwollen, dokter sagt 2 woche nicht arbeiten. Haben Sie Suva gemeldet?\nPolier Remo: Da muss ich zuerst mit Herr Portmann reden. Du bist ja über die Leihfirma.\nCem: Leihfirma Atlas Personal sagt Baufirma muss melden\nPolier Remo: Ich kläre ab. Schick Zeugnis an remo.felder@reussbau-luzern.ch\nCem: ok. Ich bin gefallen auf Baustelle Maihof am 17.03., alle haben gesehen"
+  ],
+  "expected": [
+    {
+      "text": "Remo",
+      "type": "PERSON"
+    },
+    {
+      "text": "Cem",
+      "type": "PERSON"
+    },
+    {
+      "text": "Suva",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Portmann",
+      "type": "PERSON"
+    },
+    {
+      "text": "Atlas Personal",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "remo.felder@reussbau-luzern.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "17.03.",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 7,
+        "end": 11,
+        "text": "Remo",
+        "type": "PERSON"
+      },
+      {
+        "start": 13,
+        "end": 16,
+        "text": "Cem",
+        "type": "PERSON"
+      },
+      {
+        "start": 39,
+        "end": 42,
+        "text": "Cem",
+        "type": "PERSON"
+      },
+      {
+        "start": 103,
+        "end": 107,
+        "text": "Suva",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 125,
+        "end": 129,
+        "text": "Remo",
+        "type": "PERSON"
+      },
+      {
+        "start": 159,
+        "end": 167,
+        "text": "Portmann",
+        "type": "PERSON"
+      },
+      {
+        "start": 206,
+        "end": 209,
+        "text": "Cem",
+        "type": "PERSON"
+      },
+      {
+        "start": 221,
+        "end": 235,
+        "text": "Atlas Personal",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 269,
+        "end": 273,
+        "text": "Remo",
+        "type": "PERSON"
+      },
+      {
+        "start": 307,
+        "end": 337,
+        "text": "remo.felder@reussbau-luzern.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 338,
+        "end": 341,
+        "text": "Cem",
+        "type": "PERSON"
+      },
+      {
+        "start": 388,
+        "end": 394,
+        "text": "17.03.",
+        "type": "DATE"
+      }
+    ]
+  ]
+}

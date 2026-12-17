@@ -1,0 +1,107 @@
+{
+  "name": "test-es-095",
+  "description": "Chat in group of cleaners about new hours app, Reinigung, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Grupo «Limpieza Bahnhof Aarau»\n\nMilagros: chicas la app nueva de la empresa redondea las horas, yo fiche 4h52 y me pone 4h30\nYuli: a mi tambien!! eso es todos los dias\nMilagros: 22 minutos x 22 dias son 8 horas al mes\nSoraya: yo se lo dije al Herr Bachmann y dijo que es el sistema, no el\nYuli: pues que lo cambien. la Unia hace consulta los jueves\nMilagros: vamos juntas el 13.3.?\nSoraya: dale"
+  ],
+  "expected": [
+    {
+      "text": "Aarau",
+      "type": "CITY"
+    },
+    {
+      "text": "Milagros",
+      "type": "PERSON"
+    },
+    {
+      "text": "Yuli",
+      "type": "PERSON"
+    },
+    {
+      "text": "Soraya",
+      "type": "PERSON"
+    },
+    {
+      "text": "Bachmann",
+      "type": "PERSON"
+    },
+    {
+      "text": "Unia",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "13.3.",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 24,
+        "end": 29,
+        "text": "Aarau",
+        "type": "CITY"
+      },
+      {
+        "start": 32,
+        "end": 40,
+        "text": "Milagros",
+        "type": "PERSON"
+      },
+      {
+        "start": 125,
+        "end": 129,
+        "text": "Yuli",
+        "type": "PERSON"
+      },
+      {
+        "start": 168,
+        "end": 176,
+        "text": "Milagros",
+        "type": "PERSON"
+      },
+      {
+        "start": 218,
+        "end": 224,
+        "text": "Soraya",
+        "type": "PERSON"
+      },
+      {
+        "start": 248,
+        "end": 256,
+        "text": "Bachmann",
+        "type": "PERSON"
+      },
+      {
+        "start": 289,
+        "end": 293,
+        "text": "Yuli",
+        "type": "PERSON"
+      },
+      {
+        "start": 319,
+        "end": 323,
+        "text": "Unia",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 349,
+        "end": 357,
+        "text": "Milagros",
+        "type": "PERSON"
+      },
+      {
+        "start": 375,
+        "end": 380,
+        "text": "13.3.",
+        "type": "DATE"
+      },
+      {
+        "start": 382,
+        "end": 388,
+        "text": "Soraya",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

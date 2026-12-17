@@ -1,0 +1,53 @@
+{
+  "name": "test-d-084",
+  "description": "13th month salary withheld, Reinigung, Thalwil. Written by hand, all data is fictional.",
+  "documents": [
+    "Frau Latifa Boukhari, Reinigungskraft bei der Seesicht Hauswartungen GmbH in Thalwil, hat den 13. Monatslohn für das letzte Jahr noch immer nicht erhalten. Der Chef, Herr Andreas Hotz, vertröstet sie seit Januar von Woche zu Woche."
+  ],
+  "expected": [
+    {
+      "text": "Latifa Boukhari",
+      "type": "PERSON"
+    },
+    {
+      "text": "Seesicht Hauswartungen GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Thalwil",
+      "type": "CITY"
+    },
+    {
+      "text": "Andreas Hotz",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 5,
+        "end": 20,
+        "text": "Latifa Boukhari",
+        "type": "PERSON"
+      },
+      {
+        "start": 46,
+        "end": 73,
+        "text": "Seesicht Hauswartungen GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 77,
+        "end": 84,
+        "text": "Thalwil",
+        "type": "CITY"
+      },
+      {
+        "start": 171,
+        "end": 183,
+        "text": "Andreas Hotz",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "name": "test-es-385",
+  "description": "Voice message transcript from road worker about heat and missing breaks, Spanish, construction. Written by hand, all data is fictional.",
+  "documents": [
+    "Mensaje de voz transcrito – 11.07.2024, 13:05\n\n«Hola, buenas, soy Edwin Mosquera, trabajo con asfalto para Belagsbau Mittelland AG en la autopista cerca de Härkingen. Hace 36 grados y el capataz, el señor Häfliger, no nos deja parar ni para tomar agua, dice que el asfalto se enfría. Ayer un compañero, el Rigoberto, se mareó y lo llevaron al hospital de Olten. ¿Pueden llamar a alguien? Mi número es el cero siete nueve, cuatro cuatro uno, veinte, dieciocho... bueno, 079 441 20 18.»"
+  ],
+  "expected": [
+    {
+      "text": "11.07.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Edwin Mosquera",
+      "type": "PERSON"
+    },
+    {
+      "text": "Belagsbau Mittelland AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Härkingen",
+      "type": "CITY"
+    },
+    {
+      "text": "Häfliger",
+      "type": "PERSON"
+    },
+    {
+      "text": "Rigoberto",
+      "type": "PERSON"
+    },
+    {
+      "text": "Olten",
+      "type": "CITY"
+    },
+    {
+      "text": "079 441 20 18",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 28,
+        "end": 38,
+        "text": "11.07.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 66,
+        "end": 80,
+        "text": "Edwin Mosquera",
+        "type": "PERSON"
+      },
+      {
+        "start": 107,
+        "end": 130,
+        "text": "Belagsbau Mittelland AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 156,
+        "end": 165,
+        "text": "Härkingen",
+        "type": "CITY"
+      },
+      {
+        "start": 205,
+        "end": 213,
+        "text": "Häfliger",
+        "type": "PERSON"
+      },
+      {
+        "start": 306,
+        "end": 315,
+        "text": "Rigoberto",
+        "type": "PERSON"
+      },
+      {
+        "start": 355,
+        "end": 360,
+        "text": "Olten",
+        "type": "CITY"
+      },
+      {
+        "start": 469,
+        "end": 482,
+        "text": "079 441 20 18",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

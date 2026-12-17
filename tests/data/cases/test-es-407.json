@@ -1,0 +1,153 @@
+{
+  "name": "test-es-407",
+  "description": "E-mail asking about unemployment insurance after a temp assignment ended, logistics, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "De: jhonny.salcedo84@gmx.ch\nPara: info@asesoria-laboral-bern.ch\nAsunto: paro despues de trabajo temporal\n\nBuenas tardes,\n\nmi nombre es Jhonny Salcedo Paredes, soy peruano y vivo en Ostermundigen. Trabajé por la agencia Temptop Bern AG desde el 06.03.2024 hasta el 31.10.2024 en un centro de distribución en Schönbühl. La misión terminó y la agencia no me ofrece otra.\n\nFui a la RAV Bern-Ost pero me dijeron que la Arbeitslosenkasse Unia decide si tengo derecho. ¿Cuentan los meses con la agencia como cotización? Mi número AVS es 756.7302.6619.44.\n\nGracias,\nJhonny\n+41 76 518 40 92"
+  ],
+  "expected": [
+    {
+      "text": "jhonny.salcedo84@gmx.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "info@asesoria-laboral-bern.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "Jhonny Salcedo Paredes",
+      "type": "PERSON"
+    },
+    {
+      "text": "peruano",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Ostermundigen",
+      "type": "CITY"
+    },
+    {
+      "text": "Temptop Bern AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "06.03.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "31.10.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Schönbühl",
+      "type": "CITY"
+    },
+    {
+      "text": "RAV Bern-Ost",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "Arbeitslosenkasse Unia",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "756.7302.6619.44",
+      "type": "SOCIAL_SECURITY_NUMBER"
+    },
+    {
+      "text": "Jhonny",
+      "type": "PERSON"
+    },
+    {
+      "text": "+41 76 518 40 92",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 4,
+        "end": 27,
+        "text": "jhonny.salcedo84@gmx.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 34,
+        "end": 63,
+        "text": "info@asesoria-laboral-bern.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 135,
+        "end": 157,
+        "text": "Jhonny Salcedo Paredes",
+        "type": "PERSON"
+      },
+      {
+        "start": 163,
+        "end": 170,
+        "text": "peruano",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 181,
+        "end": 194,
+        "text": "Ostermundigen",
+        "type": "CITY"
+      },
+      {
+        "start": 219,
+        "end": 234,
+        "text": "Temptop Bern AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 244,
+        "end": 254,
+        "text": "06.03.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 264,
+        "end": 274,
+        "text": "31.10.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 307,
+        "end": 316,
+        "text": "Schönbühl",
+        "type": "CITY"
+      },
+      {
+        "start": 378,
+        "end": 390,
+        "text": "RAV Bern-Ost",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 414,
+        "end": 436,
+        "text": "Arbeitslosenkasse Unia",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 530,
+        "end": 546,
+        "text": "756.7302.6619.44",
+        "type": "SOCIAL_SECURITY_NUMBER"
+      },
+      {
+        "start": 558,
+        "end": 564,
+        "text": "Jhonny",
+        "type": "PERSON"
+      },
+      {
+        "start": 565,
+        "end": 581,
+        "text": "+41 76 518 40 92",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

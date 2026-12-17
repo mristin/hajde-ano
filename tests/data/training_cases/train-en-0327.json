@@ -1,0 +1,117 @@
+{
+  "name": "train-en-0327",
+  "description": "Kurdish domestic worker chatting with her employer about a key and deposit, English with mistakes, domestic work. Written by hand, all data is fictional.",
+  "documents": [
+    "rojda: good evening mr frei, i finish on 30.11 like we said. when you give back my 500 francs deposit for the room key?\nMathis Frei: Hi Rojda, the deposit comes back when the room is checked. There is a stain on the carpet\nrojda: the stain was there when i come in 2023, i have photo\nMathis Frei: Then send the photo. Otherwise I keep CHF 200 for cleaning\nrojda: ok i send. also the last salary please on my account CH37 0070 0110 0084 5521 6, not cash\nMathis Frei: ok"
+  ],
+  "expected": [
+    {
+      "text": "rojda",
+      "type": "PERSON"
+    },
+    {
+      "text": "frei",
+      "type": "PERSON"
+    },
+    {
+      "text": "30.11",
+      "type": "DATE"
+    },
+    {
+      "text": "500 francs",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Mathis Frei",
+      "type": "PERSON"
+    },
+    {
+      "text": "Rojda",
+      "type": "PERSON"
+    },
+    {
+      "text": "CHF 200",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CH37 0070 0110 0084 5521 6",
+      "type": "IBAN"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 5,
+        "text": "rojda",
+        "type": "PERSON"
+      },
+      {
+        "start": 23,
+        "end": 27,
+        "text": "frei",
+        "type": "PERSON"
+      },
+      {
+        "start": 41,
+        "end": 46,
+        "text": "30.11",
+        "type": "DATE"
+      },
+      {
+        "start": 83,
+        "end": 93,
+        "text": "500 francs",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 120,
+        "end": 131,
+        "text": "Mathis Frei",
+        "type": "PERSON"
+      },
+      {
+        "start": 136,
+        "end": 141,
+        "text": "Rojda",
+        "type": "PERSON"
+      },
+      {
+        "start": 223,
+        "end": 228,
+        "text": "rojda",
+        "type": "PERSON"
+      },
+      {
+        "start": 284,
+        "end": 295,
+        "text": "Mathis Frei",
+        "type": "PERSON"
+      },
+      {
+        "start": 335,
+        "end": 342,
+        "text": "CHF 200",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 356,
+        "end": 361,
+        "text": "rojda",
+        "type": "PERSON"
+      },
+      {
+        "start": 416,
+        "end": 442,
+        "text": "CH37 0070 0110 0084 5521 6",
+        "type": "IBAN"
+      },
+      {
+        "start": 453,
+        "end": 464,
+        "text": "Mathis Frei",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

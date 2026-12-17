@@ -1,0 +1,213 @@
+{
+  "name": "train-l-181-ch",
+  "description": "Undeclared nanny terminated after asking for registration, three documents: note, employer chat, union letter. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "Beratungsnotiz VPOD Zürich, 13.01.2025\nKlientin: Yuliana Saenz Carrillo, peruanisch, Ausweis B seit 2024\nBetreut seit Mai 2023 die Zwillinge von Frau Nadja Keusch, Wehntalerstrasse 318, 8046 Zürich. Lohn bisher bar, Fr. 2'100.– pro Monat. Nachdem sie die Anmeldung bei der Ausgleichskasse verlangt hat (für die Verlängerung ihres Ausweises), wurde ihr gekündigt.",
+    "[09.01.25 19:02] Nadja Keusch: Liebe Yuliana, mir isch das z kompliziert mit Versicherige und Formular. Mir hörid uf per sofort, du chasch de Rest vom Januar na ha.\n[09.01.25 19:40] Yuliana: Aber ich brauche Lohnausweis fürs Migrationsamt 😢",
+    "Sehr geehrte Frau Keusch\n\nDie Kündigung vom 09.01.2025 erfolgte, weil Frau Saenz Carrillo berechtigterweise die gesetzlich vorgeschriebene Anmeldung verlangt hat. Wir erachten sie als missbräuchlich und behalten uns eine Entschädigung vor. Zudem fordern wir den Lohn während der Kündigungsfrist bis 31.03.2025 sowie einen Lohnausweis.\n\nFreundliche Grüsse\nJonas Achermann, VPOD Zürich"
+  ],
+  "expected": [
+    {
+      "text": "VPOD Zürich",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "13.01.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Yuliana Saenz Carrillo",
+      "type": "PERSON"
+    },
+    {
+      "text": "peruanisch",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Mai 2023",
+      "type": "DATE"
+    },
+    {
+      "text": "Nadja Keusch",
+      "type": "PERSON"
+    },
+    {
+      "text": "Wehntalerstrasse 318",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "8046",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Zürich",
+      "type": "CITY"
+    },
+    {
+      "text": "Fr. 2'100.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "09.01.25",
+      "type": "DATE"
+    },
+    {
+      "text": "Yuliana",
+      "type": "PERSON"
+    },
+    {
+      "text": "Keusch",
+      "type": "PERSON"
+    },
+    {
+      "text": "09.01.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Saenz Carrillo",
+      "type": "PERSON"
+    },
+    {
+      "text": "31.03.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Jonas Achermann",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 15,
+        "end": 26,
+        "text": "VPOD Zürich",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 28,
+        "end": 38,
+        "text": "13.01.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 49,
+        "end": 71,
+        "text": "Yuliana Saenz Carrillo",
+        "type": "PERSON"
+      },
+      {
+        "start": 73,
+        "end": 83,
+        "text": "peruanisch",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 118,
+        "end": 126,
+        "text": "Mai 2023",
+        "type": "DATE"
+      },
+      {
+        "start": 150,
+        "end": 162,
+        "text": "Nadja Keusch",
+        "type": "PERSON"
+      },
+      {
+        "start": 164,
+        "end": 184,
+        "text": "Wehntalerstrasse 318",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 186,
+        "end": 190,
+        "text": "8046",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 191,
+        "end": 197,
+        "text": "Zürich",
+        "type": "CITY"
+      },
+      {
+        "start": 216,
+        "end": 227,
+        "text": "Fr. 2'100.–",
+        "type": "AMOUNT"
+      }
+    ],
+    [
+      {
+        "start": 1,
+        "end": 9,
+        "text": "09.01.25",
+        "type": "DATE"
+      },
+      {
+        "start": 17,
+        "end": 29,
+        "text": "Nadja Keusch",
+        "type": "PERSON"
+      },
+      {
+        "start": 37,
+        "end": 44,
+        "text": "Yuliana",
+        "type": "PERSON"
+      },
+      {
+        "start": 166,
+        "end": 174,
+        "text": "09.01.25",
+        "type": "DATE"
+      },
+      {
+        "start": 182,
+        "end": 189,
+        "text": "Yuliana",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 18,
+        "end": 24,
+        "text": "Keusch",
+        "type": "PERSON"
+      },
+      {
+        "start": 44,
+        "end": 54,
+        "text": "09.01.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 75,
+        "end": 89,
+        "text": "Saenz Carrillo",
+        "type": "PERSON"
+      },
+      {
+        "start": 299,
+        "end": 309,
+        "text": "31.03.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 355,
+        "end": 370,
+        "text": "Jonas Achermann",
+        "type": "PERSON"
+      },
+      {
+        "start": 372,
+        "end": 383,
+        "text": "VPOD Zürich",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

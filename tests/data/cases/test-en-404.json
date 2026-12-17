@@ -1,0 +1,123 @@
+{
+  "name": "test-en-404",
+  "description": "Unemployment fund refuses benefits because temp contract counted as self-terminated, logistics, English e-mail. Written by hand, all data is fictional.",
+  "documents": [
+    "From: Priyanka Venkataraman <p.venkataraman@gmx.ch>\nTo: beratung@kab-zug.ch\nDate: 19 March 2025\nSubject: Arbeitslosenkasse says I quit myself\n\nDear Sir or Madam,\n\nI worked through Topjob Staffing Zug AG for almost one year at a parcel centre in Rotkreuz. On 28 February the agency told me by phone that the client does not need me anymore. Now the Arbeitslosenkasse des Kantons Zug writes that I ended the assignment myself and they will suspend my benefits for 31 days. This is not true. I never said I want to stop.\n\nMy AHV number is 756.4419.2076.53 and the decision has the number ALK-ZG 25-00871. Can you help me to write an objection? The deadline is 30 days.\n\nThank you,\nPriyanka"
+  ],
+  "expected": [
+    {
+      "text": "Priyanka Venkataraman",
+      "type": "PERSON"
+    },
+    {
+      "text": "p.venkataraman@gmx.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "beratung@kab-zug.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "19 March 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Topjob Staffing Zug AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Rotkreuz",
+      "type": "CITY"
+    },
+    {
+      "text": "28 February",
+      "type": "DATE"
+    },
+    {
+      "text": "Arbeitslosenkasse des Kantons Zug",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "756.4419.2076.53",
+      "type": "SOCIAL_SECURITY_NUMBER"
+    },
+    {
+      "text": "ALK-ZG 25-00871",
+      "type": "CASE_NUMBER"
+    },
+    {
+      "text": "Priyanka",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 6,
+        "end": 27,
+        "text": "Priyanka Venkataraman",
+        "type": "PERSON"
+      },
+      {
+        "start": 29,
+        "end": 50,
+        "text": "p.venkataraman@gmx.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 56,
+        "end": 75,
+        "text": "beratung@kab-zug.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 82,
+        "end": 95,
+        "text": "19 March 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 180,
+        "end": 202,
+        "text": "Topjob Staffing Zug AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 245,
+        "end": 253,
+        "text": "Rotkreuz",
+        "type": "CITY"
+      },
+      {
+        "start": 258,
+        "end": 269,
+        "text": "28 February",
+        "type": "DATE"
+      },
+      {
+        "start": 348,
+        "end": 381,
+        "text": "Arbeitslosenkasse des Kantons Zug",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 536,
+        "end": 552,
+        "text": "756.4419.2076.53",
+        "type": "SOCIAL_SECURITY_NUMBER"
+      },
+      {
+        "start": 585,
+        "end": 600,
+        "text": "ALK-ZG 25-00871",
+        "type": "CASE_NUMBER"
+      },
+      {
+        "start": 678,
+        "end": 686,
+        "text": "Priyanka",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

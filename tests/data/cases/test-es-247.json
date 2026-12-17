@@ -1,0 +1,195 @@
+{
+  "name": "test-es-247",
+  "description": "Three documents: waitress's message, union letter to employer and employer's reply on sick pay with waiting days, Gastro, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Mensaje de Carolina Benavente a la Unia, 10.02.2025:\n«Estuve enferma del 20.01. al 31.01. con bronquitis, tengo certificado. El Café Bärengraben me pagó solo 3 días. Me dicen que hay 14 días de carencia.»",
+    "Unia Bern, 12.02.2025\nA: Café Bärengraben, Sr. Marcel Rytz\n\nSegún el L-GAV, durante el plazo de espera de un seguro de indemnización diaria el empleador debe pagar el 88 % del salario. La Sra. Benavente tiene derecho a CHF 1'092.60 por el período del 20.01.2025 al 31.01.2025. Rogamos el pago con la próxima nómina.\n\nIgnacio Ferrán Puig",
+    "Respuesta del Sr. Rytz, 18.02.2025: «De acuerdo, se lo pagaremos en febrero. Fue un error de nuestra fiduciaria, Treuhand Aareblick GmbH.»"
+  ],
+  "expected": [
+    {
+      "text": "Carolina Benavente",
+      "type": "PERSON"
+    },
+    {
+      "text": "Unia",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "10.02.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Café Bärengraben",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Unia Bern",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "12.02.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Marcel Rytz",
+      "type": "PERSON"
+    },
+    {
+      "text": "Benavente",
+      "type": "PERSON"
+    },
+    {
+      "text": "CHF 1'092.60",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "20.01.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "31.01.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Ignacio Ferrán Puig",
+      "type": "PERSON"
+    },
+    {
+      "text": "Rytz",
+      "type": "PERSON"
+    },
+    {
+      "text": "18.02.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Treuhand Aareblick GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "20.01.",
+      "type": "DATE"
+    },
+    {
+      "text": "31.01.",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 11,
+        "end": 29,
+        "text": "Carolina Benavente",
+        "type": "PERSON"
+      },
+      {
+        "start": 35,
+        "end": 39,
+        "text": "Unia",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 41,
+        "end": 51,
+        "text": "10.02.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 73,
+        "end": 79,
+        "text": "20.01.",
+        "type": "DATE"
+      },
+      {
+        "start": 83,
+        "end": 89,
+        "text": "31.01.",
+        "type": "DATE"
+      },
+      {
+        "start": 128,
+        "end": 144,
+        "text": "Café Bärengraben",
+        "type": "ORGANIZATION"
+      }
+    ],
+    [
+      {
+        "start": 0,
+        "end": 9,
+        "text": "Unia Bern",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 11,
+        "end": 21,
+        "text": "12.02.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 25,
+        "end": 41,
+        "text": "Café Bärengraben",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 47,
+        "end": 58,
+        "text": "Marcel Rytz",
+        "type": "PERSON"
+      },
+      {
+        "start": 193,
+        "end": 202,
+        "text": "Benavente",
+        "type": "PERSON"
+      },
+      {
+        "start": 219,
+        "end": 231,
+        "text": "CHF 1'092.60",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 251,
+        "end": 261,
+        "text": "20.01.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 265,
+        "end": 275,
+        "text": "31.01.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 317,
+        "end": 336,
+        "text": "Ignacio Ferrán Puig",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 18,
+        "end": 22,
+        "text": "Rytz",
+        "type": "PERSON"
+      },
+      {
+        "start": 24,
+        "end": 34,
+        "text": "18.02.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 113,
+        "end": 136,
+        "text": "Treuhand Aareblick GmbH",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

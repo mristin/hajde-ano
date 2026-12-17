@@ -1,0 +1,178 @@
+{
+  "name": "train-n-063",
+  "description": "Employer announces deduction for damaged delivery van, union contests, two documents, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "Kurier Express Seeland AG\nPersonalabteilung\n\nBiel, 3. März 2025\n\nHerr Arsen Melikyan\nMadretschstrasse 88\n2503 Biel\n\nSchaden Fahrzeug BE 412 337\n\nSehr geehrter Herr Melikyan\n\nAm 21. Februar 2025 haben Sie mit dem Lieferwagen beim Rückwärtsfahren eine Laderampe touchiert. Der Selbstbehalt beträgt CHF 1'500.–. Wir werden Ihnen diesen Betrag in drei Raten zu CHF 500.– vom Lohn abziehen, erstmals mit der Märzabrechnung.\n\nFreundliche Grüsse\nRegula Hämmerli",
+    "Syna Biel-Seeland, 10.03.2025\n\nSehr geehrte Frau Hämmerli\n\nIm Namen von Herrn Melikyan widersprechen wir dem Lohnabzug. Ein Abzug für Schäden ist nur bei Vorsatz oder grober Fahrlässigkeit zulässig (Art. 321e OR). Ein leichtes Touchieren bei schlechter Sicht nach einer 10-Stunden-Schicht erfüllt dies nicht. Zudem darf ein Abzug das Existenzminimum nicht unterschreiten.\n\nWir ersuchen Sie, auf den Abzug zu verzichten.\n\nFreundliche Grüsse\nPatrick Aebischer"
+  ],
+  "expected": [
+    {
+      "text": "Kurier Express Seeland AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Biel",
+      "type": "CITY"
+    },
+    {
+      "text": "3. März 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Arsen Melikyan",
+      "type": "PERSON"
+    },
+    {
+      "text": "Madretschstrasse 88",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "2503",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Melikyan",
+      "type": "PERSON"
+    },
+    {
+      "text": "21. Februar 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 1'500.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 500.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Regula Hämmerli",
+      "type": "PERSON"
+    },
+    {
+      "text": "Syna Biel-Seeland",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "10.03.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Hämmerli",
+      "type": "PERSON"
+    },
+    {
+      "text": "Patrick Aebischer",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 25,
+        "text": "Kurier Express Seeland AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 45,
+        "end": 49,
+        "text": "Biel",
+        "type": "CITY"
+      },
+      {
+        "start": 51,
+        "end": 63,
+        "text": "3. März 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 70,
+        "end": 84,
+        "text": "Arsen Melikyan",
+        "type": "PERSON"
+      },
+      {
+        "start": 85,
+        "end": 104,
+        "text": "Madretschstrasse 88",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 105,
+        "end": 109,
+        "text": "2503",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 110,
+        "end": 114,
+        "text": "Biel",
+        "type": "CITY"
+      },
+      {
+        "start": 164,
+        "end": 172,
+        "text": "Melikyan",
+        "type": "PERSON"
+      },
+      {
+        "start": 177,
+        "end": 193,
+        "text": "21. Februar 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 296,
+        "end": 307,
+        "text": "CHF 1'500.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 357,
+        "end": 366,
+        "text": "CHF 500.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 439,
+        "end": 454,
+        "text": "Regula Hämmerli",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 0,
+        "end": 17,
+        "text": "Syna Biel-Seeland",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 19,
+        "end": 29,
+        "text": "10.03.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 49,
+        "end": 57,
+        "text": "Hämmerli",
+        "type": "PERSON"
+      },
+      {
+        "start": 78,
+        "end": 86,
+        "text": "Melikyan",
+        "type": "PERSON"
+      },
+      {
+        "start": 440,
+        "end": 457,
+        "text": "Patrick Aebischer",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

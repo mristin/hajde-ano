@@ -1,0 +1,106 @@
+{
+  "name": "train-en-0199",
+  "description": "Hotel's reply refusing rent reduction for noise in staff room and worker's answer, Gastro, English. Written by hand, all data is fictional.",
+  "documents": [
+    "Dear Mr Bajwa,\n\nWe have received your request for a rent reduction because of the construction noise next to the staff house in Davos Platz. The construction site is not under our control. The room price of CHF 560 is already very favourable. We therefore cannot grant a reduction.\n\nKind regards\nSportshotel Parsenn AG\nClaudia Ambühl, HR",
+    "Dear Ms Ambühl,\n\nthe works start every day at 6:30, also Saturday, and I work night shift until 2:00. I sleep maximum three hours since 10 November 2024. Even if you are not responsible for the construction, the room has a defect and the law says rent can be reduced. I ask 25 % from November. I will ask the Mieterverband Graubünden if you refuse again.\n\nUsman Bajwa, night porter"
+  ],
+  "expected": [
+    {
+      "text": "Bajwa",
+      "type": "PERSON"
+    },
+    {
+      "text": "Davos Platz",
+      "type": "CITY"
+    },
+    {
+      "text": "CHF 560",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Sportshotel Parsenn AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Claudia Ambühl",
+      "type": "PERSON"
+    },
+    {
+      "text": "Ambühl",
+      "type": "PERSON"
+    },
+    {
+      "text": "10 November 2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Mieterverband Graubünden",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Usman Bajwa",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 8,
+        "end": 13,
+        "text": "Bajwa",
+        "type": "PERSON"
+      },
+      {
+        "start": 128,
+        "end": 139,
+        "text": "Davos Platz",
+        "type": "CITY"
+      },
+      {
+        "start": 207,
+        "end": 214,
+        "text": "CHF 560",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 296,
+        "end": 318,
+        "text": "Sportshotel Parsenn AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 319,
+        "end": 333,
+        "text": "Claudia Ambühl",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 8,
+        "end": 14,
+        "text": "Ambühl",
+        "type": "PERSON"
+      },
+      {
+        "start": 136,
+        "end": 152,
+        "text": "10 November 2024",
+        "type": "DATE"
+      },
+      {
+        "start": 309,
+        "end": 333,
+        "text": "Mieterverband Graubünden",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 356,
+        "end": 367,
+        "text": "Usman Bajwa",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

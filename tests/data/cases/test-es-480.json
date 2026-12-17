@@ -1,0 +1,191 @@
+{
+  "name": "test-es-480",
+  "description": "Letter from a lawyer to a couple about an appeal against a tenancy court eviction ruling, Gastro, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Estudio jurídico Pellandini Moser\nCorso San Gottardo 21, 6830 Chiasso\n\nA los esposos Galindo\nVia Livio 9\n6830 Chiasso\n\nChiasso, 3 de marzo de 2025\n\nEstimados señores:\n\nLes informo de que la Pretura di Mendrisio-Sud ha dictado el 24.02.2025 la sentencia en el procedimiento SE.2024.310: confirma la rescisión del alquiler del piso que el Grotto del Sasso SA les cedía mientras ustedes trabajaban allí, pero les concede una prórroga hasta el 30.09.2025.\n\nPueden recurrir ante el Tribunale d'appello en 30 días. Mi consejo es no recurrir: la prórroga es buena y el riesgo de costas (aprox. CHF 2'500.–) es alto. Les ruego me den su decisión hasta el 14.03.2025.\n\nCordiales saludos,\navv. Sabrina Pellandini"
+  ],
+  "expected": [
+    {
+      "text": "Pellandini Moser",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Corso San Gottardo 21",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "6830",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Chiasso",
+      "type": "CITY"
+    },
+    {
+      "text": "Galindo",
+      "type": "FAMILY"
+    },
+    {
+      "text": "Via Livio 9",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "3 de marzo de 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Pretura di Mendrisio-Sud",
+      "type": "COURT"
+    },
+    {
+      "text": "24.02.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "SE.2024.310",
+      "type": "CASE_NUMBER"
+    },
+    {
+      "text": "Grotto del Sasso SA",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "30.09.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Tribunale d'appello",
+      "type": "COURT"
+    },
+    {
+      "text": "CHF 2'500.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "14.03.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Sabrina Pellandini",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 17,
+        "end": 33,
+        "text": "Pellandini Moser",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 34,
+        "end": 55,
+        "text": "Corso San Gottardo 21",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 57,
+        "end": 61,
+        "text": "6830",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 62,
+        "end": 69,
+        "text": "Chiasso",
+        "type": "CITY"
+      },
+      {
+        "start": 85,
+        "end": 92,
+        "text": "Galindo",
+        "type": "FAMILY"
+      },
+      {
+        "start": 93,
+        "end": 104,
+        "text": "Via Livio 9",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 105,
+        "end": 109,
+        "text": "6830",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 110,
+        "end": 117,
+        "text": "Chiasso",
+        "type": "CITY"
+      },
+      {
+        "start": 119,
+        "end": 126,
+        "text": "Chiasso",
+        "type": "CITY"
+      },
+      {
+        "start": 128,
+        "end": 146,
+        "text": "3 de marzo de 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 190,
+        "end": 214,
+        "text": "Pretura di Mendrisio-Sud",
+        "type": "COURT"
+      },
+      {
+        "start": 229,
+        "end": 239,
+        "text": "24.02.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 273,
+        "end": 284,
+        "text": "SE.2024.310",
+        "type": "CASE_NUMBER"
+      },
+      {
+        "start": 337,
+        "end": 356,
+        "text": "Grotto del Sasso SA",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 440,
+        "end": 450,
+        "text": "30.09.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 477,
+        "end": 496,
+        "text": "Tribunale d'appello",
+        "type": "COURT"
+      },
+      {
+        "start": 587,
+        "end": 598,
+        "text": "CHF 2'500.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 647,
+        "end": 657,
+        "text": "14.03.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 684,
+        "end": 702,
+        "text": "Sabrina Pellandini",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

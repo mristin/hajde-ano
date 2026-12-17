@@ -1,0 +1,154 @@
+{
+  "name": "train-c-145",
+  "description": "Room cleaner charged for damage caused while she was abroad, shared staff room, Reinigung, Mietschutz. Written by hand, all data is fictional.",
+  "documents": [
+    "Yesenia Ccahuana: Herr Summermatter, warum ich muss bezahlen 600 Franken für Tür kaputt? Das war nicht ich, das war Freund von meine Mitbewohnerin, Sie wissen.\nSummermatter: Das Zimmer ist an Sie beide vermietet. Wer drin wohnt, haftet. Wir teilen die Rechnung.\nYesenia Ccahuana: Aber ich war in Peru in Ferien diese Woche!! Ich habe Flugticket.\nSummermatter: Dann klären Sie das mit Ihrer Mitbewohnerin.",
+    "Notiz: Arbeitgeberin Glacier Housekeeping Zermatt AG, Herr Elias Summermatter (Leiter Personalhäuser). Abzug am 25.2.2026 auf dem Lohn: CHF 600.– „Schaden Tür Zimmer 7“. Solidarhaftung nicht vereinbart; Frau Ccahuana war nachweislich abwesend (Flug nach Lima vom 2.2.2026 bis 16.2.2026). Abzug zurückfordern."
+  ],
+  "expected": [
+    {
+      "text": "Yesenia Ccahuana",
+      "type": "PERSON"
+    },
+    {
+      "text": "Summermatter",
+      "type": "PERSON"
+    },
+    {
+      "text": "600 Franken",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Peru",
+      "type": "COUNTRY"
+    },
+    {
+      "text": "Glacier Housekeeping Zermatt AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Elias Summermatter",
+      "type": "PERSON"
+    },
+    {
+      "text": "25.2.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 600.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Ccahuana",
+      "type": "PERSON"
+    },
+    {
+      "text": "Lima",
+      "type": "CITY"
+    },
+    {
+      "text": "2.2.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "16.2.2026",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 16,
+        "text": "Yesenia Ccahuana",
+        "type": "PERSON"
+      },
+      {
+        "start": 23,
+        "end": 35,
+        "text": "Summermatter",
+        "type": "PERSON"
+      },
+      {
+        "start": 61,
+        "end": 72,
+        "text": "600 Franken",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 160,
+        "end": 172,
+        "text": "Summermatter",
+        "type": "PERSON"
+      },
+      {
+        "start": 262,
+        "end": 278,
+        "text": "Yesenia Ccahuana",
+        "type": "PERSON"
+      },
+      {
+        "start": 296,
+        "end": 300,
+        "text": "Peru",
+        "type": "COUNTRY"
+      },
+      {
+        "start": 346,
+        "end": 358,
+        "text": "Summermatter",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 21,
+        "end": 52,
+        "text": "Glacier Housekeeping Zermatt AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 59,
+        "end": 77,
+        "text": "Elias Summermatter",
+        "type": "PERSON"
+      },
+      {
+        "start": 112,
+        "end": 121,
+        "text": "25.2.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 136,
+        "end": 145,
+        "text": "CHF 600.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 208,
+        "end": 216,
+        "text": "Ccahuana",
+        "type": "PERSON"
+      },
+      {
+        "start": 254,
+        "end": 258,
+        "text": "Lima",
+        "type": "CITY"
+      },
+      {
+        "start": 263,
+        "end": 271,
+        "text": "2.2.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 276,
+        "end": 285,
+        "text": "16.2.2026",
+        "type": "DATE"
+      }
+    ]
+  ]
+}

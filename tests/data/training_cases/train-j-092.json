@@ -1,0 +1,123 @@
+{
+  "name": "train-j-092",
+  "description": "Ukrainian cleaner, S status, employer deducts housing and blocks registration, German e-mail to counselling service. Written by hand, all data is fictional.",
+  "documents": [
+    "Von: k.melnyk.savchuk@ukr.net\nAn: info@isa-bern.ch\nDatum: 13.02.2026\nBetreff: Hilfe Arbeit und Wohnung\n\nGuten Tag\nIch heisse Kateryna Melnyk-Savchuk, ich bin aus Ukraine, Status S (S 3071 4425). Ich arbeite seit Oktober bei Firma Reinweiss Gebäudeunterhalt AG in Burgdorf. Die Firma gibt mir Zimmer in Wohnung mit 4 Personen, sie nehmen CHF 700 vom Lohn. Aber die Firma will nicht, dass ich mich bei der Gemeinde mit dieser Adresse anmelde. Der Chef Herr Gerber-Rychener sagt, sonst kommt Kontrolle.\nIst das erlaubt? Ich habe Angst wegen Status S.\nDanke\nKateryna"
+  ],
+  "expected": [
+    {
+      "text": "k.melnyk.savchuk@ukr.net",
+      "type": "EMAIL"
+    },
+    {
+      "text": "info@isa-bern.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "13.02.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Kateryna Melnyk-Savchuk",
+      "type": "PERSON"
+    },
+    {
+      "text": "Ukraine",
+      "type": "COUNTRY"
+    },
+    {
+      "text": "S 3071 4425",
+      "type": "PERMIT_NUMBER"
+    },
+    {
+      "text": "Reinweiss Gebäudeunterhalt AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Burgdorf",
+      "type": "CITY"
+    },
+    {
+      "text": "CHF 700",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Gerber-Rychener",
+      "type": "PERSON"
+    },
+    {
+      "text": "Kateryna",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 5,
+        "end": 29,
+        "text": "k.melnyk.savchuk@ukr.net",
+        "type": "EMAIL"
+      },
+      {
+        "start": 34,
+        "end": 50,
+        "text": "info@isa-bern.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 58,
+        "end": 68,
+        "text": "13.02.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 125,
+        "end": 148,
+        "text": "Kateryna Melnyk-Savchuk",
+        "type": "PERSON"
+      },
+      {
+        "start": 162,
+        "end": 169,
+        "text": "Ukraine",
+        "type": "COUNTRY"
+      },
+      {
+        "start": 181,
+        "end": 192,
+        "text": "S 3071 4425",
+        "type": "PERMIT_NUMBER"
+      },
+      {
+        "start": 230,
+        "end": 259,
+        "text": "Reinweiss Gebäudeunterhalt AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 263,
+        "end": 271,
+        "text": "Burgdorf",
+        "type": "CITY"
+      },
+      {
+        "start": 337,
+        "end": 344,
+        "text": "CHF 700",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 455,
+        "end": 470,
+        "text": "Gerber-Rychener",
+        "type": "PERSON"
+      },
+      {
+        "start": 554,
+        "end": 562,
+        "text": "Kateryna",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

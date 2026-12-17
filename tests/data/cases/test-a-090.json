@@ -1,0 +1,149 @@
+{
+  "name": "test-a-090",
+  "description": "E-bike courier injured, no accident report made and app account paused, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "Beratungsnotiz 14.08.2025 – Beratungsstelle für Geflüchtete Zürich-Nord\n\nFrau Yuliia Bondarenko, Ukrainerin, Status S (Ausweis S 1188 4520), Velokurierin bei der GreenWheels Delivery GmbH in Oerlikon. Stundenlohn CHF 22.–, Einsätze über eine App.\n\nAm 29.07.2025 wurde sie auf einer Tour an einer Kreuzung in Oerlikon von einem abbiegenden Auto touchiert, Bänderriss im Knie. Sie hat der Disposition sofort geschrieben. Seitdem ist ihr Konto in der App «pausiert», eine Unfallmeldung hat die GreenWheels nicht gemacht. Auf der Lohnabrechnung steht ein Abzug für Nichtberufsunfall, der Versicherer ist aber nicht genannt.\n\nVorgehen: Schriftlich Unfallmeldung und Name des Versicherers verlangen, Frist 7 Tage. Falls keine Antwort: Meldung an die Ersatzkasse UVG. Frau Bondarenko versteht Deutsch gut, schreibt lieber Englisch: yuliia.b@example.com."
+  ],
+  "expected": [
+    {
+      "text": "14.08.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Beratungsstelle für Geflüchtete Zürich-Nord",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Yuliia Bondarenko",
+      "type": "PERSON"
+    },
+    {
+      "text": "Ukrainerin",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "S 1188 4520",
+      "type": "PERMIT_NUMBER"
+    },
+    {
+      "text": "GreenWheels Delivery GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Oerlikon",
+      "type": "CITY"
+    },
+    {
+      "text": "CHF 22.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "29.07.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "GreenWheels",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Ersatzkasse UVG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Bondarenko",
+      "type": "PERSON"
+    },
+    {
+      "text": "yuliia.b@example.com",
+      "type": "EMAIL"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 15,
+        "end": 25,
+        "text": "14.08.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 28,
+        "end": 71,
+        "text": "Beratungsstelle für Geflüchtete Zürich-Nord",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 78,
+        "end": 95,
+        "text": "Yuliia Bondarenko",
+        "type": "PERSON"
+      },
+      {
+        "start": 97,
+        "end": 107,
+        "text": "Ukrainerin",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 127,
+        "end": 138,
+        "text": "S 1188 4520",
+        "type": "PERMIT_NUMBER"
+      },
+      {
+        "start": 162,
+        "end": 187,
+        "text": "GreenWheels Delivery GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 191,
+        "end": 199,
+        "text": "Oerlikon",
+        "type": "CITY"
+      },
+      {
+        "start": 213,
+        "end": 221,
+        "text": "CHF 22.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 251,
+        "end": 261,
+        "text": "29.07.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 308,
+        "end": 316,
+        "text": "Oerlikon",
+        "type": "CITY"
+      },
+      {
+        "start": 491,
+        "end": 502,
+        "text": "GreenWheels",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 744,
+        "end": 759,
+        "text": "Ersatzkasse UVG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 766,
+        "end": 776,
+        "text": "Bondarenko",
+        "type": "PERSON"
+      },
+      {
+        "start": 825,
+        "end": 845,
+        "text": "yuliia.b@example.com",
+        "type": "EMAIL"
+      }
+    ]
+  ]
+}

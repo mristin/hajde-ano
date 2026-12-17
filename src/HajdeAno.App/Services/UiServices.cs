@@ -93,19 +93,6 @@ public sealed class UiServices(TopLevel topLevel) : IUiServices
         return file?.TryGetLocalPath();
     }
 
-    public async Task<string?> PickModelFileAsync()
-    {
-        var files = await topLevel.StorageProvider.OpenFilePickerAsync(
-            new FilePickerOpenOptions
-            {
-                Title = "Select a GGUF model",
-                AllowMultiple = false,
-                FileTypeFilter = [new FilePickerFileType("GGUF model") { Patterns = ["*.gguf"] }],
-            }
-        );
-        return files.Count == 0 ? null : files[0].TryGetLocalPath();
-    }
-
     public async Task<string?> PickFolderAsync(string title)
     {
         var folders = await topLevel.StorageProvider.OpenFolderPickerAsync(

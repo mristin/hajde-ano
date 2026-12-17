@@ -1,0 +1,213 @@
+{
+  "name": "train-en-0241",
+  "description": "Warehouse worker's back injury: worker's e-mail, employer's reply, counsellor's note, logistics, English, three documents. Written by hand, all data is fictional.",
+  "documents": [
+    "To: hr@lagerhaus-mittelland.ch\nFrom: Thandiwe Nkosi-Baumann\nDate: 03.03.2026\n\nHello, I hurt my back on 27.02.2026 lifting a 30 kg box of tiles in aisle 12. I told my shift leader Mr Ruchti the same day. Please send the accident to Suva. I am off until 15.03.2026 (certificate attached).\nThandiwe Nkosi-Baumann, picker, personnel no. 7781",
+    "Dear Ms Nkosi-Baumann\n\nMr Ruchti does not remember any report. Back pain is usually not an accident but a disease. We have therefore passed your absence on to our Krankentaggeld insurer, Vaudoise Versicherungen, and not to Suva. Waiting period 14 days, during which we pay 80 %.\n\nLagerhaus Mittelland AG, HR, Nadine Wüthrich",
+    "Note counsellor (Unia Aargau-Nord, K. Oberholzer), 09.03.2026: lifting a heavy object with sudden pain can be an 'accident-like injury' (Art. 6 para. 2 UVG) if there is a listed injury, e.g. a torn muscle or disc. MRI planned 11.03. If a listed injury is found, report directly to Suva with her own form. Witness: colleague Bogdan Vâlcovici saw her drop the box."
+  ],
+  "expected": [
+    {
+      "text": "hr@lagerhaus-mittelland.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "Thandiwe Nkosi-Baumann",
+      "type": "PERSON"
+    },
+    {
+      "text": "03.03.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "27.02.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Ruchti",
+      "type": "PERSON"
+    },
+    {
+      "text": "Suva",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "15.03.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "7781",
+      "type": "CUSTOMER_NUMBER"
+    },
+    {
+      "text": "Nkosi-Baumann",
+      "type": "PERSON"
+    },
+    {
+      "text": "Vaudoise Versicherungen",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Lagerhaus Mittelland AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Nadine Wüthrich",
+      "type": "PERSON"
+    },
+    {
+      "text": "Unia Aargau-Nord",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "K. Oberholzer",
+      "type": "PERSON"
+    },
+    {
+      "text": "09.03.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "11.03.",
+      "type": "DATE"
+    },
+    {
+      "text": "Bogdan Vâlcovici",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 4,
+        "end": 30,
+        "text": "hr@lagerhaus-mittelland.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 37,
+        "end": 59,
+        "text": "Thandiwe Nkosi-Baumann",
+        "type": "PERSON"
+      },
+      {
+        "start": 66,
+        "end": 76,
+        "text": "03.03.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 103,
+        "end": 113,
+        "text": "27.02.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 182,
+        "end": 188,
+        "text": "Ruchti",
+        "type": "PERSON"
+      },
+      {
+        "start": 231,
+        "end": 235,
+        "text": "Suva",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 252,
+        "end": 262,
+        "text": "15.03.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 287,
+        "end": 309,
+        "text": "Thandiwe Nkosi-Baumann",
+        "type": "PERSON"
+      },
+      {
+        "start": 333,
+        "end": 337,
+        "text": "7781",
+        "type": "CUSTOMER_NUMBER"
+      }
+    ],
+    [
+      {
+        "start": 8,
+        "end": 21,
+        "text": "Nkosi-Baumann",
+        "type": "PERSON"
+      },
+      {
+        "start": 26,
+        "end": 32,
+        "text": "Ruchti",
+        "type": "PERSON"
+      },
+      {
+        "start": 187,
+        "end": 210,
+        "text": "Vaudoise Versicherungen",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 223,
+        "end": 227,
+        "text": "Suva",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 280,
+        "end": 303,
+        "text": "Lagerhaus Mittelland AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 309,
+        "end": 324,
+        "text": "Nadine Wüthrich",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 17,
+        "end": 33,
+        "text": "Unia Aargau-Nord",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 35,
+        "end": 48,
+        "text": "K. Oberholzer",
+        "type": "PERSON"
+      },
+      {
+        "start": 51,
+        "end": 61,
+        "text": "09.03.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 226,
+        "end": 232,
+        "text": "11.03.",
+        "type": "DATE"
+      },
+      {
+        "start": 281,
+        "end": 285,
+        "text": "Suva",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 324,
+        "end": 340,
+        "text": "Bogdan Vâlcovici",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,125 @@
+{
+  "name": "test-c-048",
+  "description": "Work accident with an electric delivery vehicle reported as a leisure accident, Logistik, Saas-Fee. Written by hand, all data is fictional.",
+  "documents": [
+    "An: AXA, Schadenabteilung Unfall\nBetreff: Schaden-Nr. 25.448.219/03, Unfall vom 7.1.2026, Herr Duván Esteban Gallego\n\nSehr geehrte Damen und Herren\n\nIch bin Beraterin bei der Unia Oberwallis und schreibe im Auftrag von Herrn Duván Esteban Gallego. Er arbeitet als Chauffeur für die Saastal Warenverteilung GmbH, die in Saas-Fee mit Elektrofahrzeugen Waren vom Parkhaus zu den Hotels bringt.\nAm 7.1.2026 rutschte sein Elektrofahrzeug auf vereister Strasse weg, Herr Gallego quetschte sich das linke Bein. Gemäss Ihrem Schreiben vom 30.1.2026 hat die Arbeitgeberin den Unfall als „Freizeitunfall auf dem Heimweg“ gemeldet. Das ist falsch: Der Unfall geschah um 10.40 Uhr während einer Tour, wie der Tourenplan zeigt (Beilage 2).\nWir ersuchen Sie, den Fall als Berufsunfall zu behandeln.\n\nFreundliche Grüsse\nJeannine Kalbermatten"
+  ],
+  "expected": [
+    {
+      "text": "AXA",
+      "type": "ORG_ABBREVIATION"
+    },
+    {
+      "text": "25.448.219/03",
+      "type": "CUSTOMER_NUMBER"
+    },
+    {
+      "text": "7.1.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Duván Esteban Gallego",
+      "type": "PERSON"
+    },
+    {
+      "text": "Unia Oberwallis",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Saastal Warenverteilung GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Saas-Fee",
+      "type": "CITY"
+    },
+    {
+      "text": "Gallego",
+      "type": "PERSON"
+    },
+    {
+      "text": "30.1.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Jeannine Kalbermatten",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 4,
+        "end": 7,
+        "text": "AXA",
+        "type": "ORG_ABBREVIATION"
+      },
+      {
+        "start": 54,
+        "end": 67,
+        "text": "25.448.219/03",
+        "type": "CUSTOMER_NUMBER"
+      },
+      {
+        "start": 80,
+        "end": 88,
+        "text": "7.1.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 95,
+        "end": 116,
+        "text": "Duván Esteban Gallego",
+        "type": "PERSON"
+      },
+      {
+        "start": 175,
+        "end": 190,
+        "text": "Unia Oberwallis",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 225,
+        "end": 246,
+        "text": "Duván Esteban Gallego",
+        "type": "PERSON"
+      },
+      {
+        "start": 282,
+        "end": 310,
+        "text": "Saastal Warenverteilung GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 319,
+        "end": 327,
+        "text": "Saas-Fee",
+        "type": "CITY"
+      },
+      {
+        "start": 394,
+        "end": 402,
+        "text": "7.1.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 465,
+        "end": 472,
+        "text": "Gallego",
+        "type": "PERSON"
+      },
+      {
+        "start": 531,
+        "end": 540,
+        "text": "30.1.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 805,
+        "end": 826,
+        "text": "Jeannine Kalbermatten",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,169 @@
+{
+  "name": "test-en-457",
+  "description": "E-mail of a lawyer to a client about the costs of the tenancy court, English. Written by hand, all data is fictional.",
+  "documents": [
+    "From: m.ackermann@ackermann-legal.ch\nTo: joseph.mwangi.k@gmail.com\nSubject: Your appeal – Mietgericht Bern-Mittelland\n\nDear Mr Mwangi,\n\nAs discussed on the phone, the Regionalgericht Bern-Mittelland has asked for an advance on costs of CHF 1,200 in your case CIV 25 3381. The deadline is 20 June 2025. If you cannot pay, we can file a request for free legal aid; for this I need your last three payslips from Kehrwerk Ostring AG and the decision of the Sozialdienst Stadt Bern.\n\nPlease do not miss the deadline, otherwise the court will not hear the case.\n\nKind regards,\nMartina Ackermann\nAckermann Legal, Spitalgasse 14, 3011 Bern\n031 312 88 40"
+  ],
+  "expected": [
+    {
+      "text": "m.ackermann@ackermann-legal.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "joseph.mwangi.k@gmail.com",
+      "type": "EMAIL"
+    },
+    {
+      "text": "Regionalgericht Bern-Mittelland",
+      "type": "COURT"
+    },
+    {
+      "text": "Mwangi",
+      "type": "PERSON"
+    },
+    {
+      "text": "CHF 1,200",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CIV 25 3381",
+      "type": "CASE_NUMBER"
+    },
+    {
+      "text": "20 June 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Kehrwerk Ostring AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Sozialdienst Stadt Bern",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "Martina Ackermann",
+      "type": "PERSON"
+    },
+    {
+      "text": "Ackermann Legal",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Spitalgasse 14",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "3011",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Bern",
+      "type": "CITY"
+    },
+    {
+      "text": "031 312 88 40",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 6,
+        "end": 36,
+        "text": "m.ackermann@ackermann-legal.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 41,
+        "end": 66,
+        "text": "joseph.mwangi.k@gmail.com",
+        "type": "EMAIL"
+      },
+      {
+        "start": 102,
+        "end": 106,
+        "text": "Bern",
+        "type": "CITY"
+      },
+      {
+        "start": 127,
+        "end": 133,
+        "text": "Mwangi",
+        "type": "PERSON"
+      },
+      {
+        "start": 167,
+        "end": 198,
+        "text": "Regionalgericht Bern-Mittelland",
+        "type": "COURT"
+      },
+      {
+        "start": 236,
+        "end": 245,
+        "text": "CHF 1,200",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 259,
+        "end": 270,
+        "text": "CIV 25 3381",
+        "type": "CASE_NUMBER"
+      },
+      {
+        "start": 288,
+        "end": 300,
+        "text": "20 June 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 409,
+        "end": 428,
+        "text": "Kehrwerk Ostring AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 453,
+        "end": 476,
+        "text": "Sozialdienst Stadt Bern",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 571,
+        "end": 588,
+        "text": "Martina Ackermann",
+        "type": "PERSON"
+      },
+      {
+        "start": 589,
+        "end": 604,
+        "text": "Ackermann Legal",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 606,
+        "end": 620,
+        "text": "Spitalgasse 14",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 622,
+        "end": 626,
+        "text": "3011",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 627,
+        "end": 631,
+        "text": "Bern",
+        "type": "CITY"
+      },
+      {
+        "start": 632,
+        "end": 645,
+        "text": "031 312 88 40",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

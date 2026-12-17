@@ -1,0 +1,123 @@
+{
+  "name": "train-es-0530-ch",
+  "description": "Kitchen helper sick during holidays, employer counts days as holiday, Gastro, Spanish e-mail. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "De: Yolanda Chavez Arroyo <yoli.chavez@sunrise.ch>\nPara: sekretariat@vpod-aargau.ch\nAsunto: enferma en vacaciones\n\nHola,\n\ntrabajo de ayudante de cocina en el Altersheim-Restaurant Lindenhof de Wohlen, pero el contrato es con la empresa Menuplus Catering AG. Del 4 al 15 de agosto tenía vacaciones y el 5 de agosto me operaron de la vesícula (tengo certificado médico del Kantonsspital Baden). La empresa dice que esos días cuentan igual como vacaciones.\n\nAdemás me pagaron solo el 80 % del salario en septiembre por \"enfermedad\", y no sé si eso está bien.\n\nMe pueden llamar al 076 503 77 21 por la tarde.\n\nGracias,\nYolanda"
+  ],
+  "expected": [
+    {
+      "text": "Yolanda Chavez Arroyo",
+      "type": "PERSON"
+    },
+    {
+      "text": "yoli.chavez@sunrise.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "sekretariat@vpod-aargau.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "Altersheim-Restaurant Lindenhof",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Wohlen",
+      "type": "CITY"
+    },
+    {
+      "text": "Menuplus Catering AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "15 de agosto",
+      "type": "DATE"
+    },
+    {
+      "text": "5 de agosto",
+      "type": "DATE"
+    },
+    {
+      "text": "Kantonsspital Baden",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "076 503 77 21",
+      "type": "PHONE"
+    },
+    {
+      "text": "Yolanda",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 4,
+        "end": 25,
+        "text": "Yolanda Chavez Arroyo",
+        "type": "PERSON"
+      },
+      {
+        "start": 27,
+        "end": 49,
+        "text": "yoli.chavez@sunrise.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 57,
+        "end": 83,
+        "text": "sekretariat@vpod-aargau.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 158,
+        "end": 189,
+        "text": "Altersheim-Restaurant Lindenhof",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 193,
+        "end": 199,
+        "text": "Wohlen",
+        "type": "CITY"
+      },
+      {
+        "start": 236,
+        "end": 256,
+        "text": "Menuplus Catering AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 267,
+        "end": 279,
+        "text": "15 de agosto",
+        "type": "DATE"
+      },
+      {
+        "start": 302,
+        "end": 313,
+        "text": "5 de agosto",
+        "type": "DATE"
+      },
+      {
+        "start": 371,
+        "end": 390,
+        "text": "Kantonsspital Baden",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 577,
+        "end": 590,
+        "text": "076 503 77 21",
+        "type": "PHONE"
+      },
+      {
+        "start": 615,
+        "end": 622,
+        "text": "Yolanda",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

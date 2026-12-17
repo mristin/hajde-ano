@@ -1,0 +1,63 @@
+{
+  "name": "train-en-0756",
+  "description": "Short SMS from a supervisor threatening a cleaner after a complaint, Reinigung, English. Written by hand, all data is fictional.",
+  "documents": [
+    "Kwame, I heard u went to the union about the hours. Not smart. Mr Hostettler is not happy. If u want to keep the Bern contract better come to the office monday 8:00 and we talk. Otherwise dont come back. – Sandro, Ardian Clean GmbH"
+  ],
+  "expected": [
+    {
+      "text": "Kwame",
+      "type": "PERSON"
+    },
+    {
+      "text": "Hostettler",
+      "type": "PERSON"
+    },
+    {
+      "text": "Bern",
+      "type": "CITY"
+    },
+    {
+      "text": "Sandro",
+      "type": "PERSON"
+    },
+    {
+      "text": "Ardian Clean GmbH",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 5,
+        "text": "Kwame",
+        "type": "PERSON"
+      },
+      {
+        "start": 66,
+        "end": 76,
+        "text": "Hostettler",
+        "type": "PERSON"
+      },
+      {
+        "start": 113,
+        "end": 117,
+        "text": "Bern",
+        "type": "CITY"
+      },
+      {
+        "start": 206,
+        "end": 212,
+        "text": "Sandro",
+        "type": "PERSON"
+      },
+      {
+        "start": 214,
+        "end": 231,
+        "text": "Ardian Clean GmbH",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

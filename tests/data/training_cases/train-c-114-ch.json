@@ -1,0 +1,138 @@
+{
+  "name": "train-c-114-ch",
+  "description": "Cleaner's company flat is mouldy and harms her son, landlord-employer blocks early exit and deposit, Reinigung, Mietschutz. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "Dzień dobry, guten Tag. Ich heisse Renata Szymanska, ich arbeite bei Oberwalliser Gebäudeservice AG als Reinigerin. Seit Februar 2024 ich wohne in Wohnung von Firma in Naters, Blattenstrasse 17. Im Schlafzimmer ist Schimmel, schwarz, mein Sohn hat Asthma, Arzt sagt wegen Schimmel. Ich habe dreimal gesagt Herr Eyer, er sagt „lüften“. Jetzt ich will ausziehen, aber Herr Eyer sagt ich muss 3 Monate Kündigungsfrist bezahlen und Depot 2'400 Fr. ist für Renovation. Bitte, was kann ich machen?",
+    "Antwort Mieterverband Oberwallis, 9.9.2025\n\nLiebe Frau Szymanska\nBei einem schweren Mangel, der die Gesundheit gefährdet, kann die Mieterin nach schriftlicher Aufforderung mit Frist fristlos kündigen. Bitte schicken Sie Herrn Eyer zuerst ein Einschreiben mit einer Frist von 10 Tagen (Vorlage beiliegend) und lassen Sie ein Arztzeugnis für Ihren Sohn ausstellen. Das Depot darf nicht für die Schimmelsanierung verwendet werden.\nFreundliche Grüsse\nPetra Jossen"
+  ],
+  "expected": [
+    {
+      "text": "Renata Szymanska",
+      "type": "PERSON"
+    },
+    {
+      "text": "Oberwalliser Gebäudeservice AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Februar 2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Naters",
+      "type": "CITY"
+    },
+    {
+      "text": "Blattenstrasse 17",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "Eyer",
+      "type": "PERSON"
+    },
+    {
+      "text": "2'400 Fr.",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Mieterverband Oberwallis",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "9.9.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Szymanska",
+      "type": "PERSON"
+    },
+    {
+      "text": "Petra Jossen",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 35,
+        "end": 51,
+        "text": "Renata Szymanska",
+        "type": "PERSON"
+      },
+      {
+        "start": 69,
+        "end": 99,
+        "text": "Oberwalliser Gebäudeservice AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 121,
+        "end": 133,
+        "text": "Februar 2024",
+        "type": "DATE"
+      },
+      {
+        "start": 168,
+        "end": 174,
+        "text": "Naters",
+        "type": "CITY"
+      },
+      {
+        "start": 176,
+        "end": 193,
+        "text": "Blattenstrasse 17",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 311,
+        "end": 315,
+        "text": "Eyer",
+        "type": "PERSON"
+      },
+      {
+        "start": 371,
+        "end": 375,
+        "text": "Eyer",
+        "type": "PERSON"
+      },
+      {
+        "start": 434,
+        "end": 443,
+        "text": "2'400 Fr.",
+        "type": "AMOUNT"
+      }
+    ],
+    [
+      {
+        "start": 8,
+        "end": 32,
+        "text": "Mieterverband Oberwallis",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 34,
+        "end": 42,
+        "text": "9.9.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 55,
+        "end": 64,
+        "text": "Szymanska",
+        "type": "PERSON"
+      },
+      {
+        "start": 226,
+        "end": 230,
+        "text": "Eyer",
+        "type": "PERSON"
+      },
+      {
+        "start": 447,
+        "end": 459,
+        "text": "Petra Jossen",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

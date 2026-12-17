@@ -1,0 +1,157 @@
+{
+  "name": "train-es-0668",
+  "description": "Flatmates' group chat about an unpaid share of rent in a sublet, tenancy, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Grupo «Rorschacher 120 🏠»\n\n[03/02/2025 21:14] Cristian Paz: chicos el alquiler son 1.560 francos, ya pagué todo a la Verwaltung el 31, cada uno me debe 520\n[03/02/2025 21:20] maite: ya te lo mando por twint\n[03/02/2025 22:47] jhon fredy: hermano este mes no llego, te doy 300 ahora y el resto el 15\n[04/02/2025 07:05] Cristian Paz: jhon ya van dos meses asi, en enero tambien faltaron CHF 220\n[04/02/2025 07:06] Cristian Paz: y ojo q el contrato esta a mi nombre, si no pago me echan a mi, no a ustedes\n[04/02/2025 08:30] maite: cristian calma, hablamos el domingo en casa\n[04/02/2025 08:31] jhon fredy: ok perdón parce"
+  ],
+  "expected": [
+    {
+      "text": "03/02/2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Cristian Paz",
+      "type": "PERSON"
+    },
+    {
+      "text": "1.560 francos",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "maite",
+      "type": "PERSON"
+    },
+    {
+      "text": "jhon fredy",
+      "type": "PERSON"
+    },
+    {
+      "text": "04/02/2025",
+      "type": "DATE"
+    },
+    {
+      "text": "jhon",
+      "type": "PERSON"
+    },
+    {
+      "text": "CHF 220",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "cristian",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 28,
+        "end": 38,
+        "text": "03/02/2025",
+        "type": "DATE"
+      },
+      {
+        "start": 46,
+        "end": 58,
+        "text": "Cristian Paz",
+        "type": "PERSON"
+      },
+      {
+        "start": 83,
+        "end": 96,
+        "text": "1.560 francos",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 157,
+        "end": 167,
+        "text": "03/02/2025",
+        "type": "DATE"
+      },
+      {
+        "start": 175,
+        "end": 180,
+        "text": "maite",
+        "type": "PERSON"
+      },
+      {
+        "start": 208,
+        "end": 218,
+        "text": "03/02/2025",
+        "type": "DATE"
+      },
+      {
+        "start": 226,
+        "end": 236,
+        "text": "jhon fredy",
+        "type": "PERSON"
+      },
+      {
+        "start": 300,
+        "end": 310,
+        "text": "04/02/2025",
+        "type": "DATE"
+      },
+      {
+        "start": 318,
+        "end": 330,
+        "text": "Cristian Paz",
+        "type": "PERSON"
+      },
+      {
+        "start": 332,
+        "end": 336,
+        "text": "jhon",
+        "type": "PERSON"
+      },
+      {
+        "start": 385,
+        "end": 392,
+        "text": "CHF 220",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 394,
+        "end": 404,
+        "text": "04/02/2025",
+        "type": "DATE"
+      },
+      {
+        "start": 412,
+        "end": 424,
+        "text": "Cristian Paz",
+        "type": "PERSON"
+      },
+      {
+        "start": 504,
+        "end": 514,
+        "text": "04/02/2025",
+        "type": "DATE"
+      },
+      {
+        "start": 522,
+        "end": 527,
+        "text": "maite",
+        "type": "PERSON"
+      },
+      {
+        "start": 529,
+        "end": 537,
+        "text": "cristian",
+        "type": "PERSON"
+      },
+      {
+        "start": 574,
+        "end": 584,
+        "text": "04/02/2025",
+        "type": "DATE"
+      },
+      {
+        "start": 592,
+        "end": 602,
+        "text": "jhon fredy",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

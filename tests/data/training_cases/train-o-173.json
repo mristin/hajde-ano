@@ -1,0 +1,178 @@
+{
+  "name": "train-o-173",
+  "description": "French work certificate dispute and employer's answer, two documents, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "Sion, le 2 février 2026\n\nRecommandé\nRestaurant La Treille du Rhône\nM. Jean-Daniel Fournier\nRue du Grand-Pont 27\n1950 Sion\n\nCertificat de travail – M. Filmon Tesfazghi\n\nMonsieur,\n\nM. Filmon Tesfazghi a travaillé chez vous comme commis de cuisine du 1er mai 2023 au 31 décembre 2025. Le certificat que vous lui avez remis mentionne qu'il «a fait des efforts pour s'intégrer à l'équipe», formule codée défavorable, et omet sa formation de cuisinier CFC obtenue en 2024.\n\nNous vous prions de lui délivrer un certificat conforme dans les 10 jours.\n\nSalutations\nSyna Valais, Romain Fragnière",
+    "Monsieur Fragnière,\nje corrigerai le certificat, mais M. Tesfazghi doit d'abord rendre la veste et les couteaux (valeur Fr. 260.-).\nJ.-D. Fournier"
+  ],
+  "expected": [
+    {
+      "text": "Sion",
+      "type": "CITY"
+    },
+    {
+      "text": "2 février 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "La Treille du Rhône",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Jean-Daniel Fournier",
+      "type": "PERSON"
+    },
+    {
+      "text": "Rue du Grand-Pont 27",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "1950",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Filmon Tesfazghi",
+      "type": "PERSON"
+    },
+    {
+      "text": "1er mai 2023",
+      "type": "DATE"
+    },
+    {
+      "text": "31 décembre 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Syna Valais",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Romain Fragnière",
+      "type": "PERSON"
+    },
+    {
+      "text": "Fragnière",
+      "type": "PERSON"
+    },
+    {
+      "text": "Tesfazghi",
+      "type": "PERSON"
+    },
+    {
+      "text": "Fr. 260.-",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "J.-D. Fournier",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 4,
+        "text": "Sion",
+        "type": "CITY"
+      },
+      {
+        "start": 9,
+        "end": 23,
+        "text": "2 février 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 47,
+        "end": 66,
+        "text": "La Treille du Rhône",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 70,
+        "end": 90,
+        "text": "Jean-Daniel Fournier",
+        "type": "PERSON"
+      },
+      {
+        "start": 91,
+        "end": 111,
+        "text": "Rue du Grand-Pont 27",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 112,
+        "end": 116,
+        "text": "1950",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 117,
+        "end": 121,
+        "text": "Sion",
+        "type": "CITY"
+      },
+      {
+        "start": 150,
+        "end": 166,
+        "text": "Filmon Tesfazghi",
+        "type": "PERSON"
+      },
+      {
+        "start": 182,
+        "end": 198,
+        "text": "Filmon Tesfazghi",
+        "type": "PERSON"
+      },
+      {
+        "start": 248,
+        "end": 260,
+        "text": "1er mai 2023",
+        "type": "DATE"
+      },
+      {
+        "start": 264,
+        "end": 280,
+        "text": "31 décembre 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 556,
+        "end": 567,
+        "text": "Syna Valais",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 569,
+        "end": 585,
+        "text": "Romain Fragnière",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 9,
+        "end": 18,
+        "text": "Fragnière",
+        "type": "PERSON"
+      },
+      {
+        "start": 57,
+        "end": 66,
+        "text": "Tesfazghi",
+        "type": "PERSON"
+      },
+      {
+        "start": 120,
+        "end": 129,
+        "text": "Fr. 260.-",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 132,
+        "end": 146,
+        "text": "J.-D. Fournier",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

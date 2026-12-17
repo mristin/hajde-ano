@@ -1,0 +1,103 @@
+{
+  "name": "train-g-079",
+  "description": "Short e-mail of an HR officer of a food delivery company in Zurich Unterland confirming termination, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "Von: hr@schnellgabel.ch\nAn: kowalczyk.agnieszka@outlook.com\nDatum: 21.03.2025\n\nHallo Agnieszka\n\nWie telefonisch besprochen, endet dein Einsatz als Riderin per 31.03.2025. Die letzte Abrechnung inkl. Trinkgelder (CHF 212.40) erhältst du mit der Aprillohnzahlung. Bitte gib Thermobox und Jacke im Hub Regensdorf ab.\n\nLiebe Grüsse\nJana Feusi\nSchnellgabel AG"
+  ],
+  "expected": [
+    {
+      "text": "hr@schnellgabel.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "kowalczyk.agnieszka@outlook.com",
+      "type": "EMAIL"
+    },
+    {
+      "text": "21.03.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Agnieszka",
+      "type": "PERSON"
+    },
+    {
+      "text": "31.03.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 212.40",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Regensdorf",
+      "type": "CITY"
+    },
+    {
+      "text": "Jana Feusi",
+      "type": "PERSON"
+    },
+    {
+      "text": "Schnellgabel AG",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 5,
+        "end": 23,
+        "text": "hr@schnellgabel.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 28,
+        "end": 59,
+        "text": "kowalczyk.agnieszka@outlook.com",
+        "type": "EMAIL"
+      },
+      {
+        "start": 67,
+        "end": 77,
+        "text": "21.03.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 85,
+        "end": 94,
+        "text": "Agnieszka",
+        "type": "PERSON"
+      },
+      {
+        "start": 159,
+        "end": 169,
+        "text": "31.03.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 212,
+        "end": 222,
+        "text": "CHF 212.40",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 299,
+        "end": 309,
+        "text": "Regensdorf",
+        "type": "CITY"
+      },
+      {
+        "start": 328,
+        "end": 338,
+        "text": "Jana Feusi",
+        "type": "PERSON"
+      },
+      {
+        "start": 339,
+        "end": 354,
+        "text": "Schnellgabel AG",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

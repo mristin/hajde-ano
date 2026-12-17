@@ -1,0 +1,121 @@
+{
+  "name": "train-en-0312",
+  "description": "American au pair asks about extra babysitting and the host father, chat in English, domestic work. Written by hand, all data is fictional.",
+  "documents": [
+    "brooke: hey, is this the au pair helpline?\nCounsellor (Pro Filia Zug): Yes, hello Brooke. How can we help?\nbrooke: my host dad mr brändli wants me to babysit every friday and saturday night now, on top of the 30 hrs. he says thats normal in switzerland\nCounsellor: The au pair rules limit your working time to 30 hours a week, babysitting included. Do you have it in writing?\nbrooke: only whatsapp. also they took 200 chf from my pocket money because i broke a vase lol\nCounsellor: Please keep the messages. Can you come to our office at Bundesplatz 4 in Zug on 16 April?\nbrooke: ok yes. its Brooke Terhune-Walsh btw"
+  ],
+  "expected": [
+    {
+      "text": "brooke",
+      "type": "PERSON"
+    },
+    {
+      "text": "Pro Filia Zug",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Brooke",
+      "type": "PERSON"
+    },
+    {
+      "text": "brändli",
+      "type": "PERSON"
+    },
+    {
+      "text": "200 chf",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Bundesplatz 4",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "Zug",
+      "type": "CITY"
+    },
+    {
+      "text": "16 April",
+      "type": "DATE"
+    },
+    {
+      "text": "Brooke Terhune-Walsh",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 6,
+        "text": "brooke",
+        "type": "PERSON"
+      },
+      {
+        "start": 55,
+        "end": 68,
+        "text": "Pro Filia Zug",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 82,
+        "end": 88,
+        "text": "Brooke",
+        "type": "PERSON"
+      },
+      {
+        "start": 107,
+        "end": 113,
+        "text": "brooke",
+        "type": "PERSON"
+      },
+      {
+        "start": 130,
+        "end": 137,
+        "text": "brändli",
+        "type": "PERSON"
+      },
+      {
+        "start": 376,
+        "end": 382,
+        "text": "brooke",
+        "type": "PERSON"
+      },
+      {
+        "start": 414,
+        "end": 421,
+        "text": "200 chf",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 538,
+        "end": 551,
+        "text": "Bundesplatz 4",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 555,
+        "end": 558,
+        "text": "Zug",
+        "type": "CITY"
+      },
+      {
+        "start": 562,
+        "end": 570,
+        "text": "16 April",
+        "type": "DATE"
+      },
+      {
+        "start": 572,
+        "end": 578,
+        "text": "brooke",
+        "type": "PERSON"
+      },
+      {
+        "start": 592,
+        "end": 612,
+        "text": "Brooke Terhune-Walsh",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

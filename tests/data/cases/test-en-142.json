@@ -1,0 +1,43 @@
+{
+  "name": "test-en-142",
+  "description": "SMS of a temp warehouse worker asking the agency for payslips, Logistik, English. Written by hand, all data is fictional.",
+  "documents": [
+    "Hello Ms Rohrbach, can you please send my payslips for June and July to sanjeev.r84@gmail.com? I need them for the social office before Friday. Thank you, Sanjeev Ramaswamy"
+  ],
+  "expected": [
+    {
+      "text": "Rohrbach",
+      "type": "PERSON"
+    },
+    {
+      "text": "sanjeev.r84@gmail.com",
+      "type": "EMAIL"
+    },
+    {
+      "text": "Sanjeev Ramaswamy",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 9,
+        "end": 17,
+        "text": "Rohrbach",
+        "type": "PERSON"
+      },
+      {
+        "start": 72,
+        "end": 93,
+        "text": "sanjeev.r84@gmail.com",
+        "type": "EMAIL"
+      },
+      {
+        "start": 155,
+        "end": 172,
+        "text": "Sanjeev Ramaswamy",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

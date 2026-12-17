@@ -1,0 +1,82 @@
+{
+  "name": "train-en-0074",
+  "description": "Cleaner pressed to sign as self-employed by company owners, chat with counsellor, Reinigung, English. Written by hand, all data is fictional.",
+  "documents": [
+    "hello mrs Zingg, its Nuno. the Mazreku brothers again dont pay the hours on saturday at the fitness center in Emmenbrücke. they say saturday is normal day. also they want me to sign paper that I work \"independent\". I dont want sign. what I do?? my contract is with BrightHome Facility GmbH",
+    "Hi Nuno, don't sign anything. If you work under their instructions and on their schedule, you are an employee, not self-employed. Come on Tuesday at 2 pm and bring your contract and payslips. Andrea Zingg"
+  ],
+  "expected": [
+    {
+      "text": "Zingg",
+      "type": "PERSON"
+    },
+    {
+      "text": "Nuno",
+      "type": "PERSON"
+    },
+    {
+      "text": "Mazreku",
+      "type": "FAMILY"
+    },
+    {
+      "text": "Emmenbrücke",
+      "type": "CITY"
+    },
+    {
+      "text": "BrightHome Facility GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Andrea Zingg",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 10,
+        "end": 15,
+        "text": "Zingg",
+        "type": "PERSON"
+      },
+      {
+        "start": 21,
+        "end": 25,
+        "text": "Nuno",
+        "type": "PERSON"
+      },
+      {
+        "start": 31,
+        "end": 38,
+        "text": "Mazreku",
+        "type": "FAMILY"
+      },
+      {
+        "start": 110,
+        "end": 121,
+        "text": "Emmenbrücke",
+        "type": "CITY"
+      },
+      {
+        "start": 265,
+        "end": 289,
+        "text": "BrightHome Facility GmbH",
+        "type": "ORGANIZATION"
+      }
+    ],
+    [
+      {
+        "start": 3,
+        "end": 7,
+        "text": "Nuno",
+        "type": "PERSON"
+      },
+      {
+        "start": 192,
+        "end": 204,
+        "text": "Andrea Zingg",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

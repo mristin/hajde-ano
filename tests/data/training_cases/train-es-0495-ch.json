@@ -1,0 +1,123 @@
+{
+  "name": "train-es-0495-ch",
+  "description": "Worker asks lawyer whether to appeal a partly won dismissal judgment, legal insurance, warehouse, Logistik, Spanish. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "Asunto: ¿apelar o no?\n\nEstimado Lic. Ochoa:\n\nGracias por mandarme la sentencia del Arbeitsgericht Winterthur (AN250077). Entiendo que me dieron solo CHF 2'300.– de los CHF 6'900.– que pedíamos por el despido de Kyburg Möbellogistik AG. Mi seguro de protección jurídica, Juralis Rechtsschutz, con número de cliente 88-301-4472, dice que paga la apelación al Obergericht des Kantons Zürich solo si usted cree que hay posibilidades. ¿Qué opina? Yo prefiero terminar ya, estoy cansado, pero tampoco quiero perder dinero.\n\nSaludos,\nAlirio Mendoza Pernia\nTurbenthal"
+  ],
+  "expected": [
+    {
+      "text": "Ochoa",
+      "type": "PERSON"
+    },
+    {
+      "text": "Arbeitsgericht Winterthur",
+      "type": "COURT"
+    },
+    {
+      "text": "AN250077",
+      "type": "CASE_NUMBER"
+    },
+    {
+      "text": "CHF 2'300.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 6'900.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Kyburg Möbellogistik AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Juralis Rechtsschutz",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "88-301-4472",
+      "type": "CUSTOMER_NUMBER"
+    },
+    {
+      "text": "Obergericht des Kantons Zürich",
+      "type": "COURT"
+    },
+    {
+      "text": "Alirio Mendoza Pernia",
+      "type": "PERSON"
+    },
+    {
+      "text": "Turbenthal",
+      "type": "CITY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 37,
+        "end": 42,
+        "text": "Ochoa",
+        "type": "PERSON"
+      },
+      {
+        "start": 83,
+        "end": 108,
+        "text": "Arbeitsgericht Winterthur",
+        "type": "COURT"
+      },
+      {
+        "start": 110,
+        "end": 118,
+        "text": "AN250077",
+        "type": "CASE_NUMBER"
+      },
+      {
+        "start": 149,
+        "end": 160,
+        "text": "CHF 2'300.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 168,
+        "end": 179,
+        "text": "CHF 6'900.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 211,
+        "end": 234,
+        "text": "Kyburg Möbellogistik AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 270,
+        "end": 290,
+        "text": "Juralis Rechtsschutz",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 314,
+        "end": 325,
+        "text": "88-301-4472",
+        "type": "CUSTOMER_NUMBER"
+      },
+      {
+        "start": 357,
+        "end": 387,
+        "text": "Obergericht des Kantons Zürich",
+        "type": "COURT"
+      },
+      {
+        "start": 527,
+        "end": 548,
+        "text": "Alirio Mendoza Pernia",
+        "type": "PERSON"
+      },
+      {
+        "start": 549,
+        "end": 559,
+        "text": "Turbenthal",
+        "type": "CITY"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "name": "train-es-0566",
+  "description": "Email from Spanish worker to employer complaining about harassment by supervisor in hospital cleaning, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Asunto: Queja formal sobre el supervisor del turno de tarde\n\nEstimada Sra. Gerber-Lanz:\n\nle escribo como empleada de Purissimo Spitalreinigung AG en el Hospital Bürgerspital de Solothurn. Desde enero, el supervisor del turno de tarde, Sr. Dario Hofstetter, me hace comentarios sobre mi cuerpo y sobre mi acento andaluz delante de los compañeros. El 3 de marzo de 2025 me agarró del brazo en el almacén de la planta 4 y me dijo que si quería conservar las horas tenía que \"ser más simpática\".\n\nMi compañera Fátima Benkirane fue testigo de varios comentarios. Le pido que tome medidas y que no me cambien de turno como castigo.\n\nAtentamente,\nRemedios Aguilera Cortés\nPersonal n.º 40-1187\nremedios.aguilera@bluewin.ch"
+  ],
+  "expected": [
+    {
+      "text": "Gerber-Lanz",
+      "type": "PERSON"
+    },
+    {
+      "text": "Purissimo Spitalreinigung AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Hospital Bürgerspital",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Solothurn",
+      "type": "CITY"
+    },
+    {
+      "text": "Dario Hofstetter",
+      "type": "PERSON"
+    },
+    {
+      "text": "3 de marzo de 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Fátima Benkirane",
+      "type": "PERSON"
+    },
+    {
+      "text": "Remedios Aguilera Cortés",
+      "type": "PERSON"
+    },
+    {
+      "text": "40-1187",
+      "type": "CUSTOMER_NUMBER"
+    },
+    {
+      "text": "remedios.aguilera@bluewin.ch",
+      "type": "EMAIL"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 75,
+        "end": 86,
+        "text": "Gerber-Lanz",
+        "type": "PERSON"
+      },
+      {
+        "start": 117,
+        "end": 145,
+        "text": "Purissimo Spitalreinigung AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 152,
+        "end": 173,
+        "text": "Hospital Bürgerspital",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 177,
+        "end": 186,
+        "text": "Solothurn",
+        "type": "CITY"
+      },
+      {
+        "start": 239,
+        "end": 255,
+        "text": "Dario Hofstetter",
+        "type": "PERSON"
+      },
+      {
+        "start": 349,
+        "end": 367,
+        "text": "3 de marzo de 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 506,
+        "end": 522,
+        "text": "Fátima Benkirane",
+        "type": "PERSON"
+      },
+      {
+        "start": 640,
+        "end": 664,
+        "text": "Remedios Aguilera Cortés",
+        "type": "PERSON"
+      },
+      {
+        "start": 678,
+        "end": 685,
+        "text": "40-1187",
+        "type": "CUSTOMER_NUMBER"
+      },
+      {
+        "start": 686,
+        "end": 714,
+        "text": "remedios.aguilera@bluewin.ch",
+        "type": "EMAIL"
+      }
+    ]
+  ]
+}

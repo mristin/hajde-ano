@@ -1,0 +1,168 @@
+{
+  "name": "train-en-0218",
+  "description": "Employer complains employee faked illness and demands certificate from trusted doctor, logistics, English e-mail exchange. Written by hand, all data is fictional.",
+  "documents": [
+    "From: m.zgraggen@urnertrans.ch\nTo: Sathish Ramalingam\nDate: 06.11.2025\n\nSathish, you were seen at the Fasnacht preparations in Altdorf on Saturday while on sick leave for your back. We doubt the certificate. You will be examined by our trusted doctor Dr. Hugo Arnold on 12.11.2025 at 14:00, Gotthardstrasse 8, Altdorf. If you refuse we stop paying salary.\nMarkus Zgraggen, Urner Transport & Lager AG",
+    "Dear Mr Zgraggen\n\nI was there for one hour to watch my daughter, I did not carry anything. I will come to Dr. Arnold, but I want my own doctor's report to be considered too. My doctor is Dr. Samira Bouzerda in Erstfeld.\n\nSathish Ramalingam"
+  ],
+  "expected": [
+    {
+      "text": "m.zgraggen@urnertrans.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "Sathish Ramalingam",
+      "type": "PERSON"
+    },
+    {
+      "text": "06.11.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Sathish",
+      "type": "PERSON"
+    },
+    {
+      "text": "Altdorf",
+      "type": "CITY"
+    },
+    {
+      "text": "Hugo Arnold",
+      "type": "PERSON"
+    },
+    {
+      "text": "12.11.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Gotthardstrasse 8",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "Markus Zgraggen",
+      "type": "PERSON"
+    },
+    {
+      "text": "Urner Transport & Lager AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Zgraggen",
+      "type": "PERSON"
+    },
+    {
+      "text": "Arnold",
+      "type": "PERSON"
+    },
+    {
+      "text": "Samira Bouzerda",
+      "type": "PERSON"
+    },
+    {
+      "text": "Erstfeld",
+      "type": "CITY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 6,
+        "end": 30,
+        "text": "m.zgraggen@urnertrans.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 35,
+        "end": 53,
+        "text": "Sathish Ramalingam",
+        "type": "PERSON"
+      },
+      {
+        "start": 60,
+        "end": 70,
+        "text": "06.11.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 72,
+        "end": 79,
+        "text": "Sathish",
+        "type": "PERSON"
+      },
+      {
+        "start": 127,
+        "end": 134,
+        "text": "Altdorf",
+        "type": "CITY"
+      },
+      {
+        "start": 255,
+        "end": 266,
+        "text": "Hugo Arnold",
+        "type": "PERSON"
+      },
+      {
+        "start": 270,
+        "end": 280,
+        "text": "12.11.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 291,
+        "end": 308,
+        "text": "Gotthardstrasse 8",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 310,
+        "end": 317,
+        "text": "Altdorf",
+        "type": "CITY"
+      },
+      {
+        "start": 356,
+        "end": 371,
+        "text": "Markus Zgraggen",
+        "type": "PERSON"
+      },
+      {
+        "start": 373,
+        "end": 399,
+        "text": "Urner Transport & Lager AG",
+        "type": "ORGANIZATION"
+      }
+    ],
+    [
+      {
+        "start": 8,
+        "end": 16,
+        "text": "Zgraggen",
+        "type": "PERSON"
+      },
+      {
+        "start": 110,
+        "end": 116,
+        "text": "Arnold",
+        "type": "PERSON"
+      },
+      {
+        "start": 191,
+        "end": 206,
+        "text": "Samira Bouzerda",
+        "type": "PERSON"
+      },
+      {
+        "start": 210,
+        "end": 218,
+        "text": "Erstfeld",
+        "type": "CITY"
+      },
+      {
+        "start": 221,
+        "end": 239,
+        "text": "Sathish Ramalingam",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

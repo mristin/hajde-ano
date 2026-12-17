@@ -1,0 +1,62 @@
+{
+  "name": "test-es-154",
+  "description": "SMS exchange about mould in a staff room, cleaning, Reinigung, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Sr. Bruno, la humedad en la pieza sigue, ya hay moho negro en la pared y mi niño tose toda la noche. Usted dijo el 3 de febrero que mandaba a alguien. Dayana",
+    "Dayana mañana viene el fontanero a las 8. Deja la llave en el buzón. No es moho, es porque no ventilas. B. Kuster"
+  ],
+  "expected": [
+    {
+      "text": "Bruno",
+      "type": "PERSON"
+    },
+    {
+      "text": "3 de febrero",
+      "type": "DATE"
+    },
+    {
+      "text": "Dayana",
+      "type": "PERSON"
+    },
+    {
+      "text": "B. Kuster",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 4,
+        "end": 9,
+        "text": "Bruno",
+        "type": "PERSON"
+      },
+      {
+        "start": 115,
+        "end": 127,
+        "text": "3 de febrero",
+        "type": "DATE"
+      },
+      {
+        "start": 151,
+        "end": 157,
+        "text": "Dayana",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 0,
+        "end": 6,
+        "text": "Dayana",
+        "type": "PERSON"
+      },
+      {
+        "start": 104,
+        "end": 113,
+        "text": "B. Kuster",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

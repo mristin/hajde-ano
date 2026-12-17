@@ -1,0 +1,162 @@
+{
+  "name": "train-o-161",
+  "description": "Employer's reply refusing to pay vacation, French e-mail plus union note, cleaning. Written by hand, all data is fictional.",
+  "documents": [
+    "De: direction@brillance-chablais.example.ch\nÀ: Syna Monthey\nDate: 18 février 2026\nObjet: Mme Cardoso – vacances\n\nMadame,\n\nMme Inês Cardoso Vaz a quitté l'entreprise le 31 janvier 2026. Ses vacances étaient comprises dans le salaire horaire (supplément de 8,33%), comme indiqué sur chaque fiche de paie. Nous ne lui devons donc rien.\n\nMeilleures salutations\nPatrick Gex-Fabry\nBrillance Chablais Sàrl, Monthey",
+    "Note Syna, 20.02.2026, Delphine Carron: les fiches de paie de 2025 ne mentionnent PAS le supplément vacances séparément (vérifié avec Mme Cardoso). Solde de 17 jours = env. CHF 2'650.–. Envoyer mise en demeure, délai au 10 mars 2026."
+  ],
+  "expected": [
+    {
+      "text": "direction@brillance-chablais.example.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "Syna Monthey",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "18 février 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Cardoso",
+      "type": "PERSON"
+    },
+    {
+      "text": "Inês Cardoso Vaz",
+      "type": "PERSON"
+    },
+    {
+      "text": "31 janvier 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Patrick Gex-Fabry",
+      "type": "PERSON"
+    },
+    {
+      "text": "Brillance Chablais Sàrl",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Monthey",
+      "type": "CITY"
+    },
+    {
+      "text": "Syna",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "20.02.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Delphine Carron",
+      "type": "PERSON"
+    },
+    {
+      "text": "CHF 2'650.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "10 mars 2026",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 4,
+        "end": 43,
+        "text": "direction@brillance-chablais.example.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 47,
+        "end": 59,
+        "text": "Syna Monthey",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 66,
+        "end": 81,
+        "text": "18 février 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 93,
+        "end": 100,
+        "text": "Cardoso",
+        "type": "PERSON"
+      },
+      {
+        "start": 126,
+        "end": 142,
+        "text": "Inês Cardoso Vaz",
+        "type": "PERSON"
+      },
+      {
+        "start": 168,
+        "end": 183,
+        "text": "31 janvier 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 357,
+        "end": 374,
+        "text": "Patrick Gex-Fabry",
+        "type": "PERSON"
+      },
+      {
+        "start": 375,
+        "end": 398,
+        "text": "Brillance Chablais Sàrl",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 400,
+        "end": 407,
+        "text": "Monthey",
+        "type": "CITY"
+      }
+    ],
+    [
+      {
+        "start": 5,
+        "end": 9,
+        "text": "Syna",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 11,
+        "end": 21,
+        "text": "20.02.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 23,
+        "end": 38,
+        "text": "Delphine Carron",
+        "type": "PERSON"
+      },
+      {
+        "start": 138,
+        "end": 145,
+        "text": "Cardoso",
+        "type": "PERSON"
+      },
+      {
+        "start": 173,
+        "end": 184,
+        "text": "CHF 2'650.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 220,
+        "end": 232,
+        "text": "10 mars 2026",
+        "type": "DATE"
+      }
+    ]
+  ]
+}

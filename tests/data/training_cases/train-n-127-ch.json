@@ -1,0 +1,162 @@
+{
+  "name": "train-n-127-ch",
+  "description": "Resort HR announces the handover of a family's staff flat, daughter asks for help over a carpet claim, Gastro. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "Von: personal@matterhornresort.ch\nAn: familia.cv@gmail.com\nDatum: 06.10.2025\nBetreff: Wohnungsübergabe Personalhaus Wiestistrasse 22\n\nLiebe Familie Carvalho\n\nDie Übergabe Ihrer Wohnung an der Wiestistrasse 22 findet am 15.10.2025 um 11.00 Uhr statt. Bitte beachten Sie, dass die Wohnung besenrein und mit gereinigten Fenstern abgegeben werden muss. Bei Mängeln wird die Kaution (CHF 2'000.–) entsprechend gekürzt. Die Restzahlung erfolgt innert 60 Tagen.\n\nFreundliche Grüsse\nJasmin Perren, HR Matterhorn Resort",
+    "[16.10.2025 21:14] Ines: Olá Frau Imsand, ich schreibe für meine Eltern. Frau Perren hat gestern gesagt der Teppich muss neu, 900 Franken. Der Teppich war schon so wie wir gekommen sind, vor sechs Jahren. Was können wir machen?"
+  ],
+  "expected": [
+    {
+      "text": "personal@matterhornresort.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "familia.cv@gmail.com",
+      "type": "EMAIL"
+    },
+    {
+      "text": "06.10.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Wiestistrasse 22",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "Carvalho",
+      "type": "FAMILY"
+    },
+    {
+      "text": "15.10.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 2'000.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Jasmin Perren",
+      "type": "PERSON"
+    },
+    {
+      "text": "Matterhorn Resort",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "16.10.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Ines",
+      "type": "PERSON"
+    },
+    {
+      "text": "Imsand",
+      "type": "PERSON"
+    },
+    {
+      "text": "Perren",
+      "type": "PERSON"
+    },
+    {
+      "text": "900 Franken",
+      "type": "AMOUNT"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 5,
+        "end": 33,
+        "text": "personal@matterhornresort.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 38,
+        "end": 58,
+        "text": "familia.cv@gmail.com",
+        "type": "EMAIL"
+      },
+      {
+        "start": 66,
+        "end": 76,
+        "text": "06.10.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 116,
+        "end": 132,
+        "text": "Wiestistrasse 22",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 148,
+        "end": 156,
+        "text": "Carvalho",
+        "type": "FAMILY"
+      },
+      {
+        "start": 192,
+        "end": 208,
+        "text": "Wiestistrasse 22",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 219,
+        "end": 229,
+        "text": "15.10.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 379,
+        "end": 390,
+        "text": "CHF 2'000.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 475,
+        "end": 488,
+        "text": "Jasmin Perren",
+        "type": "PERSON"
+      },
+      {
+        "start": 493,
+        "end": 510,
+        "text": "Matterhorn Resort",
+        "type": "ORGANIZATION"
+      }
+    ],
+    [
+      {
+        "start": 1,
+        "end": 11,
+        "text": "16.10.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 19,
+        "end": 23,
+        "text": "Ines",
+        "type": "PERSON"
+      },
+      {
+        "start": 34,
+        "end": 40,
+        "text": "Imsand",
+        "type": "PERSON"
+      },
+      {
+        "start": 78,
+        "end": 84,
+        "text": "Perren",
+        "type": "PERSON"
+      },
+      {
+        "start": 126,
+        "end": 137,
+        "text": "900 Franken",
+        "type": "AMOUNT"
+      }
+    ]
+  ]
+}

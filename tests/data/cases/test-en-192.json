@@ -1,0 +1,33 @@
+{
+  "name": "test-en-192",
+  "description": "SMS asking employer to fix a broken lock in staff room, English, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "Good morning Mrs Vonlanthen, the lock of my room door is broken since Saturday, I cannot close it at night. Please can someone repair it today? Thank you, Chidi (room 4)"
+  ],
+  "expected": [
+    {
+      "text": "Vonlanthen",
+      "type": "PERSON"
+    },
+    {
+      "text": "Chidi",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 17,
+        "end": 27,
+        "text": "Vonlanthen",
+        "type": "PERSON"
+      },
+      {
+        "start": 155,
+        "end": 160,
+        "text": "Chidi",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

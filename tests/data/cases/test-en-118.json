@@ -1,0 +1,123 @@
+{
+  "name": "test-en-118",
+  "description": "Chat between two temp workers about a forklift course charged to the worker, Logistik, English. Written by hand, all data is fictional.",
+  "documents": [
+    "Hassan: salam bhai, agency took CHF 480 for the forklift course from my pay\nImran: which agency\nHassan: TopTemp Solutions in Pratteln. they say if i leave before 6 month i must pay it all\nImran: did u sign something\nHassan: yes some paper in german\nImran: go to Ms Ramseyer at the advice centre, thursdays at Rheinstrasse 20 in Liestal. she reads it for free\nHassan: ok inshallah tomorrow"
+  ],
+  "expected": [
+    {
+      "text": "Hassan",
+      "type": "PERSON"
+    },
+    {
+      "text": "CHF 480",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Imran",
+      "type": "PERSON"
+    },
+    {
+      "text": "TopTemp Solutions",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Pratteln",
+      "type": "CITY"
+    },
+    {
+      "text": "Ramseyer",
+      "type": "PERSON"
+    },
+    {
+      "text": "Rheinstrasse 20",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "Liestal",
+      "type": "CITY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 6,
+        "text": "Hassan",
+        "type": "PERSON"
+      },
+      {
+        "start": 32,
+        "end": 39,
+        "text": "CHF 480",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 76,
+        "end": 81,
+        "text": "Imran",
+        "type": "PERSON"
+      },
+      {
+        "start": 96,
+        "end": 102,
+        "text": "Hassan",
+        "type": "PERSON"
+      },
+      {
+        "start": 104,
+        "end": 121,
+        "text": "TopTemp Solutions",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 125,
+        "end": 133,
+        "text": "Pratteln",
+        "type": "CITY"
+      },
+      {
+        "start": 188,
+        "end": 193,
+        "text": "Imran",
+        "type": "PERSON"
+      },
+      {
+        "start": 216,
+        "end": 222,
+        "text": "Hassan",
+        "type": "PERSON"
+      },
+      {
+        "start": 249,
+        "end": 254,
+        "text": "Imran",
+        "type": "PERSON"
+      },
+      {
+        "start": 265,
+        "end": 273,
+        "text": "Ramseyer",
+        "type": "PERSON"
+      },
+      {
+        "start": 309,
+        "end": 324,
+        "text": "Rheinstrasse 20",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 328,
+        "end": 335,
+        "text": "Liestal",
+        "type": "CITY"
+      },
+      {
+        "start": 359,
+        "end": 365,
+        "text": "Hassan",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

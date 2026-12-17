@@ -1,0 +1,149 @@
+{
+  "name": "test-es-454",
+  "description": "Family evicted from service flat, tenancy conciliation request, cleaning, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Misión Católica de Lengua Española de Berna\nNota interna, 28.02.2025\n\nLa familia Choque vive desde 2019 en el piso de portería de la Kirchenfeldstrasse 41, 3005 Berna. El padre trabaja como conserje para la Immobilien Aareblick AG; el piso va unido al contrato. El 20 de febrero la empresa le despidió y, en la misma carta, le pidió desalojar el piso antes del 31.03.2025.\n\nLos Choque tienen tres hijos en la escuela del barrio. Les explicamos que la rescisión del alquiler tiene que hacerse con el formulario oficial y que pueden impugnarla ante la Schlichtungsbehörde Mietwesen Bern-Mittelland en 30 días. Hemos contactado con la Asociación de Inquilinos de la Región de Berna para que lleven el caso.\n\nPersona de contacto en la Misión: Hna. Teresa Albornoz, 031 352 18 74."
+  ],
+  "expected": [
+    {
+      "text": "Misión Católica de Lengua Española de Berna",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "28.02.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Choque",
+      "type": "FAMILY"
+    },
+    {
+      "text": "Kirchenfeldstrasse 41",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "3005",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Berna",
+      "type": "CITY"
+    },
+    {
+      "text": "Immobilien Aareblick AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "20 de febrero",
+      "type": "DATE"
+    },
+    {
+      "text": "31.03.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Schlichtungsbehörde Mietwesen Bern-Mittelland",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "Asociación de Inquilinos de la Región de Berna",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Teresa Albornoz",
+      "type": "PERSON"
+    },
+    {
+      "text": "031 352 18 74",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 43,
+        "text": "Misión Católica de Lengua Española de Berna",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 58,
+        "end": 68,
+        "text": "28.02.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 81,
+        "end": 87,
+        "text": "Choque",
+        "type": "FAMILY"
+      },
+      {
+        "start": 133,
+        "end": 154,
+        "text": "Kirchenfeldstrasse 41",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 156,
+        "end": 160,
+        "text": "3005",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 161,
+        "end": 166,
+        "text": "Berna",
+        "type": "CITY"
+      },
+      {
+        "start": 207,
+        "end": 230,
+        "text": "Immobilien Aareblick AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 265,
+        "end": 278,
+        "text": "20 de febrero",
+        "type": "DATE"
+      },
+      {
+        "start": 361,
+        "end": 371,
+        "text": "31.03.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 378,
+        "end": 384,
+        "text": "Choque",
+        "type": "FAMILY"
+      },
+      {
+        "start": 550,
+        "end": 595,
+        "text": "Schlichtungsbehörde Mietwesen Bern-Mittelland",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 632,
+        "end": 678,
+        "text": "Asociación de Inquilinos de la Región de Berna",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 744,
+        "end": 759,
+        "text": "Teresa Albornoz",
+        "type": "PERSON"
+      },
+      {
+        "start": 761,
+        "end": 774,
+        "text": "031 352 18 74",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

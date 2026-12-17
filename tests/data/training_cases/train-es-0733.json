@@ -1,0 +1,155 @@
+{
+  "name": "train-es-0733",
+  "description": "Union e-mail to a restaurant owner who refuses a cook's paternity leave in the summer season, Gastro, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Asunto: Licencia de paternidad – Sr. Brayan Ochoa\n\nEstimado Sr. Wüthrich:\n\nLe escribo como secretario sindical de Unia Sección Bern-Mittelland en nombre de su cocinero, el Sr. Brayan Ochoa. Su hija nació el 21.06.2025. Según el Código de Obligaciones, él tiene derecho a dos semanas de licencia de paternidad (10 días laborables) dentro de los seis meses siguientes al nacimiento. El salario lo cubre la caja de compensación.\n\nUsted le dijo que en verano, con la terraza del Gasthof Bärengraben llena, «no hay vacaciones para nadie». La licencia de paternidad no son vacaciones y no se puede negar ni descontar de las vacaciones. El Sr. Ochoa propone tomarla del 18 al 29 de agosto de 2025, cuando usted tiene el cocinero de refuerzo.\n\nLe ruego que me lo confirme por escrito hasta el 25 de julio de 2025.\n\nAtentamente,\nNahuel Ibarrola\nUnia Sección Bern-Mittelland, Monbijoustrasse 61, 3007 Berna\nnahuel.ibarrola@unia-be.example.ch"
+  ],
+  "expected": [
+    {
+      "text": "Brayan Ochoa",
+      "type": "PERSON"
+    },
+    {
+      "text": "Wüthrich",
+      "type": "PERSON"
+    },
+    {
+      "text": "Unia Sección Bern-Mittelland",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Ochoa",
+      "type": "PERSON"
+    },
+    {
+      "text": "21.06.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Gasthof Bärengraben",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "29 de agosto de 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "25 de julio de 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Nahuel Ibarrola",
+      "type": "PERSON"
+    },
+    {
+      "text": "Monbijoustrasse 61",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "3007",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Berna",
+      "type": "CITY"
+    },
+    {
+      "text": "nahuel.ibarrola@unia-be.example.ch",
+      "type": "EMAIL"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 37,
+        "end": 49,
+        "text": "Brayan Ochoa",
+        "type": "PERSON"
+      },
+      {
+        "start": 64,
+        "end": 72,
+        "text": "Wüthrich",
+        "type": "PERSON"
+      },
+      {
+        "start": 114,
+        "end": 142,
+        "text": "Unia Sección Bern-Mittelland",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 176,
+        "end": 188,
+        "text": "Brayan Ochoa",
+        "type": "PERSON"
+      },
+      {
+        "start": 207,
+        "end": 217,
+        "text": "21.06.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 475,
+        "end": 494,
+        "text": "Gasthof Bärengraben",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 637,
+        "end": 642,
+        "text": "Ochoa",
+        "type": "PERSON"
+      },
+      {
+        "start": 669,
+        "end": 689,
+        "text": "29 de agosto de 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 785,
+        "end": 804,
+        "text": "25 de julio de 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 820,
+        "end": 835,
+        "text": "Nahuel Ibarrola",
+        "type": "PERSON"
+      },
+      {
+        "start": 836,
+        "end": 864,
+        "text": "Unia Sección Bern-Mittelland",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 866,
+        "end": 884,
+        "text": "Monbijoustrasse 61",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 886,
+        "end": 890,
+        "text": "3007",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 891,
+        "end": 896,
+        "text": "Berna",
+        "type": "CITY"
+      },
+      {
+        "start": 897,
+        "end": 931,
+        "text": "nahuel.ibarrola@unia-be.example.ch",
+        "type": "EMAIL"
+      }
+    ]
+  ]
+}

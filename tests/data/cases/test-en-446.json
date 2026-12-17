@@ -1,0 +1,115 @@
+{
+  "name": "test-en-446",
+  "description": "English letter from worker to agency about wrong withholding tax rate, logistics, imperfect English. Written by hand, all data is fictional.",
+  "documents": [
+    "Kreuzlingen, 10.02.2026\n\nTo Bodensee Personalservice AG\nHauptstrasse 120\n8280 Kreuzlingen\n\nDear Madam, Sir\n\nMy name is Shamsul Arefin, employee nr. 7720-K. Since October you take Quellensteuer with code A0, like I am single without children. But I am married and my wife does not work, so it must be code B2. I gave you the marriage paper already on 15.09.2025. In 4 months you take around CHF 520 too much.\n\nPlease correct and pay back the difference.\n\nThank you\nShamsul Arefin"
+  ],
+  "expected": [
+    {
+      "text": "Kreuzlingen",
+      "type": "CITY"
+    },
+    {
+      "text": "10.02.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Bodensee Personalservice AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Hauptstrasse 120",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "8280",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Shamsul Arefin",
+      "type": "PERSON"
+    },
+    {
+      "text": "7720-K",
+      "type": "CUSTOMER_NUMBER"
+    },
+    {
+      "text": "15.09.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 520",
+      "type": "AMOUNT"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 11,
+        "text": "Kreuzlingen",
+        "type": "CITY"
+      },
+      {
+        "start": 13,
+        "end": 23,
+        "text": "10.02.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 28,
+        "end": 55,
+        "text": "Bodensee Personalservice AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 56,
+        "end": 72,
+        "text": "Hauptstrasse 120",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 73,
+        "end": 77,
+        "text": "8280",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 78,
+        "end": 89,
+        "text": "Kreuzlingen",
+        "type": "CITY"
+      },
+      {
+        "start": 119,
+        "end": 133,
+        "text": "Shamsul Arefin",
+        "type": "PERSON"
+      },
+      {
+        "start": 148,
+        "end": 154,
+        "text": "7720-K",
+        "type": "CUSTOMER_NUMBER"
+      },
+      {
+        "start": 350,
+        "end": 360,
+        "text": "15.09.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 390,
+        "end": 397,
+        "text": "CHF 520",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 464,
+        "end": 478,
+        "text": "Shamsul Arefin",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

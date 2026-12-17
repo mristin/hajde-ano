@@ -1,0 +1,146 @@
+{
+  "name": "test-es-156",
+  "description": "E-mail asking for the deposit of a seasonal staff room and the hotel's reply, Gastro, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Asunto: Fianza habitación temporada de invierno\n\nBuenos días Sra. Imboden:\n\nTerminé la temporada el 21 de abril de 2024 y dejé la habitación 12 del Personalhaus en Saas-Fee limpia, con la llave en la recepción. Hasta hoy no he recibido la fianza de CHF 500. Le pido que la transfiera a mi cuenta suiza, IBAN CH56 0483 5098 7654 3210 0, porque en junio vuelvo a España.\n\nSaludos,\nIker Zubiaurre Etxeberria\niker.zubi88@correo.es",
+    "Estimado Sr. Zubiaurre:\n\nLa habitación tenía una mancha grande en la alfombra y faltaba una manta. Descontamos CHF 220 de la fianza y le transferimos CHF 280 la semana próxima.\n\nHotel Schneeberg Saas-Fee\nNadine Imboden"
+  ],
+  "expected": [
+    {
+      "text": "Imboden",
+      "type": "PERSON"
+    },
+    {
+      "text": "21 de abril de 2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Saas-Fee",
+      "type": "CITY"
+    },
+    {
+      "text": "CHF 500",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CH56 0483 5098 7654 3210 0",
+      "type": "IBAN"
+    },
+    {
+      "text": "España",
+      "type": "COUNTRY"
+    },
+    {
+      "text": "Iker Zubiaurre Etxeberria",
+      "type": "PERSON"
+    },
+    {
+      "text": "iker.zubi88@correo.es",
+      "type": "EMAIL"
+    },
+    {
+      "text": "Zubiaurre",
+      "type": "PERSON"
+    },
+    {
+      "text": "CHF 220",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 280",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Hotel Schneeberg Saas-Fee",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Nadine Imboden",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 66,
+        "end": 73,
+        "text": "Imboden",
+        "type": "PERSON"
+      },
+      {
+        "start": 100,
+        "end": 119,
+        "text": "21 de abril de 2024",
+        "type": "DATE"
+      },
+      {
+        "start": 164,
+        "end": 172,
+        "text": "Saas-Fee",
+        "type": "CITY"
+      },
+      {
+        "start": 249,
+        "end": 256,
+        "text": "CHF 500",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 308,
+        "end": 334,
+        "text": "CH56 0483 5098 7654 3210 0",
+        "type": "IBAN"
+      },
+      {
+        "start": 361,
+        "end": 367,
+        "text": "España",
+        "type": "COUNTRY"
+      },
+      {
+        "start": 379,
+        "end": 404,
+        "text": "Iker Zubiaurre Etxeberria",
+        "type": "PERSON"
+      },
+      {
+        "start": 405,
+        "end": 426,
+        "text": "iker.zubi88@correo.es",
+        "type": "EMAIL"
+      }
+    ],
+    [
+      {
+        "start": 13,
+        "end": 22,
+        "text": "Zubiaurre",
+        "type": "PERSON"
+      },
+      {
+        "start": 111,
+        "end": 118,
+        "text": "CHF 220",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 150,
+        "end": 157,
+        "text": "CHF 280",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 178,
+        "end": 203,
+        "text": "Hotel Schneeberg Saas-Fee",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 204,
+        "end": 218,
+        "text": "Nadine Imboden",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

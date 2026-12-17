@@ -1,0 +1,163 @@
+{
+  "name": "train-es-0862",
+  "description": "Ski instructor from Chile whose ski school deducts the uniform and accommodation, e-mail, ski resort, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Asunto: Consulta – descuentos en mi sueldo\nDe: catalina.irarrazaval.sk@gmail.com\nPara: info@unia-graubuenden.ch\nFecha: 9 de enero de 2025\n\nHola,\n\nsoy Catalina Irarrázaval, chilena, monitora de esquí en la escuela Skischule Pizolstern Flims desde el 20.12.2024. En la primera nómina me descontaron CHF 690.– por el uniforme (chaqueta, pantalón y casco), que según el jefe debo pagar aunque los devuelva al final. También me quitan 850 francos por una cama en un piso compartido con cinco personas en Via Murschetg 22, Laax.\n\nMi sueldo bruto es de CHF 3'900.–, así que casi la mitad se va en descuentos. ¿Es esto legal? Mi contrato dice \"equipamiento a cargo del empleador\".\n\nGracias,\nCatalina\nTel. +56 9 8123 4471 / 076 218 90 33"
+  ],
+  "expected": [
+    {
+      "text": "catalina.irarrazaval.sk@gmail.com",
+      "type": "EMAIL"
+    },
+    {
+      "text": "info@unia-graubuenden.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "9 de enero de 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Catalina Irarrázaval",
+      "type": "PERSON"
+    },
+    {
+      "text": "chilena",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Skischule Pizolstern Flims",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "20.12.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 690.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "850 francos",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Via Murschetg 22",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "Laax",
+      "type": "CITY"
+    },
+    {
+      "text": "CHF 3'900.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Catalina",
+      "type": "PERSON"
+    },
+    {
+      "text": "+56 9 8123 4471",
+      "type": "PHONE"
+    },
+    {
+      "text": "076 218 90 33",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 47,
+        "end": 80,
+        "text": "catalina.irarrazaval.sk@gmail.com",
+        "type": "EMAIL"
+      },
+      {
+        "start": 87,
+        "end": 111,
+        "text": "info@unia-graubuenden.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 119,
+        "end": 137,
+        "text": "9 de enero de 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 150,
+        "end": 170,
+        "text": "Catalina Irarrázaval",
+        "type": "PERSON"
+      },
+      {
+        "start": 172,
+        "end": 179,
+        "text": "chilena",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 213,
+        "end": 239,
+        "text": "Skischule Pizolstern Flims",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 249,
+        "end": 259,
+        "text": "20.12.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 297,
+        "end": 306,
+        "text": "CHF 690.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 430,
+        "end": 441,
+        "text": "850 francos",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 499,
+        "end": 515,
+        "text": "Via Murschetg 22",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 517,
+        "end": 521,
+        "text": "Laax",
+        "type": "CITY"
+      },
+      {
+        "start": 546,
+        "end": 557,
+        "text": "CHF 3'900.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 683,
+        "end": 691,
+        "text": "Catalina",
+        "type": "PERSON"
+      },
+      {
+        "start": 697,
+        "end": 712,
+        "text": "+56 9 8123 4471",
+        "type": "PHONE"
+      },
+      {
+        "start": 715,
+        "end": 728,
+        "text": "076 218 90 33",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

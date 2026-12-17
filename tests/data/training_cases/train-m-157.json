@@ -1,0 +1,148 @@
+{
+  "name": "train-m-157",
+  "description": "Waitress claims holiday balance from a family-run café, and the family's reply, French, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "Moudon, le 6 octobre 2025\n\nChère famille Jaccoud,\n\nMon contrat s'est terminé le 30 septembre 2025. Sur mon dernier décompte, je vois encore 11 jours de vacances, mais rien n'a été payé. Je vous demande de me verser ces jours, environ CHF 1'540.–, sur mon compte IBAN CH62 0076 7000 S532 1980 4.\n\nMeilleures salutations\nIvanka Petrova\nRue du Temple 7, 1510 Moudon",
+    "Madame Petrova,\n\nVous avez pris 5 jours en août sans nous avertir, nous les déduisons donc de votre solde. Nous verserons CHF 840.– à la fin du mois.\n\nAvec nos salutations\nFamille Jaccoud, Café-Restaurant du Pont"
+  ],
+  "expected": [
+    {
+      "text": "Moudon",
+      "type": "CITY"
+    },
+    {
+      "text": "6 octobre 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Jaccoud",
+      "type": "FAMILY"
+    },
+    {
+      "text": "30 septembre 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 1'540.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CH62 0076 7000 S532 1980 4",
+      "type": "IBAN"
+    },
+    {
+      "text": "Ivanka Petrova",
+      "type": "PERSON"
+    },
+    {
+      "text": "Rue du Temple 7",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "1510",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Petrova",
+      "type": "PERSON"
+    },
+    {
+      "text": "CHF 840.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Café-Restaurant du Pont",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 6,
+        "text": "Moudon",
+        "type": "CITY"
+      },
+      {
+        "start": 11,
+        "end": 25,
+        "text": "6 octobre 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 41,
+        "end": 48,
+        "text": "Jaccoud",
+        "type": "FAMILY"
+      },
+      {
+        "start": 80,
+        "end": 97,
+        "text": "30 septembre 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 234,
+        "end": 245,
+        "text": "CHF 1'540.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 267,
+        "end": 293,
+        "text": "CH62 0076 7000 S532 1980 4",
+        "type": "IBAN"
+      },
+      {
+        "start": 319,
+        "end": 333,
+        "text": "Ivanka Petrova",
+        "type": "PERSON"
+      },
+      {
+        "start": 334,
+        "end": 349,
+        "text": "Rue du Temple 7",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 351,
+        "end": 355,
+        "text": "1510",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 356,
+        "end": 362,
+        "text": "Moudon",
+        "type": "CITY"
+      }
+    ],
+    [
+      {
+        "start": 7,
+        "end": 14,
+        "text": "Petrova",
+        "type": "PERSON"
+      },
+      {
+        "start": 122,
+        "end": 131,
+        "text": "CHF 840.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 180,
+        "end": 187,
+        "text": "Jaccoud",
+        "type": "FAMILY"
+      },
+      {
+        "start": 189,
+        "end": 212,
+        "text": "Café-Restaurant du Pont",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

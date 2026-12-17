@@ -1,0 +1,73 @@
+{
+  "name": "train-g-009",
+  "description": "Short voice message transcript, Eritrean warehouse worker asks about payslip, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "Sprachnachricht (transkribiert), 02.02.2026, von Yonas:\n\n«Hallo, hier ist Yonas Tesfamariam, ich war letzte Woche bei Ihnen wegen Lohnausweis. Die Firma Logimax Oftringen hat mir jetzt geschickt, aber da steht nur 9 Monate, ich habe aber ganze Jahr gearbeitet. Der Herr Kuster sagt, die erste drei Monate war über Temporärbüro. Ist das richtig so? Rufen Sie bitte zurück, 077 401 63 28. Danke.»"
+  ],
+  "expected": [
+    {
+      "text": "02.02.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Yonas",
+      "type": "PERSON"
+    },
+    {
+      "text": "Yonas Tesfamariam",
+      "type": "PERSON"
+    },
+    {
+      "text": "Logimax Oftringen",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Kuster",
+      "type": "PERSON"
+    },
+    {
+      "text": "077 401 63 28",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 33,
+        "end": 43,
+        "text": "02.02.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 49,
+        "end": 54,
+        "text": "Yonas",
+        "type": "PERSON"
+      },
+      {
+        "start": 74,
+        "end": 91,
+        "text": "Yonas Tesfamariam",
+        "type": "PERSON"
+      },
+      {
+        "start": 153,
+        "end": 170,
+        "text": "Logimax Oftringen",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 270,
+        "end": 276,
+        "text": "Kuster",
+        "type": "PERSON"
+      },
+      {
+        "start": 372,
+        "end": 385,
+        "text": "077 401 63 28",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

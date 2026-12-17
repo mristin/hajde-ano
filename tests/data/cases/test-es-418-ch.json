@@ -1,0 +1,113 @@
+{
+  "name": "test-es-418-ch",
+  "description": "Debt collection against a temp worker for health insurance premiums, Spanish advice note. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "Asesoría de deudas – Budget- und Schuldenhilfe Fricktal, 27.11.2024\n\nCliente: Edwin Quinonez Arboleda, colombiano, trabaja por horas con la agencia Jobwerk Lenzburg GmbH.\n\nRecibió un Zahlungsbefehl del Betreibungsamt Lenzburg, Betreibung Nr. 24-118673, por CHF 1'986.60 de primas impagas de la caja de salud Lumivita Krankenversicherung y gastos. Dice que no sabía que tenía que pagar el seguro de salud él mismo; creía que la agencia lo descontaba como el AVS.\n\nLe explicamos que tiene 10 días para hacer oposición (Rechtsvorschlag). Como la deuda es real, recomendamos no oponerse sino pedir un plan de pago y solicitar la reducción de primas (Prämienverbilligung) a la Ausgleichskasse Aargau."
+  ],
+  "expected": [
+    {
+      "text": "Budget- und Schuldenhilfe Fricktal",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "27.11.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Edwin Quinonez Arboleda",
+      "type": "PERSON"
+    },
+    {
+      "text": "colombiano",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Jobwerk Lenzburg GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Betreibungsamt Lenzburg",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "24-118673",
+      "type": "DEBT_COLLECTION_REF"
+    },
+    {
+      "text": "CHF 1'986.60",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Lumivita Krankenversicherung",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Ausgleichskasse Aargau",
+      "type": "GOVERNMENT_AGENCY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 21,
+        "end": 55,
+        "text": "Budget- und Schuldenhilfe Fricktal",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 57,
+        "end": 67,
+        "text": "27.11.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 78,
+        "end": 101,
+        "text": "Edwin Quinonez Arboleda",
+        "type": "PERSON"
+      },
+      {
+        "start": 103,
+        "end": 113,
+        "text": "colombiano",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 148,
+        "end": 169,
+        "text": "Jobwerk Lenzburg GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 202,
+        "end": 225,
+        "text": "Betreibungsamt Lenzburg",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 242,
+        "end": 251,
+        "text": "24-118673",
+        "type": "DEBT_COLLECTION_REF"
+      },
+      {
+        "start": 257,
+        "end": 269,
+        "text": "CHF 1'986.60",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 308,
+        "end": 336,
+        "text": "Lumivita Krankenversicherung",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 672,
+        "end": 694,
+        "text": "Ausgleichskasse Aargau",
+        "type": "GOVERNMENT_AGENCY"
+      }
+    ]
+  ]
+}

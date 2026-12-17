@@ -1,0 +1,75 @@
+{
+  "name": "test-es-430",
+  "description": "SMS exchange with a counsellor about a migration office appointment, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Marleny: buenas dra la cita en migracion es el 03.06 a las 8:15 en la Steinenring 3, usted viene conmigo?\nKaren Häfliger: Hola Marleny, sí, nos vemos a las 8:00 delante de la entrada. Traiga el pasaporte, el contrato con Hauswirtschaft Plus GmbH y las tres últimas nóminas.\nMarleny: ok muchas gracias 🙏"
+  ],
+  "expected": [
+    {
+      "text": "Marleny",
+      "type": "PERSON"
+    },
+    {
+      "text": "03.06",
+      "type": "DATE"
+    },
+    {
+      "text": "Steinenring 3",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "Karen Häfliger",
+      "type": "PERSON"
+    },
+    {
+      "text": "Hauswirtschaft Plus GmbH",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 7,
+        "text": "Marleny",
+        "type": "PERSON"
+      },
+      {
+        "start": 47,
+        "end": 52,
+        "text": "03.06",
+        "type": "DATE"
+      },
+      {
+        "start": 70,
+        "end": 83,
+        "text": "Steinenring 3",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 106,
+        "end": 120,
+        "text": "Karen Häfliger",
+        "type": "PERSON"
+      },
+      {
+        "start": 127,
+        "end": 134,
+        "text": "Marleny",
+        "type": "PERSON"
+      },
+      {
+        "start": 221,
+        "end": 245,
+        "text": "Hauswirtschaft Plus GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 274,
+        "end": 281,
+        "text": "Marleny",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

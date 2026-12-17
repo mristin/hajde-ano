@@ -1,0 +1,139 @@
+{
+  "name": "test-es-222",
+  "description": "Spanish translation of a Krankentaggeld insurer's letter stopping payments, Reinigung. Written by hand, all data is fictional.",
+  "documents": [
+    "Traducción libre (original en alemán)\n\nHelvetia Kollektiv Taggeld AG – Leistungsabteilung\nZug, 05.03.2025\n\nSra. Rosmery Calle Quintanilla\nBaarerstrasse 44\n6300 Zug\n\nSiniestro n.º KT-2024-558213\nEmpleador: Glanzwerk Zentralschweiz GmbH\n\nEstimada Sra. Calle:\n\nSegún el dictamen de nuestro médico consultor, Dr. Beat Zurfluh, usted es capaz de trabajar al 100 % en una actividad adaptada sin esfuerzo físico desde el 01.04.2025. Le concedemos un plazo de adaptación de tres meses. A partir del 30.06.2025 pagaremos indemnizaciones diarias solo en la medida de la pérdida de ingresos que subsista.\n\nLa indemnización actual es de CHF 112.35 por día.\n\nAtentamente,\nDepartamento de prestaciones"
+  ],
+  "expected": [
+    {
+      "text": "Helvetia Kollektiv Taggeld AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Zug",
+      "type": "CITY"
+    },
+    {
+      "text": "05.03.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Rosmery Calle Quintanilla",
+      "type": "PERSON"
+    },
+    {
+      "text": "Baarerstrasse 44",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "6300",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "KT-2024-558213",
+      "type": "CASE_NUMBER"
+    },
+    {
+      "text": "Glanzwerk Zentralschweiz GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Beat Zurfluh",
+      "type": "PERSON"
+    },
+    {
+      "text": "01.04.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "30.06.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 112.35",
+      "type": "AMOUNT"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 39,
+        "end": 68,
+        "text": "Helvetia Kollektiv Taggeld AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 90,
+        "end": 93,
+        "text": "Zug",
+        "type": "CITY"
+      },
+      {
+        "start": 95,
+        "end": 105,
+        "text": "05.03.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 112,
+        "end": 137,
+        "text": "Rosmery Calle Quintanilla",
+        "type": "PERSON"
+      },
+      {
+        "start": 138,
+        "end": 154,
+        "text": "Baarerstrasse 44",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 155,
+        "end": 159,
+        "text": "6300",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 160,
+        "end": 163,
+        "text": "Zug",
+        "type": "CITY"
+      },
+      {
+        "start": 179,
+        "end": 193,
+        "text": "KT-2024-558213",
+        "type": "CASE_NUMBER"
+      },
+      {
+        "start": 205,
+        "end": 234,
+        "text": "Glanzwerk Zentralschweiz GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 309,
+        "end": 321,
+        "text": "Beat Zurfluh",
+        "type": "PERSON"
+      },
+      {
+        "start": 414,
+        "end": 424,
+        "text": "01.04.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 491,
+        "end": 501,
+        "text": "30.06.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 625,
+        "end": 635,
+        "text": "CHF 112.35",
+        "type": "AMOUNT"
+      }
+    ]
+  ]
+}

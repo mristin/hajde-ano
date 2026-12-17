@@ -1,0 +1,157 @@
+{
+  "name": "test-b-120-ch",
+  "description": "Former cook asks for her reference letter and annual salary statement, own letter in imperfect German, Gastro, Ostermundigen. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "Mirjana Pavkovic\nSonnenweg 4\n3072 Ostermundigen\n\nPizzeria-Ristorante Sole Mio\nHerr Salvatore Iannone\nBernstrasse 101\n3072 Ostermundigen\n\nOstermundigen, 1. März 2026\n\nArbeitszeugnis und Lohnausweis\n\nSehr geehrter Herr Iannone\n\nIch habe bei Ihnen gearbeitet als Köchin von 1. Juni 2023 bis 31. Dezember 2025. Ich habe schon zwei Mal gefragt, mündlich und mit SMS, für Arbeitszeugnis und Lohnausweis 2025. Den Lohnausweis brauche ich für Steuererklärung bis Ende März, sonst ich bekomme Busse von Steueramt.\n\nBitte schicken Sie mir beide Papiere bis 15. März 2026. Wenn nicht, ich gehe zu Gewerkschaft.\n\nDanke und freundliche Grüsse\nMirjana Pavkovic"
+  ],
+  "expected": [
+    {
+      "text": "Mirjana Pavkovic",
+      "type": "PERSON"
+    },
+    {
+      "text": "Sonnenweg 4",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "3072",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Ostermundigen",
+      "type": "CITY"
+    },
+    {
+      "text": "Pizzeria-Ristorante Sole Mio",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Salvatore Iannone",
+      "type": "PERSON"
+    },
+    {
+      "text": "Bernstrasse 101",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "1. März 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Iannone",
+      "type": "PERSON"
+    },
+    {
+      "text": "1. Juni 2023",
+      "type": "DATE"
+    },
+    {
+      "text": "31. Dezember 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "15. März 2026",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 16,
+        "text": "Mirjana Pavkovic",
+        "type": "PERSON"
+      },
+      {
+        "start": 17,
+        "end": 28,
+        "text": "Sonnenweg 4",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 29,
+        "end": 33,
+        "text": "3072",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 34,
+        "end": 47,
+        "text": "Ostermundigen",
+        "type": "CITY"
+      },
+      {
+        "start": 49,
+        "end": 77,
+        "text": "Pizzeria-Ristorante Sole Mio",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 83,
+        "end": 100,
+        "text": "Salvatore Iannone",
+        "type": "PERSON"
+      },
+      {
+        "start": 101,
+        "end": 116,
+        "text": "Bernstrasse 101",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 117,
+        "end": 121,
+        "text": "3072",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 122,
+        "end": 135,
+        "text": "Ostermundigen",
+        "type": "CITY"
+      },
+      {
+        "start": 137,
+        "end": 150,
+        "text": "Ostermundigen",
+        "type": "CITY"
+      },
+      {
+        "start": 152,
+        "end": 164,
+        "text": "1. März 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 217,
+        "end": 224,
+        "text": "Iannone",
+        "type": "PERSON"
+      },
+      {
+        "start": 271,
+        "end": 283,
+        "text": "1. Juni 2023",
+        "type": "DATE"
+      },
+      {
+        "start": 288,
+        "end": 305,
+        "text": "31. Dezember 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 547,
+        "end": 560,
+        "text": "15. März 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 630,
+        "end": 646,
+        "text": "Mirjana Pavkovic",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,240 @@
+{
+  "name": "test-es-476",
+  "description": "Employer letter announcing debt collection for a loan to a worker, with union reply, cleaning, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Sauberhaus Dienstleistungen AG\nIndustriestrasse 31, 6300 Zug\n\nSra. Mercedes Iturralde Baca\nGrabenstrasse 7\n6340 Baar\n\nZug, 25.06.2025\n\nAsunto: préstamo del 12.01.2025\n\nEstimada Sra. Iturralde:\n\nEl 12.01.2025 le prestamos CHF 1'500.– para la fianza de su piso, a devolver en 10 cuotas. Desde su despido no ha pagado nada. Le pedimos pagar el resto de CHF 1'050.– hasta el 10.07.2025 a CH56 0078 7000 4412 8890 3. De lo contrario iniciaremos la Betreibung.\n\nAtentamente,\nThomas Elmiger, contabilidad",
+    "Respuesta (borrador), Syna, oficina de Zug, 30.06.2025: El préstamo ya se descontó de su salario de mayo y junio (CHF 450.– en total, ver nóminas). Además la empresa le debe aún las horas de su último mes. La Sra. Iturralde propone compensar. Firmado: Gonzalo Echenique, secretario sindical."
+  ],
+  "expected": [
+    {
+      "text": "Sauberhaus Dienstleistungen AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Industriestrasse 31",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "6300",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Zug",
+      "type": "CITY"
+    },
+    {
+      "text": "Mercedes Iturralde Baca",
+      "type": "PERSON"
+    },
+    {
+      "text": "Grabenstrasse 7",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "6340",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Baar",
+      "type": "CITY"
+    },
+    {
+      "text": "25.06.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "12.01.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Iturralde",
+      "type": "PERSON"
+    },
+    {
+      "text": "CHF 1'500.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 1'050.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "10.07.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "CH56 0078 7000 4412 8890 3",
+      "type": "IBAN"
+    },
+    {
+      "text": "Thomas Elmiger",
+      "type": "PERSON"
+    },
+    {
+      "text": "Syna",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "30.06.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 450.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Gonzalo Echenique",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 30,
+        "text": "Sauberhaus Dienstleistungen AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 31,
+        "end": 50,
+        "text": "Industriestrasse 31",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 52,
+        "end": 56,
+        "text": "6300",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 57,
+        "end": 60,
+        "text": "Zug",
+        "type": "CITY"
+      },
+      {
+        "start": 67,
+        "end": 90,
+        "text": "Mercedes Iturralde Baca",
+        "type": "PERSON"
+      },
+      {
+        "start": 91,
+        "end": 106,
+        "text": "Grabenstrasse 7",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 107,
+        "end": 111,
+        "text": "6340",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 112,
+        "end": 116,
+        "text": "Baar",
+        "type": "CITY"
+      },
+      {
+        "start": 118,
+        "end": 121,
+        "text": "Zug",
+        "type": "CITY"
+      },
+      {
+        "start": 123,
+        "end": 133,
+        "text": "25.06.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 156,
+        "end": 166,
+        "text": "12.01.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 182,
+        "end": 191,
+        "text": "Iturralde",
+        "type": "PERSON"
+      },
+      {
+        "start": 197,
+        "end": 207,
+        "text": "12.01.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 221,
+        "end": 232,
+        "text": "CHF 1'500.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 350,
+        "end": 361,
+        "text": "CHF 1'050.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 371,
+        "end": 381,
+        "text": "10.07.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 384,
+        "end": 410,
+        "text": "CH56 0078 7000 4412 8890 3",
+        "type": "IBAN"
+      },
+      {
+        "start": 469,
+        "end": 483,
+        "text": "Thomas Elmiger",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 22,
+        "end": 26,
+        "text": "Syna",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 39,
+        "end": 42,
+        "text": "Zug",
+        "type": "CITY"
+      },
+      {
+        "start": 44,
+        "end": 54,
+        "text": "30.06.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 114,
+        "end": 123,
+        "text": "CHF 450.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 214,
+        "end": 223,
+        "text": "Iturralde",
+        "type": "PERSON"
+      },
+      {
+        "start": 252,
+        "end": 269,
+        "text": "Gonzalo Echenique",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

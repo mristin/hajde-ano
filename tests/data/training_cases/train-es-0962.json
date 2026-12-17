@@ -1,0 +1,93 @@
+{
+  "name": "train-es-0962",
+  "description": "Short e-mail from worker asking whether to report the boss to police for unpaid wages, Gastro, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Asunto: pregunta denuncia\n\nBuenas tardes,\nme llamo Ainhoa Etxeberria Lasa, soy de Bilbao y trabajo de camarera en la Pizzeria Il Faro en Brugg desde el 15 de junio. El dueño, Sr. Saverio Lombardozzi, no me pagó agosto ni septiembre y dice que si voy a la policía me denuncia él por robo de propinas, lo cual es mentira. ¿Qué hago? ¿Me pueden llamar al +41 77 482 63 15?\nGracias,\nAinhoa"
+  ],
+  "expected": [
+    {
+      "text": "Ainhoa Etxeberria Lasa",
+      "type": "PERSON"
+    },
+    {
+      "text": "Bilbao",
+      "type": "CITY"
+    },
+    {
+      "text": "Pizzeria Il Faro",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Brugg",
+      "type": "CITY"
+    },
+    {
+      "text": "15 de junio",
+      "type": "DATE"
+    },
+    {
+      "text": "Saverio Lombardozzi",
+      "type": "PERSON"
+    },
+    {
+      "text": "+41 77 482 63 15",
+      "type": "PHONE"
+    },
+    {
+      "text": "Ainhoa",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 51,
+        "end": 73,
+        "text": "Ainhoa Etxeberria Lasa",
+        "type": "PERSON"
+      },
+      {
+        "start": 82,
+        "end": 88,
+        "text": "Bilbao",
+        "type": "CITY"
+      },
+      {
+        "start": 117,
+        "end": 133,
+        "text": "Pizzeria Il Faro",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 137,
+        "end": 142,
+        "text": "Brugg",
+        "type": "CITY"
+      },
+      {
+        "start": 152,
+        "end": 163,
+        "text": "15 de junio",
+        "type": "DATE"
+      },
+      {
+        "start": 179,
+        "end": 198,
+        "text": "Saverio Lombardozzi",
+        "type": "PERSON"
+      },
+      {
+        "start": 352,
+        "end": 368,
+        "text": "+41 77 482 63 15",
+        "type": "PHONE"
+      },
+      {
+        "start": 379,
+        "end": 385,
+        "text": "Ainhoa",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

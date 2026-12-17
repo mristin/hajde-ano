@@ -1,0 +1,142 @@
+{
+  "name": "test-a-124",
+  "description": "Waitress released from work after dismissal, employer declares her holiday balance used up, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "Caffè Zentrale Uster GmbH\n\nFrau Kátia Nunes Barbosa\nper Hand übergeben\n\nUster, 9. Januar 2026\n\nKündigung\n\nSehr geehrte Frau Nunes Barbosa\n\nHiermit kündigen wir das Arbeitsverhältnis unter Einhaltung der vertraglichen Frist per 31. März 2026. Sie werden ab sofort von der Arbeit freigestellt. Ihr Ferienguthaben von 18 Tagen gilt mit der Freistellung als bezogen; ebenso allfällige Überstunden.\n\nFreundliche Grüsse\nGiorgio Lanfranchi, Geschäftsführer",
+    "Beratung 12.01.2026 – Frau Kátia Nunes Barbosa (Brasilianerin, seit drei Jahren Serviceangestellte)\n\n– Freistellung von knapp drei Monaten: Die 18 Ferientage dürfen grundsätzlich verrechnet werden, die 46 Überstunden laut ihrer Liste aber nicht ohne ihr Einverständnis.\n– Sie hat eine Zusage einer Bäckerei ab 01.03.2026. Der Lohn dort wird für März angerechnet; das muss sie Herrn Lanfranchi melden.\n– Vorgehen: Schreiben an die Caffè Zentrale, Überstunden nicht kompensiert, Auszahlung von 46 Stunden mit Zuschlag verlangen. Lohn bis Ende Februar voll geschuldet."
+  ],
+  "expected": [
+    {
+      "text": "Caffè Zentrale Uster GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Kátia Nunes Barbosa",
+      "type": "PERSON"
+    },
+    {
+      "text": "Uster",
+      "type": "CITY"
+    },
+    {
+      "text": "9. Januar 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Nunes Barbosa",
+      "type": "PERSON"
+    },
+    {
+      "text": "31. März 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Giorgio Lanfranchi",
+      "type": "PERSON"
+    },
+    {
+      "text": "12.01.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Brasilianerin",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "01.03.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Lanfranchi",
+      "type": "PERSON"
+    },
+    {
+      "text": "Caffè Zentrale",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 25,
+        "text": "Caffè Zentrale Uster GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 32,
+        "end": 51,
+        "text": "Kátia Nunes Barbosa",
+        "type": "PERSON"
+      },
+      {
+        "start": 72,
+        "end": 77,
+        "text": "Uster",
+        "type": "CITY"
+      },
+      {
+        "start": 79,
+        "end": 93,
+        "text": "9. Januar 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 124,
+        "end": 137,
+        "text": "Nunes Barbosa",
+        "type": "PERSON"
+      },
+      {
+        "start": 227,
+        "end": 240,
+        "text": "31. März 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 414,
+        "end": 432,
+        "text": "Giorgio Lanfranchi",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 9,
+        "end": 19,
+        "text": "12.01.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 27,
+        "end": 46,
+        "text": "Kátia Nunes Barbosa",
+        "type": "PERSON"
+      },
+      {
+        "start": 48,
+        "end": 61,
+        "text": "Brasilianerin",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 310,
+        "end": 320,
+        "text": "01.03.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 382,
+        "end": 392,
+        "text": "Lanfranchi",
+        "type": "PERSON"
+      },
+      {
+        "start": 430,
+        "end": 444,
+        "text": "Caffè Zentrale",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

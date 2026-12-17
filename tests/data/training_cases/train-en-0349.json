@@ -1,0 +1,126 @@
+{
+  "name": "train-en-0349",
+  "description": "Agency job advert reply and contract question of an Irish nanny in Zurich, two e-mails in English, domestic work. Written by hand, all data is fictional.",
+  "documents": [
+    "Hello,\nI saw your ad for a full-time nanny in Zollikon (ref. NN-2026-118). I'm Irish, 29, with a childcare diploma from Cork. Could you tell me the gross salary and whether accommodation is included?\nBest,\nCiara Ní Bhriain",
+    "Dear Ms Ní Bhriain,\n\nthank you for your interest. The family offers CHF 5,000 gross per month for 42 hours a week, without accommodation. The start date is 1 June 2026. Please note our agency, Little Steps Nanny Placement AG, charges no fee to candidates. Could you send your CV and two references to jobs@littlesteps-nannies.ch?\n\nKind regards,\nOlga Brunschwiler"
+  ],
+  "expected": [
+    {
+      "text": "Zollikon",
+      "type": "CITY"
+    },
+    {
+      "text": "NN-2026-118",
+      "type": "CASE_NUMBER"
+    },
+    {
+      "text": "Irish",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Cork",
+      "type": "CITY"
+    },
+    {
+      "text": "Ciara Ní Bhriain",
+      "type": "PERSON"
+    },
+    {
+      "text": "Ní Bhriain",
+      "type": "PERSON"
+    },
+    {
+      "text": "CHF 5,000",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "1 June 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Little Steps Nanny Placement AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "jobs@littlesteps-nannies.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "Olga Brunschwiler",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 46,
+        "end": 54,
+        "text": "Zollikon",
+        "type": "CITY"
+      },
+      {
+        "start": 61,
+        "end": 72,
+        "text": "NN-2026-118",
+        "type": "CASE_NUMBER"
+      },
+      {
+        "start": 79,
+        "end": 84,
+        "text": "Irish",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 120,
+        "end": 124,
+        "text": "Cork",
+        "type": "CITY"
+      },
+      {
+        "start": 206,
+        "end": 222,
+        "text": "Ciara Ní Bhriain",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 8,
+        "end": 18,
+        "text": "Ní Bhriain",
+        "type": "PERSON"
+      },
+      {
+        "start": 68,
+        "end": 77,
+        "text": "CHF 5,000",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 156,
+        "end": 167,
+        "text": "1 June 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 193,
+        "end": 224,
+        "text": "Little Steps Nanny Placement AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 301,
+        "end": 328,
+        "text": "jobs@littlesteps-nannies.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 345,
+        "end": 362,
+        "text": "Olga Brunschwiler",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

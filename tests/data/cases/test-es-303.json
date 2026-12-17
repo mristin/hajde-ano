@@ -1,0 +1,119 @@
+{
+  "name": "test-es-303",
+  "description": "Au pair from Colombia complains about workload at host family in Lucerne, domestic work, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Asunto: problema con mi familia de acogida\n\nEstimada Sra. Brändli:\n\nle escribo porque la agencia Kinderwelt Au-Pair AG me dio su correo. Soy Valentina Arboleda Henao, colombiana, y estoy como au pair desde el 15 de agosto de 2024 con la familia Zgraggen en Kriens.\n\nEl contrato dice 30 horas a la semana y CHF 870 al mes de dinero de bolsillo. Pero la señora me hace limpiar toda la casa, planchar y cuidar también al perro, y muchas semanas trabajo más de 45 horas. Cuando lo dije, los Zgraggen me dijeron que si no me gusta me puedo ir a casa.\n\nNo quiero perder mi curso de alemán. ¿Qué puedo hacer?\n\nSaludos,\nValentina\nvalentina.arboleda@mailbox.ch"
+  ],
+  "expected": [
+    {
+      "text": "Brändli",
+      "type": "PERSON"
+    },
+    {
+      "text": "Kinderwelt Au-Pair AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Valentina Arboleda Henao",
+      "type": "PERSON"
+    },
+    {
+      "text": "colombiana",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "15 de agosto de 2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Zgraggen",
+      "type": "FAMILY"
+    },
+    {
+      "text": "Kriens",
+      "type": "CITY"
+    },
+    {
+      "text": "CHF 870",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Valentina",
+      "type": "PERSON"
+    },
+    {
+      "text": "valentina.arboleda@mailbox.ch",
+      "type": "EMAIL"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 58,
+        "end": 65,
+        "text": "Brändli",
+        "type": "PERSON"
+      },
+      {
+        "start": 97,
+        "end": 118,
+        "text": "Kinderwelt Au-Pair AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 141,
+        "end": 165,
+        "text": "Valentina Arboleda Henao",
+        "type": "PERSON"
+      },
+      {
+        "start": 167,
+        "end": 177,
+        "text": "colombiana",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 209,
+        "end": 229,
+        "text": "15 de agosto de 2024",
+        "type": "DATE"
+      },
+      {
+        "start": 245,
+        "end": 253,
+        "text": "Zgraggen",
+        "type": "FAMILY"
+      },
+      {
+        "start": 257,
+        "end": 263,
+        "text": "Kriens",
+        "type": "CITY"
+      },
+      {
+        "start": 306,
+        "end": 313,
+        "text": "CHF 870",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 487,
+        "end": 495,
+        "text": "Zgraggen",
+        "type": "FAMILY"
+      },
+      {
+        "start": 612,
+        "end": 621,
+        "text": "Valentina",
+        "type": "PERSON"
+      },
+      {
+        "start": 622,
+        "end": 651,
+        "text": "valentina.arboleda@mailbox.ch",
+        "type": "EMAIL"
+      }
+    ]
+  ]
+}

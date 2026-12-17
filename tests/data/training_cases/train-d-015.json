@@ -1,0 +1,93 @@
+{
+  "name": "train-d-015",
+  "description": "Cash wages without payslips and undeclared employment, short hotline message, Gastro, Renens. Written by hand, all data is fictional.",
+  "documents": [
+    "Message laissé sur la ligne d'Unia Vaud le 1.12.2025: « bonjour je suis Anis Gharbi je travaille au kebab Le Carthage à Renens, le patron Hichem me paye en cash 2500 francs par mois sans fiche de salaire et maintenant il dit que je suis pas déclaré. svp rappeler 079 555 64 07 merci »"
+  ],
+  "expected": [
+    {
+      "text": "Unia Vaud",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "1.12.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Anis Gharbi",
+      "type": "PERSON"
+    },
+    {
+      "text": "Le Carthage",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Renens",
+      "type": "CITY"
+    },
+    {
+      "text": "Hichem",
+      "type": "PERSON"
+    },
+    {
+      "text": "2500 francs",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "079 555 64 07",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 30,
+        "end": 39,
+        "text": "Unia Vaud",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 43,
+        "end": 52,
+        "text": "1.12.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 72,
+        "end": 83,
+        "text": "Anis Gharbi",
+        "type": "PERSON"
+      },
+      {
+        "start": 106,
+        "end": 117,
+        "text": "Le Carthage",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 120,
+        "end": 126,
+        "text": "Renens",
+        "type": "CITY"
+      },
+      {
+        "start": 138,
+        "end": 144,
+        "text": "Hichem",
+        "type": "PERSON"
+      },
+      {
+        "start": 161,
+        "end": 172,
+        "text": "2500 francs",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 263,
+        "end": 276,
+        "text": "079 555 64 07",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

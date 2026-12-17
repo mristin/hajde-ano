@@ -1,0 +1,136 @@
+{
+  "name": "train-o-084",
+  "description": "Employee's e-mail asking why the employer charges a cleaning fee for the staff flat and the HR answer, Reinigung, English. Written by hand, all data is fictional.",
+  "documents": [
+    "From: rhoderick.pangilinan@outlook.com\nTo: hr@shinepro-zug.ch\nDate: 03.06.2024\nSubject: deduction cleaning fee\n\nDear Ms Arnold,\n\nin my May payslip there is a new deduction of CHF 75 \"cleaning fee staff apartment\". We clean the apartment in Cham ourselves, the four of us, every Saturday. Nobody comes to clean. Please explain or pay back the money.\n\nKind regards\nRhoderick Pangilinan\nEmployee no. SP-1093",
+    "Dear Mr Pangilinan,\n\nthe fee covers the final cleaning of the apartment, which is charged once a year to all residents. As this was not announced in advance, we will spread it over three months (CHF 25 each). We apologise for the inconvenience.\n\nBest regards\nTanja Arnold\nHR, ShinePro Zug AG"
+  ],
+  "expected": [
+    {
+      "text": "rhoderick.pangilinan@outlook.com",
+      "type": "EMAIL"
+    },
+    {
+      "text": "hr@shinepro-zug.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "03.06.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Arnold",
+      "type": "PERSON"
+    },
+    {
+      "text": "CHF 75",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Cham",
+      "type": "CITY"
+    },
+    {
+      "text": "Rhoderick Pangilinan",
+      "type": "PERSON"
+    },
+    {
+      "text": "SP-1093",
+      "type": "CUSTOMER_NUMBER"
+    },
+    {
+      "text": "Pangilinan",
+      "type": "PERSON"
+    },
+    {
+      "text": "CHF 25",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Tanja Arnold",
+      "type": "PERSON"
+    },
+    {
+      "text": "ShinePro Zug AG",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 6,
+        "end": 38,
+        "text": "rhoderick.pangilinan@outlook.com",
+        "type": "EMAIL"
+      },
+      {
+        "start": 43,
+        "end": 61,
+        "text": "hr@shinepro-zug.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 68,
+        "end": 78,
+        "text": "03.06.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 120,
+        "end": 126,
+        "text": "Arnold",
+        "type": "PERSON"
+      },
+      {
+        "start": 175,
+        "end": 181,
+        "text": "CHF 75",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 240,
+        "end": 244,
+        "text": "Cham",
+        "type": "CITY"
+      },
+      {
+        "start": 363,
+        "end": 383,
+        "text": "Rhoderick Pangilinan",
+        "type": "PERSON"
+      },
+      {
+        "start": 397,
+        "end": 404,
+        "text": "SP-1093",
+        "type": "CUSTOMER_NUMBER"
+      }
+    ],
+    [
+      {
+        "start": 8,
+        "end": 18,
+        "text": "Pangilinan",
+        "type": "PERSON"
+      },
+      {
+        "start": 195,
+        "end": 201,
+        "text": "CHF 25",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 259,
+        "end": 271,
+        "text": "Tanja Arnold",
+        "type": "PERSON"
+      },
+      {
+        "start": 276,
+        "end": 291,
+        "text": "ShinePro Zug AG",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

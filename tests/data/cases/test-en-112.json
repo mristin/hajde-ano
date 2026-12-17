@@ -1,0 +1,196 @@
+{
+  "name": "test-en-112",
+  "description": "Transport company terminates the flat of a family after the end of employment, with tenancy advice note, Mietschutz, Logistik, English. Written by hand, all data is fictional.",
+  "documents": [
+    "Rottal Transporte AG\nWerkstrasse 19, 6032 Emmen\n\nTo the Oyelaran family\nDepotweg 4a\n6032 Emmen\n\nEmmen, 28 February 2025\n\nFlat above the workshop\n\nSince the employment relationship with the head of your household ended on 31 January 2025, we terminate the use of the flat with effect from 31 March 2025. Please hand over all keys to our yard manager, Mr Beat Gamma, by noon that day.\n\nRottal Transporte AG\nThe management",
+    "Note Mieterverband Luzern, 04.03.2025: Oyelaran family, 4 persons. They paid the rent of CHF 1,150 by e-banking every month, separately from the salary, so this is a real tenancy and not a staff room. Termination not on the official form and period too short. Ms Folake (wife) will bring the bank statements. Tel. 079 845 27 61."
+  ],
+  "expected": [
+    {
+      "text": "Rottal Transporte AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Werkstrasse 19",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "6032",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Emmen",
+      "type": "CITY"
+    },
+    {
+      "text": "Oyelaran",
+      "type": "FAMILY"
+    },
+    {
+      "text": "Depotweg 4a",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "28 February 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "31 January 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "31 March 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Beat Gamma",
+      "type": "PERSON"
+    },
+    {
+      "text": "Mieterverband Luzern",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "04.03.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 1,150",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Folake",
+      "type": "PERSON"
+    },
+    {
+      "text": "079 845 27 61",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 20,
+        "text": "Rottal Transporte AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 21,
+        "end": 35,
+        "text": "Werkstrasse 19",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 37,
+        "end": 41,
+        "text": "6032",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 42,
+        "end": 47,
+        "text": "Emmen",
+        "type": "CITY"
+      },
+      {
+        "start": 56,
+        "end": 64,
+        "text": "Oyelaran",
+        "type": "FAMILY"
+      },
+      {
+        "start": 72,
+        "end": 83,
+        "text": "Depotweg 4a",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 84,
+        "end": 88,
+        "text": "6032",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 89,
+        "end": 94,
+        "text": "Emmen",
+        "type": "CITY"
+      },
+      {
+        "start": 96,
+        "end": 101,
+        "text": "Emmen",
+        "type": "CITY"
+      },
+      {
+        "start": 103,
+        "end": 119,
+        "text": "28 February 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 221,
+        "end": 236,
+        "text": "31 January 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 288,
+        "end": 301,
+        "text": "31 March 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 353,
+        "end": 363,
+        "text": "Beat Gamma",
+        "type": "PERSON"
+      },
+      {
+        "start": 384,
+        "end": 404,
+        "text": "Rottal Transporte AG",
+        "type": "ORGANIZATION"
+      }
+    ],
+    [
+      {
+        "start": 5,
+        "end": 25,
+        "text": "Mieterverband Luzern",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 27,
+        "end": 37,
+        "text": "04.03.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 39,
+        "end": 47,
+        "text": "Oyelaran",
+        "type": "FAMILY"
+      },
+      {
+        "start": 89,
+        "end": 98,
+        "text": "CHF 1,150",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 263,
+        "end": 269,
+        "text": "Folake",
+        "type": "PERSON"
+      },
+      {
+        "start": 314,
+        "end": 327,
+        "text": "079 845 27 61",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

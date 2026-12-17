@@ -1,0 +1,311 @@
+{
+  "name": "train-b-036",
+  "description": "Temp warehouse worker underpaid and waiting time not counted, claim, agency lawyer's rejection and worker's SMS, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "Unia Olten\n\nEinschreiben\nTopJob Personalservice AG\nFiliale Olten\nAarauerstrasse 55\n4600 Olten\n\nOlten, 9. November 2026\n\nDawit Okbazghi – Einsatz bei der Gäu Logistik Center AG, Härkingen\n\nSehr geehrte Damen und Herren\n\nHerr Dawit Okbazghi war vom 6. Juli 2026 bis 23. Oktober 2026 als Lagermitarbeiter über Ihre Firma bei der Gäu Logistik Center AG im Einsatz. Für ihn gilt der GAV Personalverleih mit seinen Mindestlöhnen. Sie haben Herrn Okbazghi aber nur CHF 19.– pro Stunde inklusive Ferien- und Feiertagsentschädigung bezahlt, und die Wartezeiten am Morgen, wenn der Lastwagen noch nicht da war, wurden ihm nicht angerechnet.\n\nWir fordern bis 23. November 2026 die Lohndifferenz von CHF 1'486.50 sowie 31 Stunden Wartezeit à CHF 23.80, total CHF 2'224.30 brutto.\n\nFreundliche Grüsse\nNicolas Studer",
+    "Dr. Martin Schibli, Rechtsanwalt\nZürich, 18. November 2026\n\nIm Auftrag der TopJob Personalservice AG nehme ich zu Ihrem Schreiben Stellung. Die Wartezeiten sind keine Arbeitszeit, da sich Ihr Mitglied in der Kantine frei aufhalten konnte. Der Stundenlohn entspricht dem Mindestlohn für ungelernte Mitarbeitende in der Region. Ich verweise auf die Einsatzverträge, die Herr Okbazghi unterzeichnet hat. Die Forderung wird abgelehnt.",
+    "SMS an Nicolas Studer, 19.11.2026: Herr Studer, in kantine wir dürfen nicht sitzen, Schichtleiter Herr Hug sagt wir müssen bei Rampe warten mit weste. Kollege Teklit kann bestätigen"
+  ],
+  "expected": [
+    {
+      "text": "Unia Olten",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "TopJob Personalservice AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Olten",
+      "type": "CITY"
+    },
+    {
+      "text": "Aarauerstrasse 55",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "4600",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "9. November 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Dawit Okbazghi",
+      "type": "PERSON"
+    },
+    {
+      "text": "Gäu Logistik Center AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Härkingen",
+      "type": "CITY"
+    },
+    {
+      "text": "6. Juli 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "23. Oktober 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Okbazghi",
+      "type": "PERSON"
+    },
+    {
+      "text": "CHF 19.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "23. November 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 1'486.50",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 23.80",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 2'224.30",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Nicolas Studer",
+      "type": "PERSON"
+    },
+    {
+      "text": "Martin Schibli",
+      "type": "PERSON"
+    },
+    {
+      "text": "Zürich",
+      "type": "CITY"
+    },
+    {
+      "text": "18. November 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "19.11.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Studer",
+      "type": "PERSON"
+    },
+    {
+      "text": "Hug",
+      "type": "PERSON"
+    },
+    {
+      "text": "Teklit",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 10,
+        "text": "Unia Olten",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 25,
+        "end": 50,
+        "text": "TopJob Personalservice AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 59,
+        "end": 64,
+        "text": "Olten",
+        "type": "CITY"
+      },
+      {
+        "start": 65,
+        "end": 82,
+        "text": "Aarauerstrasse 55",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 83,
+        "end": 87,
+        "text": "4600",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 88,
+        "end": 93,
+        "text": "Olten",
+        "type": "CITY"
+      },
+      {
+        "start": 95,
+        "end": 100,
+        "text": "Olten",
+        "type": "CITY"
+      },
+      {
+        "start": 102,
+        "end": 118,
+        "text": "9. November 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 120,
+        "end": 134,
+        "text": "Dawit Okbazghi",
+        "type": "PERSON"
+      },
+      {
+        "start": 153,
+        "end": 175,
+        "text": "Gäu Logistik Center AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 177,
+        "end": 186,
+        "text": "Härkingen",
+        "type": "CITY"
+      },
+      {
+        "start": 224,
+        "end": 238,
+        "text": "Dawit Okbazghi",
+        "type": "PERSON"
+      },
+      {
+        "start": 247,
+        "end": 259,
+        "text": "6. Juli 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 264,
+        "end": 280,
+        "text": "23. Oktober 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 326,
+        "end": 348,
+        "text": "Gäu Logistik Center AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 440,
+        "end": 448,
+        "text": "Okbazghi",
+        "type": "PERSON"
+      },
+      {
+        "start": 458,
+        "end": 466,
+        "text": "CHF 19.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 648,
+        "end": 665,
+        "text": "23. November 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 688,
+        "end": 700,
+        "text": "CHF 1'486.50",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 730,
+        "end": 739,
+        "text": "CHF 23.80",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 747,
+        "end": 759,
+        "text": "CHF 2'224.30",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 788,
+        "end": 802,
+        "text": "Nicolas Studer",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 4,
+        "end": 18,
+        "text": "Martin Schibli",
+        "type": "PERSON"
+      },
+      {
+        "start": 33,
+        "end": 39,
+        "text": "Zürich",
+        "type": "CITY"
+      },
+      {
+        "start": 41,
+        "end": 58,
+        "text": "18. November 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 75,
+        "end": 100,
+        "text": "TopJob Personalservice AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 373,
+        "end": 381,
+        "text": "Okbazghi",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 7,
+        "end": 21,
+        "text": "Nicolas Studer",
+        "type": "PERSON"
+      },
+      {
+        "start": 23,
+        "end": 33,
+        "text": "19.11.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 40,
+        "end": 46,
+        "text": "Studer",
+        "type": "PERSON"
+      },
+      {
+        "start": 103,
+        "end": 106,
+        "text": "Hug",
+        "type": "PERSON"
+      },
+      {
+        "start": 159,
+        "end": 165,
+        "text": "Teklit",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

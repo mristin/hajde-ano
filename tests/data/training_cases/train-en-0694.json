@@ -1,0 +1,71 @@
+{
+  "name": "train-en-0694",
+  "description": "Chat in imperfect English: roommate sublet and landlord threat, two kitchen workers. Written by hand, all data is fictional.",
+  "documents": [
+    "jomar: bro landlord call me, he saw your name on the mailbox. he angry\nnoel: sorry man. i put it for my post from Migrationsamt\njomar: he say only Jomar Dizon on contract. if he find out you pay me 600 he will kick us both\nnoel: then tell him i am visit. or ask him to add me\njomar: ok i ask Mr Gasser tomorrow. dont put name again pls"
+  ],
+  "expected": [
+    {
+      "text": "jomar",
+      "type": "PERSON"
+    },
+    {
+      "text": "noel",
+      "type": "PERSON"
+    },
+    {
+      "text": "Jomar Dizon",
+      "type": "PERSON"
+    },
+    {
+      "text": "Gasser",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 5,
+        "text": "jomar",
+        "type": "PERSON"
+      },
+      {
+        "start": 71,
+        "end": 75,
+        "text": "noel",
+        "type": "PERSON"
+      },
+      {
+        "start": 128,
+        "end": 133,
+        "text": "jomar",
+        "type": "PERSON"
+      },
+      {
+        "start": 147,
+        "end": 158,
+        "text": "Jomar Dizon",
+        "type": "PERSON"
+      },
+      {
+        "start": 223,
+        "end": 227,
+        "text": "noel",
+        "type": "PERSON"
+      },
+      {
+        "start": 276,
+        "end": 281,
+        "text": "jomar",
+        "type": "PERSON"
+      },
+      {
+        "start": 295,
+        "end": 301,
+        "text": "Gasser",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

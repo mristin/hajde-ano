@@ -1,0 +1,159 @@
+{
+  "name": "test-es-197-ch",
+  "description": "E-mail about a housing confirmation for a permit renewal after leaving a staff room, café, Gastro, Spanish. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "Correo del 10.02.2025, de Wendy Zambrano a la Sra. Rutishauser\n\nBuenos días Sra. Rutishauser:\n\nEl Amt für Migration und Integration Aargau me pide, para renovar mi permiso B (n.º AG 2207 481 663), una confirmación de vivienda. El Café Rondell Aarau, donde trabajo, me alquilaba la habitación en Bahnhofstrasse 70 hasta el 31.12.2024, pero ahora vivo en Buchserstrasse 9, 5000 Aarau, con contrato propio. El Sr. Häusermann no me quiere firmar nada porque dice que me fui sin avisar con tres meses de anticipación. ¿Qué documento debo mandar a la oficina? El plazo es el 28.02.2025.\n\nWendy Zambrano Cedeno"
+  ],
+  "expected": [
+    {
+      "text": "10.02.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Wendy Zambrano",
+      "type": "PERSON"
+    },
+    {
+      "text": "Rutishauser",
+      "type": "PERSON"
+    },
+    {
+      "text": "Amt für Migration und Integration Aargau",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "AG 2207 481 663",
+      "type": "PERMIT_NUMBER"
+    },
+    {
+      "text": "Café Rondell Aarau",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Bahnhofstrasse 70",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "31.12.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Buchserstrasse 9",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "5000",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Aarau",
+      "type": "CITY"
+    },
+    {
+      "text": "Häusermann",
+      "type": "PERSON"
+    },
+    {
+      "text": "28.02.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Wendy Zambrano Cedeno",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 11,
+        "end": 21,
+        "text": "10.02.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 26,
+        "end": 40,
+        "text": "Wendy Zambrano",
+        "type": "PERSON"
+      },
+      {
+        "start": 51,
+        "end": 62,
+        "text": "Rutishauser",
+        "type": "PERSON"
+      },
+      {
+        "start": 81,
+        "end": 92,
+        "text": "Rutishauser",
+        "type": "PERSON"
+      },
+      {
+        "start": 98,
+        "end": 138,
+        "text": "Amt für Migration und Integration Aargau",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 179,
+        "end": 194,
+        "text": "AG 2207 481 663",
+        "type": "PERMIT_NUMBER"
+      },
+      {
+        "start": 230,
+        "end": 248,
+        "text": "Café Rondell Aarau",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 295,
+        "end": 312,
+        "text": "Bahnhofstrasse 70",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 322,
+        "end": 332,
+        "text": "31.12.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 353,
+        "end": 369,
+        "text": "Buchserstrasse 9",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 371,
+        "end": 375,
+        "text": "5000",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 376,
+        "end": 381,
+        "text": "Aarau",
+        "type": "CITY"
+      },
+      {
+        "start": 411,
+        "end": 421,
+        "text": "Häusermann",
+        "type": "PERSON"
+      },
+      {
+        "start": 569,
+        "end": 579,
+        "text": "28.02.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 582,
+        "end": 603,
+        "text": "Wendy Zambrano Cedeno",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,129 @@
+{
+  "name": "test-es-090",
+  "description": "Cleaning company owner's letter warning cleaner about working directly for clients, Reinigung, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Advertencia\n\nSra. Leidy Johanna Pastrana\nAlte Landstrasse 88\n8800 Thalwil\n\nThalwil, 19.05.2025\n\nEstimada Sra. Pastrana:\n\nHemos sabido que limpia usted de forma privada, sin pasar por nuestra empresa, en casa de clientes que le asignamos, en particular en casa de la familia Brändli-Zogg en Rüschlikon. Esto infringe la cláusula de no captación de clientes de su contrato con Seeufer Haushaltservice GmbH.\n\nLe pedimos que cese esta actividad inmediatamente. En caso contrario aplicaremos la pena convencional de CHF 5'000.– prevista en el contrato.\n\nAtentamente,\nSilvan Trachsler, gerente"
+  ],
+  "expected": [
+    {
+      "text": "Leidy Johanna Pastrana",
+      "type": "PERSON"
+    },
+    {
+      "text": "Alte Landstrasse 88",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "8800",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Thalwil",
+      "type": "CITY"
+    },
+    {
+      "text": "19.05.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Pastrana",
+      "type": "PERSON"
+    },
+    {
+      "text": "Brändli-Zogg",
+      "type": "FAMILY"
+    },
+    {
+      "text": "Rüschlikon",
+      "type": "CITY"
+    },
+    {
+      "text": "Seeufer Haushaltservice GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "CHF 5'000.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Silvan Trachsler",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 18,
+        "end": 40,
+        "text": "Leidy Johanna Pastrana",
+        "type": "PERSON"
+      },
+      {
+        "start": 41,
+        "end": 60,
+        "text": "Alte Landstrasse 88",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 61,
+        "end": 65,
+        "text": "8800",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 66,
+        "end": 73,
+        "text": "Thalwil",
+        "type": "CITY"
+      },
+      {
+        "start": 75,
+        "end": 82,
+        "text": "Thalwil",
+        "type": "CITY"
+      },
+      {
+        "start": 84,
+        "end": 94,
+        "text": "19.05.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 110,
+        "end": 118,
+        "text": "Pastrana",
+        "type": "PERSON"
+      },
+      {
+        "start": 274,
+        "end": 286,
+        "text": "Brändli-Zogg",
+        "type": "FAMILY"
+      },
+      {
+        "start": 290,
+        "end": 300,
+        "text": "Rüschlikon",
+        "type": "CITY"
+      },
+      {
+        "start": 375,
+        "end": 403,
+        "text": "Seeufer Haushaltservice GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 511,
+        "end": 522,
+        "text": "CHF 5'000.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 562,
+        "end": 578,
+        "text": "Silvan Trachsler",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "name": "test-en-128",
+  "description": "Sick note SMS of a delivery driver and the dispatcher's reply, Logistik, Valais and Vaud, English. Written by hand, all data is fictional.",
+  "documents": [
+    "Roger I'm sick today, fever 39, doctor at 10. I'll send the certificate to dispatch@rhonexpress.ch. Sorry. Emmanuel",
+    "Ok but the tours to Monthey and Aigle must go. Next time call before 5am, not text. R."
+  ],
+  "expected": [
+    {
+      "text": "Roger",
+      "type": "PERSON"
+    },
+    {
+      "text": "dispatch@rhonexpress.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "Emmanuel",
+      "type": "PERSON"
+    },
+    {
+      "text": "Monthey",
+      "type": "CITY"
+    },
+    {
+      "text": "Aigle",
+      "type": "CITY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 5,
+        "text": "Roger",
+        "type": "PERSON"
+      },
+      {
+        "start": 75,
+        "end": 98,
+        "text": "dispatch@rhonexpress.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 107,
+        "end": 115,
+        "text": "Emmanuel",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 20,
+        "end": 27,
+        "text": "Monthey",
+        "type": "CITY"
+      },
+      {
+        "start": 32,
+        "end": 37,
+        "text": "Aigle",
+        "type": "CITY"
+      }
+    ]
+  ]
+}

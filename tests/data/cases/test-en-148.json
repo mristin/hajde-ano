@@ -1,0 +1,43 @@
+{
+  "name": "test-en-148",
+  "description": "Short message of a British warehouse worker whose hours were cut, Logistik, English. Written by hand, all data is fictional.",
+  "documents": [
+    "mate they cut my hours to 20 a week at Lagerwelt Wängi, contract says 42. been there since 4 March. anyone know a lawyer who speaks english? – Josh"
+  ],
+  "expected": [
+    {
+      "text": "Lagerwelt Wängi",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "4 March",
+      "type": "DATE"
+    },
+    {
+      "text": "Josh",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 39,
+        "end": 54,
+        "text": "Lagerwelt Wängi",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 91,
+        "end": 98,
+        "text": "4 March",
+        "type": "DATE"
+      },
+      {
+        "start": 143,
+        "end": 147,
+        "text": "Josh",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,133 @@
+{
+  "name": "test-es-442-ch",
+  "description": "Cross-border worker from France with G permit, unemployment after temp job, Spanish note. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "Nota – Permanence syndicale Unia Delémont, 16.01.2025\n\nEl Sr. Joaquin Baltanas, español residente en Delle (Francia), permiso G n.º JU-G-2022-05561, trabajó dos años como operario por la agencia Ajoie Temporaire SA en una fábrica de piezas en Porrentruy. La misión terminó el 20.12.2024.\n\nComo fronterizo, el paro lo paga France Travail y no la caja suiza. Necesita el formulario U1 de la Arbeitslosenkasse / caisse de chômage del cantón del Jura, que confirma sus periodos de cotización en Suiza. Le ayudamos a pedirlo hoy. Último salario mensual: CHF 4'950.– brutos."
+  ],
+  "expected": [
+    {
+      "text": "Unia Delémont",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "16.01.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Joaquin Baltanas",
+      "type": "PERSON"
+    },
+    {
+      "text": "español",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Delle",
+      "type": "CITY"
+    },
+    {
+      "text": "Francia",
+      "type": "COUNTRY"
+    },
+    {
+      "text": "JU-G-2022-05561",
+      "type": "PERMIT_NUMBER"
+    },
+    {
+      "text": "Ajoie Temporaire SA",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Porrentruy",
+      "type": "CITY"
+    },
+    {
+      "text": "20.12.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "France Travail",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "CHF 4'950.–",
+      "type": "AMOUNT"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 28,
+        "end": 41,
+        "text": "Unia Delémont",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 43,
+        "end": 53,
+        "text": "16.01.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 62,
+        "end": 78,
+        "text": "Joaquin Baltanas",
+        "type": "PERSON"
+      },
+      {
+        "start": 80,
+        "end": 87,
+        "text": "español",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 101,
+        "end": 106,
+        "text": "Delle",
+        "type": "CITY"
+      },
+      {
+        "start": 108,
+        "end": 115,
+        "text": "Francia",
+        "type": "COUNTRY"
+      },
+      {
+        "start": 132,
+        "end": 147,
+        "text": "JU-G-2022-05561",
+        "type": "PERMIT_NUMBER"
+      },
+      {
+        "start": 195,
+        "end": 214,
+        "text": "Ajoie Temporaire SA",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 243,
+        "end": 253,
+        "text": "Porrentruy",
+        "type": "CITY"
+      },
+      {
+        "start": 276,
+        "end": 286,
+        "text": "20.12.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 322,
+        "end": 336,
+        "text": "France Travail",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 549,
+        "end": 560,
+        "text": "CHF 4'950.–",
+        "type": "AMOUNT"
+      }
+    ]
+  ]
+}

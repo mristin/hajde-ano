@@ -1,0 +1,78 @@
+{
+  "name": "train-en-0567",
+  "description": "SMS from employer of a building cleaner announcing dismissal, plus worker's reply, English. Written by hand, all data is fictional.",
+  "documents": [
+    "Cristiano, from 1.3. we dont need you anymore at Seestrasse, the Verwaltung took another company. Bring the key and the badge to the depot Thalwil. Last salary comes end of month. Greetings Dani / Blitzblank Thalwil",
+    "Dani this is not ok, i work 4 years for you. In my contract is 2 month notice. I will ask the union. Cristiano"
+  ],
+  "expected": [
+    {
+      "text": "Cristiano",
+      "type": "PERSON"
+    },
+    {
+      "text": "1.3.",
+      "type": "DATE"
+    },
+    {
+      "text": "Thalwil",
+      "type": "CITY"
+    },
+    {
+      "text": "Dani",
+      "type": "PERSON"
+    },
+    {
+      "text": "Blitzblank Thalwil",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 9,
+        "text": "Cristiano",
+        "type": "PERSON"
+      },
+      {
+        "start": 16,
+        "end": 20,
+        "text": "1.3.",
+        "type": "DATE"
+      },
+      {
+        "start": 139,
+        "end": 146,
+        "text": "Thalwil",
+        "type": "CITY"
+      },
+      {
+        "start": 190,
+        "end": 194,
+        "text": "Dani",
+        "type": "PERSON"
+      },
+      {
+        "start": 197,
+        "end": 215,
+        "text": "Blitzblank Thalwil",
+        "type": "ORGANIZATION"
+      }
+    ],
+    [
+      {
+        "start": 0,
+        "end": 4,
+        "text": "Dani",
+        "type": "PERSON"
+      },
+      {
+        "start": 101,
+        "end": 110,
+        "text": "Cristiano",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

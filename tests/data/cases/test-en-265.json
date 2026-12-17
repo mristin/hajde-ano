@@ -1,0 +1,103 @@
+{
+  "name": "test-en-265",
+  "description": "Short e-mail from a lawyer confirming notice is void during illness, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "From: m.cattaneo@studiolegale-cattaneo.ch\nTo: pradeep.nair@bluewin.ch\nSent: 15.01.2025\n\nDear Mr Nair,\n\nI have reviewed the notice dated 30 December 2024 from Grotto Monte Brè SA. Since you were on sick leave from 11 December, the notice is void. It must be repeated after the protection period. I will write to the employer today.\n\nKind regards,\nMarta Cattaneo, avvocata, Lugano"
+  ],
+  "expected": [
+    {
+      "text": "m.cattaneo@studiolegale-cattaneo.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "pradeep.nair@bluewin.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "15.01.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Nair",
+      "type": "PERSON"
+    },
+    {
+      "text": "30 December 2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Grotto Monte Brè SA",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "11 December",
+      "type": "DATE"
+    },
+    {
+      "text": "Marta Cattaneo",
+      "type": "PERSON"
+    },
+    {
+      "text": "Lugano",
+      "type": "CITY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 6,
+        "end": 41,
+        "text": "m.cattaneo@studiolegale-cattaneo.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 46,
+        "end": 69,
+        "text": "pradeep.nair@bluewin.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 76,
+        "end": 86,
+        "text": "15.01.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 96,
+        "end": 100,
+        "text": "Nair",
+        "type": "PERSON"
+      },
+      {
+        "start": 136,
+        "end": 152,
+        "text": "30 December 2024",
+        "type": "DATE"
+      },
+      {
+        "start": 158,
+        "end": 177,
+        "text": "Grotto Monte Brè SA",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 213,
+        "end": 224,
+        "text": "11 December",
+        "type": "DATE"
+      },
+      {
+        "start": 346,
+        "end": 360,
+        "text": "Marta Cattaneo",
+        "type": "PERSON"
+      },
+      {
+        "start": 372,
+        "end": 378,
+        "text": "Lugano",
+        "type": "CITY"
+      }
+    ]
+  ]
+}

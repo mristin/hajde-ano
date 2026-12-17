@@ -1,0 +1,33 @@
+{
+  "name": "train-n-155",
+  "description": "Short SMS about night noise from bar under staff room, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "Hoi Frau Zbinden, ich kann nicht mehr schlafen. Bar unten macht jede Nacht bis 3 Uhr Musik, ich muss um 6 Uhr Frühstück machen. Bitte anderes Zimmer oder weniger Miete. Gruss Ruwan"
+  ],
+  "expected": [
+    {
+      "text": "Zbinden",
+      "type": "PERSON"
+    },
+    {
+      "text": "Ruwan",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 9,
+        "end": 16,
+        "text": "Zbinden",
+        "type": "PERSON"
+      },
+      {
+        "start": 175,
+        "end": 180,
+        "text": "Ruwan",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

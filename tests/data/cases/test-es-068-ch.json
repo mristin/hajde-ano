@@ -1,0 +1,189 @@
+{
+  "name": "test-es-068-ch",
+  "description": "Couple of cleaners, family of employer owns the agency, permit and unpaid hours, Reinigung, Spanish. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "Hoja de consulta – Permanence Solidaire des Pâquis, Ginebra\nFecha: 11 de noviembre de 2024\nNº de dossier: CSP-GE-24-1187\n\nConsultantes: Sr. Angel Saavedra Toro y Sra. Lisbeth Moncada Rivas, venezolanos, solicitantes de permiso B (en trámite en el Office cantonal de la population et des migrations).\n\nAmbos limpian casas particulares en Cologny y Vandœuvres a través de una pequeña agencia, Maison Nette Services, gestionada por la familia Rochat. Les pagan por casa, no por hora, siempre en efectivo, y les retienen CHF 150.– al mes cada uno por el «uso de la furgoneta».\n\nLa autorización de trabajo depende de un contrato que los Rochat prometen desde junio y que no llega. Teléfono de la Sra. Moncada: +41 77 403 11 58.\n\nOrientación: contacto con el Office cantonal de l'inspection et des relations du travail (OCIRT) por posible trabajo no declarado."
+  ],
+  "expected": [
+    {
+      "text": "Permanence Solidaire des Pâquis",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Ginebra",
+      "type": "CITY"
+    },
+    {
+      "text": "11 de noviembre de 2024",
+      "type": "DATE"
+    },
+    {
+      "text": "CSP-GE-24-1187",
+      "type": "CASE_NUMBER"
+    },
+    {
+      "text": "Angel Saavedra Toro",
+      "type": "PERSON"
+    },
+    {
+      "text": "Lisbeth Moncada Rivas",
+      "type": "PERSON"
+    },
+    {
+      "text": "venezolanos",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Office cantonal de la population et des migrations",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "Cologny",
+      "type": "CITY"
+    },
+    {
+      "text": "Vandœuvres",
+      "type": "CITY"
+    },
+    {
+      "text": "Maison Nette Services",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Rochat",
+      "type": "FAMILY"
+    },
+    {
+      "text": "CHF 150.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Moncada",
+      "type": "PERSON"
+    },
+    {
+      "text": "+41 77 403 11 58",
+      "type": "PHONE"
+    },
+    {
+      "text": "Office cantonal de l'inspection et des relations du travail",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "OCIRT",
+      "type": "ORG_ABBREVIATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 19,
+        "end": 50,
+        "text": "Permanence Solidaire des Pâquis",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 52,
+        "end": 59,
+        "text": "Ginebra",
+        "type": "CITY"
+      },
+      {
+        "start": 67,
+        "end": 90,
+        "text": "11 de noviembre de 2024",
+        "type": "DATE"
+      },
+      {
+        "start": 106,
+        "end": 120,
+        "text": "CSP-GE-24-1187",
+        "type": "CASE_NUMBER"
+      },
+      {
+        "start": 140,
+        "end": 159,
+        "text": "Angel Saavedra Toro",
+        "type": "PERSON"
+      },
+      {
+        "start": 167,
+        "end": 188,
+        "text": "Lisbeth Moncada Rivas",
+        "type": "PERSON"
+      },
+      {
+        "start": 190,
+        "end": 201,
+        "text": "venezolanos",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 247,
+        "end": 297,
+        "text": "Office cantonal de la population et des migrations",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 337,
+        "end": 344,
+        "text": "Cologny",
+        "type": "CITY"
+      },
+      {
+        "start": 347,
+        "end": 357,
+        "text": "Vandœuvres",
+        "type": "CITY"
+      },
+      {
+        "start": 391,
+        "end": 412,
+        "text": "Maison Nette Services",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 440,
+        "end": 446,
+        "text": "Rochat",
+        "type": "FAMILY"
+      },
+      {
+        "start": 517,
+        "end": 526,
+        "text": "CHF 150.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 632,
+        "end": 638,
+        "text": "Rochat",
+        "type": "FAMILY"
+      },
+      {
+        "start": 696,
+        "end": 703,
+        "text": "Moncada",
+        "type": "PERSON"
+      },
+      {
+        "start": 705,
+        "end": 721,
+        "text": "+41 77 403 11 58",
+        "type": "PHONE"
+      },
+      {
+        "start": 753,
+        "end": 812,
+        "text": "Office cantonal de l'inspection et des relations du travail",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 814,
+        "end": 819,
+        "text": "OCIRT",
+        "type": "ORG_ABBREVIATION"
+      }
+    ]
+  ]
+}

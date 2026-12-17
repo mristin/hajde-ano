@@ -1,0 +1,53 @@
+{
+  "name": "train-j-084",
+  "description": "Short French SMS from a Guinean asylum seeker about a cleaning job and his N permit. Written by hand, all data is fictional.",
+  "documents": [
+    "bjr madame Chappuis c Abdoulaye Diallo. la dame de PropreNet Services veut me prendre pour nettoyage mais elle dit mon permis N pas bon. c vrai? permis N 7740 2219. merci"
+  ],
+  "expected": [
+    {
+      "text": "Chappuis",
+      "type": "PERSON"
+    },
+    {
+      "text": "Abdoulaye Diallo",
+      "type": "PERSON"
+    },
+    {
+      "text": "PropreNet Services",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "N 7740 2219",
+      "type": "PERMIT_NUMBER"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 11,
+        "end": 19,
+        "text": "Chappuis",
+        "type": "PERSON"
+      },
+      {
+        "start": 22,
+        "end": 38,
+        "text": "Abdoulaye Diallo",
+        "type": "PERSON"
+      },
+      {
+        "start": 51,
+        "end": 69,
+        "text": "PropreNet Services",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 152,
+        "end": 163,
+        "text": "N 7740 2219",
+        "type": "PERMIT_NUMBER"
+      }
+    ]
+  ]
+}

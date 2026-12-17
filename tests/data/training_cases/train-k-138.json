@@ -1,0 +1,178 @@
+{
+  "name": "train-k-138",
+  "description": "Letter of a cleaning worker herself, imperfect German, about being called names by customers and a manager, with reply of the company. Written by hand, all data is fictional.",
+  "documents": [
+    "An Firma Saubermann Reinigungen GmbH\nHerr Bruno Lüscher\n\nZofingen, 14. Oktober 2024\n\nSehr geehrter Herr Lüscher\n\nIch bin Nurgül Çelik, ich putze bei Ihnen seit 2017 im Altersheim Sonnmatt. Neue Leiterin Hauswirtschaft Frau Käser sagt zu mir immer \"Kopftuchmädchen\" und \"geh heim in die Türkei\". Sie hat mich auch geschubst am 8.10. weil ich nicht schnell genug war. Ich bitte Sie, Sie machen etwas, ich kann so nicht arbeiten. Ich war 7 Jahre immer gut und nie krank.\n\nMit Gruss\nNurgül Çelik",
+    "Sehr geehrte Frau Çelik\n\nWir haben Ihr Schreiben erhalten. Frau Käser ist eine Mitarbeiterin des Altersheims und nicht von uns. Wir haben die Heimleitung, Herrn Daniel Wernli, informiert und werden Sie ab 1. November 2024 im Objekt Schulhaus Bäumlimatt einsetzen. Der Lohn bleibt gleich.\n\nFreundliche Grüsse\nB. Lüscher"
+  ],
+  "expected": [
+    {
+      "text": "Saubermann Reinigungen GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Bruno Lüscher",
+      "type": "PERSON"
+    },
+    {
+      "text": "Zofingen",
+      "type": "CITY"
+    },
+    {
+      "text": "14. Oktober 2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Lüscher",
+      "type": "PERSON"
+    },
+    {
+      "text": "Nurgül Çelik",
+      "type": "PERSON"
+    },
+    {
+      "text": "Altersheim Sonnmatt",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Käser",
+      "type": "PERSON"
+    },
+    {
+      "text": "Türkei",
+      "type": "COUNTRY"
+    },
+    {
+      "text": "8.10.",
+      "type": "DATE"
+    },
+    {
+      "text": "Çelik",
+      "type": "PERSON"
+    },
+    {
+      "text": "Daniel Wernli",
+      "type": "PERSON"
+    },
+    {
+      "text": "1. November 2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Schulhaus Bäumlimatt",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "B. Lüscher",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 9,
+        "end": 36,
+        "text": "Saubermann Reinigungen GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 42,
+        "end": 55,
+        "text": "Bruno Lüscher",
+        "type": "PERSON"
+      },
+      {
+        "start": 57,
+        "end": 65,
+        "text": "Zofingen",
+        "type": "CITY"
+      },
+      {
+        "start": 67,
+        "end": 83,
+        "text": "14. Oktober 2024",
+        "type": "DATE"
+      },
+      {
+        "start": 104,
+        "end": 111,
+        "text": "Lüscher",
+        "type": "PERSON"
+      },
+      {
+        "start": 121,
+        "end": 133,
+        "text": "Nurgül Çelik",
+        "type": "PERSON"
+      },
+      {
+        "start": 168,
+        "end": 187,
+        "text": "Altersheim Sonnmatt",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 223,
+        "end": 228,
+        "text": "Käser",
+        "type": "PERSON"
+      },
+      {
+        "start": 286,
+        "end": 292,
+        "text": "Türkei",
+        "type": "COUNTRY"
+      },
+      {
+        "start": 326,
+        "end": 331,
+        "text": "8.10.",
+        "type": "DATE"
+      },
+      {
+        "start": 479,
+        "end": 491,
+        "text": "Nurgül Çelik",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 18,
+        "end": 23,
+        "text": "Çelik",
+        "type": "PERSON"
+      },
+      {
+        "start": 64,
+        "end": 69,
+        "text": "Käser",
+        "type": "PERSON"
+      },
+      {
+        "start": 161,
+        "end": 174,
+        "text": "Daniel Wernli",
+        "type": "PERSON"
+      },
+      {
+        "start": 205,
+        "end": 221,
+        "text": "1. November 2024",
+        "type": "DATE"
+      },
+      {
+        "start": 232,
+        "end": 252,
+        "text": "Schulhaus Bäumlimatt",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 308,
+        "end": 318,
+        "text": "B. Lüscher",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

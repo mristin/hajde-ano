@@ -1,0 +1,163 @@
+{
+  "name": "train-es-0696",
+  "description": "Chat in a tenants' group about a lift out of service for months, tenancy, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Grupo WhatsApp «Inquilinos Sihlfeld 12»\n\n[08.01.25 19:02] Doña Pura: el ascensor otra vez parado, ya van 7 semanas!!! yo con mis rodillas al 6to piso\n[08.01.25 19:05] Alexis Romero: la verwaltung dice q la pieza viene de alemania\n[08.01.25 19:06] Joselyn: mi hija con el cochecito sube cargando, ya no se puede\n[08.01.25 19:10] Alexis Romero: propongo carta juntos pidiendo reducción, el Mieterverband dice 10 % es normal para pisos altos\n[08.01.25 19:11] Doña Pura: si si, yo firmo. Pura Castañeda, piso 6\n[08.01.25 19:14] Joselyn: firmo. Joselyn Arteaga, 4to\n[08.01.25 19:20] Alexis Romero: ok la mando a Sihltal Property Services AG el lunes 13.01."
+  ],
+  "expected": [
+    {
+      "text": "08.01.25",
+      "type": "DATE"
+    },
+    {
+      "text": "Pura",
+      "type": "PERSON"
+    },
+    {
+      "text": "Alexis Romero",
+      "type": "PERSON"
+    },
+    {
+      "text": "Joselyn",
+      "type": "PERSON"
+    },
+    {
+      "text": "Mieterverband",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Pura Castañeda",
+      "type": "PERSON"
+    },
+    {
+      "text": "Joselyn Arteaga",
+      "type": "PERSON"
+    },
+    {
+      "text": "Sihltal Property Services AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "13.01.",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 42,
+        "end": 50,
+        "text": "08.01.25",
+        "type": "DATE"
+      },
+      {
+        "start": 63,
+        "end": 67,
+        "text": "Pura",
+        "type": "PERSON"
+      },
+      {
+        "start": 151,
+        "end": 159,
+        "text": "08.01.25",
+        "type": "DATE"
+      },
+      {
+        "start": 167,
+        "end": 180,
+        "text": "Alexis Romero",
+        "type": "PERSON"
+      },
+      {
+        "start": 231,
+        "end": 239,
+        "text": "08.01.25",
+        "type": "DATE"
+      },
+      {
+        "start": 247,
+        "end": 254,
+        "text": "Joselyn",
+        "type": "PERSON"
+      },
+      {
+        "start": 312,
+        "end": 320,
+        "text": "08.01.25",
+        "type": "DATE"
+      },
+      {
+        "start": 328,
+        "end": 341,
+        "text": "Alexis Romero",
+        "type": "PERSON"
+      },
+      {
+        "start": 388,
+        "end": 401,
+        "text": "Mieterverband",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 440,
+        "end": 448,
+        "text": "08.01.25",
+        "type": "DATE"
+      },
+      {
+        "start": 461,
+        "end": 465,
+        "text": "Pura",
+        "type": "PERSON"
+      },
+      {
+        "start": 484,
+        "end": 498,
+        "text": "Pura Castañeda",
+        "type": "PERSON"
+      },
+      {
+        "start": 508,
+        "end": 516,
+        "text": "08.01.25",
+        "type": "DATE"
+      },
+      {
+        "start": 524,
+        "end": 531,
+        "text": "Joselyn",
+        "type": "PERSON"
+      },
+      {
+        "start": 540,
+        "end": 555,
+        "text": "Joselyn Arteaga",
+        "type": "PERSON"
+      },
+      {
+        "start": 562,
+        "end": 570,
+        "text": "08.01.25",
+        "type": "DATE"
+      },
+      {
+        "start": 578,
+        "end": 591,
+        "text": "Alexis Romero",
+        "type": "PERSON"
+      },
+      {
+        "start": 607,
+        "end": 635,
+        "text": "Sihltal Property Services AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 645,
+        "end": 651,
+        "text": "13.01.",
+        "type": "DATE"
+      }
+    ]
+  ]
+}

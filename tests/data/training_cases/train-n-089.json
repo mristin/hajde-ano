@@ -1,0 +1,187 @@
+{
+  "name": "train-n-089",
+  "description": "WhatsApp messages of a Ukrainian kitchen helper about cash wages without payslips, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "[03.03.26, 18:40] Iryna Shevchuk-Vasylenko: Добрий вечір / guten abend, ich bin Iryna, Frau Leuthold hat mir Ihre Nummer gegeben\n[03.03.26, 18:41] Iryna Shevchuk-Vasylenko: ich arbeite in Imbiss Bahnhöfli Langenthal seit Dezember, Abwasch und Salat\n[03.03.26, 18:43] Iryna Shevchuk-Vasylenko: Chef zahlt bar, 1600 Franken, keine Lohnabrechnung, kein Vertrag. Sozialamt fragt nach Lohnabrechnung weil ich Status S habe\n[03.03.26, 19:05] Thomas Gugelmann: Guten Abend Frau Shevchuk-Vasylenko. Danke für die Nachricht. Wie viele Stunden arbeiten Sie pro Woche?\n[03.03.26, 19:10] Iryna Shevchuk-Vasylenko: ca 35. manchmal mehr\n[03.03.26, 19:12] Thomas Gugelmann: Kommen Sie bitte am 10.03. um 14 Uhr in die Beratung, Lotzwilstrasse 25. Bringen Sie den Ausweis S mit."
+  ],
+  "expected": [
+    {
+      "text": "03.03.26",
+      "type": "DATE"
+    },
+    {
+      "text": "Iryna Shevchuk-Vasylenko",
+      "type": "PERSON"
+    },
+    {
+      "text": "Iryna",
+      "type": "PERSON"
+    },
+    {
+      "text": "Leuthold",
+      "type": "PERSON"
+    },
+    {
+      "text": "Imbiss Bahnhöfli",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Langenthal",
+      "type": "CITY"
+    },
+    {
+      "text": "1600 Franken",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Sozialamt",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "Thomas Gugelmann",
+      "type": "PERSON"
+    },
+    {
+      "text": "Shevchuk-Vasylenko",
+      "type": "PERSON"
+    },
+    {
+      "text": "10.03.",
+      "type": "DATE"
+    },
+    {
+      "text": "Lotzwilstrasse 25",
+      "type": "ADDRESS"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 1,
+        "end": 9,
+        "text": "03.03.26",
+        "type": "DATE"
+      },
+      {
+        "start": 18,
+        "end": 42,
+        "text": "Iryna Shevchuk-Vasylenko",
+        "type": "PERSON"
+      },
+      {
+        "start": 80,
+        "end": 85,
+        "text": "Iryna",
+        "type": "PERSON"
+      },
+      {
+        "start": 92,
+        "end": 100,
+        "text": "Leuthold",
+        "type": "PERSON"
+      },
+      {
+        "start": 130,
+        "end": 138,
+        "text": "03.03.26",
+        "type": "DATE"
+      },
+      {
+        "start": 147,
+        "end": 171,
+        "text": "Iryna Shevchuk-Vasylenko",
+        "type": "PERSON"
+      },
+      {
+        "start": 188,
+        "end": 204,
+        "text": "Imbiss Bahnhöfli",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 205,
+        "end": 215,
+        "text": "Langenthal",
+        "type": "CITY"
+      },
+      {
+        "start": 250,
+        "end": 258,
+        "text": "03.03.26",
+        "type": "DATE"
+      },
+      {
+        "start": 267,
+        "end": 291,
+        "text": "Iryna Shevchuk-Vasylenko",
+        "type": "PERSON"
+      },
+      {
+        "start": 309,
+        "end": 321,
+        "text": "1600 Franken",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 359,
+        "end": 368,
+        "text": "Sozialamt",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 419,
+        "end": 427,
+        "text": "03.03.26",
+        "type": "DATE"
+      },
+      {
+        "start": 436,
+        "end": 452,
+        "text": "Thomas Gugelmann",
+        "type": "PERSON"
+      },
+      {
+        "start": 471,
+        "end": 489,
+        "text": "Shevchuk-Vasylenko",
+        "type": "PERSON"
+      },
+      {
+        "start": 559,
+        "end": 567,
+        "text": "03.03.26",
+        "type": "DATE"
+      },
+      {
+        "start": 576,
+        "end": 600,
+        "text": "Iryna Shevchuk-Vasylenko",
+        "type": "PERSON"
+      },
+      {
+        "start": 624,
+        "end": 632,
+        "text": "03.03.26",
+        "type": "DATE"
+      },
+      {
+        "start": 641,
+        "end": 657,
+        "text": "Thomas Gugelmann",
+        "type": "PERSON"
+      },
+      {
+        "start": 679,
+        "end": 685,
+        "text": "10.03.",
+        "type": "DATE"
+      },
+      {
+        "start": 713,
+        "end": 730,
+        "text": "Lotzwilstrasse 25",
+        "type": "ADDRESS"
+      }
+    ]
+  ]
+}

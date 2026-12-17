@@ -1,0 +1,258 @@
+{
+  "name": "test-b-101",
+  "description": "Cash wages and missing 13th salary in a grill restaurant, lowercase family chat and union note, Gastro, Bern-Bümpliz. Written by hand, all data is fictional.",
+  "documents": [
+    "[16.01.26 21:02] bojana: tata je opet dobio samo keš. 2900. bez papira\n[16.01.26 21:03] nikola k: wieder ohne lohnzettel?? und der 13. vom dezember?\n[16.01.26 21:05] bojana: chef sagt «nächsten monat». immer nächsten monat. krsmanovics lohn ist halt egal für den\n[16.01.26 21:06] nikola k: ich ruf morgen die unia an. wie heisst der laden nochmal offiziell?\n[16.01.26 21:08] bojana: grill house bümpliz, chef ist ahmeti, valon ahmeti",
+    "Unia Region Bern, Telefonnotiz 17.01.2026: Anruf Nikola Krsmanović für seinen Vater Radovan Krsmanović (Serbe, 58, Grillkoch). Arbeitgeber: Grill House Bümpliz, Betreiber Valon Ahmeti, Lokal in Bümpliz, genaue Adresse folgt. Seit Mai 2024 Lohn bar, CHF 2'900.– netto, keine Abrechnungen, kein 13. Monatslohn. Tochter Bojana Krsmanović hat die Beträge notiert. Termin mit Vater und Sohn am 22.01.2026, 17 Uhr."
+  ],
+  "expected": [
+    {
+      "text": "16.01.26",
+      "type": "DATE"
+    },
+    {
+      "text": "bojana",
+      "type": "PERSON"
+    },
+    {
+      "text": "nikola k",
+      "type": "PERSON"
+    },
+    {
+      "text": "krsmanovics",
+      "type": "PERSON"
+    },
+    {
+      "text": "unia",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "grill house bümpliz",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "ahmeti",
+      "type": "PERSON"
+    },
+    {
+      "text": "valon ahmeti",
+      "type": "PERSON"
+    },
+    {
+      "text": "Unia Region Bern",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "17.01.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Nikola Krsmanović",
+      "type": "PERSON"
+    },
+    {
+      "text": "Radovan Krsmanović",
+      "type": "PERSON"
+    },
+    {
+      "text": "Serbe",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Grill House Bümpliz",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Valon Ahmeti",
+      "type": "PERSON"
+    },
+    {
+      "text": "Mai 2024",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 2'900.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Bojana Krsmanović",
+      "type": "PERSON"
+    },
+    {
+      "text": "22.01.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Bümpliz",
+      "type": "CITY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 1,
+        "end": 9,
+        "text": "16.01.26",
+        "type": "DATE"
+      },
+      {
+        "start": 17,
+        "end": 23,
+        "text": "bojana",
+        "type": "PERSON"
+      },
+      {
+        "start": 72,
+        "end": 80,
+        "text": "16.01.26",
+        "type": "DATE"
+      },
+      {
+        "start": 88,
+        "end": 96,
+        "text": "nikola k",
+        "type": "PERSON"
+      },
+      {
+        "start": 150,
+        "end": 158,
+        "text": "16.01.26",
+        "type": "DATE"
+      },
+      {
+        "start": 166,
+        "end": 172,
+        "text": "bojana",
+        "type": "PERSON"
+      },
+      {
+        "start": 224,
+        "end": 235,
+        "text": "krsmanovics",
+        "type": "PERSON"
+      },
+      {
+        "start": 264,
+        "end": 272,
+        "text": "16.01.26",
+        "type": "DATE"
+      },
+      {
+        "start": 280,
+        "end": 288,
+        "text": "nikola k",
+        "type": "PERSON"
+      },
+      {
+        "start": 309,
+        "end": 313,
+        "text": "unia",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 359,
+        "end": 367,
+        "text": "16.01.26",
+        "type": "DATE"
+      },
+      {
+        "start": 375,
+        "end": 381,
+        "text": "bojana",
+        "type": "PERSON"
+      },
+      {
+        "start": 383,
+        "end": 402,
+        "text": "grill house bümpliz",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 413,
+        "end": 419,
+        "text": "ahmeti",
+        "type": "PERSON"
+      },
+      {
+        "start": 421,
+        "end": 433,
+        "text": "valon ahmeti",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 0,
+        "end": 16,
+        "text": "Unia Region Bern",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 31,
+        "end": 41,
+        "text": "17.01.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 49,
+        "end": 66,
+        "text": "Nikola Krsmanović",
+        "type": "PERSON"
+      },
+      {
+        "start": 84,
+        "end": 102,
+        "text": "Radovan Krsmanović",
+        "type": "PERSON"
+      },
+      {
+        "start": 104,
+        "end": 109,
+        "text": "Serbe",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 140,
+        "end": 159,
+        "text": "Grill House Bümpliz",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 171,
+        "end": 183,
+        "text": "Valon Ahmeti",
+        "type": "PERSON"
+      },
+      {
+        "start": 194,
+        "end": 201,
+        "text": "Bümpliz",
+        "type": "CITY"
+      },
+      {
+        "start": 230,
+        "end": 238,
+        "text": "Mai 2024",
+        "type": "DATE"
+      },
+      {
+        "start": 249,
+        "end": 260,
+        "text": "CHF 2'900.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 317,
+        "end": 334,
+        "text": "Bojana Krsmanović",
+        "type": "PERSON"
+      },
+      {
+        "start": 389,
+        "end": 399,
+        "text": "22.01.2026",
+        "type": "DATE"
+      }
+    ]
+  ]
+}

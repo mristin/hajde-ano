@@ -1,0 +1,158 @@
+{
+  "name": "train-en-0698",
+  "description": "Landlord demands payment for water damage, tenant denies, English e-mails. Written by hand, all data is fictional.",
+  "documents": [
+    "From: schaden@baumgarten-verwaltung.ch\nTo: priyanka.menon@hotmail.com\n12.08.2025\n\nDear Ms Menon, the water damage in flat 1.2 below yours was caused by your washing machine hose. Our insurer, Helvetia, will only pay part. We charge you CHF 1,780 for the excess and the repainting. Baumgarten Verwaltung AG, René Schürch",
+    "From: priyanka.menon@hotmail.com\nTo: schaden@baumgarten-verwaltung.ch\n13.08.2025\n\nDear Mr Schürch, the plumber of Sanitär Wyss GmbH confirmed on 6 August that the leak was in the wall pipe, not the hose. Please send me the report. I will forward everything to my liability insurer. Priyanka Menon"
+  ],
+  "expected": [
+    {
+      "text": "schaden@baumgarten-verwaltung.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "priyanka.menon@hotmail.com",
+      "type": "EMAIL"
+    },
+    {
+      "text": "12.08.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Menon",
+      "type": "PERSON"
+    },
+    {
+      "text": "Helvetia",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "CHF 1,780",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Baumgarten Verwaltung AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "René Schürch",
+      "type": "PERSON"
+    },
+    {
+      "text": "13.08.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Schürch",
+      "type": "PERSON"
+    },
+    {
+      "text": "Sanitär Wyss GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "6 August",
+      "type": "DATE"
+    },
+    {
+      "text": "Priyanka Menon",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 6,
+        "end": 38,
+        "text": "schaden@baumgarten-verwaltung.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 43,
+        "end": 69,
+        "text": "priyanka.menon@hotmail.com",
+        "type": "EMAIL"
+      },
+      {
+        "start": 70,
+        "end": 80,
+        "text": "12.08.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 90,
+        "end": 95,
+        "text": "Menon",
+        "type": "PERSON"
+      },
+      {
+        "start": 192,
+        "end": 200,
+        "text": "Helvetia",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 236,
+        "end": 245,
+        "text": "CHF 1,780",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 281,
+        "end": 305,
+        "text": "Baumgarten Verwaltung AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 307,
+        "end": 319,
+        "text": "René Schürch",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 6,
+        "end": 32,
+        "text": "priyanka.menon@hotmail.com",
+        "type": "EMAIL"
+      },
+      {
+        "start": 37,
+        "end": 69,
+        "text": "schaden@baumgarten-verwaltung.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 70,
+        "end": 80,
+        "text": "13.08.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 90,
+        "end": 97,
+        "text": "Schürch",
+        "type": "PERSON"
+      },
+      {
+        "start": 114,
+        "end": 131,
+        "text": "Sanitär Wyss GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 145,
+        "end": 153,
+        "text": "6 August",
+        "type": "DATE"
+      },
+      {
+        "start": 282,
+        "end": 296,
+        "text": "Priyanka Menon",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

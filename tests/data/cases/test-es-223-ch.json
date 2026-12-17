@@ -1,0 +1,135 @@
+{
+  "name": "test-es-223-ch",
+  "description": "Family business pizzeria owners refuse to report kitchen burn of employee, advice note, Gastro, Spanish. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "Consulta 2024-11-07 – Centro de asesoría para trabajadores latinos, Winterthur\n\nAtiende: Raquel Sotomayor\n\nEl Sr. Brayan Estupinan, colombiano, trabaja como ayudante de cocina en la pizzería que llevan los hermanos Russo en la Steinberggasse, sin contrato escrito. El 29 de octubre se quemó el antebrazo con aceite de la freidora. Los Russo le pagaron el médico en efectivo (CHF 180.–) y le pidieron que dijera que se quemó en casa.\n\nEl Sr. Estupinan teme perder el trabajo, pero el médico le ha prescrito dos semanas de baja y curas cada dos días. Le explicamos que el empleador está obligado a tenerlo asegurado contra accidentes y a declarar el caso; si no tiene seguro, interviene la caja supletoria (Ersatzkasse UVG).\n\nAcordado: él decide hasta el lunes si quiere que llamemos a los Russo."
+  ],
+  "expected": [
+    {
+      "text": "2024-11-07",
+      "type": "DATE"
+    },
+    {
+      "text": "Winterthur",
+      "type": "CITY"
+    },
+    {
+      "text": "Raquel Sotomayor",
+      "type": "PERSON"
+    },
+    {
+      "text": "Brayan Estupinan",
+      "type": "PERSON"
+    },
+    {
+      "text": "colombiano",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Russo",
+      "type": "FAMILY"
+    },
+    {
+      "text": "Steinberggasse",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "29 de octubre",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 180.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Estupinan",
+      "type": "PERSON"
+    },
+    {
+      "text": "Ersatzkasse UVG",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 9,
+        "end": 19,
+        "text": "2024-11-07",
+        "type": "DATE"
+      },
+      {
+        "start": 68,
+        "end": 78,
+        "text": "Winterthur",
+        "type": "CITY"
+      },
+      {
+        "start": 89,
+        "end": 105,
+        "text": "Raquel Sotomayor",
+        "type": "PERSON"
+      },
+      {
+        "start": 114,
+        "end": 130,
+        "text": "Brayan Estupinan",
+        "type": "PERSON"
+      },
+      {
+        "start": 132,
+        "end": 142,
+        "text": "colombiano",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 215,
+        "end": 220,
+        "text": "Russo",
+        "type": "FAMILY"
+      },
+      {
+        "start": 227,
+        "end": 241,
+        "text": "Steinberggasse",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 268,
+        "end": 281,
+        "text": "29 de octubre",
+        "type": "DATE"
+      },
+      {
+        "start": 335,
+        "end": 340,
+        "text": "Russo",
+        "type": "FAMILY"
+      },
+      {
+        "start": 375,
+        "end": 384,
+        "text": "CHF 180.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 441,
+        "end": 450,
+        "text": "Estupinan",
+        "type": "PERSON"
+      },
+      {
+        "start": 705,
+        "end": 720,
+        "text": "Ersatzkasse UVG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 788,
+        "end": 793,
+        "text": "Russo",
+        "type": "FAMILY"
+      }
+    ]
+  ]
+}

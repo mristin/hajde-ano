@@ -1,0 +1,53 @@
+{
+  "name": "test-en-182",
+  "description": "Text message from a landlord-employer demanding immediate departure, English, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "Ravi you are fired, I told you. The apartment in Muttenz is for workers only. You go out by tomorrow 12:00 or I call the police. Leave the key with Tamara in the office. Hächler"
+  ],
+  "expected": [
+    {
+      "text": "Ravi",
+      "type": "PERSON"
+    },
+    {
+      "text": "Muttenz",
+      "type": "CITY"
+    },
+    {
+      "text": "Tamara",
+      "type": "PERSON"
+    },
+    {
+      "text": "Hächler",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 4,
+        "text": "Ravi",
+        "type": "PERSON"
+      },
+      {
+        "start": 49,
+        "end": 56,
+        "text": "Muttenz",
+        "type": "CITY"
+      },
+      {
+        "start": 148,
+        "end": 154,
+        "text": "Tamara",
+        "type": "PERSON"
+      },
+      {
+        "start": 170,
+        "end": 177,
+        "text": "Hächler",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "name": "train-j-128",
+  "description": "Short SMS of a student waiter sent home unpaid after being called in, French, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "Transmis par Maëlle Reverdin, étudiante, le 26 avril 2025\n\nDe: Manu Bar Le Phare (+41 22 731 48 06)\nsam. 21:47 – T'es dispo ce soir? Il manque du monde, viens à 22h\nMoi, sam. 21:50 – Je suis à Carouge, j'arrive à 22h30\nDe: Manu Bar Le Phare\nsam. 23:58 – Rentre chez toi, c'est calme finalement. Les 1h30 je te les paie pas, t'as pas vraiment travaillé."
+  ],
+  "expected": [
+    {
+      "text": "Maëlle Reverdin",
+      "type": "PERSON"
+    },
+    {
+      "text": "26 avril 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Manu",
+      "type": "PERSON"
+    },
+    {
+      "text": "Bar Le Phare",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "+41 22 731 48 06",
+      "type": "PHONE"
+    },
+    {
+      "text": "Carouge",
+      "type": "CITY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 13,
+        "end": 28,
+        "text": "Maëlle Reverdin",
+        "type": "PERSON"
+      },
+      {
+        "start": 44,
+        "end": 57,
+        "text": "26 avril 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 63,
+        "end": 67,
+        "text": "Manu",
+        "type": "PERSON"
+      },
+      {
+        "start": 68,
+        "end": 80,
+        "text": "Bar Le Phare",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 82,
+        "end": 98,
+        "text": "+41 22 731 48 06",
+        "type": "PHONE"
+      },
+      {
+        "start": 193,
+        "end": 200,
+        "text": "Carouge",
+        "type": "CITY"
+      },
+      {
+        "start": 223,
+        "end": 227,
+        "text": "Manu",
+        "type": "PERSON"
+      },
+      {
+        "start": 228,
+        "end": 240,
+        "text": "Bar Le Phare",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

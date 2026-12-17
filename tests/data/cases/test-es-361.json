@@ -1,0 +1,123 @@
+{
+  "name": "test-es-361",
+  "description": "Ski resort restaurant dishwasher with unpaid night hours, Spanish advice note, mountain hotel. Written by hand, all data is fictional.",
+  "documents": [
+    "Ficha de consulta – Unia Berner Oberland, Interlaken\n\nFecha: 09.01.2025\nCliente: Sr. Óscar Ibarra Mendizábal, 34 años, español\nEmpleador: Bergrestaurant Kleine Scheidegg, explotado por Jungfrau Gastro Alpin GmbH\n\nEl cliente es lavaplatos desde el 1.12.2024. Trabaja de 7:00 a 22:30 con dos horas de pausa, seis días por semana. Duerme en el dormitorio común encima del restaurante. Las horas no se registran; el jefe de cocina, Sr. Patrick Abegglen, anota «8 h» en la planilla cada día.\n\nEl Sr. Ibarra ha anotado él mismo sus horas en el móvil. Según su cálculo le faltan unas 140 horas en diciembre.\n\nA hacer: pedir el contrato y las nóminas, controlar los mínimos del L-GAV, calcular la diferencia. Llamar al cliente al 079 882 31 47 (solo por la tarde)."
+  ],
+  "expected": [
+    {
+      "text": "Unia Berner Oberland",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Interlaken",
+      "type": "CITY"
+    },
+    {
+      "text": "09.01.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Óscar Ibarra Mendizábal",
+      "type": "PERSON"
+    },
+    {
+      "text": "español",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Bergrestaurant Kleine Scheidegg",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Jungfrau Gastro Alpin GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "1.12.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Patrick Abegglen",
+      "type": "PERSON"
+    },
+    {
+      "text": "Ibarra",
+      "type": "PERSON"
+    },
+    {
+      "text": "079 882 31 47",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 20,
+        "end": 40,
+        "text": "Unia Berner Oberland",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 42,
+        "end": 52,
+        "text": "Interlaken",
+        "type": "CITY"
+      },
+      {
+        "start": 61,
+        "end": 71,
+        "text": "09.01.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 85,
+        "end": 108,
+        "text": "Óscar Ibarra Mendizábal",
+        "type": "PERSON"
+      },
+      {
+        "start": 119,
+        "end": 126,
+        "text": "español",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 138,
+        "end": 169,
+        "text": "Bergrestaurant Kleine Scheidegg",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 185,
+        "end": 211,
+        "text": "Jungfrau Gastro Alpin GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 247,
+        "end": 256,
+        "text": "1.12.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 432,
+        "end": 448,
+        "text": "Patrick Abegglen",
+        "type": "PERSON"
+      },
+      {
+        "start": 495,
+        "end": 501,
+        "text": "Ibarra",
+        "type": "PERSON"
+      },
+      {
+        "start": 722,
+        "end": 735,
+        "text": "079 882 31 47",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

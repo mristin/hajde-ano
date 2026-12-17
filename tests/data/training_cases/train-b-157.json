@@ -1,0 +1,217 @@
+{
+  "name": "train-b-157",
+  "description": "Fee per night deducted when a hotel worker's fiancée stays in his staff room, letter, reply and note, Gastro, Mietschutz. Written by hand, all data is fictional.",
+  "documents": [
+    "Youssef El Amrani\nPersonalzimmer 11, Hotel Gundeli\nGundeldingerstrasse 210\n4053 Basel\n\nAn die Gundeli Hotel AG\nFrau Karin Saladin\n\nBasel, 12. November 2026\n\nAbzug «Übernachtung Gast»\n\nSehr geehrte Frau Saladin\n\nAuf meiner Lohnabrechnung Oktober 2026 wurden mir CHF 240.– für «Übernachtung Gast» abgezogen (8 Nächte à CHF 30.–). Meine Verlobte, Salma Bennani, hat mich in diesen Nächten besucht. In meinem Mietvertrag für das Zimmer steht nichts von einer solchen Gebühr. Ich bezahle bereits CHF 560.– im Monat für das Zimmer.\n\nIch verlange die Rückzahlung der CHF 240.– mit dem nächsten Lohn.\n\nFreundliche Grüsse\nYoussef El Amrani",
+    "Herr El Amrani, das Personalhaus ist kein Hotel. Die Hausordnung (Ziff. 7) sieht die Gebühr vor, Sie haben sie bei Eintritt erhalten. K. Saladin",
+    "Notiz MV Basel, 19.11.2026: Hausordnung wurde nie unterschrieben und ist nicht Vertragsbestandteil; Besuch zu empfangen gehört zum normalen Gebrauch der Wohnung. Rückforderung unterstützen."
+  ],
+  "expected": [
+    {
+      "text": "Youssef El Amrani",
+      "type": "PERSON"
+    },
+    {
+      "text": "Hotel Gundeli",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Gundeldingerstrasse 210",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "4053",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Basel",
+      "type": "CITY"
+    },
+    {
+      "text": "Gundeli Hotel AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Karin Saladin",
+      "type": "PERSON"
+    },
+    {
+      "text": "12. November 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Saladin",
+      "type": "PERSON"
+    },
+    {
+      "text": "Oktober 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 240.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 30.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Salma Bennani",
+      "type": "PERSON"
+    },
+    {
+      "text": "CHF 560.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "El Amrani",
+      "type": "PERSON"
+    },
+    {
+      "text": "K. Saladin",
+      "type": "PERSON"
+    },
+    {
+      "text": "MV Basel",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "19.11.2026",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 17,
+        "text": "Youssef El Amrani",
+        "type": "PERSON"
+      },
+      {
+        "start": 37,
+        "end": 50,
+        "text": "Hotel Gundeli",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 51,
+        "end": 74,
+        "text": "Gundeldingerstrasse 210",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 75,
+        "end": 79,
+        "text": "4053",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 80,
+        "end": 85,
+        "text": "Basel",
+        "type": "CITY"
+      },
+      {
+        "start": 94,
+        "end": 110,
+        "text": "Gundeli Hotel AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 116,
+        "end": 129,
+        "text": "Karin Saladin",
+        "type": "PERSON"
+      },
+      {
+        "start": 131,
+        "end": 136,
+        "text": "Basel",
+        "type": "CITY"
+      },
+      {
+        "start": 138,
+        "end": 155,
+        "text": "12. November 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 202,
+        "end": 209,
+        "text": "Saladin",
+        "type": "PERSON"
+      },
+      {
+        "start": 237,
+        "end": 249,
+        "text": "Oktober 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 261,
+        "end": 270,
+        "text": "CHF 240.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 317,
+        "end": 325,
+        "text": "CHF 30.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 344,
+        "end": 357,
+        "text": "Salma Bennani",
+        "type": "PERSON"
+      },
+      {
+        "start": 491,
+        "end": 500,
+        "text": "CHF 560.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 560,
+        "end": 569,
+        "text": "CHF 240.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 613,
+        "end": 630,
+        "text": "Youssef El Amrani",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 5,
+        "end": 14,
+        "text": "El Amrani",
+        "type": "PERSON"
+      },
+      {
+        "start": 134,
+        "end": 144,
+        "text": "K. Saladin",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 6,
+        "end": 14,
+        "text": "MV Basel",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 16,
+        "end": 26,
+        "text": "19.11.2026",
+        "type": "DATE"
+      }
+    ]
+  ]
+}

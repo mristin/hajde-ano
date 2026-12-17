@@ -1,0 +1,152 @@
+{
+  "name": "test-es-464-ch",
+  "description": "Employer reply refusing claims and counsellor note before conciliation, Gastro, Spanish. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "Estimada Sra. Lozada:\n\nHemos recibido su carta del 2 de septiembre en nombre del Sr. Bayron Estupinan. Rechazamos las pretensiones. El Sr. Estupinan trabajaba con horario flexible y nunca nos comunicó horas extra. Además dejó el puesto sin aviso el 18.08.2024, por lo que le corresponde a él pagarnos una indemnización de un cuarto de salario, CHF 1'075.–, que compensaremos.\n\nAtentamente,\nTrattoria Al Porticciolo Locarno\nGiulia Bernasconi-Pedrazzi",
+    "Nota Lozada (sindicato OCST), 12.09.2024: Bayron tiene fotos del cuadrante con turnos de 11 horas. No abandonó: le dijeron \"non tornare più\" delante de un compañero (Thiago). Presentar istanza di conciliazione en la Pretura di Locarno-Città."
+  ],
+  "expected": [
+    {
+      "text": "Lozada",
+      "type": "PERSON"
+    },
+    {
+      "text": "2 de septiembre",
+      "type": "DATE"
+    },
+    {
+      "text": "Bayron Estupinan",
+      "type": "PERSON"
+    },
+    {
+      "text": "Estupinan",
+      "type": "PERSON"
+    },
+    {
+      "text": "18.08.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 1'075.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Trattoria Al Porticciolo Locarno",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Giulia Bernasconi-Pedrazzi",
+      "type": "PERSON"
+    },
+    {
+      "text": "OCST",
+      "type": "ORG_ABBREVIATION"
+    },
+    {
+      "text": "12.09.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Bayron",
+      "type": "PERSON"
+    },
+    {
+      "text": "Thiago",
+      "type": "PERSON"
+    },
+    {
+      "text": "Pretura di Locarno-Città",
+      "type": "COURT"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 14,
+        "end": 20,
+        "text": "Lozada",
+        "type": "PERSON"
+      },
+      {
+        "start": 51,
+        "end": 66,
+        "text": "2 de septiembre",
+        "type": "DATE"
+      },
+      {
+        "start": 85,
+        "end": 101,
+        "text": "Bayron Estupinan",
+        "type": "PERSON"
+      },
+      {
+        "start": 139,
+        "end": 148,
+        "text": "Estupinan",
+        "type": "PERSON"
+      },
+      {
+        "start": 249,
+        "end": 259,
+        "text": "18.08.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 344,
+        "end": 355,
+        "text": "CHF 1'075.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 390,
+        "end": 422,
+        "text": "Trattoria Al Porticciolo Locarno",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 423,
+        "end": 449,
+        "text": "Giulia Bernasconi-Pedrazzi",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 5,
+        "end": 11,
+        "text": "Lozada",
+        "type": "PERSON"
+      },
+      {
+        "start": 23,
+        "end": 27,
+        "text": "OCST",
+        "type": "ORG_ABBREVIATION"
+      },
+      {
+        "start": 30,
+        "end": 40,
+        "text": "12.09.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 42,
+        "end": 48,
+        "text": "Bayron",
+        "type": "PERSON"
+      },
+      {
+        "start": 166,
+        "end": 172,
+        "text": "Thiago",
+        "type": "PERSON"
+      },
+      {
+        "start": 216,
+        "end": 240,
+        "text": "Pretura di Locarno-Città",
+        "type": "COURT"
+      }
+    ]
+  ]
+}

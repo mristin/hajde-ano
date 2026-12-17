@@ -1,0 +1,112 @@
+{
+  "name": "test-b-019",
+  "description": "Apron and shoe deductions and no Sunday supplement for a dishwasher, SMS exchange, Gastro, Thun. Written by hand, all data is fictional.",
+  "documents": [
+    "SMS an Unia Thun, 4.12.2026, 23:48\nhallo hier ist Mehari Gebrezgiabher vom Hotel Schadaublick abwasch. sie nehmen mir wieder 45 fr für schürze und schuhe weg und sonntag gibt kein zuschlag. kann ich morgen um 14 kommen? Mehari",
+    "Antwort, 5.12.2026, 08:10\nHallo Mehari, ja, 14 Uhr passt. Bring bitte die letzten drei Lohnabrechnungen und den Arbeitsvertrag mit. Berufskleidung muss der Betrieb stellen. Gruss Beat Kunz, Unia"
+  ],
+  "expected": [
+    {
+      "text": "Unia Thun",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "4.12.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Mehari Gebrezgiabher",
+      "type": "PERSON"
+    },
+    {
+      "text": "Hotel Schadaublick",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "45 fr",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Mehari",
+      "type": "PERSON"
+    },
+    {
+      "text": "5.12.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Beat Kunz",
+      "type": "PERSON"
+    },
+    {
+      "text": "Unia",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 7,
+        "end": 16,
+        "text": "Unia Thun",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 18,
+        "end": 27,
+        "text": "4.12.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 50,
+        "end": 70,
+        "text": "Mehari Gebrezgiabher",
+        "type": "PERSON"
+      },
+      {
+        "start": 75,
+        "end": 93,
+        "text": "Hotel Schadaublick",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 125,
+        "end": 130,
+        "text": "45 fr",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 220,
+        "end": 226,
+        "text": "Mehari",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 9,
+        "end": 18,
+        "text": "5.12.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 32,
+        "end": 38,
+        "text": "Mehari",
+        "type": "PERSON"
+      },
+      {
+        "start": 179,
+        "end": 188,
+        "text": "Beat Kunz",
+        "type": "PERSON"
+      },
+      {
+        "start": 190,
+        "end": 194,
+        "text": "Unia",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

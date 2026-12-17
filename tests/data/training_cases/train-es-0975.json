@@ -1,0 +1,73 @@
+{
+  "name": "train-es-0975",
+  "description": "Short SMS from a courier who received no wages and asks whether to go to the police, logistics, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Hola Don Arturo, soy Kevin Ocampo. Rapidpaket Nordwest ya me debe 2 meses, el jefe Dardan no contesta y la oficina en Pratteln esta cerrada con candado. ¿Voy a la policia o primero al sindicato? Mi numero nuevo es 076 290 41 18"
+  ],
+  "expected": [
+    {
+      "text": "Arturo",
+      "type": "PERSON"
+    },
+    {
+      "text": "Kevin Ocampo",
+      "type": "PERSON"
+    },
+    {
+      "text": "Rapidpaket Nordwest",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Dardan",
+      "type": "PERSON"
+    },
+    {
+      "text": "Pratteln",
+      "type": "CITY"
+    },
+    {
+      "text": "076 290 41 18",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 9,
+        "end": 15,
+        "text": "Arturo",
+        "type": "PERSON"
+      },
+      {
+        "start": 21,
+        "end": 33,
+        "text": "Kevin Ocampo",
+        "type": "PERSON"
+      },
+      {
+        "start": 35,
+        "end": 54,
+        "text": "Rapidpaket Nordwest",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 83,
+        "end": 89,
+        "text": "Dardan",
+        "type": "PERSON"
+      },
+      {
+        "start": 118,
+        "end": 126,
+        "text": "Pratteln",
+        "type": "CITY"
+      },
+      {
+        "start": 214,
+        "end": 227,
+        "text": "076 290 41 18",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

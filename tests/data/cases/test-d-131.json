@@ -1,0 +1,83 @@
+{
+  "name": "test-d-131",
+  "description": "Port worker dismissed without notice after refusing to unload a container in extreme heat, Logistik, Birsfelden. Written by hand, all data is fictional.",
+  "documents": [
+    "Herr Sonam Rinchen, Hafenarbeiter bei der Sternenfeld Umschlag AG in Birsfelden, wurde am 3. September 2026 fristlos entlassen, nachdem er sich geweigert hatte, bei 36 Grad ohne Pause einen weiteren Container zu entladen. Die Unia Nordwestschweiz verlangt den Lohn bis Ende der ordentlichen Kündigungsfrist (30. November 2026), insgesamt CHF 13'350.–."
+  ],
+  "expected": [
+    {
+      "text": "Sonam Rinchen",
+      "type": "PERSON"
+    },
+    {
+      "text": "Sternenfeld Umschlag AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Birsfelden",
+      "type": "CITY"
+    },
+    {
+      "text": "3. September 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Unia Nordwestschweiz",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "30. November 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 13'350.–",
+      "type": "AMOUNT"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 5,
+        "end": 18,
+        "text": "Sonam Rinchen",
+        "type": "PERSON"
+      },
+      {
+        "start": 42,
+        "end": 65,
+        "text": "Sternenfeld Umschlag AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 69,
+        "end": 79,
+        "text": "Birsfelden",
+        "type": "CITY"
+      },
+      {
+        "start": 90,
+        "end": 107,
+        "text": "3. September 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 226,
+        "end": 246,
+        "text": "Unia Nordwestschweiz",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 308,
+        "end": 325,
+        "text": "30. November 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 338,
+        "end": 350,
+        "text": "CHF 13'350.–",
+        "type": "AMOUNT"
+      }
+    ]
+  ]
+}

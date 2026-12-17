@@ -1,0 +1,79 @@
+{
+  "name": "train-o-147",
+  "description": "Very short chat from a delivery driver: his father, the owner of the transport firm, refuses to pay him, German. Written by hand, all data is fictional.",
+  "documents": [
+    "Dario: hoi, kurze frage. ich fahre für die firma von meinem vater, Bernasconi Express GmbH in Mendrisio/Chiasso. hab seit 3 monaten nix bekommen, er sagt das ist mein erbe 🙄 kann ich trotzdem lohn verlangen? ca 15'000 chf\nBeraterin Unia Ticino: Ciao Dario, ja, auch unter Familienmitgliedern gilt ein Arbeitsvertrag. Komm am Montag vorbei."
+  ],
+  "expected": [
+    {
+      "text": "Dario",
+      "type": "PERSON"
+    },
+    {
+      "text": "Bernasconi Express GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Mendrisio",
+      "type": "CITY"
+    },
+    {
+      "text": "Chiasso",
+      "type": "CITY"
+    },
+    {
+      "text": "15'000 chf",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Unia Ticino",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 5,
+        "text": "Dario",
+        "type": "PERSON"
+      },
+      {
+        "start": 67,
+        "end": 90,
+        "text": "Bernasconi Express GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 94,
+        "end": 103,
+        "text": "Mendrisio",
+        "type": "CITY"
+      },
+      {
+        "start": 104,
+        "end": 111,
+        "text": "Chiasso",
+        "type": "CITY"
+      },
+      {
+        "start": 211,
+        "end": 221,
+        "text": "15'000 chf",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 232,
+        "end": 243,
+        "text": "Unia Ticino",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 250,
+        "end": 255,
+        "text": "Dario",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

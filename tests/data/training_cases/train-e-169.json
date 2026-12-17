@@ -1,0 +1,210 @@
+{
+  "name": "train-e-169",
+  "description": "Logistics firm's sublet flat rented to a Bolivian worker at a profit, email to the tenants' association and reply, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "Von: Freddy Arias Mamani <freddy.arias@example.com>\nAn: beratung@mieterverband-bern.example.ch\nDatum: 11. Februar 2026\n\nGuten Tag\nIch arbeite seit 2023 im Lager der Aare Distribution Center AG in Niederwangen. Die Firma hat mir eine 2-Zimmer-Wohnung an der Freiburgstrasse 590 in Niederwangen weitervermietet, für CHF 1'690.– pro Monat. Mein Nachbar, der direkt bei der Verwaltung Bernimmo AG mietet, zahlt für die gleiche Wohnung CHF 1'210.–. Darf die Firma so viel mehr verlangen?\nFreundliche Grüsse\nFreddy Arias",
+    "Von: Stefanie Rohrbach <beratung@mieterverband-bern.example.ch>\nAn: Freddy Arias Mamani\nDatum: 13. Februar 2026\n\nLieber Herr Arias\nBei einer Untermiete darf kein übersetzter Gewinn erzielt werden. Ein Aufschlag von rund CHF 480.– ist ohne zusätzliche Leistungen (z. B. Möblierung) kaum zu rechtfertigen. Sie können den Anfangsmietzins anfechten und zu viel bezahlte Beträge zurückfordern. Bitte bringen Sie den Untermietvertrag und die Lohnabrechnungen am 20. Februar um 17 Uhr an die Monbijoustrasse 61 mit.\nFreundliche Grüsse\nStefanie Rohrbach"
+  ],
+  "expected": [
+    {
+      "text": "Freddy Arias Mamani",
+      "type": "PERSON"
+    },
+    {
+      "text": "freddy.arias@example.com",
+      "type": "EMAIL"
+    },
+    {
+      "text": "beratung@mieterverband-bern.example.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "11. Februar 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Aare Distribution Center AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Niederwangen",
+      "type": "CITY"
+    },
+    {
+      "text": "Freiburgstrasse 590",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "CHF 1'690.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Bernimmo AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "CHF 1'210.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Freddy Arias",
+      "type": "PERSON"
+    },
+    {
+      "text": "Stefanie Rohrbach",
+      "type": "PERSON"
+    },
+    {
+      "text": "13. Februar 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Arias",
+      "type": "PERSON"
+    },
+    {
+      "text": "CHF 480.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "20. Februar",
+      "type": "DATE"
+    },
+    {
+      "text": "Monbijoustrasse 61",
+      "type": "ADDRESS"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 5,
+        "end": 24,
+        "text": "Freddy Arias Mamani",
+        "type": "PERSON"
+      },
+      {
+        "start": 26,
+        "end": 50,
+        "text": "freddy.arias@example.com",
+        "type": "EMAIL"
+      },
+      {
+        "start": 56,
+        "end": 94,
+        "text": "beratung@mieterverband-bern.example.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 102,
+        "end": 118,
+        "text": "11. Februar 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 165,
+        "end": 192,
+        "text": "Aare Distribution Center AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 196,
+        "end": 208,
+        "text": "Niederwangen",
+        "type": "CITY"
+      },
+      {
+        "start": 257,
+        "end": 276,
+        "text": "Freiburgstrasse 590",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 280,
+        "end": 292,
+        "text": "Niederwangen",
+        "type": "CITY"
+      },
+      {
+        "start": 314,
+        "end": 325,
+        "text": "CHF 1'690.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 381,
+        "end": 392,
+        "text": "Bernimmo AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 431,
+        "end": 442,
+        "text": "CHF 1'210.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 502,
+        "end": 514,
+        "text": "Freddy Arias",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 5,
+        "end": 22,
+        "text": "Stefanie Rohrbach",
+        "type": "PERSON"
+      },
+      {
+        "start": 24,
+        "end": 62,
+        "text": "beratung@mieterverband-bern.example.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 68,
+        "end": 87,
+        "text": "Freddy Arias Mamani",
+        "type": "PERSON"
+      },
+      {
+        "start": 95,
+        "end": 111,
+        "text": "13. Februar 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 125,
+        "end": 130,
+        "text": "Arias",
+        "type": "PERSON"
+      },
+      {
+        "start": 220,
+        "end": 229,
+        "text": "CHF 480.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 456,
+        "end": 467,
+        "text": "20. Februar",
+        "type": "DATE"
+      },
+      {
+        "start": 485,
+        "end": 503,
+        "text": "Monbijoustrasse 61",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 528,
+        "end": 545,
+        "text": "Stefanie Rohrbach",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

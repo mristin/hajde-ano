@@ -1,0 +1,211 @@
+{
+  "name": "test-es-411",
+  "description": "Temp agency deducted a placement fee from a Honduran worker, cleaning, Spanish letter. Written by hand, all data is fictional.",
+  "documents": [
+    "Sindicato Unia\nSecretaría Ginebra\nChemin Surinam 5\n1203 Genève\n\nGinebra, 25 de marzo de 2025\n\nPar courrier recommandé\nTalentis Intérim SA\nà l'att. de Mme Coralie Bovay\nRue du Rhône 62\n1204 Genève\n\nAsunto: Sr. Erlin Banegas Zelaya – comisión de colocación indebida\n\nSeñora Bovay:\n\nnuestro afiliado, el Sr. Erlin Banegas Zelaya, hondureño, trabajó por medio de su agencia como limpiador en la clínica Les Hauts de Plainpalais. En su primera nómina de febrero se le descontaron CHF 450.– en concepto de «frais de dossier».\n\nSegún la ley sobre la colocación (LSE), el trabajador no paga ninguna comisión a la agencia de trabajo temporal. Le pedimos devolver el importe a la cuenta CH19 0839 0034 7712 6005 8 antes del 10.04.2025.\n\nAtentamente,\nAmparo Soler i Mas\nsecretaria sindical"
+  ],
+  "expected": [
+    {
+      "text": "Unia",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Chemin Surinam 5",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "1203",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Genève",
+      "type": "CITY"
+    },
+    {
+      "text": "Ginebra",
+      "type": "CITY"
+    },
+    {
+      "text": "25 de marzo de 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Talentis Intérim SA",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Coralie Bovay",
+      "type": "PERSON"
+    },
+    {
+      "text": "Rue du Rhône 62",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "1204",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Erlin Banegas Zelaya",
+      "type": "PERSON"
+    },
+    {
+      "text": "Bovay",
+      "type": "PERSON"
+    },
+    {
+      "text": "hondureño",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Les Hauts de Plainpalais",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "CHF 450.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CH19 0839 0034 7712 6005 8",
+      "type": "IBAN"
+    },
+    {
+      "text": "10.04.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Amparo Soler i Mas",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 10,
+        "end": 14,
+        "text": "Unia",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 26,
+        "end": 33,
+        "text": "Ginebra",
+        "type": "CITY"
+      },
+      {
+        "start": 34,
+        "end": 50,
+        "text": "Chemin Surinam 5",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 51,
+        "end": 55,
+        "text": "1203",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 56,
+        "end": 62,
+        "text": "Genève",
+        "type": "CITY"
+      },
+      {
+        "start": 64,
+        "end": 71,
+        "text": "Ginebra",
+        "type": "CITY"
+      },
+      {
+        "start": 73,
+        "end": 92,
+        "text": "25 de marzo de 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 118,
+        "end": 137,
+        "text": "Talentis Intérim SA",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 154,
+        "end": 167,
+        "text": "Coralie Bovay",
+        "type": "PERSON"
+      },
+      {
+        "start": 168,
+        "end": 183,
+        "text": "Rue du Rhône 62",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 184,
+        "end": 188,
+        "text": "1204",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 189,
+        "end": 195,
+        "text": "Genève",
+        "type": "CITY"
+      },
+      {
+        "start": 209,
+        "end": 229,
+        "text": "Erlin Banegas Zelaya",
+        "type": "PERSON"
+      },
+      {
+        "start": 272,
+        "end": 277,
+        "text": "Bovay",
+        "type": "PERSON"
+      },
+      {
+        "start": 305,
+        "end": 325,
+        "text": "Erlin Banegas Zelaya",
+        "type": "PERSON"
+      },
+      {
+        "start": 327,
+        "end": 336,
+        "text": "hondureño",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 399,
+        "end": 423,
+        "text": "Les Hauts de Plainpalais",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 475,
+        "end": 484,
+        "text": "CHF 450.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 677,
+        "end": 703,
+        "text": "CH19 0839 0034 7712 6005 8",
+        "type": "IBAN"
+      },
+      {
+        "start": 714,
+        "end": 724,
+        "text": "10.04.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 740,
+        "end": 758,
+        "text": "Amparo Soler i Mas",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,171 @@
+{
+  "name": "test-es-403",
+  "description": "Letter to the compensation office about missing AHV contributions from a temp agency, construction, Spanish translation. Written by hand, all data is fictional.",
+  "documents": [
+    "Traducción al español – original en alemán\n\nSozialversicherungsanstalt des Kantons St. Gallen\nCaja de compensación AVS\nBrauerstrasse 54\n9016 St. Gallen\n\nSt. Gallen, 11 de noviembre de 2024\n\nAsunto: Extracto de cuenta individual – Sr. Rubén Echeverría Lozada, n.º AVS 756.4418.2093.51\n\nEstimados señores:\n\nEn nombre del Sr. Rubén Echeverría Lozada, español, solicitamos la corrección de su cuenta individual. Entre el 3 de abril de 2023 y el 15 de diciembre de 2023 trabajó como peón de obra a través de la empresa Bauprofi Temporär GmbH, con un salario bruto total de CHF 31'480.–. En el extracto que recibió no figura ninguna cotización de ese periodo.\n\nAdjuntamos las nóminas mensuales. Les rogamos que verifiquen si el empleador declaró los salarios.\n\nAtentamente,\nNoemi Castellani\nSyna Ostschweiz"
+  ],
+  "expected": [
+    {
+      "text": "Sozialversicherungsanstalt des Kantons St. Gallen",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "Brauerstrasse 54",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "9016",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "St. Gallen",
+      "type": "CITY"
+    },
+    {
+      "text": "11 de noviembre de 2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Rubén Echeverría Lozada",
+      "type": "PERSON"
+    },
+    {
+      "text": "756.4418.2093.51",
+      "type": "SOCIAL_SECURITY_NUMBER"
+    },
+    {
+      "text": "español",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "3 de abril de 2023",
+      "type": "DATE"
+    },
+    {
+      "text": "15 de diciembre de 2023",
+      "type": "DATE"
+    },
+    {
+      "text": "Bauprofi Temporär GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "CHF 31'480.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Noemi Castellani",
+      "type": "PERSON"
+    },
+    {
+      "text": "Syna Ostschweiz",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 14,
+        "end": 21,
+        "text": "español",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 44,
+        "end": 93,
+        "text": "Sozialversicherungsanstalt des Kantons St. Gallen",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 119,
+        "end": 135,
+        "text": "Brauerstrasse 54",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 136,
+        "end": 140,
+        "text": "9016",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 141,
+        "end": 151,
+        "text": "St. Gallen",
+        "type": "CITY"
+      },
+      {
+        "start": 153,
+        "end": 163,
+        "text": "St. Gallen",
+        "type": "CITY"
+      },
+      {
+        "start": 165,
+        "end": 188,
+        "text": "11 de noviembre de 2024",
+        "type": "DATE"
+      },
+      {
+        "start": 234,
+        "end": 257,
+        "text": "Rubén Echeverría Lozada",
+        "type": "PERSON"
+      },
+      {
+        "start": 267,
+        "end": 283,
+        "text": "756.4418.2093.51",
+        "type": "SOCIAL_SECURITY_NUMBER"
+      },
+      {
+        "start": 323,
+        "end": 346,
+        "text": "Rubén Echeverría Lozada",
+        "type": "PERSON"
+      },
+      {
+        "start": 348,
+        "end": 355,
+        "text": "español",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 417,
+        "end": 435,
+        "text": "3 de abril de 2023",
+        "type": "DATE"
+      },
+      {
+        "start": 441,
+        "end": 464,
+        "text": "15 de diciembre de 2023",
+        "type": "DATE"
+      },
+      {
+        "start": 514,
+        "end": 536,
+        "text": "Bauprofi Temporär GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 568,
+        "end": 580,
+        "text": "CHF 31'480.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 768,
+        "end": 784,
+        "text": "Noemi Castellani",
+        "type": "PERSON"
+      },
+      {
+        "start": 785,
+        "end": 800,
+        "text": "Syna Ostschweiz",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

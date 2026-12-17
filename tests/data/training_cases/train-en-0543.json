@@ -1,0 +1,103 @@
+{
+  "name": "train-en-0543",
+  "description": "Line cook from Sri Lanka asks about 13th salary after leaving mid-year, e-mail, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "Subject: 13th month salary question\nFrom: n.jeyakumar@yahoo.com\nDate: 19 Aug 2025\n\nDear Sir/Madam,\n\nMy name is Nirojan Jeyakumar. I worked as line cook at Restaurant Hafenkran Rapperswil from 1 January to 30 June 2025, monthly CHF 4'380. When I left, I got my salary for June but no part of the 13th salary. The manager Mr Andri Fopp told me the 13th salary is only for people who are there in December.\n\nIn my contract it says \"13. Monatslohn gemäss L-GAV\". Is he right? I think I should get half.\n\nThank you,\nNirojan"
+  ],
+  "expected": [
+    {
+      "text": "n.jeyakumar@yahoo.com",
+      "type": "EMAIL"
+    },
+    {
+      "text": "19 Aug 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Nirojan Jeyakumar",
+      "type": "PERSON"
+    },
+    {
+      "text": "Restaurant Hafenkran Rapperswil",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "1 January",
+      "type": "DATE"
+    },
+    {
+      "text": "30 June 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 4'380",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Andri Fopp",
+      "type": "PERSON"
+    },
+    {
+      "text": "Nirojan",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 42,
+        "end": 63,
+        "text": "n.jeyakumar@yahoo.com",
+        "type": "EMAIL"
+      },
+      {
+        "start": 70,
+        "end": 81,
+        "text": "19 Aug 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 111,
+        "end": 128,
+        "text": "Nirojan Jeyakumar",
+        "type": "PERSON"
+      },
+      {
+        "start": 155,
+        "end": 186,
+        "text": "Restaurant Hafenkran Rapperswil",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 192,
+        "end": 201,
+        "text": "1 January",
+        "type": "DATE"
+      },
+      {
+        "start": 205,
+        "end": 217,
+        "text": "30 June 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 227,
+        "end": 236,
+        "text": "CHF 4'380",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 323,
+        "end": 333,
+        "text": "Andri Fopp",
+        "type": "PERSON"
+      },
+      {
+        "start": 511,
+        "end": 518,
+        "text": "Nirojan",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

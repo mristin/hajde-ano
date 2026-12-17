@@ -1,0 +1,63 @@
+{
+  "name": "test-es-189",
+  "description": "Handwritten note of a cook whose electricity in the staff room is cut off, Valais, Gastro, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Sr. Zurbriggen: hoy 2 de noviembre otra vez no hay luz en mi pieza. Usted la corta para que me vaya, lo sé. Pago 600 francos igual que siempre. Si mañana no hay luz, llamo a la asociación de inquilinos y al sindicato.\n— Faustino Melgar, cocinero del Restaurant Matterhornblick"
+  ],
+  "expected": [
+    {
+      "text": "Zurbriggen",
+      "type": "PERSON"
+    },
+    {
+      "text": "2 de noviembre",
+      "type": "DATE"
+    },
+    {
+      "text": "600 francos",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Faustino Melgar",
+      "type": "PERSON"
+    },
+    {
+      "text": "Restaurant Matterhornblick",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 4,
+        "end": 14,
+        "text": "Zurbriggen",
+        "type": "PERSON"
+      },
+      {
+        "start": 20,
+        "end": 34,
+        "text": "2 de noviembre",
+        "type": "DATE"
+      },
+      {
+        "start": 113,
+        "end": 124,
+        "text": "600 francos",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 220,
+        "end": 235,
+        "text": "Faustino Melgar",
+        "type": "PERSON"
+      },
+      {
+        "start": 250,
+        "end": 276,
+        "text": "Restaurant Matterhornblick",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

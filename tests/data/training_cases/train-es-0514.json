@@ -1,0 +1,131 @@
+{
+  "name": "train-es-0514",
+  "description": "Hotel deducts card fee from tips, receptionist, Gastro, Spanish letter to employer. Written by hand, all data is fictional.",
+  "documents": [
+    "Neuchâtel, 8 de abril de 2025\n\nHôtel Beau-Rivage du Lac\nDirección – Sr. Sébastien Perrinjaquet-Doret\nQuai Ostervald 2\n2000 Neuchâtel\n\nEstimado Sr. Perrinjaquet-Doret:\n\nMe dirijo a usted como recepcionista y camarera de desayunos. Desde enero el hotel descuenta un 4 % de \"comisión de tarjeta\" de las propinas que los clientes dejan con tarjeta, y además reparte una parte a la dirección. Entre enero y marzo esto significa para mí una pérdida de unos CHF 310.–.\n\nLe pido que me pague esa suma y me dé un detalle mensual del reparto.\n\nAtentamente,\nMilagros Iturbide Ocampo\nRue des Parcs 64, 2000 Neuchâtel"
+  ],
+  "expected": [
+    {
+      "text": "Neuchâtel",
+      "type": "CITY"
+    },
+    {
+      "text": "8 de abril de 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Hôtel Beau-Rivage du Lac",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Sébastien Perrinjaquet-Doret",
+      "type": "PERSON"
+    },
+    {
+      "text": "Quai Ostervald 2",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "2000",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Perrinjaquet-Doret",
+      "type": "PERSON"
+    },
+    {
+      "text": "CHF 310.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Milagros Iturbide Ocampo",
+      "type": "PERSON"
+    },
+    {
+      "text": "Rue des Parcs 64",
+      "type": "ADDRESS"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 9,
+        "text": "Neuchâtel",
+        "type": "CITY"
+      },
+      {
+        "start": 11,
+        "end": 29,
+        "text": "8 de abril de 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 31,
+        "end": 55,
+        "text": "Hôtel Beau-Rivage du Lac",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 72,
+        "end": 100,
+        "text": "Sébastien Perrinjaquet-Doret",
+        "type": "PERSON"
+      },
+      {
+        "start": 101,
+        "end": 117,
+        "text": "Quai Ostervald 2",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 118,
+        "end": 122,
+        "text": "2000",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 123,
+        "end": 132,
+        "text": "Neuchâtel",
+        "type": "CITY"
+      },
+      {
+        "start": 147,
+        "end": 165,
+        "text": "Perrinjaquet-Doret",
+        "type": "PERSON"
+      },
+      {
+        "start": 451,
+        "end": 460,
+        "text": "CHF 310.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 547,
+        "end": 571,
+        "text": "Milagros Iturbide Ocampo",
+        "type": "PERSON"
+      },
+      {
+        "start": 572,
+        "end": 588,
+        "text": "Rue des Parcs 64",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 590,
+        "end": 594,
+        "text": "2000",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 595,
+        "end": 604,
+        "text": "Neuchâtel",
+        "type": "CITY"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,112 @@
+{
+  "name": "train-g-195",
+  "description": "Job reference letter dispute for a forklift driver at a construction depot in Sarnen, worker's draft and employer's answer, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "Sehr geehrter Herr von Flüe\n\nwie besprochen sende ich Ihnen meinen Vorschlag für das Arbeitszeugnis. Im jetzigen Zeugnis steht: «Herr Lima Barbosa erledigte die ihm übertragenen Aufgaben im Grossen und Ganzen zu unserer Zufriedenheit.» Das ist eine schlechte Note. Ich habe 4 Jahre ohne Unfall gearbeitet und auch Lehrlinge eingeführt.\n\nIch bitte um Korrektur bis 30. Juni 2025.\n\nFreundliche Grüsse\nThiago Lima Barbosa\nBrünigstrasse 115, 6060 Sarnen",
+    "Herr Lima Barbosa, wir sind bereit, den Satz zu ändern in «zu unserer vollen Zufriedenheit». Weitere Änderungen machen wir nicht. Mit freundlichen Grüssen, Pirmin von Flüe, Sarneraa Baustoffhandel AG"
+  ],
+  "expected": [
+    {
+      "text": "von Flüe",
+      "type": "PERSON"
+    },
+    {
+      "text": "Lima Barbosa",
+      "type": "PERSON"
+    },
+    {
+      "text": "30. Juni 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Thiago Lima Barbosa",
+      "type": "PERSON"
+    },
+    {
+      "text": "Brünigstrasse 115",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "6060",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Sarnen",
+      "type": "CITY"
+    },
+    {
+      "text": "Pirmin von Flüe",
+      "type": "PERSON"
+    },
+    {
+      "text": "Sarneraa Baustoffhandel AG",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 19,
+        "end": 27,
+        "text": "von Flüe",
+        "type": "PERSON"
+      },
+      {
+        "start": 134,
+        "end": 146,
+        "text": "Lima Barbosa",
+        "type": "PERSON"
+      },
+      {
+        "start": 364,
+        "end": 377,
+        "text": "30. Juni 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 399,
+        "end": 418,
+        "text": "Thiago Lima Barbosa",
+        "type": "PERSON"
+      },
+      {
+        "start": 419,
+        "end": 436,
+        "text": "Brünigstrasse 115",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 438,
+        "end": 442,
+        "text": "6060",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 443,
+        "end": 449,
+        "text": "Sarnen",
+        "type": "CITY"
+      }
+    ],
+    [
+      {
+        "start": 5,
+        "end": 17,
+        "text": "Lima Barbosa",
+        "type": "PERSON"
+      },
+      {
+        "start": 156,
+        "end": 171,
+        "text": "Pirmin von Flüe",
+        "type": "PERSON"
+      },
+      {
+        "start": 173,
+        "end": 199,
+        "text": "Sarneraa Baustoffhandel AG",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

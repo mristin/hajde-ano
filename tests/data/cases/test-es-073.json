@@ -1,0 +1,139 @@
+{
+  "name": "test-es-073",
+  "description": "Formal claim to cleaning company about deduction for damaged floor, Reinigung, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Sr. Tarik Alili\nNordlicht Reinigungsdienst GmbH\nBadenerstrasse 512\n8048 Zúrich\n\nZúrich, 10 de octubre de 2024\n\nReclamación por descuento salarial\n\nEstimado Sr. Alili:\n\nEn mi nómina de septiembre usted me ha descontado CHF 480.– por «daños en el parqué» en las oficinas de la empresa cliente Treuhand Gubler & Partner. Yo utilicé la máquina y el producto que me dio el jefe de equipo, Sr. Arsim Haziri. Nadie me explicó que no se podían usar en ese suelo.\n\nUn descuento así necesita mi acuerdo y una culpa grave, que no existe. Le pido que me devuelva el importe con la nómina de octubre.\n\nAtentamente,\nJhonatan Esteban Loaiza\nAHV: 756.4417.8023.65"
+  ],
+  "expected": [
+    {
+      "text": "Tarik Alili",
+      "type": "PERSON"
+    },
+    {
+      "text": "Nordlicht Reinigungsdienst GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Badenerstrasse 512",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "8048",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Zúrich",
+      "type": "CITY"
+    },
+    {
+      "text": "10 de octubre de 2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Alili",
+      "type": "PERSON"
+    },
+    {
+      "text": "CHF 480.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Treuhand Gubler & Partner",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Arsim Haziri",
+      "type": "PERSON"
+    },
+    {
+      "text": "Jhonatan Esteban Loaiza",
+      "type": "PERSON"
+    },
+    {
+      "text": "756.4417.8023.65",
+      "type": "SOCIAL_SECURITY_NUMBER"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 4,
+        "end": 15,
+        "text": "Tarik Alili",
+        "type": "PERSON"
+      },
+      {
+        "start": 16,
+        "end": 47,
+        "text": "Nordlicht Reinigungsdienst GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 48,
+        "end": 66,
+        "text": "Badenerstrasse 512",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 67,
+        "end": 71,
+        "text": "8048",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 72,
+        "end": 78,
+        "text": "Zúrich",
+        "type": "CITY"
+      },
+      {
+        "start": 80,
+        "end": 86,
+        "text": "Zúrich",
+        "type": "CITY"
+      },
+      {
+        "start": 88,
+        "end": 109,
+        "text": "10 de octubre de 2024",
+        "type": "DATE"
+      },
+      {
+        "start": 160,
+        "end": 165,
+        "text": "Alili",
+        "type": "PERSON"
+      },
+      {
+        "start": 218,
+        "end": 227,
+        "text": "CHF 480.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 291,
+        "end": 316,
+        "text": "Treuhand Gubler & Partner",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 388,
+        "end": 400,
+        "text": "Arsim Haziri",
+        "type": "PERSON"
+      },
+      {
+        "start": 602,
+        "end": 625,
+        "text": "Jhonatan Esteban Loaiza",
+        "type": "PERSON"
+      },
+      {
+        "start": 631,
+        "end": 647,
+        "text": "756.4417.8023.65",
+        "type": "SOCIAL_SECURITY_NUMBER"
+      }
+    ]
+  ]
+}

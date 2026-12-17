@@ -1,0 +1,151 @@
+{
+  "name": "train-es-0913",
+  "description": "Chat between siblings about family reunification of their mother, couple surname, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Karla: oye ya mandaste los papeles de mami al Migrationsamt?\nDiego: todavía no, falta la carta del banco\nKarla: el señor de la Caritas Zürich dijo que para los padres es muy dificil, que solo si dependen de nosotros\nDiego: si pero yo le mando 400 francos cada mes a Lima desde hace 5 años, tengo todos los recibos de Western Union\nKarla: y los Huamaní del piso de abajo? a ellos les dieron?\nDiego: a los Huamaní les dijeron que no porque el hijo cobraba ayuda social\nKarla: uy. bueno tu no cobras nada\nDiego: el lunes 3 de febrero tengo cita a las 9 en la Badenerstrasse, me acompañas?\nKarla: ok pido libre en el hotel"
+  ],
+  "expected": [
+    {
+      "text": "Karla",
+      "type": "PERSON"
+    },
+    {
+      "text": "Migrationsamt",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "Diego",
+      "type": "PERSON"
+    },
+    {
+      "text": "Caritas Zürich",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "400 francos",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Lima",
+      "type": "CITY"
+    },
+    {
+      "text": "Western Union",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Huamaní",
+      "type": "FAMILY"
+    },
+    {
+      "text": "3 de febrero",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 5,
+        "text": "Karla",
+        "type": "PERSON"
+      },
+      {
+        "start": 46,
+        "end": 59,
+        "text": "Migrationsamt",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 61,
+        "end": 66,
+        "text": "Diego",
+        "type": "PERSON"
+      },
+      {
+        "start": 105,
+        "end": 110,
+        "text": "Karla",
+        "type": "PERSON"
+      },
+      {
+        "start": 127,
+        "end": 141,
+        "text": "Caritas Zürich",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 216,
+        "end": 221,
+        "text": "Diego",
+        "type": "PERSON"
+      },
+      {
+        "start": 243,
+        "end": 254,
+        "text": "400 francos",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 266,
+        "end": 270,
+        "text": "Lima",
+        "type": "CITY"
+      },
+      {
+        "start": 317,
+        "end": 330,
+        "text": "Western Union",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 331,
+        "end": 336,
+        "text": "Karla",
+        "type": "PERSON"
+      },
+      {
+        "start": 344,
+        "end": 351,
+        "text": "Huamaní",
+        "type": "FAMILY"
+      },
+      {
+        "start": 391,
+        "end": 396,
+        "text": "Diego",
+        "type": "PERSON"
+      },
+      {
+        "start": 404,
+        "end": 411,
+        "text": "Huamaní",
+        "type": "FAMILY"
+      },
+      {
+        "start": 467,
+        "end": 472,
+        "text": "Karla",
+        "type": "PERSON"
+      },
+      {
+        "start": 502,
+        "end": 507,
+        "text": "Diego",
+        "type": "PERSON"
+      },
+      {
+        "start": 518,
+        "end": 530,
+        "text": "3 de febrero",
+        "type": "DATE"
+      },
+      {
+        "start": 586,
+        "end": 591,
+        "text": "Karla",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

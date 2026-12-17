@@ -1,0 +1,199 @@
+{
+  "name": "test-es-358-ch",
+  "description": "Conciliation request by tiler over unpaid final salary, Spanish draft, construction. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "BORRADOR – Solicitud de conciliación (para traducir al alemán)\n\nA la Schlichtungsbehörde für Arbeitsrecht Basel-Stadt\n\nDemandante: Sr. Henry Quinonez Arboleda, colombiano, nacido el 02.08.1987, Hammerstrasse 44, 4058 Basel\nDemandada: Plattenleger Birsig GmbH, Güterstrasse 210, 4053 Basel\n\nPretensiones:\n1. Salario de enero de 2025: CHF 5'210.– bruto\n2. Vacaciones no disfrutadas: CHF 1'870.– bruto\n3. Certificado de trabajo\n\nMotivación: El demandante trabajó como alicatador desde el 14.03.2022 hasta el 31.01.2025. La demandada no pagó el último salario alegando daños en una obra en Riehen, que el demandante niega. N.º AVS 756.4187.2093.61.\n\nBasilea, 21.02.2025"
+  ],
+  "expected": [
+    {
+      "text": "Schlichtungsbehörde für Arbeitsrecht Basel-Stadt",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "Henry Quinonez Arboleda",
+      "type": "PERSON"
+    },
+    {
+      "text": "colombiano",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "02.08.1987",
+      "type": "DATE_OF_BIRTH"
+    },
+    {
+      "text": "Hammerstrasse 44",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "4058",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Basel",
+      "type": "CITY"
+    },
+    {
+      "text": "Plattenleger Birsig GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Güterstrasse 210",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "4053",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "CHF 5'210.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 1'870.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "14.03.2022",
+      "type": "DATE"
+    },
+    {
+      "text": "31.01.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Riehen",
+      "type": "CITY"
+    },
+    {
+      "text": "756.4187.2093.61",
+      "type": "SOCIAL_SECURITY_NUMBER"
+    },
+    {
+      "text": "Basilea",
+      "type": "CITY"
+    },
+    {
+      "text": "21.02.2025",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 69,
+        "end": 117,
+        "text": "Schlichtungsbehörde für Arbeitsrecht Basel-Stadt",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 135,
+        "end": 158,
+        "text": "Henry Quinonez Arboleda",
+        "type": "PERSON"
+      },
+      {
+        "start": 160,
+        "end": 170,
+        "text": "colombiano",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 182,
+        "end": 192,
+        "text": "02.08.1987",
+        "type": "DATE_OF_BIRTH"
+      },
+      {
+        "start": 194,
+        "end": 210,
+        "text": "Hammerstrasse 44",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 212,
+        "end": 216,
+        "text": "4058",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 217,
+        "end": 222,
+        "text": "Basel",
+        "type": "CITY"
+      },
+      {
+        "start": 234,
+        "end": 258,
+        "text": "Plattenleger Birsig GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 260,
+        "end": 276,
+        "text": "Güterstrasse 210",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 278,
+        "end": 282,
+        "text": "4053",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 283,
+        "end": 288,
+        "text": "Basel",
+        "type": "CITY"
+      },
+      {
+        "start": 333,
+        "end": 344,
+        "text": "CHF 5'210.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 381,
+        "end": 392,
+        "text": "CHF 1'870.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 485,
+        "end": 495,
+        "text": "14.03.2022",
+        "type": "DATE"
+      },
+      {
+        "start": 505,
+        "end": 515,
+        "text": "31.01.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 586,
+        "end": 592,
+        "text": "Riehen",
+        "type": "CITY"
+      },
+      {
+        "start": 627,
+        "end": 643,
+        "text": "756.4187.2093.61",
+        "type": "SOCIAL_SECURITY_NUMBER"
+      },
+      {
+        "start": 646,
+        "end": 653,
+        "text": "Basilea",
+        "type": "CITY"
+      },
+      {
+        "start": 655,
+        "end": 665,
+        "text": "21.02.2025",
+        "type": "DATE"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,153 @@
+{
+  "name": "test-es-304",
+  "description": "Home-care agency cuts hours of Spanish carer and deducts travel time, care work, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Ficha interna – Syna Secretaría Regional Aarau\nFecha: 07/01/2025\nCaso: SY-AG-25-0031\n\nCliente: Sr. Iker Goikoetxea Lasa, nacido el 22/06/1979, español, permiso B, AVS 756.4410.2297.36.\nEmpleador: Curavita Spitex Privat AG, Bahnhofstrasse 64, 5000 Aarau.\n\nEl Sr. Goikoetxea es asistente de cuidados a domicilio desde marzo de 2022. Visita a seis o siete clientes por día en coche propio. La empresa paga solo el tiempo en casa del cliente, no los trayectos entre clientes. Calcula unas 9 horas por semana no pagadas.\n\nDesde diciembre le bajaron el pensum del 80 % al 60 % sin modificar el contrato por escrito.\n\nPasos: pedir a Curavita las hojas de ruta del último año, reclamar los trayectos (aprox. CHF 7'800.–)."
+  ],
+  "expected": [
+    {
+      "text": "Syna Secretaría Regional Aarau",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "07/01/2025",
+      "type": "DATE"
+    },
+    {
+      "text": "SY-AG-25-0031",
+      "type": "CASE_NUMBER"
+    },
+    {
+      "text": "Iker Goikoetxea Lasa",
+      "type": "PERSON"
+    },
+    {
+      "text": "22/06/1979",
+      "type": "DATE_OF_BIRTH"
+    },
+    {
+      "text": "español",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "756.4410.2297.36",
+      "type": "SOCIAL_SECURITY_NUMBER"
+    },
+    {
+      "text": "Curavita Spitex Privat AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Bahnhofstrasse 64",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "5000",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Aarau",
+      "type": "CITY"
+    },
+    {
+      "text": "Goikoetxea",
+      "type": "PERSON"
+    },
+    {
+      "text": "Curavita",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "CHF 7'800.–",
+      "type": "AMOUNT"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 16,
+        "end": 46,
+        "text": "Syna Secretaría Regional Aarau",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 54,
+        "end": 64,
+        "text": "07/01/2025",
+        "type": "DATE"
+      },
+      {
+        "start": 71,
+        "end": 84,
+        "text": "SY-AG-25-0031",
+        "type": "CASE_NUMBER"
+      },
+      {
+        "start": 99,
+        "end": 119,
+        "text": "Iker Goikoetxea Lasa",
+        "type": "PERSON"
+      },
+      {
+        "start": 131,
+        "end": 141,
+        "text": "22/06/1979",
+        "type": "DATE_OF_BIRTH"
+      },
+      {
+        "start": 143,
+        "end": 150,
+        "text": "español",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 167,
+        "end": 183,
+        "text": "756.4410.2297.36",
+        "type": "SOCIAL_SECURITY_NUMBER"
+      },
+      {
+        "start": 196,
+        "end": 221,
+        "text": "Curavita Spitex Privat AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 223,
+        "end": 240,
+        "text": "Bahnhofstrasse 64",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 242,
+        "end": 246,
+        "text": "5000",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 247,
+        "end": 252,
+        "text": "Aarau",
+        "type": "CITY"
+      },
+      {
+        "start": 262,
+        "end": 272,
+        "text": "Goikoetxea",
+        "type": "PERSON"
+      },
+      {
+        "start": 626,
+        "end": 634,
+        "text": "Curavita",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 700,
+        "end": 711,
+        "text": "CHF 7'800.–",
+        "type": "AMOUNT"
+      }
+    ]
+  ]
+}

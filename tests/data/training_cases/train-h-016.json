@@ -1,0 +1,115 @@
+{
+  "name": "train-h-016",
+  "description": "SMS exchange between a caretaker and the property manager about a burst pipe at night and unpaid on-call work, Hauswartung. Written by hand, all data is fictional.",
+  "documents": [
+    "Mo 02:14 Senad: Frau Kälin, Wasserrohr geplatzt im Keller Hegibachstr 47, ich bin da seit 1 Uhr, Sanitär kommt erst 6 Uhr\nMo 02:15 Senad: soll ich Notfall Firma rufen? kostet viel\nMo 07:40 Kälin: Danke Senad. Ja, Firma Aquastop hat gerade bestätigt. Rapport bitte an verwaltung@limmatwert.ch\nMo 07:42 Senad: ok. Ich schreibe die Stunden auf, 1:00 bis 7:30\nMo 07:55 Kälin: Pikett ist im Pauschal mit CHF 300 pro Monat abgegolten, bitte keine Stunden aufschreiben\nMo 07:57 Senad: Frau Kälin, das war richtig Arbeit, nicht nur Pikett. Ich frage bei Gewerkschaft"
+  ],
+  "expected": [
+    {
+      "text": "Senad",
+      "type": "PERSON"
+    },
+    {
+      "text": "Kälin",
+      "type": "PERSON"
+    },
+    {
+      "text": "Hegibachstr 47",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "Aquastop",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "verwaltung@limmatwert.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "CHF 300",
+      "type": "AMOUNT"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 9,
+        "end": 14,
+        "text": "Senad",
+        "type": "PERSON"
+      },
+      {
+        "start": 21,
+        "end": 26,
+        "text": "Kälin",
+        "type": "PERSON"
+      },
+      {
+        "start": 58,
+        "end": 72,
+        "text": "Hegibachstr 47",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 131,
+        "end": 136,
+        "text": "Senad",
+        "type": "PERSON"
+      },
+      {
+        "start": 189,
+        "end": 194,
+        "text": "Kälin",
+        "type": "PERSON"
+      },
+      {
+        "start": 202,
+        "end": 207,
+        "text": "Senad",
+        "type": "PERSON"
+      },
+      {
+        "start": 219,
+        "end": 227,
+        "text": "Aquastop",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 267,
+        "end": 291,
+        "text": "verwaltung@limmatwert.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 301,
+        "end": 306,
+        "text": "Senad",
+        "type": "PERSON"
+      },
+      {
+        "start": 365,
+        "end": 370,
+        "text": "Kälin",
+        "type": "PERSON"
+      },
+      {
+        "start": 399,
+        "end": 406,
+        "text": "CHF 300",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 471,
+        "end": 476,
+        "text": "Senad",
+        "type": "PERSON"
+      },
+      {
+        "start": 483,
+        "end": 488,
+        "text": "Kälin",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

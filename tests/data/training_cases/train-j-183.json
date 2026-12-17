@@ -1,0 +1,180 @@
+{
+  "name": "train-j-183",
+  "description": "Employer termination letter for warehouse worker during military service and reply, Logistik, French. Written by hand, all data is fictional.",
+  "documents": [
+    "Entrepôts du Chablais SA\nZ.I. du Boiron 7\n1870 Monthey\n\nMonsieur Pedro Henrique Alves Moreira\nAvenue de l'Europe 40\n1870 Monthey\n\nMonthey, le 3 mars 2025\n\nRésiliation du contrat de travail\n\nMonsieur,\n\nNous vous informons que nous résilions votre contrat de travail pour le 30 avril 2025. Le contrat du client principal de notre site ne sera pas renouvelé.\n\nMeilleures salutations\nEntrepôts du Chablais SA\nDidier Fracheboud",
+    "Monsieur Fracheboud,\n\nJe reçois votre lettre seulement aujourd'hui, le 12 mars 2025, car j'étais en service de protection civile du 24 février au 7 mars 2025. Ma femme a les convocations. Selon le syndicat, le congé donné pendant ce service n'est pas valable. Je continue donc à venir travailler.\n\nPedro Alves Moreira"
+  ],
+  "expected": [
+    {
+      "text": "Entrepôts du Chablais SA",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Z.I. du Boiron 7",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "1870",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Monthey",
+      "type": "CITY"
+    },
+    {
+      "text": "Pedro Henrique Alves Moreira",
+      "type": "PERSON"
+    },
+    {
+      "text": "Avenue de l'Europe 40",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "3 mars 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "30 avril 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Didier Fracheboud",
+      "type": "PERSON"
+    },
+    {
+      "text": "Fracheboud",
+      "type": "PERSON"
+    },
+    {
+      "text": "12 mars 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "24 février",
+      "type": "DATE"
+    },
+    {
+      "text": "7 mars 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Pedro Alves Moreira",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 24,
+        "text": "Entrepôts du Chablais SA",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 25,
+        "end": 41,
+        "text": "Z.I. du Boiron 7",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 42,
+        "end": 46,
+        "text": "1870",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 47,
+        "end": 54,
+        "text": "Monthey",
+        "type": "CITY"
+      },
+      {
+        "start": 65,
+        "end": 93,
+        "text": "Pedro Henrique Alves Moreira",
+        "type": "PERSON"
+      },
+      {
+        "start": 94,
+        "end": 115,
+        "text": "Avenue de l'Europe 40",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 116,
+        "end": 120,
+        "text": "1870",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 121,
+        "end": 128,
+        "text": "Monthey",
+        "type": "CITY"
+      },
+      {
+        "start": 130,
+        "end": 137,
+        "text": "Monthey",
+        "type": "CITY"
+      },
+      {
+        "start": 142,
+        "end": 153,
+        "text": "3 mars 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 273,
+        "end": 286,
+        "text": "30 avril 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 380,
+        "end": 404,
+        "text": "Entrepôts du Chablais SA",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 405,
+        "end": 422,
+        "text": "Didier Fracheboud",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 9,
+        "end": 19,
+        "text": "Fracheboud",
+        "type": "PERSON"
+      },
+      {
+        "start": 71,
+        "end": 83,
+        "text": "12 mars 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 132,
+        "end": 142,
+        "text": "24 février",
+        "type": "DATE"
+      },
+      {
+        "start": 146,
+        "end": 157,
+        "text": "7 mars 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 298,
+        "end": 317,
+        "text": "Pedro Alves Moreira",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

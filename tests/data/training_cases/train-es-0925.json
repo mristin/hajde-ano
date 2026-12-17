@@ -1,0 +1,189 @@
+{
+  "name": "train-es-0925",
+  "description": "Form-like intake sheet for social assistance application, Chilean couple, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "SOLICITUD DE AYUDA SOCIAL – hoja de datos (versión en español)\nHospice général, Genève\n\nSolicitante: Contreras Lagos, Mauricio Andrés\nFecha de nacimiento: 11.12.1974\nNacionalidad: chilena\nN.º AVS: 756.6620.1945.83\nDirección: Rue de Carouge 61, 1205 Genève\nTeléfono: +41 78 905 27 14\n\nCónyuge: Contreras Lagos, Javiera Paz (de soltera Fuenzalida)\nFecha de nacimiento: 30.05.1978\n\nSituación laboral: ex-repartidor en Livraisons Express Plainpalais Sàrl, fin del derecho al paro el 15.02.2025 (agotado).\nIngresos actuales: ninguno. Ella: limpieza a domicilio, aprox. CHF 900.– al mes.\nCuenta para pagos: IBAN CH56 0483 5012 3456 7800 9\n\nFecha de la solicitud: 17.02.2025"
+  ],
+  "expected": [
+    {
+      "text": "Hospice général",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "Genève",
+      "type": "CITY"
+    },
+    {
+      "text": "Contreras Lagos, Mauricio Andrés",
+      "type": "PERSON"
+    },
+    {
+      "text": "11.12.1974",
+      "type": "DATE_OF_BIRTH"
+    },
+    {
+      "text": "chilena",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "756.6620.1945.83",
+      "type": "SOCIAL_SECURITY_NUMBER"
+    },
+    {
+      "text": "Rue de Carouge 61",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "1205",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "+41 78 905 27 14",
+      "type": "PHONE"
+    },
+    {
+      "text": "Contreras Lagos, Javiera Paz",
+      "type": "PERSON"
+    },
+    {
+      "text": "Fuenzalida",
+      "type": "PERSON"
+    },
+    {
+      "text": "30.05.1978",
+      "type": "DATE_OF_BIRTH"
+    },
+    {
+      "text": "Livraisons Express Plainpalais Sàrl",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "15.02.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 900.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CH56 0483 5012 3456 7800 9",
+      "type": "IBAN"
+    },
+    {
+      "text": "17.02.2025",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 63,
+        "end": 78,
+        "text": "Hospice général",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 80,
+        "end": 86,
+        "text": "Genève",
+        "type": "CITY"
+      },
+      {
+        "start": 101,
+        "end": 133,
+        "text": "Contreras Lagos, Mauricio Andrés",
+        "type": "PERSON"
+      },
+      {
+        "start": 155,
+        "end": 165,
+        "text": "11.12.1974",
+        "type": "DATE_OF_BIRTH"
+      },
+      {
+        "start": 180,
+        "end": 187,
+        "text": "chilena",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 197,
+        "end": 213,
+        "text": "756.6620.1945.83",
+        "type": "SOCIAL_SECURITY_NUMBER"
+      },
+      {
+        "start": 225,
+        "end": 242,
+        "text": "Rue de Carouge 61",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 244,
+        "end": 248,
+        "text": "1205",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 249,
+        "end": 255,
+        "text": "Genève",
+        "type": "CITY"
+      },
+      {
+        "start": 266,
+        "end": 282,
+        "text": "+41 78 905 27 14",
+        "type": "PHONE"
+      },
+      {
+        "start": 293,
+        "end": 321,
+        "text": "Contreras Lagos, Javiera Paz",
+        "type": "PERSON"
+      },
+      {
+        "start": 334,
+        "end": 344,
+        "text": "Fuenzalida",
+        "type": "PERSON"
+      },
+      {
+        "start": 367,
+        "end": 377,
+        "text": "30.05.1978",
+        "type": "DATE_OF_BIRTH"
+      },
+      {
+        "start": 415,
+        "end": 450,
+        "text": "Livraisons Express Plainpalais Sàrl",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 479,
+        "end": 489,
+        "text": "15.02.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 564,
+        "end": 573,
+        "text": "CHF 900.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 606,
+        "end": 632,
+        "text": "CH56 0483 5012 3456 7800 9",
+        "type": "IBAN"
+      },
+      {
+        "start": 657,
+        "end": 667,
+        "text": "17.02.2025",
+        "type": "DATE"
+      }
+    ]
+  ]
+}

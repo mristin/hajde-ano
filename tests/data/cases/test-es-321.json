@@ -1,0 +1,205 @@
+{
+  "name": "test-es-321",
+  "description": "Agency carer from Spain: dispute over travel costs and placement fee, with agency reply and counsellor note, care work, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Correo de la Sra. Montserrat Pujadas Ferrer a Betreuung Plus Schweiz GmbH, 03/02/2025:\n\nBuenos días, Sr. Kälin-Rothen. Cuando me contrataron en Girona me dijeron que el viaje a Suiza lo pagaba la agencia. Ahora veo en mi nómina de enero un descuento de CHF 450 por «Reisekosten» y otros CHF 800 por «Vermittlungsgebühr». Nadie me habló de esa tarifa. Pido que me devuelvan los CHF 1.250. Montserrat",
+    "Respuesta de Betreuung Plus Schweiz GmbH, 05/02/2025:\n\nEstimada Sra. Pujadas: la tarifa de colocación figura en el anexo 2 de su contrato, que usted firmó el 12.12.2024. Lamentamos no poder atender su reclamación. Atentamente, Urs Kälin-Rothen",
+    "Nota de la asesora Itziar Etxeberria (Unia Solothurn), 10/02/2025: según la ley sobre la colocación (AVG) está prohibido cobrar tarifas de colocación a la trabajadora. Escribir a la agencia y avisar al AWA Solothurn."
+  ],
+  "expected": [
+    {
+      "text": "Montserrat Pujadas Ferrer",
+      "type": "PERSON"
+    },
+    {
+      "text": "Betreuung Plus Schweiz GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "03/02/2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Kälin-Rothen",
+      "type": "PERSON"
+    },
+    {
+      "text": "Girona",
+      "type": "CITY"
+    },
+    {
+      "text": "Suiza",
+      "type": "COUNTRY"
+    },
+    {
+      "text": "CHF 450",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 800",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 1.250",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Montserrat",
+      "type": "PERSON"
+    },
+    {
+      "text": "05/02/2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Pujadas",
+      "type": "PERSON"
+    },
+    {
+      "text": "12.12.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Urs Kälin-Rothen",
+      "type": "PERSON"
+    },
+    {
+      "text": "Itziar Etxeberria",
+      "type": "PERSON"
+    },
+    {
+      "text": "Unia Solothurn",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "10/02/2025",
+      "type": "DATE"
+    },
+    {
+      "text": "AWA Solothurn",
+      "type": "GOVERNMENT_AGENCY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 18,
+        "end": 43,
+        "text": "Montserrat Pujadas Ferrer",
+        "type": "PERSON"
+      },
+      {
+        "start": 46,
+        "end": 73,
+        "text": "Betreuung Plus Schweiz GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 75,
+        "end": 85,
+        "text": "03/02/2025",
+        "type": "DATE"
+      },
+      {
+        "start": 105,
+        "end": 117,
+        "text": "Kälin-Rothen",
+        "type": "PERSON"
+      },
+      {
+        "start": 144,
+        "end": 150,
+        "text": "Girona",
+        "type": "CITY"
+      },
+      {
+        "start": 177,
+        "end": 182,
+        "text": "Suiza",
+        "type": "COUNTRY"
+      },
+      {
+        "start": 253,
+        "end": 260,
+        "text": "CHF 450",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 287,
+        "end": 294,
+        "text": "CHF 800",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 377,
+        "end": 386,
+        "text": "CHF 1.250",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 388,
+        "end": 398,
+        "text": "Montserrat",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 13,
+        "end": 40,
+        "text": "Betreuung Plus Schweiz GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 42,
+        "end": 52,
+        "text": "05/02/2025",
+        "type": "DATE"
+      },
+      {
+        "start": 69,
+        "end": 76,
+        "text": "Pujadas",
+        "type": "PERSON"
+      },
+      {
+        "start": 158,
+        "end": 168,
+        "text": "12.12.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 227,
+        "end": 243,
+        "text": "Urs Kälin-Rothen",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 19,
+        "end": 36,
+        "text": "Itziar Etxeberria",
+        "type": "PERSON"
+      },
+      {
+        "start": 38,
+        "end": 52,
+        "text": "Unia Solothurn",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 55,
+        "end": 65,
+        "text": "10/02/2025",
+        "type": "DATE"
+      },
+      {
+        "start": 202,
+        "end": 215,
+        "text": "AWA Solothurn",
+        "type": "GOVERNMENT_AGENCY"
+      }
+    ]
+  ]
+}

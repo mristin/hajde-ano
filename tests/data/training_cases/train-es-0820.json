@@ -1,0 +1,128 @@
+{
+  "name": "train-es-0820",
+  "description": "Domestic worker's debt collection for health insurance premiums, payment plan, Spanish note and letter. Written by hand, all data is fictional.",
+  "documents": [
+    "Nota Servicio Social de la Ciudad de Zúrich, 16.04.2024\n\nLa Sra. Ximena Torrico Vargas limpia casas particulares por horas, en parte sin declarar. Debe primas de la caja de salud Helvia Kranken AG por CHF 2'874.60. Recibió una orden de pago del Betreibungsamt Zürich 3, Betreibung n.º 24-118734. Opción: oposición no tiene sentido, la deuda es real. Proponer un plan de pagos de CHF 150.– al mes.",
+    "Helvia Kranken AG, Inkasso\nN.º de cliente 6630.41.552\nConfirmamos el plan de pagos: 19 cuotas de CHF 150.– a partir del 30.05.2024. Si una cuota no se paga, se continuará la ejecución."
+  ],
+  "expected": [
+    {
+      "text": "Servicio Social de la Ciudad de Zúrich",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "16.04.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Ximena Torrico Vargas",
+      "type": "PERSON"
+    },
+    {
+      "text": "Helvia Kranken AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "CHF 2'874.60",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Betreibungsamt Zürich 3",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "24-118734",
+      "type": "DEBT_COLLECTION_REF"
+    },
+    {
+      "text": "CHF 150.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "6630.41.552",
+      "type": "CUSTOMER_NUMBER"
+    },
+    {
+      "text": "30.05.2024",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 5,
+        "end": 43,
+        "text": "Servicio Social de la Ciudad de Zúrich",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 45,
+        "end": 55,
+        "text": "16.04.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 65,
+        "end": 86,
+        "text": "Ximena Torrico Vargas",
+        "type": "PERSON"
+      },
+      {
+        "start": 179,
+        "end": 196,
+        "text": "Helvia Kranken AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 201,
+        "end": 213,
+        "text": "CHF 2'874.60",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 245,
+        "end": 268,
+        "text": "Betreibungsamt Zürich 3",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 285,
+        "end": 294,
+        "text": "24-118734",
+        "type": "DEBT_COLLECTION_REF"
+      },
+      {
+        "start": 379,
+        "end": 388,
+        "text": "CHF 150.–",
+        "type": "AMOUNT"
+      }
+    ],
+    [
+      {
+        "start": 0,
+        "end": 17,
+        "text": "Helvia Kranken AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 42,
+        "end": 53,
+        "text": "6630.41.552",
+        "type": "CUSTOMER_NUMBER"
+      },
+      {
+        "start": 97,
+        "end": 106,
+        "text": "CHF 150.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 120,
+        "end": 130,
+        "text": "30.05.2024",
+        "type": "DATE"
+      }
+    ]
+  ]
+}

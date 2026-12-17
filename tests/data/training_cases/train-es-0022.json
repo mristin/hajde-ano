@@ -1,0 +1,55 @@
+{
+  "name": "train-es-0022",
+  "description": "SMS exchange about unpaid tips and waiter shift, short, Gastro, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Ximena: Sr. Huber, las propinas de diciembre de la caja común, cuando se reparten? Eran como 900 francos para el turno de noche\nHuber: Las propinas son del local. Lo hablamos el lunes.\nXimena: en el contrato pone que son para el personal..."
+  ],
+  "expected": [
+    {
+      "text": "Ximena",
+      "type": "PERSON"
+    },
+    {
+      "text": "Huber",
+      "type": "PERSON"
+    },
+    {
+      "text": "900 francos",
+      "type": "AMOUNT"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 6,
+        "text": "Ximena",
+        "type": "PERSON"
+      },
+      {
+        "start": 12,
+        "end": 17,
+        "text": "Huber",
+        "type": "PERSON"
+      },
+      {
+        "start": 93,
+        "end": 104,
+        "text": "900 francos",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 128,
+        "end": 133,
+        "text": "Huber",
+        "type": "PERSON"
+      },
+      {
+        "start": 185,
+        "end": 191,
+        "text": "Ximena",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

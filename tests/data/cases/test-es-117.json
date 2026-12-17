@@ -1,0 +1,123 @@
+{
+  "name": "test-es-117",
+  "description": "E-mail of a temp worker asking for her AHV contributions, Spanish, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "De: marisol.quinteros88@gmail.com\nPara: info@topstaff-logistik.ch\nFecha: 14/02/2025\nAsunto: certificado de salario y AVS\n\nBuenos días:\n\nTrabajé con ustedes en misiones en el almacén de Spreitenbach desde el 3 de junio hasta el 20 de diciembre de 2024. Necesito el certificado de salario para los impuestos y el extracto de cotizaciones AVS. Mi número AVS es 756.3318.4092.65.\n\nTambién falta el pago de las vacaciones (8,33 %), según mis cálculos unos CHF 1'120.–.\n\nGracias,\nMarisol Quinteros Alarcón\nTopStaff Logistik AG – trabajadora temporal n.º 88213"
+  ],
+  "expected": [
+    {
+      "text": "marisol.quinteros88@gmail.com",
+      "type": "EMAIL"
+    },
+    {
+      "text": "info@topstaff-logistik.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "14/02/2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Spreitenbach",
+      "type": "CITY"
+    },
+    {
+      "text": "3 de junio",
+      "type": "DATE"
+    },
+    {
+      "text": "20 de diciembre de 2024",
+      "type": "DATE"
+    },
+    {
+      "text": "756.3318.4092.65",
+      "type": "SOCIAL_SECURITY_NUMBER"
+    },
+    {
+      "text": "CHF 1'120.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Marisol Quinteros Alarcón",
+      "type": "PERSON"
+    },
+    {
+      "text": "TopStaff Logistik AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "88213",
+      "type": "CUSTOMER_NUMBER"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 4,
+        "end": 33,
+        "text": "marisol.quinteros88@gmail.com",
+        "type": "EMAIL"
+      },
+      {
+        "start": 40,
+        "end": 65,
+        "text": "info@topstaff-logistik.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 73,
+        "end": 83,
+        "text": "14/02/2025",
+        "type": "DATE"
+      },
+      {
+        "start": 185,
+        "end": 197,
+        "text": "Spreitenbach",
+        "type": "CITY"
+      },
+      {
+        "start": 207,
+        "end": 217,
+        "text": "3 de junio",
+        "type": "DATE"
+      },
+      {
+        "start": 227,
+        "end": 250,
+        "text": "20 de diciembre de 2024",
+        "type": "DATE"
+      },
+      {
+        "start": 358,
+        "end": 374,
+        "text": "756.3318.4092.65",
+        "type": "SOCIAL_SECURITY_NUMBER"
+      },
+      {
+        "start": 451,
+        "end": 462,
+        "text": "CHF 1'120.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 474,
+        "end": 499,
+        "text": "Marisol Quinteros Alarcón",
+        "type": "PERSON"
+      },
+      {
+        "start": 500,
+        "end": 520,
+        "text": "TopStaff Logistik AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 548,
+        "end": 553,
+        "text": "88213",
+        "type": "CUSTOMER_NUMBER"
+      }
+    ]
+  ]
+}

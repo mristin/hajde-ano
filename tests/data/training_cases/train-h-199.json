@@ -1,0 +1,109 @@
+{
+  "name": "train-h-199",
+  "description": "English e-mail from a Nigerian cleaner in St. Gallen asking a union about sick pay, English. Written by hand, all data is fictional.",
+  "documents": [
+    "Subject: sick pay question\n\nDear Mr. Hutter,\n\nmy name is Chinedu Nwachukwu-Eze, I work as a cleaner for Ostklar AG in St. Gallen, mostly in the shops of the Neumarkt centre. I was sick with the flu from 3 to 14 November and gave a doctor's certificate on the second day. My employer paid nothing for these days and told me that sick pay starts only after one year. I started on 1 March 2025.\n\nIs this correct? My personnel number is OK-20931.\n\nBest regards,\nChinedu Nwachukwu-Eze\n+41 78 634 51 09"
+  ],
+  "expected": [
+    {
+      "text": "Hutter",
+      "type": "PERSON"
+    },
+    {
+      "text": "Chinedu Nwachukwu-Eze",
+      "type": "PERSON"
+    },
+    {
+      "text": "Ostklar AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "St. Gallen",
+      "type": "CITY"
+    },
+    {
+      "text": "Neumarkt",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "14 November",
+      "type": "DATE"
+    },
+    {
+      "text": "1 March 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "OK-20931",
+      "type": "CUSTOMER_NUMBER"
+    },
+    {
+      "text": "+41 78 634 51 09",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 37,
+        "end": 43,
+        "text": "Hutter",
+        "type": "PERSON"
+      },
+      {
+        "start": 57,
+        "end": 78,
+        "text": "Chinedu Nwachukwu-Eze",
+        "type": "PERSON"
+      },
+      {
+        "start": 104,
+        "end": 114,
+        "text": "Ostklar AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 118,
+        "end": 128,
+        "text": "St. Gallen",
+        "type": "CITY"
+      },
+      {
+        "start": 157,
+        "end": 165,
+        "text": "Neumarkt",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 208,
+        "end": 219,
+        "text": "14 November",
+        "type": "DATE"
+      },
+      {
+        "start": 378,
+        "end": 390,
+        "text": "1 March 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 433,
+        "end": 441,
+        "text": "OK-20931",
+        "type": "CUSTOMER_NUMBER"
+      },
+      {
+        "start": 458,
+        "end": 479,
+        "text": "Chinedu Nwachukwu-Eze",
+        "type": "PERSON"
+      },
+      {
+        "start": 480,
+        "end": 496,
+        "text": "+41 78 634 51 09",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

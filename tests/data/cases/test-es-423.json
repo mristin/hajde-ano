@@ -1,0 +1,197 @@
+{
+  "name": "test-es-423",
+  "description": "Family reunification application blocked by insufficient income from temp work, Spanish letter to migration office, family surname. Written by hand, all data is fictional.",
+  "documents": [
+    "Asesoría jurídica para migrantes – Rechtsberatungsstelle Bärn\nLaupenstrasse 37, 3008 Bern\n\nAmt für Bevölkerungsdienste, Migrationsdienst des Kantons Bern\nOstermundigenstrasse 99B\n3006 Bern\n\nBern, 6 de mayo de 2025\n\nRef.: Reagrupación familiar – familia Sangucho\nSu expediente: MIDI 2025/0884-SA\n\nSeñoras y señores:\n\nLes remitimos, traducidos al alemán y en original, los documentos de la familia Sangucho. El Sr. Sangucho trabaja desde hace 19 meses como operario de almacén por medio de la agencia Mittelland Jobs AG, actualmente en misión en Bösingen, con un ingreso medio de CHF 4'380.– netos al mes.\n\nEn su carta del 14.04.2025 consideran que un empleo temporal no es estable. Les adjuntamos la confirmación de la agencia de que la misión es por tiempo indefinido.\n\nAtentamente,\nMirjam Tschanz, asesora"
+  ],
+  "expected": [
+    {
+      "text": "Rechtsberatungsstelle Bärn",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Laupenstrasse 37",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "3008",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Bern",
+      "type": "CITY"
+    },
+    {
+      "text": "Amt für Bevölkerungsdienste",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "Migrationsdienst des Kantons Bern",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "Ostermundigenstrasse 99B",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "3006",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "6 de mayo de 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Sangucho",
+      "type": "FAMILY"
+    },
+    {
+      "text": "MIDI 2025/0884-SA",
+      "type": "CASE_NUMBER"
+    },
+    {
+      "text": "Mittelland Jobs AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Bösingen",
+      "type": "CITY"
+    },
+    {
+      "text": "CHF 4'380.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "14.04.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Mirjam Tschanz",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 35,
+        "end": 61,
+        "text": "Rechtsberatungsstelle Bärn",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 62,
+        "end": 78,
+        "text": "Laupenstrasse 37",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 80,
+        "end": 84,
+        "text": "3008",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 85,
+        "end": 89,
+        "text": "Bern",
+        "type": "CITY"
+      },
+      {
+        "start": 91,
+        "end": 118,
+        "text": "Amt für Bevölkerungsdienste",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 120,
+        "end": 153,
+        "text": "Migrationsdienst des Kantons Bern",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 154,
+        "end": 178,
+        "text": "Ostermundigenstrasse 99B",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 179,
+        "end": 183,
+        "text": "3006",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 184,
+        "end": 188,
+        "text": "Bern",
+        "type": "CITY"
+      },
+      {
+        "start": 190,
+        "end": 194,
+        "text": "Bern",
+        "type": "CITY"
+      },
+      {
+        "start": 196,
+        "end": 213,
+        "text": "6 de mayo de 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 253,
+        "end": 261,
+        "text": "Sangucho",
+        "type": "FAMILY"
+      },
+      {
+        "start": 277,
+        "end": 294,
+        "text": "MIDI 2025/0884-SA",
+        "type": "CASE_NUMBER"
+      },
+      {
+        "start": 396,
+        "end": 404,
+        "text": "Sangucho",
+        "type": "FAMILY"
+      },
+      {
+        "start": 413,
+        "end": 421,
+        "text": "Sangucho",
+        "type": "FAMILY"
+      },
+      {
+        "start": 499,
+        "end": 517,
+        "text": "Mittelland Jobs AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 544,
+        "end": 552,
+        "text": "Bösingen",
+        "type": "CITY"
+      },
+      {
+        "start": 578,
+        "end": 589,
+        "text": "CHF 4'380.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 621,
+        "end": 631,
+        "text": "14.04.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 783,
+        "end": 797,
+        "text": "Mirjam Tschanz",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

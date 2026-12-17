@@ -1,0 +1,53 @@
+{
+  "name": "test-en-240",
+  "description": "Very short SMS from hotel cleaner reporting a needle-stick injury, Reinigung, English. Written by hand, all data is fictional.",
+  "documents": [
+    "Ms Baumann its Marisol, i got a needle in my finger cleaning room 214 at Hotel Uferweg Rorschach, they say go to doctor alone and pay myself?? 078 117 26 93"
+  ],
+  "expected": [
+    {
+      "text": "Baumann",
+      "type": "PERSON"
+    },
+    {
+      "text": "Marisol",
+      "type": "PERSON"
+    },
+    {
+      "text": "Hotel Uferweg Rorschach",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "078 117 26 93",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 3,
+        "end": 10,
+        "text": "Baumann",
+        "type": "PERSON"
+      },
+      {
+        "start": 15,
+        "end": 22,
+        "text": "Marisol",
+        "type": "PERSON"
+      },
+      {
+        "start": 73,
+        "end": 96,
+        "text": "Hotel Uferweg Rorschach",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 143,
+        "end": 156,
+        "text": "078 117 26 93",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

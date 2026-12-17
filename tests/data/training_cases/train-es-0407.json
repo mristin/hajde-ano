@@ -1,0 +1,133 @@
+{
+  "name": "train-es-0407",
+  "description": "E-mail from a temp worker to a union about the agency withholding wages after a mission ended early, cleaning, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "De: marisol.quinde88@gmail.com\nPara: info@unia-ge.ch\nAsunto: agencia no me paga la ultima semana\n\nBuenos días,\n\nme llamo Marisol Quinde Ayala, trabajé por la agencia Intérim Salève Placement SA en la limpieza de oficinas de la Banque Rhodanienne en Carouge. El 4 de julio el jefe de equipo, un señor Pittet, me dijo que ya no viniera. La agencia dice que la misión terminó y que no me deben nada, pero trabajé 31 horas esa semana (unos CHF 830). Tampoco me dieron el preaviso de dos días.\n\nTengo permiso L y necesito el certificado de trabajo para el Office cantonal de la population et des migrations.\n\nGracias,\nMarisol\n079 553 07 12"
+  ],
+  "expected": [
+    {
+      "text": "marisol.quinde88@gmail.com",
+      "type": "EMAIL"
+    },
+    {
+      "text": "info@unia-ge.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "Marisol Quinde Ayala",
+      "type": "PERSON"
+    },
+    {
+      "text": "Intérim Salève Placement SA",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Banque Rhodanienne",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Carouge",
+      "type": "CITY"
+    },
+    {
+      "text": "4 de julio",
+      "type": "DATE"
+    },
+    {
+      "text": "Pittet",
+      "type": "PERSON"
+    },
+    {
+      "text": "CHF 830",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Office cantonal de la population et des migrations",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "Marisol",
+      "type": "PERSON"
+    },
+    {
+      "text": "079 553 07 12",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 4,
+        "end": 30,
+        "text": "marisol.quinde88@gmail.com",
+        "type": "EMAIL"
+      },
+      {
+        "start": 37,
+        "end": 52,
+        "text": "info@unia-ge.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 121,
+        "end": 141,
+        "text": "Marisol Quinde Ayala",
+        "type": "PERSON"
+      },
+      {
+        "start": 166,
+        "end": 193,
+        "text": "Intérim Salève Placement SA",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 227,
+        "end": 245,
+        "text": "Banque Rhodanienne",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 249,
+        "end": 256,
+        "text": "Carouge",
+        "type": "CITY"
+      },
+      {
+        "start": 261,
+        "end": 271,
+        "text": "4 de julio",
+        "type": "DATE"
+      },
+      {
+        "start": 300,
+        "end": 306,
+        "text": "Pittet",
+        "type": "PERSON"
+      },
+      {
+        "start": 436,
+        "end": 443,
+        "text": "CHF 830",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 551,
+        "end": 601,
+        "text": "Office cantonal de la population et des migrations",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 613,
+        "end": 620,
+        "text": "Marisol",
+        "type": "PERSON"
+      },
+      {
+        "start": 621,
+        "end": 634,
+        "text": "079 553 07 12",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

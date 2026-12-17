@@ -1,0 +1,143 @@
+{
+  "name": "train-es-0232",
+  "description": "Spanish worker's e-mail to his union about a relapse of an old accident, Logistik, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "De: txema.urrutia@gmx.ch\nPara: Syna Biel/Bienne\nFecha: 10 de marzo de 2025\nAsunto: recaída\n\nHola Sr. Aeschlimann,\n\nsoy José María Urrutia, nos vimos en 2022 por lo del accidente en el muelle de carga de Seeland Distribution SA. Ahora otra vez me duele mucho la rodilla operada y el traumatólogo del Spitalzentrum Biel me ha dado la baja desde el 3 de marzo. Dice que es una recaída del mismo accidente.\n\nMi jefe nuevo dice que eso no es asunto de la empresa porque fue hace tres años y que lo pague la caja de enfermedad. ¿Tengo que avisar a la Suva yo mismo? El número del caso antiguo era 05.71294.22.8.\n\nUn saludo,\nTxema (José María) Urrutia\n032 341 08 56"
+  ],
+  "expected": [
+    {
+      "text": "txema.urrutia@gmx.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "Syna Biel/Bienne",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "10 de marzo de 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Aeschlimann",
+      "type": "PERSON"
+    },
+    {
+      "text": "José María Urrutia",
+      "type": "PERSON"
+    },
+    {
+      "text": "Seeland Distribution SA",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Spitalzentrum Biel",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "3 de marzo",
+      "type": "DATE"
+    },
+    {
+      "text": "Suva",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "05.71294.22.8",
+      "type": "CASE_NUMBER"
+    },
+    {
+      "text": "Txema",
+      "type": "PERSON"
+    },
+    {
+      "text": "Urrutia",
+      "type": "PERSON"
+    },
+    {
+      "text": "032 341 08 56",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 4,
+        "end": 24,
+        "text": "txema.urrutia@gmx.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 31,
+        "end": 47,
+        "text": "Syna Biel/Bienne",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 55,
+        "end": 74,
+        "text": "10 de marzo de 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 101,
+        "end": 112,
+        "text": "Aeschlimann",
+        "type": "PERSON"
+      },
+      {
+        "start": 119,
+        "end": 137,
+        "text": "José María Urrutia",
+        "type": "PERSON"
+      },
+      {
+        "start": 203,
+        "end": 226,
+        "text": "Seeland Distribution SA",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 299,
+        "end": 317,
+        "text": "Spitalzentrum Biel",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 346,
+        "end": 356,
+        "text": "3 de marzo",
+        "type": "DATE"
+      },
+      {
+        "start": 545,
+        "end": 549,
+        "text": "Suva",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 591,
+        "end": 604,
+        "text": "05.71294.22.8",
+        "type": "CASE_NUMBER"
+      },
+      {
+        "start": 618,
+        "end": 623,
+        "text": "Txema",
+        "type": "PERSON"
+      },
+      {
+        "start": 637,
+        "end": 644,
+        "text": "Urrutia",
+        "type": "PERSON"
+      },
+      {
+        "start": 645,
+        "end": 658,
+        "text": "032 341 08 56",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

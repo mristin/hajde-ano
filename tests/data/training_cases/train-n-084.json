@@ -1,0 +1,128 @@
+{
+  "name": "train-n-084",
+  "description": "Supervisor SMS announcing a fine for lateness and advice note, two documents, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "Von: Dispo Hub Rothrist\n\"Hallo Bilal, du bist heute 25 min zu spät. Gemäss Reglement Fr. 50.- Busse, wird vom Lohn abgezogen. Das ist das 3. Mal. Gruss Sven\"",
+    "Kurznotiz, 27.05.2025: Herr Bilal Haidari (Paketsortierer, Rothrist, angestellt bei QuickParcel Mittelland AG) zeigt SMS seines Teamleiters Sven Gerhard. Bussen für Verspätungen wurden bereits im März und April abgezogen (je Fr. 50.-). Ein Reglement hat er nie erhalten, unterschrieben hat er nur einen Arbeitsvertrag auf Abruf.\n\nHinweis: Lohnabzüge als Disziplinarbusse nur zulässig, wenn schriftlich vereinbart, verhältnismässig und zugunsten eines Fonds. Rückforderung Fr. 150.- empfohlen. Brief an HR, z. Hd. Frau Tamara Zehnder."
+  ],
+  "expected": [
+    {
+      "text": "Rothrist",
+      "type": "CITY"
+    },
+    {
+      "text": "Bilal",
+      "type": "PERSON"
+    },
+    {
+      "text": "Fr. 50.-",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Sven",
+      "type": "PERSON"
+    },
+    {
+      "text": "27.05.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Bilal Haidari",
+      "type": "PERSON"
+    },
+    {
+      "text": "QuickParcel Mittelland AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Sven Gerhard",
+      "type": "PERSON"
+    },
+    {
+      "text": "Fr. 150.-",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Tamara Zehnder",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 15,
+        "end": 23,
+        "text": "Rothrist",
+        "type": "CITY"
+      },
+      {
+        "start": 31,
+        "end": 36,
+        "text": "Bilal",
+        "type": "PERSON"
+      },
+      {
+        "start": 85,
+        "end": 93,
+        "text": "Fr. 50.-",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 152,
+        "end": 156,
+        "text": "Sven",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 11,
+        "end": 21,
+        "text": "27.05.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 28,
+        "end": 41,
+        "text": "Bilal Haidari",
+        "type": "PERSON"
+      },
+      {
+        "start": 59,
+        "end": 67,
+        "text": "Rothrist",
+        "type": "CITY"
+      },
+      {
+        "start": 84,
+        "end": 109,
+        "text": "QuickParcel Mittelland AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 140,
+        "end": 152,
+        "text": "Sven Gerhard",
+        "type": "PERSON"
+      },
+      {
+        "start": 225,
+        "end": 233,
+        "text": "Fr. 50.-",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 472,
+        "end": 481,
+        "text": "Fr. 150.-",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 518,
+        "end": 532,
+        "text": "Tamara Zehnder",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

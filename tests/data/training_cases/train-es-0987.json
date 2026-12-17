@@ -1,0 +1,83 @@
+{
+  "name": "train-es-0987",
+  "description": "Short SMS from counsellor to worker confirming the police report appointment, cleaning, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Hola Fernanda, confirmado: mañana 11.02. a las 14:00 en la Stadtpolizei Winterthur, Obertor 17. Lleva los mensajes de la Sra. Imhof con las amenazas impresos y tu permiso. Te espero en la entrada. Saludos, Rebeca (Solidara Winterthur)"
+  ],
+  "expected": [
+    {
+      "text": "Fernanda",
+      "type": "PERSON"
+    },
+    {
+      "text": "11.02.",
+      "type": "DATE"
+    },
+    {
+      "text": "Stadtpolizei Winterthur",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "Obertor 17",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "Imhof",
+      "type": "PERSON"
+    },
+    {
+      "text": "Rebeca",
+      "type": "PERSON"
+    },
+    {
+      "text": "Solidara Winterthur",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 5,
+        "end": 13,
+        "text": "Fernanda",
+        "type": "PERSON"
+      },
+      {
+        "start": 34,
+        "end": 40,
+        "text": "11.02.",
+        "type": "DATE"
+      },
+      {
+        "start": 59,
+        "end": 82,
+        "text": "Stadtpolizei Winterthur",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 84,
+        "end": 94,
+        "text": "Obertor 17",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 126,
+        "end": 131,
+        "text": "Imhof",
+        "type": "PERSON"
+      },
+      {
+        "start": 206,
+        "end": 212,
+        "text": "Rebeca",
+        "type": "PERSON"
+      },
+      {
+        "start": 214,
+        "end": 233,
+        "text": "Solidara Winterthur",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

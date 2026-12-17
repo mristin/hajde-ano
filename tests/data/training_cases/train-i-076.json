@@ -1,0 +1,53 @@
+{
+  "name": "train-i-076",
+  "description": "Very short SMS about locks changed on a staff room, French, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "Mme Gilliéron, ils ont changé la serrure de ma chambre pendant mon service. Mes affaires sont dans le garage du Relais de la Sarraz. Je dors chez Abdou ce soir. Amadou"
+  ],
+  "expected": [
+    {
+      "text": "Gilliéron",
+      "type": "PERSON"
+    },
+    {
+      "text": "Relais de la Sarraz",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Abdou",
+      "type": "PERSON"
+    },
+    {
+      "text": "Amadou",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 4,
+        "end": 13,
+        "text": "Gilliéron",
+        "type": "PERSON"
+      },
+      {
+        "start": 112,
+        "end": 131,
+        "text": "Relais de la Sarraz",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 146,
+        "end": 151,
+        "text": "Abdou",
+        "type": "PERSON"
+      },
+      {
+        "start": 161,
+        "end": 167,
+        "text": "Amadou",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

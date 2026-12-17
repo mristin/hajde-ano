@@ -1,0 +1,102 @@
+{
+  "name": "test-c-162",
+  "description": "Female picker paid less than a male colleague for the same work, Logistik, Kriens. Written by hand, all data is fictional.",
+  "documents": [
+    "Von: boglarka.nemeth@example.com\nBetreff: Lohn Frauen und Männer\n\nGuten Tag\nIch arbeite seit 2023 als Kommissioniererin bei der Krienser Logistikpark AG. Alle machen die gleiche Arbeit: Ware scannen, kommissionieren, Paletten wickeln. Durch Zufall habe ich die Lohnabrechnung von meinem Kollegen Attila gesehen: Er bekommt CHF 26.40 pro Stunde, ich CHF 23.90. Er ist erst seit 2024 da, also kürzer als ich. Die Schichtleiterin, Frau Portmann, sagt, Männer bekommen eine „Hebezulage“. Aber wir heben genau gleich viel.\nIst das erlaubt?\nBoglárka Németh",
+    "Antwort der Beraterin: Liebe Frau Németh, das sieht nach Lohndiskriminierung aufgrund des Geschlechts aus. Sie müssen die Diskriminierung nur glaubhaft machen; dann muss die Arbeitgeberin beweisen, dass es sachliche Gründe gibt. Das Schlichtungsverfahren ist kostenlos. Bitte bringen Sie Ihre Lohnabrechnungen und, wenn möglich, eine Kopie der Abrechnung von Attila mit."
+  ],
+  "expected": [
+    {
+      "text": "boglarka.nemeth@example.com",
+      "type": "EMAIL"
+    },
+    {
+      "text": "Krienser Logistikpark AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Attila",
+      "type": "PERSON"
+    },
+    {
+      "text": "CHF 26.40",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 23.90",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Portmann",
+      "type": "PERSON"
+    },
+    {
+      "text": "Boglárka Németh",
+      "type": "PERSON"
+    },
+    {
+      "text": "Németh",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 5,
+        "end": 32,
+        "text": "boglarka.nemeth@example.com",
+        "type": "EMAIL"
+      },
+      {
+        "start": 128,
+        "end": 152,
+        "text": "Krienser Logistikpark AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 296,
+        "end": 302,
+        "text": "Attila",
+        "type": "PERSON"
+      },
+      {
+        "start": 323,
+        "end": 332,
+        "text": "CHF 26.40",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 349,
+        "end": 358,
+        "text": "CHF 23.90",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 433,
+        "end": 441,
+        "text": "Portmann",
+        "type": "PERSON"
+      },
+      {
+        "start": 535,
+        "end": 550,
+        "text": "Boglárka Németh",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 34,
+        "end": 40,
+        "text": "Németh",
+        "type": "PERSON"
+      },
+      {
+        "start": 359,
+        "end": 365,
+        "text": "Attila",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

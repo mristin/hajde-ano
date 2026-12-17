@@ -1,0 +1,103 @@
+{
+  "name": "test-es-184",
+  "description": "E-mail of a kitchen worker about bedbugs in her staff room, Montreux, Gastro, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Bonjour / Buenos días:\n\nSoy Ainhoa Arrizabalaga, trabajo en la cocina del Hôtel des Jonquilles Belle-Rive en Montreux y vivo en una chambre de personnel en la Rue de la Gare 30. Desde hace dos semanas tengo picaduras: son chinches. Se lo dije al intendente, M. Sandoz, el 8 de julio y me dio un spray. Ahora mi compañera también tiene. ¿Puedo dejar de pagar los CHF 420 de la habitación hasta que fumiguen?\n\nGracias\nAinhoa\n+41 78 230 91 54"
+  ],
+  "expected": [
+    {
+      "text": "Ainhoa Arrizabalaga",
+      "type": "PERSON"
+    },
+    {
+      "text": "Hôtel des Jonquilles Belle-Rive",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Montreux",
+      "type": "CITY"
+    },
+    {
+      "text": "Rue de la Gare 30",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "Sandoz",
+      "type": "PERSON"
+    },
+    {
+      "text": "8 de julio",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 420",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Ainhoa",
+      "type": "PERSON"
+    },
+    {
+      "text": "+41 78 230 91 54",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 28,
+        "end": 47,
+        "text": "Ainhoa Arrizabalaga",
+        "type": "PERSON"
+      },
+      {
+        "start": 74,
+        "end": 105,
+        "text": "Hôtel des Jonquilles Belle-Rive",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 109,
+        "end": 117,
+        "text": "Montreux",
+        "type": "CITY"
+      },
+      {
+        "start": 159,
+        "end": 176,
+        "text": "Rue de la Gare 30",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 261,
+        "end": 267,
+        "text": "Sandoz",
+        "type": "PERSON"
+      },
+      {
+        "start": 272,
+        "end": 282,
+        "text": "8 de julio",
+        "type": "DATE"
+      },
+      {
+        "start": 362,
+        "end": 369,
+        "text": "CHF 420",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 416,
+        "end": 422,
+        "text": "Ainhoa",
+        "type": "PERSON"
+      },
+      {
+        "start": 423,
+        "end": 439,
+        "text": "+41 78 230 91 54",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

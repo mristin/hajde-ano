@@ -1,0 +1,208 @@
+{
+  "name": "train-es-0816",
+  "description": "Spanish couple working as caretakers of a villa, dismissal and eviction from service flat, lawyer letter in Spanish translation. Written by hand, all data is fictional.",
+  "documents": [
+    "Bufete Zimmerli & Partner, abogados\nSeestrasse 310, 8810 Horgen\n\nTraducción del alemán\n\nHorgen, 30 de septiembre de 2024\n\nA los esposos Lozano Ferrer\nVilla Seeblickweg 7\n8802 Kilchberg\n\nEn nombre de nuestro mandante, el Sr. Urs-Peter Dällenbach, les comunicamos la terminación de la relación laboral como cuidadores de la casa con efecto al 31.12.2024. El piso de servicio en el sótano de la villa deberá desalojarse a la misma fecha.\n\nAtentamente,\nlic. iur. Rahel Zimmerli",
+    "Nota Unia Zürich, 07.10.2024: Los esposos Lozano Ferrer (él jardinero, ella limpieza y cocina) llevan 11 años en la villa. Sueldo conjunto CHF 5'900.–, piso descontado CHF 1'200.–. Preaviso de 3 meses correcto para el trabajo. Piso: contrato mixto; revisar protección contra rescisión y prórroga ante la Schlichtungsbehörde Horgen."
+  ],
+  "expected": [
+    {
+      "text": "Zimmerli & Partner",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Seestrasse 310",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "8810",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Horgen",
+      "type": "CITY"
+    },
+    {
+      "text": "30 de septiembre de 2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Lozano Ferrer",
+      "type": "FAMILY"
+    },
+    {
+      "text": "Seeblickweg 7",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "8802",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Kilchberg",
+      "type": "CITY"
+    },
+    {
+      "text": "Urs-Peter Dällenbach",
+      "type": "PERSON"
+    },
+    {
+      "text": "31.12.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Rahel Zimmerli",
+      "type": "PERSON"
+    },
+    {
+      "text": "Unia",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Zürich",
+      "type": "CITY"
+    },
+    {
+      "text": "07.10.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 5'900.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 1'200.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Schlichtungsbehörde Horgen",
+      "type": "GOVERNMENT_AGENCY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 7,
+        "end": 25,
+        "text": "Zimmerli & Partner",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 36,
+        "end": 50,
+        "text": "Seestrasse 310",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 52,
+        "end": 56,
+        "text": "8810",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 57,
+        "end": 63,
+        "text": "Horgen",
+        "type": "CITY"
+      },
+      {
+        "start": 88,
+        "end": 94,
+        "text": "Horgen",
+        "type": "CITY"
+      },
+      {
+        "start": 96,
+        "end": 120,
+        "text": "30 de septiembre de 2024",
+        "type": "DATE"
+      },
+      {
+        "start": 136,
+        "end": 149,
+        "text": "Lozano Ferrer",
+        "type": "FAMILY"
+      },
+      {
+        "start": 156,
+        "end": 169,
+        "text": "Seeblickweg 7",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 170,
+        "end": 174,
+        "text": "8802",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 175,
+        "end": 184,
+        "text": "Kilchberg",
+        "type": "CITY"
+      },
+      {
+        "start": 224,
+        "end": 244,
+        "text": "Urs-Peter Dällenbach",
+        "type": "PERSON"
+      },
+      {
+        "start": 341,
+        "end": 351,
+        "text": "31.12.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 459,
+        "end": 473,
+        "text": "Rahel Zimmerli",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 5,
+        "end": 9,
+        "text": "Unia",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 10,
+        "end": 16,
+        "text": "Zürich",
+        "type": "CITY"
+      },
+      {
+        "start": 18,
+        "end": 28,
+        "text": "07.10.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 42,
+        "end": 55,
+        "text": "Lozano Ferrer",
+        "type": "FAMILY"
+      },
+      {
+        "start": 139,
+        "end": 150,
+        "text": "CHF 5'900.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 168,
+        "end": 179,
+        "text": "CHF 1'200.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 304,
+        "end": 330,
+        "text": "Schlichtungsbehörde Horgen",
+        "type": "GOVERNMENT_AGENCY"
+      }
+    ]
+  ]
+}

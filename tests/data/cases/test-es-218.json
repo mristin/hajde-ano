@@ -1,0 +1,173 @@
+{
+  "name": "test-es-218",
+  "description": "Couple both working for a delivery company, husband injured, employer demands repayment of advance, letter, Logistik, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Ginebra, 9 de diciembre de 2024\n\nExpress Léman Livraisons SA\nRoute des Jeunes 59\n1227 Carouge\n\nAsunto: Los esposos Saavedra – anticipo de salario y prestaciones de la Suva\n\nSeñora, señor:\n\nNos dirigimos a ustedes en nombre de los esposos Saavedra, ambos repartidores en su empresa. Tras el accidente de tráfico del marido del 11 de octubre de 2024, ustedes le adelantaron CHF 2'000.– a cuenta de las indemnizaciones de la Suva. Ahora pretenden descontar esa suma, en una sola vez, del salario de su esposa, que no es parte de esa deuda.\n\nEsta compensación no es admisible: el anticipo solo puede compensarse con las indemnizaciones que la Suva pague al propio asegurado, y siempre respetando el mínimo vital.\n\nLes rogamos devolver a la Sra. Saavedra la suma retenida en su nómina de noviembre (CHF 2'000.–) hasta el 20 de diciembre de 2024.\n\nAtentamente,\nAna Belén Ortuño\nSyndicat Unia Genève"
+  ],
+  "expected": [
+    {
+      "text": "Ginebra",
+      "type": "CITY"
+    },
+    {
+      "text": "9 de diciembre de 2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Express Léman Livraisons SA",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Route des Jeunes 59",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "1227",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Carouge",
+      "type": "CITY"
+    },
+    {
+      "text": "Saavedra",
+      "type": "FAMILY"
+    },
+    {
+      "text": "Suva",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "11 de octubre de 2024",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 2'000.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "20 de diciembre de 2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Ana Belén Ortuño",
+      "type": "PERSON"
+    },
+    {
+      "text": "Syndicat Unia Genève",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 7,
+        "text": "Ginebra",
+        "type": "CITY"
+      },
+      {
+        "start": 9,
+        "end": 31,
+        "text": "9 de diciembre de 2024",
+        "type": "DATE"
+      },
+      {
+        "start": 33,
+        "end": 60,
+        "text": "Express Léman Livraisons SA",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 61,
+        "end": 80,
+        "text": "Route des Jeunes 59",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 81,
+        "end": 85,
+        "text": "1227",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 86,
+        "end": 93,
+        "text": "Carouge",
+        "type": "CITY"
+      },
+      {
+        "start": 115,
+        "end": 123,
+        "text": "Saavedra",
+        "type": "FAMILY"
+      },
+      {
+        "start": 167,
+        "end": 171,
+        "text": "Suva",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 238,
+        "end": 246,
+        "text": "Saavedra",
+        "type": "FAMILY"
+      },
+      {
+        "start": 326,
+        "end": 347,
+        "text": "11 de octubre de 2024",
+        "type": "DATE"
+      },
+      {
+        "start": 372,
+        "end": 383,
+        "text": "CHF 2'000.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 422,
+        "end": 426,
+        "text": "Suva",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 639,
+        "end": 643,
+        "text": "Suva",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 741,
+        "end": 749,
+        "text": "Saavedra",
+        "type": "FAMILY"
+      },
+      {
+        "start": 794,
+        "end": 805,
+        "text": "CHF 2'000.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 816,
+        "end": 839,
+        "text": "20 de diciembre de 2024",
+        "type": "DATE"
+      },
+      {
+        "start": 855,
+        "end": 871,
+        "text": "Ana Belén Ortuño",
+        "type": "PERSON"
+      },
+      {
+        "start": 872,
+        "end": 892,
+        "text": "Syndicat Unia Genève",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

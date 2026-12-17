@@ -1,0 +1,229 @@
+{
+  "name": "train-m-098",
+  "description": "Three documents: advice note, union letter and contractor reply about change of subcontractor at a hospital, Reinigung. Written by hand, all data is fictional.",
+  "documents": [
+    "Beratungsnotiz Unia Thurgau, 10.03.2025\n\nFrau Zinaida Melnyk und weitere elf Reinigerinnen des Spitals Münsterlingen berichten, dass die bisherige Arbeitgeberin Sauberwerk Bodensee GmbH den Auftrag per 31.03.2025 verliert. Die Nachfolgerin, die Novapura AG, biete ihnen nur Stundenlohnverträge mit tieferem Lohn und ohne garantierte Stunden an.",
+    "Unia Thurgau\nKathrin Eggenberger\n\nAn die Novapura AG, z. Hd. Herrn Severin Gmür\n\nFrauenfeld, 12.03.2025\n\nSehr geehrter Herr Gmür\n\nDie Mitarbeitenden der Sauberwerk Bodensee GmbH im Spital Münsterlingen werden gemäss GAV Reinigung zu den bisherigen Bedingungen weiterbeschäftigt oder erhalten eine Entschädigung. Wir bitten Sie um ein Gespräch bis 20.03.2025.\n\nFreundliche Grüsse\nKathrin Eggenberger",
+    "Sehr geehrte Frau Eggenberger\n\nWir sind bereit, alle Mitarbeitenden zu übernehmen, allerdings mit Monatslohn ab CHF 3'900.– bei 100 %. Termin am 18.03.2025 um 10 Uhr in Frauenfeld möglich.\n\nS. Gmür"
+  ],
+  "expected": [
+    {
+      "text": "Unia Thurgau",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "10.03.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Zinaida Melnyk",
+      "type": "PERSON"
+    },
+    {
+      "text": "Spitals Münsterlingen",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Sauberwerk Bodensee GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "31.03.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Novapura AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Kathrin Eggenberger",
+      "type": "PERSON"
+    },
+    {
+      "text": "Severin Gmür",
+      "type": "PERSON"
+    },
+    {
+      "text": "Frauenfeld",
+      "type": "CITY"
+    },
+    {
+      "text": "12.03.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Gmür",
+      "type": "PERSON"
+    },
+    {
+      "text": "Spital Münsterlingen",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "20.03.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Eggenberger",
+      "type": "PERSON"
+    },
+    {
+      "text": "CHF 3'900.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "18.03.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "S. Gmür",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 15,
+        "end": 27,
+        "text": "Unia Thurgau",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 29,
+        "end": 39,
+        "text": "10.03.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 46,
+        "end": 60,
+        "text": "Zinaida Melnyk",
+        "type": "PERSON"
+      },
+      {
+        "start": 95,
+        "end": 116,
+        "text": "Spitals Münsterlingen",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 161,
+        "end": 185,
+        "text": "Sauberwerk Bodensee GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 202,
+        "end": 212,
+        "text": "31.03.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 245,
+        "end": 256,
+        "text": "Novapura AG",
+        "type": "ORGANIZATION"
+      }
+    ],
+    [
+      {
+        "start": 0,
+        "end": 12,
+        "text": "Unia Thurgau",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 13,
+        "end": 32,
+        "text": "Kathrin Eggenberger",
+        "type": "PERSON"
+      },
+      {
+        "start": 41,
+        "end": 52,
+        "text": "Novapura AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 67,
+        "end": 79,
+        "text": "Severin Gmür",
+        "type": "PERSON"
+      },
+      {
+        "start": 81,
+        "end": 91,
+        "text": "Frauenfeld",
+        "type": "CITY"
+      },
+      {
+        "start": 93,
+        "end": 103,
+        "text": "12.03.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 124,
+        "end": 128,
+        "text": "Gmür",
+        "type": "PERSON"
+      },
+      {
+        "start": 153,
+        "end": 177,
+        "text": "Sauberwerk Bodensee GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 181,
+        "end": 201,
+        "text": "Spital Münsterlingen",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 347,
+        "end": 357,
+        "text": "20.03.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 379,
+        "end": 398,
+        "text": "Kathrin Eggenberger",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 18,
+        "end": 29,
+        "text": "Eggenberger",
+        "type": "PERSON"
+      },
+      {
+        "start": 112,
+        "end": 123,
+        "text": "CHF 3'900.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 145,
+        "end": 155,
+        "text": "18.03.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 169,
+        "end": 179,
+        "text": "Frauenfeld",
+        "type": "CITY"
+      },
+      {
+        "start": 190,
+        "end": 197,
+        "text": "S. Gmür",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

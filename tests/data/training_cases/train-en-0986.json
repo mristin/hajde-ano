@@ -1,0 +1,280 @@
+{
+  "name": "train-en-0986",
+  "description": "Lawyer letter to an employer demanding correct transfer of seized wages to the debt collection office, cleaning, English with employer reply. Written by hand, all data is fictional.",
+  "documents": [
+    "Advokatur Rheinsprung\nlic. iur. Fabienne Oeschger-Tanner\nRheinsprung 6, 4051 Basel\n\nRegistered mail\nPureLine Gebäudereinigung GmbH\nMr Yannick Strub\nGüterstrasse 140, 4053 Basel\n\nBasel, 7 March 2025\n\nYour employee Ms Amina Bello-Okonkwo\n\nDear Mr Strub,\n\nI represent Ms Bello-Okonkwo. Since November 2024 you have deducted CHF 520 per month from her wage, referring to the wage seizure of the Betreibungsamt Basel-Landschaft (seizure no. 21-084456). According to the office, none of these amounts was ever received.\n\nI request proof of the transfers or payment of CHF 2,080 to the office by 21 March 2025. Otherwise my client will file a criminal complaint for misappropriation (Art. 138 StGB).\n\nYours sincerely\nF. Oeschger-Tanner",
+    "PureLine Gebäudereinigung GmbH\n\nDear Ms Oeschger,\nthe deductions were kept back because our accountant left in December. We transferred CHF 2,080 today to IBAN CH47 0076 9016 1110 9284 3 of the Betreibungsamt. Sorry for the delay.\nY. Strub, 12.03.2025"
+  ],
+  "expected": [
+    {
+      "text": "Advokatur Rheinsprung",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Fabienne Oeschger-Tanner",
+      "type": "PERSON"
+    },
+    {
+      "text": "Rheinsprung 6",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "4051",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Basel",
+      "type": "CITY"
+    },
+    {
+      "text": "PureLine Gebäudereinigung GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Yannick Strub",
+      "type": "PERSON"
+    },
+    {
+      "text": "Güterstrasse 140",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "4053",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "7 March 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Amina Bello-Okonkwo",
+      "type": "PERSON"
+    },
+    {
+      "text": "Strub",
+      "type": "PERSON"
+    },
+    {
+      "text": "Bello-Okonkwo",
+      "type": "PERSON"
+    },
+    {
+      "text": "CHF 520",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Betreibungsamt Basel-Landschaft",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "21-084456",
+      "type": "DEBT_COLLECTION_REF"
+    },
+    {
+      "text": "CHF 2,080",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "21 March 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "F. Oeschger-Tanner",
+      "type": "PERSON"
+    },
+    {
+      "text": "Oeschger",
+      "type": "PERSON"
+    },
+    {
+      "text": "CH47 0076 9016 1110 9284 3",
+      "type": "IBAN"
+    },
+    {
+      "text": "Y. Strub",
+      "type": "PERSON"
+    },
+    {
+      "text": "12.03.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "November 2024",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 21,
+        "text": "Advokatur Rheinsprung",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 32,
+        "end": 56,
+        "text": "Fabienne Oeschger-Tanner",
+        "type": "PERSON"
+      },
+      {
+        "start": 57,
+        "end": 70,
+        "text": "Rheinsprung 6",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 72,
+        "end": 76,
+        "text": "4051",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 77,
+        "end": 82,
+        "text": "Basel",
+        "type": "CITY"
+      },
+      {
+        "start": 100,
+        "end": 130,
+        "text": "PureLine Gebäudereinigung GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 134,
+        "end": 147,
+        "text": "Yannick Strub",
+        "type": "PERSON"
+      },
+      {
+        "start": 148,
+        "end": 164,
+        "text": "Güterstrasse 140",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 166,
+        "end": 170,
+        "text": "4053",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 171,
+        "end": 176,
+        "text": "Basel",
+        "type": "CITY"
+      },
+      {
+        "start": 178,
+        "end": 183,
+        "text": "Basel",
+        "type": "CITY"
+      },
+      {
+        "start": 185,
+        "end": 197,
+        "text": "7 March 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 216,
+        "end": 235,
+        "text": "Amina Bello-Okonkwo",
+        "type": "PERSON"
+      },
+      {
+        "start": 245,
+        "end": 250,
+        "text": "Strub",
+        "type": "PERSON"
+      },
+      {
+        "start": 268,
+        "end": 281,
+        "text": "Bello-Okonkwo",
+        "type": "PERSON"
+      },
+      {
+        "start": 289,
+        "end": 302,
+        "text": "November 2024",
+        "type": "DATE"
+      },
+      {
+        "start": 321,
+        "end": 328,
+        "text": "CHF 520",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 391,
+        "end": 422,
+        "text": "Betreibungsamt Basel-Landschaft",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 436,
+        "end": 445,
+        "text": "21-084456",
+        "type": "DEBT_COLLECTION_REF"
+      },
+      {
+        "start": 562,
+        "end": 571,
+        "text": "CHF 2,080",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 589,
+        "end": 602,
+        "text": "21 March 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 710,
+        "end": 728,
+        "text": "F. Oeschger-Tanner",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 0,
+        "end": 30,
+        "text": "PureLine Gebäudereinigung GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 40,
+        "end": 48,
+        "text": "Oeschger",
+        "type": "PERSON"
+      },
+      {
+        "start": 136,
+        "end": 145,
+        "text": "CHF 2,080",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 160,
+        "end": 186,
+        "text": "CH47 0076 9016 1110 9284 3",
+        "type": "IBAN"
+      },
+      {
+        "start": 231,
+        "end": 239,
+        "text": "Y. Strub",
+        "type": "PERSON"
+      },
+      {
+        "start": 241,
+        "end": 251,
+        "text": "12.03.2025",
+        "type": "DATE"
+      }
+    ]
+  ]
+}

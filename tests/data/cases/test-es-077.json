@@ -1,0 +1,139 @@
+{
+  "name": "test-es-077",
+  "description": "Cleaner's complaint to joint commission about wage below collective agreement, Reinigung, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "A la Comisión Paritaria de la Limpieza de la Suiza alemana\n\nDenuncia\n\nYo, Wendy Carolina Zelaya, nacida el 11.09.1991, domiciliada en Bernstrasse 44, 3400 Burgdorf, trabajo desde el 1 de febrero de 2024 como limpiadora de mantenimiento para Emmental Rein & Pflege GmbH. Mi salario es de CHF 19.50 por hora, aunque el CCT de obligatoriedad general fija para mi categoría un mínimo más alto. Tampoco recibo el 13º salario.\n\nMi encargado, el Sr. Beat Zürcher, me ha dicho que la empresa no es miembro de la asociación y que el CCT no le afecta. Les pido que realicen un control.\n\nAdjunto: contrato, nóminas de febrero a agosto.\n\nBurgdorf, 9 de septiembre de 2024\nWendy C. Zelaya"
+  ],
+  "expected": [
+    {
+      "text": "Comisión Paritaria de la Limpieza de la Suiza alemana",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Wendy Carolina Zelaya",
+      "type": "PERSON"
+    },
+    {
+      "text": "11.09.1991",
+      "type": "DATE_OF_BIRTH"
+    },
+    {
+      "text": "Bernstrasse 44",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "3400",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Burgdorf",
+      "type": "CITY"
+    },
+    {
+      "text": "1 de febrero de 2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Emmental Rein & Pflege GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "CHF 19.50",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Beat Zürcher",
+      "type": "PERSON"
+    },
+    {
+      "text": "9 de septiembre de 2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Wendy C. Zelaya",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 5,
+        "end": 58,
+        "text": "Comisión Paritaria de la Limpieza de la Suiza alemana",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 74,
+        "end": 95,
+        "text": "Wendy Carolina Zelaya",
+        "type": "PERSON"
+      },
+      {
+        "start": 107,
+        "end": 117,
+        "text": "11.09.1991",
+        "type": "DATE_OF_BIRTH"
+      },
+      {
+        "start": 134,
+        "end": 148,
+        "text": "Bernstrasse 44",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 150,
+        "end": 154,
+        "text": "3400",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 155,
+        "end": 163,
+        "text": "Burgdorf",
+        "type": "CITY"
+      },
+      {
+        "start": 182,
+        "end": 202,
+        "text": "1 de febrero de 2024",
+        "type": "DATE"
+      },
+      {
+        "start": 241,
+        "end": 268,
+        "text": "Emmental Rein & Pflege GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 287,
+        "end": 296,
+        "text": "CHF 19.50",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 443,
+        "end": 455,
+        "text": "Beat Zürcher",
+        "type": "PERSON"
+      },
+      {
+        "start": 626,
+        "end": 634,
+        "text": "Burgdorf",
+        "type": "CITY"
+      },
+      {
+        "start": 636,
+        "end": 659,
+        "text": "9 de septiembre de 2024",
+        "type": "DATE"
+      },
+      {
+        "start": 660,
+        "end": 675,
+        "text": "Wendy C. Zelaya",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

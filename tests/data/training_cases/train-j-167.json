@@ -1,0 +1,169 @@
+{
+  "name": "train-j-167",
+  "description": "Payslip complaint with monthly table, warehouse temp worker, Logistik, written in imperfect German. Written by hand, all data is fictional.",
+  "documents": [
+    "An Temp Connect Personal AG\nFiliale Pratteln\nFrau Jessica Brodbeck\n\nPratteln, 11.11.2025\n\nReklamation Lohnabrechnung\n\nGueten Tag Frau Brodbeck\n\nich arbeite über Ihnen als Temporär im Lager Rheinport in Birsfelden seit 18.08.2025. Auf Lohnabrechnung stimmt etwas nicht, ich habe mehr Stunden gemacht als bezahlt:\n\nWoche     Meine Stunden   Bezahlt\nKW 38     46.5            42.0\nKW 39     48.0            42.0\nKW 40     45.0            40.5\nKW 41     47.5            42.0\n\nZusammen 19 Stunden fehlen, à CHF 24.85 = CHF 472.15. Auch Spesen für Schuhe CHF 89.90 nicht bezahlt, obwohl Vorarbeiter Sascha gesagt hat, ich bekomme zurück.\n\nBitte kontrollieren und nachzahlen. Danke.\n\nMit freundliche Grüsse\nVolodymyr Tkachuk\nMitarbeiter-Nr. T-208814\nTel. 076 213 05 98"
+  ],
+  "expected": [
+    {
+      "text": "Temp Connect Personal AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Pratteln",
+      "type": "CITY"
+    },
+    {
+      "text": "Jessica Brodbeck",
+      "type": "PERSON"
+    },
+    {
+      "text": "11.11.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Brodbeck",
+      "type": "PERSON"
+    },
+    {
+      "text": "Rheinport",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Birsfelden",
+      "type": "CITY"
+    },
+    {
+      "text": "18.08.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 24.85",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 472.15",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 89.90",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Sascha",
+      "type": "PERSON"
+    },
+    {
+      "text": "Volodymyr Tkachuk",
+      "type": "PERSON"
+    },
+    {
+      "text": "T-208814",
+      "type": "CUSTOMER_NUMBER"
+    },
+    {
+      "text": "076 213 05 98",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 3,
+        "end": 27,
+        "text": "Temp Connect Personal AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 36,
+        "end": 44,
+        "text": "Pratteln",
+        "type": "CITY"
+      },
+      {
+        "start": 50,
+        "end": 66,
+        "text": "Jessica Brodbeck",
+        "type": "PERSON"
+      },
+      {
+        "start": 68,
+        "end": 76,
+        "text": "Pratteln",
+        "type": "CITY"
+      },
+      {
+        "start": 78,
+        "end": 88,
+        "text": "11.11.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 134,
+        "end": 142,
+        "text": "Brodbeck",
+        "type": "PERSON"
+      },
+      {
+        "start": 189,
+        "end": 198,
+        "text": "Rheinport",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 202,
+        "end": 212,
+        "text": "Birsfelden",
+        "type": "CITY"
+      },
+      {
+        "start": 218,
+        "end": 228,
+        "text": "18.08.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 502,
+        "end": 511,
+        "text": "CHF 24.85",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 514,
+        "end": 524,
+        "text": "CHF 472.15",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 549,
+        "end": 558,
+        "text": "CHF 89.90",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 593,
+        "end": 599,
+        "text": "Sascha",
+        "type": "PERSON"
+      },
+      {
+        "start": 700,
+        "end": 717,
+        "text": "Volodymyr Tkachuk",
+        "type": "PERSON"
+      },
+      {
+        "start": 734,
+        "end": 742,
+        "text": "T-208814",
+        "type": "CUSTOMER_NUMBER"
+      },
+      {
+        "start": 748,
+        "end": 761,
+        "text": "076 213 05 98",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

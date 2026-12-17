@@ -1,0 +1,158 @@
+{
+  "name": "train-k-006",
+  "description": "Employer orders return to unsuitable loading job after shoulder surgery, union note, French, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "De: rh@logistiquebroye.ch\nÀ: Joël Mbarga\nObjet: Reprise du travail\n\nBonjour Monsieur Mbarga,\n\nSelon le certificat du Dr Ferreira, vous êtes apte à 50 % dès le 3 novembre 2025. Nous vous attendons donc lundi à 6h00 à l'entrepôt de Payerne, poste chargement. Si vous ne vous présentez pas, nous considérerons qu'il s'agit d'un abandon de poste.\n\nCordialement,\nNadine Cuennet\nLogistique Broye SA",
+    "Note Unia Fribourg, 31.10.2025 – M. Mbarga montre le courriel. Le certificat précise: activité adaptée, pas de port de charges de plus de 5 kg (épaule droite opérée). Le chargement de camions n'est pas une activité adaptée. Écrire à Mme Cuennet: il se présentera, mais uniquement pour un travail qui respecte les limitations; sinon l'incapacité reste de 100 % pour ce poste et la Suva doit continuer à verser l'indemnité journalière. Tél. M. Mbarga: 079 655 30 47."
+  ],
+  "expected": [
+    {
+      "text": "rh@logistiquebroye.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "Joël Mbarga",
+      "type": "PERSON"
+    },
+    {
+      "text": "Mbarga",
+      "type": "PERSON"
+    },
+    {
+      "text": "Ferreira",
+      "type": "PERSON"
+    },
+    {
+      "text": "3 novembre 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Payerne",
+      "type": "CITY"
+    },
+    {
+      "text": "Nadine Cuennet",
+      "type": "PERSON"
+    },
+    {
+      "text": "Logistique Broye SA",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Unia Fribourg",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "31.10.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Cuennet",
+      "type": "PERSON"
+    },
+    {
+      "text": "Suva",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "079 655 30 47",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 4,
+        "end": 25,
+        "text": "rh@logistiquebroye.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 29,
+        "end": 40,
+        "text": "Joël Mbarga",
+        "type": "PERSON"
+      },
+      {
+        "start": 85,
+        "end": 91,
+        "text": "Mbarga",
+        "type": "PERSON"
+      },
+      {
+        "start": 120,
+        "end": 128,
+        "text": "Ferreira",
+        "type": "PERSON"
+      },
+      {
+        "start": 159,
+        "end": 174,
+        "text": "3 novembre 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 230,
+        "end": 237,
+        "text": "Payerne",
+        "type": "CITY"
+      },
+      {
+        "start": 358,
+        "end": 372,
+        "text": "Nadine Cuennet",
+        "type": "PERSON"
+      },
+      {
+        "start": 373,
+        "end": 392,
+        "text": "Logistique Broye SA",
+        "type": "ORGANIZATION"
+      }
+    ],
+    [
+      {
+        "start": 5,
+        "end": 18,
+        "text": "Unia Fribourg",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 20,
+        "end": 30,
+        "text": "31.10.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 36,
+        "end": 42,
+        "text": "Mbarga",
+        "type": "PERSON"
+      },
+      {
+        "start": 237,
+        "end": 244,
+        "text": "Cuennet",
+        "type": "PERSON"
+      },
+      {
+        "start": 380,
+        "end": 384,
+        "text": "Suva",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 442,
+        "end": 448,
+        "text": "Mbarga",
+        "type": "PERSON"
+      },
+      {
+        "start": 450,
+        "end": 463,
+        "text": "079 655 30 47",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

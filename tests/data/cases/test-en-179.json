@@ -1,0 +1,67 @@
+{
+  "name": "test-en-179",
+  "description": "Chat between two colleagues in a kitchen about the shared staff flat and heating costs, English, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "Dilshan: bro did u see the paper on the fridge? Frau Bürgi wants 180 more each for heating\nKieran: what?? we pay 750 already\nDilshan: she says the oil was expensive. Nebenkosten abrechnung\nKieran: we never got any abrechnung last year. ask her for the bills\nDilshan: u ask, she likes u more haha\nKieran: ok i talk to her tomorrow after lunch service"
+  ],
+  "expected": [
+    {
+      "text": "Dilshan",
+      "type": "PERSON"
+    },
+    {
+      "text": "Bürgi",
+      "type": "PERSON"
+    },
+    {
+      "text": "Kieran",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 7,
+        "text": "Dilshan",
+        "type": "PERSON"
+      },
+      {
+        "start": 53,
+        "end": 58,
+        "text": "Bürgi",
+        "type": "PERSON"
+      },
+      {
+        "start": 91,
+        "end": 97,
+        "text": "Kieran",
+        "type": "PERSON"
+      },
+      {
+        "start": 125,
+        "end": 132,
+        "text": "Dilshan",
+        "type": "PERSON"
+      },
+      {
+        "start": 189,
+        "end": 195,
+        "text": "Kieran",
+        "type": "PERSON"
+      },
+      {
+        "start": 258,
+        "end": 265,
+        "text": "Dilshan",
+        "type": "PERSON"
+      },
+      {
+        "start": 296,
+        "end": 302,
+        "text": "Kieran",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

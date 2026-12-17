@@ -1,0 +1,103 @@
+{
+  "name": "test-es-057",
+  "description": "Transcribed voice message, cleaner lost keys and deduction from salary, Reinigung, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Transcripción de mensaje de voz (WhatsApp), recibido el 12.02.2025, de Rosalba Tique:\n\n«Hola señora Inés, perdone que le moleste otra vez. Es que la empresa, la Blitzblank Reinigungen, me ha quitado del sueldo trescientos francos, dicen que es por la llave del edificio de la Dufourstrasse que se perdió. Pero yo la llave la dejé en la caja como siempre, eso lo vio también la Marisol, que trabaja conmigo. Y el jefe, el señor Gjoni, dice que si no me gusta que me vaya. Yo tengo dos niños, no me puedo ir así. ¿Usted me puede ayudar a escribir algo? Mañana estoy libre después de las once. Gracias, chao.»\n\nNota: devolver la llamada al 079 552 18 94."
+  ],
+  "expected": [
+    {
+      "text": "12.02.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Rosalba Tique",
+      "type": "PERSON"
+    },
+    {
+      "text": "Inés",
+      "type": "PERSON"
+    },
+    {
+      "text": "Blitzblank Reinigungen",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "trescientos francos",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Dufourstrasse",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "Marisol",
+      "type": "PERSON"
+    },
+    {
+      "text": "Gjoni",
+      "type": "PERSON"
+    },
+    {
+      "text": "079 552 18 94",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 56,
+        "end": 66,
+        "text": "12.02.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 71,
+        "end": 84,
+        "text": "Rosalba Tique",
+        "type": "PERSON"
+      },
+      {
+        "start": 100,
+        "end": 104,
+        "text": "Inés",
+        "type": "PERSON"
+      },
+      {
+        "start": 161,
+        "end": 183,
+        "text": "Blitzblank Reinigungen",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 210,
+        "end": 229,
+        "text": "trescientos francos",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 276,
+        "end": 289,
+        "text": "Dufourstrasse",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 377,
+        "end": 384,
+        "text": "Marisol",
+        "type": "PERSON"
+      },
+      {
+        "start": 427,
+        "end": 432,
+        "text": "Gjoni",
+        "type": "PERSON"
+      },
+      {
+        "start": 637,
+        "end": 650,
+        "text": "079 552 18 94",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

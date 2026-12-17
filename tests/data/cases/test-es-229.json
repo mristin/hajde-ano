@@ -1,0 +1,103 @@
+{
+  "name": "test-es-229",
+  "description": "Short file note on a phone call with Suva case manager, Gastro, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Llamada 19.09.2024, 10:15 – Sra. Corinne Mettler, Suva Basel.\nAsegurado: Sr. Emiliano Rosales Arteaga (cocinero, Café Rheinsprung).\nLa Suva paga desde el 03.09.2024 CHF 148.60 diarios. Falta la nómina de julio para recalcular con propinas. Pedírsela al Sr. Rosales."
+  ],
+  "expected": [
+    {
+      "text": "19.09.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Corinne Mettler",
+      "type": "PERSON"
+    },
+    {
+      "text": "Suva Basel",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Emiliano Rosales Arteaga",
+      "type": "PERSON"
+    },
+    {
+      "text": "Café Rheinsprung",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Suva",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "03.09.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 148.60",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Rosales",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 8,
+        "end": 18,
+        "text": "19.09.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 33,
+        "end": 48,
+        "text": "Corinne Mettler",
+        "type": "PERSON"
+      },
+      {
+        "start": 50,
+        "end": 60,
+        "text": "Suva Basel",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 77,
+        "end": 101,
+        "text": "Emiliano Rosales Arteaga",
+        "type": "PERSON"
+      },
+      {
+        "start": 113,
+        "end": 129,
+        "text": "Café Rheinsprung",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 135,
+        "end": 139,
+        "text": "Suva",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 154,
+        "end": 164,
+        "text": "03.09.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 165,
+        "end": 175,
+        "text": "CHF 148.60",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 257,
+        "end": 264,
+        "text": "Rosales",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

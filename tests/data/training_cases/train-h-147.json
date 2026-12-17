@@ -1,0 +1,103 @@
+{
+  "name": "train-h-147",
+  "description": "English e-mail of a Kenyan domestic worker in a diplomat's household near Geneva. Written by hand, all data is fictional.",
+  "documents": [
+    "From: m.oduya@outlook.com\nTo: permanence@sit-syndicat.ch\nDate: 14 March 2026\n\nDear Sir or Madam,\nI work for a family in Genthod as a nanny and housekeeper. The father works at the WHO. I was brought from Kenya with a legitimation card, but my employer keeps the card. I work from 6:30 to 21:00 and I have one free day every two weeks. My salary is CHF 1'400 plus room. Is this normal in Switzerland? I am afraid to lose my job.\nMercy Oduya"
+  ],
+  "expected": [
+    {
+      "text": "m.oduya@outlook.com",
+      "type": "EMAIL"
+    },
+    {
+      "text": "permanence@sit-syndicat.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "14 March 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Genthod",
+      "type": "CITY"
+    },
+    {
+      "text": "WHO",
+      "type": "ORG_ABBREVIATION"
+    },
+    {
+      "text": "Kenya",
+      "type": "COUNTRY"
+    },
+    {
+      "text": "CHF 1'400",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Switzerland",
+      "type": "COUNTRY"
+    },
+    {
+      "text": "Mercy Oduya",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 6,
+        "end": 25,
+        "text": "m.oduya@outlook.com",
+        "type": "EMAIL"
+      },
+      {
+        "start": 30,
+        "end": 56,
+        "text": "permanence@sit-syndicat.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 63,
+        "end": 76,
+        "text": "14 March 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 120,
+        "end": 127,
+        "text": "Genthod",
+        "type": "CITY"
+      },
+      {
+        "start": 180,
+        "end": 183,
+        "text": "WHO",
+        "type": "ORG_ABBREVIATION"
+      },
+      {
+        "start": 204,
+        "end": 209,
+        "text": "Kenya",
+        "type": "COUNTRY"
+      },
+      {
+        "start": 348,
+        "end": 357,
+        "text": "CHF 1'400",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 387,
+        "end": 398,
+        "text": "Switzerland",
+        "type": "COUNTRY"
+      },
+      {
+        "start": 428,
+        "end": 439,
+        "text": "Mercy Oduya",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

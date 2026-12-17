@@ -1,0 +1,53 @@
+{
+  "name": "test-d-094",
+  "description": "Night supplement dropped after a payroll system change, Logistik, Rothenburg. Written by hand, all data is fictional.",
+  "documents": [
+    "Herr Abdou Karim Mbaye arbeitet seit drei Jahren nachts im Verteilzentrum der Innerschweizer Getränkelogistik AG in Rothenburg. Die vertraglich zugesicherten 25 % Nachtzuschlag erscheinen seit der Umstellung auf das neue Lohnsystem im Juli 2026 nicht mehr auf seinen Abrechnungen."
+  ],
+  "expected": [
+    {
+      "text": "Abdou Karim Mbaye",
+      "type": "PERSON"
+    },
+    {
+      "text": "Innerschweizer Getränkelogistik AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Rothenburg",
+      "type": "CITY"
+    },
+    {
+      "text": "Juli 2026",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 5,
+        "end": 22,
+        "text": "Abdou Karim Mbaye",
+        "type": "PERSON"
+      },
+      {
+        "start": 78,
+        "end": 112,
+        "text": "Innerschweizer Getränkelogistik AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 116,
+        "end": 126,
+        "text": "Rothenburg",
+        "type": "CITY"
+      },
+      {
+        "start": 235,
+        "end": 244,
+        "text": "Juli 2026",
+        "type": "DATE"
+      }
+    ]
+  ]
+}

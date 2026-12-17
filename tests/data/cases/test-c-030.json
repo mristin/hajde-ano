@@ -1,0 +1,132 @@
+{
+  "name": "test-c-030",
+  "description": "Hotel laundry worker paid below the minimum wage with unpaid holiday, Reinigung, Saas-Fee. Written by hand, all data is fictional.",
+  "documents": [
+    "Hallo Frau Imboden, hier ist Mykola Hnatiuk, wir haben letzte Woche telefoniert. Ich schicke Ihnen die Fotos von meinen Lohnzetteln von der Wäscherei. Ich arbeite für die Saaser Textilpflege GmbH, sie waschen für fast alle Hotels in Saas-Fee und Saas-Grund. Mein Stundenlohn ist 18.50 Fr., Ferien bekomme ich nicht bezahlt, der Chef Herr Anthamatten sagt, das ist schon im Stundenlohn drin, aber auf dem Zettel steht nichts davon. Von Dezember 2025 bis jetzt habe ich 1'012 Stunden gearbeitet. Ich bin aus Lwiw, habe Status S. Danke für Ihre Hilfe!",
+    "Antwort Frau Imboden, 2.4.2026: Lieber Herr Hnatiuk, danke für die Unterlagen. Eine Ferienentschädigung, die im Stundenlohn „drin“ sein soll, muss auf jeder Abrechnung separat ausgewiesen sein, sonst ist sie nicht bezahlt. Ich rechne aus, was Ihnen fehlt, und rufe Sie am Dienstag an."
+  ],
+  "expected": [
+    {
+      "text": "Imboden",
+      "type": "PERSON"
+    },
+    {
+      "text": "Mykola Hnatiuk",
+      "type": "PERSON"
+    },
+    {
+      "text": "Saaser Textilpflege GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Saas-Fee",
+      "type": "CITY"
+    },
+    {
+      "text": "Saas-Grund",
+      "type": "CITY"
+    },
+    {
+      "text": "18.50 Fr.",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Anthamatten",
+      "type": "PERSON"
+    },
+    {
+      "text": "Dezember 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Lwiw",
+      "type": "CITY"
+    },
+    {
+      "text": "2.4.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Hnatiuk",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 11,
+        "end": 18,
+        "text": "Imboden",
+        "type": "PERSON"
+      },
+      {
+        "start": 29,
+        "end": 43,
+        "text": "Mykola Hnatiuk",
+        "type": "PERSON"
+      },
+      {
+        "start": 171,
+        "end": 195,
+        "text": "Saaser Textilpflege GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 233,
+        "end": 241,
+        "text": "Saas-Fee",
+        "type": "CITY"
+      },
+      {
+        "start": 246,
+        "end": 256,
+        "text": "Saas-Grund",
+        "type": "CITY"
+      },
+      {
+        "start": 279,
+        "end": 288,
+        "text": "18.50 Fr.",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 338,
+        "end": 349,
+        "text": "Anthamatten",
+        "type": "PERSON"
+      },
+      {
+        "start": 435,
+        "end": 448,
+        "text": "Dezember 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 506,
+        "end": 510,
+        "text": "Lwiw",
+        "type": "CITY"
+      }
+    ],
+    [
+      {
+        "start": 13,
+        "end": 20,
+        "text": "Imboden",
+        "type": "PERSON"
+      },
+      {
+        "start": 22,
+        "end": 30,
+        "text": "2.4.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 44,
+        "end": 51,
+        "text": "Hnatiuk",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

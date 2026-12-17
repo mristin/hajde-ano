@@ -1,0 +1,169 @@
+{
+  "name": "train-es-0437",
+  "description": "Complaint to cantonal labour market office about an unlicensed staffing agency, Gastro, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Al Amt für Wirtschaft und Arbeit del cantón de Zúrich\nSección de colocación privada\nWalchestrasse 19\n8090 Zürich\n\nDenuncia\n\nSoy Lorena Patricia Vaca Díez, boliviana, y trabajé del 3 de marzo al 18 de abril de 2025 como ayudante de cocina en el Restaurant Zunfthaus Silberkrone, colocada por un señor que se presenta como «Gastro Jobs Express» (sin dirección, solo el número +41 78 902 14 66). Me pagaba en efectivo CHF 18 por hora y se quedaba con una parte que pagaba el restaurante. Nunca recibí contrato ni recibos.\n\nCreo que esta agencia no tiene autorización. Les pido controlarla.\n\nLorena Vaca\nLangstrasse 197, 8004 Zürich"
+  ],
+  "expected": [
+    {
+      "text": "Amt für Wirtschaft und Arbeit del cantón de Zúrich",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "Walchestrasse 19",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "8090",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Zürich",
+      "type": "CITY"
+    },
+    {
+      "text": "Lorena Patricia Vaca Díez",
+      "type": "PERSON"
+    },
+    {
+      "text": "boliviana",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "3 de marzo",
+      "type": "DATE"
+    },
+    {
+      "text": "18 de abril de 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Restaurant Zunfthaus Silberkrone",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Gastro Jobs Express",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "+41 78 902 14 66",
+      "type": "PHONE"
+    },
+    {
+      "text": "CHF 18",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Lorena Vaca",
+      "type": "PERSON"
+    },
+    {
+      "text": "Langstrasse 197",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "8004",
+      "type": "POSTAL_CODE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 3,
+        "end": 53,
+        "text": "Amt für Wirtschaft und Arbeit del cantón de Zúrich",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 84,
+        "end": 100,
+        "text": "Walchestrasse 19",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 101,
+        "end": 105,
+        "text": "8090",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 106,
+        "end": 112,
+        "text": "Zürich",
+        "type": "CITY"
+      },
+      {
+        "start": 128,
+        "end": 153,
+        "text": "Lorena Patricia Vaca Díez",
+        "type": "PERSON"
+      },
+      {
+        "start": 155,
+        "end": 164,
+        "text": "boliviana",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 180,
+        "end": 190,
+        "text": "3 de marzo",
+        "type": "DATE"
+      },
+      {
+        "start": 194,
+        "end": 213,
+        "text": "18 de abril de 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 244,
+        "end": 276,
+        "text": "Restaurant Zunfthaus Silberkrone",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 322,
+        "end": 341,
+        "text": "Gastro Jobs Express",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 374,
+        "end": 390,
+        "text": "+41 78 902 14 66",
+        "type": "PHONE"
+      },
+      {
+        "start": 415,
+        "end": 421,
+        "text": "CHF 18",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 588,
+        "end": 599,
+        "text": "Lorena Vaca",
+        "type": "PERSON"
+      },
+      {
+        "start": 600,
+        "end": 615,
+        "text": "Langstrasse 197",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 617,
+        "end": 621,
+        "text": "8004",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 622,
+        "end": 628,
+        "text": "Zürich",
+        "type": "CITY"
+      }
+    ]
+  ]
+}

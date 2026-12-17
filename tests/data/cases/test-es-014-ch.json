@@ -1,0 +1,73 @@
+{
+  "name": "test-es-014-ch",
+  "description": "Short e-mail asking a restaurant for the final payslip, Gastro, Spanish. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "Buenos días Sra. Gerber-Lüthi:\n\nTrabajé en el Restaurant Lindenhof Thun hasta el 30 de noviembre de 2024 y todavía no he recibido la última nómina ni el certificado de trabajo. Necesito la nómina para la Arbeitslosenkasse. ¿Me la puede enviar a esta dirección?\n\nGracias y saludos,\nAnselmo Teran\nanselmo.teran91@gmx.ch"
+  ],
+  "expected": [
+    {
+      "text": "Gerber-Lüthi",
+      "type": "PERSON"
+    },
+    {
+      "text": "Restaurant Lindenhof Thun",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "30 de noviembre de 2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Arbeitslosenkasse",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "Anselmo Teran",
+      "type": "PERSON"
+    },
+    {
+      "text": "anselmo.teran91@gmx.ch",
+      "type": "EMAIL"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 17,
+        "end": 29,
+        "text": "Gerber-Lüthi",
+        "type": "PERSON"
+      },
+      {
+        "start": 46,
+        "end": 71,
+        "text": "Restaurant Lindenhof Thun",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 81,
+        "end": 104,
+        "text": "30 de noviembre de 2024",
+        "type": "DATE"
+      },
+      {
+        "start": 204,
+        "end": 221,
+        "text": "Arbeitslosenkasse",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 281,
+        "end": 294,
+        "text": "Anselmo Teran",
+        "type": "PERSON"
+      },
+      {
+        "start": 295,
+        "end": 317,
+        "text": "anselmo.teran91@gmx.ch",
+        "type": "EMAIL"
+      }
+    ]
+  ]
+}

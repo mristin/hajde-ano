@@ -1,0 +1,217 @@
+{
+  "name": "test-es-289",
+  "description": "Settlement agreement after summary dismissal of a pizza baker, Gastro, Spanish translation. Written by hand, all data is fictional.",
+  "documents": [
+    "Convenio de salida (traducción para el trabajador)\n\nEntre Forno Antico Sagl, Via Cantonale 44, 6900 Lugano, representada por el Sr. Daniele Rezzonico,\ny el Sr. Ignacio Estigarribia, nacido el 30.08.1984, Via Besso 17, 6900 Lugano.\n\n1. El despido inmediato del 9 de junio de 2025 se transforma en un despido ordinario con efecto al 31 de julio de 2025.\n2. Forno Antico Sagl paga al Sr. Estigarribia el salario de junio y julio, CHF 9'200.– brutos, más las vacaciones no disfrutadas, CHF 1'150.–.\n3. El certificado de trabajo será redactado según el borrador adjunto.\n4. El pago se hace en la cuenta CH38 8080 8004 6612 0937 2 hasta el 15.08.2025.\n\nLugano, 20.06.2025\n\nD. Rezzonico                I. Estigarribia"
+  ],
+  "expected": [
+    {
+      "text": "Forno Antico Sagl",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Via Cantonale 44",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "6900",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Lugano",
+      "type": "CITY"
+    },
+    {
+      "text": "Daniele Rezzonico",
+      "type": "PERSON"
+    },
+    {
+      "text": "Ignacio Estigarribia",
+      "type": "PERSON"
+    },
+    {
+      "text": "30.08.1984",
+      "type": "DATE_OF_BIRTH"
+    },
+    {
+      "text": "Via Besso 17",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "9 de junio de 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "31 de julio de 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Estigarribia",
+      "type": "PERSON"
+    },
+    {
+      "text": "CHF 9'200.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 1'150.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CH38 8080 8004 6612 0937 2",
+      "type": "IBAN"
+    },
+    {
+      "text": "15.08.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "20.06.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "D. Rezzonico",
+      "type": "PERSON"
+    },
+    {
+      "text": "I. Estigarribia",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 58,
+        "end": 75,
+        "text": "Forno Antico Sagl",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 77,
+        "end": 93,
+        "text": "Via Cantonale 44",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 95,
+        "end": 99,
+        "text": "6900",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 100,
+        "end": 106,
+        "text": "Lugano",
+        "type": "CITY"
+      },
+      {
+        "start": 132,
+        "end": 149,
+        "text": "Daniele Rezzonico",
+        "type": "PERSON"
+      },
+      {
+        "start": 160,
+        "end": 180,
+        "text": "Ignacio Estigarribia",
+        "type": "PERSON"
+      },
+      {
+        "start": 192,
+        "end": 202,
+        "text": "30.08.1984",
+        "type": "DATE_OF_BIRTH"
+      },
+      {
+        "start": 204,
+        "end": 216,
+        "text": "Via Besso 17",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 218,
+        "end": 222,
+        "text": "6900",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 223,
+        "end": 229,
+        "text": "Lugano",
+        "type": "CITY"
+      },
+      {
+        "start": 260,
+        "end": 278,
+        "text": "9 de junio de 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 331,
+        "end": 350,
+        "text": "31 de julio de 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 355,
+        "end": 372,
+        "text": "Forno Antico Sagl",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 385,
+        "end": 397,
+        "text": "Estigarribia",
+        "type": "PERSON"
+      },
+      {
+        "start": 427,
+        "end": 438,
+        "text": "CHF 9'200.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 482,
+        "end": 493,
+        "text": "CHF 1'150.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 598,
+        "end": 624,
+        "text": "CH38 8080 8004 6612 0937 2",
+        "type": "IBAN"
+      },
+      {
+        "start": 634,
+        "end": 644,
+        "text": "15.08.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 647,
+        "end": 653,
+        "text": "Lugano",
+        "type": "CITY"
+      },
+      {
+        "start": 655,
+        "end": 665,
+        "text": "20.06.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 667,
+        "end": 679,
+        "text": "D. Rezzonico",
+        "type": "PERSON"
+      },
+      {
+        "start": 695,
+        "end": 710,
+        "text": "I. Estigarribia",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

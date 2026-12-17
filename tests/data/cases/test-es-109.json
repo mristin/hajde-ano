@@ -1,0 +1,113 @@
+{
+  "name": "test-es-109",
+  "description": "Couple working at a distribution centre, wage garnishment, advice note in Spanish, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "Ficha de consulta – Caritas Lucerna, 26.11.2024\n\nLos esposos Pumacahua, ambos de nacionalidad peruana, trabajan en el centro de distribución de Zentrallogistik Rontal AG en Root. Desde octubre la Betreibungsamt Ebikon embarga una parte del salario de ella (referencia de embargo 2024-118734) por facturas de la caja de enfermedad.\n\nEl mínimo vital parece mal calculado: no se tuvo en cuenta el alquiler de CHF 1'640.– ni los gastos de transporte al turno de noche. Se redacta una carta a la oficina pidiendo un nuevo cálculo.\n\nContacto: pumacahua.hogar@bluewin.ch"
+  ],
+  "expected": [
+    {
+      "text": "Caritas Lucerna",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "26.11.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Pumacahua",
+      "type": "FAMILY"
+    },
+    {
+      "text": "peruana",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Zentrallogistik Rontal AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Root",
+      "type": "CITY"
+    },
+    {
+      "text": "Betreibungsamt Ebikon",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "2024-118734",
+      "type": "DEBT_COLLECTION_REF"
+    },
+    {
+      "text": "CHF 1'640.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "pumacahua.hogar@bluewin.ch",
+      "type": "EMAIL"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 20,
+        "end": 35,
+        "text": "Caritas Lucerna",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 37,
+        "end": 47,
+        "text": "26.11.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 61,
+        "end": 70,
+        "text": "Pumacahua",
+        "type": "FAMILY"
+      },
+      {
+        "start": 94,
+        "end": 101,
+        "text": "peruana",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 144,
+        "end": 169,
+        "text": "Zentrallogistik Rontal AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 173,
+        "end": 177,
+        "text": "Root",
+        "type": "CITY"
+      },
+      {
+        "start": 196,
+        "end": 217,
+        "text": "Betreibungsamt Ebikon",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 279,
+        "end": 290,
+        "text": "2024-118734",
+        "type": "DEBT_COLLECTION_REF"
+      },
+      {
+        "start": 406,
+        "end": 417,
+        "text": "CHF 1'640.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 537,
+        "end": 563,
+        "text": "pumacahua.hogar@bluewin.ch",
+        "type": "EMAIL"
+      }
+    ]
+  ]
+}

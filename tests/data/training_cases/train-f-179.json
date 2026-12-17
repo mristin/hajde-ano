@@ -1,0 +1,206 @@
+{
+  "name": "train-f-179",
+  "description": "Unemployment fund letter about a seasonal worker's claim after winter season, plus counsellor note, Gastro, Graubünden. Written by hand, all data is fictional.",
+  "documents": [
+    "Arbeitslosenkasse Graubünden\nOttostrasse 24, 7000 Chur\n\nHerr\nFatlum Ademi\nQuaderstrasse 8\n7000 Chur\n\nChur, 12. Mai 2025\nVersicherten-Nr. 756.9035.1127.44\n\nAnspruch auf Arbeitslosenentschädigung\n\nSehr geehrter Herr Ademi\n\nFür die Prüfung Ihres Anspruchs ab 14.04.2025 fehlen uns die Arbeitgeberbescheinigung der Waldhaus Flims Betriebs AG sowie die Lohnabrechnungen Januar bis April 2025. Bitte reichen Sie diese bis 26.05.2025 ein. Ohne die Unterlagen kann der Anspruch nicht beurteilt werden.\n\nFreundliche Grüsse\nArbeitslosenkasse Graubünden\nS. Derungs",
+    "Notiz Beratung, 15.05.2025: Fatlum sagt, die Waldhaus Flims Betriebs AG schickt die Bescheinigung nicht, Frau Casutt im HR antwortet nicht. Wir mahnen schriftlich, Frist 5 Tage, und informieren die Kasse."
+  ],
+  "expected": [
+    {
+      "text": "Arbeitslosenkasse Graubünden",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "Ottostrasse 24",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "7000",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Chur",
+      "type": "CITY"
+    },
+    {
+      "text": "Fatlum Ademi",
+      "type": "PERSON"
+    },
+    {
+      "text": "Quaderstrasse 8",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "12. Mai 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "756.9035.1127.44",
+      "type": "SOCIAL_SECURITY_NUMBER"
+    },
+    {
+      "text": "Ademi",
+      "type": "PERSON"
+    },
+    {
+      "text": "14.04.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Waldhaus Flims Betriebs AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "26.05.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "S. Derungs",
+      "type": "PERSON"
+    },
+    {
+      "text": "15.05.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Fatlum",
+      "type": "PERSON"
+    },
+    {
+      "text": "Casutt",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 28,
+        "text": "Arbeitslosenkasse Graubünden",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 29,
+        "end": 43,
+        "text": "Ottostrasse 24",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 45,
+        "end": 49,
+        "text": "7000",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 50,
+        "end": 54,
+        "text": "Chur",
+        "type": "CITY"
+      },
+      {
+        "start": 61,
+        "end": 73,
+        "text": "Fatlum Ademi",
+        "type": "PERSON"
+      },
+      {
+        "start": 74,
+        "end": 89,
+        "text": "Quaderstrasse 8",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 90,
+        "end": 94,
+        "text": "7000",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 95,
+        "end": 99,
+        "text": "Chur",
+        "type": "CITY"
+      },
+      {
+        "start": 101,
+        "end": 105,
+        "text": "Chur",
+        "type": "CITY"
+      },
+      {
+        "start": 107,
+        "end": 119,
+        "text": "12. Mai 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 137,
+        "end": 153,
+        "text": "756.9035.1127.44",
+        "type": "SOCIAL_SECURITY_NUMBER"
+      },
+      {
+        "start": 214,
+        "end": 219,
+        "text": "Ademi",
+        "type": "PERSON"
+      },
+      {
+        "start": 256,
+        "end": 266,
+        "text": "14.04.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 311,
+        "end": 337,
+        "text": "Waldhaus Flims Betriebs AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 416,
+        "end": 426,
+        "text": "26.05.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 514,
+        "end": 542,
+        "text": "Arbeitslosenkasse Graubünden",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 543,
+        "end": 553,
+        "text": "S. Derungs",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 16,
+        "end": 26,
+        "text": "15.05.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 28,
+        "end": 34,
+        "text": "Fatlum",
+        "type": "PERSON"
+      },
+      {
+        "start": 45,
+        "end": 71,
+        "text": "Waldhaus Flims Betriebs AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 110,
+        "end": 116,
+        "text": "Casutt",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

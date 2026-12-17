@@ -1,0 +1,83 @@
+{
+  "name": "test-d-068",
+  "description": "Old-age insurance contributions deducted but never declared, Logistik, Delémont. Written by hand, all data is fictional.",
+  "documents": [
+    "M. Nuno Filipe Carvalhais, magasinier chez Jura Stock Services SA à Delémont, a découvert sur son extrait de compte individuel que ses cotisations AVS des deux dernières années n'ont jamais été annoncées, alors que CHF 286.– à CHF 312.– étaient retenus chaque mois sur son salaire. La Caisse de compensation du canton du Jura a été informée par écrit le 7 décembre 2026."
+  ],
+  "expected": [
+    {
+      "text": "Nuno Filipe Carvalhais",
+      "type": "PERSON"
+    },
+    {
+      "text": "Jura Stock Services SA",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Delémont",
+      "type": "CITY"
+    },
+    {
+      "text": "CHF 286.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 312.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Caisse de compensation du canton du Jura",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "7 décembre 2026",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 3,
+        "end": 25,
+        "text": "Nuno Filipe Carvalhais",
+        "type": "PERSON"
+      },
+      {
+        "start": 43,
+        "end": 65,
+        "text": "Jura Stock Services SA",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 68,
+        "end": 76,
+        "text": "Delémont",
+        "type": "CITY"
+      },
+      {
+        "start": 215,
+        "end": 224,
+        "text": "CHF 286.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 227,
+        "end": 236,
+        "text": "CHF 312.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 285,
+        "end": 325,
+        "text": "Caisse de compensation du canton du Jura",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 354,
+        "end": 369,
+        "text": "7 décembre 2026",
+        "type": "DATE"
+      }
+    ]
+  ]
+}

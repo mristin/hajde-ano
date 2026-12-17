@@ -1,0 +1,177 @@
+{
+  "name": "train-j-048",
+  "description": "Request to hide an unjustified debt collection by former employer from the register, Reinigung. Written by hand, all data is fictional.",
+  "documents": [
+    "Betreibungsamt Emmen\nRathausplatz 1\n6020 Emmenbrücke\n\nEmmenbrücke, 06.02.2026\n\nGesuch um Nichtbekanntgabe einer Betreibung (Art. 8a Abs. 3 lit. d SchKG)\n\nBetreibung Nr. 25-21893, Gläubigerin: Saubermacher Seetal GmbH\nSchuldnerin: Frau Thi Thu Hang Nguyen, Gerliswilstrasse 50, 6020 Emmenbrücke\n\nSehr geehrte Damen und Herren\n\nFrau Nguyen hat gegen den Zahlungsbefehl vom 14.08.2025 (Forderung CHF 1'560.–) rechtzeitig Rechtsvorschlag erhoben. Die Gläubigerin hat seither kein Verfahren zur Beseitigung eingeleitet.\n\nFrau Nguyen sucht eine neue Wohnung und benötigt einen sauberen Betreibungsregisterauszug. Wir ersuchen Sie, der Gläubigerin Frist nach Art. 8a SchKG anzusetzen und die Betreibung danach Dritten nicht mehr bekanntzugeben.\n\nFreundliche Grüsse\nCaroline Bucher, Fachstelle Arbeit und Migration Luzern"
+  ],
+  "expected": [
+    {
+      "text": "Betreibungsamt Emmen",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "Rathausplatz 1",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "6020",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Emmenbrücke",
+      "type": "CITY"
+    },
+    {
+      "text": "06.02.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "25-21893",
+      "type": "DEBT_COLLECTION_REF"
+    },
+    {
+      "text": "Saubermacher Seetal GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Thi Thu Hang Nguyen",
+      "type": "PERSON"
+    },
+    {
+      "text": "Gerliswilstrasse 50",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "Nguyen",
+      "type": "PERSON"
+    },
+    {
+      "text": "14.08.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 1'560.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Caroline Bucher",
+      "type": "PERSON"
+    },
+    {
+      "text": "Fachstelle Arbeit und Migration Luzern",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 20,
+        "text": "Betreibungsamt Emmen",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 21,
+        "end": 35,
+        "text": "Rathausplatz 1",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 36,
+        "end": 40,
+        "text": "6020",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 41,
+        "end": 52,
+        "text": "Emmenbrücke",
+        "type": "CITY"
+      },
+      {
+        "start": 54,
+        "end": 65,
+        "text": "Emmenbrücke",
+        "type": "CITY"
+      },
+      {
+        "start": 67,
+        "end": 77,
+        "text": "06.02.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 169,
+        "end": 177,
+        "text": "25-21893",
+        "type": "DEBT_COLLECTION_REF"
+      },
+      {
+        "start": 192,
+        "end": 216,
+        "text": "Saubermacher Seetal GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 235,
+        "end": 254,
+        "text": "Thi Thu Hang Nguyen",
+        "type": "PERSON"
+      },
+      {
+        "start": 256,
+        "end": 275,
+        "text": "Gerliswilstrasse 50",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 277,
+        "end": 281,
+        "text": "6020",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 282,
+        "end": 293,
+        "text": "Emmenbrücke",
+        "type": "CITY"
+      },
+      {
+        "start": 331,
+        "end": 337,
+        "text": "Nguyen",
+        "type": "PERSON"
+      },
+      {
+        "start": 371,
+        "end": 381,
+        "text": "14.08.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 393,
+        "end": 404,
+        "text": "CHF 1'560.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 521,
+        "end": 527,
+        "text": "Nguyen",
+        "type": "PERSON"
+      },
+      {
+        "start": 758,
+        "end": 773,
+        "text": "Caroline Bucher",
+        "type": "PERSON"
+      },
+      {
+        "start": 775,
+        "end": 813,
+        "text": "Fachstelle Arbeit und Migration Luzern",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "name": "train-m-120",
+  "description": "French SMS exchange: worker asks boss to recover overtime, boss refuses, Gastro, French. Written by hand, all data is fictional.",
+  "documents": [
+    "Rosângela: Bonjour Patrick, j'ai fait 14h de plus en novembre selon mes notes, je peux récupérer la semaine du 22 décembre?\nPatrick Jaquier: Non impossible c'est les fêtes. Et tes notes c'est pas les miennes, chez moi tu as 3h de plus.\nRosângela: Mais j'ai les photos du planning chaque jour.\nPatrick Jaquier: On en parle lundi au Relais des Trois Sapins, pas par sms.\nRosângela: D'accord, je viens avec ma cousine, Mme Gouveia."
+  ],
+  "expected": [
+    {
+      "text": "Rosângela",
+      "type": "PERSON"
+    },
+    {
+      "text": "Patrick",
+      "type": "PERSON"
+    },
+    {
+      "text": "Patrick Jaquier",
+      "type": "PERSON"
+    },
+    {
+      "text": "22 décembre",
+      "type": "DATE"
+    },
+    {
+      "text": "Relais des Trois Sapins",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Gouveia",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 9,
+        "text": "Rosângela",
+        "type": "PERSON"
+      },
+      {
+        "start": 19,
+        "end": 26,
+        "text": "Patrick",
+        "type": "PERSON"
+      },
+      {
+        "start": 111,
+        "end": 122,
+        "text": "22 décembre",
+        "type": "DATE"
+      },
+      {
+        "start": 124,
+        "end": 139,
+        "text": "Patrick Jaquier",
+        "type": "PERSON"
+      },
+      {
+        "start": 236,
+        "end": 245,
+        "text": "Rosângela",
+        "type": "PERSON"
+      },
+      {
+        "start": 293,
+        "end": 308,
+        "text": "Patrick Jaquier",
+        "type": "PERSON"
+      },
+      {
+        "start": 331,
+        "end": 354,
+        "text": "Relais des Trois Sapins",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 369,
+        "end": 378,
+        "text": "Rosângela",
+        "type": "PERSON"
+      },
+      {
+        "start": 420,
+        "end": 427,
+        "text": "Gouveia",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

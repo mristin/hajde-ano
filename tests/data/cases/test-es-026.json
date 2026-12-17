@@ -1,0 +1,169 @@
+{
+  "name": "test-es-026",
+  "description": "Form for wage claim filled in by a catering worker, Gastro, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "FORMULARIO DE INSCRIPCIÓN – Unia Zentralschweiz, Zug\n\nApellidos: Ledesma Arroyo\nNombre: Brenda Celeste\nFecha de nacimiento: 22/02/1996\nNacionalidad: argentina\nDirección: Baarerstrasse 140, 6300 Zug\nTeléfono: 076 940 72 18\nCorreo: brendaledesma.a@outlook.com\nN.º AVS: 756.9183.4402.67\nEmpleador: Zuger Bankett & Catering AG, Cham\nPuesto: camarera de banquetes, por horas\nProblema: Desde el 1 de marzo de 2025 me pagan solo las horas del evento, no el montaje ni la limpieza. Calculo unas 60 horas sin pagar (CHF 1'380.–)."
+  ],
+  "expected": [
+    {
+      "text": "Unia Zentralschweiz",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Zug",
+      "type": "CITY"
+    },
+    {
+      "text": "Ledesma Arroyo",
+      "type": "PERSON"
+    },
+    {
+      "text": "Brenda Celeste",
+      "type": "PERSON"
+    },
+    {
+      "text": "22/02/1996",
+      "type": "DATE_OF_BIRTH"
+    },
+    {
+      "text": "argentina",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Baarerstrasse 140",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "6300",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "076 940 72 18",
+      "type": "PHONE"
+    },
+    {
+      "text": "brendaledesma.a@outlook.com",
+      "type": "EMAIL"
+    },
+    {
+      "text": "756.9183.4402.67",
+      "type": "SOCIAL_SECURITY_NUMBER"
+    },
+    {
+      "text": "Zuger Bankett & Catering AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Cham",
+      "type": "CITY"
+    },
+    {
+      "text": "1 de marzo de 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 1'380.–",
+      "type": "AMOUNT"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 28,
+        "end": 47,
+        "text": "Unia Zentralschweiz",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 49,
+        "end": 52,
+        "text": "Zug",
+        "type": "CITY"
+      },
+      {
+        "start": 65,
+        "end": 79,
+        "text": "Ledesma Arroyo",
+        "type": "PERSON"
+      },
+      {
+        "start": 88,
+        "end": 102,
+        "text": "Brenda Celeste",
+        "type": "PERSON"
+      },
+      {
+        "start": 124,
+        "end": 134,
+        "text": "22/02/1996",
+        "type": "DATE_OF_BIRTH"
+      },
+      {
+        "start": 149,
+        "end": 158,
+        "text": "argentina",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 170,
+        "end": 187,
+        "text": "Baarerstrasse 140",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 189,
+        "end": 193,
+        "text": "6300",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 194,
+        "end": 197,
+        "text": "Zug",
+        "type": "CITY"
+      },
+      {
+        "start": 208,
+        "end": 221,
+        "text": "076 940 72 18",
+        "type": "PHONE"
+      },
+      {
+        "start": 230,
+        "end": 257,
+        "text": "brendaledesma.a@outlook.com",
+        "type": "EMAIL"
+      },
+      {
+        "start": 267,
+        "end": 283,
+        "text": "756.9183.4402.67",
+        "type": "SOCIAL_SECURITY_NUMBER"
+      },
+      {
+        "start": 295,
+        "end": 322,
+        "text": "Zuger Bankett & Catering AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 324,
+        "end": 328,
+        "text": "Cham",
+        "type": "CITY"
+      },
+      {
+        "start": 389,
+        "end": 407,
+        "text": "1 de marzo de 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 507,
+        "end": 518,
+        "text": "CHF 1'380.–",
+        "type": "AMOUNT"
+      }
+    ]
+  ]
+}

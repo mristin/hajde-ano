@@ -1,0 +1,189 @@
+{
+  "name": "test-es-268",
+  "description": "Lawyer letter claiming compensation for abusive dismissal after complaint about overtime, Logistik, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Bufete Aellen Rochat Avocats\nRue du Rhône 14\n1204 Genève\n\nGinebra, 9 de mayo de 2025\n\nCertificada\nTransports Salève Express SA\nChemin du Pont-du-Centenaire 109\n1228 Plan-les-Ouates\n\nOposición al despido – Sr. Darwin Ezequiel Mantilla\n\nSeñoras y señores:\n\nRepresentamos al Sr. Darwin Ezequiel Mantilla, nacido el 17.02.1991, empleado en su almacén desde el 3 de septiembre de 2018. Mediante la presente formulamos oposición formal al despido del 28.04.2025 (art. 336b CO).\n\nEl despido se produjo dos semanas después de que nuestro cliente reclamara por escrito el pago de 186 horas extraordinarias. Se trata de un despido por represalia. Reclamamos una indemnización de seis meses de salario, es decir CHF 29'400.–, y el pago de las horas extraordinarias, CHF 6'138.–.\n\nAtentamente,\nMe Valentine Aellen"
+  ],
+  "expected": [
+    {
+      "text": "Aellen Rochat Avocats",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Rue du Rhône 14",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "1204",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Genève",
+      "type": "CITY"
+    },
+    {
+      "text": "Ginebra",
+      "type": "CITY"
+    },
+    {
+      "text": "9 de mayo de 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Transports Salève Express SA",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Chemin du Pont-du-Centenaire 109",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "1228",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Plan-les-Ouates",
+      "type": "CITY"
+    },
+    {
+      "text": "Darwin Ezequiel Mantilla",
+      "type": "PERSON"
+    },
+    {
+      "text": "17.02.1991",
+      "type": "DATE_OF_BIRTH"
+    },
+    {
+      "text": "3 de septiembre de 2018",
+      "type": "DATE"
+    },
+    {
+      "text": "28.04.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 29'400.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 6'138.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Valentine Aellen",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 7,
+        "end": 28,
+        "text": "Aellen Rochat Avocats",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 29,
+        "end": 44,
+        "text": "Rue du Rhône 14",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 45,
+        "end": 49,
+        "text": "1204",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 50,
+        "end": 56,
+        "text": "Genève",
+        "type": "CITY"
+      },
+      {
+        "start": 58,
+        "end": 65,
+        "text": "Ginebra",
+        "type": "CITY"
+      },
+      {
+        "start": 67,
+        "end": 84,
+        "text": "9 de mayo de 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 98,
+        "end": 126,
+        "text": "Transports Salève Express SA",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 127,
+        "end": 159,
+        "text": "Chemin du Pont-du-Centenaire 109",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 160,
+        "end": 164,
+        "text": "1228",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 165,
+        "end": 180,
+        "text": "Plan-les-Ouates",
+        "type": "CITY"
+      },
+      {
+        "start": 209,
+        "end": 233,
+        "text": "Darwin Ezequiel Mantilla",
+        "type": "PERSON"
+      },
+      {
+        "start": 276,
+        "end": 300,
+        "text": "Darwin Ezequiel Mantilla",
+        "type": "PERSON"
+      },
+      {
+        "start": 312,
+        "end": 322,
+        "text": "17.02.1991",
+        "type": "DATE_OF_BIRTH"
+      },
+      {
+        "start": 356,
+        "end": 379,
+        "text": "3 de septiembre de 2018",
+        "type": "DATE"
+      },
+      {
+        "start": 445,
+        "end": 455,
+        "text": "28.04.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 701,
+        "end": 713,
+        "text": "CHF 29'400.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 755,
+        "end": 766,
+        "text": "CHF 6'138.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 785,
+        "end": 801,
+        "text": "Valentine Aellen",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

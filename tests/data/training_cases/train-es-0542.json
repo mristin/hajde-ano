@@ -1,0 +1,73 @@
+{
+  "name": "train-es-0542",
+  "description": "Hotel requires waiter to buy uniform and deducts it, tips used for it, Gastro, Spanish short e-mail. Written by hand, all data is fictional.",
+  "documents": [
+    "Asunto: uniforme descontado\n\nHola Benjamín,\n\nte confirmo lo hablado: el Parkhotel Gstaad Saanen (Saanenland Hotels AG) no puede descontarte los CHF 385.– del uniforme ni pagarlo con tu parte de las propinas. La ropa de trabajo que exige el empleador la paga el empleador. Te preparo la carta; mándame tu nómina de julio.\n\nUn abrazo,\nConstanza Aebersold\nUnia Berner Oberland"
+  ],
+  "expected": [
+    {
+      "text": "Benjamín",
+      "type": "PERSON"
+    },
+    {
+      "text": "Parkhotel Gstaad Saanen",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Saanenland Hotels AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "CHF 385.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Constanza Aebersold",
+      "type": "PERSON"
+    },
+    {
+      "text": "Unia Berner Oberland",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 34,
+        "end": 42,
+        "text": "Benjamín",
+        "type": "PERSON"
+      },
+      {
+        "start": 72,
+        "end": 95,
+        "text": "Parkhotel Gstaad Saanen",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 97,
+        "end": 117,
+        "text": "Saanenland Hotels AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 144,
+        "end": 153,
+        "text": "CHF 385.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 333,
+        "end": 352,
+        "text": "Constanza Aebersold",
+        "type": "PERSON"
+      },
+      {
+        "start": 353,
+        "end": 373,
+        "text": "Unia Berner Oberland",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

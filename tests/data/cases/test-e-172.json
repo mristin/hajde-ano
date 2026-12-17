@@ -1,0 +1,142 @@
+{
+  "name": "test-e-172",
+  "description": "Cleaner's working time app logs her out automatically; e-mail and union reply, Reinigung. Written by hand, all data is fictional.",
+  "documents": [
+    "Von: Shahla Rasouli\nAn: VPOD Zürich\nDatum: 3.6.2026\n\nGuten Tag, ich bin Reinigerin bei Zürioberland Facility Team GmbH in Wetzikon, Einsatz Bürogebäude an der Bahnhofstrasse. Die App „CleanTime“ von der Firma stoppt meine Zeit immer nach genau 3 Stunden, auch wenn ich länger arbeite. Herr Ueli Spörri, mein Chef, sagt, „3 Stunden reichen für das Gebäude“. Aber das Gebäude hat 4 Stockwerke, ich brauche 4 Stunden. Ich bin Kurdin aus dem Iran und mein Deutsch ist nicht perfekt, entschuldigung.\nShahla",
+    "Liebe Frau Rasouli\n\nDanke für Ihre Nachricht. Die Arbeitgeberin muss die tatsächlich geleistete Arbeitszeit bezahlen, nicht eine vorgegebene Zeit. Bitte notieren Sie ab heute jeden Tag Beginn und Ende von Hand und machen Sie, wenn möglich, ein Foto beim Verlassen des Gebäudes. Kommen Sie am Dienstag, 9. Juni 2026, um 17 Uhr in unser Büro, dann schauen wir die Lohnabrechnungen zusammen an.\n\nFreundliche Grüsse\nMilena Zgraggen, VPOD Zürich"
+  ],
+  "expected": [
+    {
+      "text": "Shahla Rasouli",
+      "type": "PERSON"
+    },
+    {
+      "text": "VPOD Zürich",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "3.6.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Zürioberland Facility Team GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Wetzikon",
+      "type": "CITY"
+    },
+    {
+      "text": "Ueli Spörri",
+      "type": "PERSON"
+    },
+    {
+      "text": "Kurdin",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Iran",
+      "type": "COUNTRY"
+    },
+    {
+      "text": "Shahla",
+      "type": "PERSON"
+    },
+    {
+      "text": "Rasouli",
+      "type": "PERSON"
+    },
+    {
+      "text": "9. Juni 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Milena Zgraggen",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 5,
+        "end": 19,
+        "text": "Shahla Rasouli",
+        "type": "PERSON"
+      },
+      {
+        "start": 24,
+        "end": 35,
+        "text": "VPOD Zürich",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 43,
+        "end": 51,
+        "text": "3.6.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 87,
+        "end": 118,
+        "text": "Zürioberland Facility Team GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 122,
+        "end": 130,
+        "text": "Wetzikon",
+        "type": "CITY"
+      },
+      {
+        "start": 290,
+        "end": 301,
+        "text": "Ueli Spörri",
+        "type": "PERSON"
+      },
+      {
+        "start": 423,
+        "end": 429,
+        "text": "Kurdin",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 438,
+        "end": 442,
+        "text": "Iran",
+        "type": "COUNTRY"
+      },
+      {
+        "start": 495,
+        "end": 501,
+        "text": "Shahla",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 11,
+        "end": 18,
+        "text": "Rasouli",
+        "type": "PERSON"
+      },
+      {
+        "start": 302,
+        "end": 314,
+        "text": "9. Juni 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 412,
+        "end": 427,
+        "text": "Milena Zgraggen",
+        "type": "PERSON"
+      },
+      {
+        "start": 429,
+        "end": 440,
+        "text": "VPOD Zürich",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

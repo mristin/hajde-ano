@@ -1,0 +1,216 @@
+{
+  "name": "train-c-042",
+  "description": "Couple paying for a studio forced to share it with strangers in high season, Gastro, Mietschutz. Written by hand, all data is fictional.",
+  "documents": [
+    "Chat mit Frau Biner (Verwaltung Personalhäuser, Matterhorn Vista AG):\n\nAndrii: Guten Abend Frau Biner, in unsere Wohnung jetzt wohnen 6 Personen, Sie haben noch zwei neue Kellner geschickt. Meine Frau Olena und ich haben bezahlt für Studio als Paar, 900 Franken pro Monat jeder. Jetzt wir schlafen mit fremde Männer im gleichen Raum.\nBiner: Hallo Andrii, das ist nur vorübergehend bis 15. Januar, wir haben in der Hochsaison zu wenig Betten.\nAndrii: Dann Miete ist weniger?\nBiner: Nein, der Abzug ist pauschal gemäss Vertrag.\nAndrii: Olena ist schwanger, sie braucht Ruhe. Bitte.\nBiner: Ich schaue was ich machen kann.",
+    "Notiz: Ehepaar Shevchenko, Kellner und Zimmerfrau im Hotel Riffelglanz, Zermatt (Matterhorn Vista AG). Abzug je CHF 900.– für ein 1-Zimmer-Studio an der Wiestistrasse 18, belegt mit 6 Personen seit 22.12.2024. Verlangt wird: Herabsetzung rückwirkend, Ersatzunterkunft für Olena. Zuständig: Unia Oberwallis, Herr Roten."
+  ],
+  "expected": [
+    {
+      "text": "Biner",
+      "type": "PERSON"
+    },
+    {
+      "text": "Matterhorn Vista AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Andrii",
+      "type": "PERSON"
+    },
+    {
+      "text": "Olena",
+      "type": "PERSON"
+    },
+    {
+      "text": "900 Franken",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "15. Januar",
+      "type": "DATE"
+    },
+    {
+      "text": "Shevchenko",
+      "type": "FAMILY"
+    },
+    {
+      "text": "Hotel Riffelglanz",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Zermatt",
+      "type": "CITY"
+    },
+    {
+      "text": "CHF 900.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Wiestistrasse 18",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "22.12.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Unia Oberwallis",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Roten",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 14,
+        "end": 19,
+        "text": "Biner",
+        "type": "PERSON"
+      },
+      {
+        "start": 48,
+        "end": 67,
+        "text": "Matterhorn Vista AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 71,
+        "end": 77,
+        "text": "Andrii",
+        "type": "PERSON"
+      },
+      {
+        "start": 96,
+        "end": 101,
+        "text": "Biner",
+        "type": "PERSON"
+      },
+      {
+        "start": 201,
+        "end": 206,
+        "text": "Olena",
+        "type": "PERSON"
+      },
+      {
+        "start": 250,
+        "end": 261,
+        "text": "900 Franken",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 334,
+        "end": 339,
+        "text": "Biner",
+        "type": "PERSON"
+      },
+      {
+        "start": 347,
+        "end": 353,
+        "text": "Andrii",
+        "type": "PERSON"
+      },
+      {
+        "start": 385,
+        "end": 395,
+        "text": "15. Januar",
+        "type": "DATE"
+      },
+      {
+        "start": 442,
+        "end": 448,
+        "text": "Andrii",
+        "type": "PERSON"
+      },
+      {
+        "start": 474,
+        "end": 479,
+        "text": "Biner",
+        "type": "PERSON"
+      },
+      {
+        "start": 526,
+        "end": 532,
+        "text": "Andrii",
+        "type": "PERSON"
+      },
+      {
+        "start": 534,
+        "end": 539,
+        "text": "Olena",
+        "type": "PERSON"
+      },
+      {
+        "start": 580,
+        "end": 585,
+        "text": "Biner",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 15,
+        "end": 25,
+        "text": "Shevchenko",
+        "type": "FAMILY"
+      },
+      {
+        "start": 53,
+        "end": 70,
+        "text": "Hotel Riffelglanz",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 72,
+        "end": 79,
+        "text": "Zermatt",
+        "type": "CITY"
+      },
+      {
+        "start": 81,
+        "end": 100,
+        "text": "Matterhorn Vista AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 112,
+        "end": 121,
+        "text": "CHF 900.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 153,
+        "end": 169,
+        "text": "Wiestistrasse 18",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 198,
+        "end": 208,
+        "text": "22.12.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 272,
+        "end": 277,
+        "text": "Olena",
+        "type": "PERSON"
+      },
+      {
+        "start": 290,
+        "end": 305,
+        "text": "Unia Oberwallis",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 312,
+        "end": 317,
+        "text": "Roten",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

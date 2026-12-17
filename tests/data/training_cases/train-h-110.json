@@ -1,0 +1,62 @@
+{
+  "name": "train-h-110",
+  "description": "Messages between an Airbnb host in Montreux and her cleaner about pay and social insurance, French. Written by hand, all data is fictional.",
+  "documents": [
+    "Bonjour Mme Aellen, je fais toujours le ménage de vos 3 appartements Airbnb à Montreux. Vous m'aviez dit 25.– par appartement, mais les clients laissent tout sale et ça prend 2 heures. Je voudrais 45.– ou bien payer à l'heure. Aussi est-ce que vous allez m'annoncer à la caisse AVS comme vous aviez promis? Merci, Ewelina",
+    "Ewelina, je ne peux pas payer plus, avec les commissions de la plateforme je ne gagne rien. Pour l'AVS c'est trop compliqué, vous êtes indépendante. Si ça ne vous convient pas je trouve quelqu'un d'autre. C. Aellen"
+  ],
+  "expected": [
+    {
+      "text": "Aellen",
+      "type": "PERSON"
+    },
+    {
+      "text": "Montreux",
+      "type": "CITY"
+    },
+    {
+      "text": "Ewelina",
+      "type": "PERSON"
+    },
+    {
+      "text": "C. Aellen",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 12,
+        "end": 18,
+        "text": "Aellen",
+        "type": "PERSON"
+      },
+      {
+        "start": 78,
+        "end": 86,
+        "text": "Montreux",
+        "type": "CITY"
+      },
+      {
+        "start": 314,
+        "end": 321,
+        "text": "Ewelina",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 0,
+        "end": 7,
+        "text": "Ewelina",
+        "type": "PERSON"
+      },
+      {
+        "start": 205,
+        "end": 214,
+        "text": "C. Aellen",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "name": "train-m-165",
+  "description": "Household cleaner unpaid while employer family is on holiday, worker message in imperfect French, Reinigung. Written by hand, all data is fictional.",
+  "documents": [
+    "salut Mme Favre c'est Lucinda. la famille Delacrétaz part au Maroc 3 semaine en février, il me dise pas de travail donc pas payé. mais moi je veux travailler, c'est pas moi qui part. c'est normal?? je travaille chez eux depuis 2019 mardi et vendredi 4h, 30 francs l'heure. merci de répondre quand vous pouvez"
+  ],
+  "expected": [
+    {
+      "text": "Favre",
+      "type": "PERSON"
+    },
+    {
+      "text": "Lucinda",
+      "type": "PERSON"
+    },
+    {
+      "text": "Delacrétaz",
+      "type": "FAMILY"
+    },
+    {
+      "text": "Maroc",
+      "type": "COUNTRY"
+    },
+    {
+      "text": "30 francs",
+      "type": "AMOUNT"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 10,
+        "end": 15,
+        "text": "Favre",
+        "type": "PERSON"
+      },
+      {
+        "start": 22,
+        "end": 29,
+        "text": "Lucinda",
+        "type": "PERSON"
+      },
+      {
+        "start": 42,
+        "end": 52,
+        "text": "Delacrétaz",
+        "type": "FAMILY"
+      },
+      {
+        "start": 61,
+        "end": 66,
+        "text": "Maroc",
+        "type": "COUNTRY"
+      },
+      {
+        "start": 254,
+        "end": 263,
+        "text": "30 francs",
+        "type": "AMOUNT"
+      }
+    ]
+  ]
+}

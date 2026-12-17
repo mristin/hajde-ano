@@ -1,0 +1,53 @@
+{
+  "name": "train-m-196",
+  "description": "Cleaner asks by SMS whether remaining holidays are paid out, Italian, Reinigung. Written by hand, all data is fictional.",
+  "documents": [
+    "Buongiorno signora Rezzonico, il mio ultimo giorno da Pulizie Ceresio Sagl è il 31 ottobre e mi restano ancora 12 giorni di ferie. Me li pagate con l'ultimo stipendio o devo prenderli prima? Grazie, Rosângela Mendonça"
+  ],
+  "expected": [
+    {
+      "text": "Rezzonico",
+      "type": "PERSON"
+    },
+    {
+      "text": "Pulizie Ceresio Sagl",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "31 ottobre",
+      "type": "DATE"
+    },
+    {
+      "text": "Rosângela Mendonça",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 19,
+        "end": 28,
+        "text": "Rezzonico",
+        "type": "PERSON"
+      },
+      {
+        "start": 54,
+        "end": 74,
+        "text": "Pulizie Ceresio Sagl",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 80,
+        "end": 90,
+        "text": "31 ottobre",
+        "type": "DATE"
+      },
+      {
+        "start": 199,
+        "end": 217,
+        "text": "Rosângela Mendonça",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

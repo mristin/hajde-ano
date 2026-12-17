@@ -1,0 +1,63 @@
+{
+  "name": "test-es-220",
+  "description": "Very short SMS reminder from counsellor about sick-note deadline, Reinigung, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Sra. Taipe, recuerde mandar el certificado médico a Clean Factory Basel AG antes del viernes 21.02. Si no, el seguro puede negarle el Krankentaggeld. Saludos, Esther (Unia)"
+  ],
+  "expected": [
+    {
+      "text": "Taipe",
+      "type": "PERSON"
+    },
+    {
+      "text": "Clean Factory Basel AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "21.02.",
+      "type": "DATE"
+    },
+    {
+      "text": "Esther",
+      "type": "PERSON"
+    },
+    {
+      "text": "Unia",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 5,
+        "end": 10,
+        "text": "Taipe",
+        "type": "PERSON"
+      },
+      {
+        "start": 52,
+        "end": 74,
+        "text": "Clean Factory Basel AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 93,
+        "end": 99,
+        "text": "21.02.",
+        "type": "DATE"
+      },
+      {
+        "start": 159,
+        "end": 165,
+        "text": "Esther",
+        "type": "PERSON"
+      },
+      {
+        "start": 167,
+        "end": 171,
+        "text": "Unia",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

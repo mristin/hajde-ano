@@ -1,0 +1,185 @@
+{
+  "name": "train-f-191",
+  "description": "Three documents: worker e-mail, hotel reply and union note about unpaid night supplements at a Zermatt hotel, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "Von: hamza.yilmazer@bluewin.ch\nAn: info@hotel-findelbach.ch\nDatum: 02.04.2025\n\nGuten Tag Herr Biner\n\nIch war diesen Winter Nachtportier im Hotel Findelbach. In meinem Lohn fehlen die Nachtzuschläge für Dezember bis März. Ich habe 61 Nächte gearbeitet. Bitte zahlen Sie den Zuschlag nach.\n\nFreundliche Grüsse\nHamza Yılmazer",
+    "Herr Yılmazer\nIhr Lohn war als Pauschale für Nachtarbeit vereinbart, Zuschläge sind darin enthalten. Siehe Vertrag Punkt 4.\nE. Biner, Hotel Findelbach AG, Zermatt",
+    "Notiz Unia Oberwallis, 10.04.2025, Sachbearbeiterin K. Studer: Vertrag Punkt 4 erwähnt keine Zuschläge, nur «Nachtdienst». Lohn CHF 4'150.– liegt knapp über Mindestlohn Stufe II, Zuschlag kann nicht darin enthalten sein. Forderung ca. CHF 1'860.–. Brief an Hotel Findelbach AG vorbereiten, Kopie an Hamza."
+  ],
+  "expected": [
+    {
+      "text": "hamza.yilmazer@bluewin.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "info@hotel-findelbach.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "02.04.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Biner",
+      "type": "PERSON"
+    },
+    {
+      "text": "Hotel Findelbach",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Hamza Yılmazer",
+      "type": "PERSON"
+    },
+    {
+      "text": "Yılmazer",
+      "type": "PERSON"
+    },
+    {
+      "text": "E. Biner",
+      "type": "PERSON"
+    },
+    {
+      "text": "Hotel Findelbach AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Zermatt",
+      "type": "CITY"
+    },
+    {
+      "text": "Unia Oberwallis",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "10.04.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "K. Studer",
+      "type": "PERSON"
+    },
+    {
+      "text": "CHF 4'150.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 1'860.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Hamza",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 5,
+        "end": 30,
+        "text": "hamza.yilmazer@bluewin.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 35,
+        "end": 59,
+        "text": "info@hotel-findelbach.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 67,
+        "end": 77,
+        "text": "02.04.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 94,
+        "end": 99,
+        "text": "Biner",
+        "type": "PERSON"
+      },
+      {
+        "start": 139,
+        "end": 155,
+        "text": "Hotel Findelbach",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 308,
+        "end": 322,
+        "text": "Hamza Yılmazer",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 5,
+        "end": 13,
+        "text": "Yılmazer",
+        "type": "PERSON"
+      },
+      {
+        "start": 124,
+        "end": 132,
+        "text": "E. Biner",
+        "type": "PERSON"
+      },
+      {
+        "start": 134,
+        "end": 153,
+        "text": "Hotel Findelbach AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 155,
+        "end": 162,
+        "text": "Zermatt",
+        "type": "CITY"
+      }
+    ],
+    [
+      {
+        "start": 6,
+        "end": 21,
+        "text": "Unia Oberwallis",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 23,
+        "end": 33,
+        "text": "10.04.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 52,
+        "end": 61,
+        "text": "K. Studer",
+        "type": "PERSON"
+      },
+      {
+        "start": 128,
+        "end": 139,
+        "text": "CHF 4'150.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 235,
+        "end": 246,
+        "text": "CHF 1'860.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 257,
+        "end": 276,
+        "text": "Hotel Findelbach AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 299,
+        "end": 304,
+        "text": "Hamza",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,194 @@
+{
+  "name": "test-b-015",
+  "description": "Truck damage deducted from a driver's wage, daughter's e-mail in French and union reply, Logistik, Tavannes. Written by hand, all data is fictional.",
+  "documents": [
+    "Objet : mon père, Radomir Bulatović – retenues sur salaire\n\nBonjour Madame, Monsieur,\n\nJe m'appelle Jelena Bulatović et je vous écris pour mon père, qui parle mal le français. Il est chauffeur poids lourd chez Transports Rapides du Jura SA (TRJ) à Tavannes depuis 2019. Il est monténégrin, avec un permis C.\n\nEn septembre, son camion a été abîmé sur le parking de l'entreprise pendant la nuit (rétroviseur et portière). Il n'était même pas là. Pourtant M. Gerber, le chef de dépôt, lui retient CHF 250.– par mois « jusqu'à ce que la franchise de CHF 2'000.– soit payée ». Sur le décompte d'octobre 2026, c'est noté « participation dommage ».\n\nEst-ce légal ? Mon père n'a rien signé. Vous pouvez m'appeler au 078 640 15 27 ou m'écrire à jelena.bulatovic@example.com.\n\nMerci beaucoup,\nJelena Bulatović",
+    "Madame,\n\nMerci pour votre message. Un employeur ne peut faire supporter un dommage au travailleur que si celui-ci l'a causé intentionnellement ou par négligence, et les retenues ne doivent pas toucher le minimum vital. Selon ce que vous décrivez, votre père n'y est pour rien. Nous allons écrire à TRJ et exiger le remboursement des montants déjà retenus.\n\nPouvez-vous venir avec lui le 12 novembre 2026 à 17 h à notre permanence, Grand-Rue 8 à Tavannes ? Apportez les décomptes de salaire depuis septembre.\n\nMeilleures salutations\nFabienne Grosjean\nsecrétaire syndicale, Unia Transjurane"
+  ],
+  "expected": [
+    {
+      "text": "Radomir Bulatović",
+      "type": "PERSON"
+    },
+    {
+      "text": "Jelena Bulatović",
+      "type": "PERSON"
+    },
+    {
+      "text": "Transports Rapides du Jura SA",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "TRJ",
+      "type": "ORG_ABBREVIATION"
+    },
+    {
+      "text": "Tavannes",
+      "type": "CITY"
+    },
+    {
+      "text": "monténégrin",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Gerber",
+      "type": "PERSON"
+    },
+    {
+      "text": "CHF 250.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 2'000.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "octobre 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "078 640 15 27",
+      "type": "PHONE"
+    },
+    {
+      "text": "jelena.bulatovic@example.com",
+      "type": "EMAIL"
+    },
+    {
+      "text": "12 novembre 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Grand-Rue 8",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "Fabienne Grosjean",
+      "type": "PERSON"
+    },
+    {
+      "text": "Unia Transjurane",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 18,
+        "end": 35,
+        "text": "Radomir Bulatović",
+        "type": "PERSON"
+      },
+      {
+        "start": 100,
+        "end": 116,
+        "text": "Jelena Bulatović",
+        "type": "PERSON"
+      },
+      {
+        "start": 210,
+        "end": 239,
+        "text": "Transports Rapides du Jura SA",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 241,
+        "end": 244,
+        "text": "TRJ",
+        "type": "ORG_ABBREVIATION"
+      },
+      {
+        "start": 248,
+        "end": 256,
+        "text": "Tavannes",
+        "type": "CITY"
+      },
+      {
+        "start": 277,
+        "end": 288,
+        "text": "monténégrin",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 456,
+        "end": 462,
+        "text": "Gerber",
+        "type": "PERSON"
+      },
+      {
+        "start": 494,
+        "end": 503,
+        "text": "CHF 250.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 546,
+        "end": 557,
+        "text": "CHF 2'000.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 590,
+        "end": 602,
+        "text": "octobre 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 708,
+        "end": 721,
+        "text": "078 640 15 27",
+        "type": "PHONE"
+      },
+      {
+        "start": 736,
+        "end": 764,
+        "text": "jelena.bulatovic@example.com",
+        "type": "EMAIL"
+      },
+      {
+        "start": 783,
+        "end": 799,
+        "text": "Jelena Bulatović",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 298,
+        "end": 301,
+        "text": "TRJ",
+        "type": "ORG_ABBREVIATION"
+      },
+      {
+        "start": 387,
+        "end": 403,
+        "text": "12 novembre 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 431,
+        "end": 442,
+        "text": "Grand-Rue 8",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 445,
+        "end": 453,
+        "text": "Tavannes",
+        "type": "CITY"
+      },
+      {
+        "start": 532,
+        "end": 549,
+        "text": "Fabienne Grosjean",
+        "type": "PERSON"
+      },
+      {
+        "start": 572,
+        "end": 588,
+        "text": "Unia Transjurane",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "name": "train-es-0475-ch",
+  "description": "Short e-mail asking employer for payslips needed by the debt collection office, Gastro, Spanish. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "Hola Don Esteban,\nla Betreibungsamt Uster me pide los recibos de salario de enero a marzo para calcular el embargo. Me los puede mandar por favor a jairo.cuji@bluewin.ch? Tengo que entregarlos hasta el 22.04.2025.\nGracias,\nJairo Cuji\nTaquería La Milpa, Uster"
+  ],
+  "expected": [
+    {
+      "text": "Esteban",
+      "type": "PERSON"
+    },
+    {
+      "text": "Betreibungsamt Uster",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "jairo.cuji@bluewin.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "22.04.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Jairo Cuji",
+      "type": "PERSON"
+    },
+    {
+      "text": "Taquería La Milpa",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Uster",
+      "type": "CITY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 9,
+        "end": 16,
+        "text": "Esteban",
+        "type": "PERSON"
+      },
+      {
+        "start": 21,
+        "end": 41,
+        "text": "Betreibungsamt Uster",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 148,
+        "end": 169,
+        "text": "jairo.cuji@bluewin.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 202,
+        "end": 212,
+        "text": "22.04.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 223,
+        "end": 233,
+        "text": "Jairo Cuji",
+        "type": "PERSON"
+      },
+      {
+        "start": 234,
+        "end": 251,
+        "text": "Taquería La Milpa",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 253,
+        "end": 258,
+        "text": "Uster",
+        "type": "CITY"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "name": "test-c-200",
+  "description": "Room cleaner charged for a broken lamp on a day she was off duty, Reinigung, Saas-Fee. Written by hand, all data is fictional.",
+  "documents": [
+    "Kurz: Tamara Lysiuk, Ukrainerin, Zimmerreinigung für die Saastal Housekeeping GmbH in Saas-Fee. Mit der Januarabrechnung wurden ihr CHF 120.– für eine zerbrochene Lampe in einem Gästezimmer abgezogen, angeblich am 2.1.2026, an diesem Tag hatte sie aber frei."
+  ],
+  "expected": [
+    {
+      "text": "Tamara Lysiuk",
+      "type": "PERSON"
+    },
+    {
+      "text": "Ukrainerin",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Saastal Housekeeping GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Saas-Fee",
+      "type": "CITY"
+    },
+    {
+      "text": "CHF 120.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "2.1.2026",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 6,
+        "end": 19,
+        "text": "Tamara Lysiuk",
+        "type": "PERSON"
+      },
+      {
+        "start": 21,
+        "end": 31,
+        "text": "Ukrainerin",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 57,
+        "end": 82,
+        "text": "Saastal Housekeeping GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 86,
+        "end": 94,
+        "text": "Saas-Fee",
+        "type": "CITY"
+      },
+      {
+        "start": 132,
+        "end": 141,
+        "text": "CHF 120.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 214,
+        "end": 222,
+        "text": "2.1.2026",
+        "type": "DATE"
+      }
+    ]
+  ]
+}

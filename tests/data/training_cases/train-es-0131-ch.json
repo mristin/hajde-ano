@@ -1,0 +1,175 @@
+{
+  "name": "train-es-0131-ch",
+  "description": "Letter from a family to the debt collection office explaining wage garnishment of the father, a delivery driver, Logistik, Spanish. Contains a family. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "A la Betreibungsamt Region Thun\nScheibenstrasse 11\n3600 Thun\n\nSteffisburg, 3 de diciembre de 2024\n\nRef.: embargo de salario n.º 21118734\n\nEstimados señores:\n\nSomos la familia Galeano Bermudez: dos adultos y tres hijos menores. El padre trabaja como repartidor para Berner Oberland Express AG y gana CHF 4'150.– netos al mes. Desde noviembre ustedes embargan CHF 900.– de su sueldo.\n\nEn el cálculo del mínimo vital no se tuvo en cuenta que pagamos CHF 1'720.– de alquiler en la Glockentalstrasse 8, 3612 Steffisburg, ni los gastos del abono de tren, porque la empresa no pone vehículo para llegar al depósito de Uetendorf a las 5 de la mañana.\n\nAdjuntamos el contrato de alquiler y las facturas. Les pedimos revisar el cálculo.\n\nAtentamente,\nfamilia Galeano Bermudez"
+  ],
+  "expected": [
+    {
+      "text": "Betreibungsamt Region Thun",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "Scheibenstrasse 11",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "3600",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Thun",
+      "type": "CITY"
+    },
+    {
+      "text": "Steffisburg",
+      "type": "CITY"
+    },
+    {
+      "text": "3 de diciembre de 2024",
+      "type": "DATE"
+    },
+    {
+      "text": "21118734",
+      "type": "DEBT_COLLECTION_REF"
+    },
+    {
+      "text": "Galeano Bermudez",
+      "type": "FAMILY"
+    },
+    {
+      "text": "Berner Oberland Express AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "CHF 4'150.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 900.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 1'720.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Glockentalstrasse 8",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "3612",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Uetendorf",
+      "type": "CITY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 5,
+        "end": 31,
+        "text": "Betreibungsamt Region Thun",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 32,
+        "end": 50,
+        "text": "Scheibenstrasse 11",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 51,
+        "end": 55,
+        "text": "3600",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 56,
+        "end": 60,
+        "text": "Thun",
+        "type": "CITY"
+      },
+      {
+        "start": 62,
+        "end": 73,
+        "text": "Steffisburg",
+        "type": "CITY"
+      },
+      {
+        "start": 75,
+        "end": 97,
+        "text": "3 de diciembre de 2024",
+        "type": "DATE"
+      },
+      {
+        "start": 128,
+        "end": 136,
+        "text": "21118734",
+        "type": "DEBT_COLLECTION_REF"
+      },
+      {
+        "start": 175,
+        "end": 191,
+        "text": "Galeano Bermudez",
+        "type": "FAMILY"
+      },
+      {
+        "start": 265,
+        "end": 291,
+        "text": "Berner Oberland Express AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 299,
+        "end": 310,
+        "text": "CHF 4'150.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 358,
+        "end": 367,
+        "text": "CHF 900.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 447,
+        "end": 458,
+        "text": "CHF 1'720.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 477,
+        "end": 496,
+        "text": "Glockentalstrasse 8",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 498,
+        "end": 502,
+        "text": "3612",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 503,
+        "end": 514,
+        "text": "Steffisburg",
+        "type": "CITY"
+      },
+      {
+        "start": 611,
+        "end": 620,
+        "text": "Uetendorf",
+        "type": "CITY"
+      },
+      {
+        "start": 749,
+        "end": 765,
+        "text": "Galeano Bermudez",
+        "type": "FAMILY"
+      }
+    ]
+  ]
+}

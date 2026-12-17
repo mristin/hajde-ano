@@ -1,0 +1,138 @@
+{
+  "name": "train-es-0591-ch",
+  "description": "Email exchange: cleaner asks for 13th salary, employer replies with conditions, Spanish, two documents. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "De: Rubi Santamaria <rubi.santamaria@hotmail.com>\nPara: lohn@clarus-gebaeudedienste.ch\nFecha: 06.01.2025\n\nEstimados señores:\n\nsegún el convenio colectivo de limpieza de la Suiza alemana tengo derecho al 13.º salario. En diciembre no lo recibí. Trabajo desde el 1 de junio de 2022 con 30 horas semanales en el edificio de la Messe Basel. Les pido el pago de CHF 2'210.–.\n\nRubi Santamaria",
+    "De: lohn@clarus-gebaeudedienste.ch\nFecha: 13.01.2025\n\nSra. Santamaria:\nel 13.º salario se paga solo a partir del cuarto año de servicio según nuestras condiciones internas. Por eso no tiene derecho todavía.\nSaludos cordiales,\nCyrill Abderhalden-Strub, contabilidad salarial, Clarus Gebäudedienste AG"
+  ],
+  "expected": [
+    {
+      "text": "Rubi Santamaria",
+      "type": "PERSON"
+    },
+    {
+      "text": "rubi.santamaria@hotmail.com",
+      "type": "EMAIL"
+    },
+    {
+      "text": "lohn@clarus-gebaeudedienste.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "06.01.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "1 de junio de 2022",
+      "type": "DATE"
+    },
+    {
+      "text": "Messe Basel",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "CHF 2'210.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "13.01.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Santamaria",
+      "type": "PERSON"
+    },
+    {
+      "text": "Cyrill Abderhalden-Strub",
+      "type": "PERSON"
+    },
+    {
+      "text": "Clarus Gebäudedienste AG",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 4,
+        "end": 19,
+        "text": "Rubi Santamaria",
+        "type": "PERSON"
+      },
+      {
+        "start": 21,
+        "end": 48,
+        "text": "rubi.santamaria@hotmail.com",
+        "type": "EMAIL"
+      },
+      {
+        "start": 56,
+        "end": 86,
+        "text": "lohn@clarus-gebaeudedienste.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 94,
+        "end": 104,
+        "text": "06.01.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 261,
+        "end": 279,
+        "text": "1 de junio de 2022",
+        "type": "DATE"
+      },
+      {
+        "start": 324,
+        "end": 335,
+        "text": "Messe Basel",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 357,
+        "end": 368,
+        "text": "CHF 2'210.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 371,
+        "end": 386,
+        "text": "Rubi Santamaria",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 4,
+        "end": 34,
+        "text": "lohn@clarus-gebaeudedienste.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 42,
+        "end": 52,
+        "text": "13.01.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 59,
+        "end": 69,
+        "text": "Santamaria",
+        "type": "PERSON"
+      },
+      {
+        "start": 226,
+        "end": 250,
+        "text": "Cyrill Abderhalden-Strub",
+        "type": "PERSON"
+      },
+      {
+        "start": 275,
+        "end": 299,
+        "text": "Clarus Gebäudedienste AG",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

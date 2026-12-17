@@ -1,0 +1,101 @@
+{
+  "name": "train-es-0537",
+  "description": "Chat between two waitresses about tip sharing with kitchen, Gastro, Spanish informal with misspellings. Written by hand, all data is fictional.",
+  "documents": [
+    "rocio: oye y tu sabes si la cocina tiene q recibir parte de la propina??\nvaleria m: en el otro restaurante si, en el Fischerstube Zug les daban el 20%\nrocio: aqui el Herr Kaiser se lo queda todo y dice q es para el \"personal\"\nvaleria m: preguntale a la Mariela de la Syna, ella sabe\nrocio: ok el lunes 1.12. voy"
+  ],
+  "expected": [
+    {
+      "text": "rocio",
+      "type": "PERSON"
+    },
+    {
+      "text": "valeria m",
+      "type": "PERSON"
+    },
+    {
+      "text": "Fischerstube Zug",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Kaiser",
+      "type": "PERSON"
+    },
+    {
+      "text": "Mariela",
+      "type": "PERSON"
+    },
+    {
+      "text": "Syna",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "1.12.",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 5,
+        "text": "rocio",
+        "type": "PERSON"
+      },
+      {
+        "start": 73,
+        "end": 82,
+        "text": "valeria m",
+        "type": "PERSON"
+      },
+      {
+        "start": 117,
+        "end": 133,
+        "text": "Fischerstube Zug",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 151,
+        "end": 156,
+        "text": "rocio",
+        "type": "PERSON"
+      },
+      {
+        "start": 171,
+        "end": 177,
+        "text": "Kaiser",
+        "type": "PERSON"
+      },
+      {
+        "start": 226,
+        "end": 235,
+        "text": "valeria m",
+        "type": "PERSON"
+      },
+      {
+        "start": 253,
+        "end": 260,
+        "text": "Mariela",
+        "type": "PERSON"
+      },
+      {
+        "start": 267,
+        "end": 271,
+        "text": "Syna",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 283,
+        "end": 288,
+        "text": "rocio",
+        "type": "PERSON"
+      },
+      {
+        "start": 302,
+        "end": 307,
+        "text": "1.12.",
+        "type": "DATE"
+      }
+    ]
+  ]
+}

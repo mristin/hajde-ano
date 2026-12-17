@@ -1,0 +1,132 @@
+{
+  "name": "test-en-009",
+  "description": "Employer reply rejecting an overtime claim of a sous-chef and union note, Gastro, English, two documents. Written by hand, all data is fictional.",
+  "documents": [
+    "Dear Mr Kälberer,\n\nWe have received your letter of 2 September 2024 on behalf of Mr Oluwaseun Adebayo. We reject the claim of CHF 12,300 for overtime. As sous-chef, Mr Adebayo held a management position and his contract states that overtime is compensated with the salary. In addition, he never asked for approval of extra hours.\n\nKind regards,\nMonika Ziegler-Rast\nHR, Seehotel Belrive Weggis AG",
+    "Note Kälberer, 19.09.2024: 'Management position' is not credible: he had no staff responsibility, no say in rosters, salary only CHF 5,200. Shift plans signed by the chef de cuisine show the extra hours, so they were known. Oluwaseun agrees to go to the Schlichtungsbehörde Luzern."
+  ],
+  "expected": [
+    {
+      "text": "Kälberer",
+      "type": "PERSON"
+    },
+    {
+      "text": "2 September 2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Oluwaseun Adebayo",
+      "type": "PERSON"
+    },
+    {
+      "text": "CHF 12,300",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Adebayo",
+      "type": "PERSON"
+    },
+    {
+      "text": "Monika Ziegler-Rast",
+      "type": "PERSON"
+    },
+    {
+      "text": "Seehotel Belrive Weggis AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "19.09.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 5,200",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Oluwaseun",
+      "type": "PERSON"
+    },
+    {
+      "text": "Schlichtungsbehörde Luzern",
+      "type": "GOVERNMENT_AGENCY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 8,
+        "end": 16,
+        "text": "Kälberer",
+        "type": "PERSON"
+      },
+      {
+        "start": 51,
+        "end": 67,
+        "text": "2 September 2024",
+        "type": "DATE"
+      },
+      {
+        "start": 84,
+        "end": 101,
+        "text": "Oluwaseun Adebayo",
+        "type": "PERSON"
+      },
+      {
+        "start": 126,
+        "end": 136,
+        "text": "CHF 12,300",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 168,
+        "end": 175,
+        "text": "Adebayo",
+        "type": "PERSON"
+      },
+      {
+        "start": 345,
+        "end": 364,
+        "text": "Monika Ziegler-Rast",
+        "type": "PERSON"
+      },
+      {
+        "start": 369,
+        "end": 395,
+        "text": "Seehotel Belrive Weggis AG",
+        "type": "ORGANIZATION"
+      }
+    ],
+    [
+      {
+        "start": 5,
+        "end": 13,
+        "text": "Kälberer",
+        "type": "PERSON"
+      },
+      {
+        "start": 15,
+        "end": 25,
+        "text": "19.09.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 129,
+        "end": 138,
+        "text": "CHF 5,200",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 224,
+        "end": 233,
+        "text": "Oluwaseun",
+        "type": "PERSON"
+      },
+      {
+        "start": 254,
+        "end": 280,
+        "text": "Schlichtungsbehörde Luzern",
+        "type": "GOVERNMENT_AGENCY"
+      }
+    ]
+  ]
+}

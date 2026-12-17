@@ -1,0 +1,153 @@
+{
+  "name": "test-es-417",
+  "description": "Interpreter note at the migration office on a Chilean seasonal worker's permit, gastro, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Nota de la intérprete – Office cantonal de la population et des migrations, Genève\nCita del 13.05.2025, 10:30, guichet 7\nIntérprete: Lorena Bastías\n\nSe presenta el Sr. Cristóbal Henríquez Toro, chileno con pasaporte italiano, para registrar su llegada. Trabajará de camarero en temporada de verano en el Bateau Bar Le Léman Bleu, empresa Croisières Nyonnaises Sàrl. La funcionaria, Mme Wenger, explica que como ciudadano de la UE recibe permiso L de corta duración; número provisional GE-L-2025-30418.\n\nEl Sr. Henríquez pregunta si tiene que pagar AVS. La funcionaria responde que sí, que el empleador lo declara a la caja de compensación. Pregunta también por el alojamiento: el empleador le ofrece una habitación en Versoix por CHF 780.– al mes. Se le aconseja pedir un contrato de alquiler escrito."
+  ],
+  "expected": [
+    {
+      "text": "Office cantonal de la population et des migrations",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "Genève",
+      "type": "CITY"
+    },
+    {
+      "text": "13.05.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Lorena Bastías",
+      "type": "PERSON"
+    },
+    {
+      "text": "Cristóbal Henríquez Toro",
+      "type": "PERSON"
+    },
+    {
+      "text": "chileno",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "italiano",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Bateau Bar Le Léman Bleu",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Croisières Nyonnaises Sàrl",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Wenger",
+      "type": "PERSON"
+    },
+    {
+      "text": "GE-L-2025-30418",
+      "type": "PERMIT_NUMBER"
+    },
+    {
+      "text": "Henríquez",
+      "type": "PERSON"
+    },
+    {
+      "text": "Versoix",
+      "type": "CITY"
+    },
+    {
+      "text": "CHF 780.–",
+      "type": "AMOUNT"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 24,
+        "end": 74,
+        "text": "Office cantonal de la population et des migrations",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 76,
+        "end": 82,
+        "text": "Genève",
+        "type": "CITY"
+      },
+      {
+        "start": 92,
+        "end": 102,
+        "text": "13.05.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 133,
+        "end": 147,
+        "text": "Lorena Bastías",
+        "type": "PERSON"
+      },
+      {
+        "start": 168,
+        "end": 192,
+        "text": "Cristóbal Henríquez Toro",
+        "type": "PERSON"
+      },
+      {
+        "start": 194,
+        "end": 201,
+        "text": "chileno",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 216,
+        "end": 224,
+        "text": "italiano",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 304,
+        "end": 328,
+        "text": "Bateau Bar Le Léman Bleu",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 338,
+        "end": 364,
+        "text": "Croisières Nyonnaises Sàrl",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 386,
+        "end": 392,
+        "text": "Wenger",
+        "type": "PERSON"
+      },
+      {
+        "start": 485,
+        "end": 500,
+        "text": "GE-L-2025-30418",
+        "type": "PERMIT_NUMBER"
+      },
+      {
+        "start": 510,
+        "end": 519,
+        "text": "Henríquez",
+        "type": "PERSON"
+      },
+      {
+        "start": 718,
+        "end": 725,
+        "text": "Versoix",
+        "type": "CITY"
+      },
+      {
+        "start": 730,
+        "end": 739,
+        "text": "CHF 780.–",
+        "type": "AMOUNT"
+      }
+    ]
+  ]
+}

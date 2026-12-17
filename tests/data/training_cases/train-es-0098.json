@@ -1,0 +1,53 @@
+{
+  "name": "train-es-0098",
+  "description": "Very short e-mail from a cleaner asking where to send her timesheets, Reinigung, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Buenas Sr. Arnold, le adjunto mis horas de noviembre (98 horas) en la limpieza de la Migros de Wettingen. La planilla anterior se perdió, por eso la mando por correo. Saludos, Zoila Esperanza Lojano"
+  ],
+  "expected": [
+    {
+      "text": "Arnold",
+      "type": "PERSON"
+    },
+    {
+      "text": "Migros",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Wettingen",
+      "type": "CITY"
+    },
+    {
+      "text": "Zoila Esperanza Lojano",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 11,
+        "end": 17,
+        "text": "Arnold",
+        "type": "PERSON"
+      },
+      {
+        "start": 85,
+        "end": 91,
+        "text": "Migros",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 95,
+        "end": 104,
+        "text": "Wettingen",
+        "type": "CITY"
+      },
+      {
+        "start": 176,
+        "end": 198,
+        "text": "Zoila Esperanza Lojano",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

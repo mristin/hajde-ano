@@ -1,0 +1,69 @@
+{
+  "name": "train-es-0090",
+  "description": "Counsellor's short reply in a chat about a cleaner's right to be paid for a public holiday, Reinigung, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Consejera (Ma. José): Hola Brayan, si tienes salario mensual, el 1 de agosto se paga igual. Si cobras por hora, en el CCT de limpieza los festivos están incluidos en el suplemento del 3,2 %. Mira tu nómina de agosto de 2025 y mándame una foto.\nBrayan: gracias!! en la nomina de Polifacil AG pone solo horas x 21.25"
+  ],
+  "expected": [
+    {
+      "text": "Ma. José",
+      "type": "PERSON"
+    },
+    {
+      "text": "Brayan",
+      "type": "PERSON"
+    },
+    {
+      "text": "1 de agosto",
+      "type": "DATE"
+    },
+    {
+      "text": "agosto de 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Polifacil AG",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 11,
+        "end": 19,
+        "text": "Ma. José",
+        "type": "PERSON"
+      },
+      {
+        "start": 27,
+        "end": 33,
+        "text": "Brayan",
+        "type": "PERSON"
+      },
+      {
+        "start": 65,
+        "end": 76,
+        "text": "1 de agosto",
+        "type": "DATE"
+      },
+      {
+        "start": 209,
+        "end": 223,
+        "text": "agosto de 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 244,
+        "end": 250,
+        "text": "Brayan",
+        "type": "PERSON"
+      },
+      {
+        "start": 278,
+        "end": 290,
+        "text": "Polifacil AG",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "name": "train-en-0508",
+  "description": "Short SMS of a kitchen porter about missing pay slip, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "Hi Mr Lüthi, its Bilal from Pizzeria Vesuvio Olten. Still no salary for October and no payslip. Boss says next week since 3 weeks. What can I do? Bilal Qureshi 079 552 31 86"
+  ],
+  "expected": [
+    {
+      "text": "Lüthi",
+      "type": "PERSON"
+    },
+    {
+      "text": "Bilal",
+      "type": "PERSON"
+    },
+    {
+      "text": "Pizzeria Vesuvio Olten",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Bilal Qureshi",
+      "type": "PERSON"
+    },
+    {
+      "text": "079 552 31 86",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 6,
+        "end": 11,
+        "text": "Lüthi",
+        "type": "PERSON"
+      },
+      {
+        "start": 17,
+        "end": 22,
+        "text": "Bilal",
+        "type": "PERSON"
+      },
+      {
+        "start": 28,
+        "end": 50,
+        "text": "Pizzeria Vesuvio Olten",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 146,
+        "end": 159,
+        "text": "Bilal Qureshi",
+        "type": "PERSON"
+      },
+      {
+        "start": 160,
+        "end": 173,
+        "text": "079 552 31 86",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

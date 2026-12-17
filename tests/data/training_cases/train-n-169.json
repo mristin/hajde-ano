@@ -1,0 +1,123 @@
+{
+  "name": "train-n-169",
+  "description": "Chat in French between a dishwasher and a union adviser about bedbugs and noise in staff room, Gastro, French. Written by hand, all data is fictional.",
+  "documents": [
+    "Mamadou : bonjour madame, il y a des punaises de lit dans la chambre du personnel, je suis piqué partout\nMme Rochat (Unia Neuchâtel) : Bonjour Mamadou, vous l'avez dit au patron ?\nMamadou : oui à M. Perrinjaquet le 2 décembre. il dit c'est moi qui ai ramené\nMme Rochat : Gardez des photos. Combien vous payez pour la chambre ?\nMamadou : 480 frs retenu sur le salaire. et la nuit le frigo du bar fait beaucoup de bruit\nMme Rochat : Je vous propose de passer jeudi 15h, Avenue de la Gare 3. On écrira une lettre au Café du Marché ensemble."
+  ],
+  "expected": [
+    {
+      "text": "Mamadou",
+      "type": "PERSON"
+    },
+    {
+      "text": "Rochat",
+      "type": "PERSON"
+    },
+    {
+      "text": "Unia Neuchâtel",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Perrinjaquet",
+      "type": "PERSON"
+    },
+    {
+      "text": "2 décembre",
+      "type": "DATE"
+    },
+    {
+      "text": "480 frs",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Avenue de la Gare 3",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "Café du Marché",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 7,
+        "text": "Mamadou",
+        "type": "PERSON"
+      },
+      {
+        "start": 109,
+        "end": 115,
+        "text": "Rochat",
+        "type": "PERSON"
+      },
+      {
+        "start": 117,
+        "end": 131,
+        "text": "Unia Neuchâtel",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 143,
+        "end": 150,
+        "text": "Mamadou",
+        "type": "PERSON"
+      },
+      {
+        "start": 180,
+        "end": 187,
+        "text": "Mamadou",
+        "type": "PERSON"
+      },
+      {
+        "start": 199,
+        "end": 211,
+        "text": "Perrinjaquet",
+        "type": "PERSON"
+      },
+      {
+        "start": 215,
+        "end": 225,
+        "text": "2 décembre",
+        "type": "DATE"
+      },
+      {
+        "start": 262,
+        "end": 268,
+        "text": "Rochat",
+        "type": "PERSON"
+      },
+      {
+        "start": 327,
+        "end": 334,
+        "text": "Mamadou",
+        "type": "PERSON"
+      },
+      {
+        "start": 337,
+        "end": 344,
+        "text": "480 frs",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 422,
+        "end": 428,
+        "text": "Rochat",
+        "type": "PERSON"
+      },
+      {
+        "start": 468,
+        "end": 487,
+        "text": "Avenue de la Gare 3",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 513,
+        "end": 527,
+        "text": "Café du Marché",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

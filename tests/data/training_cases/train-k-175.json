@@ -1,0 +1,181 @@
+{
+  "name": "train-k-175",
+  "description": "Apprentice cook dismissed and told to leave the staff house, hotel letter and follow-up note, Gastro, Mietschutz. Written by hand, all data is fictional.",
+  "documents": [
+    "Beratungsnotiz Unia Berner Oberland, 22.01.2026\n\nKasun Wickramasinghe, 19, Lernender Koch EFZ, 3. Lehrjahr, Hotel Eigerglanz, Grindelwald. Wohnt im Personalhaus des Hotels (Zimmer 14), Abzug CHF 345.– pro Monat. Hat nach einem Konflikt mit dem Küchenchef eine Kündigung erhalten (siehe Brief). QV im Juni, er will unbedingt abschliessen. Wohnung: kein anderes Zimmer im Dorf unter CHF 900.– zu finden.",
+    "Hotel Eigerglanz\nPersonalabteilung\n\nGrindelwald, 19. Januar 2026\n\nHerr Wickramasinghe\n\nWir lösen den Lehrvertrag auf den 28. Februar 2026 auf. Damit endet auch das Wohnrecht im Personalhaus; das Zimmer ist bis zum gleichen Datum geräumt zu übergeben.\n\nMonika Abplanalp, HR",
+    "Nachtrag 27.01.2026: Mit Frau Abplanalp telefoniert. Sie wusste nicht, dass eine ordentliche Kündigung eines Lehrvertrags nach der Probezeit nicht möglich ist. Hotel prüft Weiterführung bis zum QV, das Zimmer bleibt vorerst. Kasun per SMS informiert (078 202 71 66)."
+  ],
+  "expected": [
+    {
+      "text": "Unia Berner Oberland",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "22.01.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Kasun Wickramasinghe",
+      "type": "PERSON"
+    },
+    {
+      "text": "Hotel Eigerglanz",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Grindelwald",
+      "type": "CITY"
+    },
+    {
+      "text": "CHF 345.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 900.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "19. Januar 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Wickramasinghe",
+      "type": "PERSON"
+    },
+    {
+      "text": "28. Februar 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Monika Abplanalp",
+      "type": "PERSON"
+    },
+    {
+      "text": "27.01.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Abplanalp",
+      "type": "PERSON"
+    },
+    {
+      "text": "Kasun",
+      "type": "PERSON"
+    },
+    {
+      "text": "078 202 71 66",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 15,
+        "end": 35,
+        "text": "Unia Berner Oberland",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 37,
+        "end": 47,
+        "text": "22.01.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 49,
+        "end": 69,
+        "text": "Kasun Wickramasinghe",
+        "type": "PERSON"
+      },
+      {
+        "start": 108,
+        "end": 124,
+        "text": "Hotel Eigerglanz",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 126,
+        "end": 137,
+        "text": "Grindelwald",
+        "type": "CITY"
+      },
+      {
+        "start": 191,
+        "end": 200,
+        "text": "CHF 345.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 381,
+        "end": 390,
+        "text": "CHF 900.–",
+        "type": "AMOUNT"
+      }
+    ],
+    [
+      {
+        "start": 0,
+        "end": 16,
+        "text": "Hotel Eigerglanz",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 36,
+        "end": 47,
+        "text": "Grindelwald",
+        "type": "CITY"
+      },
+      {
+        "start": 49,
+        "end": 64,
+        "text": "19. Januar 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 71,
+        "end": 85,
+        "text": "Wickramasinghe",
+        "type": "PERSON"
+      },
+      {
+        "start": 121,
+        "end": 137,
+        "text": "28. Februar 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 252,
+        "end": 268,
+        "text": "Monika Abplanalp",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 9,
+        "end": 19,
+        "text": "27.01.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 30,
+        "end": 39,
+        "text": "Abplanalp",
+        "type": "PERSON"
+      },
+      {
+        "start": 225,
+        "end": 230,
+        "text": "Kasun",
+        "type": "PERSON"
+      },
+      {
+        "start": 251,
+        "end": 264,
+        "text": "078 202 71 66",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

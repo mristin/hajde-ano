@@ -1,0 +1,139 @@
+{
+  "name": "test-es-378",
+  "description": "Family living in chalet of hotel owner, eviction after husband's dismissal, Spanish advice note, mountain hotel, tenancy. Written by hand, all data is fictional.",
+  "documents": [
+    "Nota – Asesoría jurídica en materia de alquiler, Sion, 14 de mayo de 2024\n\nLa familia Ñahui (pareja con un bebé, venezolanos) vive desde diciembre de 2022 en un apartamento en la planta baja del chalet de los propietarios del Hôtel Pigne d'Arolla en Evolène. El marido era conserje del hotel; fue despedido para el 30 de abril. La propietaria, Sra. Valérie Gaudin, les exige salir antes del 31 de mayo de 2024.\n\nNo hay contrato de alquiler separado; el alquiler (CHF 950.– al mes) se pagaba por transferencia, no por descuento. Esto indica un contrato de alquiler independiente con plazo de rescisión de tres meses y protección.\n\nLos Ñahui pidieron una prórroga ante la autorité de conciliation en matière de bail du district d'Hérens. Ayudar a redactar."
+  ],
+  "expected": [
+    {
+      "text": "Sion",
+      "type": "CITY"
+    },
+    {
+      "text": "14 de mayo de 2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Ñahui",
+      "type": "FAMILY"
+    },
+    {
+      "text": "venezolanos",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "diciembre de 2022",
+      "type": "DATE"
+    },
+    {
+      "text": "Hôtel Pigne d'Arolla",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Evolène",
+      "type": "CITY"
+    },
+    {
+      "text": "30 de abril",
+      "type": "DATE"
+    },
+    {
+      "text": "Valérie Gaudin",
+      "type": "PERSON"
+    },
+    {
+      "text": "31 de mayo de 2024",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 950.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "autorité de conciliation en matière de bail du district d'Hérens",
+      "type": "GOVERNMENT_AGENCY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 49,
+        "end": 53,
+        "text": "Sion",
+        "type": "CITY"
+      },
+      {
+        "start": 55,
+        "end": 73,
+        "text": "14 de mayo de 2024",
+        "type": "DATE"
+      },
+      {
+        "start": 86,
+        "end": 91,
+        "text": "Ñahui",
+        "type": "FAMILY"
+      },
+      {
+        "start": 113,
+        "end": 124,
+        "text": "venezolanos",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 137,
+        "end": 154,
+        "text": "diciembre de 2022",
+        "type": "DATE"
+      },
+      {
+        "start": 226,
+        "end": 246,
+        "text": "Hôtel Pigne d'Arolla",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 250,
+        "end": 257,
+        "text": "Evolène",
+        "type": "CITY"
+      },
+      {
+        "start": 315,
+        "end": 326,
+        "text": "30 de abril",
+        "type": "DATE"
+      },
+      {
+        "start": 349,
+        "end": 363,
+        "text": "Valérie Gaudin",
+        "type": "PERSON"
+      },
+      {
+        "start": 391,
+        "end": 409,
+        "text": "31 de mayo de 2024",
+        "type": "DATE"
+      },
+      {
+        "start": 463,
+        "end": 472,
+        "text": "CHF 950.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 634,
+        "end": 639,
+        "text": "Ñahui",
+        "type": "FAMILY"
+      },
+      {
+        "start": 670,
+        "end": 734,
+        "text": "autorité de conciliation en matière de bail du district d'Hérens",
+        "type": "GOVERNMENT_AGENCY"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,133 @@
+{
+  "name": "train-i-187",
+  "description": "Email in French from temp warehouse worker to agency about missing payslips and wrong AVS number, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "De: andriy.melnyk.ch@gmail.com\nÀ: paie@leman-staffing.ch\nDate: 14 janvier 2026\nObjet: fiches de salaire et numéro AVS\n\nBonjour,\n\nJe travaille par Léman Staffing SA depuis le 1er octobre 2025 à l'entrepôt de Logipôle Aclens SA. Je n'ai reçu aucune fiche de salaire pour novembre et décembre, seulement les virements. Sur la fiche d'octobre, mon numéro AVS est faux: c'est 756.9032.1145.70 et pas celui qui est écrit.\n\nEn plus il manque le supplément du 8 décembre (jour férié travaillé).\n\nMerci de corriger rapidement.\nAndriy Melnyk\nCh. du Levant 11, 1110 Morges"
+  ],
+  "expected": [
+    {
+      "text": "andriy.melnyk.ch@gmail.com",
+      "type": "EMAIL"
+    },
+    {
+      "text": "paie@leman-staffing.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "14 janvier 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Léman Staffing SA",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "1er octobre 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Logipôle Aclens SA",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "756.9032.1145.70",
+      "type": "SOCIAL_SECURITY_NUMBER"
+    },
+    {
+      "text": "8 décembre",
+      "type": "DATE"
+    },
+    {
+      "text": "Andriy Melnyk",
+      "type": "PERSON"
+    },
+    {
+      "text": "Ch. du Levant 11",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "1110",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Morges",
+      "type": "CITY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 4,
+        "end": 30,
+        "text": "andriy.melnyk.ch@gmail.com",
+        "type": "EMAIL"
+      },
+      {
+        "start": 34,
+        "end": 56,
+        "text": "paie@leman-staffing.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 63,
+        "end": 78,
+        "text": "14 janvier 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 146,
+        "end": 163,
+        "text": "Léman Staffing SA",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 174,
+        "end": 190,
+        "text": "1er octobre 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 207,
+        "end": 225,
+        "text": "Logipôle Aclens SA",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 371,
+        "end": 387,
+        "text": "756.9032.1145.70",
+        "type": "SOCIAL_SECURITY_NUMBER"
+      },
+      {
+        "start": 452,
+        "end": 462,
+        "text": "8 décembre",
+        "type": "DATE"
+      },
+      {
+        "start": 518,
+        "end": 531,
+        "text": "Andriy Melnyk",
+        "type": "PERSON"
+      },
+      {
+        "start": 532,
+        "end": 548,
+        "text": "Ch. du Levant 11",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 550,
+        "end": 554,
+        "text": "1110",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 555,
+        "end": 561,
+        "text": "Morges",
+        "type": "CITY"
+      }
+    ]
+  ]
+}

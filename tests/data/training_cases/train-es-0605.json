@@ -1,0 +1,63 @@
+{
+  "name": "train-es-0605",
+  "description": "Short SMS from delivery rider about account deactivation, Logistik, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Hola Sra. Pfister, soy Mayerli de los repartos. Hoy FoodFlitz me desactivó la cuenta sin explicación y me deben 2 semanas, unos 640 francos. Mañana puedo pasar por la oficina? Mi numero nuevo es 076 330 18 54"
+  ],
+  "expected": [
+    {
+      "text": "Pfister",
+      "type": "PERSON"
+    },
+    {
+      "text": "Mayerli",
+      "type": "PERSON"
+    },
+    {
+      "text": "FoodFlitz",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "640 francos",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "076 330 18 54",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 10,
+        "end": 17,
+        "text": "Pfister",
+        "type": "PERSON"
+      },
+      {
+        "start": 23,
+        "end": 30,
+        "text": "Mayerli",
+        "type": "PERSON"
+      },
+      {
+        "start": 52,
+        "end": 61,
+        "text": "FoodFlitz",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 128,
+        "end": 139,
+        "text": "640 francos",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 195,
+        "end": 208,
+        "text": "076 330 18 54",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

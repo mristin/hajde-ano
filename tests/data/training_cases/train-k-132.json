@@ -1,0 +1,63 @@
+{
+  "name": "train-k-132",
+  "description": "Two-line SMS from a courier about a colleague's racist joke and the boss's reaction, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "Sali Nicole, de Chef Brunner het mir hüt e Verwarnig gä, nur will ich em Kevin gseit han er söll mit sine \"Neger-Witz\" ufhöre. Er het gseit ich seg z'empfindlich. Ruef mi bitte a 078 301 55 92 – Jonathan Mbala"
+  ],
+  "expected": [
+    {
+      "text": "Nicole",
+      "type": "PERSON"
+    },
+    {
+      "text": "Brunner",
+      "type": "PERSON"
+    },
+    {
+      "text": "Kevin",
+      "type": "PERSON"
+    },
+    {
+      "text": "078 301 55 92",
+      "type": "PHONE"
+    },
+    {
+      "text": "Jonathan Mbala",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 5,
+        "end": 11,
+        "text": "Nicole",
+        "type": "PERSON"
+      },
+      {
+        "start": 21,
+        "end": 28,
+        "text": "Brunner",
+        "type": "PERSON"
+      },
+      {
+        "start": 73,
+        "end": 78,
+        "text": "Kevin",
+        "type": "PERSON"
+      },
+      {
+        "start": 179,
+        "end": 192,
+        "text": "078 301 55 92",
+        "type": "PHONE"
+      },
+      {
+        "start": 195,
+        "end": 209,
+        "text": "Jonathan Mbala",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

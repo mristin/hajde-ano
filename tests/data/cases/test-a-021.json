@@ -1,0 +1,247 @@
+{
+  "name": "test-a-021",
+  "description": "Conciliation request to recover fuel, phone and fine deductions from a truck driver's wage, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "Schlichtungsgesuch\n\nan die Schlichtungsbehörde des Bezirks Baden\n\nGesuchsteller: Iago Carballeira Souto, spanischer Staatsangehöriger, Landstrasse 88, 8957 Spreitenbach\nGesuchsgegnerin: Spediflex Nordwest AG, Härdlistrasse 14, 8957 Spreitenbach\n\nRechtsbegehren\nDie Gesuchsgegnerin sei zu verpflichten, dem Gesuchsteller CHF 2'964.35 netto zu bezahlen (unrechtmässige Lohnabzüge: Treibstoff CHF 1'812.35, Mobiltelefon CHF 540.–, Parkbussen CHF 612.–).\n\nBegründung\nHerr Carballeira war vom 1. Februar 2024 bis 31. August 2025 als Chauffeur Kat. C angestellt. Die Gesuchsgegnerin zog ihm fast jeden Monat Beträge für «Mehrverbrauch Diesel» ab, obwohl er weder Fahrzeug noch Route wählen konnte; beides gab der Disponent, Herr Kevin Meier-Lang, vor. Das Geschäftshandy war obligatorisch. Die Parkbussen entstanden beim Ausliefern an Adressen ohne Ladezone, wie es die Disposition verlangte. Eine schriftliche Abrede über solche Abzüge besteht nicht.\n\nBeilagen: Arbeitsvertrag, Lohnabrechnungen Februar 2024 bis August 2025, E-Mail von Herrn Meier-Lang vom 12.06.2025\n\nSpreitenbach, 20. Oktober 2025\nIago Carballeira Souto"
+  ],
+  "expected": [
+    {
+      "text": "Schlichtungsbehörde des Bezirks Baden",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "Iago Carballeira Souto",
+      "type": "PERSON"
+    },
+    {
+      "text": "spanischer",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Landstrasse 88",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "8957",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Spreitenbach",
+      "type": "CITY"
+    },
+    {
+      "text": "Spediflex Nordwest AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Härdlistrasse 14",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "CHF 2'964.35",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 1'812.35",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 540.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 612.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Carballeira",
+      "type": "PERSON"
+    },
+    {
+      "text": "1. Februar 2024",
+      "type": "DATE"
+    },
+    {
+      "text": "31. August 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Kevin Meier-Lang",
+      "type": "PERSON"
+    },
+    {
+      "text": "Februar 2024",
+      "type": "DATE"
+    },
+    {
+      "text": "August 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Meier-Lang",
+      "type": "PERSON"
+    },
+    {
+      "text": "12.06.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "20. Oktober 2025",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 27,
+        "end": 64,
+        "text": "Schlichtungsbehörde des Bezirks Baden",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 81,
+        "end": 103,
+        "text": "Iago Carballeira Souto",
+        "type": "PERSON"
+      },
+      {
+        "start": 105,
+        "end": 115,
+        "text": "spanischer",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 135,
+        "end": 149,
+        "text": "Landstrasse 88",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 151,
+        "end": 155,
+        "text": "8957",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 156,
+        "end": 168,
+        "text": "Spreitenbach",
+        "type": "CITY"
+      },
+      {
+        "start": 186,
+        "end": 207,
+        "text": "Spediflex Nordwest AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 209,
+        "end": 225,
+        "text": "Härdlistrasse 14",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 227,
+        "end": 231,
+        "text": "8957",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 232,
+        "end": 244,
+        "text": "Spreitenbach",
+        "type": "CITY"
+      },
+      {
+        "start": 320,
+        "end": 332,
+        "text": "CHF 2'964.35",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 390,
+        "end": 402,
+        "text": "CHF 1'812.35",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 417,
+        "end": 426,
+        "text": "CHF 540.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 439,
+        "end": 448,
+        "text": "CHF 612.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 468,
+        "end": 479,
+        "text": "Carballeira",
+        "type": "PERSON"
+      },
+      {
+        "start": 488,
+        "end": 503,
+        "text": "1. Februar 2024",
+        "type": "DATE"
+      },
+      {
+        "start": 508,
+        "end": 523,
+        "text": "31. August 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 723,
+        "end": 739,
+        "text": "Kevin Meier-Lang",
+        "type": "PERSON"
+      },
+      {
+        "start": 990,
+        "end": 1002,
+        "text": "Februar 2024",
+        "type": "DATE"
+      },
+      {
+        "start": 1007,
+        "end": 1018,
+        "text": "August 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 1037,
+        "end": 1047,
+        "text": "Meier-Lang",
+        "type": "PERSON"
+      },
+      {
+        "start": 1052,
+        "end": 1062,
+        "text": "12.06.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 1064,
+        "end": 1076,
+        "text": "Spreitenbach",
+        "type": "CITY"
+      },
+      {
+        "start": 1078,
+        "end": 1094,
+        "text": "20. Oktober 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 1095,
+        "end": 1117,
+        "text": "Iago Carballeira Souto",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

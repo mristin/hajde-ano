@@ -1,0 +1,63 @@
+{
+  "name": "train-es-0945",
+  "description": "Short SMS from a Venezuelan couple asking whether social assistance endangers their permit, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Buenas tardes, le escribe el matrimonio Saavedra de Schlieren. Mi esposo perdió el trabajo en el almacén y el paro se acaba el 15.01.2025. ¿Si pedimos ayuda al Sozialamt Schlieren nos pueden quitar el permiso B? Tenemos miedo. Nuestro número es 078 612 40 95. Gracias"
+  ],
+  "expected": [
+    {
+      "text": "Saavedra",
+      "type": "FAMILY"
+    },
+    {
+      "text": "Schlieren",
+      "type": "CITY"
+    },
+    {
+      "text": "15.01.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Sozialamt Schlieren",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "078 612 40 95",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 40,
+        "end": 48,
+        "text": "Saavedra",
+        "type": "FAMILY"
+      },
+      {
+        "start": 52,
+        "end": 61,
+        "text": "Schlieren",
+        "type": "CITY"
+      },
+      {
+        "start": 127,
+        "end": 137,
+        "text": "15.01.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 160,
+        "end": 179,
+        "text": "Sozialamt Schlieren",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 245,
+        "end": 258,
+        "text": "078 612 40 95",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "name": "test-e-174",
+  "description": "Cleaning company landlord objects to a cleaner's mother living in the flat, Reinigung and Mietschutz. Written by hand, all data is fictional.",
+  "documents": [
+    "Telefonnotiz MV Basel, 7.9.2026: Frau Yelitza Rondón Arias (Venezolanerin, Reinigerin bei der Clara Clean Basel GmbH) mietet von ihrer Arbeitgeberin eine 2-Zimmer-Wohnung an der Feldbergstrasse 72. Seit Juli lebt ihre Mutter, Frau Carmen Arias de Rondón (71), bei ihr. Der Geschäftsführer, Herr Simon Brüderlin, hat eine „Überbelegungsgebühr“ von Fr. 250.– im Monat angekündigt und gedroht, sonst die Wohnung zu kündigen. Zwei Personen in zwei Zimmern sind keine Überbelegung; Aufnahme naher Angehöriger ist zulässig. Rückruf an Frau Rondón am Freitag."
+  ],
+  "expected": [
+    {
+      "text": "MV Basel",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "7.9.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Yelitza Rondón Arias",
+      "type": "PERSON"
+    },
+    {
+      "text": "Venezolanerin",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Clara Clean Basel GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Feldbergstrasse 72",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "Carmen Arias de Rondón",
+      "type": "PERSON"
+    },
+    {
+      "text": "Simon Brüderlin",
+      "type": "PERSON"
+    },
+    {
+      "text": "Fr. 250.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Rondón",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 13,
+        "end": 21,
+        "text": "MV Basel",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 23,
+        "end": 31,
+        "text": "7.9.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 38,
+        "end": 58,
+        "text": "Yelitza Rondón Arias",
+        "type": "PERSON"
+      },
+      {
+        "start": 60,
+        "end": 73,
+        "text": "Venezolanerin",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 94,
+        "end": 116,
+        "text": "Clara Clean Basel GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 178,
+        "end": 196,
+        "text": "Feldbergstrasse 72",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 231,
+        "end": 253,
+        "text": "Carmen Arias de Rondón",
+        "type": "PERSON"
+      },
+      {
+        "start": 295,
+        "end": 310,
+        "text": "Simon Brüderlin",
+        "type": "PERSON"
+      },
+      {
+        "start": 347,
+        "end": 356,
+        "text": "Fr. 250.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 534,
+        "end": 540,
+        "text": "Rondón",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

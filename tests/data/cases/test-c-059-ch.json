@@ -1,0 +1,178 @@
+{
+  "name": "test-c-059-ch",
+  "description": "Kitchen burn to be declared as a home accident, Gastro, Appenzell. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "[22.07.25 23:15] Lizbeth: Chef ich habe mich verbrannt mit Fritteuse, ganze Arm rot, ich gehe Notfall\n[22.07.25 23:18] Chef Sepp: Ja geh. Aber sag im Spital es ist zu Hause passiert, sonst haben wir Ärger mit der Versicherung und dem Lebensmittelinspektor.\n[22.07.25 23:20] Lizbeth: aber es ist in die küche passiert\n[22.07.25 23:21] Chef Sepp: Lizbeth bitte. Ich zahl dir den Lohn normal weiter, kein Problem.",
+    "Notiz, 24.7.2025: Lizbeth Chumpitaz Vilchez, Peruanerin, Köchin im Gasthaus Kronenbühl in Appenzell, Arbeitgeber Josef Neff („Sepp“), Einzelfirma. Im Spital Appenzell wurde eine Verbrennung zweiten Grades behandelt, sie hat dort „Arbeit“ angegeben. Der Betrieb ist laut Lohnabrechnung bei der Helvetia gegen Unfall versichert. Herr Neff muss den Unfall melden; sonst Meldung direkt durch die Arbeitnehmerin."
+  ],
+  "expected": [
+    {
+      "text": "22.07.25",
+      "type": "DATE"
+    },
+    {
+      "text": "Lizbeth",
+      "type": "PERSON"
+    },
+    {
+      "text": "Sepp",
+      "type": "PERSON"
+    },
+    {
+      "text": "24.7.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Lizbeth Chumpitaz Vilchez",
+      "type": "PERSON"
+    },
+    {
+      "text": "Peruanerin",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Gasthaus Kronenbühl",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Appenzell",
+      "type": "CITY"
+    },
+    {
+      "text": "Josef Neff",
+      "type": "PERSON"
+    },
+    {
+      "text": "Spital Appenzell",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Helvetia",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Neff",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 1,
+        "end": 9,
+        "text": "22.07.25",
+        "type": "DATE"
+      },
+      {
+        "start": 17,
+        "end": 24,
+        "text": "Lizbeth",
+        "type": "PERSON"
+      },
+      {
+        "start": 103,
+        "end": 111,
+        "text": "22.07.25",
+        "type": "DATE"
+      },
+      {
+        "start": 124,
+        "end": 128,
+        "text": "Sepp",
+        "type": "PERSON"
+      },
+      {
+        "start": 258,
+        "end": 266,
+        "text": "22.07.25",
+        "type": "DATE"
+      },
+      {
+        "start": 274,
+        "end": 281,
+        "text": "Lizbeth",
+        "type": "PERSON"
+      },
+      {
+        "start": 318,
+        "end": 326,
+        "text": "22.07.25",
+        "type": "DATE"
+      },
+      {
+        "start": 339,
+        "end": 343,
+        "text": "Sepp",
+        "type": "PERSON"
+      },
+      {
+        "start": 345,
+        "end": 352,
+        "text": "Lizbeth",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 7,
+        "end": 16,
+        "text": "24.7.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 18,
+        "end": 43,
+        "text": "Lizbeth Chumpitaz Vilchez",
+        "type": "PERSON"
+      },
+      {
+        "start": 45,
+        "end": 55,
+        "text": "Peruanerin",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 67,
+        "end": 86,
+        "text": "Gasthaus Kronenbühl",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 90,
+        "end": 99,
+        "text": "Appenzell",
+        "type": "CITY"
+      },
+      {
+        "start": 113,
+        "end": 123,
+        "text": "Josef Neff",
+        "type": "PERSON"
+      },
+      {
+        "start": 126,
+        "end": 130,
+        "text": "Sepp",
+        "type": "PERSON"
+      },
+      {
+        "start": 150,
+        "end": 166,
+        "text": "Spital Appenzell",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 293,
+        "end": 301,
+        "text": "Helvetia",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 332,
+        "end": 336,
+        "text": "Neff",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

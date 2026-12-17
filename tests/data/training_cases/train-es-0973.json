@@ -1,0 +1,169 @@
+{
+  "name": "train-es-0973",
+  "description": "Translated wage seizure order from the debt collection office to a cleaning company, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Traducción del alemán – Betreibungsamt Bern-Mittelland, Dienststelle Mittelland\n\nAviso de embargo de salario (art. 99 LP)\nProcedimiento n.º 32418806\nDeudora: Sra. Yeny Mamani Ticona, nacida el 03.06.1987, Murtenstrasse 140, 3008 Bern\nEmpleadora: Glanzpunkt Facility Services AG, Freiburgstrasse 251, 3018 Bern\n\nSe comunica a la empleadora que, a partir del salario de diciembre de 2024, debe retener mensualmente la parte del salario que supere el mínimo vital de CHF 2'310.– y transferirla a la Betreibungsamt hasta cubrir el importe de CHF 6'874.35 (incluidos intereses y gastos).\n\nLa empleadora no puede pagar esa parte a la deudora. Si lo hace, responde ella misma ante el acreedor.\n\nBerna, 26 de noviembre de 2024\nEl funcionario: P. Ryser"
+  ],
+  "expected": [
+    {
+      "text": "Betreibungsamt Bern-Mittelland",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "32418806",
+      "type": "DEBT_COLLECTION_REF"
+    },
+    {
+      "text": "Yeny Mamani Ticona",
+      "type": "PERSON"
+    },
+    {
+      "text": "03.06.1987",
+      "type": "DATE_OF_BIRTH"
+    },
+    {
+      "text": "Murtenstrasse 140",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "3008",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Bern",
+      "type": "CITY"
+    },
+    {
+      "text": "Glanzpunkt Facility Services AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Freiburgstrasse 251",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "3018",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "CHF 2'310.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 6'874.35",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Berna",
+      "type": "CITY"
+    },
+    {
+      "text": "26 de noviembre de 2024",
+      "type": "DATE"
+    },
+    {
+      "text": "P. Ryser",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 24,
+        "end": 54,
+        "text": "Betreibungsamt Bern-Mittelland",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 140,
+        "end": 148,
+        "text": "32418806",
+        "type": "DEBT_COLLECTION_REF"
+      },
+      {
+        "start": 163,
+        "end": 181,
+        "text": "Yeny Mamani Ticona",
+        "type": "PERSON"
+      },
+      {
+        "start": 193,
+        "end": 203,
+        "text": "03.06.1987",
+        "type": "DATE_OF_BIRTH"
+      },
+      {
+        "start": 205,
+        "end": 222,
+        "text": "Murtenstrasse 140",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 224,
+        "end": 228,
+        "text": "3008",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 229,
+        "end": 233,
+        "text": "Bern",
+        "type": "CITY"
+      },
+      {
+        "start": 246,
+        "end": 277,
+        "text": "Glanzpunkt Facility Services AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 279,
+        "end": 298,
+        "text": "Freiburgstrasse 251",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 300,
+        "end": 304,
+        "text": "3018",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 305,
+        "end": 309,
+        "text": "Bern",
+        "type": "CITY"
+      },
+      {
+        "start": 464,
+        "end": 475,
+        "text": "CHF 2'310.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 538,
+        "end": 550,
+        "text": "CHF 6'874.35",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 688,
+        "end": 693,
+        "text": "Berna",
+        "type": "CITY"
+      },
+      {
+        "start": 695,
+        "end": 718,
+        "text": "26 de noviembre de 2024",
+        "type": "DATE"
+      },
+      {
+        "start": 735,
+        "end": 743,
+        "text": "P. Ryser",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

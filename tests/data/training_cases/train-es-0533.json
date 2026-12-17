@@ -1,0 +1,106 @@
+{
+  "name": "train-es-0533",
+  "description": "Employer reply denying split shift complaint, then counsellor note, Gastro, Spanish translation of German letter. Written by hand, all data is fictional.",
+  "documents": [
+    "Traducción\n\nEstimada Sra. Ospina Galvis:\n\nSu reclamación del 4.12.2025 sobre los turnos partidos carece de fundamento. El CCNT permite interrumpir la jornada. El tiempo entre los turnos es tiempo libre y usted puede salir del establecimiento. No pagaremos las horas reclamadas.\n\nAtentamente,\nRestaurant Zur Munotlaube, Schaffhausen\nP. Bächtold, propietario",
+    "Nota del asesor, 15.12.2025: la Sra. Lady Ospina Galvis dice que no puede salir: debe preparar el servicio de la noche y atender la entrega de mercancía entre las 15 y las 17. Ella vive en Neuhausen am Rheinfall, a 25 minutos. Pedir declaración de su colega Yeferson Zuluaga Henao. Plazo para la Schlichtungsstelle: enero."
+  ],
+  "expected": [
+    {
+      "text": "Ospina Galvis",
+      "type": "PERSON"
+    },
+    {
+      "text": "4.12.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Restaurant Zur Munotlaube",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Schaffhausen",
+      "type": "CITY"
+    },
+    {
+      "text": "P. Bächtold",
+      "type": "PERSON"
+    },
+    {
+      "text": "15.12.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Lady Ospina Galvis",
+      "type": "PERSON"
+    },
+    {
+      "text": "Neuhausen am Rheinfall",
+      "type": "CITY"
+    },
+    {
+      "text": "Yeferson Zuluaga Henao",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 26,
+        "end": 39,
+        "text": "Ospina Galvis",
+        "type": "PERSON"
+      },
+      {
+        "start": 61,
+        "end": 70,
+        "text": "4.12.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 292,
+        "end": 317,
+        "text": "Restaurant Zur Munotlaube",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 319,
+        "end": 331,
+        "text": "Schaffhausen",
+        "type": "CITY"
+      },
+      {
+        "start": 332,
+        "end": 343,
+        "text": "P. Bächtold",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 17,
+        "end": 27,
+        "text": "15.12.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 37,
+        "end": 55,
+        "text": "Lady Ospina Galvis",
+        "type": "PERSON"
+      },
+      {
+        "start": 189,
+        "end": 211,
+        "text": "Neuhausen am Rheinfall",
+        "type": "CITY"
+      },
+      {
+        "start": 258,
+        "end": 280,
+        "text": "Yeferson Zuluaga Henao",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,199 @@
+{
+  "name": "train-c-178",
+  "description": "Waitress on sick leave gets no daily allowance because the employer never reported the case, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "Von: Noelia Carrasco <noelia.carrasco@example.es>\nAn: personal@altstadtgastro.example.ch\nDatum: 4. Februar 2026\nBetreff: Krankentaggeld\n\nLiebe Frau Wüest\nIch bin seit 7. Januar krankgeschrieben (Zeugnis von Dr. Amrhyn liegt bei Ihnen). Für Januar habe ich nur 6 Tage Lohn bekommen. Die Groupe Mutuel sagt, sie hat von Ihnen keine Meldung. Können Sie den Fall bitte anmelden? Ich habe keine Reserve mehr für die Miete.\nGrüsse, Noelia Carrasco Fuentes",
+    "Antwort vom 6.2.2026\nLiebe Noelia, wir melden Krankheitsfälle grundsätzlich erst nach 30 Tagen. Zudem war Ihre Probezeit erst Ende Dezember vorbei. Freundliche Grüsse, Daniela Wüest",
+    "Beratungsnotiz 10.2.2026: Frau Carrasco (Spanien), Serviceangestellte im Restaurant Spreuerbrugg, Arbeitgeberin Altstadt Gastro Luzern AG. Die Arbeitgeberin muss den Fall sofort melden; während der Wartefrist schuldet sie nach L-GAV den Lohn weiter. Abzug Januar ist falsch. Nachforderung: CHF 2'640.–."
+  ],
+  "expected": [
+    {
+      "text": "Noelia Carrasco",
+      "type": "PERSON"
+    },
+    {
+      "text": "noelia.carrasco@example.es",
+      "type": "EMAIL"
+    },
+    {
+      "text": "personal@altstadtgastro.example.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "4. Februar 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Wüest",
+      "type": "PERSON"
+    },
+    {
+      "text": "7. Januar",
+      "type": "DATE"
+    },
+    {
+      "text": "Amrhyn",
+      "type": "PERSON"
+    },
+    {
+      "text": "Groupe Mutuel",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Noelia Carrasco Fuentes",
+      "type": "PERSON"
+    },
+    {
+      "text": "6.2.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Noelia",
+      "type": "PERSON"
+    },
+    {
+      "text": "Daniela Wüest",
+      "type": "PERSON"
+    },
+    {
+      "text": "10.2.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Carrasco",
+      "type": "PERSON"
+    },
+    {
+      "text": "Spanien",
+      "type": "COUNTRY"
+    },
+    {
+      "text": "Restaurant Spreuerbrugg",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Altstadt Gastro Luzern AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "CHF 2'640.–",
+      "type": "AMOUNT"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 5,
+        "end": 20,
+        "text": "Noelia Carrasco",
+        "type": "PERSON"
+      },
+      {
+        "start": 22,
+        "end": 48,
+        "text": "noelia.carrasco@example.es",
+        "type": "EMAIL"
+      },
+      {
+        "start": 54,
+        "end": 88,
+        "text": "personal@altstadtgastro.example.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 96,
+        "end": 111,
+        "text": "4. Februar 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 148,
+        "end": 153,
+        "text": "Wüest",
+        "type": "PERSON"
+      },
+      {
+        "start": 167,
+        "end": 176,
+        "text": "7. Januar",
+        "type": "DATE"
+      },
+      {
+        "start": 211,
+        "end": 217,
+        "text": "Amrhyn",
+        "type": "PERSON"
+      },
+      {
+        "start": 286,
+        "end": 299,
+        "text": "Groupe Mutuel",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 426,
+        "end": 449,
+        "text": "Noelia Carrasco Fuentes",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 12,
+        "end": 20,
+        "text": "6.2.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 27,
+        "end": 33,
+        "text": "Noelia",
+        "type": "PERSON"
+      },
+      {
+        "start": 168,
+        "end": 181,
+        "text": "Daniela Wüest",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 15,
+        "end": 24,
+        "text": "10.2.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 31,
+        "end": 39,
+        "text": "Carrasco",
+        "type": "PERSON"
+      },
+      {
+        "start": 41,
+        "end": 48,
+        "text": "Spanien",
+        "type": "COUNTRY"
+      },
+      {
+        "start": 73,
+        "end": 96,
+        "text": "Restaurant Spreuerbrugg",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 112,
+        "end": 137,
+        "text": "Altstadt Gastro Luzern AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 290,
+        "end": 301,
+        "text": "CHF 2'640.–",
+        "type": "AMOUNT"
+      }
+    ]
+  ]
+}

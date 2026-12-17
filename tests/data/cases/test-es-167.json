@@ -1,0 +1,136 @@
+{
+  "name": "test-es-167",
+  "description": "Translated payment order for rent of a staff room and counsellor's note, hotel, Gastro, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Traducción – Orden de pago (Zahlungsbefehl) n.º 24-118733\nOficina: Betreibungsamt Thun\nDeudora: Alejandra Vargas Soliz, Staatsstrasse 140, 3652 Hilterfingen\nAcreedora: Seeterrassen Hilterfingen AG\nCrédito: CHF 2'340.– más 5 % de interés desde el 01.09.2024\nMotivo: alquiler de la habitación del personal, julio a septiembre\nEmitida el 14.11.2024. La deudora puede formular oposición en un plazo de 10 días.",
+    "Alejandra dice que el alquiler se descontó del salario cada mes (ver nóminas). Hacer oposición hoy mismo, por teléfono al 033 225 41 10 o en la ventanilla."
+  ],
+  "expected": [
+    {
+      "text": "24-118733",
+      "type": "DEBT_COLLECTION_REF"
+    },
+    {
+      "text": "Betreibungsamt Thun",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "Alejandra Vargas Soliz",
+      "type": "PERSON"
+    },
+    {
+      "text": "Staatsstrasse 140",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "3652",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Hilterfingen",
+      "type": "CITY"
+    },
+    {
+      "text": "Seeterrassen Hilterfingen AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "CHF 2'340.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "01.09.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "14.11.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Alejandra",
+      "type": "PERSON"
+    },
+    {
+      "text": "033 225 41 10",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 48,
+        "end": 57,
+        "text": "24-118733",
+        "type": "DEBT_COLLECTION_REF"
+      },
+      {
+        "start": 67,
+        "end": 86,
+        "text": "Betreibungsamt Thun",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 96,
+        "end": 118,
+        "text": "Alejandra Vargas Soliz",
+        "type": "PERSON"
+      },
+      {
+        "start": 120,
+        "end": 137,
+        "text": "Staatsstrasse 140",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 139,
+        "end": 143,
+        "text": "3652",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 144,
+        "end": 156,
+        "text": "Hilterfingen",
+        "type": "CITY"
+      },
+      {
+        "start": 168,
+        "end": 196,
+        "text": "Seeterrassen Hilterfingen AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 206,
+        "end": 217,
+        "text": "CHF 2'340.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 246,
+        "end": 256,
+        "text": "01.09.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 335,
+        "end": 345,
+        "text": "14.11.2024",
+        "type": "DATE"
+      }
+    ],
+    [
+      {
+        "start": 0,
+        "end": 9,
+        "text": "Alejandra",
+        "type": "PERSON"
+      },
+      {
+        "start": 122,
+        "end": 135,
+        "text": "033 225 41 10",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

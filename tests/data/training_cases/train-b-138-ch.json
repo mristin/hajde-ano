@@ -1,0 +1,142 @@
+{
+  "name": "train-b-138-ch",
+  "description": "Fixed fines deducted for lateness without a signed agreement, dispatch SMS and union note, Logistik. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "Disposition Wankdorf Logistics, 06:14: Maric, du bist 12 Minuten zu spät. Wie besprochen 50.– Abzug.\nOgnjen, 06:16: Stau auf der Autobahn wegen Unfall, ich habe um 5:50 angerufen\nDisposition, 06:20: Regel ist Regel.",
+    "Notiz Syna Bern, 25.11.2026: Herr Ognjen Maric (serbischer Staatsangehöriger, Ausweis B), Kurierfahrer bei der Wankdorf Logistics GmbH. Laut Abrechnungen August bis Oktober 2026 insgesamt sieben «Verspätungsbussen» à CHF 50.–, total CHF 350.–. Im Arbeitsvertrag ist keine Konventionalstrafe vereinbart; sie steht nur in einem «Merkblatt Disposition», das er nie unterschrieben hat. Disponentin: Frau Andrea Wyler. Rückforderung der CHF 350.– verlangen."
+  ],
+  "expected": [
+    {
+      "text": "Wankdorf Logistics",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Maric",
+      "type": "PERSON"
+    },
+    {
+      "text": "Ognjen",
+      "type": "PERSON"
+    },
+    {
+      "text": "Syna Bern",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "25.11.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Ognjen Maric",
+      "type": "PERSON"
+    },
+    {
+      "text": "serbischer",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Wankdorf Logistics GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Oktober 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 50.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 350.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Andrea Wyler",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 12,
+        "end": 30,
+        "text": "Wankdorf Logistics",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 39,
+        "end": 44,
+        "text": "Maric",
+        "type": "PERSON"
+      },
+      {
+        "start": 101,
+        "end": 107,
+        "text": "Ognjen",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 6,
+        "end": 15,
+        "text": "Syna Bern",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 17,
+        "end": 27,
+        "text": "25.11.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 34,
+        "end": 46,
+        "text": "Ognjen Maric",
+        "type": "PERSON"
+      },
+      {
+        "start": 48,
+        "end": 58,
+        "text": "serbischer",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 111,
+        "end": 134,
+        "text": "Wankdorf Logistics GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 165,
+        "end": 177,
+        "text": "Oktober 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 217,
+        "end": 225,
+        "text": "CHF 50.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 233,
+        "end": 242,
+        "text": "CHF 350.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 400,
+        "end": 412,
+        "text": "Andrea Wyler",
+        "type": "PERSON"
+      },
+      {
+        "start": 432,
+        "end": 441,
+        "text": "CHF 350.–",
+        "type": "AMOUNT"
+      }
+    ]
+  ]
+}

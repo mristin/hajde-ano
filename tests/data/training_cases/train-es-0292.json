@@ -1,0 +1,83 @@
+{
+  "name": "train-es-0292",
+  "description": "SMS from employer cancelling dismissal after learning of pregnancy, Gastro, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Sra. Odalys, soy Ruedi Rothenbühler de la Trattoria Bellinzona in Zofingen. Me dijo la Unia que usted está embarazada desde antes de la carta del 2.6. No lo sabíamos. Retiro el despido, puede seguir trabajando normal. Hablamos el lunes. Saludos, R. Rothenbühler"
+  ],
+  "expected": [
+    {
+      "text": "Odalys",
+      "type": "PERSON"
+    },
+    {
+      "text": "Ruedi Rothenbühler",
+      "type": "PERSON"
+    },
+    {
+      "text": "Trattoria Bellinzona",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Zofingen",
+      "type": "CITY"
+    },
+    {
+      "text": "Unia",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "2.6.",
+      "type": "DATE"
+    },
+    {
+      "text": "R. Rothenbühler",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 5,
+        "end": 11,
+        "text": "Odalys",
+        "type": "PERSON"
+      },
+      {
+        "start": 17,
+        "end": 35,
+        "text": "Ruedi Rothenbühler",
+        "type": "PERSON"
+      },
+      {
+        "start": 42,
+        "end": 62,
+        "text": "Trattoria Bellinzona",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 66,
+        "end": 74,
+        "text": "Zofingen",
+        "type": "CITY"
+      },
+      {
+        "start": 87,
+        "end": 91,
+        "text": "Unia",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 146,
+        "end": 150,
+        "text": "2.6.",
+        "type": "DATE"
+      },
+      {
+        "start": 246,
+        "end": 261,
+        "text": "R. Rothenbühler",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

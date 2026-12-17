@@ -1,0 +1,265 @@
+{
+  "name": "train-b-094",
+  "description": "Itemised list of a truck driver's claims attached to a conciliation request, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "Forderungsaufstellung Rainer Vollmer ./. Leberberg Transporte AG\n(Beilage 2 zum Schlichtungsgesuch vom 2. Dezember 2026)\n\nPos. 1 – Lohn November 2026 (nicht bezahlt): CHF 5'300.00\nPos. 2 – Anteil 13. Monatslohn 2026 (11/12): CHF 4'858.35\nPos. 3 – Spesen Oktober/November gemäss Belegen (Übernachtungen in Mannheim und Lyon): CHF 1'146.80\nPos. 4 – Rückerstattung Abzug «Bussen» vom 15.09.2026: CHF 320.00\nPos. 5 – 9 offene Ferientage à CHF 243.90: CHF 2'195.10\n\nTotal: CHF 13'820.25\n\nArbeitgeberin: Leberberg Transporte AG, Gewerbestrasse 6, 2545 Selzach\nKontakt Geschäftsführung: Pirmin Kaiser\nArbeitnehmer: Rainer Vollmer, geb. 22.06.1970, deutscher Staatsangehöriger, Kapellstrasse 3, 2540 Grenchen\nIBAN Arbeitnehmer: CH81 0483 5021 4377 9900 0"
+  ],
+  "expected": [
+    {
+      "text": "Rainer Vollmer",
+      "type": "PERSON"
+    },
+    {
+      "text": "Leberberg Transporte AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "2. Dezember 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "November 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 5'300.00",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 4'858.35",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Mannheim",
+      "type": "CITY"
+    },
+    {
+      "text": "Lyon",
+      "type": "CITY"
+    },
+    {
+      "text": "CHF 1'146.80",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "15.09.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 320.00",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 243.90",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 2'195.10",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 13'820.25",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Gewerbestrasse 6",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "2545",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Selzach",
+      "type": "CITY"
+    },
+    {
+      "text": "Pirmin Kaiser",
+      "type": "PERSON"
+    },
+    {
+      "text": "22.06.1970",
+      "type": "DATE_OF_BIRTH"
+    },
+    {
+      "text": "deutscher",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Kapellstrasse 3",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "2540",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Grenchen",
+      "type": "CITY"
+    },
+    {
+      "text": "CH81 0483 5021 4377 9900 0",
+      "type": "IBAN"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 22,
+        "end": 36,
+        "text": "Rainer Vollmer",
+        "type": "PERSON"
+      },
+      {
+        "start": 41,
+        "end": 64,
+        "text": "Leberberg Transporte AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 103,
+        "end": 119,
+        "text": "2. Dezember 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 136,
+        "end": 149,
+        "text": "November 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 167,
+        "end": 179,
+        "text": "CHF 5'300.00",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 225,
+        "end": 237,
+        "text": "CHF 4'858.35",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 305,
+        "end": 313,
+        "text": "Mannheim",
+        "type": "CITY"
+      },
+      {
+        "start": 318,
+        "end": 322,
+        "text": "Lyon",
+        "type": "CITY"
+      },
+      {
+        "start": 325,
+        "end": 337,
+        "text": "CHF 1'146.80",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 381,
+        "end": 391,
+        "text": "15.09.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 393,
+        "end": 403,
+        "text": "CHF 320.00",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 435,
+        "end": 445,
+        "text": "CHF 243.90",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 447,
+        "end": 459,
+        "text": "CHF 2'195.10",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 468,
+        "end": 481,
+        "text": "CHF 13'820.25",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 498,
+        "end": 521,
+        "text": "Leberberg Transporte AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 523,
+        "end": 539,
+        "text": "Gewerbestrasse 6",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 541,
+        "end": 545,
+        "text": "2545",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 546,
+        "end": 553,
+        "text": "Selzach",
+        "type": "CITY"
+      },
+      {
+        "start": 580,
+        "end": 593,
+        "text": "Pirmin Kaiser",
+        "type": "PERSON"
+      },
+      {
+        "start": 608,
+        "end": 622,
+        "text": "Rainer Vollmer",
+        "type": "PERSON"
+      },
+      {
+        "start": 629,
+        "end": 639,
+        "text": "22.06.1970",
+        "type": "DATE_OF_BIRTH"
+      },
+      {
+        "start": 641,
+        "end": 650,
+        "text": "deutscher",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 670,
+        "end": 685,
+        "text": "Kapellstrasse 3",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 687,
+        "end": 691,
+        "text": "2540",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 692,
+        "end": 700,
+        "text": "Grenchen",
+        "type": "CITY"
+      },
+      {
+        "start": 720,
+        "end": 746,
+        "text": "CH81 0483 5021 4377 9900 0",
+        "type": "IBAN"
+      }
+    ]
+  ]
+}

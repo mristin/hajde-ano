@@ -1,0 +1,162 @@
+{
+  "name": "train-f-124",
+  "description": "Employer letter to a hotel housekeeper in Crans-Montana announcing a deduction for staff accommodation, plus worker note, French, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "Hôtel Les Arolles d'Argent\nRue du Prado 12, 3963 Crans-Montana\n\nCrans-Montana, le 1er décembre 2025\n\nMadame Gjyste Morina,\n\nÀ partir de la saison d'hiver, le logement du personnel sera facturé CHF 25.– par nuit, soit environ CHF 750.– par mois, au lieu de CHF 400.– auparavant. Les repas restent facturés selon la CCNT. Cette modification sera déduite directement de votre salaire.\n\nLa Direction\nMarc-Antoine Rey-Bagnoud",
+    "Note manuscrite de Mme Morina, remise à la permanence Syna Sierre le 8.12.2025: «Je partage la chambre avec deux autres filles, pas de cuisine, douche à l'étage. 750 francs c'est presque un tiers de mon salaire. On m'a pas demandé mon accord.»"
+  ],
+  "expected": [
+    {
+      "text": "Hôtel Les Arolles d'Argent",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Rue du Prado 12",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "3963",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Crans-Montana",
+      "type": "CITY"
+    },
+    {
+      "text": "1er décembre 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Gjyste Morina",
+      "type": "PERSON"
+    },
+    {
+      "text": "CHF 25.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 750.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 400.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Marc-Antoine Rey-Bagnoud",
+      "type": "PERSON"
+    },
+    {
+      "text": "Morina",
+      "type": "PERSON"
+    },
+    {
+      "text": "Syna Sierre",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "8.12.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "750 francs",
+      "type": "AMOUNT"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 26,
+        "text": "Hôtel Les Arolles d'Argent",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 27,
+        "end": 42,
+        "text": "Rue du Prado 12",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 44,
+        "end": 48,
+        "text": "3963",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 49,
+        "end": 62,
+        "text": "Crans-Montana",
+        "type": "CITY"
+      },
+      {
+        "start": 64,
+        "end": 77,
+        "text": "Crans-Montana",
+        "type": "CITY"
+      },
+      {
+        "start": 82,
+        "end": 99,
+        "text": "1er décembre 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 108,
+        "end": 121,
+        "text": "Gjyste Morina",
+        "type": "PERSON"
+      },
+      {
+        "start": 193,
+        "end": 201,
+        "text": "CHF 25.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 225,
+        "end": 234,
+        "text": "CHF 750.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 256,
+        "end": 265,
+        "text": "CHF 400.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 396,
+        "end": 420,
+        "text": "Marc-Antoine Rey-Bagnoud",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 23,
+        "end": 29,
+        "text": "Morina",
+        "type": "PERSON"
+      },
+      {
+        "start": 54,
+        "end": 65,
+        "text": "Syna Sierre",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 69,
+        "end": 78,
+        "text": "8.12.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 162,
+        "end": 172,
+        "text": "750 francs",
+        "type": "AMOUNT"
+      }
+    ]
+  ]
+}

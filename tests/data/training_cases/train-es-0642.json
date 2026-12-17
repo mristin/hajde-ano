@@ -1,0 +1,43 @@
+{
+  "name": "train-es-0642",
+  "description": "SMS from moving company owner cancelling a worker's shifts, Logistik, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Fabricio, esta semana no hay trabajo para ti. Y lo del dedo no es cosa nuestra, tú eras freelance. No vuelvas a llamar a la oficina. – Rolf, Züri-Zügel Kuhn"
+  ],
+  "expected": [
+    {
+      "text": "Fabricio",
+      "type": "PERSON"
+    },
+    {
+      "text": "Rolf",
+      "type": "PERSON"
+    },
+    {
+      "text": "Züri-Zügel Kuhn",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 8,
+        "text": "Fabricio",
+        "type": "PERSON"
+      },
+      {
+        "start": 135,
+        "end": 139,
+        "text": "Rolf",
+        "type": "PERSON"
+      },
+      {
+        "start": 141,
+        "end": 156,
+        "text": "Züri-Zügel Kuhn",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

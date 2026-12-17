@@ -1,0 +1,207 @@
+{
+  "name": "train-h-093",
+  "description": "Three documents: dismissal of train cleaner in Bern, his objection and union file note, Reinigung. Written by hand, all data is fictional.",
+  "documents": [
+    "Zugpflege Mittelland GmbH\nPersonalabteilung\n\nHerr Tenzin Dorje Lhamo\nBernstrasse 88\n3072 Ostermundigen\n\nBern, 28.02.2025\n\nKündigung\n\nSehr geehrter Herr Lhamo\n\nWir kündigen das Arbeitsverhältnis unter Einhaltung der Frist von zwei Monaten auf den 30.04.2025. Grund: wiederholtes Fernbleiben vom Einsatz.\n\nFreundliche Grüsse\nVerena Hänni-Zaugg, HR",
+    "Ostermundigen, 10.03.2025\n\nSehr geehrte Frau Hänni-Zaugg\n\nIch erhebe Einsprache gegen die Kündigung. Ich war nie unentschuldigt weg. Am 4. und 5. Februar war ich im Spital Tiefenau, Zeugnis habe ich Herrn Kamber gegeben. Ich bitte um Begründung schriftlich.\n\nTenzin Dorje Lhamo",
+    "Aktennotiz Unia Bern, 12.03.2025: Einsprache fristgerecht. Zeugnis liegt in Kopie vor. Kündigung an sich gültig, aber falls Grund vorgeschoben (er hatte sich im Januar über Nachtzuschläge beschwert), Missbräuchlichkeit prüfen. Herr Lhamo hat B-Bewilligung, Nationalität tibetisch/staatenlos klären."
+  ],
+  "expected": [
+    {
+      "text": "Zugpflege Mittelland GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Tenzin Dorje Lhamo",
+      "type": "PERSON"
+    },
+    {
+      "text": "Bernstrasse 88",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "3072",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Ostermundigen",
+      "type": "CITY"
+    },
+    {
+      "text": "Bern",
+      "type": "CITY"
+    },
+    {
+      "text": "28.02.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Lhamo",
+      "type": "PERSON"
+    },
+    {
+      "text": "30.04.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Verena Hänni-Zaugg",
+      "type": "PERSON"
+    },
+    {
+      "text": "10.03.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Hänni-Zaugg",
+      "type": "PERSON"
+    },
+    {
+      "text": "Spital Tiefenau",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Kamber",
+      "type": "PERSON"
+    },
+    {
+      "text": "Unia Bern",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "12.03.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "tibetisch",
+      "type": "NATIONALITY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 25,
+        "text": "Zugpflege Mittelland GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 50,
+        "end": 68,
+        "text": "Tenzin Dorje Lhamo",
+        "type": "PERSON"
+      },
+      {
+        "start": 69,
+        "end": 83,
+        "text": "Bernstrasse 88",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 84,
+        "end": 88,
+        "text": "3072",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 89,
+        "end": 102,
+        "text": "Ostermundigen",
+        "type": "CITY"
+      },
+      {
+        "start": 104,
+        "end": 108,
+        "text": "Bern",
+        "type": "CITY"
+      },
+      {
+        "start": 110,
+        "end": 120,
+        "text": "28.02.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 152,
+        "end": 157,
+        "text": "Lhamo",
+        "type": "PERSON"
+      },
+      {
+        "start": 246,
+        "end": 256,
+        "text": "30.04.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 323,
+        "end": 341,
+        "text": "Verena Hänni-Zaugg",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 0,
+        "end": 13,
+        "text": "Ostermundigen",
+        "type": "CITY"
+      },
+      {
+        "start": 15,
+        "end": 25,
+        "text": "10.03.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 45,
+        "end": 56,
+        "text": "Hänni-Zaugg",
+        "type": "PERSON"
+      },
+      {
+        "start": 165,
+        "end": 180,
+        "text": "Spital Tiefenau",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 205,
+        "end": 211,
+        "text": "Kamber",
+        "type": "PERSON"
+      },
+      {
+        "start": 259,
+        "end": 277,
+        "text": "Tenzin Dorje Lhamo",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 11,
+        "end": 20,
+        "text": "Unia Bern",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 22,
+        "end": 32,
+        "text": "12.03.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 232,
+        "end": 237,
+        "text": "Lhamo",
+        "type": "PERSON"
+      },
+      {
+        "start": 270,
+        "end": 279,
+        "text": "tibetisch",
+        "type": "NATIONALITY"
+      }
+    ]
+  ]
+}

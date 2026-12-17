@@ -1,0 +1,53 @@
+{
+  "name": "train-o-055",
+  "description": "Short SMS from a cleaning worker about extra charges for a washing machine in the company flat. Written by hand, all data is fictional.",
+  "documents": [
+    "Hallo Herr Imboden, Firma Putzteam Oberwallis will jetzt Fr. 30.- pro Monat für Waschmaschine, aber Maschine ist kaputt seit 2 Monate. Muss ich zahlen? Gruss Amina Diallo"
+  ],
+  "expected": [
+    {
+      "text": "Imboden",
+      "type": "PERSON"
+    },
+    {
+      "text": "Putzteam Oberwallis",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Fr. 30.-",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Amina Diallo",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 11,
+        "end": 18,
+        "text": "Imboden",
+        "type": "PERSON"
+      },
+      {
+        "start": 26,
+        "end": 45,
+        "text": "Putzteam Oberwallis",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 57,
+        "end": 65,
+        "text": "Fr. 30.-",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 158,
+        "end": 170,
+        "text": "Amina Diallo",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

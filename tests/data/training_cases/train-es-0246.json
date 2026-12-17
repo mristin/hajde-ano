@@ -1,0 +1,43 @@
+{
+  "name": "train-es-0246",
+  "description": "Very short WhatsApp from a cook to a friend about a cut and the boss, Gastro, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "nico me corte el dedo con la slicer en el Chäsi-Stübli, 4 puntos 😩 el Ruedi dice q no declare nada q es poco. tu q sabes?"
+  ],
+  "expected": [
+    {
+      "text": "nico",
+      "type": "PERSON"
+    },
+    {
+      "text": "Chäsi-Stübli",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Ruedi",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 4,
+        "text": "nico",
+        "type": "PERSON"
+      },
+      {
+        "start": 42,
+        "end": 54,
+        "text": "Chäsi-Stübli",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 70,
+        "end": 75,
+        "text": "Ruedi",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

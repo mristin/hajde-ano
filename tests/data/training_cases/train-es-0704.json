@@ -1,0 +1,143 @@
+{
+  "name": "train-es-0704",
+  "description": "E-mail, warehouse worker denied paternity leave in peak season, Logistik, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Asunto: Permiso de paternidad – Héctor Villamizar\nDe: hector.villamizar.r@bluewin.ch\nPara: personal@frachtpunkt-ag.ch\nFecha: 3 de diciembre de 2024\n\nEstimada Sra. Brunschwiler:\n\nMi hijo nació el 21.11.2024. Pedí al jefe de almacén, Sr. Fredi Schwarzentrub, las dos semanas de permiso de paternidad para enero, pero me contestó que en Frachtpunkt AG no se dan vacaciones ni permisos hasta después de inventario.\n\nSegún la ley tengo derecho a 10 días de trabajo dentro de los seis meses después del nacimiento, y la caja de compensación paga el 80 %. Le pido confirmar por escrito las fechas del 13.01.2025 al 24.01.2025.\n\nAdjunto el certificado de nacimiento.\n\nSaludos cordiales\nHéctor Villamizar Rueda\nN.º de personal 40-7713\nTel. +41 79 352 08 61"
+  ],
+  "expected": [
+    {
+      "text": "Héctor Villamizar",
+      "type": "PERSON"
+    },
+    {
+      "text": "hector.villamizar.r@bluewin.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "personal@frachtpunkt-ag.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "3 de diciembre de 2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Brunschwiler",
+      "type": "PERSON"
+    },
+    {
+      "text": "21.11.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Fredi Schwarzentrub",
+      "type": "PERSON"
+    },
+    {
+      "text": "Frachtpunkt AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "13.01.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "24.01.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Héctor Villamizar Rueda",
+      "type": "PERSON"
+    },
+    {
+      "text": "40-7713",
+      "type": "CUSTOMER_NUMBER"
+    },
+    {
+      "text": "+41 79 352 08 61",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 32,
+        "end": 49,
+        "text": "Héctor Villamizar",
+        "type": "PERSON"
+      },
+      {
+        "start": 54,
+        "end": 84,
+        "text": "hector.villamizar.r@bluewin.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 91,
+        "end": 117,
+        "text": "personal@frachtpunkt-ag.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 125,
+        "end": 147,
+        "text": "3 de diciembre de 2024",
+        "type": "DATE"
+      },
+      {
+        "start": 163,
+        "end": 175,
+        "text": "Brunschwiler",
+        "type": "PERSON"
+      },
+      {
+        "start": 195,
+        "end": 205,
+        "text": "21.11.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 236,
+        "end": 255,
+        "text": "Fredi Schwarzentrub",
+        "type": "PERSON"
+      },
+      {
+        "start": 334,
+        "end": 348,
+        "text": "Frachtpunkt AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 594,
+        "end": 604,
+        "text": "13.01.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 608,
+        "end": 618,
+        "text": "24.01.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 678,
+        "end": 701,
+        "text": "Héctor Villamizar Rueda",
+        "type": "PERSON"
+      },
+      {
+        "start": 718,
+        "end": 725,
+        "text": "40-7713",
+        "type": "CUSTOMER_NUMBER"
+      },
+      {
+        "start": 731,
+        "end": 747,
+        "text": "+41 79 352 08 61",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

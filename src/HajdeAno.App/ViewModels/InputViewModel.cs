@@ -181,8 +181,7 @@ public sealed partial class InputViewModel : ViewModelBase, IDisposable
     [ObservableProperty]
     private string _modelInfo = "";
 
-    public void RefreshModelInfo() =>
-        ModelInfo = ModelService.Describe(_workspace.Services.Settings);
+    public void RefreshModelInfo() => ModelInfo = ModelService.Describe();
 
     private void UpdateElapsed()
     {
@@ -337,19 +336,15 @@ public sealed partial class InputViewModel : ViewModelBase, IDisposable
             if (extractor is null)
             {
                 var models = _workspace.Services.Models;
-                var name = Path.GetFileName(AppPaths.ResolveModel(settings.ModelPath) ?? "");
                 SetProgress(
                     models.IsLoadedFor(settings)
-                        ? $"Model {name} is already loaded."
-                        : $"Loading model {name}…",
+                        ? "The model is already loaded."
+                        : "Loading the model…",
                     models.IsLoadedFor(settings) ? 0 : null
                 );
                 try
                 {
-                    var loadProgress = new Progress<float>(f =>
-                        SetProgress($"Loading model {name}… {f * 100:F0} %", null)
-                    );
-                    extractor = await models.GetAsync(settings, loadProgress, _cts.Token);
+                    extractor = await models.GetAsync(settings, _cts.Token);
                 }
                 catch (FileNotFoundException e)
                 {
@@ -411,8 +406,7 @@ public sealed partial class InputViewModel : ViewModelBase, IDisposable
         catch (Exception e) when (e is InvalidOperationException or IOException)
         {
             // Never show exception details that could echo private input.
-            Error =
-                $"Detection failed ({e.GetType().Name}). Try a larger context size or a smaller text.";
+            Error = $"Detection failed ({e.GetType().Name}).";
         }
 #pragma warning disable CA1031 // A failed detection must not crash the program (and print details).
         catch (Exception e)

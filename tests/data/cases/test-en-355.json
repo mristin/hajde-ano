@@ -1,0 +1,78 @@
+{
+  "name": "test-en-355",
+  "description": "Eritrean kitchen helper in a mountain hotel works on rest days, salary late, SMS with counsellor, English. Written by hand, all data is fictional.",
+  "documents": [
+    "Hi Selam its Haben. Berghotel Riffelsonne boss say I must work also sunday my free day, already 6 days. And salary for november not come. 2 weeks late. what I do??",
+    "Hi Haben, write down every day you work and the hours. The L-GAV gives you 2 free days per week on average. I will call the hotel tomorrow. If the salary is not paid by 10.12., we send a formal demand. Selam (Caritas Oberwallis)"
+  ],
+  "expected": [
+    {
+      "text": "Selam",
+      "type": "PERSON"
+    },
+    {
+      "text": "Haben",
+      "type": "PERSON"
+    },
+    {
+      "text": "Berghotel Riffelsonne",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "10.12.",
+      "type": "DATE"
+    },
+    {
+      "text": "Caritas Oberwallis",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 3,
+        "end": 8,
+        "text": "Selam",
+        "type": "PERSON"
+      },
+      {
+        "start": 13,
+        "end": 18,
+        "text": "Haben",
+        "type": "PERSON"
+      },
+      {
+        "start": 20,
+        "end": 41,
+        "text": "Berghotel Riffelsonne",
+        "type": "ORGANIZATION"
+      }
+    ],
+    [
+      {
+        "start": 3,
+        "end": 8,
+        "text": "Haben",
+        "type": "PERSON"
+      },
+      {
+        "start": 169,
+        "end": 175,
+        "text": "10.12.",
+        "type": "DATE"
+      },
+      {
+        "start": 202,
+        "end": 207,
+        "text": "Selam",
+        "type": "PERSON"
+      },
+      {
+        "start": 209,
+        "end": 227,
+        "text": "Caritas Oberwallis",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

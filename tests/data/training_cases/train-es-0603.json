@@ -1,0 +1,256 @@
+{
+  "name": "train-es-0603",
+  "description": "Moving company helper injured, employer claims he was a subcontractor, letter from union and reply, Logistik, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Syna – Secretariado regional Aarau\nBahnhofplatz 3\n5000 Aarau\n\nUmzüge Brändli & Söhne AG\nSr. Kurt Brändli\nIndustriestrasse 88\n5034 Suhr\n\nAarau, 11 de septiembre de 2024\n\nAccidente del Sr. Diego Alonso Meléndez Rubio el 22.08.2024\n\nEstimado Sr. Brändli:\n\nEl Sr. Meléndez Rubio trabaja para su empresa desde marzo como ayudante de mudanzas. El 22.08.2024 se lesionó la espalda al cargar un piano en una mudanza en Lenzburg. Usted se niega a declarar el accidente a la Suva alegando que el Sr. Meléndez es «subcontratista».\n\nEl Sr. Meléndez recibía instrucciones diarias de su capataz, usaba sus camiones y su ropa de trabajo y cobraba CHF 26.– por hora. Se trata claramente de un contrato de trabajo. Le pedimos que declare el accidente en un plazo de diez días.\n\nAtentamente,\nNoemí Castellví Ferrer, secretaria sindical",
+    "Sra. Castellví:\n\nEl Sr. Meléndez emitió facturas con su propio número de IVA. No es nuestro empleado. No vamos a declarar nada.\n\nK. Brändli"
+  ],
+  "expected": [
+    {
+      "text": "Syna",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Aarau",
+      "type": "CITY"
+    },
+    {
+      "text": "Bahnhofplatz 3",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "5000",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Umzüge Brändli & Söhne AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Kurt Brändli",
+      "type": "PERSON"
+    },
+    {
+      "text": "Industriestrasse 88",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "5034",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Suhr",
+      "type": "CITY"
+    },
+    {
+      "text": "11 de septiembre de 2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Diego Alonso Meléndez Rubio",
+      "type": "PERSON"
+    },
+    {
+      "text": "22.08.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Brändli",
+      "type": "PERSON"
+    },
+    {
+      "text": "Meléndez Rubio",
+      "type": "PERSON"
+    },
+    {
+      "text": "Lenzburg",
+      "type": "CITY"
+    },
+    {
+      "text": "Suva",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Meléndez",
+      "type": "PERSON"
+    },
+    {
+      "text": "CHF 26.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Noemí Castellví Ferrer",
+      "type": "PERSON"
+    },
+    {
+      "text": "Castellví",
+      "type": "PERSON"
+    },
+    {
+      "text": "K. Brändli",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 4,
+        "text": "Syna",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 29,
+        "end": 34,
+        "text": "Aarau",
+        "type": "CITY"
+      },
+      {
+        "start": 35,
+        "end": 49,
+        "text": "Bahnhofplatz 3",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 50,
+        "end": 54,
+        "text": "5000",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 55,
+        "end": 60,
+        "text": "Aarau",
+        "type": "CITY"
+      },
+      {
+        "start": 62,
+        "end": 87,
+        "text": "Umzüge Brändli & Söhne AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 92,
+        "end": 104,
+        "text": "Kurt Brändli",
+        "type": "PERSON"
+      },
+      {
+        "start": 105,
+        "end": 124,
+        "text": "Industriestrasse 88",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 125,
+        "end": 129,
+        "text": "5034",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 130,
+        "end": 134,
+        "text": "Suhr",
+        "type": "CITY"
+      },
+      {
+        "start": 136,
+        "end": 141,
+        "text": "Aarau",
+        "type": "CITY"
+      },
+      {
+        "start": 143,
+        "end": 167,
+        "text": "11 de septiembre de 2024",
+        "type": "DATE"
+      },
+      {
+        "start": 187,
+        "end": 214,
+        "text": "Diego Alonso Meléndez Rubio",
+        "type": "PERSON"
+      },
+      {
+        "start": 218,
+        "end": 228,
+        "text": "22.08.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 243,
+        "end": 250,
+        "text": "Brändli",
+        "type": "PERSON"
+      },
+      {
+        "start": 260,
+        "end": 274,
+        "text": "Meléndez Rubio",
+        "type": "PERSON"
+      },
+      {
+        "start": 341,
+        "end": 351,
+        "text": "22.08.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 411,
+        "end": 419,
+        "text": "Lenzburg",
+        "type": "CITY"
+      },
+      {
+        "start": 465,
+        "end": 469,
+        "text": "Suva",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 490,
+        "end": 498,
+        "text": "Meléndez",
+        "type": "PERSON"
+      },
+      {
+        "start": 528,
+        "end": 536,
+        "text": "Meléndez",
+        "type": "PERSON"
+      },
+      {
+        "start": 632,
+        "end": 640,
+        "text": "CHF 26.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 774,
+        "end": 796,
+        "text": "Noemí Castellví Ferrer",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 5,
+        "end": 14,
+        "text": "Castellví",
+        "type": "PERSON"
+      },
+      {
+        "start": 24,
+        "end": 32,
+        "text": "Meléndez",
+        "type": "PERSON"
+      },
+      {
+        "start": 129,
+        "end": 139,
+        "text": "K. Brändli",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

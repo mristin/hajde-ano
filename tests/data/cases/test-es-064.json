@@ -1,0 +1,87 @@
+{
+  "name": "test-es-064",
+  "description": "Chat between two cleaners about cancelled shifts, Reinigung, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Neyda: amiga te quitaron tambien los turnos del sabado?\nPaola: siii, la Corinne de la oficina dijo que el cliente ya no quiere sabados\nNeyda: y ahora que, yo tengo contrato de 80%\nPaola: yo de 60. dice que es trabajo a llamada pero en el contrato no pone eso\nNeyda: voy a preguntar en la mision el miercoles 21\nPaola: dime luego porfa, CleanForce me debe ya como 600 fr"
+  ],
+  "expected": [
+    {
+      "text": "Neyda",
+      "type": "PERSON"
+    },
+    {
+      "text": "Paola",
+      "type": "PERSON"
+    },
+    {
+      "text": "Corinne",
+      "type": "PERSON"
+    },
+    {
+      "text": "CleanForce",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "600 fr",
+      "type": "AMOUNT"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 5,
+        "text": "Neyda",
+        "type": "PERSON"
+      },
+      {
+        "start": 56,
+        "end": 61,
+        "text": "Paola",
+        "type": "PERSON"
+      },
+      {
+        "start": 72,
+        "end": 79,
+        "text": "Corinne",
+        "type": "PERSON"
+      },
+      {
+        "start": 135,
+        "end": 140,
+        "text": "Neyda",
+        "type": "PERSON"
+      },
+      {
+        "start": 180,
+        "end": 185,
+        "text": "Paola",
+        "type": "PERSON"
+      },
+      {
+        "start": 259,
+        "end": 264,
+        "text": "Neyda",
+        "type": "PERSON"
+      },
+      {
+        "start": 311,
+        "end": 316,
+        "text": "Paola",
+        "type": "PERSON"
+      },
+      {
+        "start": 336,
+        "end": 346,
+        "text": "CleanForce",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 363,
+        "end": 369,
+        "text": "600 fr",
+        "type": "AMOUNT"
+      }
+    ]
+  ]
+}

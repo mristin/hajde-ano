@@ -1,0 +1,71 @@
+{
+  "name": "test-en-472",
+  "description": "SMS exchange between a cleaner and her landlord-employer about rent arrears, English. Written by hand, all data is fictional.",
+  "documents": [
+    "Mrs Kaufmann-Ruch: Dear Lerato, rent for August still missing. CHF 780. If not paid by Friday I will go to the Betreibungsamt.\nLerato: Mrs Kaufmann, you did not pay me for the cleaning in July. 22 hours. Please take it from that.\nMrs Kaufmann-Ruch: That is a different thing.\nLerato: It is the same house and the same person. I will ask the tenants association."
+  ],
+  "expected": [
+    {
+      "text": "Kaufmann-Ruch",
+      "type": "PERSON"
+    },
+    {
+      "text": "Lerato",
+      "type": "PERSON"
+    },
+    {
+      "text": "CHF 780",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Kaufmann",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 4,
+        "end": 17,
+        "text": "Kaufmann-Ruch",
+        "type": "PERSON"
+      },
+      {
+        "start": 24,
+        "end": 30,
+        "text": "Lerato",
+        "type": "PERSON"
+      },
+      {
+        "start": 63,
+        "end": 70,
+        "text": "CHF 780",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 127,
+        "end": 133,
+        "text": "Lerato",
+        "type": "PERSON"
+      },
+      {
+        "start": 139,
+        "end": 147,
+        "text": "Kaufmann",
+        "type": "PERSON"
+      },
+      {
+        "start": 234,
+        "end": 247,
+        "text": "Kaufmann-Ruch",
+        "type": "PERSON"
+      },
+      {
+        "start": 276,
+        "end": 282,
+        "text": "Lerato",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

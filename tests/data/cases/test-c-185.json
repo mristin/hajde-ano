@@ -1,0 +1,113 @@
+{
+  "name": "test-c-185",
+  "description": "Warehouse worker sacked by voice message while sick at the end of probation, Logistik, Sargans. Written by hand, all data is fictional.",
+  "documents": [
+    "Notiz, 6.5.2025\nPau Ribas Comas, Spanier, Magaziner bei der Walensee Spedition GmbH in Sargans seit 1.2.2025, Probezeit drei Monate. Seit 22.4.2025 krank (Grippe, Arztzeugnis abgegeben). Am 28.4.2025 schickt ihm der Chef, Herr Lenherr, eine Sprachnachricht: „Du musst ab morgen nicht mehr kommen, das passt nicht.“\nEinschätzung: Kündigung noch in der Probezeit, also mit sieben Tagen Frist; eine Sperrfrist gilt in der Probezeit nicht. Eine sofortige Entlassung ohne wichtigen Grund ist aber nicht zulässig: Lohn bis 5.5.2025 geschuldet, dazu die Lohnfortzahlung für die Krankheit. Sprachnachricht sichern."
+  ],
+  "expected": [
+    {
+      "text": "6.5.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Pau Ribas Comas",
+      "type": "PERSON"
+    },
+    {
+      "text": "Spanier",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Walensee Spedition GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Sargans",
+      "type": "CITY"
+    },
+    {
+      "text": "1.2.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "22.4.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "28.4.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Lenherr",
+      "type": "PERSON"
+    },
+    {
+      "text": "5.5.2025",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 7,
+        "end": 15,
+        "text": "6.5.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 16,
+        "end": 31,
+        "text": "Pau Ribas Comas",
+        "type": "PERSON"
+      },
+      {
+        "start": 33,
+        "end": 40,
+        "text": "Spanier",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 60,
+        "end": 83,
+        "text": "Walensee Spedition GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 87,
+        "end": 94,
+        "text": "Sargans",
+        "type": "CITY"
+      },
+      {
+        "start": 100,
+        "end": 108,
+        "text": "1.2.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 138,
+        "end": 147,
+        "text": "22.4.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 190,
+        "end": 199,
+        "text": "28.4.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 227,
+        "end": 234,
+        "text": "Lenherr",
+        "type": "PERSON"
+      },
+      {
+        "start": 517,
+        "end": 525,
+        "text": "5.5.2025",
+        "type": "DATE"
+      }
+    ]
+  ]
+}

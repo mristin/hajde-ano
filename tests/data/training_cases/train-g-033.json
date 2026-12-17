@@ -1,0 +1,93 @@
+{
+  "name": "train-g-033",
+  "description": "Short e-mail from a counsellor to a colleague handing over a case of a Bulgarian van driver, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "Hoi Selin\n\nKannst du nächste Woche den Fall von Herrn Plamen Dimitrov übernehmen? Er fährt für die Rhein-Express Kurier GmbH in Basel, Lohn seit August CHF 300.– zu tief, weil Fahrzeugpauschale abgezogen wird. Unterlagen liegen im Ordner K-2025-0412. Er spricht gut Englisch, wenig Deutsch.\n\nBin ab 20.10. in den Ferien.\nLiebe Grüsse\nJürg"
+  ],
+  "expected": [
+    {
+      "text": "Selin",
+      "type": "PERSON"
+    },
+    {
+      "text": "Plamen Dimitrov",
+      "type": "PERSON"
+    },
+    {
+      "text": "Rhein-Express Kurier GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Basel",
+      "type": "CITY"
+    },
+    {
+      "text": "CHF 300.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "K-2025-0412",
+      "type": "CASE_NUMBER"
+    },
+    {
+      "text": "20.10.",
+      "type": "DATE"
+    },
+    {
+      "text": "Jürg",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 4,
+        "end": 9,
+        "text": "Selin",
+        "type": "PERSON"
+      },
+      {
+        "start": 54,
+        "end": 69,
+        "text": "Plamen Dimitrov",
+        "type": "PERSON"
+      },
+      {
+        "start": 99,
+        "end": 124,
+        "text": "Rhein-Express Kurier GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 128,
+        "end": 133,
+        "text": "Basel",
+        "type": "CITY"
+      },
+      {
+        "start": 152,
+        "end": 161,
+        "text": "CHF 300.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 238,
+        "end": 249,
+        "text": "K-2025-0412",
+        "type": "CASE_NUMBER"
+      },
+      {
+        "start": 299,
+        "end": 305,
+        "text": "20.10.",
+        "type": "DATE"
+      },
+      {
+        "start": 334,
+        "end": 338,
+        "text": "Jürg",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

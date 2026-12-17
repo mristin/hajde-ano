@@ -1,0 +1,129 @@
+{
+  "name": "train-es-0375",
+  "description": "Chat of a seasonal chef with counsellor about shared bathroom and noise in staff chalet, Spanish, Gastro seasonal tenancy. Written by hand, all data is fictional.",
+  "documents": [
+    "Nicanor: buenas noches señora Hurtado\nNicanor: en el chalet del personal de Grindelwald somos 11 y hay 1 ducha\nNicanor: y los de la discoteca vuelven a las 4 de la mañana gritando\nNicanor: me sacan 520 franken del sueldo\nIsabel Hurtado: Hola Nicanor. ¿Quién es el empleador exactamente y quién alquila el chalet?\nNicanor: el Hotel Eigerblick, el chalet es del mismo dueño, el señor Stähli\nIsabel Hurtado: Vale. Haz una lista de los problemas con fechas, desde el 1.12. Mañana lo vemos."
+  ],
+  "expected": [
+    {
+      "text": "Nicanor",
+      "type": "PERSON"
+    },
+    {
+      "text": "Hurtado",
+      "type": "PERSON"
+    },
+    {
+      "text": "Grindelwald",
+      "type": "CITY"
+    },
+    {
+      "text": "520 franken",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Isabel Hurtado",
+      "type": "PERSON"
+    },
+    {
+      "text": "Hotel Eigerblick",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Stähli",
+      "type": "PERSON"
+    },
+    {
+      "text": "1.12.",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 7,
+        "text": "Nicanor",
+        "type": "PERSON"
+      },
+      {
+        "start": 30,
+        "end": 37,
+        "text": "Hurtado",
+        "type": "PERSON"
+      },
+      {
+        "start": 38,
+        "end": 45,
+        "text": "Nicanor",
+        "type": "PERSON"
+      },
+      {
+        "start": 76,
+        "end": 87,
+        "text": "Grindelwald",
+        "type": "CITY"
+      },
+      {
+        "start": 111,
+        "end": 118,
+        "text": "Nicanor",
+        "type": "PERSON"
+      },
+      {
+        "start": 180,
+        "end": 187,
+        "text": "Nicanor",
+        "type": "PERSON"
+      },
+      {
+        "start": 198,
+        "end": 209,
+        "text": "520 franken",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 221,
+        "end": 235,
+        "text": "Isabel Hurtado",
+        "type": "PERSON"
+      },
+      {
+        "start": 242,
+        "end": 249,
+        "text": "Nicanor",
+        "type": "PERSON"
+      },
+      {
+        "start": 313,
+        "end": 320,
+        "text": "Nicanor",
+        "type": "PERSON"
+      },
+      {
+        "start": 325,
+        "end": 341,
+        "text": "Hotel Eigerblick",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 382,
+        "end": 388,
+        "text": "Stähli",
+        "type": "PERSON"
+      },
+      {
+        "start": 389,
+        "end": 403,
+        "text": "Isabel Hurtado",
+        "type": "PERSON"
+      },
+      {
+        "start": 463,
+        "end": 468,
+        "text": "1.12.",
+        "type": "DATE"
+      }
+    ]
+  ]
+}

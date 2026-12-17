@@ -1,0 +1,148 @@
+{
+  "name": "test-c-109-ch",
+  "description": "Cook subletting an overpriced room in his boss's flat, fear of losing job and room together, Gastro, Emmen. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "Sehr geehrte Damen und Herren vom Mieterverband\nIch, Szilard Hegedus, arbeite als Koch im Restaurant Hasli-Stube in Emmen. Mein Chef, Herr Arben Rexhepi, vermietet mir ein möbliertes Zimmer in seiner eigenen Wohnung am Hasliring 22, 6032 Emmen. Ich bezahle CHF 1'200 pro Monat; Küche und Bad teile ich mit der Familie Rexhepi. Ein Kollege sagt, das ist viel zu teuer für ein Zimmer.\nWenn ich etwas sage, verliere ich vielleicht Job und Zimmer zusammen. Kann man den Mietzins trotzdem anfechten? Ich wohne seit 1. Februar 2026 dort.\nMit freundlichen Grüssen\nSzilard Hegedus",
+    "Antwort Mieterinnen- und Mieterverband Luzern, 18.3.2026: Lieber Herr Hegedus, den Anfangsmietzins hätten Sie innert 30 Tagen nach Einzug anfechten müssen; diese Frist ist leider abgelaufen. Sie können aber jederzeit eine schriftliche Mietzinsherabsetzung prüfen lassen. Eine Kündigung als Reaktion darauf wäre anfechtbar. Kommen Sie mit dem Mietvertrag in unsere Sprechstunde."
+  ],
+  "expected": [
+    {
+      "text": "Szilard Hegedus",
+      "type": "PERSON"
+    },
+    {
+      "text": "Restaurant Hasli-Stube",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Emmen",
+      "type": "CITY"
+    },
+    {
+      "text": "Arben Rexhepi",
+      "type": "PERSON"
+    },
+    {
+      "text": "Hasliring 22",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "6032",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "CHF 1'200",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Rexhepi",
+      "type": "FAMILY"
+    },
+    {
+      "text": "1. Februar 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Mieterinnen- und Mieterverband Luzern",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "18.3.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Hegedus",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 53,
+        "end": 68,
+        "text": "Szilard Hegedus",
+        "type": "PERSON"
+      },
+      {
+        "start": 90,
+        "end": 112,
+        "text": "Restaurant Hasli-Stube",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 116,
+        "end": 121,
+        "text": "Emmen",
+        "type": "CITY"
+      },
+      {
+        "start": 139,
+        "end": 152,
+        "text": "Arben Rexhepi",
+        "type": "PERSON"
+      },
+      {
+        "start": 219,
+        "end": 231,
+        "text": "Hasliring 22",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 233,
+        "end": 237,
+        "text": "6032",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 238,
+        "end": 243,
+        "text": "Emmen",
+        "type": "CITY"
+      },
+      {
+        "start": 257,
+        "end": 266,
+        "text": "CHF 1'200",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 318,
+        "end": 325,
+        "text": "Rexhepi",
+        "type": "FAMILY"
+      },
+      {
+        "start": 510,
+        "end": 525,
+        "text": "1. Februar 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 557,
+        "end": 572,
+        "text": "Szilard Hegedus",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 8,
+        "end": 45,
+        "text": "Mieterinnen- und Mieterverband Luzern",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 47,
+        "end": 56,
+        "text": "18.3.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 70,
+        "end": 77,
+        "text": "Hegedus",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

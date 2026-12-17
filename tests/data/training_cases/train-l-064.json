@@ -1,0 +1,117 @@
+{
+  "name": "train-l-064",
+  "description": "Short French SMS exchange of a grape picker in Lavaux about pay per crate, agriculture. Written by hand, all data is fictional.",
+  "documents": [
+    "Ioana, 02.10.24 18:05 : bonsoir mr chappuis c ioana de la vendange a epesses. le patron dit maintenant 1 franc 20 par caisse pas a lheure. cest legal??\nJ.-M. Chappuis, 02.10.24 18:40 : Bonsoir Ioana, non, pas sans accord écrit. Notez chaque jour vos heures et le nombre de caisses. On en parle jeudi à la permanence de Cully ?\nIoana, 02.10.24 18:42 : ok merci jeudi"
+  ],
+  "expected": [
+    {
+      "text": "Ioana",
+      "type": "PERSON"
+    },
+    {
+      "text": "02.10.24",
+      "type": "DATE"
+    },
+    {
+      "text": "chappuis",
+      "type": "PERSON"
+    },
+    {
+      "text": "ioana",
+      "type": "PERSON"
+    },
+    {
+      "text": "epesses",
+      "type": "CITY"
+    },
+    {
+      "text": "1 franc 20",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "J.-M. Chappuis",
+      "type": "PERSON"
+    },
+    {
+      "text": "Cully",
+      "type": "CITY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 5,
+        "text": "Ioana",
+        "type": "PERSON"
+      },
+      {
+        "start": 7,
+        "end": 15,
+        "text": "02.10.24",
+        "type": "DATE"
+      },
+      {
+        "start": 35,
+        "end": 43,
+        "text": "chappuis",
+        "type": "PERSON"
+      },
+      {
+        "start": 46,
+        "end": 51,
+        "text": "ioana",
+        "type": "PERSON"
+      },
+      {
+        "start": 69,
+        "end": 76,
+        "text": "epesses",
+        "type": "CITY"
+      },
+      {
+        "start": 103,
+        "end": 113,
+        "text": "1 franc 20",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 152,
+        "end": 166,
+        "text": "J.-M. Chappuis",
+        "type": "PERSON"
+      },
+      {
+        "start": 168,
+        "end": 176,
+        "text": "02.10.24",
+        "type": "DATE"
+      },
+      {
+        "start": 193,
+        "end": 198,
+        "text": "Ioana",
+        "type": "PERSON"
+      },
+      {
+        "start": 319,
+        "end": 324,
+        "text": "Cully",
+        "type": "CITY"
+      },
+      {
+        "start": 327,
+        "end": 332,
+        "text": "Ioana",
+        "type": "PERSON"
+      },
+      {
+        "start": 334,
+        "end": 342,
+        "text": "02.10.24",
+        "type": "DATE"
+      }
+    ]
+  ]
+}

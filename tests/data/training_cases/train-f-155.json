@@ -1,0 +1,53 @@
+{
+  "name": "train-f-155",
+  "description": "SMS from employer telling seasonal dishwasher to leave staff room, Gastro, Graubünden. Written by hand, all data is fictional.",
+  "documents": [
+    "Hoi Kiflom. Saison ist für dich fertig ab morgen. Zimmer bis Sonntag 12 Uhr leer und Schlüssel bei Seraina an der Rezeption abgeben. Lohn kommt Ende Monat. Gruss Ursin, Gasthaus Alpenrösli Lenzerheide"
+  ],
+  "expected": [
+    {
+      "text": "Kiflom",
+      "type": "PERSON"
+    },
+    {
+      "text": "Seraina",
+      "type": "PERSON"
+    },
+    {
+      "text": "Ursin",
+      "type": "PERSON"
+    },
+    {
+      "text": "Gasthaus Alpenrösli Lenzerheide",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 4,
+        "end": 10,
+        "text": "Kiflom",
+        "type": "PERSON"
+      },
+      {
+        "start": 99,
+        "end": 106,
+        "text": "Seraina",
+        "type": "PERSON"
+      },
+      {
+        "start": 162,
+        "end": 167,
+        "text": "Ursin",
+        "type": "PERSON"
+      },
+      {
+        "start": 169,
+        "end": 200,
+        "text": "Gasthaus Alpenrösli Lenzerheide",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

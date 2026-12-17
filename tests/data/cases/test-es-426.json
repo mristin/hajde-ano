@@ -1,0 +1,179 @@
+{
+  "name": "test-es-426",
+  "description": "Minutes of a meeting between union and temp agency about unpaid public holidays, construction, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Acta de la reunión del 09.01.2025 en las oficinas de Baukraft Personal GmbH, Industriestrasse 22, 8604 Volketswil\n\nPresentes: Sr. Pascal Hürlimann (Baukraft), Sra. Aurora Melgarejo (Unia, secretaria sindical), Sr. Esteban Riofrío y Sr. Wálter Chuquimia (trabajadores cedidos)\n\n1. Días festivos: los dos trabajadores no recibieron el pago del 25 y 26 de diciembre ni del 1 de enero. El Sr. Hürlimann reconoce que el sistema de nóminas no aplicó el suplemento para festivos del CCT de trabajo temporal.\n2. Acuerdo: Baukraft pagará a cada uno CHF 783.60 con la nómina de enero.\n3. Sr. Chuquimia pide su certificado de trabajo; se enviará antes del 31.01.2025.\n\nActa: A. Melgarejo"
+  ],
+  "expected": [
+    {
+      "text": "09.01.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Baukraft Personal GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Industriestrasse 22",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "8604",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Volketswil",
+      "type": "CITY"
+    },
+    {
+      "text": "Pascal Hürlimann",
+      "type": "PERSON"
+    },
+    {
+      "text": "Baukraft",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Aurora Melgarejo",
+      "type": "PERSON"
+    },
+    {
+      "text": "Unia",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Esteban Riofrío",
+      "type": "PERSON"
+    },
+    {
+      "text": "Wálter Chuquimia",
+      "type": "PERSON"
+    },
+    {
+      "text": "Hürlimann",
+      "type": "PERSON"
+    },
+    {
+      "text": "CHF 783.60",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Chuquimia",
+      "type": "PERSON"
+    },
+    {
+      "text": "31.01.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "A. Melgarejo",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 23,
+        "end": 33,
+        "text": "09.01.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 53,
+        "end": 75,
+        "text": "Baukraft Personal GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 77,
+        "end": 96,
+        "text": "Industriestrasse 22",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 98,
+        "end": 102,
+        "text": "8604",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 103,
+        "end": 113,
+        "text": "Volketswil",
+        "type": "CITY"
+      },
+      {
+        "start": 130,
+        "end": 146,
+        "text": "Pascal Hürlimann",
+        "type": "PERSON"
+      },
+      {
+        "start": 148,
+        "end": 156,
+        "text": "Baukraft",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 164,
+        "end": 180,
+        "text": "Aurora Melgarejo",
+        "type": "PERSON"
+      },
+      {
+        "start": 182,
+        "end": 186,
+        "text": "Unia",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 214,
+        "end": 229,
+        "text": "Esteban Riofrío",
+        "type": "PERSON"
+      },
+      {
+        "start": 236,
+        "end": 252,
+        "text": "Wálter Chuquimia",
+        "type": "PERSON"
+      },
+      {
+        "start": 389,
+        "end": 398,
+        "text": "Hürlimann",
+        "type": "PERSON"
+      },
+      {
+        "start": 513,
+        "end": 521,
+        "text": "Baukraft",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 540,
+        "end": 550,
+        "text": "CHF 783.60",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 582,
+        "end": 591,
+        "text": "Chuquimia",
+        "type": "PERSON"
+      },
+      {
+        "start": 645,
+        "end": 655,
+        "text": "31.01.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 664,
+        "end": 676,
+        "text": "A. Melgarejo",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

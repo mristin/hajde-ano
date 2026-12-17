@@ -1,0 +1,133 @@
+{
+  "name": "train-es-0812",
+  "description": "Undeclared cleaner for several households, unemployment insurance refuses because no proof of work, Spanish e-mail to counsellor. Written by hand, all data is fictional.",
+  "documents": [
+    "Asunto: la caja de paro no me cree\n\nBuenas tardes Sra. Kaufmann-Iten,\n\nle escribo por lo que hablamos el martes. La Arbeitslosenkasse des Kantons Luzern me rechazó el 2 de octubre de 2024 porque dicen que solo trabajé 7 meses \"declarados\". La verdad es que trabajé dos años limpiando en cuatro casas en Kriens y Horw, pero solo una familia, los Bucher, me inscribió con el cheque-servicio. Las otras me pagaban en efectivo, unos 900 francos al mes en total.\n\nTengo mensajes de WhatsApp con las señoras y las llaves de las casas todavía. ¿Sirve eso como prueba? Mi número de expediente es ALK-LU-24-88213.\n\nMuchas gracias,\nLeidy Johana Arboleda\nObergrundstrasse 61, 6003 Luzern"
+  ],
+  "expected": [
+    {
+      "text": "Kaufmann-Iten",
+      "type": "PERSON"
+    },
+    {
+      "text": "Arbeitslosenkasse des Kantons Luzern",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "2 de octubre de 2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Kriens",
+      "type": "CITY"
+    },
+    {
+      "text": "Horw",
+      "type": "CITY"
+    },
+    {
+      "text": "Bucher",
+      "type": "FAMILY"
+    },
+    {
+      "text": "900 francos",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "ALK-LU-24-88213",
+      "type": "CASE_NUMBER"
+    },
+    {
+      "text": "Leidy Johana Arboleda",
+      "type": "PERSON"
+    },
+    {
+      "text": "Obergrundstrasse 61",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "6003",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Luzern",
+      "type": "CITY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 55,
+        "end": 68,
+        "text": "Kaufmann-Iten",
+        "type": "PERSON"
+      },
+      {
+        "start": 116,
+        "end": 152,
+        "text": "Arbeitslosenkasse des Kantons Luzern",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 167,
+        "end": 187,
+        "text": "2 de octubre de 2024",
+        "type": "DATE"
+      },
+      {
+        "start": 303,
+        "end": 309,
+        "text": "Kriens",
+        "type": "CITY"
+      },
+      {
+        "start": 312,
+        "end": 316,
+        "text": "Horw",
+        "type": "CITY"
+      },
+      {
+        "start": 345,
+        "end": 351,
+        "text": "Bucher",
+        "type": "FAMILY"
+      },
+      {
+        "start": 429,
+        "end": 440,
+        "text": "900 francos",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 588,
+        "end": 603,
+        "text": "ALK-LU-24-88213",
+        "type": "CASE_NUMBER"
+      },
+      {
+        "start": 622,
+        "end": 643,
+        "text": "Leidy Johana Arboleda",
+        "type": "PERSON"
+      },
+      {
+        "start": 644,
+        "end": 663,
+        "text": "Obergrundstrasse 61",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 665,
+        "end": 669,
+        "text": "6003",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 670,
+        "end": 676,
+        "text": "Luzern",
+        "type": "CITY"
+      }
+    ]
+  ]
+}

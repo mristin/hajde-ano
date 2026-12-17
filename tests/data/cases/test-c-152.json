@@ -1,0 +1,174 @@
+{
+  "name": "test-c-152",
+  "description": "Garnished wage share deducted but never forwarded to the debt collection office, Logistik, Bellinzona, Italian and German. Written by hand, all data is fictional.",
+  "documents": [
+    "Ufficio di esecuzione di Bellinzona\n\nEsecuzione n. 25318772 – Pignoramento di salario\n\nEgregio signor Edwar Alexis Montoya Loaiza,\nci risulta che dal mese di giugno 2025 il suo datore di lavoro, la Monteceneri Corrieri SA, non ha versato a questo ufficio le quote pignorate di fr. 640.– mensili. Il debito residuo resta pertanto di fr. 4'980.–.\n\nBellinzona, 15 ottobre 2025",
+    "Notiz: Herr Montoya, Kolumbianer, Kurier bei der Monteceneri Corrieri SA in Rivera. Auf allen Lohnabrechnungen seit Juni 2025 steht der Abzug „Pignoramento UE“ von Fr. 640.–. Das Geld wurde also abgezogen, aber nicht weitergeleitet. Die Arbeitgeberin haftet gegenüber dem Betreibungsamt; Herr Montoya hat mit den Abrechnungen bezahlt. Kopien der Abrechnungen an das Ufficio di esecuzione di Bellinzona schicken."
+  ],
+  "expected": [
+    {
+      "text": "Ufficio di esecuzione di Bellinzona",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "25318772",
+      "type": "DEBT_COLLECTION_REF"
+    },
+    {
+      "text": "Edwar Alexis Montoya Loaiza",
+      "type": "PERSON"
+    },
+    {
+      "text": "giugno 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Monteceneri Corrieri SA",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "fr. 640.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "fr. 4'980.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Bellinzona",
+      "type": "CITY"
+    },
+    {
+      "text": "15 ottobre 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Montoya",
+      "type": "PERSON"
+    },
+    {
+      "text": "Kolumbianer",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Rivera",
+      "type": "CITY"
+    },
+    {
+      "text": "Juni 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Fr. 640.–",
+      "type": "AMOUNT"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 35,
+        "text": "Ufficio di esecuzione di Bellinzona",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 51,
+        "end": 59,
+        "text": "25318772",
+        "type": "DEBT_COLLECTION_REF"
+      },
+      {
+        "start": 102,
+        "end": 129,
+        "text": "Edwar Alexis Montoya Loaiza",
+        "type": "PERSON"
+      },
+      {
+        "start": 158,
+        "end": 169,
+        "text": "giugno 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 198,
+        "end": 221,
+        "text": "Monteceneri Corrieri SA",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 277,
+        "end": 286,
+        "text": "fr. 640.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 332,
+        "end": 343,
+        "text": "fr. 4'980.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 346,
+        "end": 356,
+        "text": "Bellinzona",
+        "type": "CITY"
+      },
+      {
+        "start": 358,
+        "end": 373,
+        "text": "15 ottobre 2025",
+        "type": "DATE"
+      }
+    ],
+    [
+      {
+        "start": 12,
+        "end": 19,
+        "text": "Montoya",
+        "type": "PERSON"
+      },
+      {
+        "start": 21,
+        "end": 32,
+        "text": "Kolumbianer",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 49,
+        "end": 72,
+        "text": "Monteceneri Corrieri SA",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 76,
+        "end": 82,
+        "text": "Rivera",
+        "type": "CITY"
+      },
+      {
+        "start": 116,
+        "end": 125,
+        "text": "Juni 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 164,
+        "end": 173,
+        "text": "Fr. 640.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 293,
+        "end": 300,
+        "text": "Montoya",
+        "type": "PERSON"
+      },
+      {
+        "start": 366,
+        "end": 401,
+        "text": "Ufficio di esecuzione di Bellinzona",
+        "type": "GOVERNMENT_AGENCY"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "name": "train-f-116-ch",
+  "description": "Short SMS exchange between a manager and a waitress about a shift change in Vevey, French, Gastro. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "Corinne Gex: Ana demain tu fais le soir pas le midi, Lisette est malade\nAna Lucia: mais j'ai déjà fait 11h aujourd'hui et demain je garde ma fille 😔\nCorinne Gex: désolée c'est comme ça. sinon je compte un jour de congé non payé\nAna Lucia: c'est pas légal ça madame Gex"
+  ],
+  "expected": [
+    {
+      "text": "Corinne Gex",
+      "type": "PERSON"
+    },
+    {
+      "text": "Ana",
+      "type": "PERSON"
+    },
+    {
+      "text": "Lisette",
+      "type": "PERSON"
+    },
+    {
+      "text": "Ana Lucia",
+      "type": "PERSON"
+    },
+    {
+      "text": "Gex",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 11,
+        "text": "Corinne Gex",
+        "type": "PERSON"
+      },
+      {
+        "start": 13,
+        "end": 16,
+        "text": "Ana",
+        "type": "PERSON"
+      },
+      {
+        "start": 53,
+        "end": 60,
+        "text": "Lisette",
+        "type": "PERSON"
+      },
+      {
+        "start": 72,
+        "end": 81,
+        "text": "Ana Lucia",
+        "type": "PERSON"
+      },
+      {
+        "start": 149,
+        "end": 160,
+        "text": "Corinne Gex",
+        "type": "PERSON"
+      },
+      {
+        "start": 228,
+        "end": 237,
+        "text": "Ana Lucia",
+        "type": "PERSON"
+      },
+      {
+        "start": 265,
+        "end": 268,
+        "text": "Gex",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

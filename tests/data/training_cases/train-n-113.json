@@ -1,0 +1,63 @@
+{
+  "name": "train-n-113",
+  "description": "Live-in cleaner asks whether her former employers may keep the deposit for a basement room, imperfect French, Reinigung. Written by hand, all data is fictional.",
+  "documents": [
+    "objet: ma caution\n\nbonjour madame,\nje travaillais comme femme de ménage chez la famille Monnier à Pully et j'habitais la petite chambre au sous-sol. je suis partie le 30 septembre. la patronne garde 800 francs de caution parce que elle dit que la peinture est sale. mais j'ai nettoyé tout, deux jours. est-ce que elle peut faire ça? j'ai pas de contrat écrit pour la chambre, seulement le contrat de travail.\nmerci beaucoup\nLuzia Aparecida dos Santos"
+  ],
+  "expected": [
+    {
+      "text": "Monnier",
+      "type": "FAMILY"
+    },
+    {
+      "text": "Pully",
+      "type": "CITY"
+    },
+    {
+      "text": "30 septembre",
+      "type": "DATE"
+    },
+    {
+      "text": "800 francs",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Luzia Aparecida dos Santos",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 88,
+        "end": 95,
+        "text": "Monnier",
+        "type": "FAMILY"
+      },
+      {
+        "start": 98,
+        "end": 103,
+        "text": "Pully",
+        "type": "CITY"
+      },
+      {
+        "start": 167,
+        "end": 179,
+        "text": "30 septembre",
+        "type": "DATE"
+      },
+      {
+        "start": 199,
+        "end": 209,
+        "text": "800 francs",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 424,
+        "end": 450,
+        "text": "Luzia Aparecida dos Santos",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

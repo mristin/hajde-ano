@@ -1,0 +1,159 @@
+{
+  "name": "train-b-091",
+  "description": "Temp warehouse worker refused holiday pay because it was allegedly included in the hourly wage, English e-mail, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "From: chinedu.okafor@example.com\nTo: beratung@unia-nws.example.ch\nDate: 2 December 2026\nSubject: Holiday pay not paid – temporary job\n\nDear Sir or Madam,\n\nMy name is Chinedu Okafor, I am from Nigeria and I live in Basel with a B permit. Since 14 April 2025 I work through the agency Basilea Temp AG at the warehouse of Novalog Lager AG in Allschwil. My contract says my hourly wage is CHF 24.50 «inklusive Ferien», but on my payslips the holiday part is not shown separately. Now I wanted to take two weeks of holiday in December to visit my mother in Lagos, and Mr. Senn at the agency said I will get no money for these weeks.\n\nI worked about 1600 hours in the last 12 months. Can you please check if this is correct? I attach my contract and payslips.\n\nKind regards,\nChinedu Okafor\n+41 76 390 12 58"
+  ],
+  "expected": [
+    {
+      "text": "chinedu.okafor@example.com",
+      "type": "EMAIL"
+    },
+    {
+      "text": "beratung@unia-nws.example.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "2 December 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Chinedu Okafor",
+      "type": "PERSON"
+    },
+    {
+      "text": "Nigeria",
+      "type": "COUNTRY"
+    },
+    {
+      "text": "Basel",
+      "type": "CITY"
+    },
+    {
+      "text": "14 April 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Basilea Temp AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Novalog Lager AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Allschwil",
+      "type": "CITY"
+    },
+    {
+      "text": "CHF 24.50",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Lagos",
+      "type": "CITY"
+    },
+    {
+      "text": "Senn",
+      "type": "PERSON"
+    },
+    {
+      "text": "+41 76 390 12 58",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 6,
+        "end": 32,
+        "text": "chinedu.okafor@example.com",
+        "type": "EMAIL"
+      },
+      {
+        "start": 37,
+        "end": 65,
+        "text": "beratung@unia-nws.example.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 72,
+        "end": 87,
+        "text": "2 December 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 166,
+        "end": 180,
+        "text": "Chinedu Okafor",
+        "type": "PERSON"
+      },
+      {
+        "start": 192,
+        "end": 199,
+        "text": "Nigeria",
+        "type": "COUNTRY"
+      },
+      {
+        "start": 214,
+        "end": 219,
+        "text": "Basel",
+        "type": "CITY"
+      },
+      {
+        "start": 243,
+        "end": 256,
+        "text": "14 April 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 283,
+        "end": 298,
+        "text": "Basilea Temp AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 319,
+        "end": 335,
+        "text": "Novalog Lager AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 339,
+        "end": 348,
+        "text": "Allschwil",
+        "type": "CITY"
+      },
+      {
+        "start": 385,
+        "end": 394,
+        "text": "CHF 24.50",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 552,
+        "end": 557,
+        "text": "Lagos",
+        "type": "CITY"
+      },
+      {
+        "start": 567,
+        "end": 571,
+        "text": "Senn",
+        "type": "PERSON"
+      },
+      {
+        "start": 769,
+        "end": 783,
+        "text": "Chinedu Okafor",
+        "type": "PERSON"
+      },
+      {
+        "start": 784,
+        "end": 800,
+        "text": "+41 76 390 12 58",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

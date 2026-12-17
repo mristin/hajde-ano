@@ -1,0 +1,103 @@
+{
+  "name": "test-es-258-ch",
+  "description": "E-mail asking for written reasons of dismissal, hotel housekeeping, Gastro, Spanish. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "Asunto: Solicitud de motivación del despido\nDe: cris.santamaria.v@gmx.ch\nPara: personal@berghaus-rinderberg.ch\nFecha: 05/11/2024\n\nEstimada Sra. Perrenoud:\n\nEl 31 de octubre de 2024 recibí la carta de despido para el 31 de diciembre de 2024. Según el artículo 335 del Código de Obligaciones, tengo derecho a conocer el motivo por escrito. Les pido que me lo envíen.\n\nTrabajo en el Berghaus Rinderberg Schönried como camarera de pisos desde la temporada de invierno 2021. Nunca recibí una advertencia.\n\nSaludos cordiales,\nCristina Santamaria Villalba\nN.º de personal 40-2217"
+  ],
+  "expected": [
+    {
+      "text": "cris.santamaria.v@gmx.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "personal@berghaus-rinderberg.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "05/11/2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Perrenoud",
+      "type": "PERSON"
+    },
+    {
+      "text": "31 de octubre de 2024",
+      "type": "DATE"
+    },
+    {
+      "text": "31 de diciembre de 2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Berghaus Rinderberg Schönried",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Cristina Santamaria Villalba",
+      "type": "PERSON"
+    },
+    {
+      "text": "40-2217",
+      "type": "CUSTOMER_NUMBER"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 48,
+        "end": 72,
+        "text": "cris.santamaria.v@gmx.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 79,
+        "end": 110,
+        "text": "personal@berghaus-rinderberg.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 118,
+        "end": 128,
+        "text": "05/11/2024",
+        "type": "DATE"
+      },
+      {
+        "start": 144,
+        "end": 153,
+        "text": "Perrenoud",
+        "type": "PERSON"
+      },
+      {
+        "start": 159,
+        "end": 180,
+        "text": "31 de octubre de 2024",
+        "type": "DATE"
+      },
+      {
+        "start": 216,
+        "end": 239,
+        "text": "31 de diciembre de 2024",
+        "type": "DATE"
+      },
+      {
+        "start": 380,
+        "end": 409,
+        "text": "Berghaus Rinderberg Schönried",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 520,
+        "end": 548,
+        "text": "Cristina Santamaria Villalba",
+        "type": "PERSON"
+      },
+      {
+        "start": 565,
+        "end": 572,
+        "text": "40-2217",
+        "type": "CUSTOMER_NUMBER"
+      }
+    ]
+  ]
+}

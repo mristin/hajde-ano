@@ -1,0 +1,153 @@
+{
+  "name": "test-es-393-ch",
+  "description": "Seasonal worker in mountain hotel, debt collection for health insurance premiums, Spanish advice note, mountain hotel. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "Ficha de consulta – Caritas Engiadina, Chur, 10.03.2025\n\nLa Sra. Anahi Vilca Condori, peruana, trabaja cada invierno como ayudante de cocina en el Hotel Corviglia Sur, St. Moritz. Recibió un Zahlungsbefehl n.º 2025/03118 del Betreibungsamt Maloja por CHF 2'346.80, de la caja de salud Krankenkasse Bernina AG (primas de mayo a octubre de 2024).\n\nExplica que en verano vuelve a Perú y creía que el seguro se suspendía. En Suiza tiene la obligación de asegurarse solo mientras vive aquí; hay que comprobar si se dio de baja correctamente en la comuna.\n\nPróximo paso: Rechtsvorschlag dentro de 10 días, pedir certificado de salida a la Gemeinde St. Moritz."
+  ],
+  "expected": [
+    {
+      "text": "Caritas Engiadina",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Chur",
+      "type": "CITY"
+    },
+    {
+      "text": "10.03.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Anahi Vilca Condori",
+      "type": "PERSON"
+    },
+    {
+      "text": "peruana",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Hotel Corviglia Sur",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "St. Moritz",
+      "type": "CITY"
+    },
+    {
+      "text": "2025/03118",
+      "type": "DEBT_COLLECTION_REF"
+    },
+    {
+      "text": "Betreibungsamt Maloja",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "CHF 2'346.80",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Krankenkasse Bernina AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Perú",
+      "type": "COUNTRY"
+    },
+    {
+      "text": "Suiza",
+      "type": "COUNTRY"
+    },
+    {
+      "text": "Gemeinde St. Moritz",
+      "type": "GOVERNMENT_AGENCY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 20,
+        "end": 37,
+        "text": "Caritas Engiadina",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 39,
+        "end": 43,
+        "text": "Chur",
+        "type": "CITY"
+      },
+      {
+        "start": 45,
+        "end": 55,
+        "text": "10.03.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 65,
+        "end": 84,
+        "text": "Anahi Vilca Condori",
+        "type": "PERSON"
+      },
+      {
+        "start": 86,
+        "end": 93,
+        "text": "peruana",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 147,
+        "end": 166,
+        "text": "Hotel Corviglia Sur",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 168,
+        "end": 178,
+        "text": "St. Moritz",
+        "type": "CITY"
+      },
+      {
+        "start": 210,
+        "end": 220,
+        "text": "2025/03118",
+        "type": "DEBT_COLLECTION_REF"
+      },
+      {
+        "start": 225,
+        "end": 246,
+        "text": "Betreibungsamt Maloja",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 251,
+        "end": 263,
+        "text": "CHF 2'346.80",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 285,
+        "end": 308,
+        "text": "Krankenkasse Bernina AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 377,
+        "end": 381,
+        "text": "Perú",
+        "type": "COUNTRY"
+      },
+      {
+        "start": 421,
+        "end": 426,
+        "text": "Suiza",
+        "type": "COUNTRY"
+      },
+      {
+        "start": 633,
+        "end": 652,
+        "text": "Gemeinde St. Moritz",
+        "type": "GOVERNMENT_AGENCY"
+      }
+    ]
+  ]
+}

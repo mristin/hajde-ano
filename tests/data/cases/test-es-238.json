@@ -1,0 +1,142 @@
+{
+  "name": "test-es-238",
+  "description": "Employer reply disputing that back pain is a work accident, plus counsellor note, Logistik, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Traducción del correo de Möbeltransporte Kälberer AG, 03.06.2024:\n\n«Estimada Sra. Paz Arrieta:\n\nHemos recibido su carta del 27.05.2024 sobre nuestro empleado, el Sr. Isidro Banegas. Según nuestra información, el Sr. Banegas ya tenía problemas de espalda antes de entrar en la empresa. No hubo ningún suceso concreto el 15.05.2024: simplemente sintió dolor durante una mudanza normal. Por eso lo declaramos como enfermedad y no como accidente.\n\nAtentamente,\nMarkus Kälberer»",
+    "Nota Paz Arrieta, 05.06.2024: Isidro dice que se le resbaló el piano por la escalera y tuvo que sostenerlo solo; el compañero Gentian Krasniqi lo vio. Eso es un suceso extraordinario → accidente o lesión asimilada (art. 6 apdo. 2 LAA). Pedir testimonio escrito a Krasniqi."
+  ],
+  "expected": [
+    {
+      "text": "Möbeltransporte Kälberer AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "03.06.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Paz Arrieta",
+      "type": "PERSON"
+    },
+    {
+      "text": "27.05.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Isidro Banegas",
+      "type": "PERSON"
+    },
+    {
+      "text": "Banegas",
+      "type": "PERSON"
+    },
+    {
+      "text": "15.05.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Markus Kälberer",
+      "type": "PERSON"
+    },
+    {
+      "text": "05.06.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Isidro",
+      "type": "PERSON"
+    },
+    {
+      "text": "Gentian Krasniqi",
+      "type": "PERSON"
+    },
+    {
+      "text": "Krasniqi",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 25,
+        "end": 52,
+        "text": "Möbeltransporte Kälberer AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 54,
+        "end": 64,
+        "text": "03.06.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 82,
+        "end": 93,
+        "text": "Paz Arrieta",
+        "type": "PERSON"
+      },
+      {
+        "start": 124,
+        "end": 134,
+        "text": "27.05.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 166,
+        "end": 180,
+        "text": "Isidro Banegas",
+        "type": "PERSON"
+      },
+      {
+        "start": 216,
+        "end": 223,
+        "text": "Banegas",
+        "type": "PERSON"
+      },
+      {
+        "start": 319,
+        "end": 329,
+        "text": "15.05.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 457,
+        "end": 472,
+        "text": "Markus Kälberer",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 5,
+        "end": 16,
+        "text": "Paz Arrieta",
+        "type": "PERSON"
+      },
+      {
+        "start": 18,
+        "end": 28,
+        "text": "05.06.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 30,
+        "end": 36,
+        "text": "Isidro",
+        "type": "PERSON"
+      },
+      {
+        "start": 126,
+        "end": 142,
+        "text": "Gentian Krasniqi",
+        "type": "PERSON"
+      },
+      {
+        "start": 263,
+        "end": 271,
+        "text": "Krasniqi",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,236 @@
+{
+  "name": "test-e-071",
+  "description": "Cabin cleaners with chemical burns via a temp agency at the airport, insurer acknowledgement and union note, Reinigung. Written by hand, all data is fictional.",
+  "documents": [
+    "Suva, Agentur Zürich\nSchadenmeldung UVG – Eingangsbestätigung\n\nVersicherte Person: Arunrat Phonsawat, geb. 12.08.1990\nArbeitgeberin gemäss Meldung: Skyway Personaldienste AG, Opfikon\nUnfalldatum: 17.02.2026\nSchadennummer: 26.10744.33.9\n\nSehr geehrte Frau Phonsawat\n\nWir haben die Unfallmeldung erhalten. Die Meldung wurde nicht von der Arbeitgeberin, sondern von Ihnen persönlich eingereicht. Wir haben die Skyway Personaldienste AG aufgefordert, die Meldung zu ergänzen.\n\nFreundliche Grüsse\nSuva, Schadenabteilung",
+    "Notiz Unia Flughafen, 3.3.2026: Frau Phonsawat (Thailänderin) und ihre Kollegin Frau Rhodora Villanueva (Philippinen) reinigen über die Skyway im Auftrag der AirClean Ground Services AG Flugzeugkabinen. Am 17.2. wurden sie angewiesen, ein konzentriertes Toilettenreinigungsmittel ohne Handschuhe zu verwenden („keine mehr im Lager“). Beide haben Verätzungen an den Händen. Die Skyway weigerte sich, den Unfall zu melden: Frau Villanueva wurde vom Einsatzleiter, Herrn Remo Kälin, gesagt, sie solle „die Krankenkasse nehmen“. Frau Villanueva hat noch keine Meldung gemacht; wir begleiten sie am Donnerstag."
+  ],
+  "expected": [
+    {
+      "text": "Suva",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Zürich",
+      "type": "CITY"
+    },
+    {
+      "text": "Arunrat Phonsawat",
+      "type": "PERSON"
+    },
+    {
+      "text": "12.08.1990",
+      "type": "DATE_OF_BIRTH"
+    },
+    {
+      "text": "Skyway Personaldienste AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Opfikon",
+      "type": "CITY"
+    },
+    {
+      "text": "17.02.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "26.10744.33.9",
+      "type": "CUSTOMER_NUMBER"
+    },
+    {
+      "text": "Phonsawat",
+      "type": "PERSON"
+    },
+    {
+      "text": "Unia Flughafen",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "3.3.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Thailänderin",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Rhodora Villanueva",
+      "type": "PERSON"
+    },
+    {
+      "text": "Philippinen",
+      "type": "COUNTRY"
+    },
+    {
+      "text": "Skyway",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "AirClean Ground Services AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "17.2.",
+      "type": "DATE"
+    },
+    {
+      "text": "Villanueva",
+      "type": "PERSON"
+    },
+    {
+      "text": "Remo Kälin",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 4,
+        "text": "Suva",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 14,
+        "end": 20,
+        "text": "Zürich",
+        "type": "CITY"
+      },
+      {
+        "start": 83,
+        "end": 100,
+        "text": "Arunrat Phonsawat",
+        "type": "PERSON"
+      },
+      {
+        "start": 107,
+        "end": 117,
+        "text": "12.08.1990",
+        "type": "DATE_OF_BIRTH"
+      },
+      {
+        "start": 148,
+        "end": 173,
+        "text": "Skyway Personaldienste AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 175,
+        "end": 182,
+        "text": "Opfikon",
+        "type": "CITY"
+      },
+      {
+        "start": 196,
+        "end": 206,
+        "text": "17.02.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 222,
+        "end": 235,
+        "text": "26.10744.33.9",
+        "type": "CUSTOMER_NUMBER"
+      },
+      {
+        "start": 255,
+        "end": 264,
+        "text": "Phonsawat",
+        "type": "PERSON"
+      },
+      {
+        "start": 407,
+        "end": 432,
+        "text": "Skyway Personaldienste AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 492,
+        "end": 496,
+        "text": "Suva",
+        "type": "ORGANIZATION"
+      }
+    ],
+    [
+      {
+        "start": 6,
+        "end": 20,
+        "text": "Unia Flughafen",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 22,
+        "end": 30,
+        "text": "3.3.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 37,
+        "end": 46,
+        "text": "Phonsawat",
+        "type": "PERSON"
+      },
+      {
+        "start": 48,
+        "end": 60,
+        "text": "Thailänderin",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 85,
+        "end": 103,
+        "text": "Rhodora Villanueva",
+        "type": "PERSON"
+      },
+      {
+        "start": 105,
+        "end": 116,
+        "text": "Philippinen",
+        "type": "COUNTRY"
+      },
+      {
+        "start": 136,
+        "end": 142,
+        "text": "Skyway",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 158,
+        "end": 185,
+        "text": "AirClean Ground Services AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 206,
+        "end": 211,
+        "text": "17.2.",
+        "type": "DATE"
+      },
+      {
+        "start": 377,
+        "end": 383,
+        "text": "Skyway",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 426,
+        "end": 436,
+        "text": "Villanueva",
+        "type": "PERSON"
+      },
+      {
+        "start": 468,
+        "end": 478,
+        "text": "Remo Kälin",
+        "type": "PERSON"
+      },
+      {
+        "start": 530,
+        "end": 540,
+        "text": "Villanueva",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

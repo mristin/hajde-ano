@@ -1,0 +1,149 @@
+{
+  "name": "train-k-179",
+  "description": "Father e-mails the hotel about an underpaid apprentice wage of his 15-year-old son, Gastro, French. Written by hand, all data is fictional.",
+  "documents": [
+    "De: pa.deleze@netplus.ch\nÀ: reception@glacier-rouge.ch\nDate: 4 novembre 2025\nObjet: Salaire d'apprentissage de Noé\n\nBonjour Monsieur Carron,\n\nMon fils Noé Délèze, apprenti cuisinier à l'Hôtel du Glacier Rouge depuis le 18 août 2025, a reçu pour octobre CHF 830.– au lieu des CHF 1'000.– prévus dans le contrat d'apprentissage. On lui a dit que c'était «à cause des pauses». Je vous prie de corriger cela et de verser la différence de CHF 170.– avec le prochain salaire. Noé n'a que 15 ans et n'ose pas vous en parler lui-même.\n\nMeilleures salutations\nPierre-Alain Délèze\n027 771 48 05"
+  ],
+  "expected": [
+    {
+      "text": "pa.deleze@netplus.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "reception@glacier-rouge.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "4 novembre 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Carron",
+      "type": "PERSON"
+    },
+    {
+      "text": "Noé Délèze",
+      "type": "PERSON"
+    },
+    {
+      "text": "Noé",
+      "type": "PERSON"
+    },
+    {
+      "text": "Hôtel du Glacier Rouge",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "18 août 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 830.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 1'000.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 170.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Pierre-Alain Délèze",
+      "type": "PERSON"
+    },
+    {
+      "text": "027 771 48 05",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 4,
+        "end": 24,
+        "text": "pa.deleze@netplus.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 28,
+        "end": 54,
+        "text": "reception@glacier-rouge.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 61,
+        "end": 76,
+        "text": "4 novembre 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 111,
+        "end": 114,
+        "text": "Noé",
+        "type": "PERSON"
+      },
+      {
+        "start": 133,
+        "end": 139,
+        "text": "Carron",
+        "type": "PERSON"
+      },
+      {
+        "start": 151,
+        "end": 161,
+        "text": "Noé Délèze",
+        "type": "PERSON"
+      },
+      {
+        "start": 186,
+        "end": 208,
+        "text": "Hôtel du Glacier Rouge",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 219,
+        "end": 231,
+        "text": "18 août 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 253,
+        "end": 262,
+        "text": "CHF 830.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 275,
+        "end": 286,
+        "text": "CHF 1'000.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 434,
+        "end": 443,
+        "text": "CHF 170.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 470,
+        "end": 473,
+        "text": "Noé",
+        "type": "PERSON"
+      },
+      {
+        "start": 551,
+        "end": 570,
+        "text": "Pierre-Alain Délèze",
+        "type": "PERSON"
+      },
+      {
+        "start": 571,
+        "end": 584,
+        "text": "027 771 48 05",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

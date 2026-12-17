@@ -1,0 +1,380 @@
+{
+  "name": "test-e-101",
+  "description": "Four documents on a hotel worker couple ordered out of their staff flat, with the boss's SMS, tenants' association letter, reply and follow-up, Gastro and Mietschutz. Written by hand, all data is fictional.",
+  "documents": [
+    "SMS von Herrn Beat Kaufmann (Direktor Hotel Wilden Mann, Luzern) an Herrn Hamid Zamani, 3.2.2026, 22:51:\n„Hamid, nach dem heutigen Gespräch ist klar, dass es nicht mehr geht. Du und Fereshteh räumt die Wohnung an der Pfistergasse bis 28.2. Schlüssel an Rezeption. BK“",
+    "Mieterverband Luzern, 9. Februar 2026\n\nEinschreiben an: Wilden Mann Hotellerie AG, Herrn Beat Kaufmann, Bahnhofstrasse 30, 6003 Luzern\n\nSehr geehrter Herr Kaufmann\n\nHerr Hamid Zamani und Frau Fereshteh Zamani-Karimi mieten seit April 2022 die 2½-Zimmer-Wohnung Pfistergasse 9, 3. OG. Eine Kündigung per SMS ist nichtig. Ausserdem weisen wir darauf hin, dass das Gespräch vom 3. Februar 2026 die Lohnforderung von Herrn Zamani betraf (nicht bezahlte Überstunden in der Küche). Eine Kündigung der Wohnung als Reaktion darauf wäre auch bei korrekter Form anfechtbar.\n\nUnsere Mitglieder werden die Wohnung nicht räumen und den Mietzins von CHF 1'340.– weiterhin bezahlen.\n\nMit freundlichen Grüssen\nTabea Felder, Mieterverband Luzern",
+    "Wilden Mann Hotellerie AG, 13.2.2026\n\nSehr geehrte Frau Felder\n\nDie Wohnung ist eine Dienstwohnung, die nur Mitarbeitenden zusteht. Da Herr Zamani das Vertrauensverhältnis zerstört hat, prüfen wir auch die Kündigung des Arbeitsvertrages. Frau Zamani-Karimi ist nicht bei uns angestellt und hat daher ohnehin keinen Anspruch.\n\nB. Kaufmann",
+    "Aktennotiz T. Felder, 16.2.2026: Telefon mit Hamid. Der Mietvertrag (Kopie liegt vor) ist auf beide Ehegatten ausgestellt, ohne Hinweis auf eine Dienstwohnung. Fereshteh arbeitet als Pflegehelferin im Spital, ihr Einkommen deckt die Miete. Nächster Schritt: Unia Zentralschweiz (Herr Jürg Amstutz) wegen Lohnforderung einschalten; bei Kündigung mit Formular sofort Anfechtung bei der Schlichtungsbehörde."
+  ],
+  "expected": [
+    {
+      "text": "Beat Kaufmann",
+      "type": "PERSON"
+    },
+    {
+      "text": "Hotel Wilden Mann",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Luzern",
+      "type": "CITY"
+    },
+    {
+      "text": "Hamid Zamani",
+      "type": "PERSON"
+    },
+    {
+      "text": "3.2.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Hamid",
+      "type": "PERSON"
+    },
+    {
+      "text": "Fereshteh",
+      "type": "PERSON"
+    },
+    {
+      "text": "Pfistergasse",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "28.2.",
+      "type": "DATE"
+    },
+    {
+      "text": "BK",
+      "type": "PERSON"
+    },
+    {
+      "text": "Mieterverband Luzern",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "9. Februar 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Wilden Mann Hotellerie AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Bahnhofstrasse 30",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "6003",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Kaufmann",
+      "type": "PERSON"
+    },
+    {
+      "text": "Fereshteh Zamani-Karimi",
+      "type": "PERSON"
+    },
+    {
+      "text": "April 2022",
+      "type": "DATE"
+    },
+    {
+      "text": "Pfistergasse 9",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "3. Februar 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Zamani",
+      "type": "PERSON"
+    },
+    {
+      "text": "CHF 1'340.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Tabea Felder",
+      "type": "PERSON"
+    },
+    {
+      "text": "13.2.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Felder",
+      "type": "PERSON"
+    },
+    {
+      "text": "Zamani-Karimi",
+      "type": "PERSON"
+    },
+    {
+      "text": "B. Kaufmann",
+      "type": "PERSON"
+    },
+    {
+      "text": "T. Felder",
+      "type": "PERSON"
+    },
+    {
+      "text": "16.2.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Unia Zentralschweiz",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Jürg Amstutz",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 14,
+        "end": 27,
+        "text": "Beat Kaufmann",
+        "type": "PERSON"
+      },
+      {
+        "start": 38,
+        "end": 55,
+        "text": "Hotel Wilden Mann",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 57,
+        "end": 63,
+        "text": "Luzern",
+        "type": "CITY"
+      },
+      {
+        "start": 74,
+        "end": 86,
+        "text": "Hamid Zamani",
+        "type": "PERSON"
+      },
+      {
+        "start": 88,
+        "end": 96,
+        "text": "3.2.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 106,
+        "end": 111,
+        "text": "Hamid",
+        "type": "PERSON"
+      },
+      {
+        "start": 182,
+        "end": 191,
+        "text": "Fereshteh",
+        "type": "PERSON"
+      },
+      {
+        "start": 217,
+        "end": 229,
+        "text": "Pfistergasse",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 234,
+        "end": 239,
+        "text": "28.2.",
+        "type": "DATE"
+      },
+      {
+        "start": 264,
+        "end": 266,
+        "text": "BK",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 0,
+        "end": 20,
+        "text": "Mieterverband Luzern",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 22,
+        "end": 37,
+        "text": "9. Februar 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 56,
+        "end": 81,
+        "text": "Wilden Mann Hotellerie AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 89,
+        "end": 102,
+        "text": "Beat Kaufmann",
+        "type": "PERSON"
+      },
+      {
+        "start": 104,
+        "end": 121,
+        "text": "Bahnhofstrasse 30",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 123,
+        "end": 127,
+        "text": "6003",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 128,
+        "end": 134,
+        "text": "Luzern",
+        "type": "CITY"
+      },
+      {
+        "start": 155,
+        "end": 163,
+        "text": "Kaufmann",
+        "type": "PERSON"
+      },
+      {
+        "start": 170,
+        "end": 182,
+        "text": "Hamid Zamani",
+        "type": "PERSON"
+      },
+      {
+        "start": 192,
+        "end": 215,
+        "text": "Fereshteh Zamani-Karimi",
+        "type": "PERSON"
+      },
+      {
+        "start": 228,
+        "end": 238,
+        "text": "April 2022",
+        "type": "DATE"
+      },
+      {
+        "start": 261,
+        "end": 275,
+        "text": "Pfistergasse 9",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 375,
+        "end": 390,
+        "text": "3. Februar 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 419,
+        "end": 425,
+        "text": "Zamani",
+        "type": "PERSON"
+      },
+      {
+        "start": 636,
+        "end": 647,
+        "text": "CHF 1'340.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 694,
+        "end": 706,
+        "text": "Tabea Felder",
+        "type": "PERSON"
+      },
+      {
+        "start": 708,
+        "end": 728,
+        "text": "Mieterverband Luzern",
+        "type": "ORGANIZATION"
+      }
+    ],
+    [
+      {
+        "start": 0,
+        "end": 25,
+        "text": "Wilden Mann Hotellerie AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 27,
+        "end": 36,
+        "text": "13.2.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 56,
+        "end": 62,
+        "text": "Felder",
+        "type": "PERSON"
+      },
+      {
+        "start": 140,
+        "end": 146,
+        "text": "Zamani",
+        "type": "PERSON"
+      },
+      {
+        "start": 243,
+        "end": 256,
+        "text": "Zamani-Karimi",
+        "type": "PERSON"
+      },
+      {
+        "start": 326,
+        "end": 337,
+        "text": "B. Kaufmann",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 11,
+        "end": 20,
+        "text": "T. Felder",
+        "type": "PERSON"
+      },
+      {
+        "start": 22,
+        "end": 31,
+        "text": "16.2.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 45,
+        "end": 50,
+        "text": "Hamid",
+        "type": "PERSON"
+      },
+      {
+        "start": 160,
+        "end": 169,
+        "text": "Fereshteh",
+        "type": "PERSON"
+      },
+      {
+        "start": 258,
+        "end": 277,
+        "text": "Unia Zentralschweiz",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 284,
+        "end": 296,
+        "text": "Jürg Amstutz",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

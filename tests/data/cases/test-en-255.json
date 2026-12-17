@@ -1,0 +1,63 @@
+{
+  "name": "test-en-255",
+  "description": "SMS dismissal of a delivery driver, short, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "From Swiftline Kurier: Hi Tendai, as discussed we dont need you anymore from monday. pls return van keys and tablet to depot Dietlikon by friday 5pm. last pay comes 25.07. Regards Patrick"
+  ],
+  "expected": [
+    {
+      "text": "Swiftline Kurier",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Tendai",
+      "type": "PERSON"
+    },
+    {
+      "text": "Dietlikon",
+      "type": "CITY"
+    },
+    {
+      "text": "25.07.",
+      "type": "DATE"
+    },
+    {
+      "text": "Patrick",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 5,
+        "end": 21,
+        "text": "Swiftline Kurier",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 26,
+        "end": 32,
+        "text": "Tendai",
+        "type": "PERSON"
+      },
+      {
+        "start": 125,
+        "end": 134,
+        "text": "Dietlikon",
+        "type": "CITY"
+      },
+      {
+        "start": 165,
+        "end": 171,
+        "text": "25.07.",
+        "type": "DATE"
+      },
+      {
+        "start": 180,
+        "end": 187,
+        "text": "Patrick",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

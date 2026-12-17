@@ -1,0 +1,53 @@
+{
+  "name": "train-es-0832",
+  "description": "Very short SMS from hospital cleaner about shift change, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Sra. Odermatt, hoy 3/12 no puedo ir a la planta B, tengo a mi hijo con fiebre. Le aviso a Yadira que me cambie. Perdón. Mercedes Lugo"
+  ],
+  "expected": [
+    {
+      "text": "Odermatt",
+      "type": "PERSON"
+    },
+    {
+      "text": "3/12",
+      "type": "DATE"
+    },
+    {
+      "text": "Yadira",
+      "type": "PERSON"
+    },
+    {
+      "text": "Mercedes Lugo",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 5,
+        "end": 13,
+        "text": "Odermatt",
+        "type": "PERSON"
+      },
+      {
+        "start": 19,
+        "end": 23,
+        "text": "3/12",
+        "type": "DATE"
+      },
+      {
+        "start": 90,
+        "end": 96,
+        "text": "Yadira",
+        "type": "PERSON"
+      },
+      {
+        "start": 120,
+        "end": 133,
+        "text": "Mercedes Lugo",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

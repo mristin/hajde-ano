@@ -1,0 +1,125 @@
+{
+  "name": "train-k-193",
+  "description": "Congolese family writes in imperfect German about an invoice for training costs after their son changed his apprenticeship, Reinigung. Written by hand, all data is fictional.",
+  "documents": [
+    "Basel, 14.04.2026\n\nGuten Tag Unia Basel\n\nWir sind Familie Tshibangu. Unser Sohn Exaucé hat Lehre als Gebäudereiniger bei Rhyclean Services AG gemacht, 1 Jahr. Er hat Lehrbetrieb gewechselt mit Hilfe von Berufsinspektor, weil Chef immer schimpft. Jetzt die Firma schickt Rechnung: CHF 2'000.– für «Ausbildungskosten und Kurse». Ist das gut? Wir haben nicht so viel Geld. Rechnung Nr. RS-26-0388 ist dabei.\n\nMerci beaucoup\nFamilie Tshibangu\nHorburgstrasse 104, 4057 Basel"
+  ],
+  "expected": [
+    {
+      "text": "Basel",
+      "type": "CITY"
+    },
+    {
+      "text": "14.04.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Unia Basel",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Tshibangu",
+      "type": "FAMILY"
+    },
+    {
+      "text": "Exaucé",
+      "type": "PERSON"
+    },
+    {
+      "text": "Rhyclean Services AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "CHF 2'000.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "RS-26-0388",
+      "type": "CUSTOMER_NUMBER"
+    },
+    {
+      "text": "Horburgstrasse 104",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "4057",
+      "type": "POSTAL_CODE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 5,
+        "text": "Basel",
+        "type": "CITY"
+      },
+      {
+        "start": 7,
+        "end": 17,
+        "text": "14.04.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 29,
+        "end": 39,
+        "text": "Unia Basel",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 58,
+        "end": 67,
+        "text": "Tshibangu",
+        "type": "FAMILY"
+      },
+      {
+        "start": 80,
+        "end": 86,
+        "text": "Exaucé",
+        "type": "PERSON"
+      },
+      {
+        "start": 121,
+        "end": 141,
+        "text": "Rhyclean Services AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 280,
+        "end": 291,
+        "text": "CHF 2'000.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 383,
+        "end": 393,
+        "text": "RS-26-0388",
+        "type": "CUSTOMER_NUMBER"
+      },
+      {
+        "start": 429,
+        "end": 438,
+        "text": "Tshibangu",
+        "type": "FAMILY"
+      },
+      {
+        "start": 439,
+        "end": 457,
+        "text": "Horburgstrasse 104",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 459,
+        "end": 463,
+        "text": "4057",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 464,
+        "end": 469,
+        "text": "Basel",
+        "type": "CITY"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,234 @@
+{
+  "name": "test-b-127-ch",
+  "description": "Employer deducts a wage garnishment but never forwards it to the debt collection office, office letter and union note, Logistik, Muttenz. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "Betreibungs- und Konkursamt Basel-Landschaft\nAussenstelle Arlesheim\n\nHerrn Goran Dokic\nHofackerstrasse 61\n4132 Muttenz\n\nArlesheim, 5. Oktober 2026\nPfändung Nr. 26-55190, Gruppe 812\n\nSehr geehrter Herr Dokic\n\nMit Pfändungsankündigung vom 2. April 2026 wurde bei Ihrer Arbeitgeberin, der Birsfeld Logistikzentrum AG, eine Lohnpfändung von monatlich CHF 640.– verfügt. Seit dem 1. Mai 2026 sind bei uns keine Zahlungen eingegangen. Wir weisen Sie darauf hin, dass die Pfändung bis zur Tilgung der Forderungen weiterläuft und die Gläubiger weitere Schritte einleiten können.\n\nFreundliche Grüsse\nBetreibungs- und Konkursamt Basel-Landschaft",
+    "Notiz Unia Nordwestschweiz, 12.10.2026 (Simon Bürgin): Goran (Serbe, Staplerfahrer) bringt Lohnabrechnungen Mai–September: Jeden Monat steht «Lohnpfändung BA – 640.00». Die Firma hat also abgezogen, aber nicht weitergeleitet, insgesamt CHF 3'200.–. Lohnbuchhalterin Frau Jeannette Ramstein sagt, das sei «ein Systemfehler». Sofort Betreibungsamt informieren, Kopien der Abrechnungen schicken; die Arbeitgeberin haftet gegenüber dem Amt. Für Goran wichtig: Er hat nichts falsch gemacht, die Schuld darf nicht bei ihm bleiben."
+  ],
+  "expected": [
+    {
+      "text": "Betreibungs- und Konkursamt Basel-Landschaft",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "Arlesheim",
+      "type": "CITY"
+    },
+    {
+      "text": "Goran Dokic",
+      "type": "PERSON"
+    },
+    {
+      "text": "Hofackerstrasse 61",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "4132",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Muttenz",
+      "type": "CITY"
+    },
+    {
+      "text": "5. Oktober 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "26-55190",
+      "type": "DEBT_COLLECTION_REF"
+    },
+    {
+      "text": "Dokic",
+      "type": "PERSON"
+    },
+    {
+      "text": "2. April 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Birsfeld Logistikzentrum AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "CHF 640.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "1. Mai 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Unia Nordwestschweiz",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "12.10.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Simon Bürgin",
+      "type": "PERSON"
+    },
+    {
+      "text": "Goran",
+      "type": "PERSON"
+    },
+    {
+      "text": "Serbe",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "CHF 3'200.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Jeannette Ramstein",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 44,
+        "text": "Betreibungs- und Konkursamt Basel-Landschaft",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 58,
+        "end": 67,
+        "text": "Arlesheim",
+        "type": "CITY"
+      },
+      {
+        "start": 75,
+        "end": 86,
+        "text": "Goran Dokic",
+        "type": "PERSON"
+      },
+      {
+        "start": 87,
+        "end": 105,
+        "text": "Hofackerstrasse 61",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 106,
+        "end": 110,
+        "text": "4132",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 111,
+        "end": 118,
+        "text": "Muttenz",
+        "type": "CITY"
+      },
+      {
+        "start": 120,
+        "end": 129,
+        "text": "Arlesheim",
+        "type": "CITY"
+      },
+      {
+        "start": 131,
+        "end": 146,
+        "text": "5. Oktober 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 160,
+        "end": 168,
+        "text": "26-55190",
+        "type": "DEBT_COLLECTION_REF"
+      },
+      {
+        "start": 201,
+        "end": 206,
+        "text": "Dokic",
+        "type": "PERSON"
+      },
+      {
+        "start": 237,
+        "end": 250,
+        "text": "2. April 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 286,
+        "end": 313,
+        "text": "Birsfeld Logistikzentrum AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 347,
+        "end": 356,
+        "text": "CHF 640.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 375,
+        "end": 386,
+        "text": "1. Mai 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 591,
+        "end": 635,
+        "text": "Betreibungs- und Konkursamt Basel-Landschaft",
+        "type": "GOVERNMENT_AGENCY"
+      }
+    ],
+    [
+      {
+        "start": 6,
+        "end": 26,
+        "text": "Unia Nordwestschweiz",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 28,
+        "end": 38,
+        "text": "12.10.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 40,
+        "end": 52,
+        "text": "Simon Bürgin",
+        "type": "PERSON"
+      },
+      {
+        "start": 55,
+        "end": 60,
+        "text": "Goran",
+        "type": "PERSON"
+      },
+      {
+        "start": 62,
+        "end": 67,
+        "text": "Serbe",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 236,
+        "end": 247,
+        "text": "CHF 3'200.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 271,
+        "end": 289,
+        "text": "Jeannette Ramstein",
+        "type": "PERSON"
+      },
+      {
+        "start": 441,
+        "end": 446,
+        "text": "Goran",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

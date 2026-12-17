@@ -1,0 +1,99 @@
+{
+  "name": "train-f-194",
+  "description": "SMS exchange between a Ticino lake-hotel housekeeper and her supervisor about forced room change, Italian-influenced German. Written by hand, all data is fictional.",
+  "documents": [
+    "Fr. 12.07. 08:14 – Daniela Tamburini (Governante): Buongiorno Ewa, heute du musst umziehen in Zimmer 9 im Dependance, weil wir brauchen dein Zimmer für Gäste. Schlüssel bei mir.\nFr. 12.07. 08:31 – Ewa: Aber Zimmer 9 ist mit Gabriela zusammen, ich habe allein bezahlt 450 im Monat!\nFr. 12.07. 08:33 – Daniela Tamburini (Governante): Lo so, mi dispiace. Hat Herr Righetti entschieden. Für Juli wir machen 380.\nFr. 12.07. 08:40 – Ewa: Ich will das schriftlich bitte."
+  ],
+  "expected": [
+    {
+      "text": "12.07.",
+      "type": "DATE"
+    },
+    {
+      "text": "Daniela Tamburini",
+      "type": "PERSON"
+    },
+    {
+      "text": "Ewa",
+      "type": "PERSON"
+    },
+    {
+      "text": "Gabriela",
+      "type": "PERSON"
+    },
+    {
+      "text": "Righetti",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 4,
+        "end": 10,
+        "text": "12.07.",
+        "type": "DATE"
+      },
+      {
+        "start": 19,
+        "end": 36,
+        "text": "Daniela Tamburini",
+        "type": "PERSON"
+      },
+      {
+        "start": 62,
+        "end": 65,
+        "text": "Ewa",
+        "type": "PERSON"
+      },
+      {
+        "start": 182,
+        "end": 188,
+        "text": "12.07.",
+        "type": "DATE"
+      },
+      {
+        "start": 197,
+        "end": 200,
+        "text": "Ewa",
+        "type": "PERSON"
+      },
+      {
+        "start": 224,
+        "end": 232,
+        "text": "Gabriela",
+        "type": "PERSON"
+      },
+      {
+        "start": 285,
+        "end": 291,
+        "text": "12.07.",
+        "type": "DATE"
+      },
+      {
+        "start": 300,
+        "end": 317,
+        "text": "Daniela Tamburini",
+        "type": "PERSON"
+      },
+      {
+        "start": 361,
+        "end": 369,
+        "text": "Righetti",
+        "type": "PERSON"
+      },
+      {
+        "start": 412,
+        "end": 418,
+        "text": "12.07.",
+        "type": "DATE"
+      },
+      {
+        "start": 427,
+        "end": 430,
+        "text": "Ewa",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "name": "train-en-0082",
+  "description": "SMS from supervisor adding stairwells without extra pay, Reinigung, English. Written by hand, all data is fictional.",
+  "documents": [
+    "Ms Nkemelu, from Monday you clean also the stairwells at Seestrasse 12 and 14 in Meilen, same hours, no extra pay, the client wants it. Regards, Reto, Kristall Clean GmbH"
+  ],
+  "expected": [
+    {
+      "text": "Nkemelu",
+      "type": "PERSON"
+    },
+    {
+      "text": "Seestrasse 12",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "Meilen",
+      "type": "CITY"
+    },
+    {
+      "text": "Reto",
+      "type": "PERSON"
+    },
+    {
+      "text": "Kristall Clean GmbH",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 3,
+        "end": 10,
+        "text": "Nkemelu",
+        "type": "PERSON"
+      },
+      {
+        "start": 57,
+        "end": 70,
+        "text": "Seestrasse 12",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 81,
+        "end": 87,
+        "text": "Meilen",
+        "type": "CITY"
+      },
+      {
+        "start": 145,
+        "end": 149,
+        "text": "Reto",
+        "type": "PERSON"
+      },
+      {
+        "start": 151,
+        "end": 170,
+        "text": "Kristall Clean GmbH",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

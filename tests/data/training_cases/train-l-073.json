@@ -1,0 +1,188 @@
+{
+  "name": "train-l-073",
+  "description": "Hotel in Val d'Anniviers terminates staff lodging of a sick cook, with counsellor's note, tenancy tied to job, French, two documents. Written by hand, all data is fictional.",
+  "documents": [
+    "Hôtel du Besso – Zinal\nPar courrier A\n\nMonsieur Rui Manuel Barbosa Teles\nLogement du personnel, chambre 4\nRoute des Pontis 3\n3961 Zinal\n\nZinal, le 20 février 2025\n\nMonsieur,\n\nSuite à votre absence pour maladie depuis le 3 février 2025, nous avons dû engager un remplaçant. Nous vous prions de libérer votre chambre au plus tard le 28 février 2025 afin qu'elle puisse être attribuée à votre successeur.\n\nVeuillez agréer, Monsieur, nos salutations distinguées.\n\nStéphanie Epiney-Salamin, directrice",
+    "Note Unia Sierre, 24.02.2025 (A. Melly) : La lettre ne résilie ni le contrat de travail ni le bail dans les formes. Pendant la maladie (certificat du Dr Theytaz jusqu'au 16.03.2025), protection contre le congé. M. Barbosa Teles reste dans la chambre. Réponse à Mme Epiney-Salamin envoyée ce jour."
+  ],
+  "expected": [
+    {
+      "text": "Hôtel du Besso",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Zinal",
+      "type": "CITY"
+    },
+    {
+      "text": "Rui Manuel Barbosa Teles",
+      "type": "PERSON"
+    },
+    {
+      "text": "Route des Pontis 3",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "3961",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "20 février 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "3 février 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "28 février 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Stéphanie Epiney-Salamin",
+      "type": "PERSON"
+    },
+    {
+      "text": "Unia Sierre",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "24.02.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "A. Melly",
+      "type": "PERSON"
+    },
+    {
+      "text": "Theytaz",
+      "type": "PERSON"
+    },
+    {
+      "text": "16.03.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Barbosa Teles",
+      "type": "PERSON"
+    },
+    {
+      "text": "Epiney-Salamin",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 14,
+        "text": "Hôtel du Besso",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 17,
+        "end": 22,
+        "text": "Zinal",
+        "type": "CITY"
+      },
+      {
+        "start": 48,
+        "end": 72,
+        "text": "Rui Manuel Barbosa Teles",
+        "type": "PERSON"
+      },
+      {
+        "start": 106,
+        "end": 124,
+        "text": "Route des Pontis 3",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 125,
+        "end": 129,
+        "text": "3961",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 130,
+        "end": 135,
+        "text": "Zinal",
+        "type": "CITY"
+      },
+      {
+        "start": 137,
+        "end": 142,
+        "text": "Zinal",
+        "type": "CITY"
+      },
+      {
+        "start": 147,
+        "end": 162,
+        "text": "20 février 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 220,
+        "end": 234,
+        "text": "3 février 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 331,
+        "end": 346,
+        "text": "28 février 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 460,
+        "end": 484,
+        "text": "Stéphanie Epiney-Salamin",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 5,
+        "end": 16,
+        "text": "Unia Sierre",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 18,
+        "end": 28,
+        "text": "24.02.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 30,
+        "end": 38,
+        "text": "A. Melly",
+        "type": "PERSON"
+      },
+      {
+        "start": 153,
+        "end": 160,
+        "text": "Theytaz",
+        "type": "PERSON"
+      },
+      {
+        "start": 170,
+        "end": 180,
+        "text": "16.03.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 214,
+        "end": 227,
+        "text": "Barbosa Teles",
+        "type": "PERSON"
+      },
+      {
+        "start": 265,
+        "end": 279,
+        "text": "Epiney-Salamin",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "name": "train-en-0273",
+  "description": "Short e-mail from an Irish chef asking whether the employer can give notice during holidays, Gastro, English. Written by hand, all data is fictional.",
+  "documents": [
+    "Hi there,\n\nMy name is Ciarán Ó Dálaigh, I'm a chef de partie at the Gasthaus Sternen in Appenzell. I'm on holidays until 28 July. Yesterday my boss sent me a WhatsApp saying I'm let go at the end of September. Is notice over WhatsApp even valid, and does it count while I'm on holidays?\n\nThanks a million,\nCiarán\n+41 78 225 70 19"
+  ],
+  "expected": [
+    {
+      "text": "Ciarán Ó Dálaigh",
+      "type": "PERSON"
+    },
+    {
+      "text": "Gasthaus Sternen",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Appenzell",
+      "type": "CITY"
+    },
+    {
+      "text": "28 July",
+      "type": "DATE"
+    },
+    {
+      "text": "Ciarán",
+      "type": "PERSON"
+    },
+    {
+      "text": "+41 78 225 70 19",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 22,
+        "end": 38,
+        "text": "Ciarán Ó Dálaigh",
+        "type": "PERSON"
+      },
+      {
+        "start": 68,
+        "end": 84,
+        "text": "Gasthaus Sternen",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 88,
+        "end": 97,
+        "text": "Appenzell",
+        "type": "CITY"
+      },
+      {
+        "start": 121,
+        "end": 128,
+        "text": "28 July",
+        "type": "DATE"
+      },
+      {
+        "start": 306,
+        "end": 312,
+        "text": "Ciarán",
+        "type": "PERSON"
+      },
+      {
+        "start": 313,
+        "end": 329,
+        "text": "+41 78 225 70 19",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

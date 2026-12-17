@@ -1,0 +1,93 @@
+{
+  "name": "train-a-189",
+  "description": "Hotel charges staff for electricity at inflated rate via sub-meter, short note, Mietschutz, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "MV Zürich, Beratung Oberland, 14.10.2025: Herr Suthan Navaneethan, Koch im Seminarhotel Hörnliblick in Fischenthal, zahlt für sein Personalstudio neben der Miete Strom nach Zwischenzähler, verrechnet zu CHF 0.68 pro kWh, also rund das Doppelte des Tarifs des Elektrizitätswerks. Abrechnung 2024: CHF 612.–. Strom darf nur zu den effektiven Kosten weiterverrechnet werden; Belege bei der Hörnliblick Hotel AG verlangen."
+  ],
+  "expected": [
+    {
+      "text": "MV Zürich",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "14.10.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Suthan Navaneethan",
+      "type": "PERSON"
+    },
+    {
+      "text": "Seminarhotel Hörnliblick",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Fischenthal",
+      "type": "CITY"
+    },
+    {
+      "text": "CHF 0.68",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 612.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Hörnliblick Hotel AG",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 9,
+        "text": "MV Zürich",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 30,
+        "end": 40,
+        "text": "14.10.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 47,
+        "end": 65,
+        "text": "Suthan Navaneethan",
+        "type": "PERSON"
+      },
+      {
+        "start": 75,
+        "end": 99,
+        "text": "Seminarhotel Hörnliblick",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 103,
+        "end": 114,
+        "text": "Fischenthal",
+        "type": "CITY"
+      },
+      {
+        "start": 203,
+        "end": 211,
+        "text": "CHF 0.68",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 296,
+        "end": 305,
+        "text": "CHF 612.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 387,
+        "end": 407,
+        "text": "Hörnliblick Hotel AG",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

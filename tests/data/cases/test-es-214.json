@@ -1,0 +1,93 @@
+{
+  "name": "test-es-214",
+  "description": "Short e-mail from employer refusing to pay salary during waiting period, Gastro, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "De: admin@tapasbar-elcortijo.ch\nPara: Jhonatan Quiroz\nFecha: 06.05.2024\n\nJhonatan,\n\nnosotros tenemos seguro de Krankentaggeld con espera de 30 días. Durante esos días no pagamos, así está en tu contrato. Si estás enfermo otra vez después de dos semanas ya no vamos a renovar el contrato en julio.\n\nSaludos,\nMaribel Aranguren\nTapas Bar El Cortijo, Langstrasse 201, Zürich"
+  ],
+  "expected": [
+    {
+      "text": "admin@tapasbar-elcortijo.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "Jhonatan Quiroz",
+      "type": "PERSON"
+    },
+    {
+      "text": "06.05.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Jhonatan",
+      "type": "PERSON"
+    },
+    {
+      "text": "Maribel Aranguren",
+      "type": "PERSON"
+    },
+    {
+      "text": "Tapas Bar El Cortijo",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Langstrasse 201",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "Zürich",
+      "type": "CITY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 4,
+        "end": 31,
+        "text": "admin@tapasbar-elcortijo.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 38,
+        "end": 53,
+        "text": "Jhonatan Quiroz",
+        "type": "PERSON"
+      },
+      {
+        "start": 61,
+        "end": 71,
+        "text": "06.05.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 73,
+        "end": 81,
+        "text": "Jhonatan",
+        "type": "PERSON"
+      },
+      {
+        "start": 307,
+        "end": 324,
+        "text": "Maribel Aranguren",
+        "type": "PERSON"
+      },
+      {
+        "start": 325,
+        "end": 345,
+        "text": "Tapas Bar El Cortijo",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 347,
+        "end": 362,
+        "text": "Langstrasse 201",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 364,
+        "end": 370,
+        "text": "Zürich",
+        "type": "CITY"
+      }
+    ]
+  ]
+}

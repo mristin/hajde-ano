@@ -1,0 +1,177 @@
+{
+  "name": "test-a-013-ch",
+  "description": "Two cleaners chatting about chronically late wages, Reinigung. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "[17.11.25, 06:12] mirela: hast du lohn bekommen??\n[17.11.25, 06:15] Sanela K.: nein nix. dragan sagt erst am 25.11.\n[17.11.25, 06:15] mirela: immer das selbe mit dem jovanovic. letzte monat auch 2 wochen später\n[17.11.25, 06:19] Sanela K.: ich ruf heute unia an. die frau dort hat gesagt wir müssen aufschreiben wann wir arbeiten, jeden tag\n[17.11.25, 06:21] mirela: ok. die bank hat mir schon 2 mahnungen geschickt wegen miete\n[17.11.25, 06:40] Sanela K.: und Jovanovic macht ferien in dubai haha. Sjaj Reinigung GmbH in wettingen = sjaj nur für sein auto"
+  ],
+  "expected": [
+    {
+      "text": "17.11.25",
+      "type": "DATE"
+    },
+    {
+      "text": "mirela",
+      "type": "PERSON"
+    },
+    {
+      "text": "Sanela K.",
+      "type": "PERSON"
+    },
+    {
+      "text": "dragan",
+      "type": "PERSON"
+    },
+    {
+      "text": "25.11.",
+      "type": "DATE"
+    },
+    {
+      "text": "jovanovic",
+      "type": "PERSON"
+    },
+    {
+      "text": "unia",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Jovanovic",
+      "type": "PERSON"
+    },
+    {
+      "text": "dubai",
+      "type": "CITY"
+    },
+    {
+      "text": "Sjaj Reinigung GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "wettingen",
+      "type": "CITY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 1,
+        "end": 9,
+        "text": "17.11.25",
+        "type": "DATE"
+      },
+      {
+        "start": 18,
+        "end": 24,
+        "text": "mirela",
+        "type": "PERSON"
+      },
+      {
+        "start": 51,
+        "end": 59,
+        "text": "17.11.25",
+        "type": "DATE"
+      },
+      {
+        "start": 68,
+        "end": 77,
+        "text": "Sanela K.",
+        "type": "PERSON"
+      },
+      {
+        "start": 89,
+        "end": 95,
+        "text": "dragan",
+        "type": "PERSON"
+      },
+      {
+        "start": 109,
+        "end": 115,
+        "text": "25.11.",
+        "type": "DATE"
+      },
+      {
+        "start": 117,
+        "end": 125,
+        "text": "17.11.25",
+        "type": "DATE"
+      },
+      {
+        "start": 134,
+        "end": 140,
+        "text": "mirela",
+        "type": "PERSON"
+      },
+      {
+        "start": 166,
+        "end": 175,
+        "text": "jovanovic",
+        "type": "PERSON"
+      },
+      {
+        "start": 212,
+        "end": 220,
+        "text": "17.11.25",
+        "type": "DATE"
+      },
+      {
+        "start": 229,
+        "end": 238,
+        "text": "Sanela K.",
+        "type": "PERSON"
+      },
+      {
+        "start": 254,
+        "end": 258,
+        "text": "unia",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 342,
+        "end": 350,
+        "text": "17.11.25",
+        "type": "DATE"
+      },
+      {
+        "start": 359,
+        "end": 365,
+        "text": "mirela",
+        "type": "PERSON"
+      },
+      {
+        "start": 429,
+        "end": 437,
+        "text": "17.11.25",
+        "type": "DATE"
+      },
+      {
+        "start": 446,
+        "end": 455,
+        "text": "Sanela K.",
+        "type": "PERSON"
+      },
+      {
+        "start": 461,
+        "end": 470,
+        "text": "Jovanovic",
+        "type": "PERSON"
+      },
+      {
+        "start": 487,
+        "end": 492,
+        "text": "dubai",
+        "type": "CITY"
+      },
+      {
+        "start": 499,
+        "end": 518,
+        "text": "Sjaj Reinigung GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 522,
+        "end": 531,
+        "text": "wettingen",
+        "type": "CITY"
+      }
+    ]
+  ]
+}

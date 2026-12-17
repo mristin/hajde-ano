@@ -1,0 +1,122 @@
+{
+  "name": "test-en-402",
+  "description": "SMS exchange about permit renewal and employer confirmation, cleaning, English. Written by hand, all data is fictional.",
+  "documents": [
+    "hi ms Brändli its Rosalind. migration office say they need new work contract for the B renewal before 15.04. Pristina Clean GmbH not answer me. can you call them pls? my number 078 614 22 09",
+    "Hi Rosalind, I called Mr Kelmendi at Pristina Clean this morning. He will send the confirmation of employment directly to the Migrationsamt Thurgau by Friday. Please keep the letter with reference MA-TG 2025/11873. Greetings, Corinne Brändli"
+  ],
+  "expected": [
+    {
+      "text": "Brändli",
+      "type": "PERSON"
+    },
+    {
+      "text": "Rosalind",
+      "type": "PERSON"
+    },
+    {
+      "text": "15.04.",
+      "type": "DATE"
+    },
+    {
+      "text": "Pristina Clean GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "078 614 22 09",
+      "type": "PHONE"
+    },
+    {
+      "text": "Kelmendi",
+      "type": "PERSON"
+    },
+    {
+      "text": "Pristina Clean",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Migrationsamt Thurgau",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "MA-TG 2025/11873",
+      "type": "CASE_NUMBER"
+    },
+    {
+      "text": "Corinne Brändli",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 6,
+        "end": 13,
+        "text": "Brändli",
+        "type": "PERSON"
+      },
+      {
+        "start": 18,
+        "end": 26,
+        "text": "Rosalind",
+        "type": "PERSON"
+      },
+      {
+        "start": 102,
+        "end": 108,
+        "text": "15.04.",
+        "type": "DATE"
+      },
+      {
+        "start": 109,
+        "end": 128,
+        "text": "Pristina Clean GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 177,
+        "end": 190,
+        "text": "078 614 22 09",
+        "type": "PHONE"
+      }
+    ],
+    [
+      {
+        "start": 3,
+        "end": 11,
+        "text": "Rosalind",
+        "type": "PERSON"
+      },
+      {
+        "start": 25,
+        "end": 33,
+        "text": "Kelmendi",
+        "type": "PERSON"
+      },
+      {
+        "start": 37,
+        "end": 51,
+        "text": "Pristina Clean",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 126,
+        "end": 147,
+        "text": "Migrationsamt Thurgau",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 197,
+        "end": 213,
+        "text": "MA-TG 2025/11873",
+        "type": "CASE_NUMBER"
+      },
+      {
+        "start": 226,
+        "end": 241,
+        "text": "Corinne Brändli",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

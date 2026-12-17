@@ -1,0 +1,113 @@
+{
+  "name": "train-es-0461",
+  "description": "E-mail asking about labour court costs after dismissal during pregnancy, room attendant, Gastro, Vaud, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Asunto: ayuda con el tribunal\n\nHola señora Bertholet,\nsoy Yuleisy Marcano, me dio su correo mi prima Daniela. Yo trabaje como femme de chambre en el Hôtel Rives du Chillon desde mayo 2023 hasta el 15.08.2024 y me despidieron estando embarazada. El sindicato me dijo que hay que ir al Tribunal de prud'hommes de l'arrondissement de l'Est vaudois, pero no se si tengo que pagar algo. Me deben tambien las horas de noche, como 2.300 francos. Mi numero es +41 77 503 18 66.\nGracias y disculpe mi español con errores jaja\nYuleisy"
+  ],
+  "expected": [
+    {
+      "text": "Bertholet",
+      "type": "PERSON"
+    },
+    {
+      "text": "Yuleisy Marcano",
+      "type": "PERSON"
+    },
+    {
+      "text": "Daniela",
+      "type": "PERSON"
+    },
+    {
+      "text": "Hôtel Rives du Chillon",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "mayo 2023",
+      "type": "DATE"
+    },
+    {
+      "text": "15.08.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Tribunal de prud'hommes de l'arrondissement de l'Est vaudois",
+      "type": "COURT"
+    },
+    {
+      "text": "2.300 francos",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "+41 77 503 18 66",
+      "type": "PHONE"
+    },
+    {
+      "text": "Yuleisy",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 43,
+        "end": 52,
+        "text": "Bertholet",
+        "type": "PERSON"
+      },
+      {
+        "start": 58,
+        "end": 73,
+        "text": "Yuleisy Marcano",
+        "type": "PERSON"
+      },
+      {
+        "start": 101,
+        "end": 108,
+        "text": "Daniela",
+        "type": "PERSON"
+      },
+      {
+        "start": 149,
+        "end": 171,
+        "text": "Hôtel Rives du Chillon",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 178,
+        "end": 187,
+        "text": "mayo 2023",
+        "type": "DATE"
+      },
+      {
+        "start": 197,
+        "end": 207,
+        "text": "15.08.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 284,
+        "end": 344,
+        "text": "Tribunal de prud'hommes de l'arrondissement de l'Est vaudois",
+        "type": "COURT"
+      },
+      {
+        "start": 424,
+        "end": 437,
+        "text": "2.300 francos",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 452,
+        "end": 468,
+        "text": "+41 77 503 18 66",
+        "type": "PHONE"
+      },
+      {
+        "start": 517,
+        "end": 524,
+        "text": "Yuleisy",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

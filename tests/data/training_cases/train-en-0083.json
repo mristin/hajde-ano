@@ -1,0 +1,103 @@
+{
+  "name": "train-en-0083",
+  "description": "Aircraft cabin cleaner at a subcontractor asks about unpaid waiting time, e-mail, Reinigung, English. Written by hand, all data is fictional.",
+  "documents": [
+    "Subject: waiting time between aircraft\n\nHello,\n\nI'm a British national working for AeroNet Cabin Services SA at Geneva Airport since 3 July 2025, cleaning cabins during turnarounds. AeroNet is a subcontractor of a handling company. We get paid only for the minutes \"on board\". When a flight is delayed we wait in the crew room, sometimes 90 minutes, and this is not counted. We are not allowed to leave the airside area during that time, so I would say it is working time.\n\nLast month I was at the airport about 162 hours but was paid for 118. My hourly rate is CHF 24.15.\n\nCould you advise me? I've been a member since September, membership no. 7731904.\n\nCheers\nCallum Fitzgerald-Reid\n+41 78 903 52 14"
+  ],
+  "expected": [
+    {
+      "text": "British",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "AeroNet Cabin Services SA",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Geneva",
+      "type": "CITY"
+    },
+    {
+      "text": "3 July 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "AeroNet",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "CHF 24.15",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "7731904",
+      "type": "CUSTOMER_NUMBER"
+    },
+    {
+      "text": "Callum Fitzgerald-Reid",
+      "type": "PERSON"
+    },
+    {
+      "text": "+41 78 903 52 14",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 54,
+        "end": 61,
+        "text": "British",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 83,
+        "end": 108,
+        "text": "AeroNet Cabin Services SA",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 112,
+        "end": 118,
+        "text": "Geneva",
+        "type": "CITY"
+      },
+      {
+        "start": 133,
+        "end": 144,
+        "text": "3 July 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 182,
+        "end": 189,
+        "text": "AeroNet",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 562,
+        "end": 571,
+        "text": "CHF 24.15",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 646,
+        "end": 653,
+        "text": "7731904",
+        "type": "CUSTOMER_NUMBER"
+      },
+      {
+        "start": 663,
+        "end": 685,
+        "text": "Callum Fitzgerald-Reid",
+        "type": "PERSON"
+      },
+      {
+        "start": 686,
+        "end": 702,
+        "text": "+41 78 903 52 14",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

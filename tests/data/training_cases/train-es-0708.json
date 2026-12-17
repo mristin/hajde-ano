@@ -1,0 +1,53 @@
+{
+  "name": "train-es-0708",
+  "description": "Short SMS asking about paternity leave, courier, Logistik, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Hola Sr. Ferreyra, soy Bryan Mosquera de Kurierblitz. Mi esposa da a luz el 30.04. El jefe dice q como soy temporal no tengo paternidad. Es verdad?? Gracias"
+  ],
+  "expected": [
+    {
+      "text": "Ferreyra",
+      "type": "PERSON"
+    },
+    {
+      "text": "Bryan Mosquera",
+      "type": "PERSON"
+    },
+    {
+      "text": "Kurierblitz",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "30.04.",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 9,
+        "end": 17,
+        "text": "Ferreyra",
+        "type": "PERSON"
+      },
+      {
+        "start": 23,
+        "end": 37,
+        "text": "Bryan Mosquera",
+        "type": "PERSON"
+      },
+      {
+        "start": 41,
+        "end": 52,
+        "text": "Kurierblitz",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 76,
+        "end": 82,
+        "text": "30.04.",
+        "type": "DATE"
+      }
+    ]
+  ]
+}

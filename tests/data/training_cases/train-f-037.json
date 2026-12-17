@@ -1,0 +1,93 @@
+{
+  "name": "train-f-037",
+  "description": "SMS in French from food truck cook to union secretary about cash wages, Zürich, French, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "Bonsoir M. Lüthi, c'est Ousmane Faye, le cuisinier du food truck Dakar Street Bowl. Le patron M. Samba Ndiaye me paie toujours en liquide, 18 francs l'heure, sans fiche de salaire. Ce soir il a dit que pour le mois de juillet il me donne seulement 1500 francs. Je peux venir lundi 4 août au bureau à la Stauffacherstrasse ? Merci"
+  ],
+  "expected": [
+    {
+      "text": "Lüthi",
+      "type": "PERSON"
+    },
+    {
+      "text": "Ousmane Faye",
+      "type": "PERSON"
+    },
+    {
+      "text": "Dakar Street Bowl",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Samba Ndiaye",
+      "type": "PERSON"
+    },
+    {
+      "text": "18 francs",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "1500 francs",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "4 août",
+      "type": "DATE"
+    },
+    {
+      "text": "Stauffacherstrasse",
+      "type": "ADDRESS"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 11,
+        "end": 16,
+        "text": "Lüthi",
+        "type": "PERSON"
+      },
+      {
+        "start": 24,
+        "end": 36,
+        "text": "Ousmane Faye",
+        "type": "PERSON"
+      },
+      {
+        "start": 65,
+        "end": 82,
+        "text": "Dakar Street Bowl",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 97,
+        "end": 109,
+        "text": "Samba Ndiaye",
+        "type": "PERSON"
+      },
+      {
+        "start": 139,
+        "end": 148,
+        "text": "18 francs",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 248,
+        "end": 259,
+        "text": "1500 francs",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 281,
+        "end": 287,
+        "text": "4 août",
+        "type": "DATE"
+      },
+      {
+        "start": 303,
+        "end": 321,
+        "text": "Stauffacherstrasse",
+        "type": "ADDRESS"
+      }
+    ]
+  ]
+}

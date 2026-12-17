@@ -1,0 +1,63 @@
+{
+  "name": "train-en-0934",
+  "description": "Short WhatsApp from a hotel cleaner asking about naturalisation costs, Gastro, imperfect English. Written by hand, all data is fictional.",
+  "documents": [
+    "hi Sanja its Wei Ling from the hotel Waldhaus Flims. you know how much costs the Einbürgerung in Flims? my friend say 3000 franks?? i earn only 3800 a month, i cant pay this at once"
+  ],
+  "expected": [
+    {
+      "text": "Sanja",
+      "type": "PERSON"
+    },
+    {
+      "text": "Wei Ling",
+      "type": "PERSON"
+    },
+    {
+      "text": "Waldhaus Flims",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Flims",
+      "type": "CITY"
+    },
+    {
+      "text": "3000 franks",
+      "type": "AMOUNT"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 3,
+        "end": 8,
+        "text": "Sanja",
+        "type": "PERSON"
+      },
+      {
+        "start": 13,
+        "end": 21,
+        "text": "Wei Ling",
+        "type": "PERSON"
+      },
+      {
+        "start": 37,
+        "end": 51,
+        "text": "Waldhaus Flims",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 97,
+        "end": 102,
+        "text": "Flims",
+        "type": "CITY"
+      },
+      {
+        "start": 118,
+        "end": 129,
+        "text": "3000 franks",
+        "type": "AMOUNT"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,129 @@
+{
+  "name": "test-es-446",
+  "description": "Family housed in a farm building by employer, permit and rent problems, Spanish file note, family surname. Written by hand, all data is fictional.",
+  "documents": [
+    "Nota de expediente – Beratungsstelle für Landwirtschaftsangestellte, Brugg\n17.05.2025, consejero: T. Amsler\n\nLa familia Yucailla vive desde hace tres temporadas en un antiguo granero transformado en la finca del Sr. Ueli Hofstetter en Villigen. El padre trabaja en la recolección de verduras, la madre en el empaquetado. Por la vivienda se descuentan CHF 900.– al mes de los dos salarios. No hay calefacción en el dormitorio de los niños.\n\nLos permisos L de los Yucailla vencen el 31.10.2025. El Sr. Hofstetter les dijo que no los renovará si se quejan.\n\nAclarar: inspección de vivienda por la Gemeinde Villigen; descuento máximo según contrato tipo de trabajo en la agricultura del cantón de Argovia."
+  ],
+  "expected": [
+    {
+      "text": "Beratungsstelle für Landwirtschaftsangestellte",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Brugg",
+      "type": "CITY"
+    },
+    {
+      "text": "17.05.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "T. Amsler",
+      "type": "PERSON"
+    },
+    {
+      "text": "Yucailla",
+      "type": "FAMILY"
+    },
+    {
+      "text": "Ueli Hofstetter",
+      "type": "PERSON"
+    },
+    {
+      "text": "Villigen",
+      "type": "CITY"
+    },
+    {
+      "text": "CHF 900.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "31.10.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Hofstetter",
+      "type": "PERSON"
+    },
+    {
+      "text": "Gemeinde Villigen",
+      "type": "GOVERNMENT_AGENCY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 21,
+        "end": 67,
+        "text": "Beratungsstelle für Landwirtschaftsangestellte",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 69,
+        "end": 74,
+        "text": "Brugg",
+        "type": "CITY"
+      },
+      {
+        "start": 75,
+        "end": 85,
+        "text": "17.05.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 98,
+        "end": 107,
+        "text": "T. Amsler",
+        "type": "PERSON"
+      },
+      {
+        "start": 120,
+        "end": 128,
+        "text": "Yucailla",
+        "type": "FAMILY"
+      },
+      {
+        "start": 216,
+        "end": 231,
+        "text": "Ueli Hofstetter",
+        "type": "PERSON"
+      },
+      {
+        "start": 235,
+        "end": 243,
+        "text": "Villigen",
+        "type": "CITY"
+      },
+      {
+        "start": 351,
+        "end": 360,
+        "text": "CHF 900.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 462,
+        "end": 470,
+        "text": "Yucailla",
+        "type": "FAMILY"
+      },
+      {
+        "start": 481,
+        "end": 491,
+        "text": "31.10.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 500,
+        "end": 510,
+        "text": "Hofstetter",
+        "type": "PERSON"
+      },
+      {
+        "start": 594,
+        "end": 611,
+        "text": "Gemeinde Villigen",
+        "type": "GOVERNMENT_AGENCY"
+      }
+    ]
+  ]
+}

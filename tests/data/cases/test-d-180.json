@@ -1,0 +1,103 @@
+{
+  "name": "test-d-180",
+  "description": "Board and lodging deducted from a kitchen assistant's wage far above admissible values, Gastro, Le Locle. Written by hand, all data is fictional.",
+  "documents": [
+    "Note Unia Neuchâtel, Le Locle, 3 décembre 2026 – M. Cabdullahi Xuseen Geelle, Somalien, aide de cuisine à l'Hôtel-Restaurant du Col-des-Roches (Col-des-Roches Hospitalité SA). Sur sa fiche, la nourriture et le logement sont déduits à raison de CHF 1'280.– par mois (« salaire en nature »), alors qu'il ne prend qu'un repas par jour sur place et qu'il dort dans un dortoir de quatre lits. Les montants admis pour la nourriture et le logement sont nettement inférieurs. Gérant : M. Yann Perret. → Recalcul sur douze mois et réclamation écrite."
+  ],
+  "expected": [
+    {
+      "text": "Unia Neuchâtel",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Le Locle",
+      "type": "CITY"
+    },
+    {
+      "text": "3 décembre 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Cabdullahi Xuseen Geelle",
+      "type": "PERSON"
+    },
+    {
+      "text": "Somalien",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Hôtel-Restaurant du Col-des-Roches",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Col-des-Roches Hospitalité SA",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "CHF 1'280.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Yann Perret",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 5,
+        "end": 19,
+        "text": "Unia Neuchâtel",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 21,
+        "end": 29,
+        "text": "Le Locle",
+        "type": "CITY"
+      },
+      {
+        "start": 31,
+        "end": 46,
+        "text": "3 décembre 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 52,
+        "end": 76,
+        "text": "Cabdullahi Xuseen Geelle",
+        "type": "PERSON"
+      },
+      {
+        "start": 78,
+        "end": 86,
+        "text": "Somalien",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 108,
+        "end": 142,
+        "text": "Hôtel-Restaurant du Col-des-Roches",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 144,
+        "end": 173,
+        "text": "Col-des-Roches Hospitalité SA",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 244,
+        "end": 255,
+        "text": "CHF 1'280.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 480,
+        "end": 491,
+        "text": "Yann Perret",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

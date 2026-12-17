@@ -1,0 +1,53 @@
+{
+  "name": "test-en-342-ch",
+  "description": "Peruvian nanny asks her employer for payslips, short e-mail, care and domestic work, English. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "Dear Ms Eggenschwiler,\n\nfor my permit renewal the Migrationsamt Basel-Landschaft asks for my payslips from January to June 2025. Could you please send them to me by 15 July? Thank you very much.\n\nBest regards,\nMaria Fernanda Yupanqui Atauchi"
+  ],
+  "expected": [
+    {
+      "text": "Eggenschwiler",
+      "type": "PERSON"
+    },
+    {
+      "text": "Migrationsamt Basel-Landschaft",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "15 July",
+      "type": "DATE"
+    },
+    {
+      "text": "Maria Fernanda Yupanqui Atauchi",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 8,
+        "end": 21,
+        "text": "Eggenschwiler",
+        "type": "PERSON"
+      },
+      {
+        "start": 50,
+        "end": 80,
+        "text": "Migrationsamt Basel-Landschaft",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 165,
+        "end": 172,
+        "text": "15 July",
+        "type": "DATE"
+      },
+      {
+        "start": 210,
+        "end": 241,
+        "text": "Maria Fernanda Yupanqui Atauchi",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

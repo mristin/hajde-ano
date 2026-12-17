@@ -1,0 +1,73 @@
+{
+  "name": "train-e-013",
+  "description": "Wages paid in cash without payslips at a pizzeria, two-sentence intake note, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "Valon Krasniqi (Kellner, Pizzeria Bella Napoli, Biel) erhält seinen Lohn seit Monaten bar in einem Couvert, zuletzt 2'600 Franken am 2.6.2025, ohne Abrechnung. Patron Gennaro Russo verweigert jede schriftliche Bestätigung."
+  ],
+  "expected": [
+    {
+      "text": "Valon Krasniqi",
+      "type": "PERSON"
+    },
+    {
+      "text": "Pizzeria Bella Napoli",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Biel",
+      "type": "CITY"
+    },
+    {
+      "text": "2'600 Franken",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "2.6.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Gennaro Russo",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 14,
+        "text": "Valon Krasniqi",
+        "type": "PERSON"
+      },
+      {
+        "start": 25,
+        "end": 46,
+        "text": "Pizzeria Bella Napoli",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 48,
+        "end": 52,
+        "text": "Biel",
+        "type": "CITY"
+      },
+      {
+        "start": 116,
+        "end": 129,
+        "text": "2'600 Franken",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 133,
+        "end": 141,
+        "text": "2.6.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 167,
+        "end": 180,
+        "text": "Gennaro Russo",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,132 @@
+{
+  "name": "train-es-0960",
+  "description": "Two documents: worker's question about seizure and counsellor's answer about minimum subsistence, cleaning, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Hola, soy Marisol Quintero, trabajo en limpieza para Proclean Suisse SA en Lausana. La Office des poursuites de Lausanne me embargó el salario por una deuda de la caja de salud, ref. 2024-58107. Pero ahora mi hija vive conmigo y pago más alquiler (CHF 1'480). ¿Pueden bajar el embargo? Mi correo es marisolq.82@gmail.com",
+    "Estimada Marisol:\n\nSí, puede pedir un nuevo cálculo del mínimo vital (revisión del embargo). Debe ir o escribir a la Office des poursuites de Lausanne con el contrato de alquiler nuevo, el certificado de residencia de su hija y los últimos tres recibos de salario. Con hija a cargo, el mínimo de base sube y el alquiler se cuenta entero si es razonable.\n\nSi quiere, el martes 14 de enero de 2025 a las 14h la acompaño. Avíseme.\n\nUn saludo,\nNathalie Rochat-Blanco, Centre social protestant"
+  ],
+  "expected": [
+    {
+      "text": "Marisol Quintero",
+      "type": "PERSON"
+    },
+    {
+      "text": "Proclean Suisse SA",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Lausana",
+      "type": "CITY"
+    },
+    {
+      "text": "Office des poursuites de Lausanne",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "2024-58107",
+      "type": "DEBT_COLLECTION_REF"
+    },
+    {
+      "text": "CHF 1'480",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "marisolq.82@gmail.com",
+      "type": "EMAIL"
+    },
+    {
+      "text": "Marisol",
+      "type": "PERSON"
+    },
+    {
+      "text": "14 de enero de 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Nathalie Rochat-Blanco",
+      "type": "PERSON"
+    },
+    {
+      "text": "Centre social protestant",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 10,
+        "end": 26,
+        "text": "Marisol Quintero",
+        "type": "PERSON"
+      },
+      {
+        "start": 53,
+        "end": 71,
+        "text": "Proclean Suisse SA",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 75,
+        "end": 82,
+        "text": "Lausana",
+        "type": "CITY"
+      },
+      {
+        "start": 87,
+        "end": 120,
+        "text": "Office des poursuites de Lausanne",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 183,
+        "end": 193,
+        "text": "2024-58107",
+        "type": "DEBT_COLLECTION_REF"
+      },
+      {
+        "start": 248,
+        "end": 257,
+        "text": "CHF 1'480",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 299,
+        "end": 320,
+        "text": "marisolq.82@gmail.com",
+        "type": "EMAIL"
+      }
+    ],
+    [
+      {
+        "start": 9,
+        "end": 16,
+        "text": "Marisol",
+        "type": "PERSON"
+      },
+      {
+        "start": 117,
+        "end": 150,
+        "text": "Office des poursuites de Lausanne",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 376,
+        "end": 395,
+        "text": "14 de enero de 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 440,
+        "end": 462,
+        "text": "Nathalie Rochat-Blanco",
+        "type": "PERSON"
+      },
+      {
+        "start": 464,
+        "end": 488,
+        "text": "Centre social protestant",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

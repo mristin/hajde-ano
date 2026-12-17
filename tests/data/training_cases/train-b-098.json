@@ -1,0 +1,255 @@
+{
+  "name": "train-b-098",
+  "description": "Contract clause folding the 13th salary into a wage below the minimum, union claim, employer's lawyer's offer and note, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "Unia Nordwestschweiz\n\nEinschreiben\nRheinsprung Café GmbH\nFrau Beatrice Müller-Rapp\nAugustinergasse 4\n4051 Basel\n\nBasel, 1. Oktober 2026\n\nKübra Yavuz – Lohnnachforderung\n\nSehr geehrte Frau Müller-Rapp\n\nIm Arbeitsvertrag von Frau Kübra Yavuz vom 1. März 2025 steht: «Der Monatslohn von CHF 3'900.– versteht sich inkl. 13. Monatslohn und Ferienentschädigung.» Eine solche Klausel ist mit dem L-GAV nicht vereinbar, wenn dadurch der Mindestlohn unterschritten wird. Frau Yavuz hat daher Anspruch auf CHF 4'875.– (13. Monatslohn 2025 und anteilig 2026).\n\nFreundliche Grüsse\nPascale Itin",
+    "lic. iur. Urs Hersberger, Advokat\nBasel, 20. Oktober 2026\n\nSehr geehrte Frau Itin\n\nNamens der Rheinsprung Café GmbH teile ich Ihnen mit, dass Frau Yavuz den Vertrag in Kenntnis der Klausel unterschrieben hat. Auf das Jahr gerechnet liegt ihr Gesamtlohn über dem Mindestlohn. Im Sinne einer gütlichen Einigung bietet meine Mandantin CHF 1'500.– an.\n\nMit freundlichen Grüssen\nUrs Hersberger",
+    "Notiz P. Itin, 22.10.2026: Ablehnen. Rechnung: 3'900 / 13 × 12 = 3'600, also unter dem Mindestlohn. Schlichtungsgesuch einreichen."
+  ],
+  "expected": [
+    {
+      "text": "Unia Nordwestschweiz",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Rheinsprung Café GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Beatrice Müller-Rapp",
+      "type": "PERSON"
+    },
+    {
+      "text": "Augustinergasse 4",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "4051",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Basel",
+      "type": "CITY"
+    },
+    {
+      "text": "1. Oktober 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Kübra Yavuz",
+      "type": "PERSON"
+    },
+    {
+      "text": "Müller-Rapp",
+      "type": "PERSON"
+    },
+    {
+      "text": "1. März 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 3'900.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Yavuz",
+      "type": "PERSON"
+    },
+    {
+      "text": "CHF 4'875.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Pascale Itin",
+      "type": "PERSON"
+    },
+    {
+      "text": "Urs Hersberger",
+      "type": "PERSON"
+    },
+    {
+      "text": "20. Oktober 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Itin",
+      "type": "PERSON"
+    },
+    {
+      "text": "CHF 1'500.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "P. Itin",
+      "type": "PERSON"
+    },
+    {
+      "text": "22.10.2026",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 20,
+        "text": "Unia Nordwestschweiz",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 35,
+        "end": 56,
+        "text": "Rheinsprung Café GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 62,
+        "end": 82,
+        "text": "Beatrice Müller-Rapp",
+        "type": "PERSON"
+      },
+      {
+        "start": 83,
+        "end": 100,
+        "text": "Augustinergasse 4",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 101,
+        "end": 105,
+        "text": "4051",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 106,
+        "end": 111,
+        "text": "Basel",
+        "type": "CITY"
+      },
+      {
+        "start": 113,
+        "end": 118,
+        "text": "Basel",
+        "type": "CITY"
+      },
+      {
+        "start": 120,
+        "end": 135,
+        "text": "1. Oktober 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 137,
+        "end": 148,
+        "text": "Kübra Yavuz",
+        "type": "PERSON"
+      },
+      {
+        "start": 188,
+        "end": 199,
+        "text": "Müller-Rapp",
+        "type": "PERSON"
+      },
+      {
+        "start": 228,
+        "end": 239,
+        "text": "Kübra Yavuz",
+        "type": "PERSON"
+      },
+      {
+        "start": 244,
+        "end": 256,
+        "text": "1. März 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 284,
+        "end": 295,
+        "text": "CHF 3'900.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 467,
+        "end": 472,
+        "text": "Yavuz",
+        "type": "PERSON"
+      },
+      {
+        "start": 496,
+        "end": 507,
+        "text": "CHF 4'875.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 569,
+        "end": 581,
+        "text": "Pascale Itin",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 10,
+        "end": 24,
+        "text": "Urs Hersberger",
+        "type": "PERSON"
+      },
+      {
+        "start": 34,
+        "end": 39,
+        "text": "Basel",
+        "type": "CITY"
+      },
+      {
+        "start": 41,
+        "end": 57,
+        "text": "20. Oktober 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 77,
+        "end": 81,
+        "text": "Itin",
+        "type": "PERSON"
+      },
+      {
+        "start": 94,
+        "end": 115,
+        "text": "Rheinsprung Café GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 147,
+        "end": 152,
+        "text": "Yavuz",
+        "type": "PERSON"
+      },
+      {
+        "start": 332,
+        "end": 343,
+        "text": "CHF 1'500.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 374,
+        "end": 388,
+        "text": "Urs Hersberger",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 6,
+        "end": 13,
+        "text": "P. Itin",
+        "type": "PERSON"
+      },
+      {
+        "start": 15,
+        "end": 25,
+        "text": "22.10.2026",
+        "type": "DATE"
+      }
+    ]
+  ]
+}

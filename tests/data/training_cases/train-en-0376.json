@@ -1,0 +1,98 @@
+{
+  "name": "train-en-0376",
+  "description": "Text message from a hotel to a seasonal chambermaid about her room, and her reply, Gastro, English. Written by hand, all data is fictional.",
+  "documents": [
+    "Hotel Silvretta Klosters: Dear Nok, since your contract ended on 14.04. please leave the staff room by tomorrow 10:00 and return the key to reception. Otherwise we charge CHF 80 per night. Regards, Reto",
+    "Nok: Mr Reto my last salary not paid yet and you say I must go. I have no other place until the flight on 22 April. Can I pay later? Ms Sirikanya Boonmee"
+  ],
+  "expected": [
+    {
+      "text": "Hotel Silvretta Klosters",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Nok",
+      "type": "PERSON"
+    },
+    {
+      "text": "14.04.",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 80",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Reto",
+      "type": "PERSON"
+    },
+    {
+      "text": "22 April",
+      "type": "DATE"
+    },
+    {
+      "text": "Sirikanya Boonmee",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 24,
+        "text": "Hotel Silvretta Klosters",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 31,
+        "end": 34,
+        "text": "Nok",
+        "type": "PERSON"
+      },
+      {
+        "start": 65,
+        "end": 71,
+        "text": "14.04.",
+        "type": "DATE"
+      },
+      {
+        "start": 171,
+        "end": 177,
+        "text": "CHF 80",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 198,
+        "end": 202,
+        "text": "Reto",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 0,
+        "end": 3,
+        "text": "Nok",
+        "type": "PERSON"
+      },
+      {
+        "start": 8,
+        "end": 12,
+        "text": "Reto",
+        "type": "PERSON"
+      },
+      {
+        "start": 106,
+        "end": 114,
+        "text": "22 April",
+        "type": "DATE"
+      },
+      {
+        "start": 136,
+        "end": 153,
+        "text": "Sirikanya Boonmee",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

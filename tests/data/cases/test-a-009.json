@@ -1,0 +1,63 @@
+{
+  "name": "test-a-009",
+  "description": "Night supplement no longer paid to an office cleaner, Reinigung. Written by hand, all data is fictional.",
+  "documents": [
+    "Telefonnotiz 22.10.25: Frau Heidi Stalder (Unterhaltsreinigung in einem Bürokomplex in Oerlikon) meldet, dass ihr die Purex Services GmbH seit drei Monaten keine Nachtzulage mehr zahlt. Rückruf vereinbart, Unterlagen schickt sie an beratung@example.org."
+  ],
+  "expected": [
+    {
+      "text": "22.10.25",
+      "type": "DATE"
+    },
+    {
+      "text": "Heidi Stalder",
+      "type": "PERSON"
+    },
+    {
+      "text": "Oerlikon",
+      "type": "CITY"
+    },
+    {
+      "text": "Purex Services GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "beratung@example.org",
+      "type": "EMAIL"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 13,
+        "end": 21,
+        "text": "22.10.25",
+        "type": "DATE"
+      },
+      {
+        "start": 28,
+        "end": 41,
+        "text": "Heidi Stalder",
+        "type": "PERSON"
+      },
+      {
+        "start": 87,
+        "end": 95,
+        "text": "Oerlikon",
+        "type": "CITY"
+      },
+      {
+        "start": 118,
+        "end": 137,
+        "text": "Purex Services GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 232,
+        "end": 252,
+        "text": "beratung@example.org",
+        "type": "EMAIL"
+      }
+    ]
+  ]
+}

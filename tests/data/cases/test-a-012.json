@@ -1,0 +1,339 @@
+{
+  "name": "test-a-012",
+  "description": "Deposit of a company flat withheld from a dismissed driver, cleaning costs deducted from wages, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "Mieterinnen- und Mieterverband Zürich\n\nEinschreiben\nPaketzentrum Glattal AG\nFrau Monika Riesen, Leiterin Personal\nGrabenackerstrasse 15\n8610 Uster\n\nZürich, 4. August 2025\n\nMietzinsdepot Herr Ardian Memeti, Wohnung 2. OG links, Seestrasse 71, 8610 Uster\n\nSehr geehrte Frau Riesen\n\nHerr Memeti hat die Wohnung am 30. Juni 2025 ordnungsgemäss zurückgegeben; das Abnahmeprotokoll hält keine Mängel fest. Das Depot von CHF 3'300.–, das bei der ZKB auf einem Mietkautionskonto liegt, ist bis heute nicht freigegeben. Ausserdem wurden ihm mit der Schlussabrechnung CHF 1'250.– für «Endreinigung und Schlüsselersatz» vom Lohn abgezogen, obwohl er die Wohnung selbst gereinigt und alle Schlüssel abgegeben hat.\n\nWir fordern Sie auf, die Freigabe bis am 25. August 2025 zu unterzeichnen und den Abzug zurückzuerstatten.\n\nFreundliche Grüsse\nLea Baumberger, Rechtsberatung",
+    "Von: m.riesen@pzg-example.ch\nAn: Lea Baumberger\nDatum: 21.08.2025\n\nSehr geehrte Frau Baumberger\nHerr Memeti hat beim Auszug den Bodenbelag im Wohnzimmer beschädigt, siehe Fotos im Anhang. Die Freigabe des Depots erfolgt erst, wenn die Offerte der Firma Bodenwerk Glattal vorliegt.\nFreundliche Grüsse\nM. Riesen, PZG",
+    "Aktennotiz 18.09.2025: Offerte wurde nie vorgelegt, die Fotos zeigen nur einen kleinen Kratzer. Herr Memeti (nordmazedonischer Chauffeur, inzwischen bei einer anderen Firma) möchte nicht länger warten. Gesuch an die Schlichtungsbehörde Uster eingereicht, Verfahren MS250291. – LB"
+  ],
+  "expected": [
+    {
+      "text": "Mieterinnen- und Mieterverband Zürich",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Paketzentrum Glattal AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Monika Riesen",
+      "type": "PERSON"
+    },
+    {
+      "text": "Grabenackerstrasse 15",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "8610",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Uster",
+      "type": "CITY"
+    },
+    {
+      "text": "Zürich",
+      "type": "CITY"
+    },
+    {
+      "text": "4. August 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Ardian Memeti",
+      "type": "PERSON"
+    },
+    {
+      "text": "Seestrasse 71",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "Riesen",
+      "type": "PERSON"
+    },
+    {
+      "text": "Memeti",
+      "type": "PERSON"
+    },
+    {
+      "text": "30. Juni 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 3'300.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "ZKB",
+      "type": "ORG_ABBREVIATION"
+    },
+    {
+      "text": "CHF 1'250.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "25. August 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Lea Baumberger",
+      "type": "PERSON"
+    },
+    {
+      "text": "m.riesen@pzg-example.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "21.08.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Baumberger",
+      "type": "PERSON"
+    },
+    {
+      "text": "Bodenwerk Glattal",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "M. Riesen",
+      "type": "PERSON"
+    },
+    {
+      "text": "PZG",
+      "type": "ORG_ABBREVIATION"
+    },
+    {
+      "text": "18.09.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "nordmazedonischer",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Schlichtungsbehörde Uster",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "MS250291",
+      "type": "CASE_NUMBER"
+    },
+    {
+      "text": "LB",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 37,
+        "text": "Mieterinnen- und Mieterverband Zürich",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 52,
+        "end": 75,
+        "text": "Paketzentrum Glattal AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 81,
+        "end": 94,
+        "text": "Monika Riesen",
+        "type": "PERSON"
+      },
+      {
+        "start": 114,
+        "end": 135,
+        "text": "Grabenackerstrasse 15",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 136,
+        "end": 140,
+        "text": "8610",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 141,
+        "end": 146,
+        "text": "Uster",
+        "type": "CITY"
+      },
+      {
+        "start": 148,
+        "end": 154,
+        "text": "Zürich",
+        "type": "CITY"
+      },
+      {
+        "start": 156,
+        "end": 170,
+        "text": "4. August 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 191,
+        "end": 204,
+        "text": "Ardian Memeti",
+        "type": "PERSON"
+      },
+      {
+        "start": 227,
+        "end": 240,
+        "text": "Seestrasse 71",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 242,
+        "end": 246,
+        "text": "8610",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 247,
+        "end": 252,
+        "text": "Uster",
+        "type": "CITY"
+      },
+      {
+        "start": 272,
+        "end": 278,
+        "text": "Riesen",
+        "type": "PERSON"
+      },
+      {
+        "start": 285,
+        "end": 291,
+        "text": "Memeti",
+        "type": "PERSON"
+      },
+      {
+        "start": 311,
+        "end": 324,
+        "text": "30. Juni 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 414,
+        "end": 425,
+        "text": "CHF 3'300.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 439,
+        "end": 442,
+        "text": "ZKB",
+        "type": "ORG_ABBREVIATION"
+      },
+      {
+        "start": 558,
+        "end": 569,
+        "text": "CHF 1'250.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 744,
+        "end": 759,
+        "text": "25. August 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 830,
+        "end": 844,
+        "text": "Lea Baumberger",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 5,
+        "end": 28,
+        "text": "m.riesen@pzg-example.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 33,
+        "end": 47,
+        "text": "Lea Baumberger",
+        "type": "PERSON"
+      },
+      {
+        "start": 55,
+        "end": 65,
+        "text": "21.08.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 85,
+        "end": 95,
+        "text": "Baumberger",
+        "type": "PERSON"
+      },
+      {
+        "start": 101,
+        "end": 107,
+        "text": "Memeti",
+        "type": "PERSON"
+      },
+      {
+        "start": 253,
+        "end": 270,
+        "text": "Bodenwerk Glattal",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 300,
+        "end": 309,
+        "text": "M. Riesen",
+        "type": "PERSON"
+      },
+      {
+        "start": 311,
+        "end": 314,
+        "text": "PZG",
+        "type": "ORG_ABBREVIATION"
+      }
+    ],
+    [
+      {
+        "start": 11,
+        "end": 21,
+        "text": "18.09.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 101,
+        "end": 107,
+        "text": "Memeti",
+        "type": "PERSON"
+      },
+      {
+        "start": 109,
+        "end": 126,
+        "text": "nordmazedonischer",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 216,
+        "end": 241,
+        "text": "Schlichtungsbehörde Uster",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 265,
+        "end": 273,
+        "text": "MS250291",
+        "type": "CASE_NUMBER"
+      },
+      {
+        "start": 277,
+        "end": 279,
+        "text": "LB",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

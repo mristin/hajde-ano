@@ -1,0 +1,103 @@
+{
+  "name": "train-n-053",
+  "description": "SMS exchange about a deduction for safety shoes and a jacket, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "Mo 07:42 Kai: hoi Emre, wieso sind auf meiner lohnabrechnung 89.- für \"PSA\" abgezogen??\nMo 08:15 Emre Kaplan: Sicherheitsschuhe und Warnjacke, steht so in der Regel vom Lager\nMo 08:16 Kai: die musste ich doch tragen. das zahlt doch der Betrieb\nMo 08:30 Emre Kaplan: Frag Herr Imfeld, ich mache nur die Schichten\nMo 08:31 Kai: ok. auch im Oktober nochmal Fr. 45.- abgezogen, für Handschuhe\nMo 08:33 Emre Kaplan: weiss nicht. Imfeld ist ab 10.11. wieder da"
+  ],
+  "expected": [
+    {
+      "text": "Kai",
+      "type": "PERSON"
+    },
+    {
+      "text": "Emre",
+      "type": "PERSON"
+    },
+    {
+      "text": "Emre Kaplan",
+      "type": "PERSON"
+    },
+    {
+      "text": "Imfeld",
+      "type": "PERSON"
+    },
+    {
+      "text": "Fr. 45.-",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "10.11.",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 9,
+        "end": 12,
+        "text": "Kai",
+        "type": "PERSON"
+      },
+      {
+        "start": 18,
+        "end": 22,
+        "text": "Emre",
+        "type": "PERSON"
+      },
+      {
+        "start": 97,
+        "end": 108,
+        "text": "Emre Kaplan",
+        "type": "PERSON"
+      },
+      {
+        "start": 184,
+        "end": 187,
+        "text": "Kai",
+        "type": "PERSON"
+      },
+      {
+        "start": 253,
+        "end": 264,
+        "text": "Emre Kaplan",
+        "type": "PERSON"
+      },
+      {
+        "start": 276,
+        "end": 282,
+        "text": "Imfeld",
+        "type": "PERSON"
+      },
+      {
+        "start": 321,
+        "end": 324,
+        "text": "Kai",
+        "type": "PERSON"
+      },
+      {
+        "start": 354,
+        "end": 362,
+        "text": "Fr. 45.-",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 398,
+        "end": 409,
+        "text": "Emre Kaplan",
+        "type": "PERSON"
+      },
+      {
+        "start": 424,
+        "end": 430,
+        "text": "Imfeld",
+        "type": "PERSON"
+      },
+      {
+        "start": 438,
+        "end": 444,
+        "text": "10.11.",
+        "type": "DATE"
+      }
+    ]
+  ]
+}

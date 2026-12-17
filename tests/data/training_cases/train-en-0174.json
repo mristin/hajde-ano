@@ -1,0 +1,51 @@
+{
+  "name": "train-en-0174",
+  "description": "SMS exchange between cleaner and supervisor on keys of staff room, Reinigung, English. Written by hand, all data is fictional.",
+  "documents": [
+    "Dorota: Hello Mr Imboden, I leave Friday. Where do I give the keys for the room?\nImboden: Put in letterbox of office Rötelstrasse. And the deposit you get when we check room.\nDorota: When you check? I want to be there please\nImboden: Monday 8:00, if not there we check without you"
+  ],
+  "expected": [
+    {
+      "text": "Dorota",
+      "type": "PERSON"
+    },
+    {
+      "text": "Imboden",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 6,
+        "text": "Dorota",
+        "type": "PERSON"
+      },
+      {
+        "start": 17,
+        "end": 24,
+        "text": "Imboden",
+        "type": "PERSON"
+      },
+      {
+        "start": 81,
+        "end": 88,
+        "text": "Imboden",
+        "type": "PERSON"
+      },
+      {
+        "start": 175,
+        "end": 181,
+        "text": "Dorota",
+        "type": "PERSON"
+      },
+      {
+        "start": 225,
+        "end": 232,
+        "text": "Imboden",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

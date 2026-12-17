@@ -1,0 +1,181 @@
+{
+  "name": "train-i-194",
+  "description": "Three documents: client company's email to agency about a temp dishwasher, agency's termination, union note, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "Von: k.frischknecht@gasthof-adler-ermatingen.ch\nAn: einsatz@thurjob.ch\nDatum: 20.06.2025\n\nHallo Frau Signer, Ihr Herr Tesfay war gestern wieder 20 Minuten zu spät. Wir möchten ab Montag jemand anderen. Gruss Käthi Frischknecht, Gasthof Adler",
+    "Sehr geehrter Herr Tesfay Weldemichael\nIhr Einsatz im Gasthof Adler endet per sofort. Wir haben derzeit keinen anderen Einsatz für Sie.\nThurjob Personal AG, Sabrina Signer, 20.06.2025",
+    "Notiz Unia Thurgau 25.06.2025: Herr Weldemichael sagt, der Zug aus Frauenfeld hatte Verspätung, er hat jeweils angerufen. Mehrstunden am Abend (oft bis 23.30) nie bezahlt, ca. 40 Std. Fristlose Beendigung ohne wichtigen Grund, Lohn für Kündigungsfrist fordern. Tel. 078 902 12 47."
+  ],
+  "expected": [
+    {
+      "text": "k.frischknecht@gasthof-adler-ermatingen.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "einsatz@thurjob.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "20.06.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Signer",
+      "type": "PERSON"
+    },
+    {
+      "text": "Tesfay",
+      "type": "PERSON"
+    },
+    {
+      "text": "Käthi Frischknecht",
+      "type": "PERSON"
+    },
+    {
+      "text": "Gasthof Adler",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Tesfay Weldemichael",
+      "type": "PERSON"
+    },
+    {
+      "text": "Thurjob Personal AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Sabrina Signer",
+      "type": "PERSON"
+    },
+    {
+      "text": "Unia Thurgau",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "25.06.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Weldemichael",
+      "type": "PERSON"
+    },
+    {
+      "text": "Frauenfeld",
+      "type": "CITY"
+    },
+    {
+      "text": "078 902 12 47",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 5,
+        "end": 47,
+        "text": "k.frischknecht@gasthof-adler-ermatingen.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 52,
+        "end": 70,
+        "text": "einsatz@thurjob.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 78,
+        "end": 88,
+        "text": "20.06.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 101,
+        "end": 107,
+        "text": "Signer",
+        "type": "PERSON"
+      },
+      {
+        "start": 118,
+        "end": 124,
+        "text": "Tesfay",
+        "type": "PERSON"
+      },
+      {
+        "start": 208,
+        "end": 226,
+        "text": "Käthi Frischknecht",
+        "type": "PERSON"
+      },
+      {
+        "start": 228,
+        "end": 241,
+        "text": "Gasthof Adler",
+        "type": "ORGANIZATION"
+      }
+    ],
+    [
+      {
+        "start": 19,
+        "end": 38,
+        "text": "Tesfay Weldemichael",
+        "type": "PERSON"
+      },
+      {
+        "start": 54,
+        "end": 67,
+        "text": "Gasthof Adler",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 136,
+        "end": 155,
+        "text": "Thurjob Personal AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 157,
+        "end": 171,
+        "text": "Sabrina Signer",
+        "type": "PERSON"
+      },
+      {
+        "start": 173,
+        "end": 183,
+        "text": "20.06.2025",
+        "type": "DATE"
+      }
+    ],
+    [
+      {
+        "start": 6,
+        "end": 18,
+        "text": "Unia Thurgau",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 19,
+        "end": 29,
+        "text": "25.06.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 36,
+        "end": 48,
+        "text": "Weldemichael",
+        "type": "PERSON"
+      },
+      {
+        "start": 67,
+        "end": 77,
+        "text": "Frauenfeld",
+        "type": "CITY"
+      },
+      {
+        "start": 266,
+        "end": 279,
+        "text": "078 902 12 47",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

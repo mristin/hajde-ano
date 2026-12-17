@@ -1,0 +1,93 @@
+{
+  "name": "train-es-0190",
+  "description": "Short counsellor checklist sent to a cleaner before returning a service flat, Spanish, Reinigung. Written by hand, all data is fictional.",
+  "documents": [
+    "Hola Sra. Elizabeth Cachique,\n\ncomo hablamos, para la entrega del piso de la empresa (Brightway Reinigungen AG, Rue des Moulins 9, Neuchâtel) el 31.07.2025:\n1. Pida que la revisión se haga con usted presente.\n2. No firme un acta con defectos que no acepta: escriba «firmado solo como recibido».\n3. Saque fotos de todo.\n4. La empresa debe avisarle los defectos enseguida; si no, ya no puede reclamarlos.\n5. La garantía (CHF 1'350.–) debe liberarse; si en un año no hay demanda, el banco la libera.\n\nSaludos,\nPilar Ochandiano, Unia Neuchâtel"
+  ],
+  "expected": [
+    {
+      "text": "Elizabeth Cachique",
+      "type": "PERSON"
+    },
+    {
+      "text": "Brightway Reinigungen AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Rue des Moulins 9",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "Neuchâtel",
+      "type": "CITY"
+    },
+    {
+      "text": "31.07.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 1'350.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Pilar Ochandiano",
+      "type": "PERSON"
+    },
+    {
+      "text": "Unia Neuchâtel",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 10,
+        "end": 28,
+        "text": "Elizabeth Cachique",
+        "type": "PERSON"
+      },
+      {
+        "start": 86,
+        "end": 110,
+        "text": "Brightway Reinigungen AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 112,
+        "end": 129,
+        "text": "Rue des Moulins 9",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 131,
+        "end": 140,
+        "text": "Neuchâtel",
+        "type": "CITY"
+      },
+      {
+        "start": 145,
+        "end": 155,
+        "text": "31.07.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 419,
+        "end": 430,
+        "text": "CHF 1'350.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 507,
+        "end": 523,
+        "text": "Pilar Ochandiano",
+        "type": "PERSON"
+      },
+      {
+        "start": 525,
+        "end": 539,
+        "text": "Unia Neuchâtel",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

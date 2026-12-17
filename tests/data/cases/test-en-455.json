@@ -1,0 +1,63 @@
+{
+  "name": "test-en-455",
+  "description": "Short SMS from a courier about a debt collector letter, Logistik, English. Written by hand, all data is fictional.",
+  "documents": [
+    "Hi its Dumisani. Got letter from Intrum today, they want CHF 412.65 for the van damage from Kurierblitz Ost. I never signed nothing. What do I do? 076 503 77 18"
+  ],
+  "expected": [
+    {
+      "text": "Dumisani",
+      "type": "PERSON"
+    },
+    {
+      "text": "Intrum",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "CHF 412.65",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Kurierblitz Ost",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "076 503 77 18",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 7,
+        "end": 15,
+        "text": "Dumisani",
+        "type": "PERSON"
+      },
+      {
+        "start": 33,
+        "end": 39,
+        "text": "Intrum",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 57,
+        "end": 67,
+        "text": "CHF 412.65",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 92,
+        "end": 107,
+        "text": "Kurierblitz Ost",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 147,
+        "end": 160,
+        "text": "076 503 77 18",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

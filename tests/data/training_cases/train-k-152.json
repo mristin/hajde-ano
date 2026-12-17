@@ -1,0 +1,93 @@
+{
+  "name": "train-k-152",
+  "description": "WhatsApp chat, apprentice logistician called in sick, trainer demands Saturday work, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "[14.02.2026, 06:12] Yusuf: hoi marcel ich bin krank fieber 39, chan hüt nöd cho\n[14.02.2026, 06:40] Marcel Furrer: Wieder? Arztzeugnis ab dem ersten Tag, sonst gibts Abzug. Und die Inventur am Samstag machst du nach.\n[14.02.2026, 06:41] Yusuf: aber ich bin lehrling, samstag hab ich doch frei laut lehrvertrag\n[14.02.2026, 06:55] Marcel Furrer: Bei Kistler Lagerlogistik AG arbeiten alle wenns brennt. Fertig."
+  ],
+  "expected": [
+    {
+      "text": "14.02.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Yusuf",
+      "type": "PERSON"
+    },
+    {
+      "text": "marcel",
+      "type": "PERSON"
+    },
+    {
+      "text": "Marcel Furrer",
+      "type": "PERSON"
+    },
+    {
+      "text": "Kistler Lagerlogistik AG",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 1,
+        "end": 11,
+        "text": "14.02.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 20,
+        "end": 25,
+        "text": "Yusuf",
+        "type": "PERSON"
+      },
+      {
+        "start": 31,
+        "end": 37,
+        "text": "marcel",
+        "type": "PERSON"
+      },
+      {
+        "start": 81,
+        "end": 91,
+        "text": "14.02.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 100,
+        "end": 113,
+        "text": "Marcel Furrer",
+        "type": "PERSON"
+      },
+      {
+        "start": 218,
+        "end": 228,
+        "text": "14.02.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 237,
+        "end": 242,
+        "text": "Yusuf",
+        "type": "PERSON"
+      },
+      {
+        "start": 311,
+        "end": 321,
+        "text": "14.02.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 330,
+        "end": 343,
+        "text": "Marcel Furrer",
+        "type": "PERSON"
+      },
+      {
+        "start": 349,
+        "end": 373,
+        "text": "Kistler Lagerlogistik AG",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

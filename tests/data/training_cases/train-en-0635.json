@@ -1,0 +1,73 @@
+{
+  "name": "train-en-0635",
+  "description": "Bike courier asks for a work certificate, short email, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "Hello Mr Zbinden,\nI worked as a courier for Velo-Express Aarau from 01.05.2022 to 28.02.2025. Could you please send me a full work certificate? I need it for applications.\nThank you\nSaoirse Mulcahy\nsaoirse.mulcahy@protonmail.ch"
+  ],
+  "expected": [
+    {
+      "text": "Zbinden",
+      "type": "PERSON"
+    },
+    {
+      "text": "Velo-Express Aarau",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "01.05.2022",
+      "type": "DATE"
+    },
+    {
+      "text": "28.02.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Saoirse Mulcahy",
+      "type": "PERSON"
+    },
+    {
+      "text": "saoirse.mulcahy@protonmail.ch",
+      "type": "EMAIL"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 9,
+        "end": 16,
+        "text": "Zbinden",
+        "type": "PERSON"
+      },
+      {
+        "start": 44,
+        "end": 62,
+        "text": "Velo-Express Aarau",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 68,
+        "end": 78,
+        "text": "01.05.2022",
+        "type": "DATE"
+      },
+      {
+        "start": 82,
+        "end": 92,
+        "text": "28.02.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 182,
+        "end": 197,
+        "text": "Saoirse Mulcahy",
+        "type": "PERSON"
+      },
+      {
+        "start": 198,
+        "end": 227,
+        "text": "saoirse.mulcahy@protonmail.ch",
+        "type": "EMAIL"
+      }
+    ]
+  ]
+}

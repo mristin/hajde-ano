@@ -1,0 +1,145 @@
+{
+  "name": "test-es-319",
+  "description": "Elderly couple employs Dominican carer, dispute about notice period, care work, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Correo de asesoría – Sozialdienst Pfarrei St. Karl Luzern, servicio en español\n\nEstimada Sra. Yokasta Peguero:\n\ngracias por su visita del 20/02/2025. Resumo lo que hablamos:\n\nUsted trabaja desde el 1 de octubre de 2022 como cuidadora del matrimonio Kaufmann-Steiner en Horw, ambos mayores de 85 años. Los esposos Kaufmann-Steiner le comunicaron oralmente el 15 de febrero que a partir del 1 de marzo entran en una residencia y que ya no la necesitan.\n\nCon más de dos años de servicio, el plazo de preaviso es de dos meses, para fin de mes. La relación termina como muy pronto el 30 de abril de 2025 y hasta entonces tiene derecho a su salario de CHF 4.100 mensuales.\n\nLe sugiero escribir a la hija, Sra. Nicole Kaufmann, que maneja los asuntos de sus padres. Si quiere, redactamos la carta juntas.\n\nSaludos cordiales,\nMilagros Ugarte\nSozialdienst Pfarrei St. Karl Luzern"
+  ],
+  "expected": [
+    {
+      "text": "Sozialdienst Pfarrei St. Karl Luzern",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Yokasta Peguero",
+      "type": "PERSON"
+    },
+    {
+      "text": "20/02/2025",
+      "type": "DATE"
+    },
+    {
+      "text": "1 de octubre de 2022",
+      "type": "DATE"
+    },
+    {
+      "text": "Kaufmann-Steiner",
+      "type": "FAMILY"
+    },
+    {
+      "text": "Horw",
+      "type": "CITY"
+    },
+    {
+      "text": "15 de febrero",
+      "type": "DATE"
+    },
+    {
+      "text": "1 de marzo",
+      "type": "DATE"
+    },
+    {
+      "text": "30 de abril de 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 4.100",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Nicole Kaufmann",
+      "type": "PERSON"
+    },
+    {
+      "text": "Milagros Ugarte",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 21,
+        "end": 57,
+        "text": "Sozialdienst Pfarrei St. Karl Luzern",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 94,
+        "end": 109,
+        "text": "Yokasta Peguero",
+        "type": "PERSON"
+      },
+      {
+        "start": 138,
+        "end": 148,
+        "text": "20/02/2025",
+        "type": "DATE"
+      },
+      {
+        "start": 198,
+        "end": 218,
+        "text": "1 de octubre de 2022",
+        "type": "DATE"
+      },
+      {
+        "start": 249,
+        "end": 265,
+        "text": "Kaufmann-Steiner",
+        "type": "FAMILY"
+      },
+      {
+        "start": 269,
+        "end": 273,
+        "text": "Horw",
+        "type": "CITY"
+      },
+      {
+        "start": 313,
+        "end": 329,
+        "text": "Kaufmann-Steiner",
+        "type": "FAMILY"
+      },
+      {
+        "start": 358,
+        "end": 371,
+        "text": "15 de febrero",
+        "type": "DATE"
+      },
+      {
+        "start": 389,
+        "end": 399,
+        "text": "1 de marzo",
+        "type": "DATE"
+      },
+      {
+        "start": 579,
+        "end": 598,
+        "text": "30 de abril de 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 646,
+        "end": 655,
+        "text": "CHF 4.100",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 704,
+        "end": 719,
+        "text": "Nicole Kaufmann",
+        "type": "PERSON"
+      },
+      {
+        "start": 818,
+        "end": 833,
+        "text": "Milagros Ugarte",
+        "type": "PERSON"
+      },
+      {
+        "start": 834,
+        "end": 870,
+        "text": "Sozialdienst Pfarrei St. Karl Luzern",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

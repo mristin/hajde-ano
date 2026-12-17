@@ -1,0 +1,145 @@
+{
+  "name": "train-es-0322-ch",
+  "description": "Kitchen worker in a hotel asks about staff room deposit, Gastro, Spanish WhatsApp. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "[14.04.25, 18:02] Hernan Quiroga: Hola Sra Wäfler, soy Hernan, el de la cocina del Hotel Mischabelblick Saas-Fee. Ya me fui de la habitación del personal el 31 de marzo y todavía no me devolvieron la caución de 500 CHF\n[14.04.25, 18:20] Pia Wäfler (Unia Oberwallis): Hola Hernan, ¿tienes el protocolo de entrega de la habitación?\n[14.04.25, 18:25] Hernan Quiroga: si, firmado por el jefe sin ninguna observacion\n[14.04.25, 18:27] Pia Wäfler (Unia Oberwallis): Perfecto. Mándame foto y les escribo mañana."
+  ],
+  "expected": [
+    {
+      "text": "14.04.25",
+      "type": "DATE"
+    },
+    {
+      "text": "Hernan Quiroga",
+      "type": "PERSON"
+    },
+    {
+      "text": "Wäfler",
+      "type": "PERSON"
+    },
+    {
+      "text": "Hernan",
+      "type": "PERSON"
+    },
+    {
+      "text": "Hotel Mischabelblick Saas-Fee",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "31 de marzo",
+      "type": "DATE"
+    },
+    {
+      "text": "500 CHF",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Pia Wäfler",
+      "type": "PERSON"
+    },
+    {
+      "text": "Unia Oberwallis",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 1,
+        "end": 9,
+        "text": "14.04.25",
+        "type": "DATE"
+      },
+      {
+        "start": 18,
+        "end": 32,
+        "text": "Hernan Quiroga",
+        "type": "PERSON"
+      },
+      {
+        "start": 43,
+        "end": 49,
+        "text": "Wäfler",
+        "type": "PERSON"
+      },
+      {
+        "start": 55,
+        "end": 61,
+        "text": "Hernan",
+        "type": "PERSON"
+      },
+      {
+        "start": 83,
+        "end": 112,
+        "text": "Hotel Mischabelblick Saas-Fee",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 157,
+        "end": 168,
+        "text": "31 de marzo",
+        "type": "DATE"
+      },
+      {
+        "start": 211,
+        "end": 218,
+        "text": "500 CHF",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 220,
+        "end": 228,
+        "text": "14.04.25",
+        "type": "DATE"
+      },
+      {
+        "start": 237,
+        "end": 247,
+        "text": "Pia Wäfler",
+        "type": "PERSON"
+      },
+      {
+        "start": 249,
+        "end": 264,
+        "text": "Unia Oberwallis",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 272,
+        "end": 278,
+        "text": "Hernan",
+        "type": "PERSON"
+      },
+      {
+        "start": 331,
+        "end": 339,
+        "text": "14.04.25",
+        "type": "DATE"
+      },
+      {
+        "start": 348,
+        "end": 362,
+        "text": "Hernan Quiroga",
+        "type": "PERSON"
+      },
+      {
+        "start": 413,
+        "end": 421,
+        "text": "14.04.25",
+        "type": "DATE"
+      },
+      {
+        "start": 430,
+        "end": 440,
+        "text": "Pia Wäfler",
+        "type": "PERSON"
+      },
+      {
+        "start": 442,
+        "end": 457,
+        "text": "Unia Oberwallis",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,129 @@
+{
+  "name": "test-a-158",
+  "description": "Injured truck driver loses meal allowances and is threatened with dismissal if not back soon (French), Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "De: Sérgio Pimenta <sergio.pimenta@example.pt>\nÀ: Syna Martigny\nDate: 6 octobre 2025\nObjet: accident et salaire\n\nBonjour,\n\nJe suis chauffeur chez Transports Dranse SA à Martigny. Le 12 septembre 2025, je me suis cassé le poignet en déchargeant chez un client à Sion. La Suva paie 80 %, mais mon patron, M. Grégoire Michellod, dit que je dois rendre le camion de service et le téléphone. Il m'a aussi enlevé les indemnités de repas pour tout le mois de septembre.\n\nIl dit que si je ne reviens pas avant la fin du mois, il me licencie. Est-ce possible?\n\nMerci,\nSérgio Pimenta\n079 541 26 90"
+  ],
+  "expected": [
+    {
+      "text": "Sérgio Pimenta",
+      "type": "PERSON"
+    },
+    {
+      "text": "sergio.pimenta@example.pt",
+      "type": "EMAIL"
+    },
+    {
+      "text": "Syna Martigny",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "6 octobre 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Transports Dranse SA",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Martigny",
+      "type": "CITY"
+    },
+    {
+      "text": "12 septembre 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Sion",
+      "type": "CITY"
+    },
+    {
+      "text": "Suva",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Grégoire Michellod",
+      "type": "PERSON"
+    },
+    {
+      "text": "079 541 26 90",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 4,
+        "end": 18,
+        "text": "Sérgio Pimenta",
+        "type": "PERSON"
+      },
+      {
+        "start": 20,
+        "end": 45,
+        "text": "sergio.pimenta@example.pt",
+        "type": "EMAIL"
+      },
+      {
+        "start": 50,
+        "end": 63,
+        "text": "Syna Martigny",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 70,
+        "end": 84,
+        "text": "6 octobre 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 146,
+        "end": 166,
+        "text": "Transports Dranse SA",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 169,
+        "end": 177,
+        "text": "Martigny",
+        "type": "CITY"
+      },
+      {
+        "start": 182,
+        "end": 199,
+        "text": "12 septembre 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 261,
+        "end": 265,
+        "text": "Sion",
+        "type": "CITY"
+      },
+      {
+        "start": 270,
+        "end": 274,
+        "text": "Suva",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 306,
+        "end": 324,
+        "text": "Grégoire Michellod",
+        "type": "PERSON"
+      },
+      {
+        "start": 559,
+        "end": 573,
+        "text": "Sérgio Pimenta",
+        "type": "PERSON"
+      },
+      {
+        "start": 574,
+        "end": 587,
+        "text": "079 541 26 90",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

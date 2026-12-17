@@ -1,0 +1,63 @@
+{
+  "name": "train-l-123",
+  "description": "Short SMS of an Afghan home care aide to the client's nephew about an unpaid week. Written by hand, all data is fictional.",
+  "documents": [
+    "Guten Abend Herr Gubler, hier Nasratullah. Ich war diese Woche jeden Tag bei Ihre Tante in Uster, auch Sonntag. Sie haben gesagt Sie zahlen Fr. 420.- bis Freitag, aber noch nicht gekommen. Bitte Twint auf 076 233 71 80. Danke"
+  ],
+  "expected": [
+    {
+      "text": "Gubler",
+      "type": "PERSON"
+    },
+    {
+      "text": "Nasratullah",
+      "type": "PERSON"
+    },
+    {
+      "text": "Uster",
+      "type": "CITY"
+    },
+    {
+      "text": "Fr. 420.-",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "076 233 71 80",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 17,
+        "end": 23,
+        "text": "Gubler",
+        "type": "PERSON"
+      },
+      {
+        "start": 30,
+        "end": 41,
+        "text": "Nasratullah",
+        "type": "PERSON"
+      },
+      {
+        "start": 91,
+        "end": 96,
+        "text": "Uster",
+        "type": "CITY"
+      },
+      {
+        "start": 140,
+        "end": 149,
+        "text": "Fr. 420.-",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 205,
+        "end": 218,
+        "text": "076 233 71 80",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

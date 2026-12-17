@@ -1,0 +1,205 @@
+{
+  "name": "train-f-066",
+  "description": "Form for the unemployment fund filled in by a waitress dismissed by a Brienz lakeside restaurant, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "Arbeitgeberbescheinigung – Angaben der versicherten Person (Auszug)\nArbeitslosenkasse des Kantons Bern, Zahlstelle Interlaken\n\nName, Vorname: Selimi, Arta\nGeburtsdatum: 23.02.1997\nAHV-Nummer: 756.8820.1475.63\nAdresse: Hauptstrasse 112, 3855 Brienz BE\nTelefon: 079 147 66 30\n\nLetzte Arbeitgeberin: Seerestaurant Giessbachblick AG, Seestrasse 4, 3855 Brienz BE\nTätigkeit: Servicemitarbeiterin, 100 %\nBeginn: 01.05.2022    Ende: 31.10.2025\nKündigung durch: Arbeitgeberin (Schreiben vom 29.08.2025)\nGrund laut Arbeitgeberin: «Umstrukturierung»\nLetzter Bruttolohn: CHF 4'210.– plus 13. Monatslohn\n\nBemerkung der versicherten Person: Ich habe noch 11 Ferientage zugut, die mir nicht ausbezahlt wurden. Kundennummer RAV: 31-447-902."
+  ],
+  "expected": [
+    {
+      "text": "Arbeitslosenkasse des Kantons Bern",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "Interlaken",
+      "type": "CITY"
+    },
+    {
+      "text": "Selimi",
+      "type": "PERSON"
+    },
+    {
+      "text": "Arta",
+      "type": "PERSON"
+    },
+    {
+      "text": "23.02.1997",
+      "type": "DATE_OF_BIRTH"
+    },
+    {
+      "text": "756.8820.1475.63",
+      "type": "SOCIAL_SECURITY_NUMBER"
+    },
+    {
+      "text": "Hauptstrasse 112",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "3855",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Brienz BE",
+      "type": "CITY"
+    },
+    {
+      "text": "079 147 66 30",
+      "type": "PHONE"
+    },
+    {
+      "text": "Seerestaurant Giessbachblick AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Seestrasse 4",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "01.05.2022",
+      "type": "DATE"
+    },
+    {
+      "text": "31.10.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "29.08.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 4'210.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "RAV",
+      "type": "ORG_ABBREVIATION"
+    },
+    {
+      "text": "31-447-902",
+      "type": "CUSTOMER_NUMBER"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 68,
+        "end": 102,
+        "text": "Arbeitslosenkasse des Kantons Bern",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 115,
+        "end": 125,
+        "text": "Interlaken",
+        "type": "CITY"
+      },
+      {
+        "start": 142,
+        "end": 148,
+        "text": "Selimi",
+        "type": "PERSON"
+      },
+      {
+        "start": 150,
+        "end": 154,
+        "text": "Arta",
+        "type": "PERSON"
+      },
+      {
+        "start": 169,
+        "end": 179,
+        "text": "23.02.1997",
+        "type": "DATE_OF_BIRTH"
+      },
+      {
+        "start": 192,
+        "end": 208,
+        "text": "756.8820.1475.63",
+        "type": "SOCIAL_SECURITY_NUMBER"
+      },
+      {
+        "start": 218,
+        "end": 234,
+        "text": "Hauptstrasse 112",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 236,
+        "end": 240,
+        "text": "3855",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 241,
+        "end": 250,
+        "text": "Brienz BE",
+        "type": "CITY"
+      },
+      {
+        "start": 260,
+        "end": 273,
+        "text": "079 147 66 30",
+        "type": "PHONE"
+      },
+      {
+        "start": 297,
+        "end": 328,
+        "text": "Seerestaurant Giessbachblick AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 330,
+        "end": 342,
+        "text": "Seestrasse 4",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 344,
+        "end": 348,
+        "text": "3855",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 349,
+        "end": 358,
+        "text": "Brienz BE",
+        "type": "CITY"
+      },
+      {
+        "start": 406,
+        "end": 416,
+        "text": "01.05.2022",
+        "type": "DATE"
+      },
+      {
+        "start": 426,
+        "end": 436,
+        "text": "31.10.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 483,
+        "end": 493,
+        "text": "29.08.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 560,
+        "end": 571,
+        "text": "CHF 4'210.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 709,
+        "end": 712,
+        "text": "RAV",
+        "type": "ORG_ABBREVIATION"
+      },
+      {
+        "start": 714,
+        "end": 724,
+        "text": "31-447-902",
+        "type": "CUSTOMER_NUMBER"
+      }
+    ]
+  ]
+}

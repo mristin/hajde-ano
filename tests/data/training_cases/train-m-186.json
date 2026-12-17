@@ -1,0 +1,166 @@
+{
+  "name": "train-m-186",
+  "description": "Payslip of a temporary worker with holiday and public holiday allowance, and counsellor's assessment, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "Westpunkt Personal AG, Dietikon\nLOHNABRECHNUNG Dezember 2025\n\nMitarbeiter: Volkan Erdoğdu\nPers.-Nr.: 7713-02\nEinsatzbetrieb: Limmatlager Spreitenbach\n\nStunden 152.00 × CHF 21.60 = CHF 3'283.20\nFerienentschädigung 8.33 % = CHF 273.49\nFeiertagsentschädigung 3.20 % = CHF 105.06\nBruttolohn CHF 3'661.75\nAHV/IV/EO, ALV, NBU, BVG, KTG ...\nAuszahlung auf CH09 0483 5091 2277 1000 0",
+    "Lieber Volkan\n\nIch habe deine Dezemberabrechnung angeschaut. Die Ferien- und Feiertagsentschädigung sind jetzt korrekt separat ausgewiesen. Für Januar bis September 2025 war das aber nicht so: dort steht nur der Stundenlohn. Diese Monate fordern wir bei der Westpunkt nach. Bring mir bitte alle Abrechnungen von 2025 am Donnerstag.\n\nGruss\nMirjam Hürlimann, Unia Aargau"
+  ],
+  "expected": [
+    {
+      "text": "Westpunkt Personal AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Dietikon",
+      "type": "CITY"
+    },
+    {
+      "text": "Volkan Erdoğdu",
+      "type": "PERSON"
+    },
+    {
+      "text": "7713-02",
+      "type": "CUSTOMER_NUMBER"
+    },
+    {
+      "text": "Limmatlager Spreitenbach",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "CHF 21.60",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 3'283.20",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 273.49",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 105.06",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 3'661.75",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CH09 0483 5091 2277 1000 0",
+      "type": "IBAN"
+    },
+    {
+      "text": "Volkan",
+      "type": "PERSON"
+    },
+    {
+      "text": "Westpunkt",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Mirjam Hürlimann",
+      "type": "PERSON"
+    },
+    {
+      "text": "Unia Aargau",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 21,
+        "text": "Westpunkt Personal AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 23,
+        "end": 31,
+        "text": "Dietikon",
+        "type": "CITY"
+      },
+      {
+        "start": 75,
+        "end": 89,
+        "text": "Volkan Erdoğdu",
+        "type": "PERSON"
+      },
+      {
+        "start": 101,
+        "end": 108,
+        "text": "7713-02",
+        "type": "CUSTOMER_NUMBER"
+      },
+      {
+        "start": 125,
+        "end": 149,
+        "text": "Limmatlager Spreitenbach",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 168,
+        "end": 177,
+        "text": "CHF 21.60",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 180,
+        "end": 192,
+        "text": "CHF 3'283.20",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 222,
+        "end": 232,
+        "text": "CHF 273.49",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 265,
+        "end": 275,
+        "text": "CHF 105.06",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 287,
+        "end": 299,
+        "text": "CHF 3'661.75",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 349,
+        "end": 375,
+        "text": "CH09 0483 5091 2277 1000 0",
+        "type": "IBAN"
+      }
+    ],
+    [
+      {
+        "start": 7,
+        "end": 13,
+        "text": "Volkan",
+        "type": "PERSON"
+      },
+      {
+        "start": 258,
+        "end": 267,
+        "text": "Westpunkt",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 339,
+        "end": 355,
+        "text": "Mirjam Hürlimann",
+        "type": "PERSON"
+      },
+      {
+        "start": 357,
+        "end": 368,
+        "text": "Unia Aargau",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

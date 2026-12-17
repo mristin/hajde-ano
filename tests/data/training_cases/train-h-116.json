@@ -1,0 +1,202 @@
+{
+  "name": "train-h-116",
+  "description": "Debt collection for unpaid domestic wages in Geneva and union note after objection, French. Written by hand, all data is fictional.",
+  "documents": [
+    "Office des poursuites de Genève\nCommandement de payer – Poursuite n° 25 418763 Q\n\nCréancière: Mme Leonor Valdivieso Pinto, Rue de Carouge 47, 1205 Genève\nDébiteur: M. Aurélien Dufaux-Henchoz, Quai Gustave-Ador 18, 1207 Genève\n\nMontant: CHF 4'320.– avec intérêts à 5 % dès le 1er juillet 2025\nTitre et date de la créance: salaire d'employée de maison avril à juin 2025, non payé",
+    "Note SIT, 02.10.2025: M. Dufaux-Henchoz a fait opposition totale le 29.09.2025. Il prétend que Mme Valdivieso était «aide occasionnelle» et non employée. Elle a des SMS où il fixe ses horaires chaque semaine. → action au Tribunal des prud'hommes, valeur litigieuse sous CHF 30'000.–, procédure simplifiée."
+  ],
+  "expected": [
+    {
+      "text": "Office des poursuites de Genève",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "25 418763 Q",
+      "type": "DEBT_COLLECTION_REF"
+    },
+    {
+      "text": "Leonor Valdivieso Pinto",
+      "type": "PERSON"
+    },
+    {
+      "text": "Rue de Carouge 47",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "1205",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Genève",
+      "type": "CITY"
+    },
+    {
+      "text": "Aurélien Dufaux-Henchoz",
+      "type": "PERSON"
+    },
+    {
+      "text": "Quai Gustave-Ador 18",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "1207",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "CHF 4'320.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "1er juillet 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "SIT",
+      "type": "ORG_ABBREVIATION"
+    },
+    {
+      "text": "02.10.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Dufaux-Henchoz",
+      "type": "PERSON"
+    },
+    {
+      "text": "29.09.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Valdivieso",
+      "type": "PERSON"
+    },
+    {
+      "text": "Tribunal des prud'hommes",
+      "type": "COURT"
+    },
+    {
+      "text": "CHF 30'000.–",
+      "type": "AMOUNT"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 31,
+        "text": "Office des poursuites de Genève",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 69,
+        "end": 80,
+        "text": "25 418763 Q",
+        "type": "DEBT_COLLECTION_REF"
+      },
+      {
+        "start": 98,
+        "end": 121,
+        "text": "Leonor Valdivieso Pinto",
+        "type": "PERSON"
+      },
+      {
+        "start": 123,
+        "end": 140,
+        "text": "Rue de Carouge 47",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 142,
+        "end": 146,
+        "text": "1205",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 147,
+        "end": 153,
+        "text": "Genève",
+        "type": "CITY"
+      },
+      {
+        "start": 167,
+        "end": 190,
+        "text": "Aurélien Dufaux-Henchoz",
+        "type": "PERSON"
+      },
+      {
+        "start": 192,
+        "end": 212,
+        "text": "Quai Gustave-Ador 18",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 214,
+        "end": 218,
+        "text": "1207",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 219,
+        "end": 225,
+        "text": "Genève",
+        "type": "CITY"
+      },
+      {
+        "start": 236,
+        "end": 247,
+        "text": "CHF 4'320.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 275,
+        "end": 291,
+        "text": "1er juillet 2025",
+        "type": "DATE"
+      }
+    ],
+    [
+      {
+        "start": 5,
+        "end": 8,
+        "text": "SIT",
+        "type": "ORG_ABBREVIATION"
+      },
+      {
+        "start": 10,
+        "end": 20,
+        "text": "02.10.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 25,
+        "end": 39,
+        "text": "Dufaux-Henchoz",
+        "type": "PERSON"
+      },
+      {
+        "start": 68,
+        "end": 78,
+        "text": "29.09.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 99,
+        "end": 109,
+        "text": "Valdivieso",
+        "type": "PERSON"
+      },
+      {
+        "start": 221,
+        "end": 245,
+        "text": "Tribunal des prud'hommes",
+        "type": "COURT"
+      },
+      {
+        "start": 270,
+        "end": 282,
+        "text": "CHF 30'000.–",
+        "type": "AMOUNT"
+      }
+    ]
+  ]
+}

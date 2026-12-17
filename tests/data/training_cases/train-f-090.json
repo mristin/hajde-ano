@@ -1,0 +1,184 @@
+{
+  "name": "train-f-090",
+  "description": "Employer's payroll agent informs a Sri Lankan cook in Bern of a wage garnishment, and an advice note on the subsistence minimum, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "Treuhand Wyler & Partner AG\nim Auftrag des Restaurants Lorrainebrücke\n\nBern, 05.02.2026\n\nHerr Pradeep Kumaraswamy\nJurastrasse 31\n3013 Bern\n\nLohnpfändung\n\nSehr geehrter Herr Kumaraswamy\n\nDas Betreibungsamt Bern-Mittelland hat uns mit Pfändungsankündigung in der Betreibung Nr. 25 418 966 angewiesen, ab dem Februarlohn monatlich CHF 850.– direkt an das Amt zu überweisen. Der Betrag wird auf Ihrer Lohnabrechnung als «Lohnpfändung» ausgewiesen.\n\nFreundliche Grüsse\nSabine Hofer, Lohnbuchhaltung",
+    "Notiz Schuldenberatung Bern, 12.02.2026: Herr Kumaraswamy hat drei Kinder, Ehefrau ohne Einkommen. Bei Nettolohn von CHF 4'120.– ist eine Pfändung von CHF 850.– kaum mit dem Existenzminimum vereinbar. Revision der Pfändung beim Amt beantragen, Belege Miete und Krankenkasse bringen lassen."
+  ],
+  "expected": [
+    {
+      "text": "Treuhand Wyler & Partner AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Lorrainebrücke",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Bern",
+      "type": "CITY"
+    },
+    {
+      "text": "05.02.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Pradeep Kumaraswamy",
+      "type": "PERSON"
+    },
+    {
+      "text": "Jurastrasse 31",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "3013",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Kumaraswamy",
+      "type": "PERSON"
+    },
+    {
+      "text": "Betreibungsamt Bern-Mittelland",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "25 418 966",
+      "type": "DEBT_COLLECTION_REF"
+    },
+    {
+      "text": "CHF 850.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Sabine Hofer",
+      "type": "PERSON"
+    },
+    {
+      "text": "Schuldenberatung Bern",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "12.02.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 4'120.–",
+      "type": "AMOUNT"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 27,
+        "text": "Treuhand Wyler & Partner AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 55,
+        "end": 69,
+        "text": "Lorrainebrücke",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 71,
+        "end": 75,
+        "text": "Bern",
+        "type": "CITY"
+      },
+      {
+        "start": 77,
+        "end": 87,
+        "text": "05.02.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 94,
+        "end": 113,
+        "text": "Pradeep Kumaraswamy",
+        "type": "PERSON"
+      },
+      {
+        "start": 114,
+        "end": 128,
+        "text": "Jurastrasse 31",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 129,
+        "end": 133,
+        "text": "3013",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 134,
+        "end": 138,
+        "text": "Bern",
+        "type": "CITY"
+      },
+      {
+        "start": 173,
+        "end": 184,
+        "text": "Kumaraswamy",
+        "type": "PERSON"
+      },
+      {
+        "start": 190,
+        "end": 220,
+        "text": "Betreibungsamt Bern-Mittelland",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 276,
+        "end": 286,
+        "text": "25 418 966",
+        "type": "DEBT_COLLECTION_REF"
+      },
+      {
+        "start": 328,
+        "end": 337,
+        "text": "CHF 850.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 464,
+        "end": 476,
+        "text": "Sabine Hofer",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 6,
+        "end": 27,
+        "text": "Schuldenberatung Bern",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 29,
+        "end": 39,
+        "text": "12.02.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 46,
+        "end": 57,
+        "text": "Kumaraswamy",
+        "type": "PERSON"
+      },
+      {
+        "start": 117,
+        "end": 128,
+        "text": "CHF 4'120.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 151,
+        "end": 160,
+        "text": "CHF 850.–",
+        "type": "AMOUNT"
+      }
+    ]
+  ]
+}

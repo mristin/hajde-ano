@@ -1,0 +1,242 @@
+{
+  "name": "test-d-192",
+  "description": "Drivers' WhatsApp group about missing wages with lowercase and duplicate names, Logistik, Muttenz. Written by hand, all data is fictional.",
+  "documents": [
+    "WhatsApp-Gruppe ‚Fahrer Muttenz‘ – Auszug, weitergeleitet an die Unia Nordwestschweiz am 1.12.2026\n\n[27.11.26 05:48] joao: wer hat lohn bekommen?\n[27.11.26 05:51] Edivaldo Cunha: nix. dispo sagt am montag\n[27.11.26 05:52] Fabiano: Montag sagt Gisin schon 3x\n[27.11.26 06:10] João Paulo Lisboa: Gisin hat gesagt wer reklamiert kriegt keine Touren mehr\n[27.11.26 06:12] joao: gisin ist chef nicht gott\n[30.11.26 18:03] Fabiano Teixeira: Ich gehe morgen zur Gewerkschaft. Wer kommt mit?\n[30.11.26 18:05] Edivaldo Cunha: ich",
+    "Notiz Unia: Die Fahrer sind bei der Birs Express Logistik GmbH in Muttenz angestellt; Disponent ist Herr Pascal Gisin. Die Löhne für Oktober 2026 stehen bei mindestens fünf Fahrern aus. ‚joao‘ und ‚João Paulo Lisboa‘ sind dieselbe Person (zweites Handy)."
+  ],
+  "expected": [
+    {
+      "text": "Muttenz",
+      "type": "CITY"
+    },
+    {
+      "text": "Unia Nordwestschweiz",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "1.12.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "27.11.26",
+      "type": "DATE"
+    },
+    {
+      "text": "joao",
+      "type": "PERSON"
+    },
+    {
+      "text": "Edivaldo Cunha",
+      "type": "PERSON"
+    },
+    {
+      "text": "Fabiano",
+      "type": "PERSON"
+    },
+    {
+      "text": "Gisin",
+      "type": "PERSON"
+    },
+    {
+      "text": "João Paulo Lisboa",
+      "type": "PERSON"
+    },
+    {
+      "text": "gisin",
+      "type": "PERSON"
+    },
+    {
+      "text": "30.11.26",
+      "type": "DATE"
+    },
+    {
+      "text": "Fabiano Teixeira",
+      "type": "PERSON"
+    },
+    {
+      "text": "Unia",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Birs Express Logistik GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Pascal Gisin",
+      "type": "PERSON"
+    },
+    {
+      "text": "Oktober 2026",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 24,
+        "end": 31,
+        "text": "Muttenz",
+        "type": "CITY"
+      },
+      {
+        "start": 65,
+        "end": 85,
+        "text": "Unia Nordwestschweiz",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 89,
+        "end": 98,
+        "text": "1.12.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 101,
+        "end": 109,
+        "text": "27.11.26",
+        "type": "DATE"
+      },
+      {
+        "start": 117,
+        "end": 121,
+        "text": "joao",
+        "type": "PERSON"
+      },
+      {
+        "start": 147,
+        "end": 155,
+        "text": "27.11.26",
+        "type": "DATE"
+      },
+      {
+        "start": 163,
+        "end": 177,
+        "text": "Edivaldo Cunha",
+        "type": "PERSON"
+      },
+      {
+        "start": 206,
+        "end": 214,
+        "text": "27.11.26",
+        "type": "DATE"
+      },
+      {
+        "start": 222,
+        "end": 229,
+        "text": "Fabiano",
+        "type": "PERSON"
+      },
+      {
+        "start": 243,
+        "end": 248,
+        "text": "Gisin",
+        "type": "PERSON"
+      },
+      {
+        "start": 259,
+        "end": 267,
+        "text": "27.11.26",
+        "type": "DATE"
+      },
+      {
+        "start": 275,
+        "end": 292,
+        "text": "João Paulo Lisboa",
+        "type": "PERSON"
+      },
+      {
+        "start": 294,
+        "end": 299,
+        "text": "Gisin",
+        "type": "PERSON"
+      },
+      {
+        "start": 352,
+        "end": 360,
+        "text": "27.11.26",
+        "type": "DATE"
+      },
+      {
+        "start": 368,
+        "end": 372,
+        "text": "joao",
+        "type": "PERSON"
+      },
+      {
+        "start": 374,
+        "end": 379,
+        "text": "gisin",
+        "type": "PERSON"
+      },
+      {
+        "start": 401,
+        "end": 409,
+        "text": "30.11.26",
+        "type": "DATE"
+      },
+      {
+        "start": 417,
+        "end": 433,
+        "text": "Fabiano Teixeira",
+        "type": "PERSON"
+      },
+      {
+        "start": 485,
+        "end": 493,
+        "text": "30.11.26",
+        "type": "DATE"
+      },
+      {
+        "start": 501,
+        "end": 515,
+        "text": "Edivaldo Cunha",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 6,
+        "end": 10,
+        "text": "Unia",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 36,
+        "end": 62,
+        "text": "Birs Express Logistik GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 66,
+        "end": 73,
+        "text": "Muttenz",
+        "type": "CITY"
+      },
+      {
+        "start": 105,
+        "end": 117,
+        "text": "Pascal Gisin",
+        "type": "PERSON"
+      },
+      {
+        "start": 133,
+        "end": 145,
+        "text": "Oktober 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 187,
+        "end": 191,
+        "text": "joao",
+        "type": "PERSON"
+      },
+      {
+        "start": 198,
+        "end": 215,
+        "text": "João Paulo Lisboa",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "name": "train-en-0020",
+  "description": "E-mail from a Ghanaian hotel night auditor about unpaid public holidays and night work, Gastro, English. Written by hand, all data is fictional.",
+  "documents": [
+    "Subject: night shifts on holidays\n\nDear Ms Oppliger,\n\nmy name is Kwabena Agyemang-Duah, I am night auditor at Hotel Rheinpark in Rheinfelden (Rheinpark Hotelbetriebe AG). I worked the nights of 24, 25 and 31 December and 1 January. In the payslip there is no supplement and no compensation day. My colleague from the morning shift got CHF 180 extra for Christmas, I got nothing.\n\nAlso I have to stay until the breakfast team comes at 7:00, but my contract ends at 6:30, so every night 30 minutes are missing, since one year.\n\nCan you tell me if I can claim this? My employee number is RP-00417.\n\nBest regards,\nKwabena Agyemang-Duah\nkwabena.agyemang@bluewin.ch"
+  ],
+  "expected": [
+    {
+      "text": "Oppliger",
+      "type": "PERSON"
+    },
+    {
+      "text": "Kwabena Agyemang-Duah",
+      "type": "PERSON"
+    },
+    {
+      "text": "Hotel Rheinpark",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Rheinfelden",
+      "type": "CITY"
+    },
+    {
+      "text": "Rheinpark Hotelbetriebe AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "CHF 180",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "RP-00417",
+      "type": "CUSTOMER_NUMBER"
+    },
+    {
+      "text": "kwabena.agyemang@bluewin.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "31 December",
+      "type": "DATE"
+    },
+    {
+      "text": "1 January",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 43,
+        "end": 51,
+        "text": "Oppliger",
+        "type": "PERSON"
+      },
+      {
+        "start": 65,
+        "end": 86,
+        "text": "Kwabena Agyemang-Duah",
+        "type": "PERSON"
+      },
+      {
+        "start": 110,
+        "end": 125,
+        "text": "Hotel Rheinpark",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 129,
+        "end": 140,
+        "text": "Rheinfelden",
+        "type": "CITY"
+      },
+      {
+        "start": 142,
+        "end": 168,
+        "text": "Rheinpark Hotelbetriebe AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 205,
+        "end": 216,
+        "text": "31 December",
+        "type": "DATE"
+      },
+      {
+        "start": 221,
+        "end": 230,
+        "text": "1 January",
+        "type": "DATE"
+      },
+      {
+        "start": 335,
+        "end": 342,
+        "text": "CHF 180",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 585,
+        "end": 593,
+        "text": "RP-00417",
+        "type": "CUSTOMER_NUMBER"
+      },
+      {
+        "start": 610,
+        "end": 631,
+        "text": "Kwabena Agyemang-Duah",
+        "type": "PERSON"
+      },
+      {
+        "start": 632,
+        "end": 659,
+        "text": "kwabena.agyemang@bluewin.ch",
+        "type": "EMAIL"
+      }
+    ]
+  ]
+}

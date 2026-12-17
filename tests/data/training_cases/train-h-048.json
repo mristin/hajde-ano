@@ -1,0 +1,83 @@
+{
+  "name": "train-h-048",
+  "description": "Short e-mail of a Syrian cleaner whose employer refuses the employer certificate for the unemployment fund, imperfect German, Reinigung. Written by hand, all data is fictional.",
+  "documents": [
+    "Betreff: Arbeitgeberbescheinigung\n\nSehr geehrte Frau Rüfenacht\nMeine Firma Pristina Hauswartung & Reinigung GmbH in Schaffhausen will mir Arbeitgeberbescheinigung nicht geben. Herr Zeqiraj sagt ich soll warten. Arbeitslosenkasse braucht es bis 15.03.2026 sonst kein Geld. Was kann ich machen?\nDanke\nMohammad Nour Al-Khatib\nmnour.alkhatib@gmx.ch"
+  ],
+  "expected": [
+    {
+      "text": "Rüfenacht",
+      "type": "PERSON"
+    },
+    {
+      "text": "Pristina Hauswartung & Reinigung GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Schaffhausen",
+      "type": "CITY"
+    },
+    {
+      "text": "Zeqiraj",
+      "type": "PERSON"
+    },
+    {
+      "text": "15.03.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Mohammad Nour Al-Khatib",
+      "type": "PERSON"
+    },
+    {
+      "text": "mnour.alkhatib@gmx.ch",
+      "type": "EMAIL"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 53,
+        "end": 62,
+        "text": "Rüfenacht",
+        "type": "PERSON"
+      },
+      {
+        "start": 75,
+        "end": 112,
+        "text": "Pristina Hauswartung & Reinigung GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 116,
+        "end": 128,
+        "text": "Schaffhausen",
+        "type": "CITY"
+      },
+      {
+        "start": 181,
+        "end": 188,
+        "text": "Zeqiraj",
+        "type": "PERSON"
+      },
+      {
+        "start": 244,
+        "end": 254,
+        "text": "15.03.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 299,
+        "end": 322,
+        "text": "Mohammad Nour Al-Khatib",
+        "type": "PERSON"
+      },
+      {
+        "start": 323,
+        "end": 344,
+        "text": "mnour.alkhatib@gmx.ch",
+        "type": "EMAIL"
+      }
+    ]
+  ]
+}

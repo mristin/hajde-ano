@@ -1,0 +1,53 @@
+{
+  "name": "train-es-0343",
+  "description": "Short e-mail of an au pair asking about language course costs, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Hola, soy Antonella Squizzato, au pair en Wil SG. La familia dice que el curso de alemán lo tengo que pagar yo (CHF 960 por semestre). En el contrato pone que ellos pagan la mitad. ¿Quién tiene razón? Gracias. antonella.sq@outlook.com"
+  ],
+  "expected": [
+    {
+      "text": "Antonella Squizzato",
+      "type": "PERSON"
+    },
+    {
+      "text": "Wil SG",
+      "type": "CITY"
+    },
+    {
+      "text": "CHF 960",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "antonella.sq@outlook.com",
+      "type": "EMAIL"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 10,
+        "end": 29,
+        "text": "Antonella Squizzato",
+        "type": "PERSON"
+      },
+      {
+        "start": 42,
+        "end": 48,
+        "text": "Wil SG",
+        "type": "CITY"
+      },
+      {
+        "start": 112,
+        "end": 119,
+        "text": "CHF 960",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 210,
+        "end": 234,
+        "text": "antonella.sq@outlook.com",
+        "type": "EMAIL"
+      }
+    ]
+  ]
+}

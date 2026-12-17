@@ -1,0 +1,88 @@
+{
+  "name": "train-en-0924",
+  "description": "SMS from a delivery driver about the RAV appointment clash with a trial day, logistics, English. Written by hand, all data is fictional.",
+  "documents": [
+    "hello mr Wyss, RAV appointment is tomorrow 9:30 but Kuriero AG wants me for trial day same time in Dietikon. which one i go?? – Pradeep",
+    "Pradeep, go to the trial day and call the RAV Dietikon at 8:00 to move the appointment, say it's a trial day, that is a valid reason. Bring the confirmation from Kuriero later. Wyss"
+  ],
+  "expected": [
+    {
+      "text": "Wyss",
+      "type": "PERSON"
+    },
+    {
+      "text": "Kuriero AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Dietikon",
+      "type": "CITY"
+    },
+    {
+      "text": "Pradeep",
+      "type": "PERSON"
+    },
+    {
+      "text": "RAV Dietikon",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "Kuriero",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 9,
+        "end": 13,
+        "text": "Wyss",
+        "type": "PERSON"
+      },
+      {
+        "start": 52,
+        "end": 62,
+        "text": "Kuriero AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 99,
+        "end": 107,
+        "text": "Dietikon",
+        "type": "CITY"
+      },
+      {
+        "start": 128,
+        "end": 135,
+        "text": "Pradeep",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 0,
+        "end": 7,
+        "text": "Pradeep",
+        "type": "PERSON"
+      },
+      {
+        "start": 42,
+        "end": 54,
+        "text": "RAV Dietikon",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 162,
+        "end": 169,
+        "text": "Kuriero",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 177,
+        "end": 181,
+        "text": "Wyss",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

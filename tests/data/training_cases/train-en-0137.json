@@ -1,0 +1,197 @@
+{
+  "name": "train-en-0137",
+  "description": "Three documents: complaint by a temp worker about a work permit, agency reply and migration office letter, Logistik, temporary work, English. Written by hand, all data is fictional.",
+  "documents": [
+    "To Proxima Temporär AG, Zürich\n\nI started on 7 April 2025 at the parcel centre in Mülligen through your agency. You told me you would apply for my L permit. Now my friend says I am working without permit and can get a fine. Please send me the confirmation of the application.\n\nVasile Țurcanu-Popa, vasile.turcanu.popa@yahoo.com",
+    "Dear Mr Țurcanu-Popa, the application was sent on 14 April 2025. Reference of the Migrationsamt: ZH-L-2025-11873. Kind regards, Stefanie Hürlimann, Proxima Temporär AG",
+    "Migrationsamt des Kantons Zürich, 2 May 2025: Your application ZH-L-2025-11873 for short-term residence (L) for Mr Vasile Țurcanu-Popa, Romanian national, born 30.09.1999, has been approved. Permit no. L 7726 3015."
+  ],
+  "expected": [
+    {
+      "text": "Proxima Temporär AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Zürich",
+      "type": "CITY"
+    },
+    {
+      "text": "7 April 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Mülligen",
+      "type": "CITY"
+    },
+    {
+      "text": "Vasile Țurcanu-Popa",
+      "type": "PERSON"
+    },
+    {
+      "text": "vasile.turcanu.popa@yahoo.com",
+      "type": "EMAIL"
+    },
+    {
+      "text": "Țurcanu-Popa",
+      "type": "PERSON"
+    },
+    {
+      "text": "14 April 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Migrationsamt",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "ZH-L-2025-11873",
+      "type": "CASE_NUMBER"
+    },
+    {
+      "text": "Stefanie Hürlimann",
+      "type": "PERSON"
+    },
+    {
+      "text": "Migrationsamt des Kantons Zürich",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "2 May 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Romanian",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "30.09.1999",
+      "type": "DATE_OF_BIRTH"
+    },
+    {
+      "text": "L 7726 3015",
+      "type": "PERMIT_NUMBER"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 3,
+        "end": 22,
+        "text": "Proxima Temporär AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 24,
+        "end": 30,
+        "text": "Zürich",
+        "type": "CITY"
+      },
+      {
+        "start": 45,
+        "end": 57,
+        "text": "7 April 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 82,
+        "end": 90,
+        "text": "Mülligen",
+        "type": "CITY"
+      },
+      {
+        "start": 277,
+        "end": 296,
+        "text": "Vasile Țurcanu-Popa",
+        "type": "PERSON"
+      },
+      {
+        "start": 298,
+        "end": 327,
+        "text": "vasile.turcanu.popa@yahoo.com",
+        "type": "EMAIL"
+      }
+    ],
+    [
+      {
+        "start": 8,
+        "end": 20,
+        "text": "Țurcanu-Popa",
+        "type": "PERSON"
+      },
+      {
+        "start": 50,
+        "end": 63,
+        "text": "14 April 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 82,
+        "end": 95,
+        "text": "Migrationsamt",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 97,
+        "end": 112,
+        "text": "ZH-L-2025-11873",
+        "type": "CASE_NUMBER"
+      },
+      {
+        "start": 128,
+        "end": 146,
+        "text": "Stefanie Hürlimann",
+        "type": "PERSON"
+      },
+      {
+        "start": 148,
+        "end": 167,
+        "text": "Proxima Temporär AG",
+        "type": "ORGANIZATION"
+      }
+    ],
+    [
+      {
+        "start": 0,
+        "end": 32,
+        "text": "Migrationsamt des Kantons Zürich",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 34,
+        "end": 44,
+        "text": "2 May 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 63,
+        "end": 78,
+        "text": "ZH-L-2025-11873",
+        "type": "CASE_NUMBER"
+      },
+      {
+        "start": 115,
+        "end": 134,
+        "text": "Vasile Țurcanu-Popa",
+        "type": "PERSON"
+      },
+      {
+        "start": 136,
+        "end": 144,
+        "text": "Romanian",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 160,
+        "end": 170,
+        "text": "30.09.1999",
+        "type": "DATE_OF_BIRTH"
+      },
+      {
+        "start": 202,
+        "end": 213,
+        "text": "L 7726 3015",
+        "type": "PERMIT_NUMBER"
+      }
+    ]
+  ]
+}

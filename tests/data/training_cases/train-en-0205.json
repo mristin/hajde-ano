@@ -1,0 +1,73 @@
+{
+  "name": "train-en-0205",
+  "description": "SMS from courier after a van accident, short, logistics, English. Written by hand, all data is fictional.",
+  "documents": [
+    "Hi Tobias, it's Rahul. Had a crash with the van this morning in Dietikon, not my fault, a car came out of the parking. Neck hurts, going to the doctor now. Shift lead Mr Haldimann says I must pay the CHF 1500 excess from Swiftload. Do I have to? Can I call you after 5?"
+  ],
+  "expected": [
+    {
+      "text": "Tobias",
+      "type": "PERSON"
+    },
+    {
+      "text": "Rahul",
+      "type": "PERSON"
+    },
+    {
+      "text": "Dietikon",
+      "type": "CITY"
+    },
+    {
+      "text": "Haldimann",
+      "type": "PERSON"
+    },
+    {
+      "text": "CHF 1500",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Swiftload",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 3,
+        "end": 9,
+        "text": "Tobias",
+        "type": "PERSON"
+      },
+      {
+        "start": 16,
+        "end": 21,
+        "text": "Rahul",
+        "type": "PERSON"
+      },
+      {
+        "start": 64,
+        "end": 72,
+        "text": "Dietikon",
+        "type": "CITY"
+      },
+      {
+        "start": 170,
+        "end": 179,
+        "text": "Haldimann",
+        "type": "PERSON"
+      },
+      {
+        "start": 200,
+        "end": 208,
+        "text": "CHF 1500",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 221,
+        "end": 230,
+        "text": "Swiftload",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

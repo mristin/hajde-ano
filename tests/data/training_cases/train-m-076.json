@@ -1,0 +1,211 @@
+{
+  "name": "train-m-076",
+  "description": "Debt collection against a cleaning firm for unpaid final salary, letter to debt collection office, Reinigung. Written by hand, all data is fictional.",
+  "documents": [
+    "Betreibungsamt Bern-Mittelland\nDienststelle Bern\nPoststrasse 25\n3071 Ostermundigen\n\nBetreibungsbegehren\n\nGläubiger: Teklemariam Berhane, Brunnmattstrasse 63, 3007 Bern\nSchuldnerin: Schimmerweiss GmbH, Freiburgstrasse 251, 3018 Bern\n\nForderung: CHF 2'744.85 nebst Zins zu 5 % seit 01.12.2024\nForderungsgrund: Lohn November 2024 (Nachtreinigung Inselspital-Areal, Subunternehmen) gemäss Lohnabrechnung vom 30.11.2024\n\nBitte Zahlungsbefehl zustellen. Einzahlungen auf IBAN CH56 0079 0016 2481 3390 7.\n\nBern, 10. Januar 2025\nT. Berhane"
+  ],
+  "expected": [
+    {
+      "text": "Betreibungsamt Bern-Mittelland",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "Poststrasse 25",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "3071",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Ostermundigen",
+      "type": "CITY"
+    },
+    {
+      "text": "Teklemariam Berhane",
+      "type": "PERSON"
+    },
+    {
+      "text": "Brunnmattstrasse 63",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "3007",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Bern",
+      "type": "CITY"
+    },
+    {
+      "text": "Schimmerweiss GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Freiburgstrasse 251",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "3018",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "CHF 2'744.85",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "01.12.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "November 2024",
+      "type": "DATE"
+    },
+    {
+      "text": "30.11.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "CH56 0079 0016 2481 3390 7",
+      "type": "IBAN"
+    },
+    {
+      "text": "10. Januar 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "T. Berhane",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 30,
+        "text": "Betreibungsamt Bern-Mittelland",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 44,
+        "end": 48,
+        "text": "Bern",
+        "type": "CITY"
+      },
+      {
+        "start": 49,
+        "end": 63,
+        "text": "Poststrasse 25",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 64,
+        "end": 68,
+        "text": "3071",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 69,
+        "end": 82,
+        "text": "Ostermundigen",
+        "type": "CITY"
+      },
+      {
+        "start": 116,
+        "end": 135,
+        "text": "Teklemariam Berhane",
+        "type": "PERSON"
+      },
+      {
+        "start": 137,
+        "end": 156,
+        "text": "Brunnmattstrasse 63",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 158,
+        "end": 162,
+        "text": "3007",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 163,
+        "end": 167,
+        "text": "Bern",
+        "type": "CITY"
+      },
+      {
+        "start": 181,
+        "end": 199,
+        "text": "Schimmerweiss GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 201,
+        "end": 220,
+        "text": "Freiburgstrasse 251",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 222,
+        "end": 226,
+        "text": "3018",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 227,
+        "end": 231,
+        "text": "Bern",
+        "type": "CITY"
+      },
+      {
+        "start": 244,
+        "end": 256,
+        "text": "CHF 2'744.85",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 280,
+        "end": 290,
+        "text": "01.12.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 313,
+        "end": 326,
+        "text": "November 2024",
+        "type": "DATE"
+      },
+      {
+        "start": 404,
+        "end": 414,
+        "text": "30.11.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 470,
+        "end": 496,
+        "text": "CH56 0079 0016 2481 3390 7",
+        "type": "IBAN"
+      },
+      {
+        "start": 499,
+        "end": 503,
+        "text": "Bern",
+        "type": "CITY"
+      },
+      {
+        "start": 505,
+        "end": 520,
+        "text": "10. Januar 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 521,
+        "end": 531,
+        "text": "T. Berhane",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

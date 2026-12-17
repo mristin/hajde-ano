@@ -1,0 +1,164 @@
+{
+  "name": "train-m-089",
+  "description": "Lettre d'une entreprise de nettoyage refusant la majoration de nuit, et réponse du syndicat, French, Reinigung. Written by hand, all data is fictional.",
+  "documents": [
+    "Nettoyages du Jura SA\nRue de la Préfecture 9\n2800 Delémont\n\nDelémont, le 14 avril 2025\n\nSyndicat Unia Transjurane\nÀ l'att. de Mme Coralie Frossard\n\nConcerne: Mme Mihaela Stanciu\n\nMadame,\n\nMme Stanciu travaille de 20h à 23h30 à l'Hôpital de la Sorne. Ces heures ne constituent pas du travail de nuit au sens de la loi. Aucune majoration n'est donc due.\n\nMeilleures salutations\nJean-Daniel Voirol, directeur",
+    "Monsieur Voirol,\n\nSelon les relevés de pointage que nous avons reçus, Mme Stanciu termine régulièrement après 23h et jusqu'à 00h45. Les heures après 23h sont du travail de nuit. Nous maintenons notre demande de CHF 1'102.40.\n\nCoralie Frossard"
+  ],
+  "expected": [
+    {
+      "text": "Nettoyages du Jura SA",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Rue de la Préfecture 9",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "2800",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Delémont",
+      "type": "CITY"
+    },
+    {
+      "text": "14 avril 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Unia Transjurane",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Coralie Frossard",
+      "type": "PERSON"
+    },
+    {
+      "text": "Mihaela Stanciu",
+      "type": "PERSON"
+    },
+    {
+      "text": "Stanciu",
+      "type": "PERSON"
+    },
+    {
+      "text": "Hôpital de la Sorne",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Jean-Daniel Voirol",
+      "type": "PERSON"
+    },
+    {
+      "text": "Voirol",
+      "type": "PERSON"
+    },
+    {
+      "text": "CHF 1'102.40",
+      "type": "AMOUNT"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 21,
+        "text": "Nettoyages du Jura SA",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 22,
+        "end": 44,
+        "text": "Rue de la Préfecture 9",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 45,
+        "end": 49,
+        "text": "2800",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 50,
+        "end": 58,
+        "text": "Delémont",
+        "type": "CITY"
+      },
+      {
+        "start": 60,
+        "end": 68,
+        "text": "Delémont",
+        "type": "CITY"
+      },
+      {
+        "start": 73,
+        "end": 86,
+        "text": "14 avril 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 97,
+        "end": 113,
+        "text": "Unia Transjurane",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 130,
+        "end": 146,
+        "text": "Coralie Frossard",
+        "type": "PERSON"
+      },
+      {
+        "start": 162,
+        "end": 177,
+        "text": "Mihaela Stanciu",
+        "type": "PERSON"
+      },
+      {
+        "start": 192,
+        "end": 199,
+        "text": "Stanciu",
+        "type": "PERSON"
+      },
+      {
+        "start": 229,
+        "end": 248,
+        "text": "Hôpital de la Sorne",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 376,
+        "end": 394,
+        "text": "Jean-Daniel Voirol",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 9,
+        "end": 15,
+        "text": "Voirol",
+        "type": "PERSON"
+      },
+      {
+        "start": 74,
+        "end": 81,
+        "text": "Stanciu",
+        "type": "PERSON"
+      },
+      {
+        "start": 211,
+        "end": 223,
+        "text": "CHF 1'102.40",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 226,
+        "end": 242,
+        "text": "Coralie Frossard",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

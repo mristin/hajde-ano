@@ -1,0 +1,103 @@
+{
+  "name": "train-f-197",
+  "description": "Gastro e-mail from a Syrian cook at a Ticino lakeside camp restaurant asking about end-of-season holidays, imperfect German. Written by hand, all data is fictional.",
+  "documents": [
+    "Betreff: Frage Ferien\n\nSehr geehrte Frau Crivelli\n\nIch arbeite als Koch im Ristorante Lago Blu in Caslano seit 1. April 2025, die Saison ist fertig am 19. Oktober. Der Chef sagt, in der Saison man kann keine Ferien nehmen und am Ende er bezahlt auch nichts, weil Saisonvertrag. Ist das richtig? Ich habe 24 Wochen gearbeitet.\n\nAusserdem ich wohne im Zimmer vom Restaurant, Via Torrazza 2, und er will dass ich am 20.10. schon raus gehe.\n\nDanke viel mal\nMohammad Nour Al-Halabi\nTel. 076 590 14 28"
+  ],
+  "expected": [
+    {
+      "text": "Crivelli",
+      "type": "PERSON"
+    },
+    {
+      "text": "Ristorante Lago Blu",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Caslano",
+      "type": "CITY"
+    },
+    {
+      "text": "1. April 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "19. Oktober",
+      "type": "DATE"
+    },
+    {
+      "text": "Via Torrazza 2",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "20.10.",
+      "type": "DATE"
+    },
+    {
+      "text": "Mohammad Nour Al-Halabi",
+      "type": "PERSON"
+    },
+    {
+      "text": "076 590 14 28",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 41,
+        "end": 49,
+        "text": "Crivelli",
+        "type": "PERSON"
+      },
+      {
+        "start": 75,
+        "end": 94,
+        "text": "Ristorante Lago Blu",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 98,
+        "end": 105,
+        "text": "Caslano",
+        "type": "CITY"
+      },
+      {
+        "start": 111,
+        "end": 124,
+        "text": "1. April 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 151,
+        "end": 162,
+        "text": "19. Oktober",
+        "type": "DATE"
+      },
+      {
+        "start": 373,
+        "end": 387,
+        "text": "Via Torrazza 2",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 413,
+        "end": 419,
+        "text": "20.10.",
+        "type": "DATE"
+      },
+      {
+        "start": 453,
+        "end": 476,
+        "text": "Mohammad Nour Al-Halabi",
+        "type": "PERSON"
+      },
+      {
+        "start": 482,
+        "end": 495,
+        "text": "076 590 14 28",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

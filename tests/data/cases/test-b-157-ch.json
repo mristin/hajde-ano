@@ -1,0 +1,93 @@
+{
+  "name": "test-b-157-ch",
+  "description": "Employee charged the full sickness insurance premium instead of half, short note, Gastro, Muttenz. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "Bei Snezana Ristovic (Serbin, Buffetangestellte im Café Feldreben, Muttenz) werden seit Juli 2025 «KTG 2,0 %» vom Lohn abgezogen, obwohl die gesamte Prämie der Taggeldversicherung bei der Swica laut Police nur 1,8 % beträgt und nach L-GAV höchstens die Hälfte auf die Mitarbeitenden überwälzt werden darf. Bei einem Lohn von CHF 3'900.– macht das rund CHF 43.– zu viel pro Monat."
+  ],
+  "expected": [
+    {
+      "text": "Snezana Ristovic",
+      "type": "PERSON"
+    },
+    {
+      "text": "Serbin",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Café Feldreben",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Muttenz",
+      "type": "CITY"
+    },
+    {
+      "text": "Juli 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Swica",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "CHF 3'900.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 43.–",
+      "type": "AMOUNT"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 4,
+        "end": 20,
+        "text": "Snezana Ristovic",
+        "type": "PERSON"
+      },
+      {
+        "start": 22,
+        "end": 28,
+        "text": "Serbin",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 51,
+        "end": 65,
+        "text": "Café Feldreben",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 67,
+        "end": 74,
+        "text": "Muttenz",
+        "type": "CITY"
+      },
+      {
+        "start": 88,
+        "end": 97,
+        "text": "Juli 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 188,
+        "end": 193,
+        "text": "Swica",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 325,
+        "end": 336,
+        "text": "CHF 3'900.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 352,
+        "end": 360,
+        "text": "CHF 43.–",
+        "type": "AMOUNT"
+      }
+    ]
+  ]
+}

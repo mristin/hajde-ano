@@ -1,0 +1,133 @@
+{
+  "name": "train-es-0798",
+  "description": "Debt collection threat used as pressure after a worker complained, Reinigung, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Nota de consulta – Unia Zentralschweiz, Zug, 12.06.2025\n\nEl Sr. Edwin Murillo Banguera trabaja como limpiador para FrischWerk Zug AG. Tras reclamar el 05.05.2025 el salario mínimo del CCT de limpieza de Suiza alemana, el empleador le exige de repente la devolución de un «anticipo» de CHF 2'000.– que según el Sr. Murillo nunca recibió, y le ha enviado una orden de pago de la Betreibungsamt Zug (n.º 20253417).\n\nMedidas: presentar Rechtsvorschlag (oposición) dentro de los 10 días, hoy mismo; pedir al empleador prueba del supuesto anticipo; calcular la diferencia salarial (aprox. CHF 1'960.–).\n\nCuenta del cliente para pagos: CH38 0900 0000 6047 1182 5."
+  ],
+  "expected": [
+    {
+      "text": "Unia Zentralschweiz",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Zug",
+      "type": "CITY"
+    },
+    {
+      "text": "12.06.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Edwin Murillo Banguera",
+      "type": "PERSON"
+    },
+    {
+      "text": "FrischWerk Zug AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "05.05.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 2'000.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Murillo",
+      "type": "PERSON"
+    },
+    {
+      "text": "Betreibungsamt Zug",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "20253417",
+      "type": "DEBT_COLLECTION_REF"
+    },
+    {
+      "text": "CHF 1'960.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CH38 0900 0000 6047 1182 5",
+      "type": "IBAN"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 19,
+        "end": 38,
+        "text": "Unia Zentralschweiz",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 40,
+        "end": 43,
+        "text": "Zug",
+        "type": "CITY"
+      },
+      {
+        "start": 45,
+        "end": 55,
+        "text": "12.06.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 64,
+        "end": 86,
+        "text": "Edwin Murillo Banguera",
+        "type": "PERSON"
+      },
+      {
+        "start": 115,
+        "end": 132,
+        "text": "FrischWerk Zug AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 151,
+        "end": 161,
+        "text": "05.05.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 285,
+        "end": 296,
+        "text": "CHF 2'000.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 314,
+        "end": 321,
+        "text": "Murillo",
+        "type": "PERSON"
+      },
+      {
+        "start": 377,
+        "end": 395,
+        "text": "Betreibungsamt Zug",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 401,
+        "end": 409,
+        "text": "20253417",
+        "type": "DEBT_COLLECTION_REF"
+      },
+      {
+        "start": 583,
+        "end": 594,
+        "text": "CHF 1'960.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 629,
+        "end": 655,
+        "text": "CH38 0900 0000 6047 1182 5",
+        "type": "IBAN"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "name": "train-es-0067",
+  "description": "Very short SMS from a cleaner asking about a wage deduction for a broken vase, private household, Reinigung, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Sra. Elena buenas, la señora Oberholzer me quiere descontar 250 francos por un jarrón que se cayó cuando limpiaba. Tengo que pagar? Gracias, Marisol"
+  ],
+  "expected": [
+    {
+      "text": "Elena",
+      "type": "PERSON"
+    },
+    {
+      "text": "Oberholzer",
+      "type": "PERSON"
+    },
+    {
+      "text": "250 francos",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Marisol",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 5,
+        "end": 10,
+        "text": "Elena",
+        "type": "PERSON"
+      },
+      {
+        "start": 29,
+        "end": 39,
+        "text": "Oberholzer",
+        "type": "PERSON"
+      },
+      {
+        "start": 60,
+        "end": 71,
+        "text": "250 francos",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 141,
+        "end": 148,
+        "text": "Marisol",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

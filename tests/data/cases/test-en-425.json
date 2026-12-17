@@ -1,0 +1,213 @@
+{
+  "name": "test-en-425",
+  "description": "Three documents: complaint to cantonal labour office about unlicensed agency, office reply, counsellor note, English. Written by hand, all data is fictional.",
+  "documents": [
+    "To: Amt für Wirtschaft und Arbeit, Kanton Zürich, Arbeitsmarktaufsicht\n\nZürich, 11 August 2025\n\nComplaint against Quickhands Services GmbH, Dübendorf\n\nWe are writing on behalf of four workers from India and Bangladesh. They were hired by Quickhands Services GmbH and placed at the hotel laundry of Wäscherei Glattal AG. Quickhands has, as far as we know, no licence for staff leasing. The workers were paid in cash, CHF 17 per hour, without payslips.\n\nOne of them, Mr Mohammad Shafiqul Islam, can be contacted through our office.\n\nKind regards\nKatharina Bodmer, Netzwerk Faire Arbeit Glatttal",
+    "Dear Ms Bodmer,\n\nThank you for your report, which we have registered under number AMA-2025-1904. We will check the matter. For reasons of data protection, we cannot inform you about the outcome.\n\nAmt für Wirtschaft und Arbeit",
+    "Note KB, 03.09.2025: Mr Islam says Quickhands now pays by bank transfer and has issued payslips for August. Probably the inspection happened."
+  ],
+  "expected": [
+    {
+      "text": "Amt für Wirtschaft und Arbeit",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "Zürich",
+      "type": "CITY"
+    },
+    {
+      "text": "11 August 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Quickhands Services GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Dübendorf",
+      "type": "CITY"
+    },
+    {
+      "text": "India",
+      "type": "COUNTRY"
+    },
+    {
+      "text": "Bangladesh",
+      "type": "COUNTRY"
+    },
+    {
+      "text": "Wäscherei Glattal AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Quickhands",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "CHF 17",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Mohammad Shafiqul Islam",
+      "type": "PERSON"
+    },
+    {
+      "text": "Katharina Bodmer",
+      "type": "PERSON"
+    },
+    {
+      "text": "Netzwerk Faire Arbeit Glatttal",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Bodmer",
+      "type": "PERSON"
+    },
+    {
+      "text": "AMA-2025-1904",
+      "type": "CASE_NUMBER"
+    },
+    {
+      "text": "03.09.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Islam",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 4,
+        "end": 33,
+        "text": "Amt für Wirtschaft und Arbeit",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 42,
+        "end": 48,
+        "text": "Zürich",
+        "type": "CITY"
+      },
+      {
+        "start": 72,
+        "end": 78,
+        "text": "Zürich",
+        "type": "CITY"
+      },
+      {
+        "start": 80,
+        "end": 94,
+        "text": "11 August 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 114,
+        "end": 138,
+        "text": "Quickhands Services GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 140,
+        "end": 149,
+        "text": "Dübendorf",
+        "type": "CITY"
+      },
+      {
+        "start": 197,
+        "end": 202,
+        "text": "India",
+        "type": "COUNTRY"
+      },
+      {
+        "start": 207,
+        "end": 217,
+        "text": "Bangladesh",
+        "type": "COUNTRY"
+      },
+      {
+        "start": 238,
+        "end": 262,
+        "text": "Quickhands Services GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 298,
+        "end": 318,
+        "text": "Wäscherei Glattal AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 320,
+        "end": 330,
+        "text": "Quickhands",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 416,
+        "end": 422,
+        "text": "CHF 17",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 468,
+        "end": 491,
+        "text": "Mohammad Shafiqul Islam",
+        "type": "PERSON"
+      },
+      {
+        "start": 544,
+        "end": 560,
+        "text": "Katharina Bodmer",
+        "type": "PERSON"
+      },
+      {
+        "start": 562,
+        "end": 592,
+        "text": "Netzwerk Faire Arbeit Glatttal",
+        "type": "ORGANIZATION"
+      }
+    ],
+    [
+      {
+        "start": 8,
+        "end": 14,
+        "text": "Bodmer",
+        "type": "PERSON"
+      },
+      {
+        "start": 82,
+        "end": 95,
+        "text": "AMA-2025-1904",
+        "type": "CASE_NUMBER"
+      },
+      {
+        "start": 196,
+        "end": 225,
+        "text": "Amt für Wirtschaft und Arbeit",
+        "type": "GOVERNMENT_AGENCY"
+      }
+    ],
+    [
+      {
+        "start": 9,
+        "end": 19,
+        "text": "03.09.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 24,
+        "end": 29,
+        "text": "Islam",
+        "type": "PERSON"
+      },
+      {
+        "start": 35,
+        "end": 45,
+        "text": "Quickhands",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

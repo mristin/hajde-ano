@@ -1,0 +1,73 @@
+{
+  "name": "train-en-0795",
+  "description": "Short SMS from a courier to a union contact about being shouted at and isolated by the dispatcher, Logistik, English. Written by hand, all data is fictional.",
+  "documents": [
+    "hi mr Odermatt its kayode. dispatcher Lüthi again screaming at me in front of all drivers today, call me 'lazy african'. since my complaint he gives me only the long tours to Glarus and nobody talk to me in break room. i have the voice record from 06.05. can i send u? 079 558 02 71"
+  ],
+  "expected": [
+    {
+      "text": "Odermatt",
+      "type": "PERSON"
+    },
+    {
+      "text": "kayode",
+      "type": "PERSON"
+    },
+    {
+      "text": "Lüthi",
+      "type": "PERSON"
+    },
+    {
+      "text": "Glarus",
+      "type": "CITY"
+    },
+    {
+      "text": "06.05.",
+      "type": "DATE"
+    },
+    {
+      "text": "079 558 02 71",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 6,
+        "end": 14,
+        "text": "Odermatt",
+        "type": "PERSON"
+      },
+      {
+        "start": 19,
+        "end": 25,
+        "text": "kayode",
+        "type": "PERSON"
+      },
+      {
+        "start": 38,
+        "end": 43,
+        "text": "Lüthi",
+        "type": "PERSON"
+      },
+      {
+        "start": 175,
+        "end": 181,
+        "text": "Glarus",
+        "type": "CITY"
+      },
+      {
+        "start": 248,
+        "end": 254,
+        "text": "06.05.",
+        "type": "DATE"
+      },
+      {
+        "start": 269,
+        "end": 282,
+        "text": "079 558 02 71",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

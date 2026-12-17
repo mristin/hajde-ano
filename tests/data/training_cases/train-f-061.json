@@ -1,0 +1,256 @@
+{
+  "name": "train-f-061",
+  "description": "Hotel in Adelboden ends the contract of a Filipino housekeeper early, e-mail and her reply in English, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "Von: hr@wildstrubel-lodge.ch\nAn: maricel.dagohoy@yahoo.com\nDatum: 09.03.2026\nBetreff: Saisonende\n\nLiebe Maricel\n\nWegen der schlechten Schneelage schliessen wir das Haus bereits am 22. März 2026 statt wie geplant am 19. April 2026. Dein Arbeitsvertrag endet deshalb ebenfalls am 22. März. Das Zimmer im Personalhaus Hörnli muss bis zum 24. März geräumt und abgegeben sein.\n\nDanke für deinen Einsatz!\nSandra Bärtschi\nHR, Wildstrubel Lodge AG, Dorfstrasse 50, 3715 Adelboden",
+    "Dear Ms Bärtschi\n\nI am sorry but my contract says until 19 April, it is a fixed contract for the season. I cannot just stop, I send money home to my family in Cebu every month. I asked Ms Lorena from Unia and she says you have to pay the salary until the end of the contract, CHF 3'950 for April too. Also where should I sleep from 24 March? My flight is booked for 21 April.\n\nThank you for your understanding\nMaricel Dagohoy\n+41 78 664 20 91"
+  ],
+  "expected": [
+    {
+      "text": "hr@wildstrubel-lodge.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "maricel.dagohoy@yahoo.com",
+      "type": "EMAIL"
+    },
+    {
+      "text": "09.03.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Maricel",
+      "type": "PERSON"
+    },
+    {
+      "text": "22. März 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "19. April 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "22. März",
+      "type": "DATE"
+    },
+    {
+      "text": "Personalhaus Hörnli",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "24. März",
+      "type": "DATE"
+    },
+    {
+      "text": "Sandra Bärtschi",
+      "type": "PERSON"
+    },
+    {
+      "text": "Wildstrubel Lodge AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Dorfstrasse 50",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "3715",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Adelboden",
+      "type": "CITY"
+    },
+    {
+      "text": "Bärtschi",
+      "type": "PERSON"
+    },
+    {
+      "text": "19 April",
+      "type": "DATE"
+    },
+    {
+      "text": "Cebu",
+      "type": "CITY"
+    },
+    {
+      "text": "Lorena",
+      "type": "PERSON"
+    },
+    {
+      "text": "Unia",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "CHF 3'950",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "24 March",
+      "type": "DATE"
+    },
+    {
+      "text": "21 April",
+      "type": "DATE"
+    },
+    {
+      "text": "Maricel Dagohoy",
+      "type": "PERSON"
+    },
+    {
+      "text": "+41 78 664 20 91",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 5,
+        "end": 28,
+        "text": "hr@wildstrubel-lodge.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 33,
+        "end": 58,
+        "text": "maricel.dagohoy@yahoo.com",
+        "type": "EMAIL"
+      },
+      {
+        "start": 66,
+        "end": 76,
+        "text": "09.03.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 104,
+        "end": 111,
+        "text": "Maricel",
+        "type": "PERSON"
+      },
+      {
+        "start": 180,
+        "end": 193,
+        "text": "22. März 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 215,
+        "end": 229,
+        "text": "19. April 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 278,
+        "end": 286,
+        "text": "22. März",
+        "type": "DATE"
+      },
+      {
+        "start": 302,
+        "end": 321,
+        "text": "Personalhaus Hörnli",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 335,
+        "end": 343,
+        "text": "24. März",
+        "type": "DATE"
+      },
+      {
+        "start": 399,
+        "end": 414,
+        "text": "Sandra Bärtschi",
+        "type": "PERSON"
+      },
+      {
+        "start": 419,
+        "end": 439,
+        "text": "Wildstrubel Lodge AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 441,
+        "end": 455,
+        "text": "Dorfstrasse 50",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 457,
+        "end": 461,
+        "text": "3715",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 462,
+        "end": 471,
+        "text": "Adelboden",
+        "type": "CITY"
+      }
+    ],
+    [
+      {
+        "start": 8,
+        "end": 16,
+        "text": "Bärtschi",
+        "type": "PERSON"
+      },
+      {
+        "start": 56,
+        "end": 64,
+        "text": "19 April",
+        "type": "DATE"
+      },
+      {
+        "start": 159,
+        "end": 163,
+        "text": "Cebu",
+        "type": "CITY"
+      },
+      {
+        "start": 188,
+        "end": 194,
+        "text": "Lorena",
+        "type": "PERSON"
+      },
+      {
+        "start": 200,
+        "end": 204,
+        "text": "Unia",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 276,
+        "end": 285,
+        "text": "CHF 3'950",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 332,
+        "end": 340,
+        "text": "24 March",
+        "type": "DATE"
+      },
+      {
+        "start": 366,
+        "end": 374,
+        "text": "21 April",
+        "type": "DATE"
+      },
+      {
+        "start": 410,
+        "end": 425,
+        "text": "Maricel Dagohoy",
+        "type": "PERSON"
+      },
+      {
+        "start": 426,
+        "end": 442,
+        "text": "+41 78 664 20 91",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

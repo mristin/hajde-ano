@@ -1,0 +1,107 @@
+{
+  "name": "test-en-252",
+  "description": "WhatsApp from a cleaner fired during sick leave, imperfect English, Reinigung. Written by hand, all data is fictional.",
+  "documents": [
+    "[17.02.25, 07:42] Marites: hi ms. Odermatt sorry to disturb. i am still sick with doctor paper until 28 feb but today i get letter from Brightway Facility Services they fire me. they say end of march. is this allowed?? i work there 3 years\n[17.02.25, 07:44] Marites: my boss Mr Gisler say I am not reliable because I am sick many times\n[17.02.25, 08:15] Seraina Odermatt: Good morning Marites. During the first year of illness after year 2-5 of service you are protected for 90 days. If the letter came while you are still in this period, the notice is void. Please send me a photo of the letter and the medical certificate. I will call you at 11."
+  ],
+  "expected": [
+    {
+      "text": "17.02.25",
+      "type": "DATE"
+    },
+    {
+      "text": "Marites",
+      "type": "PERSON"
+    },
+    {
+      "text": "Odermatt",
+      "type": "PERSON"
+    },
+    {
+      "text": "28 feb",
+      "type": "DATE"
+    },
+    {
+      "text": "Brightway Facility Services",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Gisler",
+      "type": "PERSON"
+    },
+    {
+      "text": "Seraina Odermatt",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 1,
+        "end": 9,
+        "text": "17.02.25",
+        "type": "DATE"
+      },
+      {
+        "start": 18,
+        "end": 25,
+        "text": "Marites",
+        "type": "PERSON"
+      },
+      {
+        "start": 34,
+        "end": 42,
+        "text": "Odermatt",
+        "type": "PERSON"
+      },
+      {
+        "start": 101,
+        "end": 107,
+        "text": "28 feb",
+        "type": "DATE"
+      },
+      {
+        "start": 136,
+        "end": 163,
+        "text": "Brightway Facility Services",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 241,
+        "end": 249,
+        "text": "17.02.25",
+        "type": "DATE"
+      },
+      {
+        "start": 258,
+        "end": 265,
+        "text": "Marites",
+        "type": "PERSON"
+      },
+      {
+        "start": 278,
+        "end": 284,
+        "text": "Gisler",
+        "type": "PERSON"
+      },
+      {
+        "start": 337,
+        "end": 345,
+        "text": "17.02.25",
+        "type": "DATE"
+      },
+      {
+        "start": 354,
+        "end": 370,
+        "text": "Seraina Odermatt",
+        "type": "PERSON"
+      },
+      {
+        "start": 385,
+        "end": 392,
+        "text": "Marites",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "name": "test-e-074",
+  "description": "Text message from a cleaning boss who misspells the worker's name, Reinigung. Written by hand, all data is fictional.",
+  "documents": [
+    "SMS von Herrn Kurt Brügger (Brügger Hauswartungen, Langenthal) an Frau Shqipe Morina, 18.3.26: „Frau Morinna ab morgen nicht mehr kommen. Lohn März gibts wenn schlüssel zurück. K.B.“\n\nFrau Morina (Kosovarin, seit 2019 bei der Firma) hat keinen schriftlichen Vertrag und wurde nie über Kündigungsfristen informiert. Sie ist im 7. Dienstjahr."
+  ],
+  "expected": [
+    {
+      "text": "Kurt Brügger",
+      "type": "PERSON"
+    },
+    {
+      "text": "Brügger Hauswartungen",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Langenthal",
+      "type": "CITY"
+    },
+    {
+      "text": "Shqipe Morina",
+      "type": "PERSON"
+    },
+    {
+      "text": "18.3.26",
+      "type": "DATE"
+    },
+    {
+      "text": "Morinna",
+      "type": "PERSON"
+    },
+    {
+      "text": "K.B.",
+      "type": "PERSON"
+    },
+    {
+      "text": "Morina",
+      "type": "PERSON"
+    },
+    {
+      "text": "Kosovarin",
+      "type": "NATIONALITY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 14,
+        "end": 26,
+        "text": "Kurt Brügger",
+        "type": "PERSON"
+      },
+      {
+        "start": 28,
+        "end": 49,
+        "text": "Brügger Hauswartungen",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 51,
+        "end": 61,
+        "text": "Langenthal",
+        "type": "CITY"
+      },
+      {
+        "start": 71,
+        "end": 84,
+        "text": "Shqipe Morina",
+        "type": "PERSON"
+      },
+      {
+        "start": 86,
+        "end": 93,
+        "text": "18.3.26",
+        "type": "DATE"
+      },
+      {
+        "start": 101,
+        "end": 108,
+        "text": "Morinna",
+        "type": "PERSON"
+      },
+      {
+        "start": 177,
+        "end": 181,
+        "text": "K.B.",
+        "type": "PERSON"
+      },
+      {
+        "start": 189,
+        "end": 195,
+        "text": "Morina",
+        "type": "PERSON"
+      },
+      {
+        "start": 197,
+        "end": 206,
+        "text": "Kosovarin",
+        "type": "NATIONALITY"
+      }
+    ]
+  ]
+}

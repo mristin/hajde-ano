@@ -1,0 +1,209 @@
+{
+  "name": "train-es-0655-ch",
+  "description": "Request to sublet a flat refused by the agency, e-mail, translated reply and tenant association note, tenancy, Spanish. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "Asunto: Solicitud de subarriendo – Avenue de Morges 52, apt. 41, 1004 Lausanne\n\nEstimada Sra. Favre:\nLe escribo como inquilina del piso arriba indicado (contrato n.º 4471.02.118). Del 1 de febrero al 31 de julio de 2025 estaré en Medellín para acompañar el tratamiento de mi madre. Quisiera subarrendar el piso amueblado a una colega, la Sra. Lucia Barrantes, por el mismo alquiler de CHF 1'295.– con cargos. Le adjunto su contrato de trabajo y una copia de su permiso.\n\nAtentamente,\nMariana Echeverri Gil\nmariana.echeverri@bluewin.ch / 076 330 18 54",
+    "Respuesta de la Régie du Grand-Pont SA del 14.01.2025 (traducida del francés): Señora, rechazamos el subarriendo porque no conocemos a la persona propuesta. Le recordamos que un subarriendo sin autorización puede dar lugar a la rescisión del contrato. C. Favre",
+    "Nota ASLOCA Lausanne: el rechazo no tiene un motivo válido según el art. 262 CO. La Sra. Echeverri puede insistir; aconsejo una segunda carta con los datos completos de la Sra. Barrantes y la duración exacta."
+  ],
+  "expected": [
+    {
+      "text": "Avenue de Morges 52",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "1004",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Lausanne",
+      "type": "CITY"
+    },
+    {
+      "text": "Favre",
+      "type": "PERSON"
+    },
+    {
+      "text": "4471.02.118",
+      "type": "CUSTOMER_NUMBER"
+    },
+    {
+      "text": "1 de febrero",
+      "type": "DATE"
+    },
+    {
+      "text": "31 de julio de 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Medellín",
+      "type": "CITY"
+    },
+    {
+      "text": "Lucia Barrantes",
+      "type": "PERSON"
+    },
+    {
+      "text": "CHF 1'295.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Mariana Echeverri Gil",
+      "type": "PERSON"
+    },
+    {
+      "text": "mariana.echeverri@bluewin.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "076 330 18 54",
+      "type": "PHONE"
+    },
+    {
+      "text": "Régie du Grand-Pont SA",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "14.01.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "C. Favre",
+      "type": "PERSON"
+    },
+    {
+      "text": "ASLOCA Lausanne",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Echeverri",
+      "type": "PERSON"
+    },
+    {
+      "text": "Barrantes",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 35,
+        "end": 54,
+        "text": "Avenue de Morges 52",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 65,
+        "end": 69,
+        "text": "1004",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 70,
+        "end": 78,
+        "text": "Lausanne",
+        "type": "CITY"
+      },
+      {
+        "start": 94,
+        "end": 99,
+        "text": "Favre",
+        "type": "PERSON"
+      },
+      {
+        "start": 166,
+        "end": 177,
+        "text": "4471.02.118",
+        "type": "CUSTOMER_NUMBER"
+      },
+      {
+        "start": 184,
+        "end": 196,
+        "text": "1 de febrero",
+        "type": "DATE"
+      },
+      {
+        "start": 200,
+        "end": 219,
+        "text": "31 de julio de 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 230,
+        "end": 238,
+        "text": "Medellín",
+        "type": "CITY"
+      },
+      {
+        "start": 343,
+        "end": 358,
+        "text": "Lucia Barrantes",
+        "type": "PERSON"
+      },
+      {
+        "start": 385,
+        "end": 396,
+        "text": "CHF 1'295.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 484,
+        "end": 505,
+        "text": "Mariana Echeverri Gil",
+        "type": "PERSON"
+      },
+      {
+        "start": 506,
+        "end": 534,
+        "text": "mariana.echeverri@bluewin.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 537,
+        "end": 550,
+        "text": "076 330 18 54",
+        "type": "PHONE"
+      }
+    ],
+    [
+      {
+        "start": 16,
+        "end": 38,
+        "text": "Régie du Grand-Pont SA",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 43,
+        "end": 53,
+        "text": "14.01.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 252,
+        "end": 260,
+        "text": "C. Favre",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 5,
+        "end": 20,
+        "text": "ASLOCA Lausanne",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 89,
+        "end": 98,
+        "text": "Echeverri",
+        "type": "PERSON"
+      },
+      {
+        "start": 177,
+        "end": 186,
+        "text": "Barrantes",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

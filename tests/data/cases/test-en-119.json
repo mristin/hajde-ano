@@ -1,0 +1,134 @@
+{
+  "name": "test-en-119",
+  "description": "Warehouse rejects a claim for travel time between two sites, with union note, Logistik, English. Written by hand, all data is fictional.",
+  "documents": [
+    "Lagerhaus Gotthardpost AG\nErstfeld, 8 January 2025\n\nDear Mr Gisler,\n\nWe refer to your letter concerning Ms Nomvula Sithole-Mabaso. Her claim for unpaid travel time between our sites in Erstfeld and Altdorf is rejected. Employees who change sites during the shift do so voluntarily and at their own convenience. The company van is available to them free of charge.\n\nKind regards\nIwan Arnold, Managing Director",
+    "Note Gisler, 13.01.2025: Nomvula says the shift plan orders her to Altdorf after the lunch break, it is not voluntary. Travel ordered by the employer is working time. Ask for shift plans Oct–Dec. If no payment by end of January, application to the Schlichtungsbehörde Uri."
+  ],
+  "expected": [
+    {
+      "text": "Lagerhaus Gotthardpost AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Erstfeld",
+      "type": "CITY"
+    },
+    {
+      "text": "8 January 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Gisler",
+      "type": "PERSON"
+    },
+    {
+      "text": "Nomvula Sithole-Mabaso",
+      "type": "PERSON"
+    },
+    {
+      "text": "Altdorf",
+      "type": "CITY"
+    },
+    {
+      "text": "Iwan Arnold",
+      "type": "PERSON"
+    },
+    {
+      "text": "13.01.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Nomvula",
+      "type": "PERSON"
+    },
+    {
+      "text": "Schlichtungsbehörde Uri",
+      "type": "GOVERNMENT_AGENCY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 25,
+        "text": "Lagerhaus Gotthardpost AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 26,
+        "end": 34,
+        "text": "Erstfeld",
+        "type": "CITY"
+      },
+      {
+        "start": 36,
+        "end": 50,
+        "text": "8 January 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 60,
+        "end": 66,
+        "text": "Gisler",
+        "type": "PERSON"
+      },
+      {
+        "start": 107,
+        "end": 129,
+        "text": "Nomvula Sithole-Mabaso",
+        "type": "PERSON"
+      },
+      {
+        "start": 185,
+        "end": 193,
+        "text": "Erstfeld",
+        "type": "CITY"
+      },
+      {
+        "start": 198,
+        "end": 205,
+        "text": "Altdorf",
+        "type": "CITY"
+      },
+      {
+        "start": 378,
+        "end": 389,
+        "text": "Iwan Arnold",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 5,
+        "end": 11,
+        "text": "Gisler",
+        "type": "PERSON"
+      },
+      {
+        "start": 13,
+        "end": 23,
+        "text": "13.01.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 25,
+        "end": 32,
+        "text": "Nomvula",
+        "type": "PERSON"
+      },
+      {
+        "start": 67,
+        "end": 74,
+        "text": "Altdorf",
+        "type": "CITY"
+      },
+      {
+        "start": 248,
+        "end": 271,
+        "text": "Schlichtungsbehörde Uri",
+        "type": "GOVERNMENT_AGENCY"
+      }
+    ]
+  ]
+}

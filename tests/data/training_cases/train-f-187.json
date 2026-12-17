@@ -1,0 +1,122 @@
+{
+  "name": "train-f-187",
+  "description": "Employment certificate dispute: reference letter draft from Engadin hotel and worker's comment, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "ARBEITSZEUGNIS (Entwurf)\n\nFrau Nimmi Rajapaksha, geboren am 23.05.1995, war vom 15. Juni 2024 bis 15. Oktober 2024 als Zimmermädchen im Hotel Margna Sils AG tätig. Sie erledigte die ihr übertragenen Arbeiten im Grossen und Ganzen zu unserer Zufriedenheit. Ihr Verhalten gegenüber Vorgesetzten war korrekt.\n\nSils Maria, 20.10.2024\nHotel Margna Sils AG\nLuzia Clavadetscher, Hausdame",
+    "Hallo Frau Gubser, das ist das Zeugnis. «Im Grossen und Ganzen» ist doch schlecht? Ich hatte nie Probleme. Ich glaube es ist weil ich die Überstunden reklamiert habe. Nimmi"
+  ],
+  "expected": [
+    {
+      "text": "Nimmi Rajapaksha",
+      "type": "PERSON"
+    },
+    {
+      "text": "23.05.1995",
+      "type": "DATE_OF_BIRTH"
+    },
+    {
+      "text": "15. Juni 2024",
+      "type": "DATE"
+    },
+    {
+      "text": "15. Oktober 2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Hotel Margna Sils AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Sils Maria",
+      "type": "CITY"
+    },
+    {
+      "text": "20.10.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Luzia Clavadetscher",
+      "type": "PERSON"
+    },
+    {
+      "text": "Gubser",
+      "type": "PERSON"
+    },
+    {
+      "text": "Nimmi",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 31,
+        "end": 47,
+        "text": "Nimmi Rajapaksha",
+        "type": "PERSON"
+      },
+      {
+        "start": 60,
+        "end": 70,
+        "text": "23.05.1995",
+        "type": "DATE_OF_BIRTH"
+      },
+      {
+        "start": 80,
+        "end": 93,
+        "text": "15. Juni 2024",
+        "type": "DATE"
+      },
+      {
+        "start": 98,
+        "end": 114,
+        "text": "15. Oktober 2024",
+        "type": "DATE"
+      },
+      {
+        "start": 136,
+        "end": 156,
+        "text": "Hotel Margna Sils AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 307,
+        "end": 317,
+        "text": "Sils Maria",
+        "type": "CITY"
+      },
+      {
+        "start": 319,
+        "end": 329,
+        "text": "20.10.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 330,
+        "end": 350,
+        "text": "Hotel Margna Sils AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 351,
+        "end": 370,
+        "text": "Luzia Clavadetscher",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 11,
+        "end": 17,
+        "text": "Gubser",
+        "type": "PERSON"
+      },
+      {
+        "start": 167,
+        "end": 172,
+        "text": "Nimmi",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

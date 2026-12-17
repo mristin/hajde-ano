@@ -1,0 +1,156 @@
+{
+  "name": "train-es-0895-ch",
+  "description": "E-mail from a fruit farm to a Peruvian harvest worker about deductions for meals and transport, with the counsellor's reply, agriculture, Spanish. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "De: buero@obsthof-thurgauerland.ch\nPara: r.huaman.quispe@outlook.com\nFecha: 28.08.2025\nAsunto: Su liquidación de agosto\n\nSr. Huaman:\n\nLe adjuntamos la liquidación de agosto. Del salario bruto de CHF 3'420.– se descuentan CHF 380.– por comidas y CHF 120.– por el transporte al campo. Esto está en su contrato.\n\nSaludos,\nObsthof Thurgauerland GmbH, Martina Vögeli",
+    "Respuesta de la consejera (Arbeiterinnen- und Arbeiterhilfswerk, 30.08.2025):\n\nEstimado Rubén, el contrato no dice nada sobre el transporte; el trayecto al campo es tiempo de trabajo y no se le puede cobrar. Las comidas sí pueden descontarse, pero solo según las tarifas del contrato normal de trabajo agrícola cantonal. Pasa el martes por la oficina de Weinfelden con todos los recibos. Saludos, Lourdes Gavilanes"
+  ],
+  "expected": [
+    {
+      "text": "buero@obsthof-thurgauerland.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "r.huaman.quispe@outlook.com",
+      "type": "EMAIL"
+    },
+    {
+      "text": "28.08.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Huaman",
+      "type": "PERSON"
+    },
+    {
+      "text": "CHF 3'420.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 380.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 120.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Obsthof Thurgauerland GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Martina Vögeli",
+      "type": "PERSON"
+    },
+    {
+      "text": "Arbeiterinnen- und Arbeiterhilfswerk",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "30.08.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Rubén",
+      "type": "PERSON"
+    },
+    {
+      "text": "Weinfelden",
+      "type": "CITY"
+    },
+    {
+      "text": "Lourdes Gavilanes",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 4,
+        "end": 34,
+        "text": "buero@obsthof-thurgauerland.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 41,
+        "end": 68,
+        "text": "r.huaman.quispe@outlook.com",
+        "type": "EMAIL"
+      },
+      {
+        "start": 76,
+        "end": 86,
+        "text": "28.08.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 125,
+        "end": 131,
+        "text": "Huaman",
+        "type": "PERSON"
+      },
+      {
+        "start": 195,
+        "end": 206,
+        "text": "CHF 3'420.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 221,
+        "end": 230,
+        "text": "CHF 380.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 245,
+        "end": 254,
+        "text": "CHF 120.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 319,
+        "end": 345,
+        "text": "Obsthof Thurgauerland GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 347,
+        "end": 361,
+        "text": "Martina Vögeli",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 27,
+        "end": 63,
+        "text": "Arbeiterinnen- und Arbeiterhilfswerk",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 65,
+        "end": 75,
+        "text": "30.08.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 88,
+        "end": 93,
+        "text": "Rubén",
+        "type": "PERSON"
+      },
+      {
+        "start": 354,
+        "end": 364,
+        "text": "Weinfelden",
+        "type": "CITY"
+      },
+      {
+        "start": 397,
+        "end": 414,
+        "text": "Lourdes Gavilanes",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

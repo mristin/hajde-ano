@@ -1,0 +1,158 @@
+{
+  "name": "train-es-0933",
+  "description": "Migration office letter requesting documents for naturalisation and applicant's reply, two documents, cleaning, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Gemeindeverwaltung Ostermundigen – Sección de Naturalizaciones (traducción)\n\nOstermundigen, 06.05.2025\nRef.: NAT-OM-25-014\n\nSra. Yesenia Carvajal Duarte\nBernstrasse 104\n3072 Ostermundigen\n\nPara continuar con su solicitud de naturalización necesitamos hasta el 06.06.2025:\n– confirmación del Servicio Social de que no ha recibido ayuda en los últimos tres años;\n– certificado de la Oficina de Cobros (Betreibungsregisterauszug);\n– prueba de su trabajo actual.\n\nAtentamente\nM. Bühlmann",
+    "Estimada Sra. Bühlmann:\n\nLe envío los documentos. El certificado de Ihr Putzteam Bern GmbH confirma que trabajo allí desde el 15.08.2019. El Sozialdienst me escribió que nunca recibí ayuda. El extracto de deudas está limpio.\n\nSaludos cordiales,\nYesenia Carvajal Duarte, 20.05.2025"
+  ],
+  "expected": [
+    {
+      "text": "Gemeindeverwaltung Ostermundigen",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "Ostermundigen",
+      "type": "CITY"
+    },
+    {
+      "text": "06.05.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "NAT-OM-25-014",
+      "type": "CASE_NUMBER"
+    },
+    {
+      "text": "Yesenia Carvajal Duarte",
+      "type": "PERSON"
+    },
+    {
+      "text": "Bernstrasse 104",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "3072",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "06.06.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "M. Bühlmann",
+      "type": "PERSON"
+    },
+    {
+      "text": "Bühlmann",
+      "type": "PERSON"
+    },
+    {
+      "text": "Ihr Putzteam Bern GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "15.08.2019",
+      "type": "DATE"
+    },
+    {
+      "text": "20.05.2025",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 32,
+        "text": "Gemeindeverwaltung Ostermundigen",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 77,
+        "end": 90,
+        "text": "Ostermundigen",
+        "type": "CITY"
+      },
+      {
+        "start": 92,
+        "end": 102,
+        "text": "06.05.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 109,
+        "end": 122,
+        "text": "NAT-OM-25-014",
+        "type": "CASE_NUMBER"
+      },
+      {
+        "start": 129,
+        "end": 152,
+        "text": "Yesenia Carvajal Duarte",
+        "type": "PERSON"
+      },
+      {
+        "start": 153,
+        "end": 168,
+        "text": "Bernstrasse 104",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 169,
+        "end": 173,
+        "text": "3072",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 174,
+        "end": 187,
+        "text": "Ostermundigen",
+        "type": "CITY"
+      },
+      {
+        "start": 260,
+        "end": 270,
+        "text": "06.06.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 472,
+        "end": 483,
+        "text": "M. Bühlmann",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 14,
+        "end": 22,
+        "text": "Bühlmann",
+        "type": "PERSON"
+      },
+      {
+        "start": 68,
+        "end": 90,
+        "text": "Ihr Putzteam Bern GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 126,
+        "end": 136,
+        "text": "15.08.2019",
+        "type": "DATE"
+      },
+      {
+        "start": 245,
+        "end": 268,
+        "text": "Yesenia Carvajal Duarte",
+        "type": "PERSON"
+      },
+      {
+        "start": 270,
+        "end": 280,
+        "text": "20.05.2025",
+        "type": "DATE"
+      }
+    ]
+  ]
+}

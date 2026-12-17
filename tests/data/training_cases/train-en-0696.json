@@ -1,0 +1,89 @@
+{
+  "name": "train-en-0696",
+  "description": "Couple's complaint about utility costs for unused garden, English letter. Written by hand, all data is fictional.",
+  "documents": [
+    "Dear Sir or Madam,\n\nwe, Mr and Mrs Valdivieso, rent the flat Chemin des Pâquerettes 4 in 1260 Nyon from Gérance Romande du Lac SA. In the service charge statement of 30 November 2024 we are charged CHF 365.– for garden maintenance. Our flat has no access to the garden and the rental contract does not mention it. We ask you to remove this item and to refund the amount, or to deduct it from the January rent.\n\nYours faithfully,\nthe Valdivieso couple"
+  ],
+  "expected": [
+    {
+      "text": "Valdivieso",
+      "type": "FAMILY"
+    },
+    {
+      "text": "Chemin des Pâquerettes 4",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "1260",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Nyon",
+      "type": "CITY"
+    },
+    {
+      "text": "Gérance Romande du Lac SA",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "30 November 2024",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 365.–",
+      "type": "AMOUNT"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 35,
+        "end": 45,
+        "text": "Valdivieso",
+        "type": "FAMILY"
+      },
+      {
+        "start": 61,
+        "end": 85,
+        "text": "Chemin des Pâquerettes 4",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 89,
+        "end": 93,
+        "text": "1260",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 94,
+        "end": 98,
+        "text": "Nyon",
+        "type": "CITY"
+      },
+      {
+        "start": 104,
+        "end": 129,
+        "text": "Gérance Romande du Lac SA",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 166,
+        "end": 182,
+        "text": "30 November 2024",
+        "type": "DATE"
+      },
+      {
+        "start": 198,
+        "end": 207,
+        "text": "CHF 365.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 433,
+        "end": 443,
+        "text": "Valdivieso",
+        "type": "FAMILY"
+      }
+    ]
+  ]
+}

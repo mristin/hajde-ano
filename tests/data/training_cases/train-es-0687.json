@@ -1,0 +1,53 @@
+{
+  "name": "train-es-0687",
+  "description": "Very short SMS reminder about a viewing appointment after termination, tenancy, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Recordatorio: visita del piso con posibles nuevos inquilinos el 14.03.2025 a las 18:30. Por favor estar presente o dejar la llave en la portería. Régie Ticino Casa SA, Sig.ra Bernasconi, 091 922 41 08"
+  ],
+  "expected": [
+    {
+      "text": "14.03.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Régie Ticino Casa SA",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Bernasconi",
+      "type": "PERSON"
+    },
+    {
+      "text": "091 922 41 08",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 64,
+        "end": 74,
+        "text": "14.03.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 146,
+        "end": 166,
+        "text": "Régie Ticino Casa SA",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 175,
+        "end": 185,
+        "text": "Bernasconi",
+        "type": "PERSON"
+      },
+      {
+        "start": 187,
+        "end": 200,
+        "text": "091 922 41 08",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

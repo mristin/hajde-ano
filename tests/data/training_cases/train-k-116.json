@@ -1,0 +1,145 @@
+{
+  "name": "train-k-116",
+  "description": "Chat between two colleagues collecting evidence of a supervisor's sexist comments in a warehouse, Swiss German and Portuguese fragments. Written by hand, all data is fictional.",
+  "documents": [
+    "Joana: viste o que o Dani escreveu no grupo?? 😡\nBruna: sim. \"Fraue ghöred id Chuchi nöd as Förderband\"\nJoana: e ontem ele disse à Kübra que só tem contrato porque é bonita\nBruna: Kübra sagt sie got zum Betriebsrat\nJoana: hä? mir händ kei Betriebsrat bi de Logimax\nBruna: denn zur Personalkommission, d Frau Tanja Hürlimann\nJoana: ok ich mach screenshot vom Gruppechat und schick dir. Dani Gisler heisst er oder?\nBruna: ja Daniel Gisler. am 14.5. hät er au no zu mir gseit ich söll lächle"
+  ],
+  "expected": [
+    {
+      "text": "Joana",
+      "type": "PERSON"
+    },
+    {
+      "text": "Dani",
+      "type": "PERSON"
+    },
+    {
+      "text": "Bruna",
+      "type": "PERSON"
+    },
+    {
+      "text": "Kübra",
+      "type": "PERSON"
+    },
+    {
+      "text": "Logimax",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Tanja Hürlimann",
+      "type": "PERSON"
+    },
+    {
+      "text": "Dani Gisler",
+      "type": "PERSON"
+    },
+    {
+      "text": "Daniel Gisler",
+      "type": "PERSON"
+    },
+    {
+      "text": "14.5.",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 5,
+        "text": "Joana",
+        "type": "PERSON"
+      },
+      {
+        "start": 21,
+        "end": 25,
+        "text": "Dani",
+        "type": "PERSON"
+      },
+      {
+        "start": 48,
+        "end": 53,
+        "text": "Bruna",
+        "type": "PERSON"
+      },
+      {
+        "start": 103,
+        "end": 108,
+        "text": "Joana",
+        "type": "PERSON"
+      },
+      {
+        "start": 130,
+        "end": 135,
+        "text": "Kübra",
+        "type": "PERSON"
+      },
+      {
+        "start": 172,
+        "end": 177,
+        "text": "Bruna",
+        "type": "PERSON"
+      },
+      {
+        "start": 179,
+        "end": 184,
+        "text": "Kübra",
+        "type": "PERSON"
+      },
+      {
+        "start": 214,
+        "end": 219,
+        "text": "Joana",
+        "type": "PERSON"
+      },
+      {
+        "start": 256,
+        "end": 263,
+        "text": "Logimax",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 264,
+        "end": 269,
+        "text": "Bruna",
+        "type": "PERSON"
+      },
+      {
+        "start": 307,
+        "end": 322,
+        "text": "Tanja Hürlimann",
+        "type": "PERSON"
+      },
+      {
+        "start": 323,
+        "end": 328,
+        "text": "Joana",
+        "type": "PERSON"
+      },
+      {
+        "start": 384,
+        "end": 395,
+        "text": "Dani Gisler",
+        "type": "PERSON"
+      },
+      {
+        "start": 412,
+        "end": 417,
+        "text": "Bruna",
+        "type": "PERSON"
+      },
+      {
+        "start": 422,
+        "end": 435,
+        "text": "Daniel Gisler",
+        "type": "PERSON"
+      },
+      {
+        "start": 440,
+        "end": 445,
+        "text": "14.5.",
+        "type": "DATE"
+      }
+    ]
+  ]
+}

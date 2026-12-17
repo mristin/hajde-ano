@@ -1,0 +1,214 @@
+{
+  "name": "test-e-056",
+  "description": "Lawyer demands a work certificate and repayment of parcel damage deductions, with the employer's reply, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "Kanzlei Vogt Imhasly, Visp\n\nAn: Paketblitz Wallis GmbH, Herr Silvan Zenhäusern\n\n4. Mai 2026\n\nMandantinnen: Frau Doris Heinzmann und Frau Constanza Arancibia Vera\n\nSehr geehrter Herr Zenhäusern\n\nMeine Mandantinnen waren bis 31. März 2026 als Zustellerinnen für Ihre Firma tätig. Bis heute haben beide trotz mehrfacher Aufforderung kein Arbeitszeugnis erhalten. Zudem haben Sie im letzten Lohn Abzüge für „beschädigte Sendungen“ vorgenommen: bei Frau Heinzmann Fr. 212.–, bei Frau Arancibia Fr. 645.–. Ein Verschulden wurde nie nachgewiesen.\n\nIch ersuche Sie, die Zeugnisse bis 18. Mai 2026 auszustellen und die Abzüge zurückzuerstatten.\n\nFreundliche Grüsse\nMLaw Lara Imhasly",
+    "Paketblitz Wallis GmbH, 12.5.2026\n\nSehr geehrte Frau Imhasly\n\nFrau Arancibia hat in drei Monaten elf Reklamationen verursacht. Wir werden ihr ein ehrliches Zeugnis schreiben. Bei Frau Heinzmann zahlen wir den Abzug zurück. Mehr gibt es nicht.\n\nS. Zenhäusern"
+  ],
+  "expected": [
+    {
+      "text": "Vogt Imhasly",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Visp",
+      "type": "CITY"
+    },
+    {
+      "text": "Paketblitz Wallis GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Silvan Zenhäusern",
+      "type": "PERSON"
+    },
+    {
+      "text": "4. Mai 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Doris Heinzmann",
+      "type": "PERSON"
+    },
+    {
+      "text": "Constanza Arancibia Vera",
+      "type": "PERSON"
+    },
+    {
+      "text": "Zenhäusern",
+      "type": "PERSON"
+    },
+    {
+      "text": "31. März 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Heinzmann",
+      "type": "PERSON"
+    },
+    {
+      "text": "Fr. 212.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Arancibia",
+      "type": "PERSON"
+    },
+    {
+      "text": "Fr. 645.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "18. Mai 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Lara Imhasly",
+      "type": "PERSON"
+    },
+    {
+      "text": "12.5.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Imhasly",
+      "type": "PERSON"
+    },
+    {
+      "text": "S. Zenhäusern",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 8,
+        "end": 20,
+        "text": "Vogt Imhasly",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 22,
+        "end": 26,
+        "text": "Visp",
+        "type": "CITY"
+      },
+      {
+        "start": 32,
+        "end": 54,
+        "text": "Paketblitz Wallis GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 61,
+        "end": 78,
+        "text": "Silvan Zenhäusern",
+        "type": "PERSON"
+      },
+      {
+        "start": 80,
+        "end": 91,
+        "text": "4. Mai 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 112,
+        "end": 127,
+        "text": "Doris Heinzmann",
+        "type": "PERSON"
+      },
+      {
+        "start": 137,
+        "end": 161,
+        "text": "Constanza Arancibia Vera",
+        "type": "PERSON"
+      },
+      {
+        "start": 182,
+        "end": 192,
+        "text": "Zenhäusern",
+        "type": "PERSON"
+      },
+      {
+        "start": 223,
+        "end": 236,
+        "text": "31. März 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 449,
+        "end": 458,
+        "text": "Heinzmann",
+        "type": "PERSON"
+      },
+      {
+        "start": 459,
+        "end": 468,
+        "text": "Fr. 212.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 479,
+        "end": 488,
+        "text": "Arancibia",
+        "type": "PERSON"
+      },
+      {
+        "start": 489,
+        "end": 498,
+        "text": "Fr. 645.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 576,
+        "end": 588,
+        "text": "18. Mai 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 661,
+        "end": 673,
+        "text": "Lara Imhasly",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 0,
+        "end": 22,
+        "text": "Paketblitz Wallis GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 24,
+        "end": 33,
+        "text": "12.5.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 53,
+        "end": 60,
+        "text": "Imhasly",
+        "type": "PERSON"
+      },
+      {
+        "start": 67,
+        "end": 76,
+        "text": "Arancibia",
+        "type": "PERSON"
+      },
+      {
+        "start": 184,
+        "end": 193,
+        "text": "Heinzmann",
+        "type": "PERSON"
+      },
+      {
+        "start": 244,
+        "end": 257,
+        "text": "S. Zenhäusern",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

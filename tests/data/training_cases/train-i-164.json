@@ -1,0 +1,113 @@
+{
+  "name": "train-i-164",
+  "description": "Agency's termination of an assignment by SMS on the first day, French, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "SMS reçu par Mamadou Ndiaye le 12.07.2025 à 15h04:\n\n«Bonjour Mamadou, le client Le Bistrot des Halles nous informe qu'il ne souhaite pas continuer la mission dès demain. Merci de rendre le tablier au chef. Vos heures d'aujourd'hui seront payées. Cordialement, Kelly – FlexiLac Placement, Neuchâtel»\n\nRemarque de la conseillère: la mission était prévue jusqu'au 31.08.2025 selon le contrat de mission. Pendant les trois premiers mois, le délai de congé selon la CCT est de deux jours. Calculer le salaire pour 12.07. et 13.07."
+  ],
+  "expected": [
+    {
+      "text": "Mamadou Ndiaye",
+      "type": "PERSON"
+    },
+    {
+      "text": "12.07.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Mamadou",
+      "type": "PERSON"
+    },
+    {
+      "text": "Le Bistrot des Halles",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Kelly",
+      "type": "PERSON"
+    },
+    {
+      "text": "FlexiLac Placement",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Neuchâtel",
+      "type": "CITY"
+    },
+    {
+      "text": "31.08.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "12.07.",
+      "type": "DATE"
+    },
+    {
+      "text": "13.07.",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 13,
+        "end": 27,
+        "text": "Mamadou Ndiaye",
+        "type": "PERSON"
+      },
+      {
+        "start": 31,
+        "end": 41,
+        "text": "12.07.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 61,
+        "end": 68,
+        "text": "Mamadou",
+        "type": "PERSON"
+      },
+      {
+        "start": 80,
+        "end": 101,
+        "text": "Le Bistrot des Halles",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 260,
+        "end": 265,
+        "text": "Kelly",
+        "type": "PERSON"
+      },
+      {
+        "start": 268,
+        "end": 286,
+        "text": "FlexiLac Placement",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 288,
+        "end": 297,
+        "text": "Neuchâtel",
+        "type": "CITY"
+      },
+      {
+        "start": 361,
+        "end": 371,
+        "text": "31.08.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 509,
+        "end": 515,
+        "text": "12.07.",
+        "type": "DATE"
+      },
+      {
+        "start": 519,
+        "end": 525,
+        "text": "13.07.",
+        "type": "DATE"
+      }
+    ]
+  ]
+}

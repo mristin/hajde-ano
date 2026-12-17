@@ -1,0 +1,95 @@
+{
+  "name": "train-es-0050",
+  "description": "WhatsApp from a hotel breakfast cook to a friend about overtime and a warning letter, Gastro, Spanish with Swiss German words. Written by hand, all data is fictional.",
+  "documents": [
+    "[29.01.25 06:02] Leonel: wey hoy me dieron una Verwarnung por llegar 5 min tarde 🙄\n[29.01.25 06:03] Leonel: y yo q llevo 3 semanas entrando a las 4:30 en vez de las 5:30 para el Frühstück sin q me paguen nada\n[29.01.25 06:10] Abigail Rosales: anota todo en una libreta con fecha y hora, eso me dijeron en el sindicato\n[29.01.25 06:11] Abigail Rosales: y no firmes la Verwarnung si no estás de acuerdo\n[29.01.25 06:12] Leonel: ok. el Hotel Sternen ya me cansó"
+  ],
+  "expected": [
+    {
+      "text": "29.01.25",
+      "type": "DATE"
+    },
+    {
+      "text": "Leonel",
+      "type": "PERSON"
+    },
+    {
+      "text": "Abigail Rosales",
+      "type": "PERSON"
+    },
+    {
+      "text": "Hotel Sternen",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 1,
+        "end": 9,
+        "text": "29.01.25",
+        "type": "DATE"
+      },
+      {
+        "start": 17,
+        "end": 23,
+        "text": "Leonel",
+        "type": "PERSON"
+      },
+      {
+        "start": 84,
+        "end": 92,
+        "text": "29.01.25",
+        "type": "DATE"
+      },
+      {
+        "start": 100,
+        "end": 106,
+        "text": "Leonel",
+        "type": "PERSON"
+      },
+      {
+        "start": 210,
+        "end": 218,
+        "text": "29.01.25",
+        "type": "DATE"
+      },
+      {
+        "start": 226,
+        "end": 241,
+        "text": "Abigail Rosales",
+        "type": "PERSON"
+      },
+      {
+        "start": 319,
+        "end": 327,
+        "text": "29.01.25",
+        "type": "DATE"
+      },
+      {
+        "start": 335,
+        "end": 350,
+        "text": "Abigail Rosales",
+        "type": "PERSON"
+      },
+      {
+        "start": 402,
+        "end": 410,
+        "text": "29.01.25",
+        "type": "DATE"
+      },
+      {
+        "start": 418,
+        "end": 424,
+        "text": "Leonel",
+        "type": "PERSON"
+      },
+      {
+        "start": 433,
+        "end": 446,
+        "text": "Hotel Sternen",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

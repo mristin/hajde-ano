@@ -1,0 +1,111 @@
+{
+  "name": "test-es-225",
+  "description": "Chat between injured worker and her daughter about Suva forms, Reinigung, Spanish with German words. Written by hand, all data is fictional.",
+  "documents": [
+    "Mamá: hija me llego un formulario de la Suva, dice Unfallmeldung UVG y pide mi IBAN\nAndrea: mami no lo llenes tú, eso lo tiene que hacer la firma\nMamá: el Herr Gerber dice que yo tengo que poner los datos del banco\nAndrea: ah ok, eso sí. pon CH93 0076 2011 6238 5295 7\nMamá: y el número de la AHV?\nAndrea: 756.3092.6614.58, está en tu tarjeta del seguro\nMamá: gracias mi amor. y el día del accidente fue el 3 de febrero no?\nAndrea: sí, 03.02.2025, cuando te caíste en el súper de Wohlen"
+  ],
+  "expected": [
+    {
+      "text": "Andrea",
+      "type": "PERSON"
+    },
+    {
+      "text": "Suva",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Gerber",
+      "type": "PERSON"
+    },
+    {
+      "text": "CH93 0076 2011 6238 5295 7",
+      "type": "IBAN"
+    },
+    {
+      "text": "756.3092.6614.58",
+      "type": "SOCIAL_SECURITY_NUMBER"
+    },
+    {
+      "text": "3 de febrero",
+      "type": "DATE"
+    },
+    {
+      "text": "03.02.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Wohlen",
+      "type": "CITY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 40,
+        "end": 44,
+        "text": "Suva",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 84,
+        "end": 90,
+        "text": "Andrea",
+        "type": "PERSON"
+      },
+      {
+        "start": 160,
+        "end": 166,
+        "text": "Gerber",
+        "type": "PERSON"
+      },
+      {
+        "start": 215,
+        "end": 221,
+        "text": "Andrea",
+        "type": "PERSON"
+      },
+      {
+        "start": 242,
+        "end": 268,
+        "text": "CH93 0076 2011 6238 5295 7",
+        "type": "IBAN"
+      },
+      {
+        "start": 298,
+        "end": 304,
+        "text": "Andrea",
+        "type": "PERSON"
+      },
+      {
+        "start": 306,
+        "end": 322,
+        "text": "756.3092.6614.58",
+        "type": "SOCIAL_SECURITY_NUMBER"
+      },
+      {
+        "start": 407,
+        "end": 419,
+        "text": "3 de febrero",
+        "type": "DATE"
+      },
+      {
+        "start": 424,
+        "end": 430,
+        "text": "Andrea",
+        "type": "PERSON"
+      },
+      {
+        "start": 436,
+        "end": 446,
+        "text": "03.02.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 480,
+        "end": 486,
+        "text": "Wohlen",
+        "type": "CITY"
+      }
+    ]
+  ]
+}

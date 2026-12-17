@@ -1,0 +1,121 @@
+{
+  "name": "test-en-294",
+  "description": "Chat between a Kenyan warehouse worker and her sister about being fired after announcing pregnancy, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "Wairimu: sis they fired me 😭\nNjeri: what?? why\nWairimu: told Mr Baumann on monday im pregnant. today HR at Transmont Logistik in Cadenazzo gave me letter, end of contract 31 jan\nNjeri: thats illegal! call the union, Alessia from OCST helped my friend\nWairimu: ok ill call tomorrow 091 820 44 31"
+  ],
+  "expected": [
+    {
+      "text": "Wairimu",
+      "type": "PERSON"
+    },
+    {
+      "text": "Njeri",
+      "type": "PERSON"
+    },
+    {
+      "text": "Baumann",
+      "type": "PERSON"
+    },
+    {
+      "text": "Transmont Logistik",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Cadenazzo",
+      "type": "CITY"
+    },
+    {
+      "text": "31 jan",
+      "type": "DATE"
+    },
+    {
+      "text": "Alessia",
+      "type": "PERSON"
+    },
+    {
+      "text": "OCST",
+      "type": "ORG_ABBREVIATION"
+    },
+    {
+      "text": "091 820 44 31",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 7,
+        "text": "Wairimu",
+        "type": "PERSON"
+      },
+      {
+        "start": 29,
+        "end": 34,
+        "text": "Njeri",
+        "type": "PERSON"
+      },
+      {
+        "start": 47,
+        "end": 54,
+        "text": "Wairimu",
+        "type": "PERSON"
+      },
+      {
+        "start": 64,
+        "end": 71,
+        "text": "Baumann",
+        "type": "PERSON"
+      },
+      {
+        "start": 107,
+        "end": 125,
+        "text": "Transmont Logistik",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 129,
+        "end": 138,
+        "text": "Cadenazzo",
+        "type": "CITY"
+      },
+      {
+        "start": 171,
+        "end": 177,
+        "text": "31 jan",
+        "type": "DATE"
+      },
+      {
+        "start": 178,
+        "end": 183,
+        "text": "Njeri",
+        "type": "PERSON"
+      },
+      {
+        "start": 216,
+        "end": 223,
+        "text": "Alessia",
+        "type": "PERSON"
+      },
+      {
+        "start": 229,
+        "end": 233,
+        "text": "OCST",
+        "type": "ORG_ABBREVIATION"
+      },
+      {
+        "start": 251,
+        "end": 258,
+        "text": "Wairimu",
+        "type": "PERSON"
+      },
+      {
+        "start": 281,
+        "end": 294,
+        "text": "091 820 44 31",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

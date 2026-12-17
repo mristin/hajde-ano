@@ -1,0 +1,117 @@
+{
+  "name": "train-en-0416",
+  "description": "Chat between two union colleagues about a client's missing BVG pension contributions, English. Written by hand, all data is fictional.",
+  "documents": [
+    "Leonie: hey, quick q. Ms Oyelaran (the one from Allround Temp in Wil) says no BVG was deducted at all in 2024 although she earned over the threshold\nLeonie: she had about CHF 29,800 for the year\nMatthias: then the agency had to insure her from the 3rd month of the assignment, under the GAV even earlier. Ask her for the pension fund statement\nLeonie: she never got one. agency says she was \"below the minimum\"\nMatthias: ok then write to the Stiftung Auffangeinrichtung BVG and ask if she's registered anywhere. her AHV no. is enough\nLeonie: 756.9031.6620.44, sending it now"
+  ],
+  "expected": [
+    {
+      "text": "Leonie",
+      "type": "PERSON"
+    },
+    {
+      "text": "Oyelaran",
+      "type": "PERSON"
+    },
+    {
+      "text": "Allround Temp",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Wil",
+      "type": "CITY"
+    },
+    {
+      "text": "CHF 29,800",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Matthias",
+      "type": "PERSON"
+    },
+    {
+      "text": "Stiftung Auffangeinrichtung BVG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "756.9031.6620.44",
+      "type": "SOCIAL_SECURITY_NUMBER"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 6,
+        "text": "Leonie",
+        "type": "PERSON"
+      },
+      {
+        "start": 25,
+        "end": 33,
+        "text": "Oyelaran",
+        "type": "PERSON"
+      },
+      {
+        "start": 48,
+        "end": 61,
+        "text": "Allround Temp",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 65,
+        "end": 68,
+        "text": "Wil",
+        "type": "CITY"
+      },
+      {
+        "start": 149,
+        "end": 155,
+        "text": "Leonie",
+        "type": "PERSON"
+      },
+      {
+        "start": 171,
+        "end": 181,
+        "text": "CHF 29,800",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 195,
+        "end": 203,
+        "text": "Matthias",
+        "type": "PERSON"
+      },
+      {
+        "start": 344,
+        "end": 350,
+        "text": "Leonie",
+        "type": "PERSON"
+      },
+      {
+        "start": 411,
+        "end": 419,
+        "text": "Matthias",
+        "type": "PERSON"
+      },
+      {
+        "start": 442,
+        "end": 473,
+        "text": "Stiftung Auffangeinrichtung BVG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 534,
+        "end": 540,
+        "text": "Leonie",
+        "type": "PERSON"
+      },
+      {
+        "start": 542,
+        "end": 558,
+        "text": "756.9031.6620.44",
+        "type": "SOCIAL_SECURITY_NUMBER"
+      }
+    ]
+  ]
+}

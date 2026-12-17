@@ -1,0 +1,53 @@
+{
+  "name": "train-k-105",
+  "description": "Short SMS from a delivery driver about a homophobic dispatcher, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "Hoi Reto, de Marcel Gubler vo de Disposition het hüt wieder vor allne gseit ich seg e \"Schwuchtle\" und söll mini Tour sälber fahre. Isch jetzt s'dritte Mal sit em 3.6. Chasch mir säge was ich mache cha? Gruess Timo"
+  ],
+  "expected": [
+    {
+      "text": "Reto",
+      "type": "PERSON"
+    },
+    {
+      "text": "Marcel Gubler",
+      "type": "PERSON"
+    },
+    {
+      "text": "3.6.",
+      "type": "DATE"
+    },
+    {
+      "text": "Timo",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 4,
+        "end": 8,
+        "text": "Reto",
+        "type": "PERSON"
+      },
+      {
+        "start": 13,
+        "end": 26,
+        "text": "Marcel Gubler",
+        "type": "PERSON"
+      },
+      {
+        "start": 163,
+        "end": 167,
+        "text": "3.6.",
+        "type": "DATE"
+      },
+      {
+        "start": 210,
+        "end": 214,
+        "text": "Timo",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "name": "train-en-0070",
+  "description": "SMS exchange about a deduction for a broken vase in a private household, Hauswirtschaft, English. Written by hand, all data is fictional.",
+  "documents": [
+    "Hi Thandiwe, I found the vase in the living room broken. I will deduct CHF 180 from Friday's pay. Please be more careful. Gisela Amstutz-Probst",
+    "Mrs Amstutz I did not break it, the vase was already cracked when I came on 06.02. I will not accept this deduction. Thandiwe"
+  ],
+  "expected": [
+    {
+      "text": "Thandiwe",
+      "type": "PERSON"
+    },
+    {
+      "text": "CHF 180",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Gisela Amstutz-Probst",
+      "type": "PERSON"
+    },
+    {
+      "text": "Amstutz",
+      "type": "PERSON"
+    },
+    {
+      "text": "06.02.",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 3,
+        "end": 11,
+        "text": "Thandiwe",
+        "type": "PERSON"
+      },
+      {
+        "start": 71,
+        "end": 78,
+        "text": "CHF 180",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 122,
+        "end": 143,
+        "text": "Gisela Amstutz-Probst",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 4,
+        "end": 11,
+        "text": "Amstutz",
+        "type": "PERSON"
+      },
+      {
+        "start": 76,
+        "end": 82,
+        "text": "06.02.",
+        "type": "DATE"
+      },
+      {
+        "start": 117,
+        "end": 125,
+        "text": "Thandiwe",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

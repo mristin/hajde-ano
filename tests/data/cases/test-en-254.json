@@ -1,0 +1,113 @@
+{
+  "name": "test-en-254",
+  "description": "Pregnant warehouse worker dismissed, advice centre e-mail in English, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "From: beratung@frauenberatung-olten.ch\nTo: chioma.eze84@gmail.com\nDate: 22.05.2025\nSubject: Your dismissal\n\nDear Chioma,\n\nThank you for coming in yesterday. To summarise: you told your team leader at Logipark Härkingen AG on 2 May 2025 that you are pregnant, and on 12 May 2025 you received notice to the end of June. Under Art. 336c CO an employer may not give notice during pregnancy and for 16 weeks after the birth. A notice given in that period is void, not just unfair, so your employment continues.\n\nPlease keep working normally and confirm in writing to the company that you are ready to work. I attach a draft letter. If they refuse your work, they still owe you your wage of CHF 4,620 per month.\n\nBest regards,\nNadja Wyss-Ammann\nBeratungsstelle Frau und Arbeit Olten"
+  ],
+  "expected": [
+    {
+      "text": "beratung@frauenberatung-olten.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "chioma.eze84@gmail.com",
+      "type": "EMAIL"
+    },
+    {
+      "text": "22.05.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Chioma",
+      "type": "PERSON"
+    },
+    {
+      "text": "Logipark Härkingen AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "2 May 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "12 May 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 4,620",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Nadja Wyss-Ammann",
+      "type": "PERSON"
+    },
+    {
+      "text": "Beratungsstelle Frau und Arbeit Olten",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 6,
+        "end": 38,
+        "text": "beratung@frauenberatung-olten.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 43,
+        "end": 65,
+        "text": "chioma.eze84@gmail.com",
+        "type": "EMAIL"
+      },
+      {
+        "start": 72,
+        "end": 82,
+        "text": "22.05.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 113,
+        "end": 119,
+        "text": "Chioma",
+        "type": "PERSON"
+      },
+      {
+        "start": 200,
+        "end": 221,
+        "text": "Logipark Härkingen AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 225,
+        "end": 235,
+        "text": "2 May 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 266,
+        "end": 277,
+        "text": "12 May 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 685,
+        "end": 694,
+        "text": "CHF 4,620",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 721,
+        "end": 738,
+        "text": "Nadja Wyss-Ammann",
+        "type": "PERSON"
+      },
+      {
+        "start": 739,
+        "end": 776,
+        "text": "Beratungsstelle Frau und Arbeit Olten",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

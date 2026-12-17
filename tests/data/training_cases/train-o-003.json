@@ -1,0 +1,163 @@
+{
+  "name": "train-o-003",
+  "description": "WhatsApp chat, driver locked out of room after job ended, imperfect German, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "[06.01.25, 21:14] Kemal: hallo frau Bürgi, chef sagt ich muss zimmer bis freitag raus weil ich nicht mehr arbeite bei Transmoba\n[06.01.25, 21:15] Kemal: er hat schloss gewechselt wo ich nicht da war\n[06.01.25, 21:40] Ursina Bürgi: Herr Aydoğan, das darf er nicht. Sind Ihre Sachen noch im Zimmer?\n[06.01.25, 21:42] Kemal: ja alles, auch pass und medikamente\n[06.01.25, 21:44] Ursina Bürgi: Rufen Sie jetzt die Polizei an und sagen Sie, dass Sie ausgesperrt wurden. Eigenmächtiges Aussperren ist nicht erlaubt, auch wenn die Stelle gekündigt ist. Heute Nacht können Sie in die Notschlafstelle Aarau, Telefon 062 822 40 17.\n[06.01.25, 21:45] Kemal: ok danke\n[07.01.25, 08:02] Kemal: polizei war da, chef hat aufgemacht. bin wieder drin"
+  ],
+  "expected": [
+    {
+      "text": "06.01.25",
+      "type": "DATE"
+    },
+    {
+      "text": "Kemal",
+      "type": "PERSON"
+    },
+    {
+      "text": "Bürgi",
+      "type": "PERSON"
+    },
+    {
+      "text": "Transmoba",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Ursina Bürgi",
+      "type": "PERSON"
+    },
+    {
+      "text": "Aydoğan",
+      "type": "PERSON"
+    },
+    {
+      "text": "Notschlafstelle Aarau",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "062 822 40 17",
+      "type": "PHONE"
+    },
+    {
+      "text": "07.01.25",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 1,
+        "end": 9,
+        "text": "06.01.25",
+        "type": "DATE"
+      },
+      {
+        "start": 18,
+        "end": 23,
+        "text": "Kemal",
+        "type": "PERSON"
+      },
+      {
+        "start": 36,
+        "end": 41,
+        "text": "Bürgi",
+        "type": "PERSON"
+      },
+      {
+        "start": 118,
+        "end": 127,
+        "text": "Transmoba",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 129,
+        "end": 137,
+        "text": "06.01.25",
+        "type": "DATE"
+      },
+      {
+        "start": 146,
+        "end": 151,
+        "text": "Kemal",
+        "type": "PERSON"
+      },
+      {
+        "start": 200,
+        "end": 208,
+        "text": "06.01.25",
+        "type": "DATE"
+      },
+      {
+        "start": 217,
+        "end": 229,
+        "text": "Ursina Bürgi",
+        "type": "PERSON"
+      },
+      {
+        "start": 236,
+        "end": 243,
+        "text": "Aydoğan",
+        "type": "PERSON"
+      },
+      {
+        "start": 298,
+        "end": 306,
+        "text": "06.01.25",
+        "type": "DATE"
+      },
+      {
+        "start": 315,
+        "end": 320,
+        "text": "Kemal",
+        "type": "PERSON"
+      },
+      {
+        "start": 359,
+        "end": 367,
+        "text": "06.01.25",
+        "type": "DATE"
+      },
+      {
+        "start": 376,
+        "end": 388,
+        "text": "Ursina Bürgi",
+        "type": "PERSON"
+      },
+      {
+        "start": 576,
+        "end": 597,
+        "text": "Notschlafstelle Aarau",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 607,
+        "end": 620,
+        "text": "062 822 40 17",
+        "type": "PHONE"
+      },
+      {
+        "start": 623,
+        "end": 631,
+        "text": "06.01.25",
+        "type": "DATE"
+      },
+      {
+        "start": 640,
+        "end": 645,
+        "text": "Kemal",
+        "type": "PERSON"
+      },
+      {
+        "start": 657,
+        "end": 665,
+        "text": "07.01.25",
+        "type": "DATE"
+      },
+      {
+        "start": 674,
+        "end": 679,
+        "text": "Kemal",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

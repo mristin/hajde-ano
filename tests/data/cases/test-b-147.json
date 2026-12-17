@@ -1,0 +1,214 @@
+{
+  "name": "test-b-147",
+  "description": "Withholding tax deducted from a cleaner's wage but never remitted, tax office letter and advice note, Reinigung, Langenthal. Written by hand, all data is fictional.",
+  "documents": [
+    "Steuerverwaltung des Kantons Bern\nBereich Quellensteuer\n\nHerrn Kidane Yohannes Mehari\nLotzwilstrasse 41\n4900 Langenthal\n\nBern, 12. August 2026\nReferenz QST-26-338104\n\nSehr geehrter Herr Kidane\n\nFür das Jahr 2025 liegt uns von Ihrer Arbeitgeberin, der Reinigungsunternehmung Saubertal GmbH, keine Quellensteuerabrechnung vor. Wir werden Sie deshalb nachträglich ordentlich veranlagen. Falls Ihnen die Quellensteuer vom Lohn abgezogen wurde, senden Sie uns bitte Ihre Lohnabrechnungen 2025 und den Lohnausweis.\n\nFreundliche Grüsse\nSteuerverwaltung des Kantons Bern",
+    "Notiz Sozialdienst Region Langenthal, 19.08.2026: Herr Kidane (Eritrea) hat alle Abrechnungen dabei, auf jeder steht «Quellensteuer» mit Abzug zwischen CHF 210.– und CHF 260.–. Total 2025: CHF 2'790.–. Inhaber der Saubertal, Herr Jürg Leuthold, ist telefonisch nicht erreichbar. Kopien an die Steuerverwaltung; Hinweis auf zweckwidrige Verwendung abgezogener Steuern. Herr Kidane darf nicht doppelt zahlen."
+  ],
+  "expected": [
+    {
+      "text": "Steuerverwaltung des Kantons Bern",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "Kidane Yohannes Mehari",
+      "type": "PERSON"
+    },
+    {
+      "text": "Lotzwilstrasse 41",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "4900",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Langenthal",
+      "type": "CITY"
+    },
+    {
+      "text": "Bern",
+      "type": "CITY"
+    },
+    {
+      "text": "12. August 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "QST-26-338104",
+      "type": "CASE_NUMBER"
+    },
+    {
+      "text": "Kidane",
+      "type": "PERSON"
+    },
+    {
+      "text": "Reinigungsunternehmung Saubertal GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Sozialdienst Region Langenthal",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "19.08.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Eritrea",
+      "type": "COUNTRY"
+    },
+    {
+      "text": "CHF 210.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 260.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 2'790.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Saubertal",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Jürg Leuthold",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 33,
+        "text": "Steuerverwaltung des Kantons Bern",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 63,
+        "end": 85,
+        "text": "Kidane Yohannes Mehari",
+        "type": "PERSON"
+      },
+      {
+        "start": 86,
+        "end": 103,
+        "text": "Lotzwilstrasse 41",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 104,
+        "end": 108,
+        "text": "4900",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 109,
+        "end": 119,
+        "text": "Langenthal",
+        "type": "CITY"
+      },
+      {
+        "start": 121,
+        "end": 125,
+        "text": "Bern",
+        "type": "CITY"
+      },
+      {
+        "start": 127,
+        "end": 142,
+        "text": "12. August 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 152,
+        "end": 165,
+        "text": "QST-26-338104",
+        "type": "CASE_NUMBER"
+      },
+      {
+        "start": 186,
+        "end": 192,
+        "text": "Kidane",
+        "type": "PERSON"
+      },
+      {
+        "start": 251,
+        "end": 288,
+        "text": "Reinigungsunternehmung Saubertal GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 529,
+        "end": 562,
+        "text": "Steuerverwaltung des Kantons Bern",
+        "type": "GOVERNMENT_AGENCY"
+      }
+    ],
+    [
+      {
+        "start": 6,
+        "end": 36,
+        "text": "Sozialdienst Region Langenthal",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 38,
+        "end": 48,
+        "text": "19.08.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 55,
+        "end": 61,
+        "text": "Kidane",
+        "type": "PERSON"
+      },
+      {
+        "start": 63,
+        "end": 70,
+        "text": "Eritrea",
+        "type": "COUNTRY"
+      },
+      {
+        "start": 152,
+        "end": 161,
+        "text": "CHF 210.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 166,
+        "end": 175,
+        "text": "CHF 260.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 189,
+        "end": 200,
+        "text": "CHF 2'790.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 214,
+        "end": 223,
+        "text": "Saubertal",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 230,
+        "end": 243,
+        "text": "Jürg Leuthold",
+        "type": "PERSON"
+      },
+      {
+        "start": 373,
+        "end": 379,
+        "text": "Kidane",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

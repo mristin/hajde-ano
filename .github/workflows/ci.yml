@@ -21,8 +21,25 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v5
+
+      # NOTE (mristin):
+      # Git LFS bandwidth is limited (1 GB per month on the free plan) and the bundled
+      # model alone is 113 MB, so the LFS objects are cached instead of downloaded on
+      # every run. The key changes only when an LFS file changes.
+      - name: List the Git LFS objects
+        shell: bash
+        run: git lfs ls-files --long | cut -d ' ' -f1 | sort > .lfs-objects
+
+      - name: Cache the Git LFS objects
+        uses: actions/cache@v4
         with:
-          lfs: true
+          path: .git/lfs
+          key: lfs-${{ runner.os }}-${{ hashFiles('.lfs-objects') }}
+          restore-keys: lfs-${{ runner.os }}-
+
+      - name: Check out the Git LFS files (downloads only missing objects)
+        shell: bash
+        run: git lfs pull
 
       - uses: actions/setup-dotnet@v5
         with:
@@ -47,8 +64,25 @@ jobs:
     runs-on: ${{ matrix.os }}
     steps:
       - uses: actions/checkout@v5
+
+      # NOTE (mristin):
+      # Git LFS bandwidth is limited (1 GB per month on the free plan) and the bundled
+      # model alone is 113 MB, so the LFS objects are cached instead of downloaded on
+      # every run. The key changes only when an LFS file changes.
+      - name: List the Git LFS objects
+        shell: bash
+        run: git lfs ls-files --long | cut -d ' ' -f1 | sort > .lfs-objects
+
+      - name: Cache the Git LFS objects
+        uses: actions/cache@v4
         with:
-          lfs: true
+          path: .git/lfs
+          key: lfs-${{ runner.os }}-${{ hashFiles('.lfs-objects') }}
+          restore-keys: lfs-${{ runner.os }}-
+
+      - name: Check out the Git LFS files (downloads only missing objects)
+        shell: bash
+        run: git lfs pull
 
       - uses: actions/setup-dotnet@v5
         with:
@@ -58,8 +92,8 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Unit and integration tests (toy model)
+      - name: Unit and integration tests (with the bundled model)
         run: dotnet test HajdeAno.slnx --configuration Release
 
       - name: Publish for this platform and run the self-test on the published executable
-        run: python dev/publish.py --version 1.0.0-ci --self-test tests/data/models/stories260K.gguf
+        run: python dev/publish.py --version 1.0.0-ci --self-test

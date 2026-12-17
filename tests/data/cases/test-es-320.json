@@ -1,0 +1,113 @@
+{
+  "name": "test-es-320",
+  "description": "Online form submission of an au pair about missing health insurance, domestic work, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Formulario de contacto – www.aupair-hilfe.ch\n\nNombre: Camila Anahí Ferreyra\nNacionalidad: argentina\nFecha de nacimiento: 07/09/2003\nCiudad: Wädenswil\nTeléfono: +41 79 513 87 26\nCorreo: cami.ferreyra03@gmail.com\n\nMensaje: Llegué el 02/01/2025 como au pair. La familia me dijo que ellos pagan el seguro médico, pero ayer me llegó una carta de la Gemeinde Wädenswil diciendo que no tengo seguro y que me van a asignar uno. La agencia Swiss Nanny Bridge no contesta. ¿Quién tiene que pagar?"
+  ],
+  "expected": [
+    {
+      "text": "www.aupair-hilfe.ch",
+      "type": "URL"
+    },
+    {
+      "text": "Camila Anahí Ferreyra",
+      "type": "PERSON"
+    },
+    {
+      "text": "argentina",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "07/09/2003",
+      "type": "DATE_OF_BIRTH"
+    },
+    {
+      "text": "Wädenswil",
+      "type": "CITY"
+    },
+    {
+      "text": "+41 79 513 87 26",
+      "type": "PHONE"
+    },
+    {
+      "text": "cami.ferreyra03@gmail.com",
+      "type": "EMAIL"
+    },
+    {
+      "text": "02/01/2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Gemeinde Wädenswil",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "Swiss Nanny Bridge",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 25,
+        "end": 44,
+        "text": "www.aupair-hilfe.ch",
+        "type": "URL"
+      },
+      {
+        "start": 54,
+        "end": 75,
+        "text": "Camila Anahí Ferreyra",
+        "type": "PERSON"
+      },
+      {
+        "start": 90,
+        "end": 99,
+        "text": "argentina",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 121,
+        "end": 131,
+        "text": "07/09/2003",
+        "type": "DATE_OF_BIRTH"
+      },
+      {
+        "start": 140,
+        "end": 149,
+        "text": "Wädenswil",
+        "type": "CITY"
+      },
+      {
+        "start": 160,
+        "end": 176,
+        "text": "+41 79 513 87 26",
+        "type": "PHONE"
+      },
+      {
+        "start": 185,
+        "end": 210,
+        "text": "cami.ferreyra03@gmail.com",
+        "type": "EMAIL"
+      },
+      {
+        "start": 231,
+        "end": 241,
+        "text": "02/01/2025",
+        "type": "DATE"
+      },
+      {
+        "start": 344,
+        "end": 362,
+        "text": "Gemeinde Wädenswil",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 431,
+        "end": 449,
+        "text": "Swiss Nanny Bridge",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

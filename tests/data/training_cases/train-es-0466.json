@@ -1,0 +1,73 @@
+{
+  "name": "train-es-0466",
+  "description": "SMS reminder of labour conciliation hearing, Lucerne, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Recordatorio Unia: mañana 10.09. a las 9:00 audiencia en la Schlichtungsbehörde Arbeitsrecht Luzern, Hirschengraben 16. Traer pasaporte y contrato. Consultas: 041 249 33 70. Saludos, Iratxe"
+  ],
+  "expected": [
+    {
+      "text": "Unia",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "10.09",
+      "type": "DATE"
+    },
+    {
+      "text": "Schlichtungsbehörde Arbeitsrecht Luzern",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "Hirschengraben 16",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "041 249 33 70",
+      "type": "PHONE"
+    },
+    {
+      "text": "Iratxe",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 13,
+        "end": 17,
+        "text": "Unia",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 26,
+        "end": 31,
+        "text": "10.09",
+        "type": "DATE"
+      },
+      {
+        "start": 60,
+        "end": 99,
+        "text": "Schlichtungsbehörde Arbeitsrecht Luzern",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 101,
+        "end": 118,
+        "text": "Hirschengraben 16",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 159,
+        "end": 172,
+        "text": "041 249 33 70",
+        "type": "PHONE"
+      },
+      {
+        "start": 183,
+        "end": 189,
+        "text": "Iratxe",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "name": "test-b-192",
+  "description": "Cleaner's fall on a wet floor not reported to the accident insurer, two-sentence note, Reinigung, Burgdorf. Written by hand, all data is fictional.",
+  "documents": [
+    "Vesna Milošević (Serbin, 54) rutschte am 17. November 2026 im Treppenhaus eines Bürogebäudes in Burgdorf auf dem frisch nassen Boden aus und brach sich das Handgelenk; ihre Arbeitgeberin, die Emmental Glanz GmbH, hat den Unfall bis heute nicht der Suva gemeldet. Inhaber Marcel Hofer-Lüthi sagte ihr, sie solle «zuerst mit der eigenen Krankenkasse schauen»."
+  ],
+  "expected": [
+    {
+      "text": "Vesna Milošević",
+      "type": "PERSON"
+    },
+    {
+      "text": "Serbin",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "17. November 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Burgdorf",
+      "type": "CITY"
+    },
+    {
+      "text": "Emmental Glanz GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Suva",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Marcel Hofer-Lüthi",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 15,
+        "text": "Vesna Milošević",
+        "type": "PERSON"
+      },
+      {
+        "start": 17,
+        "end": 23,
+        "text": "Serbin",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 41,
+        "end": 58,
+        "text": "17. November 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 96,
+        "end": 104,
+        "text": "Burgdorf",
+        "type": "CITY"
+      },
+      {
+        "start": 192,
+        "end": 211,
+        "text": "Emmental Glanz GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 248,
+        "end": 252,
+        "text": "Suva",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 271,
+        "end": 289,
+        "text": "Marcel Hofer-Lüthi",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

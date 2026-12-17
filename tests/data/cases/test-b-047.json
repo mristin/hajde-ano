@@ -1,0 +1,53 @@
+{
+  "name": "test-b-047",
+  "description": "Broken dishes deducted from a kitchen helper's wage, SMS to a cousin, Gastro, Langenthal. Written by hand, all data is fictional.",
+  "documents": [
+    "Fikre, Chef von Bistro Kornhaus hat wieder 80.- abgezogen für teller kaputt. Ich habe nicht kaputt gemacht, war Lieferung. Herr Gygax sagt wer abwascht zahlt. Was soll ich? Grüsse Asmeret"
+  ],
+  "expected": [
+    {
+      "text": "Fikre",
+      "type": "PERSON"
+    },
+    {
+      "text": "Bistro Kornhaus",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Gygax",
+      "type": "PERSON"
+    },
+    {
+      "text": "Asmeret",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 5,
+        "text": "Fikre",
+        "type": "PERSON"
+      },
+      {
+        "start": 16,
+        "end": 31,
+        "text": "Bistro Kornhaus",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 128,
+        "end": 133,
+        "text": "Gygax",
+        "type": "PERSON"
+      },
+      {
+        "start": 180,
+        "end": 187,
+        "text": "Asmeret",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

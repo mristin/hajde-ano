@@ -1,0 +1,248 @@
+{
+  "name": "test-c-051",
+  "description": "Settlement at the conciliation hearing over overtime of a parcel sorter, Logistik, Kriens. Written by hand, all data is fictional.",
+  "documents": [
+    "Schlichtungsbehörde Arbeit Luzern\nVerfahren Nr. SBA 25 388\n\nVergleich\n\nin Sachen\nKrasimir Draganov Petrov, Horwerstrasse 33, 6010 Kriens, Gesuchsteller\ngegen\nSonnenberg Paketlogistik AG, Ringstrasse 41, 6010 Kriens, Gesuchsgegnerin, vertreten durch lic. iur. Adrian Zumbühl\n\n1. Die Gesuchsgegnerin bezahlt dem Gesuchsteller zur Abgeltung sämtlicher Ansprüche aus dem Arbeitsverhältnis CHF 5'800.– netto, zahlbar bis 15. Januar 2026 auf das Konto IBAN CH94 0077 8180 2233 6512 7 bei der Luzerner Kantonalbank.\n2. Die Gesuchsgegnerin stellt dem Gesuchsteller bis 31. Dezember 2025 ein Arbeitszeugnis gemäss dem Entwurf in der Beilage aus.\n3. Der Gesuchsteller zieht die Betreibung Nr. 25-120941 des Betreibungsamtes Kriens zurück, sobald die Zahlung eingegangen ist.\n4. Mit Erfüllung dieses Vergleichs sind die Parteien per Saldo aller Ansprüche auseinandergesetzt.\n\nLuzern, 9. Dezember 2025\nFür die Schlichtungsbehörde: Esther Gisler, Schlichterin",
+    "Notiz Syna: Krasimir ist mit dem Vergleich zufrieden. Gefordert hatte er ursprünglich CHF 8'740.– für die Überstunden in der Black-Friday-Saison und Weihnachten."
+  ],
+  "expected": [
+    {
+      "text": "Schlichtungsbehörde Arbeit Luzern",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "SBA 25 388",
+      "type": "CASE_NUMBER"
+    },
+    {
+      "text": "Krasimir Draganov Petrov",
+      "type": "PERSON"
+    },
+    {
+      "text": "Horwerstrasse 33",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "6010",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Kriens",
+      "type": "CITY"
+    },
+    {
+      "text": "Sonnenberg Paketlogistik AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Ringstrasse 41",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "Adrian Zumbühl",
+      "type": "PERSON"
+    },
+    {
+      "text": "CHF 5'800.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "15. Januar 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "CH94 0077 8180 2233 6512 7",
+      "type": "IBAN"
+    },
+    {
+      "text": "Luzerner Kantonalbank",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "31. Dezember 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "25-120941",
+      "type": "DEBT_COLLECTION_REF"
+    },
+    {
+      "text": "Betreibungsamtes Kriens",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "Luzern",
+      "type": "CITY"
+    },
+    {
+      "text": "9. Dezember 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Esther Gisler",
+      "type": "PERSON"
+    },
+    {
+      "text": "Syna",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Krasimir",
+      "type": "PERSON"
+    },
+    {
+      "text": "CHF 8'740.–",
+      "type": "AMOUNT"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 33,
+        "text": "Schlichtungsbehörde Arbeit Luzern",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 48,
+        "end": 58,
+        "text": "SBA 25 388",
+        "type": "CASE_NUMBER"
+      },
+      {
+        "start": 81,
+        "end": 105,
+        "text": "Krasimir Draganov Petrov",
+        "type": "PERSON"
+      },
+      {
+        "start": 107,
+        "end": 123,
+        "text": "Horwerstrasse 33",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 125,
+        "end": 129,
+        "text": "6010",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 130,
+        "end": 136,
+        "text": "Kriens",
+        "type": "CITY"
+      },
+      {
+        "start": 158,
+        "end": 185,
+        "text": "Sonnenberg Paketlogistik AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 187,
+        "end": 201,
+        "text": "Ringstrasse 41",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 203,
+        "end": 207,
+        "text": "6010",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 208,
+        "end": 214,
+        "text": "Kriens",
+        "type": "CITY"
+      },
+      {
+        "start": 259,
+        "end": 273,
+        "text": "Adrian Zumbühl",
+        "type": "PERSON"
+      },
+      {
+        "start": 385,
+        "end": 396,
+        "text": "CHF 5'800.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 416,
+        "end": 431,
+        "text": "15. Januar 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 451,
+        "end": 477,
+        "text": "CH94 0077 8180 2233 6512 7",
+        "type": "IBAN"
+      },
+      {
+        "start": 486,
+        "end": 507,
+        "text": "Luzerner Kantonalbank",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 561,
+        "end": 578,
+        "text": "31. Dezember 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 683,
+        "end": 692,
+        "text": "25-120941",
+        "type": "DEBT_COLLECTION_REF"
+      },
+      {
+        "start": 697,
+        "end": 720,
+        "text": "Betreibungsamtes Kriens",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 865,
+        "end": 871,
+        "text": "Luzern",
+        "type": "CITY"
+      },
+      {
+        "start": 873,
+        "end": 889,
+        "text": "9. Dezember 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 919,
+        "end": 932,
+        "text": "Esther Gisler",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 6,
+        "end": 10,
+        "text": "Syna",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 12,
+        "end": 20,
+        "text": "Krasimir",
+        "type": "PERSON"
+      },
+      {
+        "start": 86,
+        "end": 97,
+        "text": "CHF 8'740.–",
+        "type": "AMOUNT"
+      }
+    ]
+  ]
+}

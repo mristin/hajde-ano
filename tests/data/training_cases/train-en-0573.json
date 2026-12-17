@@ -1,0 +1,77 @@
+{
+  "name": "train-en-0573",
+  "description": "SMS between laundry worker and shift lead about overtime, English. Written by hand, all data is fictional.",
+  "documents": [
+    "Fri 18:05 – Jomar: sir I finish already 10 hours today, machine 4 broken again. tomorrow also i come?\nFri 18:09 – Beat Leuenberger (Wäscherei Sonnenhof): Yes 6:00 please, Hotel Schweizerhof delivery is big\nFri 18:10 – Jomar: ok but this week i have 52 hours, overtime is paid?\nFri 18:31 – Beat Leuenberger (Wäscherei Sonnenhof): we compensate with free days in January\nFri 18:33 – Jomar: last year also you say this and nothing"
+  ],
+  "expected": [
+    {
+      "text": "Jomar",
+      "type": "PERSON"
+    },
+    {
+      "text": "Beat Leuenberger",
+      "type": "PERSON"
+    },
+    {
+      "text": "Wäscherei Sonnenhof",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Hotel Schweizerhof",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 12,
+        "end": 17,
+        "text": "Jomar",
+        "type": "PERSON"
+      },
+      {
+        "start": 114,
+        "end": 130,
+        "text": "Beat Leuenberger",
+        "type": "PERSON"
+      },
+      {
+        "start": 132,
+        "end": 151,
+        "text": "Wäscherei Sonnenhof",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 171,
+        "end": 189,
+        "text": "Hotel Schweizerhof",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 218,
+        "end": 223,
+        "text": "Jomar",
+        "type": "PERSON"
+      },
+      {
+        "start": 289,
+        "end": 305,
+        "text": "Beat Leuenberger",
+        "type": "PERSON"
+      },
+      {
+        "start": 307,
+        "end": 326,
+        "text": "Wäscherei Sonnenhof",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 381,
+        "end": 386,
+        "text": "Jomar",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

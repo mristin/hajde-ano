@@ -1,0 +1,191 @@
+{
+  "name": "train-es-0850",
+  "description": "Mother and daughter clean private homes undeclared, daughter minor, counsellor note in Spanish, three short documents. Written by hand, all data is fictional.",
+  "documents": [
+    "Nota Caritas Bern, 07.11.2024: La Sra. Edith Concepción Arauz (salvadoreña) limpia casas en Muri bei Bern sin declarar. Lleva a su hija Génesis, de 15 años, los sábados \"para ayudar\". Una clienta, la Sra. Margrit Zaugg, les paga CHF 120.– por día a las dos.",
+    "SMS de la Sra. Zaugg a la Sra. Arauz, 02.11.2024: Liebe Edith, nächsten Samstag bitte auch die Fenster. Génesis soll den Keller machen. Danke!",
+    "Nota 08.11.2024: trabajo de menores de 15 años limitado; explicar a la madre riesgos y derechos. Contacto: edith.arauz@gmail.com, Thunstrasse 88, 3074 Muri bei Bern."
+  ],
+  "expected": [
+    {
+      "text": "Caritas Bern",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "07.11.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Edith Concepción Arauz",
+      "type": "PERSON"
+    },
+    {
+      "text": "salvadoreña",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Muri bei Bern",
+      "type": "CITY"
+    },
+    {
+      "text": "Génesis",
+      "type": "PERSON"
+    },
+    {
+      "text": "Margrit Zaugg",
+      "type": "PERSON"
+    },
+    {
+      "text": "CHF 120.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Zaugg",
+      "type": "PERSON"
+    },
+    {
+      "text": "Arauz",
+      "type": "PERSON"
+    },
+    {
+      "text": "02.11.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Edith",
+      "type": "PERSON"
+    },
+    {
+      "text": "08.11.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "edith.arauz@gmail.com",
+      "type": "EMAIL"
+    },
+    {
+      "text": "Thunstrasse 88",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "3074",
+      "type": "POSTAL_CODE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 5,
+        "end": 17,
+        "text": "Caritas Bern",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 19,
+        "end": 29,
+        "text": "07.11.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 39,
+        "end": 61,
+        "text": "Edith Concepción Arauz",
+        "type": "PERSON"
+      },
+      {
+        "start": 63,
+        "end": 74,
+        "text": "salvadoreña",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 92,
+        "end": 105,
+        "text": "Muri bei Bern",
+        "type": "CITY"
+      },
+      {
+        "start": 136,
+        "end": 143,
+        "text": "Génesis",
+        "type": "PERSON"
+      },
+      {
+        "start": 205,
+        "end": 218,
+        "text": "Margrit Zaugg",
+        "type": "PERSON"
+      },
+      {
+        "start": 229,
+        "end": 238,
+        "text": "CHF 120.–",
+        "type": "AMOUNT"
+      }
+    ],
+    [
+      {
+        "start": 15,
+        "end": 20,
+        "text": "Zaugg",
+        "type": "PERSON"
+      },
+      {
+        "start": 31,
+        "end": 36,
+        "text": "Arauz",
+        "type": "PERSON"
+      },
+      {
+        "start": 38,
+        "end": 48,
+        "text": "02.11.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 56,
+        "end": 61,
+        "text": "Edith",
+        "type": "PERSON"
+      },
+      {
+        "start": 104,
+        "end": 111,
+        "text": "Génesis",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 5,
+        "end": 15,
+        "text": "08.11.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 107,
+        "end": 128,
+        "text": "edith.arauz@gmail.com",
+        "type": "EMAIL"
+      },
+      {
+        "start": 130,
+        "end": 144,
+        "text": "Thunstrasse 88",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 146,
+        "end": 150,
+        "text": "3074",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 151,
+        "end": 164,
+        "text": "Muri bei Bern",
+        "type": "CITY"
+      }
+    ]
+  ]
+}

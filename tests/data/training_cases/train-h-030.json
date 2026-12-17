@@ -1,0 +1,249 @@
+{
+  "name": "train-h-030",
+  "description": "Payslip, worker SMS and union calculation for a night cleaner paid below minimum wage, three documents, Reinigung. Written by hand, all data is fictional.",
+  "documents": [
+    "LOHNABRECHNUNG November 2025\nSplendor Reinigungen GmbH, Tösstalstrasse 270, 8405 Winterthur\nMitarbeiter: Kaveh Rostami, Pers.-Nr. 1192\nStunden: 86.5 à CHF 18.90 = CHF 1'634.85\nFerienentschädigung 8.33 %: CHF 136.18\nAbzug Arbeitskleidung: CHF -60.00\nAuszahlung auf IBAN CH56 0070 0110 0045 9132 8: CHF 1'582.40 (nach Sozialabzügen)",
+    "Hallo Frau Gehring, das ist meine Abrechnung November. Ich arbeite Nacht in Büros Grüze, 22 bis 2 Uhr. Kollege Farid sagt minimum ist mehr als 18.90. Gruss Kaveh",
+    "Berechnung Syna Winterthur, U. Gehring, 10.12.2025:\nMindestlohn GAV Unterhaltsreinigung 2025: CHF 20.65/h (ohne Nachtzuschlag)\nDifferenz: CHF 1.75 x 86.5 h = CHF 151.38 pro Monat\nAbzug Arbeitskleidung unzulässig.\nForderung seit Stellenantritt 01.03.2025 ermitteln, weitere Abrechnungen anfordern."
+  ],
+  "expected": [
+    {
+      "text": "Splendor Reinigungen GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Tösstalstrasse 270",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "8405",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Winterthur",
+      "type": "CITY"
+    },
+    {
+      "text": "Kaveh Rostami",
+      "type": "PERSON"
+    },
+    {
+      "text": "1192",
+      "type": "CUSTOMER_NUMBER"
+    },
+    {
+      "text": "CHF 18.90",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 1'634.85",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 136.18",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF -60.00",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CH56 0070 0110 0045 9132 8",
+      "type": "IBAN"
+    },
+    {
+      "text": "CHF 1'582.40",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Gehring",
+      "type": "PERSON"
+    },
+    {
+      "text": "Grüze",
+      "type": "CITY"
+    },
+    {
+      "text": "Farid",
+      "type": "PERSON"
+    },
+    {
+      "text": "Kaveh",
+      "type": "PERSON"
+    },
+    {
+      "text": "Syna Winterthur",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "U. Gehring",
+      "type": "PERSON"
+    },
+    {
+      "text": "10.12.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 20.65",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 1.75",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 151.38",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "01.03.2025",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 29,
+        "end": 54,
+        "text": "Splendor Reinigungen GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 56,
+        "end": 74,
+        "text": "Tösstalstrasse 270",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 76,
+        "end": 80,
+        "text": "8405",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 81,
+        "end": 91,
+        "text": "Winterthur",
+        "type": "CITY"
+      },
+      {
+        "start": 105,
+        "end": 118,
+        "text": "Kaveh Rostami",
+        "type": "PERSON"
+      },
+      {
+        "start": 130,
+        "end": 134,
+        "text": "1192",
+        "type": "CUSTOMER_NUMBER"
+      },
+      {
+        "start": 151,
+        "end": 160,
+        "text": "CHF 18.90",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 163,
+        "end": 175,
+        "text": "CHF 1'634.85",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 204,
+        "end": 214,
+        "text": "CHF 136.18",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 238,
+        "end": 248,
+        "text": "CHF -60.00",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 269,
+        "end": 295,
+        "text": "CH56 0070 0110 0045 9132 8",
+        "type": "IBAN"
+      },
+      {
+        "start": 297,
+        "end": 309,
+        "text": "CHF 1'582.40",
+        "type": "AMOUNT"
+      }
+    ],
+    [
+      {
+        "start": 11,
+        "end": 18,
+        "text": "Gehring",
+        "type": "PERSON"
+      },
+      {
+        "start": 82,
+        "end": 87,
+        "text": "Grüze",
+        "type": "CITY"
+      },
+      {
+        "start": 111,
+        "end": 116,
+        "text": "Farid",
+        "type": "PERSON"
+      },
+      {
+        "start": 156,
+        "end": 161,
+        "text": "Kaveh",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 11,
+        "end": 26,
+        "text": "Syna Winterthur",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 28,
+        "end": 38,
+        "text": "U. Gehring",
+        "type": "PERSON"
+      },
+      {
+        "start": 40,
+        "end": 50,
+        "text": "10.12.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 94,
+        "end": 103,
+        "text": "CHF 20.65",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 138,
+        "end": 146,
+        "text": "CHF 1.75",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 158,
+        "end": 168,
+        "text": "CHF 151.38",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 243,
+        "end": 253,
+        "text": "01.03.2025",
+        "type": "DATE"
+      }
+    ]
+  ]
+}

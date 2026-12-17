@@ -1,0 +1,115 @@
+{
+  "name": "train-es-0602",
+  "description": "WhatsApp chat between bike courier and dispatcher about unpaid waiting time, Logistik, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "[08:12] Yeison: buenas jefe, ya estoy en el hub de la Hardstrasse pero no hay paquetes\n[08:15] Dispo Kuriervelo Thomas: espera, llegan a las 9\n[08:16] Yeison: y esa hora me la pagan?? la semana pasada también esperé 2 horas gratis\n[08:40] Dispo Kuriervelo Thomas: ya sabes que solo pagamos por entrega, eres freelance\n[08:41] Yeison: freelance pero me ponen el horario, la ruta y el uniforme de Pedalpost jaja\n[08:41] Yeison: voy a hablar con el sindicato\n[08:55] Dispo Kuriervelo Thomas: haz lo que quieras, pero el 20.11. no te pongo en el plan"
+  ],
+  "expected": [
+    {
+      "text": "Yeison",
+      "type": "PERSON"
+    },
+    {
+      "text": "Hardstrasse",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "Kuriervelo",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Thomas",
+      "type": "PERSON"
+    },
+    {
+      "text": "Pedalpost",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "20.11.",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 8,
+        "end": 14,
+        "text": "Yeison",
+        "type": "PERSON"
+      },
+      {
+        "start": 54,
+        "end": 65,
+        "text": "Hardstrasse",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 101,
+        "end": 111,
+        "text": "Kuriervelo",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 112,
+        "end": 118,
+        "text": "Thomas",
+        "type": "PERSON"
+      },
+      {
+        "start": 151,
+        "end": 157,
+        "text": "Yeison",
+        "type": "PERSON"
+      },
+      {
+        "start": 245,
+        "end": 255,
+        "text": "Kuriervelo",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 256,
+        "end": 262,
+        "text": "Thomas",
+        "type": "PERSON"
+      },
+      {
+        "start": 326,
+        "end": 332,
+        "text": "Yeison",
+        "type": "PERSON"
+      },
+      {
+        "start": 395,
+        "end": 404,
+        "text": "Pedalpost",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 418,
+        "end": 424,
+        "text": "Yeison",
+        "type": "PERSON"
+      },
+      {
+        "start": 470,
+        "end": 480,
+        "text": "Kuriervelo",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 481,
+        "end": 487,
+        "text": "Thomas",
+        "type": "PERSON"
+      },
+      {
+        "start": 517,
+        "end": 523,
+        "text": "20.11.",
+        "type": "DATE"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,183 @@
+{
+  "name": "train-i-050",
+  "description": "Three short documents on excessive staff room deduction: note, employer reply, settlement, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "Notiz Mieterinnen- und Mieterverband Solothurn, 07.10.2025: Frau Oksana Bilokon, Küchenhilfe im Restaurant Aarebrücke, Solothurn, wohnt im Personalzimmer. Abzug laut Lohnblatt Fr. 780.–, laut L-GAV höchstens Fr. 345.– zulässig für ein Einzelzimmer. Forderung Differenz für 10 Monate.",
+    "Restaurant Aarebrücke, Inh. Remo Nussbaumer, Solothurn, 15.10.2025: Frau Bilokon hat das grösste Zimmer und darf die Waschmaschine benutzen. Fr. 780.– sind fair. Wir bezahlen nichts zurück.",
+    "Notiz 30.10.2025: Nach Hinweis auf Schlichtungsverfahren hat Herr Nussbaumer telefonisch eingelenkt: Rückzahlung Fr. 2'500.– per Saldo, Abzug ab November Fr. 345.–. Oksana ist einverstanden."
+  ],
+  "expected": [
+    {
+      "text": "Mieterinnen- und Mieterverband Solothurn",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "07.10.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Oksana Bilokon",
+      "type": "PERSON"
+    },
+    {
+      "text": "Restaurant Aarebrücke",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Solothurn",
+      "type": "CITY"
+    },
+    {
+      "text": "Fr. 780.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Fr. 345.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Remo Nussbaumer",
+      "type": "PERSON"
+    },
+    {
+      "text": "15.10.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Bilokon",
+      "type": "PERSON"
+    },
+    {
+      "text": "30.10.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Nussbaumer",
+      "type": "PERSON"
+    },
+    {
+      "text": "Fr. 2'500.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Oksana",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 6,
+        "end": 46,
+        "text": "Mieterinnen- und Mieterverband Solothurn",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 48,
+        "end": 58,
+        "text": "07.10.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 65,
+        "end": 79,
+        "text": "Oksana Bilokon",
+        "type": "PERSON"
+      },
+      {
+        "start": 96,
+        "end": 117,
+        "text": "Restaurant Aarebrücke",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 119,
+        "end": 128,
+        "text": "Solothurn",
+        "type": "CITY"
+      },
+      {
+        "start": 176,
+        "end": 185,
+        "text": "Fr. 780.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 208,
+        "end": 217,
+        "text": "Fr. 345.–",
+        "type": "AMOUNT"
+      }
+    ],
+    [
+      {
+        "start": 0,
+        "end": 21,
+        "text": "Restaurant Aarebrücke",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 28,
+        "end": 43,
+        "text": "Remo Nussbaumer",
+        "type": "PERSON"
+      },
+      {
+        "start": 45,
+        "end": 54,
+        "text": "Solothurn",
+        "type": "CITY"
+      },
+      {
+        "start": 56,
+        "end": 66,
+        "text": "15.10.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 73,
+        "end": 80,
+        "text": "Bilokon",
+        "type": "PERSON"
+      },
+      {
+        "start": 141,
+        "end": 150,
+        "text": "Fr. 780.–",
+        "type": "AMOUNT"
+      }
+    ],
+    [
+      {
+        "start": 6,
+        "end": 16,
+        "text": "30.10.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 66,
+        "end": 76,
+        "text": "Nussbaumer",
+        "type": "PERSON"
+      },
+      {
+        "start": 113,
+        "end": 124,
+        "text": "Fr. 2'500.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 154,
+        "end": 163,
+        "text": "Fr. 345.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 165,
+        "end": 171,
+        "text": "Oksana",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

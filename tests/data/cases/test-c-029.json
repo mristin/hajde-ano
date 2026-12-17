@@ -1,0 +1,43 @@
+{
+  "name": "test-c-029",
+  "description": "Wages paid only in part for the third time, dishwasher's SMS, Gastro, Rapperswil. Written by hand, all data is fictional.",
+  "documents": [
+    "SMS an die Beratung, 22:47: hola, ich bin Dairo, abwasch im Restaurant Seegarten-Pavillon in Rapperswil. chef gibt nur 2000.- von 3600.- lohn november, rest „später“. das ist schon dritte mal. was ich machen"
+  ],
+  "expected": [
+    {
+      "text": "Dairo",
+      "type": "PERSON"
+    },
+    {
+      "text": "Restaurant Seegarten-Pavillon",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Rapperswil",
+      "type": "CITY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 42,
+        "end": 47,
+        "text": "Dairo",
+        "type": "PERSON"
+      },
+      {
+        "start": 60,
+        "end": 89,
+        "text": "Restaurant Seegarten-Pavillon",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 93,
+        "end": 103,
+        "text": "Rapperswil",
+        "type": "CITY"
+      }
+    ]
+  ]
+}

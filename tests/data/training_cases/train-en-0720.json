@@ -1,0 +1,111 @@
+{
+  "name": "train-en-0720",
+  "description": "Chat about adoption leave for kitchen helper, Gastro, English. Written by hand, all data is fictional.",
+  "documents": [
+    "Pirashanth: hello sir, we adopt a little boy from my wife sister, the court in Bern says everything is final on 3 March. Do I get leave like for a new baby?\nAdvisor (Martin, Unia Biel-Seeland): Congratulations! Since 2023 there is adoption leave of 2 weeks if the child is under 4. Is he under 4?\nPirashanth: he is 2 and half\nAdvisor: Then yes. It is paid by the Ausgleichskasse at 80 %. Your employer is still Hotel Seeland Nidau?\nPirashanth: yes, Mrs Renfer is the boss\nAdvisor: Tell Mrs Renfer in writing which days you want. Send me the court decision to martin.ruefenacht@unia.ch"
+  ],
+  "expected": [
+    {
+      "text": "Pirashanth",
+      "type": "PERSON"
+    },
+    {
+      "text": "Bern",
+      "type": "CITY"
+    },
+    {
+      "text": "3 March",
+      "type": "DATE"
+    },
+    {
+      "text": "Martin",
+      "type": "PERSON"
+    },
+    {
+      "text": "Unia Biel-Seeland",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Hotel Seeland Nidau",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Renfer",
+      "type": "PERSON"
+    },
+    {
+      "text": "martin.ruefenacht@unia.ch",
+      "type": "EMAIL"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 10,
+        "text": "Pirashanth",
+        "type": "PERSON"
+      },
+      {
+        "start": 79,
+        "end": 83,
+        "text": "Bern",
+        "type": "CITY"
+      },
+      {
+        "start": 112,
+        "end": 119,
+        "text": "3 March",
+        "type": "DATE"
+      },
+      {
+        "start": 166,
+        "end": 172,
+        "text": "Martin",
+        "type": "PERSON"
+      },
+      {
+        "start": 174,
+        "end": 191,
+        "text": "Unia Biel-Seeland",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 297,
+        "end": 307,
+        "text": "Pirashanth",
+        "type": "PERSON"
+      },
+      {
+        "start": 411,
+        "end": 430,
+        "text": "Hotel Seeland Nidau",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 432,
+        "end": 442,
+        "text": "Pirashanth",
+        "type": "PERSON"
+      },
+      {
+        "start": 453,
+        "end": 459,
+        "text": "Renfer",
+        "type": "PERSON"
+      },
+      {
+        "start": 490,
+        "end": 496,
+        "text": "Renfer",
+        "type": "PERSON"
+      },
+      {
+        "start": 559,
+        "end": 584,
+        "text": "martin.ruefenacht@unia.ch",
+        "type": "EMAIL"
+      }
+    ]
+  ]
+}

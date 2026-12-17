@@ -1,0 +1,133 @@
+{
+  "name": "train-es-0052",
+  "description": "WhatsApp chat of a household cleaner with her employer about cut hours, private household, Reinigung, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "[09.01.25, 18:42] Yulissa: buenas tardes señora Brunnschweiler, la semana pasada trabaje 4 horas el martes y 4 el viernes, me pagaron solo 6\n[09.01.25, 19:10] Verena Brunnschweiler: Hola Yulissa, el viernes te fuiste a las 12, no a las 13. Lo vi en la cámara del pasillo.\n[09.01.25, 19:15] Yulissa: me fui a las 12 porque usted me dijo que no hacia falta planchar, eso no es mi culpa\n[09.01.25, 19:16] Yulissa: y tambien quiero saber si me van a pagar las vacaciones, son 8.33% dice la señora de la Misión\n[09.01.25, 20:02] Verena Brunnschweiler: Ya te pagamos 30 francos por hora, eso incluye todo. Mi marido lo habló contigo en noviembre.\n[09.01.25, 20:05] Yulissa: nadie me dijo nada de incluido. voy a preguntar en la mision catolica de Basilea"
+  ],
+  "expected": [
+    {
+      "text": "09.01.25",
+      "type": "DATE"
+    },
+    {
+      "text": "Yulissa",
+      "type": "PERSON"
+    },
+    {
+      "text": "Brunnschweiler",
+      "type": "PERSON"
+    },
+    {
+      "text": "Verena Brunnschweiler",
+      "type": "PERSON"
+    },
+    {
+      "text": "30 francos",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Basilea",
+      "type": "CITY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 1,
+        "end": 9,
+        "text": "09.01.25",
+        "type": "DATE"
+      },
+      {
+        "start": 18,
+        "end": 25,
+        "text": "Yulissa",
+        "type": "PERSON"
+      },
+      {
+        "start": 48,
+        "end": 62,
+        "text": "Brunnschweiler",
+        "type": "PERSON"
+      },
+      {
+        "start": 142,
+        "end": 150,
+        "text": "09.01.25",
+        "type": "DATE"
+      },
+      {
+        "start": 159,
+        "end": 180,
+        "text": "Verena Brunnschweiler",
+        "type": "PERSON"
+      },
+      {
+        "start": 187,
+        "end": 194,
+        "text": "Yulissa",
+        "type": "PERSON"
+      },
+      {
+        "start": 273,
+        "end": 281,
+        "text": "09.01.25",
+        "type": "DATE"
+      },
+      {
+        "start": 290,
+        "end": 297,
+        "text": "Yulissa",
+        "type": "PERSON"
+      },
+      {
+        "start": 385,
+        "end": 393,
+        "text": "09.01.25",
+        "type": "DATE"
+      },
+      {
+        "start": 402,
+        "end": 409,
+        "text": "Yulissa",
+        "type": "PERSON"
+      },
+      {
+        "start": 507,
+        "end": 515,
+        "text": "09.01.25",
+        "type": "DATE"
+      },
+      {
+        "start": 524,
+        "end": 545,
+        "text": "Verena Brunnschweiler",
+        "type": "PERSON"
+      },
+      {
+        "start": 561,
+        "end": 571,
+        "text": "30 francos",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 642,
+        "end": 650,
+        "text": "09.01.25",
+        "type": "DATE"
+      },
+      {
+        "start": 659,
+        "end": 666,
+        "text": "Yulissa",
+        "type": "PERSON"
+      },
+      {
+        "start": 741,
+        "end": 748,
+        "text": "Basilea",
+        "type": "CITY"
+      }
+    ]
+  ]
+}

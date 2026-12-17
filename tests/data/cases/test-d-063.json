@@ -1,0 +1,73 @@
+{
+  "name": "test-d-063",
+  "description": "Bartender's tips confiscated and redistributed by the manager, Gastro, Solothurn. Written by hand, all data is fictional.",
+  "documents": [
+    "Frau Thaynara Costa Lima, Barkeeperin in der Bar Aare-Lounge in Solothurn, muss jeden Abend das ganze Trinkgeld in die Kasse legen; der Geschäftsführer, Herr Mischa Kohler, verteilt es angeblich ‚nach Leistung‘. Bei ihr kamen im Oktober nur Fr. 45.– an, obwohl laut Kolleginnen in diesem Monat über Fr. 2'000.– zusammenkamen."
+  ],
+  "expected": [
+    {
+      "text": "Thaynara Costa Lima",
+      "type": "PERSON"
+    },
+    {
+      "text": "Bar Aare-Lounge",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Solothurn",
+      "type": "CITY"
+    },
+    {
+      "text": "Mischa Kohler",
+      "type": "PERSON"
+    },
+    {
+      "text": "Fr. 45.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Fr. 2'000.–",
+      "type": "AMOUNT"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 5,
+        "end": 24,
+        "text": "Thaynara Costa Lima",
+        "type": "PERSON"
+      },
+      {
+        "start": 45,
+        "end": 60,
+        "text": "Bar Aare-Lounge",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 64,
+        "end": 73,
+        "text": "Solothurn",
+        "type": "CITY"
+      },
+      {
+        "start": 158,
+        "end": 171,
+        "text": "Mischa Kohler",
+        "type": "PERSON"
+      },
+      {
+        "start": 241,
+        "end": 249,
+        "text": "Fr. 45.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 299,
+        "end": 310,
+        "text": "Fr. 2'000.–",
+        "type": "AMOUNT"
+      }
+    ]
+  ]
+}

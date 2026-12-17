@@ -1,0 +1,152 @@
+{
+  "name": "test-es-441",
+  "description": "Temp agency refuses a work certificate, cleaning, Spanish e-mail and agency reply, two documents. Written by hand, all data is fictional.",
+  "documents": [
+    "Asunto: certificado de trabajo\n\nEstimada Sra. Nussbaumer:\n\nle escribo de parte de mi clienta, la Sra. Itziar Goikoetxea Arrieta, que trabajó para Cleanforce Personal AG del 01.05.2023 al 28.02.2025 en diferentes misiones de limpieza en Winterthur y Frauenfeld. Ella pidió dos veces un certificado de trabajo completo (Arbeitszeugnis) y solo recibió una confirmación de dos líneas.\n\nSegún el art. 330a CO tiene derecho a un certificado que describa su trabajo y su comportamiento. Le ruego enviarlo antes del 31.03.2025.\n\nSaludos cordiales,\nMaite Lorenzana\nAsesora, Arbeiterhilfswerk Winterthur",
+    "Sehr geehrte Frau Lorenzana\n\nBei Temporärmitarbeitenden stellen wir grundsätzlich nur Arbeitsbestätigungen aus, da wir die Arbeit nicht selbst beurteilen können. Wir haben aber bei den Einsatzbetrieben nachgefragt und senden Frau Goikoetxea bis Ende Monat ein Vollzeugnis.\n\nFreundliche Grüsse\nSandra Nussbaumer\nCleanforce Personal AG"
+  ],
+  "expected": [
+    {
+      "text": "Nussbaumer",
+      "type": "PERSON"
+    },
+    {
+      "text": "Itziar Goikoetxea Arrieta",
+      "type": "PERSON"
+    },
+    {
+      "text": "Cleanforce Personal AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "01.05.2023",
+      "type": "DATE"
+    },
+    {
+      "text": "28.02.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Winterthur",
+      "type": "CITY"
+    },
+    {
+      "text": "Frauenfeld",
+      "type": "CITY"
+    },
+    {
+      "text": "31.03.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Maite Lorenzana",
+      "type": "PERSON"
+    },
+    {
+      "text": "Arbeiterhilfswerk Winterthur",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Lorenzana",
+      "type": "PERSON"
+    },
+    {
+      "text": "Goikoetxea",
+      "type": "PERSON"
+    },
+    {
+      "text": "Sandra Nussbaumer",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 46,
+        "end": 56,
+        "text": "Nussbaumer",
+        "type": "PERSON"
+      },
+      {
+        "start": 102,
+        "end": 127,
+        "text": "Itziar Goikoetxea Arrieta",
+        "type": "PERSON"
+      },
+      {
+        "start": 146,
+        "end": 168,
+        "text": "Cleanforce Personal AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 173,
+        "end": 183,
+        "text": "01.05.2023",
+        "type": "DATE"
+      },
+      {
+        "start": 187,
+        "end": 197,
+        "text": "28.02.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 236,
+        "end": 246,
+        "text": "Winterthur",
+        "type": "CITY"
+      },
+      {
+        "start": 249,
+        "end": 259,
+        "text": "Frauenfeld",
+        "type": "CITY"
+      },
+      {
+        "start": 508,
+        "end": 518,
+        "text": "31.03.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 540,
+        "end": 555,
+        "text": "Maite Lorenzana",
+        "type": "PERSON"
+      },
+      {
+        "start": 565,
+        "end": 593,
+        "text": "Arbeiterhilfswerk Winterthur",
+        "type": "ORGANIZATION"
+      }
+    ],
+    [
+      {
+        "start": 18,
+        "end": 27,
+        "text": "Lorenzana",
+        "type": "PERSON"
+      },
+      {
+        "start": 230,
+        "end": 240,
+        "text": "Goikoetxea",
+        "type": "PERSON"
+      },
+      {
+        "start": 293,
+        "end": 310,
+        "text": "Sandra Nussbaumer",
+        "type": "PERSON"
+      },
+      {
+        "start": 311,
+        "end": 333,
+        "text": "Cleanforce Personal AG",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

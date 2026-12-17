@@ -1,0 +1,43 @@
+{
+  "name": "train-m-189",
+  "description": "Courier says idle weeks were counted as holidays, Albanian SMS, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "Pershendetje Gentiana, shefi te Albis Kurier më tha që pushimet e vitit i kam marrë, sepse në janar kam qenë 2 javë në shtëpi (s'kishte punë). Unë nuk kam kërkuar pushime! A është e drejtë kjo? Faleminderit, Hysen"
+  ],
+  "expected": [
+    {
+      "text": "Gentiana",
+      "type": "PERSON"
+    },
+    {
+      "text": "Albis Kurier",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Hysen",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 13,
+        "end": 21,
+        "text": "Gentiana",
+        "type": "PERSON"
+      },
+      {
+        "start": 32,
+        "end": 44,
+        "text": "Albis Kurier",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 208,
+        "end": 213,
+        "text": "Hysen",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

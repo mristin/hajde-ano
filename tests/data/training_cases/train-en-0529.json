@@ -1,0 +1,137 @@
+{
+  "name": "train-en-0529",
+  "description": "Dishwasher from Afghanistan asks about payslip deductions for meals, chat, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "Signal chat, 09/09/2025\n\nFarid: Salam, it is Farid Nazari Ahmadzai. you remember me? from the course in Schlieren\nCorinne Vögeli: Hi Farid, of course! How are you?\nFarid: good. now i work in Restaurant Glattbrugg Oase as dishwasher. but on lohnabrechnung they take 17.50 every day for food. i eat only one time small\nCorinne Vögeli: CHF 17.50 per day sounds like two meals. In the L-GAV a meal is valued at about CHF 3.50 for breakfast and CHF 10 for lunch or dinner. Can you send me a photo of the payslip?\nFarid: ok i send tonight. thank u corinne"
+  ],
+  "expected": [
+    {
+      "text": "09/09/2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Farid",
+      "type": "PERSON"
+    },
+    {
+      "text": "Farid Nazari Ahmadzai",
+      "type": "PERSON"
+    },
+    {
+      "text": "Schlieren",
+      "type": "CITY"
+    },
+    {
+      "text": "Corinne Vögeli",
+      "type": "PERSON"
+    },
+    {
+      "text": "Restaurant Glattbrugg Oase",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "CHF 17.50",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 3.50",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 10",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "corinne",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 13,
+        "end": 23,
+        "text": "09/09/2025",
+        "type": "DATE"
+      },
+      {
+        "start": 25,
+        "end": 30,
+        "text": "Farid",
+        "type": "PERSON"
+      },
+      {
+        "start": 45,
+        "end": 66,
+        "text": "Farid Nazari Ahmadzai",
+        "type": "PERSON"
+      },
+      {
+        "start": 104,
+        "end": 113,
+        "text": "Schlieren",
+        "type": "CITY"
+      },
+      {
+        "start": 114,
+        "end": 128,
+        "text": "Corinne Vögeli",
+        "type": "PERSON"
+      },
+      {
+        "start": 133,
+        "end": 138,
+        "text": "Farid",
+        "type": "PERSON"
+      },
+      {
+        "start": 164,
+        "end": 169,
+        "text": "Farid",
+        "type": "PERSON"
+      },
+      {
+        "start": 191,
+        "end": 217,
+        "text": "Restaurant Glattbrugg Oase",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 317,
+        "end": 331,
+        "text": "Corinne Vögeli",
+        "type": "PERSON"
+      },
+      {
+        "start": 333,
+        "end": 342,
+        "text": "CHF 17.50",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 413,
+        "end": 421,
+        "text": "CHF 3.50",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 440,
+        "end": 446,
+        "text": "CHF 10",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 508,
+        "end": 513,
+        "text": "Farid",
+        "type": "PERSON"
+      },
+      {
+        "start": 542,
+        "end": 549,
+        "text": "corinne",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,204 @@
+{
+  "name": "test-e-029",
+  "description": "HR e-mail dismissing a sick dispatcher and the union's reply, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "Von: hr@example-trans.ch\nAn: n.karimi@example.net\nDatum: 6. Februar 2026\n\nSehr geehrte Frau Karimi\n\nDa Sie seit dem 5. Januar 2026 krankgeschrieben sind und die Planung der Disposition nicht länger warten kann, lösen wir das Arbeitsverhältnis per 31. März 2026 auf. Ihre Lohnfortzahlung endet am 28. Februar 2026. Bitte retournieren Sie Badge und Diensthandy bis Ende nächster Woche.\n\nFreundliche Grüsse\nAndrea Fässler, HR, Ostschweiz Frachtlogistik AG",
+    "Unia Wil, 10.2.2026\n\nSehr geehrte Frau Fässler\n\nFrau Narges Karimi ist seit Juli 2022 bei Ihnen angestellt, befindet sich also im vierten Dienstjahr. Die Sperrfrist bei Krankheit beträgt damit 90 Tage ab 5. Januar 2026. Ihre Kündigung vom 6. Februar 2026 fällt in diese Frist und ist nichtig. Zudem hat Frau Karimi Anspruch auf Krankentaggeld gemäss Ihrer Kollektivversicherung bei der Visana. Bitte bestätigen Sie uns bis 20.2.2026, dass die Krankmeldung erfolgt ist und die Kündigung zurückgenommen wird.\n\nMit freundlichen Grüssen\nPatrick Eberle, Gewerkschaftssekretär"
+  ],
+  "expected": [
+    {
+      "text": "hr@example-trans.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "n.karimi@example.net",
+      "type": "EMAIL"
+    },
+    {
+      "text": "6. Februar 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Karimi",
+      "type": "PERSON"
+    },
+    {
+      "text": "5. Januar 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "31. März 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "28. Februar 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Andrea Fässler",
+      "type": "PERSON"
+    },
+    {
+      "text": "Ostschweiz Frachtlogistik AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Unia Wil",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "10.2.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Fässler",
+      "type": "PERSON"
+    },
+    {
+      "text": "Narges Karimi",
+      "type": "PERSON"
+    },
+    {
+      "text": "Juli 2022",
+      "type": "DATE"
+    },
+    {
+      "text": "Visana",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "20.2.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Patrick Eberle",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 5,
+        "end": 24,
+        "text": "hr@example-trans.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 29,
+        "end": 49,
+        "text": "n.karimi@example.net",
+        "type": "EMAIL"
+      },
+      {
+        "start": 57,
+        "end": 72,
+        "text": "6. Februar 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 92,
+        "end": 98,
+        "text": "Karimi",
+        "type": "PERSON"
+      },
+      {
+        "start": 116,
+        "end": 130,
+        "text": "5. Januar 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 247,
+        "end": 260,
+        "text": "31. März 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 296,
+        "end": 312,
+        "text": "28. Februar 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 404,
+        "end": 418,
+        "text": "Andrea Fässler",
+        "type": "PERSON"
+      },
+      {
+        "start": 424,
+        "end": 452,
+        "text": "Ostschweiz Frachtlogistik AG",
+        "type": "ORGANIZATION"
+      }
+    ],
+    [
+      {
+        "start": 0,
+        "end": 8,
+        "text": "Unia Wil",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 10,
+        "end": 19,
+        "text": "10.2.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 39,
+        "end": 46,
+        "text": "Fässler",
+        "type": "PERSON"
+      },
+      {
+        "start": 53,
+        "end": 66,
+        "text": "Narges Karimi",
+        "type": "PERSON"
+      },
+      {
+        "start": 76,
+        "end": 85,
+        "text": "Juli 2022",
+        "type": "DATE"
+      },
+      {
+        "start": 204,
+        "end": 218,
+        "text": "5. Januar 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 239,
+        "end": 254,
+        "text": "6. Februar 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 308,
+        "end": 314,
+        "text": "Karimi",
+        "type": "PERSON"
+      },
+      {
+        "start": 386,
+        "end": 392,
+        "text": "Visana",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 423,
+        "end": 432,
+        "text": "20.2.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 533,
+        "end": 547,
+        "text": "Patrick Eberle",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "name": "train-a-143-ch",
+  "description": "Domestic cleaner for an agency not paid for travel between private homes, e-mail, Reinigung. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "Von: Thais Ribeiro Lima <thais.rl@example.com.br>\nAn: beratung@fiz.example.ch\nDatum: 22. Januar 2025\nBetreff: Frage zu meiner Arbeit\n\nGuten Tag\n\nIch arbeite seit einem Jahr für die Agentur HomeShine Goldküste GmbH. Ich putze bei Privatkunden in Küsnacht, Erlenbach und Meilen, an manchen Tagen vier Häuser. Bezahlt werden nur die Stunden in den Häusern, nicht die Zeit im Zug und im Bus. Das sind oft zwei Stunden am Tag. Auch das Zugbillett zahle ich selbst.\n\nDie Chefin, Frau Bettina Kuster, sagt, das sei bei Hausreinigung so üblich. Ich habe eine Kollegin, Fernanda, die sagt, das ist nicht richtig. Wer hat recht?\n\nIch spreche Portugiesisch und ein bisschen Deutsch. Ich kann am Samstag kommen.\n\nVielen Dank\nThais"
+  ],
+  "expected": [
+    {
+      "text": "Thais Ribeiro Lima",
+      "type": "PERSON"
+    },
+    {
+      "text": "thais.rl@example.com.br",
+      "type": "EMAIL"
+    },
+    {
+      "text": "beratung@fiz.example.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "22. Januar 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "HomeShine Goldküste GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Küsnacht",
+      "type": "CITY"
+    },
+    {
+      "text": "Erlenbach",
+      "type": "CITY"
+    },
+    {
+      "text": "Meilen",
+      "type": "CITY"
+    },
+    {
+      "text": "Bettina Kuster",
+      "type": "PERSON"
+    },
+    {
+      "text": "Fernanda",
+      "type": "PERSON"
+    },
+    {
+      "text": "Thais",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 5,
+        "end": 23,
+        "text": "Thais Ribeiro Lima",
+        "type": "PERSON"
+      },
+      {
+        "start": 25,
+        "end": 48,
+        "text": "thais.rl@example.com.br",
+        "type": "EMAIL"
+      },
+      {
+        "start": 54,
+        "end": 77,
+        "text": "beratung@fiz.example.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 85,
+        "end": 100,
+        "text": "22. Januar 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 189,
+        "end": 213,
+        "text": "HomeShine Goldküste GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 245,
+        "end": 253,
+        "text": "Küsnacht",
+        "type": "CITY"
+      },
+      {
+        "start": 255,
+        "end": 264,
+        "text": "Erlenbach",
+        "type": "CITY"
+      },
+      {
+        "start": 269,
+        "end": 275,
+        "text": "Meilen",
+        "type": "CITY"
+      },
+      {
+        "start": 478,
+        "end": 492,
+        "text": "Bettina Kuster",
+        "type": "PERSON"
+      },
+      {
+        "start": 561,
+        "end": 569,
+        "text": "Fernanda",
+        "type": "PERSON"
+      },
+      {
+        "start": 713,
+        "end": 718,
+        "text": "Thais",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

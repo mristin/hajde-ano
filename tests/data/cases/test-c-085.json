@@ -1,0 +1,63 @@
+{
+  "name": "test-c-085",
+  "description": "Holiday pay said to be included in the hourly wage but never shown, Reinigung, Kriens. Written by hand, all data is fictional.",
+  "documents": [
+    "Kurznotiz: Tetiana Hlushko, 52, Ukrainerin, reinigt im Stundenlohn Treppenhäuser für die Sauberwerk Kriens GmbH. Laut Vertrag sind die Ferien „im Stundenlohn von CHF 22.80 inbegriffen“, auf den Abrechnungen wird aber kein Ferienanteil separat ausgewiesen. Seit März 2024 hatte sie keinen einzigen bezahlten Ferientag."
+  ],
+  "expected": [
+    {
+      "text": "Tetiana Hlushko",
+      "type": "PERSON"
+    },
+    {
+      "text": "Ukrainerin",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Sauberwerk Kriens GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "CHF 22.80",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "März 2024",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 11,
+        "end": 26,
+        "text": "Tetiana Hlushko",
+        "type": "PERSON"
+      },
+      {
+        "start": 32,
+        "end": 42,
+        "text": "Ukrainerin",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 89,
+        "end": 111,
+        "text": "Sauberwerk Kriens GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 162,
+        "end": 171,
+        "text": "CHF 22.80",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 261,
+        "end": 270,
+        "text": "März 2024",
+        "type": "DATE"
+      }
+    ]
+  ]
+}

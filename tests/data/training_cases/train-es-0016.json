@@ -1,0 +1,163 @@
+{
+  "name": "train-es-0016",
+  "description": "Form for a counselling appointment, hotel housekeeper with unpaid hours, Gastro, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "FORMULARIO DE PRIMERA CONSULTA – Punto de Encuentro Migrantes Grenchen\n\nNombre y apellidos: Nayeli Fernanda Toapanta Chicaiza\nFecha de nacimiento: 09.02.1996\nNacionalidad: ecuatoriana\nPermiso: L, n.º L-4471209\nDirección: Wengistrasse 31, 4500 Solothurn\nTeléfono: 076 287 30 59\nEmpleador: Hotel Aarekrone, Aare Hospitality GmbH\nCargo: camarera de pisos, desde el 15.03.2024\n\nMotivo de la consulta: Le pagan por habitación limpiada (CHF 6.50 por habitación), no por hora. En días de mucha ocupación trabaja 10 horas y gana menos que el mínimo del L-GAV. No recibe nómina en papel.\n\nAtendida por: Corinne Nussbaumer, 03.06.2024"
+  ],
+  "expected": [
+    {
+      "text": "Punto de Encuentro Migrantes Grenchen",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Nayeli Fernanda Toapanta Chicaiza",
+      "type": "PERSON"
+    },
+    {
+      "text": "09.02.1996",
+      "type": "DATE_OF_BIRTH"
+    },
+    {
+      "text": "ecuatoriana",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "L-4471209",
+      "type": "PERMIT_NUMBER"
+    },
+    {
+      "text": "Wengistrasse 31",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "4500",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Solothurn",
+      "type": "CITY"
+    },
+    {
+      "text": "076 287 30 59",
+      "type": "PHONE"
+    },
+    {
+      "text": "Hotel Aarekrone",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Aare Hospitality GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "15.03.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 6.50",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Corinne Nussbaumer",
+      "type": "PERSON"
+    },
+    {
+      "text": "03.06.2024",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 33,
+        "end": 70,
+        "text": "Punto de Encuentro Migrantes Grenchen",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 92,
+        "end": 125,
+        "text": "Nayeli Fernanda Toapanta Chicaiza",
+        "type": "PERSON"
+      },
+      {
+        "start": 147,
+        "end": 157,
+        "text": "09.02.1996",
+        "type": "DATE_OF_BIRTH"
+      },
+      {
+        "start": 172,
+        "end": 183,
+        "text": "ecuatoriana",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 200,
+        "end": 209,
+        "text": "L-4471209",
+        "type": "PERMIT_NUMBER"
+      },
+      {
+        "start": 221,
+        "end": 236,
+        "text": "Wengistrasse 31",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 238,
+        "end": 242,
+        "text": "4500",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 243,
+        "end": 252,
+        "text": "Solothurn",
+        "type": "CITY"
+      },
+      {
+        "start": 263,
+        "end": 276,
+        "text": "076 287 30 59",
+        "type": "PHONE"
+      },
+      {
+        "start": 288,
+        "end": 303,
+        "text": "Hotel Aarekrone",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 305,
+        "end": 326,
+        "text": "Aare Hospitality GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 362,
+        "end": 372,
+        "text": "15.03.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 431,
+        "end": 439,
+        "text": "CHF 6.50",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 594,
+        "end": 612,
+        "text": "Corinne Nussbaumer",
+        "type": "PERSON"
+      },
+      {
+        "start": 614,
+        "end": 624,
+        "text": "03.06.2024",
+        "type": "DATE"
+      }
+    ]
+  ]
+}

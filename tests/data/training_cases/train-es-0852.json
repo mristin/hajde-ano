@@ -1,0 +1,205 @@
+{
+  "name": "train-es-0852",
+  "description": "WhatsApp chat of a ski lift operator about unpaid night shifts for slope grooming, ski resort, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "[14/01/25 22:41] Yeferson: hola don Aurelio, perdone la hora. el jefe de la Bergbahnen Hohtälli AG no me pago las noches con la pisanieves de diciembre\n[14/01/25 22:43] Aurelio Sanabria (Syna): Buenas Yeferson. Cuantas noches fueron?\n[14/01/25 22:45] Yeferson: 11 noches. me dijo el Herr Zurbriggen que eso esta incluido en el sueldo de 4600 francos\n[14/01/25 22:46] Aurelio Sanabria (Syna): No está incluido si no lo dice el contrato. Mándame foto del contrato y de la nómina de diciembre\n[14/01/25 22:50] Yeferson: ok mañana. tambien me quitaron CHF 85 por el skipass de mi señora\n[14/01/25 22:51] Aurelio Sanabria (Syna): Bien, lo vemos el jueves 16.01. en Visp, Kantonsstrasse 9, a las 17h."
+  ],
+  "expected": [
+    {
+      "text": "14/01/25",
+      "type": "DATE"
+    },
+    {
+      "text": "Yeferson",
+      "type": "PERSON"
+    },
+    {
+      "text": "Aurelio",
+      "type": "PERSON"
+    },
+    {
+      "text": "Bergbahnen Hohtälli AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Aurelio Sanabria",
+      "type": "PERSON"
+    },
+    {
+      "text": "Syna",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Zurbriggen",
+      "type": "PERSON"
+    },
+    {
+      "text": "4600 francos",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 85",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "16.01.",
+      "type": "DATE"
+    },
+    {
+      "text": "Visp",
+      "type": "CITY"
+    },
+    {
+      "text": "Kantonsstrasse 9",
+      "type": "ADDRESS"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 1,
+        "end": 9,
+        "text": "14/01/25",
+        "type": "DATE"
+      },
+      {
+        "start": 17,
+        "end": 25,
+        "text": "Yeferson",
+        "type": "PERSON"
+      },
+      {
+        "start": 36,
+        "end": 43,
+        "text": "Aurelio",
+        "type": "PERSON"
+      },
+      {
+        "start": 76,
+        "end": 98,
+        "text": "Bergbahnen Hohtälli AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 153,
+        "end": 161,
+        "text": "14/01/25",
+        "type": "DATE"
+      },
+      {
+        "start": 169,
+        "end": 185,
+        "text": "Aurelio Sanabria",
+        "type": "PERSON"
+      },
+      {
+        "start": 187,
+        "end": 191,
+        "text": "Syna",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 201,
+        "end": 209,
+        "text": "Yeferson",
+        "type": "PERSON"
+      },
+      {
+        "start": 235,
+        "end": 243,
+        "text": "14/01/25",
+        "type": "DATE"
+      },
+      {
+        "start": 251,
+        "end": 259,
+        "text": "Yeferson",
+        "type": "PERSON"
+      },
+      {
+        "start": 288,
+        "end": 298,
+        "text": "Zurbriggen",
+        "type": "PERSON"
+      },
+      {
+        "start": 337,
+        "end": 349,
+        "text": "4600 francos",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 351,
+        "end": 359,
+        "text": "14/01/25",
+        "type": "DATE"
+      },
+      {
+        "start": 367,
+        "end": 383,
+        "text": "Aurelio Sanabria",
+        "type": "PERSON"
+      },
+      {
+        "start": 385,
+        "end": 389,
+        "text": "Syna",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 491,
+        "end": 499,
+        "text": "14/01/25",
+        "type": "DATE"
+      },
+      {
+        "start": 507,
+        "end": 515,
+        "text": "Yeferson",
+        "type": "PERSON"
+      },
+      {
+        "start": 548,
+        "end": 554,
+        "text": "CHF 85",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 584,
+        "end": 592,
+        "text": "14/01/25",
+        "type": "DATE"
+      },
+      {
+        "start": 600,
+        "end": 616,
+        "text": "Aurelio Sanabria",
+        "type": "PERSON"
+      },
+      {
+        "start": 618,
+        "end": 622,
+        "text": "Syna",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 650,
+        "end": 656,
+        "text": "16.01.",
+        "type": "DATE"
+      },
+      {
+        "start": 660,
+        "end": 664,
+        "text": "Visp",
+        "type": "CITY"
+      },
+      {
+        "start": 666,
+        "end": 682,
+        "text": "Kantonsstrasse 9",
+        "type": "ADDRESS"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "name": "train-b-143",
+  "description": "Holiday pay not shown for an hourly-paid cleaner, Reinigung. Written by hand, all data is fictional.",
+  "documents": [
+    "Mulu Gebreegziabher, Reinigerin im Stundenlohn bei der Thal Hygiene GmbH in Balsthal, erhält seit Stellenantritt am 1. Februar 2026 CHF 21.50 pro Stunde, ohne separat ausgewiesene Ferienentschädigung. Auf Nachfrage sagte die Buchhalterin, Frau Marlise Bobst, die Ferien seien «im Lohn drin»; im Vertrag steht davon nichts."
+  ],
+  "expected": [
+    {
+      "text": "Mulu Gebreegziabher",
+      "type": "PERSON"
+    },
+    {
+      "text": "Thal Hygiene GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Balsthal",
+      "type": "CITY"
+    },
+    {
+      "text": "1. Februar 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 21.50",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Marlise Bobst",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 19,
+        "text": "Mulu Gebreegziabher",
+        "type": "PERSON"
+      },
+      {
+        "start": 55,
+        "end": 72,
+        "text": "Thal Hygiene GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 76,
+        "end": 84,
+        "text": "Balsthal",
+        "type": "CITY"
+      },
+      {
+        "start": 116,
+        "end": 131,
+        "text": "1. Februar 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 132,
+        "end": 141,
+        "text": "CHF 21.50",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 244,
+        "end": 257,
+        "text": "Marlise Bobst",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

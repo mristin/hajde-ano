@@ -1,0 +1,63 @@
+{
+  "name": "train-o-130",
+  "description": "Very short text message from a hotel kitchen worker: his wife was not paid because the boss pays the couple together. Written by hand, all data is fictional.",
+  "documents": [
+    "Grüezi Frau Gasser, ich bin Bishnu Magar Rana vom Hotel Schlüssel Sarnen. Chef zahlt Lohn von mir und meine Frau Sunita zusammen auf mein Konto, aber im Lohnzettel steht nur mein Name. Sie hat keine AHV dann? 078 914 05 26"
+  ],
+  "expected": [
+    {
+      "text": "Gasser",
+      "type": "PERSON"
+    },
+    {
+      "text": "Bishnu Magar Rana",
+      "type": "PERSON"
+    },
+    {
+      "text": "Hotel Schlüssel Sarnen",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Sunita",
+      "type": "PERSON"
+    },
+    {
+      "text": "078 914 05 26",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 12,
+        "end": 18,
+        "text": "Gasser",
+        "type": "PERSON"
+      },
+      {
+        "start": 28,
+        "end": 45,
+        "text": "Bishnu Magar Rana",
+        "type": "PERSON"
+      },
+      {
+        "start": 50,
+        "end": 72,
+        "text": "Hotel Schlüssel Sarnen",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 113,
+        "end": 119,
+        "text": "Sunita",
+        "type": "PERSON"
+      },
+      {
+        "start": 209,
+        "end": 222,
+        "text": "078 914 05 26",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

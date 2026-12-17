@@ -1,0 +1,187 @@
+{
+  "name": "train-es-0823",
+  "description": "Hospital laundry worker accident, Suva pays only part, Spanish letter to accident insurer. Written by hand, all data is fictional.",
+  "documents": [
+    "Gualberto Mendieta Quiroga\nZürcherstrasse 112\n9000 St. Gallen\n\nSuva, agencia St. Gallen\nUnterstrasse 15\n9001 St. Gallen\n\nSt. Gallen, 10 de febrero de 2025\n\nSiniestro n.º 21.48873.24.6 – accidente del 14.11.2024\n\nMuy señores míos:\n\nEl 14 de noviembre me aplasté la mano izquierda en la calandria de la lavandería del Kantonsspital St. Gallen, donde trabajo para la empresa externa Textilpflege Ostschweiz AG. Ustedes calculan la indemnización diaria sobre un salario de CHF 3'600.–, pero yo gano CHF 4'150.– más el suplemento de noche.\n\nAdjunto mis últimas tres nóminas y les pido recalcular. Si no, solicito una decisión formal impugnable.\n\nAtentamente,\nGualberto Mendieta Quiroga"
+  ],
+  "expected": [
+    {
+      "text": "Gualberto Mendieta Quiroga",
+      "type": "PERSON"
+    },
+    {
+      "text": "Zürcherstrasse 112",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "9000",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "St. Gallen",
+      "type": "CITY"
+    },
+    {
+      "text": "Suva",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Unterstrasse 15",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "9001",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "10 de febrero de 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "21.48873.24.6",
+      "type": "CASE_NUMBER"
+    },
+    {
+      "text": "14.11.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "14 de noviembre",
+      "type": "DATE"
+    },
+    {
+      "text": "Kantonsspital St. Gallen",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Textilpflege Ostschweiz AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "CHF 3'600.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 4'150.–",
+      "type": "AMOUNT"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 26,
+        "text": "Gualberto Mendieta Quiroga",
+        "type": "PERSON"
+      },
+      {
+        "start": 27,
+        "end": 45,
+        "text": "Zürcherstrasse 112",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 46,
+        "end": 50,
+        "text": "9000",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 51,
+        "end": 61,
+        "text": "St. Gallen",
+        "type": "CITY"
+      },
+      {
+        "start": 63,
+        "end": 67,
+        "text": "Suva",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 77,
+        "end": 87,
+        "text": "St. Gallen",
+        "type": "CITY"
+      },
+      {
+        "start": 88,
+        "end": 103,
+        "text": "Unterstrasse 15",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 104,
+        "end": 108,
+        "text": "9001",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 109,
+        "end": 119,
+        "text": "St. Gallen",
+        "type": "CITY"
+      },
+      {
+        "start": 121,
+        "end": 131,
+        "text": "St. Gallen",
+        "type": "CITY"
+      },
+      {
+        "start": 133,
+        "end": 154,
+        "text": "10 de febrero de 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 170,
+        "end": 183,
+        "text": "21.48873.24.6",
+        "type": "CASE_NUMBER"
+      },
+      {
+        "start": 200,
+        "end": 210,
+        "text": "14.11.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 234,
+        "end": 249,
+        "text": "14 de noviembre",
+        "type": "DATE"
+      },
+      {
+        "start": 316,
+        "end": 340,
+        "text": "Kantonsspital St. Gallen",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 380,
+        "end": 406,
+        "text": "Textilpflege Ostschweiz AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 469,
+        "end": 480,
+        "text": "CHF 3'600.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 495,
+        "end": 506,
+        "text": "CHF 4'150.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 654,
+        "end": 680,
+        "text": "Gualberto Mendieta Quiroga",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "name": "train-es-0283",
+  "description": "Email from a counsellor about debt collection for unpaid wages after dismissal, logistics, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Asunto: Su caso – salario del preaviso no pagado\n\nEstimado Sr. Alcides Mendieta:\n\nComo Rapidflex Lager AG no pagó el salario de su plazo de preaviso (CHF 8'412.80), hemos presentado el 12.08.2025 una solicitud de ejecución ante el Betreibungsamt Dübendorf. El número de ejecución es 2025/41887. La empresa tiene 10 días para hacer oposición desde que reciba el mandamiento de pago.\n\nSi hace oposición, el siguiente paso es la Friedensrichteramt Dübendorf. Le mantendré informado.\n\nSaludos cordiales,\nPilar Iturralde\nUnia Zürich-Schaffhausen\npilar.iturralde@unia.ch"
+  ],
+  "expected": [
+    {
+      "text": "Alcides Mendieta",
+      "type": "PERSON"
+    },
+    {
+      "text": "Rapidflex Lager AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "CHF 8'412.80",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "12.08.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Betreibungsamt Dübendorf",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "2025/41887",
+      "type": "DEBT_COLLECTION_REF"
+    },
+    {
+      "text": "Friedensrichteramt Dübendorf",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "Pilar Iturralde",
+      "type": "PERSON"
+    },
+    {
+      "text": "Unia Zürich-Schaffhausen",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "pilar.iturralde@unia.ch",
+      "type": "EMAIL"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 63,
+        "end": 79,
+        "text": "Alcides Mendieta",
+        "type": "PERSON"
+      },
+      {
+        "start": 87,
+        "end": 105,
+        "text": "Rapidflex Lager AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 150,
+        "end": 162,
+        "text": "CHF 8'412.80",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 185,
+        "end": 195,
+        "text": "12.08.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 231,
+        "end": 255,
+        "text": "Betreibungsamt Dübendorf",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 283,
+        "end": 293,
+        "text": "2025/41887",
+        "type": "DEBT_COLLECTION_REF"
+      },
+      {
+        "start": 426,
+        "end": 454,
+        "text": "Friedensrichteramt Dübendorf",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 500,
+        "end": 515,
+        "text": "Pilar Iturralde",
+        "type": "PERSON"
+      },
+      {
+        "start": 516,
+        "end": 540,
+        "text": "Unia Zürich-Schaffhausen",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 541,
+        "end": 564,
+        "text": "pilar.iturralde@unia.ch",
+        "type": "EMAIL"
+      }
+    ]
+  ]
+}

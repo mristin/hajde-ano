@@ -1,0 +1,165 @@
+{
+  "name": "test-c-187",
+  "description": "Fixed-term seasonal contract ended early for lack of snow, salary claimed until the agreed end, Gastro, Crans-Montana, French. Written by hand, all data is fictional.",
+  "documents": [
+    "Recommandé\nHôtel Mont-Bonvin SA\nÀ l'att. de M. Michel Tapparel, directeur\n3963 Crans-Montana\n\nSierre, le 16 mars 2026\n\nConcerne: M. Joel Huaynate Mallma, serveur\n\nMonsieur le Directeur,\n\nJe représente M. Joel Huaynate Mallma, ressortissant péruvien, engagé dans votre hôtel par contrat de durée déterminée du 15 décembre 2025 au 12 avril 2026. Le 9 mars 2026, vous lui avez annoncé que son engagement prendrait fin le 15 mars, en raison du manque de neige.\nUn contrat de durée déterminée ne peut pas être résilié avant son terme, sauf pour justes motifs, et le manque de neige n'en est pas un. Mon client offre expressément ses services jusqu'au 12 avril 2026. À défaut, le salaire reste dû jusqu'à cette date, soit CHF 4'320 brut, ainsi que la part de vacances et de 13e salaire.\n\nMe Laurent Gaspoz, avocat"
+  ],
+  "expected": [
+    {
+      "text": "Hôtel Mont-Bonvin SA",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Michel Tapparel",
+      "type": "PERSON"
+    },
+    {
+      "text": "3963",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Crans-Montana",
+      "type": "CITY"
+    },
+    {
+      "text": "Sierre",
+      "type": "CITY"
+    },
+    {
+      "text": "16 mars 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Joel Huaynate Mallma",
+      "type": "PERSON"
+    },
+    {
+      "text": "péruvien",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "15 décembre 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "12 avril 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "9 mars 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "15 mars",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 4'320",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Laurent Gaspoz",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 11,
+        "end": 31,
+        "text": "Hôtel Mont-Bonvin SA",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 47,
+        "end": 62,
+        "text": "Michel Tapparel",
+        "type": "PERSON"
+      },
+      {
+        "start": 74,
+        "end": 78,
+        "text": "3963",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 79,
+        "end": 92,
+        "text": "Crans-Montana",
+        "type": "CITY"
+      },
+      {
+        "start": 94,
+        "end": 100,
+        "text": "Sierre",
+        "type": "CITY"
+      },
+      {
+        "start": 105,
+        "end": 117,
+        "text": "16 mars 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 132,
+        "end": 152,
+        "text": "Joel Huaynate Mallma",
+        "type": "PERSON"
+      },
+      {
+        "start": 204,
+        "end": 224,
+        "text": "Joel Huaynate Mallma",
+        "type": "PERSON"
+      },
+      {
+        "start": 240,
+        "end": 248,
+        "text": "péruvien",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 309,
+        "end": 325,
+        "text": "15 décembre 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 329,
+        "end": 342,
+        "text": "12 avril 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 347,
+        "end": 358,
+        "text": "9 mars 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 418,
+        "end": 425,
+        "text": "15 mars",
+        "type": "DATE"
+      },
+      {
+        "start": 646,
+        "end": 659,
+        "text": "12 avril 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 716,
+        "end": 725,
+        "text": "CHF 4'320",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 785,
+        "end": 799,
+        "text": "Laurent Gaspoz",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

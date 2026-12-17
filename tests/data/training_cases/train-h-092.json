@@ -1,0 +1,83 @@
+{
+  "name": "train-h-092",
+  "description": "Cleaner in Solothurn asks via contact form about a contract clause forbidding other jobs, imperfect German. Written by hand, all data is fictional.",
+  "documents": [
+    "Kontaktformular unia.ch\nName: Dilan Aslan Yüksel\nOrt: Solothurn\nE-Mail: dilan.yuksel@gmx.net\nTelefon: +41 77 403 81 26\nBranche: Reinigung\n\nNachricht:\nHallo, ich arbeite 50 % bei Firma Weissenstein Facility Services in Langendorf, reinige Kantonsschule. Im Vertrag steht ich darf keine andere Arbeit haben. Aber mit 50 % ich verdiene nur ca. 1700 Franken, das ist nicht genug. Jetzt ich habe Angebot von Restaurant am Abend. Darf Chef das verbieten? Danke für Antwort."
+  ],
+  "expected": [
+    {
+      "text": "Dilan Aslan Yüksel",
+      "type": "PERSON"
+    },
+    {
+      "text": "Solothurn",
+      "type": "CITY"
+    },
+    {
+      "text": "dilan.yuksel@gmx.net",
+      "type": "EMAIL"
+    },
+    {
+      "text": "+41 77 403 81 26",
+      "type": "PHONE"
+    },
+    {
+      "text": "Weissenstein Facility Services",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Langendorf",
+      "type": "CITY"
+    },
+    {
+      "text": "1700 Franken",
+      "type": "AMOUNT"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 30,
+        "end": 48,
+        "text": "Dilan Aslan Yüksel",
+        "type": "PERSON"
+      },
+      {
+        "start": 54,
+        "end": 63,
+        "text": "Solothurn",
+        "type": "CITY"
+      },
+      {
+        "start": 72,
+        "end": 92,
+        "text": "dilan.yuksel@gmx.net",
+        "type": "EMAIL"
+      },
+      {
+        "start": 102,
+        "end": 118,
+        "text": "+41 77 403 81 26",
+        "type": "PHONE"
+      },
+      {
+        "start": 184,
+        "end": 214,
+        "text": "Weissenstein Facility Services",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 218,
+        "end": 228,
+        "text": "Langendorf",
+        "type": "CITY"
+      },
+      {
+        "start": 341,
+        "end": 353,
+        "text": "1700 Franken",
+        "type": "AMOUNT"
+      }
+    ]
+  ]
+}

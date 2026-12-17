@@ -1,0 +1,169 @@
+{
+  "name": "test-c-112",
+  "description": "Utility surcharge added unilaterally to staff house room rent, Gastro, Interlaken. Written by hand, all data is fictional.",
+  "documents": [
+    "Liebe Mitarbeitende im Personalhaus an der Rosenaustrasse 3\nAufgrund der gestiegenen Energiekosten wird ab 1. Januar 2026 zusätzlich eine Nebenkostenpauschale von CHF 95.– pro Person und Monat vom Lohn abgezogen.\nFreundliche Grüsse\nChristine Abplanalp, Direktion, Royal Aare Hotel AG, Interlaken",
+    "Sehr geehrte Frau Abplanalp\nIn unserem Mietvertrag für das Zimmer steht CHF 480.– inklusive Nebenkosten. Wir sind mit dem zusätzlichen Abzug nicht einverstanden. Wir arbeiten beide in der Küche vom Hotel Royal Aare und haben den Vertrag bis April.\nBoris und Nevena Yankov",
+    "Notiz MV Bern, 9.1.2026: Die einseitige Einführung einer Nebenkostenpauschale ist eine Mietzinserhöhung und braucht das amtliche Formular. Ein Abzug vom Lohn ohne Zustimmung ist ausserdem unzulässig. Antwortbrief für das Ehepaar Yankov vorbereitet."
+  ],
+  "expected": [
+    {
+      "text": "Rosenaustrasse 3",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "1. Januar 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 95.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Christine Abplanalp",
+      "type": "PERSON"
+    },
+    {
+      "text": "Royal Aare Hotel AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Interlaken",
+      "type": "CITY"
+    },
+    {
+      "text": "Abplanalp",
+      "type": "PERSON"
+    },
+    {
+      "text": "CHF 480.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Hotel Royal Aare",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Boris",
+      "type": "PERSON"
+    },
+    {
+      "text": "Nevena Yankov",
+      "type": "PERSON"
+    },
+    {
+      "text": "MV",
+      "type": "ORG_ABBREVIATION"
+    },
+    {
+      "text": "Bern",
+      "type": "CITY"
+    },
+    {
+      "text": "9.1.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Yankov",
+      "type": "FAMILY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 43,
+        "end": 59,
+        "text": "Rosenaustrasse 3",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 107,
+        "end": 121,
+        "text": "1. Januar 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 163,
+        "end": 171,
+        "text": "CHF 95.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 232,
+        "end": 251,
+        "text": "Christine Abplanalp",
+        "type": "PERSON"
+      },
+      {
+        "start": 264,
+        "end": 283,
+        "text": "Royal Aare Hotel AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 285,
+        "end": 295,
+        "text": "Interlaken",
+        "type": "CITY"
+      }
+    ],
+    [
+      {
+        "start": 18,
+        "end": 27,
+        "text": "Abplanalp",
+        "type": "PERSON"
+      },
+      {
+        "start": 72,
+        "end": 81,
+        "text": "CHF 480.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 198,
+        "end": 214,
+        "text": "Hotel Royal Aare",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 248,
+        "end": 253,
+        "text": "Boris",
+        "type": "PERSON"
+      },
+      {
+        "start": 258,
+        "end": 271,
+        "text": "Nevena Yankov",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 6,
+        "end": 8,
+        "text": "MV",
+        "type": "ORG_ABBREVIATION"
+      },
+      {
+        "start": 9,
+        "end": 13,
+        "text": "Bern",
+        "type": "CITY"
+      },
+      {
+        "start": 15,
+        "end": 23,
+        "text": "9.1.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 229,
+        "end": 235,
+        "text": "Yankov",
+        "type": "FAMILY"
+      }
+    ]
+  ]
+}

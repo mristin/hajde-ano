@@ -1,0 +1,73 @@
+{
+  "name": "train-h-145",
+  "description": "Chat message between two cleaners in Geneva about unpaid wages, French slang. Written by hand, all data is fictional.",
+  "documents": [
+    "salam Abdelkrim, c Yassine. le patron de Crystal Clean (Mehdi) il paye pas encore. il dit attendre le client de Carouge. moi je vais plus travailler demain. toi aussi tu as les 1200 balles qu'il te doit non? on va ensemble au SIT lundi"
+  ],
+  "expected": [
+    {
+      "text": "Abdelkrim",
+      "type": "PERSON"
+    },
+    {
+      "text": "Yassine",
+      "type": "PERSON"
+    },
+    {
+      "text": "Crystal Clean",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Mehdi",
+      "type": "PERSON"
+    },
+    {
+      "text": "Carouge",
+      "type": "CITY"
+    },
+    {
+      "text": "SIT",
+      "type": "ORG_ABBREVIATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 6,
+        "end": 15,
+        "text": "Abdelkrim",
+        "type": "PERSON"
+      },
+      {
+        "start": 19,
+        "end": 26,
+        "text": "Yassine",
+        "type": "PERSON"
+      },
+      {
+        "start": 41,
+        "end": 54,
+        "text": "Crystal Clean",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 56,
+        "end": 61,
+        "text": "Mehdi",
+        "type": "PERSON"
+      },
+      {
+        "start": 112,
+        "end": 119,
+        "text": "Carouge",
+        "type": "CITY"
+      },
+      {
+        "start": 226,
+        "end": 229,
+        "text": "SIT",
+        "type": "ORG_ABBREVIATION"
+      }
+    ]
+  ]
+}

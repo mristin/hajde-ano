@@ -1,0 +1,176 @@
+{
+  "name": "train-h-065",
+  "description": "E-mail from Solothurn hotel to housekeeper about termination, then union note, two documents, Gastro/Reinigung. Written by hand, all data is fictional.",
+  "documents": [
+    "Von: direktion@hotel-roter-turm-so.ch\nAn: m.wojcik.so@gmx.ch\nGesendet: 30.04.2025 16:02\nBetreff: Beendigung Arbeitsverhältnis\n\nSehr geehrte Frau Wójcik\n\nWie heute besprochen, beenden wir das Arbeitsverhältnis per 31.05.2025. Ihre Arbeitsleistung im Housekeeping hat unseren Erwartungen leider nicht entsprochen (Beanstandungen von Gästen am 12.04. und 19.04.). Die Restferien von 6 Tagen sind bis Ende Mai zu beziehen.\n\nFreundliche Grüsse\nThomas Allemann\nDirektor, Hotel Roter Turm Solothurn",
+    "Telefonnotiz Syna Solothurn, 05.05.2025 (R. Schenker): Małgorzata Wójcik ist seit 3. Juni 2024 im Hotel angestellt, also im ersten Dienstjahr: Kündigungsfrist 1 Monat stimmt. Aber Kündigung nur per E-Mail, und sie war vom 22.04. bis 29.04. krank geschrieben (Arztzeugnis vorhanden) – Sperrfrist prüfen! Sie vermutet, die Kündigung kam, weil sie mit Kolleginnen über die Löhne gesprochen hat."
+  ],
+  "expected": [
+    {
+      "text": "direktion@hotel-roter-turm-so.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "m.wojcik.so@gmx.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "30.04.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Wójcik",
+      "type": "PERSON"
+    },
+    {
+      "text": "31.05.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "12.04.",
+      "type": "DATE"
+    },
+    {
+      "text": "19.04.",
+      "type": "DATE"
+    },
+    {
+      "text": "Thomas Allemann",
+      "type": "PERSON"
+    },
+    {
+      "text": "Hotel Roter Turm Solothurn",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Syna Solothurn",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "05.05.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "R. Schenker",
+      "type": "PERSON"
+    },
+    {
+      "text": "Małgorzata Wójcik",
+      "type": "PERSON"
+    },
+    {
+      "text": "3. Juni 2024",
+      "type": "DATE"
+    },
+    {
+      "text": "22.04.",
+      "type": "DATE"
+    },
+    {
+      "text": "29.04.",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 5,
+        "end": 37,
+        "text": "direktion@hotel-roter-turm-so.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 42,
+        "end": 60,
+        "text": "m.wojcik.so@gmx.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 71,
+        "end": 81,
+        "text": "30.04.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 145,
+        "end": 151,
+        "text": "Wójcik",
+        "type": "PERSON"
+      },
+      {
+        "start": 213,
+        "end": 223,
+        "text": "31.05.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 341,
+        "end": 347,
+        "text": "12.04.",
+        "type": "DATE"
+      },
+      {
+        "start": 352,
+        "end": 358,
+        "text": "19.04.",
+        "type": "DATE"
+      },
+      {
+        "start": 439,
+        "end": 454,
+        "text": "Thomas Allemann",
+        "type": "PERSON"
+      },
+      {
+        "start": 465,
+        "end": 491,
+        "text": "Hotel Roter Turm Solothurn",
+        "type": "ORGANIZATION"
+      }
+    ],
+    [
+      {
+        "start": 13,
+        "end": 27,
+        "text": "Syna Solothurn",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 29,
+        "end": 39,
+        "text": "05.05.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 41,
+        "end": 52,
+        "text": "R. Schenker",
+        "type": "PERSON"
+      },
+      {
+        "start": 55,
+        "end": 72,
+        "text": "Małgorzata Wójcik",
+        "type": "PERSON"
+      },
+      {
+        "start": 82,
+        "end": 94,
+        "text": "3. Juni 2024",
+        "type": "DATE"
+      },
+      {
+        "start": 222,
+        "end": 228,
+        "text": "22.04.",
+        "type": "DATE"
+      },
+      {
+        "start": 233,
+        "end": 239,
+        "text": "29.04.",
+        "type": "DATE"
+      }
+    ]
+  ]
+}

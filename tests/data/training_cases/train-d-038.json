@@ -1,0 +1,53 @@
+{
+  "name": "train-d-038",
+  "description": "Monthly deduction for a work phone, short SMS, Logistik, Lausanne area. Written by hand, all data is fictional.",
+  "documents": [
+    "SMS an die Beratung, 30.11.2025: Hallo, hier Rachid Boukhalfa, ich arbeite im Lager von EcoStock Bussigny SA. Sie ziehen mir jeden Monat CHF 55 für das Diensthandy ab, das ich gar nicht privat brauche. Ist das erlaubt?"
+  ],
+  "expected": [
+    {
+      "text": "30.11.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Rachid Boukhalfa",
+      "type": "PERSON"
+    },
+    {
+      "text": "EcoStock Bussigny SA",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "CHF 55",
+      "type": "AMOUNT"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 21,
+        "end": 31,
+        "text": "30.11.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 45,
+        "end": 61,
+        "text": "Rachid Boukhalfa",
+        "type": "PERSON"
+      },
+      {
+        "start": 88,
+        "end": 108,
+        "text": "EcoStock Bussigny SA",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 137,
+        "end": 143,
+        "text": "CHF 55",
+        "type": "AMOUNT"
+      }
+    ]
+  ]
+}

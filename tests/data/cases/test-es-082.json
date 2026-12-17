@@ -1,0 +1,133 @@
+{
+  "name": "test-es-082",
+  "description": "Cleaner working for elderly couple, care tasks without pay, Reinigung, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Nota telefónica, Pro Senectute Bern (servicio social), 28.10.2024\n\nLlama la Sra. Iris Valdivieso, chilena, que limpia dos veces por semana en el piso de los esposos Gerber-Lüthi en Thun, Frutigenstrasse 12. Él tiene 89 años, ella 86. La contrataron para limpiar 4 horas por semana a CHF 30.–, pero desde el verano le piden también ducharlos, darles los medicamentos y quedarse de noche si el señor está mal. Esas horas no se las pagan, «porque ya es como de la familia».\n\nLa hija, Sra. Regula Gerber, vive en Zúrich y paga las facturas. La Sra. Valdivieso no quiere dejarlos solos pero no puede más. Pide ayuda para hablar con la hija.\n\nTeléfono: 079 615 30 82."
+  ],
+  "expected": [
+    {
+      "text": "Pro Senectute Bern",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "28.10.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Iris Valdivieso",
+      "type": "PERSON"
+    },
+    {
+      "text": "chilena",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Gerber-Lüthi",
+      "type": "FAMILY"
+    },
+    {
+      "text": "Thun",
+      "type": "CITY"
+    },
+    {
+      "text": "Frutigenstrasse 12",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "CHF 30.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Regula Gerber",
+      "type": "PERSON"
+    },
+    {
+      "text": "Zúrich",
+      "type": "CITY"
+    },
+    {
+      "text": "Valdivieso",
+      "type": "PERSON"
+    },
+    {
+      "text": "079 615 30 82",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 17,
+        "end": 35,
+        "text": "Pro Senectute Bern",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 55,
+        "end": 65,
+        "text": "28.10.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 81,
+        "end": 96,
+        "text": "Iris Valdivieso",
+        "type": "PERSON"
+      },
+      {
+        "start": 98,
+        "end": 105,
+        "text": "chilena",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 165,
+        "end": 177,
+        "text": "Gerber-Lüthi",
+        "type": "FAMILY"
+      },
+      {
+        "start": 181,
+        "end": 185,
+        "text": "Thun",
+        "type": "CITY"
+      },
+      {
+        "start": 187,
+        "end": 205,
+        "text": "Frutigenstrasse 12",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 283,
+        "end": 291,
+        "text": "CHF 30.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 486,
+        "end": 499,
+        "text": "Regula Gerber",
+        "type": "PERSON"
+      },
+      {
+        "start": 509,
+        "end": 515,
+        "text": "Zúrich",
+        "type": "CITY"
+      },
+      {
+        "start": 545,
+        "end": 555,
+        "text": "Valdivieso",
+        "type": "PERSON"
+      },
+      {
+        "start": 647,
+        "end": 660,
+        "text": "079 615 30 82",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

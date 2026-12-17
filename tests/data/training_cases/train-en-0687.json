@@ -1,0 +1,63 @@
+{
+  "name": "train-en-0687",
+  "description": "Tenant SMS asking for receipts of service charges, logistics, English. Written by hand, all data is fictional.",
+  "documents": [
+    "Good evening Mrs Rüfenacht, I got the Nebenkosten bill CHF 874.35 for last year. Can I see the invoices please? I can come to the office on 14/05 after my shift at Paketpost Härkingen. Thank you, Tendai Moyo"
+  ],
+  "expected": [
+    {
+      "text": "Rüfenacht",
+      "type": "PERSON"
+    },
+    {
+      "text": "CHF 874.35",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "14/05",
+      "type": "DATE"
+    },
+    {
+      "text": "Paketpost Härkingen",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Tendai Moyo",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 17,
+        "end": 26,
+        "text": "Rüfenacht",
+        "type": "PERSON"
+      },
+      {
+        "start": 55,
+        "end": 65,
+        "text": "CHF 874.35",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 140,
+        "end": 145,
+        "text": "14/05",
+        "type": "DATE"
+      },
+      {
+        "start": 164,
+        "end": 183,
+        "text": "Paketpost Härkingen",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 196,
+        "end": 207,
+        "text": "Tendai Moyo",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

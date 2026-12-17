@@ -1,0 +1,159 @@
+{
+  "name": "test-es-326",
+  "description": "Cleaner and carer housed in room of employer family, eviction after complaint, domestic work and tenancy, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "ASLOCA Genève – nota de recepción en español\nFecha: 4 de diciembre de 2024\n\nEl Sr. Wilmer Yupangui Chalco, ecuatoriano, trabaja para la familia Dufour-Aebischer como empleado doméstico (limpieza, jardín, acompañamiento del abuelo). Vive en un estudio en el sótano de la villa, Chemin de la Chevillarde 22, 1208 Genève, y paga CHF 900 por mes de alquiler, descontados del salario.\n\nDespués de reclamar sus horas extra, los Dufour-Aebischer le entregaron el 29.11.2024 una carta: debe dejar el estudio antes del 31.12.2024. No es el formulario oficial de rescisión.\n\nSe explica que la rescisión del alojamiento sin formulario oficial es nula y que puede impugnarla ante la Commission de conciliation en matière de baux et loyers. Teléfono del Sr. Yupangui: 077 421 93 08."
+  ],
+  "expected": [
+    {
+      "text": "ASLOCA Genève",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "4 de diciembre de 2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Wilmer Yupangui Chalco",
+      "type": "PERSON"
+    },
+    {
+      "text": "ecuatoriano",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Dufour-Aebischer",
+      "type": "FAMILY"
+    },
+    {
+      "text": "Chemin de la Chevillarde 22",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "1208",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Genève",
+      "type": "CITY"
+    },
+    {
+      "text": "CHF 900",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "29.11.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "31.12.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Commission de conciliation en matière de baux et loyers",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "Yupangui",
+      "type": "PERSON"
+    },
+    {
+      "text": "077 421 93 08",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 13,
+        "text": "ASLOCA Genève",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 52,
+        "end": 74,
+        "text": "4 de diciembre de 2024",
+        "type": "DATE"
+      },
+      {
+        "start": 83,
+        "end": 105,
+        "text": "Wilmer Yupangui Chalco",
+        "type": "PERSON"
+      },
+      {
+        "start": 107,
+        "end": 118,
+        "text": "ecuatoriano",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 144,
+        "end": 160,
+        "text": "Dufour-Aebischer",
+        "type": "FAMILY"
+      },
+      {
+        "start": 277,
+        "end": 304,
+        "text": "Chemin de la Chevillarde 22",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 306,
+        "end": 310,
+        "text": "1208",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 311,
+        "end": 317,
+        "text": "Genève",
+        "type": "CITY"
+      },
+      {
+        "start": 326,
+        "end": 333,
+        "text": "CHF 900",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 422,
+        "end": 438,
+        "text": "Dufour-Aebischer",
+        "type": "FAMILY"
+      },
+      {
+        "start": 456,
+        "end": 466,
+        "text": "29.11.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 510,
+        "end": 520,
+        "text": "31.12.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 671,
+        "end": 726,
+        "text": "Commission de conciliation en matière de baux et loyers",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 745,
+        "end": 753,
+        "text": "Yupangui",
+        "type": "PERSON"
+      },
+      {
+        "start": 755,
+        "end": 768,
+        "text": "077 421 93 08",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

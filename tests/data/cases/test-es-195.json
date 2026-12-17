@@ -1,0 +1,96 @@
+{
+  "name": "test-es-195",
+  "description": "Messages about a broken shower in a staff room of a grotto and a request for rent reduction, Ticino, Gastro, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Hola Nelson, la ducha la arreglamos cuando termine la temporada, ahora no hay tiempo. Mientras tanto puedes usar la del vestuario del restaurante. Saludos, Carla Ferrazzini, Grotto Sassalto, Gordevio",
+    "Sra. Ferrazzini, la ducha no funciona desde el 14 de junio, ya son cinco semanas. El vestuario se cierra a medianoche y yo salgo a la una. Pido descontar la mitad del alquiler (CHF 275) hasta que se arregle.\nNelson Abreu Sosa"
+  ],
+  "expected": [
+    {
+      "text": "Nelson",
+      "type": "PERSON"
+    },
+    {
+      "text": "Carla Ferrazzini",
+      "type": "PERSON"
+    },
+    {
+      "text": "Grotto Sassalto",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Gordevio",
+      "type": "CITY"
+    },
+    {
+      "text": "Ferrazzini",
+      "type": "PERSON"
+    },
+    {
+      "text": "14 de junio",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 275",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Nelson Abreu Sosa",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 5,
+        "end": 11,
+        "text": "Nelson",
+        "type": "PERSON"
+      },
+      {
+        "start": 156,
+        "end": 172,
+        "text": "Carla Ferrazzini",
+        "type": "PERSON"
+      },
+      {
+        "start": 174,
+        "end": 189,
+        "text": "Grotto Sassalto",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 191,
+        "end": 199,
+        "text": "Gordevio",
+        "type": "CITY"
+      }
+    ],
+    [
+      {
+        "start": 5,
+        "end": 15,
+        "text": "Ferrazzini",
+        "type": "PERSON"
+      },
+      {
+        "start": 47,
+        "end": 58,
+        "text": "14 de junio",
+        "type": "DATE"
+      },
+      {
+        "start": 177,
+        "end": 184,
+        "text": "CHF 275",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 208,
+        "end": 225,
+        "text": "Nelson Abreu Sosa",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

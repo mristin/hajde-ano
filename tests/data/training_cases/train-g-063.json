@@ -1,0 +1,83 @@
+{
+  "name": "train-g-063",
+  "description": "Short e-mail from airport catering truck driver asking about holiday pay on hourly wage, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "Von: chiara.bernasconi.83@gmail.com\nAn: beratung@arbeitsrecht-unterland.ch\nDatum: 3. Juli 2025\n\nBuongiorno, sono Chiara Bernasconi, ich fahre die Catering-Hubwagen für Gateflight Catering AG am Flughafen. Ich bin im Stundenlohn, CHF 26.10. Auf der Abrechnung steht «Ferien inbegriffen», aber kein Betrag separat. Ist das korrekt? Ich habe seit 2023 nie bezahlte Ferien genommen.\nGrazie e saluti\nChiara"
+  ],
+  "expected": [
+    {
+      "text": "chiara.bernasconi.83@gmail.com",
+      "type": "EMAIL"
+    },
+    {
+      "text": "beratung@arbeitsrecht-unterland.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "3. Juli 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Chiara Bernasconi",
+      "type": "PERSON"
+    },
+    {
+      "text": "Gateflight Catering AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "CHF 26.10",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Chiara",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 5,
+        "end": 35,
+        "text": "chiara.bernasconi.83@gmail.com",
+        "type": "EMAIL"
+      },
+      {
+        "start": 40,
+        "end": 74,
+        "text": "beratung@arbeitsrecht-unterland.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 82,
+        "end": 94,
+        "text": "3. Juli 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 113,
+        "end": 130,
+        "text": "Chiara Bernasconi",
+        "type": "PERSON"
+      },
+      {
+        "start": 168,
+        "end": 190,
+        "text": "Gateflight Catering AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 229,
+        "end": 238,
+        "text": "CHF 26.10",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 395,
+        "end": 401,
+        "text": "Chiara",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

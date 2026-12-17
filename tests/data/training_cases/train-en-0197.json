@@ -1,0 +1,43 @@
+{
+  "name": "train-en-0197",
+  "description": "Short SMS of employer telling worker his bed is given to someone else, Logistik, English. Written by hand, all data is fictional.",
+  "documents": [
+    "Marfo you was absent 3 days no call. Your bed in the container is given to new worker from Monday. Pick up your bag at gate. Pay slip comes by post. – Stöckli, Rotsee Umschlag AG"
+  ],
+  "expected": [
+    {
+      "text": "Marfo",
+      "type": "PERSON"
+    },
+    {
+      "text": "Stöckli",
+      "type": "PERSON"
+    },
+    {
+      "text": "Rotsee Umschlag AG",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 5,
+        "text": "Marfo",
+        "type": "PERSON"
+      },
+      {
+        "start": 151,
+        "end": 158,
+        "text": "Stöckli",
+        "type": "PERSON"
+      },
+      {
+        "start": 160,
+        "end": 178,
+        "text": "Rotsee Umschlag AG",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

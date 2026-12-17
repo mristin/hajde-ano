@@ -1,0 +1,105 @@
+{
+  "name": "test-es-136",
+  "description": "WhatsApp group of delivery drivers about a route app tracking them, Spanish, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "Grupo \"Conductores Ruta Emmen\"\n[18:03] Jairo: chicos la app de PaqDirect nos sigue hasta en la pausa\n[18:04] Luz Marina: si, el viernes me llamo la Frau Achermann-Lustenberger porque estuve 20 min parada en el Coop Pronto\n[18:06] Jairo: eso es control ilegal no?\n[18:07] Ezequiel Pardo: yo pregunte en Syna, dicen que hay que avisar antes y no se puede vigilar el comportamiento\n[18:09] Luz Marina: mandamos carta todos juntos?"
+  ],
+  "expected": [
+    {
+      "text": "Emmen",
+      "type": "CITY"
+    },
+    {
+      "text": "Jairo",
+      "type": "PERSON"
+    },
+    {
+      "text": "PaqDirect",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Luz Marina",
+      "type": "PERSON"
+    },
+    {
+      "text": "Achermann-Lustenberger",
+      "type": "PERSON"
+    },
+    {
+      "text": "Coop Pronto",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Ezequiel Pardo",
+      "type": "PERSON"
+    },
+    {
+      "text": "Syna",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 24,
+        "end": 29,
+        "text": "Emmen",
+        "type": "CITY"
+      },
+      {
+        "start": 39,
+        "end": 44,
+        "text": "Jairo",
+        "type": "PERSON"
+      },
+      {
+        "start": 63,
+        "end": 72,
+        "text": "PaqDirect",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 109,
+        "end": 119,
+        "text": "Luz Marina",
+        "type": "PERSON"
+      },
+      {
+        "start": 153,
+        "end": 175,
+        "text": "Achermann-Lustenberger",
+        "type": "PERSON"
+      },
+      {
+        "start": 210,
+        "end": 221,
+        "text": "Coop Pronto",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 230,
+        "end": 235,
+        "text": "Jairo",
+        "type": "PERSON"
+      },
+      {
+        "start": 271,
+        "end": 285,
+        "text": "Ezequiel Pardo",
+        "type": "PERSON"
+      },
+      {
+        "start": 302,
+        "end": 306,
+        "text": "Syna",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 387,
+        "end": 397,
+        "text": "Luz Marina",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "name": "train-b-186",
+  "description": "Student cleaner on zero hours gets no more shifts after asking for a written contract, Reinigung. Written by hand, all data is fictional.",
+  "documents": [
+    "Hallo, ich bin Laura Gerber, Studentin, und putze seit einem Jahr für die Sauber & Co. Gebäudereinigung GmbH in Bern auf Abruf. Seit ich am 12. Oktober 2026 einen schriftlichen Vertrag verlangt habe, bekomme ich keine Einsätze mehr. Vorher waren es etwa 60 Stunden im Monat. Meine Chefin Natascha Zahnd antwortet nicht mehr. Kann ich etwas verlangen?"
+  ],
+  "expected": [
+    {
+      "text": "Laura Gerber",
+      "type": "PERSON"
+    },
+    {
+      "text": "Sauber & Co. Gebäudereinigung GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Bern",
+      "type": "CITY"
+    },
+    {
+      "text": "12. Oktober 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Natascha Zahnd",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 15,
+        "end": 27,
+        "text": "Laura Gerber",
+        "type": "PERSON"
+      },
+      {
+        "start": 74,
+        "end": 108,
+        "text": "Sauber & Co. Gebäudereinigung GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 112,
+        "end": 116,
+        "text": "Bern",
+        "type": "CITY"
+      },
+      {
+        "start": 140,
+        "end": 156,
+        "text": "12. Oktober 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 288,
+        "end": 302,
+        "text": "Natascha Zahnd",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "name": "train-en-0479",
+  "description": "Very short reminder SMS about a labour court hearing, Gastro, English. Written by hand, all data is fictional.",
+  "documents": [
+    "Reminder: Arbeitsgericht St. Gallen, Tuesday 09.09.2025, 08:30, room 104. Case of Mr Ezekiel Mutua vs. Pizzeria Bella Gossau. Bring ID and payslips. – Unia St. Gallen, 071 228 10 90"
+  ],
+  "expected": [
+    {
+      "text": "Arbeitsgericht St. Gallen",
+      "type": "COURT"
+    },
+    {
+      "text": "09.09.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Ezekiel Mutua",
+      "type": "PERSON"
+    },
+    {
+      "text": "Pizzeria Bella Gossau",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Unia St. Gallen",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "071 228 10 90",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 10,
+        "end": 35,
+        "text": "Arbeitsgericht St. Gallen",
+        "type": "COURT"
+      },
+      {
+        "start": 45,
+        "end": 55,
+        "text": "09.09.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 85,
+        "end": 98,
+        "text": "Ezekiel Mutua",
+        "type": "PERSON"
+      },
+      {
+        "start": 103,
+        "end": 124,
+        "text": "Pizzeria Bella Gossau",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 151,
+        "end": 166,
+        "text": "Unia St. Gallen",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 168,
+        "end": 181,
+        "text": "071 228 10 90",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

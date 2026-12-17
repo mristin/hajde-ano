@@ -1,0 +1,202 @@
+{
+  "name": "train-c-031-ch",
+  "description": "Sick seasonal room attendant told to vacate her staff room the day after the season, Gastro, Mietschutz. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "Hola Uxia, die Saison ist am 6.4. fertig. Bitte Zimmer 214 bis 7.4. um 10 Uhr räumen, die Handwerker kommen. LG Brigitte",
+    "Gesprächsnotiz von Tanja Felder, Unia Luzern, 3.4.2025\n\nUxia Fernandez Castro (Spanien), Etagenmitarbeiterin im Hotel Pilatusblick am See, Arbeitgeberin Lakeview Hotels Luzern AG. Saisonvertrag bis 6.4.2025, sie ist aber seit 28.3. krankgeschrieben (Knie). Sie hat keine andere Unterkunft, der Rückflug nach Vigo ist erst am 20.4.\nBeurteilung: Sperrfrist verlängert einen befristeten Vertrag nicht. Das Personalzimmer hängt am Arbeitsvertrag, eine Räumung ist aber nur mit angemessener Frist durchsetzbar, nicht durch Ausräumen.\nTelefon mit der Gouvernante Brigitte Amrein: Zimmer bleibt bis 20.4. gegen Fr. 25.– pro Nacht."
+  ],
+  "expected": [
+    {
+      "text": "Uxia",
+      "type": "PERSON"
+    },
+    {
+      "text": "6.4.",
+      "type": "DATE"
+    },
+    {
+      "text": "7.4.",
+      "type": "DATE"
+    },
+    {
+      "text": "Brigitte",
+      "type": "PERSON"
+    },
+    {
+      "text": "Tanja Felder",
+      "type": "PERSON"
+    },
+    {
+      "text": "Unia",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Luzern",
+      "type": "CITY"
+    },
+    {
+      "text": "3.4.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Uxia Fernandez Castro",
+      "type": "PERSON"
+    },
+    {
+      "text": "Spanien",
+      "type": "COUNTRY"
+    },
+    {
+      "text": "Hotel Pilatusblick am See",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Lakeview Hotels Luzern AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "6.4.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "28.3.",
+      "type": "DATE"
+    },
+    {
+      "text": "Vigo",
+      "type": "CITY"
+    },
+    {
+      "text": "20.4.",
+      "type": "DATE"
+    },
+    {
+      "text": "Brigitte Amrein",
+      "type": "PERSON"
+    },
+    {
+      "text": "Fr. 25.–",
+      "type": "AMOUNT"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 5,
+        "end": 9,
+        "text": "Uxia",
+        "type": "PERSON"
+      },
+      {
+        "start": 29,
+        "end": 33,
+        "text": "6.4.",
+        "type": "DATE"
+      },
+      {
+        "start": 63,
+        "end": 67,
+        "text": "7.4.",
+        "type": "DATE"
+      },
+      {
+        "start": 112,
+        "end": 120,
+        "text": "Brigitte",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 19,
+        "end": 31,
+        "text": "Tanja Felder",
+        "type": "PERSON"
+      },
+      {
+        "start": 33,
+        "end": 37,
+        "text": "Unia",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 38,
+        "end": 44,
+        "text": "Luzern",
+        "type": "CITY"
+      },
+      {
+        "start": 46,
+        "end": 54,
+        "text": "3.4.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 56,
+        "end": 77,
+        "text": "Uxia Fernandez Castro",
+        "type": "PERSON"
+      },
+      {
+        "start": 79,
+        "end": 86,
+        "text": "Spanien",
+        "type": "COUNTRY"
+      },
+      {
+        "start": 112,
+        "end": 137,
+        "text": "Hotel Pilatusblick am See",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 153,
+        "end": 178,
+        "text": "Lakeview Hotels Luzern AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 198,
+        "end": 206,
+        "text": "6.4.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 226,
+        "end": 231,
+        "text": "28.3.",
+        "type": "DATE"
+      },
+      {
+        "start": 308,
+        "end": 312,
+        "text": "Vigo",
+        "type": "CITY"
+      },
+      {
+        "start": 325,
+        "end": 330,
+        "text": "20.4.",
+        "type": "DATE"
+      },
+      {
+        "start": 557,
+        "end": 572,
+        "text": "Brigitte Amrein",
+        "type": "PERSON"
+      },
+      {
+        "start": 592,
+        "end": 597,
+        "text": "20.4.",
+        "type": "DATE"
+      },
+      {
+        "start": 604,
+        "end": 612,
+        "text": "Fr. 25.–",
+        "type": "AMOUNT"
+      }
+    ]
+  ]
+}

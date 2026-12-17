@@ -1,0 +1,98 @@
+{
+  "name": "train-l-107",
+  "description": "SMS exchange: daughter of the client delays the wage of a Filipino carer, reply in English. Written by hand, all data is fictional.",
+  "documents": [
+    "Hallo Rosalind, Mami hat heute Termin bei Dr. Ferrazzini um 10.15, bitte sie bis 9.30 bereit machen. Lohn für Dezember überweise ich erst am 5.1., hatte viele Ausgaben. Gruss Pascale",
+    "Ok ma'am Pascale. But the school fees for my kids in Manila are due on December 28, I need at least CHF 800 before. Please. Rosalind"
+  ],
+  "expected": [
+    {
+      "text": "Rosalind",
+      "type": "PERSON"
+    },
+    {
+      "text": "Ferrazzini",
+      "type": "PERSON"
+    },
+    {
+      "text": "5.1.",
+      "type": "DATE"
+    },
+    {
+      "text": "Pascale",
+      "type": "PERSON"
+    },
+    {
+      "text": "Manila",
+      "type": "CITY"
+    },
+    {
+      "text": "December 28",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 800",
+      "type": "AMOUNT"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 6,
+        "end": 14,
+        "text": "Rosalind",
+        "type": "PERSON"
+      },
+      {
+        "start": 46,
+        "end": 56,
+        "text": "Ferrazzini",
+        "type": "PERSON"
+      },
+      {
+        "start": 141,
+        "end": 145,
+        "text": "5.1.",
+        "type": "DATE"
+      },
+      {
+        "start": 175,
+        "end": 182,
+        "text": "Pascale",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 9,
+        "end": 16,
+        "text": "Pascale",
+        "type": "PERSON"
+      },
+      {
+        "start": 53,
+        "end": 59,
+        "text": "Manila",
+        "type": "CITY"
+      },
+      {
+        "start": 71,
+        "end": 82,
+        "text": "December 28",
+        "type": "DATE"
+      },
+      {
+        "start": 100,
+        "end": 107,
+        "text": "CHF 800",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 124,
+        "end": 132,
+        "text": "Rosalind",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

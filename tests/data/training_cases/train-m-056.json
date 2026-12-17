@@ -1,0 +1,63 @@
+{
+  "name": "train-m-056",
+  "description": "Short SMS from a supervisor changing a night shift in a hospital, Reinigung. Written by hand, all data is fictional.",
+  "documents": [
+    "Hoi Jovana, morn bitte statt 18 Uhr erst 22 Uhr im Triemli, Haus B. Mirjeta isch chrank. Gruess Beat (CleanCare Zürich)"
+  ],
+  "expected": [
+    {
+      "text": "Jovana",
+      "type": "PERSON"
+    },
+    {
+      "text": "Triemli",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Mirjeta",
+      "type": "PERSON"
+    },
+    {
+      "text": "Beat",
+      "type": "PERSON"
+    },
+    {
+      "text": "CleanCare Zürich",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 4,
+        "end": 10,
+        "text": "Jovana",
+        "type": "PERSON"
+      },
+      {
+        "start": 51,
+        "end": 58,
+        "text": "Triemli",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 68,
+        "end": 75,
+        "text": "Mirjeta",
+        "type": "PERSON"
+      },
+      {
+        "start": 96,
+        "end": 100,
+        "text": "Beat",
+        "type": "PERSON"
+      },
+      {
+        "start": 102,
+        "end": 118,
+        "text": "CleanCare Zürich",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

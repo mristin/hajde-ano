@@ -1,0 +1,73 @@
+{
+  "name": "test-es-237",
+  "description": "Voice message transcript of a kitchen porter who fell on stairs, Gastro, Spanish with Swiss German words. Written by hand, all data is fictional.",
+  "documents": [
+    "Mensaje de voz de Ramón (transcrito por la asesora, 14/11/2024):\n\n«Hola Inés, es Ramón Gallardo. Oye, el Chef del Gasthof Sternen en Wettingen me dice que el Unfall fue mi culpa porque llevaba zapatillas y no los zapatos de seguridad, pero es que ellos nunca me dieron zapatos, ¿eh? Me caí en la escalera del Keller con dos cajas de cerveza. Ahora tengo el pie en Gips, seis semanas. Me dicen que el Lohn de noviembre lo pagan solo la mitad. ¿Eso puede ser? Llámame después de las seis, porfa.»"
+  ],
+  "expected": [
+    {
+      "text": "Ramón",
+      "type": "PERSON"
+    },
+    {
+      "text": "14/11/2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Inés",
+      "type": "PERSON"
+    },
+    {
+      "text": "Ramón Gallardo",
+      "type": "PERSON"
+    },
+    {
+      "text": "Gasthof Sternen",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Wettingen",
+      "type": "CITY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 18,
+        "end": 23,
+        "text": "Ramón",
+        "type": "PERSON"
+      },
+      {
+        "start": 52,
+        "end": 62,
+        "text": "14/11/2024",
+        "type": "DATE"
+      },
+      {
+        "start": 72,
+        "end": 76,
+        "text": "Inés",
+        "type": "PERSON"
+      },
+      {
+        "start": 81,
+        "end": 95,
+        "text": "Ramón Gallardo",
+        "type": "PERSON"
+      },
+      {
+        "start": 114,
+        "end": 129,
+        "text": "Gasthof Sternen",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 133,
+        "end": 142,
+        "text": "Wettingen",
+        "type": "CITY"
+      }
+    ]
+  ]
+}

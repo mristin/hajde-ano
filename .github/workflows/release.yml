@@ -61,11 +61,27 @@ jobs:
       - uses: actions/checkout@v5
         with:
           # NOTE (mristin):
-          # The toy model for the self-test is in LFS.
-          lfs: true
-          # NOTE (mristin):
           # Empty for the try-outs, in which case the branch of the run is checked out.
           ref: ${{ github.event.release.tag_name || inputs.tag }}
+
+      # NOTE (mristin):
+      # Git LFS bandwidth is limited (1 GB per month on the free plan) and the bundled
+      # model alone is 113 MB, so the LFS objects are cached instead of downloaded on
+      # every run. The key changes only when an LFS file changes.
+      - name: List the Git LFS objects
+        shell: bash
+        run: git lfs ls-files --long | cut -d ' ' -f1 | sort > .lfs-objects
+
+      - name: Cache the Git LFS objects
+        uses: actions/cache@v4
+        with:
+          path: .git/lfs
+          key: lfs-${{ runner.os }}-${{ hashFiles('.lfs-objects') }}
+          restore-keys: lfs-${{ runner.os }}-
+
+      - name: Check out the Git LFS files (downloads only missing objects)
+        shell: bash
+        run: git lfs pull
 
       - uses: actions/setup-dotnet@v5
         with:
@@ -110,7 +126,7 @@ jobs:
           python dev/publish.py
           --rid ${{ matrix.rids }}
           --version "${PACKAGE_VERSION}"
-          --self-test tests/data/models/stories260K.gguf
+          --self-test
 
       - name: List the packages
         shell: bash

@@ -1,0 +1,73 @@
+{
+  "name": "test-es-422",
+  "description": "Short note on a missing pension fund statement from a temp agency, logistics, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Nota telefónica 12.12.2024 – Sr. Ulises Garcilaso llamó: trabajó 14 meses por Kontaktwerk Personal AG en Rümlang y nunca recibió certificado de la caja de pensiones (BVG). En las nóminas aparece un descuento de CHF 112.35 al mes «PK». Pedir a la agencia el nombre de la fundación y el certificado. Tel. 077 452 81 19."
+  ],
+  "expected": [
+    {
+      "text": "12.12.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Ulises Garcilaso",
+      "type": "PERSON"
+    },
+    {
+      "text": "Kontaktwerk Personal AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Rümlang",
+      "type": "CITY"
+    },
+    {
+      "text": "CHF 112.35",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "077 452 81 19",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 16,
+        "end": 26,
+        "text": "12.12.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 33,
+        "end": 49,
+        "text": "Ulises Garcilaso",
+        "type": "PERSON"
+      },
+      {
+        "start": 78,
+        "end": 101,
+        "text": "Kontaktwerk Personal AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 105,
+        "end": 112,
+        "text": "Rümlang",
+        "type": "CITY"
+      },
+      {
+        "start": 211,
+        "end": 221,
+        "text": "CHF 112.35",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 303,
+        "end": 316,
+        "text": "077 452 81 19",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "name": "train-m-174",
+  "description": "Hotel worker asks whether public holidays are paid for hourly staff, Portuguese message, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "Bom dia, sou a Lurdes, trabalho na cozinha do Hotel Sonnenhalde em Arosa. O patrão diz que os feriados não são pagos para quem trabalha à hora. Eu trabalhei no 25.12 e no 26.12 e também no 1.1, sem folga depois. Isso está certo? O meu número é 078 207 66 95. Obrigada, Lurdes Sampaio"
+  ],
+  "expected": [
+    {
+      "text": "Lurdes",
+      "type": "PERSON"
+    },
+    {
+      "text": "Hotel Sonnenhalde",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Arosa",
+      "type": "CITY"
+    },
+    {
+      "text": "25.12",
+      "type": "DATE"
+    },
+    {
+      "text": "26.12",
+      "type": "DATE"
+    },
+    {
+      "text": "1.1",
+      "type": "DATE"
+    },
+    {
+      "text": "078 207 66 95",
+      "type": "PHONE"
+    },
+    {
+      "text": "Lurdes Sampaio",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 15,
+        "end": 21,
+        "text": "Lurdes",
+        "type": "PERSON"
+      },
+      {
+        "start": 46,
+        "end": 63,
+        "text": "Hotel Sonnenhalde",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 67,
+        "end": 72,
+        "text": "Arosa",
+        "type": "CITY"
+      },
+      {
+        "start": 160,
+        "end": 165,
+        "text": "25.12",
+        "type": "DATE"
+      },
+      {
+        "start": 171,
+        "end": 176,
+        "text": "26.12",
+        "type": "DATE"
+      },
+      {
+        "start": 189,
+        "end": 192,
+        "text": "1.1",
+        "type": "DATE"
+      },
+      {
+        "start": 244,
+        "end": 257,
+        "text": "078 207 66 95",
+        "type": "PHONE"
+      },
+      {
+        "start": 269,
+        "end": 283,
+        "text": "Lurdes Sampaio",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

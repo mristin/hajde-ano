@@ -1,0 +1,223 @@
+{
+  "name": "train-en-0237",
+  "description": "Insurance claim form for Krankentaggeld filled in by employer with errors, cleaning, English counsellor notes on the form. Written by hand, all data is fictional.",
+  "documents": [
+    "Krankentaggeld claim form – copy with counsellor comments (English)\n\nInsurer: AXA Versicherungen AG, Winterthur, policy 03.441.887\nEmployer: Netto-Fix Gebäudeservice GmbH, Sägestrasse 14, 3604 Thun\nEmployee: Ms Gulalai Stanekzai, born 30.07.1988, AHV no. 756.2217.9061.44\nStart of employment: 01.09.2023   [correct]\nIncapacity since: 03.11.2025   [correct]\nMonthly salary: CHF 2,350   [WRONG – contract says CHF 3,180 for 32 h/week; employer used January payslip with unpaid leave]\nWeekly hours: 25   [WRONG – 32]\nSigned: Peter Kocher, 12.11.2025\n\nComment: with the wrong salary, the daily allowance would be about CHF 27 too low per day. Ask Netto-Fix to send a corrected form, otherwise send the contract to AXA ourselves. Counsellor: Lea Burkhalter-Imhof, Gewerkschaftsbund Thun."
+  ],
+  "expected": [
+    {
+      "text": "AXA Versicherungen AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Winterthur",
+      "type": "CITY"
+    },
+    {
+      "text": "03.441.887",
+      "type": "CUSTOMER_NUMBER"
+    },
+    {
+      "text": "Netto-Fix Gebäudeservice GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Sägestrasse 14",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "3604",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Thun",
+      "type": "CITY"
+    },
+    {
+      "text": "Gulalai Stanekzai",
+      "type": "PERSON"
+    },
+    {
+      "text": "30.07.1988",
+      "type": "DATE_OF_BIRTH"
+    },
+    {
+      "text": "756.2217.9061.44",
+      "type": "SOCIAL_SECURITY_NUMBER"
+    },
+    {
+      "text": "01.09.2023",
+      "type": "DATE"
+    },
+    {
+      "text": "03.11.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 2,350",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 3,180",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Peter Kocher",
+      "type": "PERSON"
+    },
+    {
+      "text": "12.11.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 27",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Netto-Fix",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "AXA",
+      "type": "ORG_ABBREVIATION"
+    },
+    {
+      "text": "Lea Burkhalter-Imhof",
+      "type": "PERSON"
+    },
+    {
+      "text": "Gewerkschaftsbund Thun",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 78,
+        "end": 99,
+        "text": "AXA Versicherungen AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 101,
+        "end": 111,
+        "text": "Winterthur",
+        "type": "CITY"
+      },
+      {
+        "start": 120,
+        "end": 130,
+        "text": "03.441.887",
+        "type": "CUSTOMER_NUMBER"
+      },
+      {
+        "start": 141,
+        "end": 170,
+        "text": "Netto-Fix Gebäudeservice GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 172,
+        "end": 186,
+        "text": "Sägestrasse 14",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 188,
+        "end": 192,
+        "text": "3604",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 193,
+        "end": 197,
+        "text": "Thun",
+        "type": "CITY"
+      },
+      {
+        "start": 211,
+        "end": 228,
+        "text": "Gulalai Stanekzai",
+        "type": "PERSON"
+      },
+      {
+        "start": 235,
+        "end": 245,
+        "text": "30.07.1988",
+        "type": "DATE_OF_BIRTH"
+      },
+      {
+        "start": 255,
+        "end": 271,
+        "text": "756.2217.9061.44",
+        "type": "SOCIAL_SECURITY_NUMBER"
+      },
+      {
+        "start": 293,
+        "end": 303,
+        "text": "01.09.2023",
+        "type": "DATE"
+      },
+      {
+        "start": 334,
+        "end": 344,
+        "text": "03.11.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 373,
+        "end": 382,
+        "text": "CHF 2,350",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 408,
+        "end": 417,
+        "text": "CHF 3,180",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 522,
+        "end": 534,
+        "text": "Peter Kocher",
+        "type": "PERSON"
+      },
+      {
+        "start": 536,
+        "end": 546,
+        "text": "12.11.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 615,
+        "end": 621,
+        "text": "CHF 27",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 643,
+        "end": 652,
+        "text": "Netto-Fix",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 710,
+        "end": 713,
+        "text": "AXA",
+        "type": "ORG_ABBREVIATION"
+      },
+      {
+        "start": 737,
+        "end": 757,
+        "text": "Lea Burkhalter-Imhof",
+        "type": "PERSON"
+      },
+      {
+        "start": 759,
+        "end": 781,
+        "text": "Gewerkschaftsbund Thun",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

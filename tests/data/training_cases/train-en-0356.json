@@ -1,0 +1,178 @@
+{
+  "name": "train-en-0356",
+  "description": "E-mail from an Irish ski-resort bartender about deductions for a staff room, and the hotel's reply, Gastro, English. Written by hand, all data is fictional.",
+  "documents": [
+    "From: Ciarán Mac Lochlainn <ciaran.macl@gmail.com>\nTo: beratung@gastrohelp-wallis.ch\nDate: 2 March 2025\nSubject: room deductions\n\nHello,\n\nI'm working the winter season as a bartender at the Hotel Matterblick in Zermatt (Matterblick Resorts AG). They take CHF 900 a month for a room in the staff house on Wiestistrasse 7. The room has mould on the wall and the heating has been broken since 10 January. I complained to the HR lady, Ms Tamara Julen, three times. Nothing happened. Can they still take the full amount?\n\nThanks,\nCiarán",
+    "Dear Mr Mac Lochlainn,\n\nThe heating in the staff house was repaired on 24 February. As a gesture we will reduce the February deduction by CHF 150. The mould is caused by insufficient airing by the occupants.\n\nKind regards,\nTamara Julen\nHR, Matterblick Resorts AG"
+  ],
+  "expected": [
+    {
+      "text": "Ciarán Mac Lochlainn",
+      "type": "PERSON"
+    },
+    {
+      "text": "ciaran.macl@gmail.com",
+      "type": "EMAIL"
+    },
+    {
+      "text": "beratung@gastrohelp-wallis.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "2 March 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Hotel Matterblick",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Zermatt",
+      "type": "CITY"
+    },
+    {
+      "text": "Matterblick Resorts AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "CHF 900",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Wiestistrasse 7",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "10 January",
+      "type": "DATE"
+    },
+    {
+      "text": "Tamara Julen",
+      "type": "PERSON"
+    },
+    {
+      "text": "Ciarán",
+      "type": "PERSON"
+    },
+    {
+      "text": "Mac Lochlainn",
+      "type": "PERSON"
+    },
+    {
+      "text": "24 February",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 150",
+      "type": "AMOUNT"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 6,
+        "end": 26,
+        "text": "Ciarán Mac Lochlainn",
+        "type": "PERSON"
+      },
+      {
+        "start": 28,
+        "end": 49,
+        "text": "ciaran.macl@gmail.com",
+        "type": "EMAIL"
+      },
+      {
+        "start": 55,
+        "end": 84,
+        "text": "beratung@gastrohelp-wallis.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 91,
+        "end": 103,
+        "text": "2 March 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 190,
+        "end": 207,
+        "text": "Hotel Matterblick",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 211,
+        "end": 218,
+        "text": "Zermatt",
+        "type": "CITY"
+      },
+      {
+        "start": 220,
+        "end": 242,
+        "text": "Matterblick Resorts AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 255,
+        "end": 262,
+        "text": "CHF 900",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 304,
+        "end": 319,
+        "text": "Wiestistrasse 7",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 390,
+        "end": 400,
+        "text": "10 January",
+        "type": "DATE"
+      },
+      {
+        "start": 434,
+        "end": 446,
+        "text": "Tamara Julen",
+        "type": "PERSON"
+      },
+      {
+        "start": 525,
+        "end": 531,
+        "text": "Ciarán",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 8,
+        "end": 21,
+        "text": "Mac Lochlainn",
+        "type": "PERSON"
+      },
+      {
+        "start": 71,
+        "end": 82,
+        "text": "24 February",
+        "type": "DATE"
+      },
+      {
+        "start": 138,
+        "end": 145,
+        "text": "CHF 150",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 223,
+        "end": 235,
+        "text": "Tamara Julen",
+        "type": "PERSON"
+      },
+      {
+        "start": 240,
+        "end": 262,
+        "text": "Matterblick Resorts AG",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

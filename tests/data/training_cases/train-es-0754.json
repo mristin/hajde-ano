@@ -1,0 +1,63 @@
+{
+  "name": "train-es-0754",
+  "description": "Short SMS about dismissal after a complaint about unpaid overtime, Gastro, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "De: +41 79 553 08 61\n17.06.2025 08:12\n\nBuenos dias sr. Pellegrini soy Wilmer Cuenca. Ayer el patron del Café Sonnhalde me dio la carta de despido, 3 dias despues de que le reclame las horas extra por escrito. Dice que es por \"reorganizacion\". Puedo ir hoy a la oficina?"
+  ],
+  "expected": [
+    {
+      "text": "+41 79 553 08 61",
+      "type": "PHONE"
+    },
+    {
+      "text": "17.06.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Pellegrini",
+      "type": "PERSON"
+    },
+    {
+      "text": "Wilmer Cuenca",
+      "type": "PERSON"
+    },
+    {
+      "text": "Café Sonnhalde",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 4,
+        "end": 20,
+        "text": "+41 79 553 08 61",
+        "type": "PHONE"
+      },
+      {
+        "start": 21,
+        "end": 31,
+        "text": "17.06.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 55,
+        "end": 65,
+        "text": "Pellegrini",
+        "type": "PERSON"
+      },
+      {
+        "start": 70,
+        "end": 83,
+        "text": "Wilmer Cuenca",
+        "type": "PERSON"
+      },
+      {
+        "start": 104,
+        "end": 118,
+        "text": "Café Sonnhalde",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

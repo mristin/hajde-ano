@@ -1,0 +1,270 @@
+{
+  "name": "test-e-004",
+  "description": "WhatsApp chat about a cook being locked out of her staff room, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "Chatverlauf, von Frau Kanokwan Srisuk an die Syna Luzern weitergeleitet. Arbeitgeberin: Siam Taste GmbH (Restaurant Baan Siam, Luzern).",
+    "[12.08.26, 21:14] Kanokwan: hallo frau Stöckli sorry spät. chef sagt heute ich muss zimmer raus bis sonntag\n[12.08.26, 21:15] Kanokwan: er sagt neue köchin kommt aus bangkok braucht zimmer\n[12.08.26, 21:31] Regula Stöckli (Syna): Guten Abend Kanokwan. Sie haben doch einen Arbeitsvertrag bis 31.10.2026, oder?\n[12.08.26, 21:33] Kanokwan: ja. aber herr Somchai sagt zimmer ist nicht in vertrag, ist geschenk\n[12.08.26, 21:34] Kanokwan: aber jeden monat 650 fr weg von lohn!!\n[12.08.26, 21:40] Regula Stöckli (Syna): Dann ist es kein Geschenk, sondern Miete. Bitte nicht ausziehen und den Schlüssel nicht abgeben. Schicken Sie mir ein Foto der letzten zwei Lohnabrechnungen.\n[12.08.26, 21:52] Kanokwan: <Foto> <Foto>\n[13.08.26, 07:02] Kanokwan: heute morgen schloss ist anders. meine sachen noch drin. ich schlafe bei freundin Pim in Kriens"
+  ],
+  "expected": [
+    {
+      "text": "Kanokwan Srisuk",
+      "type": "PERSON"
+    },
+    {
+      "text": "Syna Luzern",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Siam Taste GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Restaurant Baan Siam",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Luzern",
+      "type": "CITY"
+    },
+    {
+      "text": "12.08.26",
+      "type": "DATE"
+    },
+    {
+      "text": "Kanokwan",
+      "type": "PERSON"
+    },
+    {
+      "text": "Stöckli",
+      "type": "PERSON"
+    },
+    {
+      "text": "bangkok",
+      "type": "CITY"
+    },
+    {
+      "text": "Regula Stöckli",
+      "type": "PERSON"
+    },
+    {
+      "text": "Syna",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "31.10.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Somchai",
+      "type": "PERSON"
+    },
+    {
+      "text": "650 fr",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "13.08.26",
+      "type": "DATE"
+    },
+    {
+      "text": "Pim",
+      "type": "PERSON"
+    },
+    {
+      "text": "Kriens",
+      "type": "CITY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 22,
+        "end": 37,
+        "text": "Kanokwan Srisuk",
+        "type": "PERSON"
+      },
+      {
+        "start": 45,
+        "end": 56,
+        "text": "Syna Luzern",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 88,
+        "end": 103,
+        "text": "Siam Taste GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 105,
+        "end": 125,
+        "text": "Restaurant Baan Siam",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 127,
+        "end": 133,
+        "text": "Luzern",
+        "type": "CITY"
+      }
+    ],
+    [
+      {
+        "start": 1,
+        "end": 9,
+        "text": "12.08.26",
+        "type": "DATE"
+      },
+      {
+        "start": 18,
+        "end": 26,
+        "text": "Kanokwan",
+        "type": "PERSON"
+      },
+      {
+        "start": 39,
+        "end": 46,
+        "text": "Stöckli",
+        "type": "PERSON"
+      },
+      {
+        "start": 109,
+        "end": 117,
+        "text": "12.08.26",
+        "type": "DATE"
+      },
+      {
+        "start": 126,
+        "end": 134,
+        "text": "Kanokwan",
+        "type": "PERSON"
+      },
+      {
+        "start": 166,
+        "end": 173,
+        "text": "bangkok",
+        "type": "CITY"
+      },
+      {
+        "start": 190,
+        "end": 198,
+        "text": "12.08.26",
+        "type": "DATE"
+      },
+      {
+        "start": 207,
+        "end": 221,
+        "text": "Regula Stöckli",
+        "type": "PERSON"
+      },
+      {
+        "start": 223,
+        "end": 227,
+        "text": "Syna",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 242,
+        "end": 250,
+        "text": "Kanokwan",
+        "type": "PERSON"
+      },
+      {
+        "start": 292,
+        "end": 302,
+        "text": "31.10.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 311,
+        "end": 319,
+        "text": "12.08.26",
+        "type": "DATE"
+      },
+      {
+        "start": 328,
+        "end": 336,
+        "text": "Kanokwan",
+        "type": "PERSON"
+      },
+      {
+        "start": 352,
+        "end": 359,
+        "text": "Somchai",
+        "type": "PERSON"
+      },
+      {
+        "start": 408,
+        "end": 416,
+        "text": "12.08.26",
+        "type": "DATE"
+      },
+      {
+        "start": 425,
+        "end": 433,
+        "text": "Kanokwan",
+        "type": "PERSON"
+      },
+      {
+        "start": 452,
+        "end": 458,
+        "text": "650 fr",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 475,
+        "end": 483,
+        "text": "12.08.26",
+        "type": "DATE"
+      },
+      {
+        "start": 492,
+        "end": 506,
+        "text": "Regula Stöckli",
+        "type": "PERSON"
+      },
+      {
+        "start": 508,
+        "end": 512,
+        "text": "Syna",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 674,
+        "end": 682,
+        "text": "12.08.26",
+        "type": "DATE"
+      },
+      {
+        "start": 691,
+        "end": 699,
+        "text": "Kanokwan",
+        "type": "PERSON"
+      },
+      {
+        "start": 716,
+        "end": 724,
+        "text": "13.08.26",
+        "type": "DATE"
+      },
+      {
+        "start": 733,
+        "end": 741,
+        "text": "Kanokwan",
+        "type": "PERSON"
+      },
+      {
+        "start": 825,
+        "end": 828,
+        "text": "Pim",
+        "type": "PERSON"
+      },
+      {
+        "start": 832,
+        "end": 838,
+        "text": "Kriens",
+        "type": "CITY"
+      }
+    ]
+  ]
+}

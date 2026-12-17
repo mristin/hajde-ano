@@ -1,0 +1,143 @@
+{
+  "name": "train-es-0557",
+  "description": "Email from cleaner to union about unpaid travel time between sites, cleaning, Spanish with mistakes. Written by hand, all data is fictional.",
+  "documents": [
+    "De: dayana.pinzon88@gmail.com\nPara: info.luzern@unia.ch\nAsunto: tiempo de viaje entre edificios\nFecha: 7 de febrero de 2025\n\nBuenas, mi nombre es Dayana Pinzón Ariza, soy colombiana y trabajo para Saubermann Zentralschweiz GmbH en Lucerna. Cada noche limpio tres oficinas, una en la Pilatusstrasse, otra en Kriens y la ultima en Emmenbrücke. Entre una y otra voy en bus casi 40 minutos y eso no me lo pagan, solo el tiempo dentro de los edificios. Una compañera me dijo que el tiempo de desplazamiento entre clientes es tiempo de trabajo. Es verdad? Gano CHF 21.50 la hora. Trabajo ahi desde el 15.03.2023.\n\nMi telefono es +41 76 290 17 85.\nGracias de antemano,\nDayana"
+  ],
+  "expected": [
+    {
+      "text": "dayana.pinzon88@gmail.com",
+      "type": "EMAIL"
+    },
+    {
+      "text": "info.luzern@unia.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "7 de febrero de 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Dayana Pinzón Ariza",
+      "type": "PERSON"
+    },
+    {
+      "text": "colombiana",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Saubermann Zentralschweiz GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Lucerna",
+      "type": "CITY"
+    },
+    {
+      "text": "Kriens",
+      "type": "CITY"
+    },
+    {
+      "text": "Emmenbrücke",
+      "type": "CITY"
+    },
+    {
+      "text": "CHF 21.50",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "15.03.2023",
+      "type": "DATE"
+    },
+    {
+      "text": "+41 76 290 17 85",
+      "type": "PHONE"
+    },
+    {
+      "text": "Dayana",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 4,
+        "end": 29,
+        "text": "dayana.pinzon88@gmail.com",
+        "type": "EMAIL"
+      },
+      {
+        "start": 36,
+        "end": 55,
+        "text": "info.luzern@unia.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 103,
+        "end": 123,
+        "text": "7 de febrero de 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 146,
+        "end": 165,
+        "text": "Dayana Pinzón Ariza",
+        "type": "PERSON"
+      },
+      {
+        "start": 171,
+        "end": 181,
+        "text": "colombiana",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 197,
+        "end": 227,
+        "text": "Saubermann Zentralschweiz GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 231,
+        "end": 238,
+        "text": "Lucerna",
+        "type": "CITY"
+      },
+      {
+        "start": 307,
+        "end": 313,
+        "text": "Kriens",
+        "type": "CITY"
+      },
+      {
+        "start": 329,
+        "end": 340,
+        "text": "Emmenbrücke",
+        "type": "CITY"
+      },
+      {
+        "start": 555,
+        "end": 564,
+        "text": "CHF 21.50",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 595,
+        "end": 605,
+        "text": "15.03.2023",
+        "type": "DATE"
+      },
+      {
+        "start": 623,
+        "end": 639,
+        "text": "+41 76 290 17 85",
+        "type": "PHONE"
+      },
+      {
+        "start": 662,
+        "end": 668,
+        "text": "Dayana",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

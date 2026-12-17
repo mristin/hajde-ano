@@ -1,0 +1,81 @@
+{
+  "name": "train-en-0270",
+  "description": "SMS exchange between supervisor and cleaner dismissed on the spot, Reinigung, imperfect English. Written by hand, all data is fictional.",
+  "documents": [
+    "Sun 23:04 Mr Kälberer: Dont come tomorrow. You are finished with us. Give the keys of Migros building to Fatou.\nSun 23:10 Aminata: why?? what i do\nSun 23:11 Mr Kälberer: You know why. Customer complain again\nSun 23:15 Aminata: no warning nothing. i work 4 year for Putzblitz. i want letter with reason\nSun 23:16 Mr Kälberer: Letter comes from office."
+  ],
+  "expected": [
+    {
+      "text": "Kälberer",
+      "type": "PERSON"
+    },
+    {
+      "text": "Fatou",
+      "type": "PERSON"
+    },
+    {
+      "text": "Migros",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Aminata",
+      "type": "PERSON"
+    },
+    {
+      "text": "Putzblitz",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 13,
+        "end": 21,
+        "text": "Kälberer",
+        "type": "PERSON"
+      },
+      {
+        "start": 86,
+        "end": 92,
+        "text": "Migros",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 105,
+        "end": 110,
+        "text": "Fatou",
+        "type": "PERSON"
+      },
+      {
+        "start": 122,
+        "end": 129,
+        "text": "Aminata",
+        "type": "PERSON"
+      },
+      {
+        "start": 160,
+        "end": 168,
+        "text": "Kälberer",
+        "type": "PERSON"
+      },
+      {
+        "start": 218,
+        "end": 225,
+        "text": "Aminata",
+        "type": "PERSON"
+      },
+      {
+        "start": 265,
+        "end": 274,
+        "text": "Putzblitz",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 315,
+        "end": 323,
+        "text": "Kälberer",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

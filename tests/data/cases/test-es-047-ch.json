@@ -1,0 +1,175 @@
+{
+  "name": "test-es-047-ch",
+  "description": "Advice note, employer letter and follow-up note on a hotel cook's overtime, Gastro, Spanish. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "Nota de consulta, Syna Luzern, 06.05.2024\n\nEl Sr. Walter Cusicanqui (boliviano, permiso B), sous-chef en el Hotel Löwengraben Luzern, presenta su registro de horas: 1'020 horas trabajadas de enero a abril, contrato de 42 horas semanales. Diferencia aprox. 290 horas. Empleador: Löwengraben Hotel Betriebs AG, director Sr. Marcel Arnold-Häfliger.",
+    "(Traducción) Sr. Cusicanqui es cuadro con salario de CHF 6'100.–; con ese salario las horas extra están incluidas. M. Arnold-Häfliger, 21.05.2024",
+    "Nota, 23.05.2024: El contrato no dice nada de horas incluidas y un sous-chef no es cuadro dirigente. Reclamar CHF 10'250.–. Cita con el Sr. Cusicanqui el 03.06.2024. – Ximena Lafuente"
+  ],
+  "expected": [
+    {
+      "text": "Syna Luzern",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "06.05.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Walter Cusicanqui",
+      "type": "PERSON"
+    },
+    {
+      "text": "boliviano",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Hotel Löwengraben Luzern",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Löwengraben Hotel Betriebs AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Marcel Arnold-Häfliger",
+      "type": "PERSON"
+    },
+    {
+      "text": "Cusicanqui",
+      "type": "PERSON"
+    },
+    {
+      "text": "CHF 6'100.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "M. Arnold-Häfliger",
+      "type": "PERSON"
+    },
+    {
+      "text": "21.05.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "23.05.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 10'250.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "03.06.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Ximena Lafuente",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 18,
+        "end": 29,
+        "text": "Syna Luzern",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 31,
+        "end": 41,
+        "text": "06.05.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 50,
+        "end": 67,
+        "text": "Walter Cusicanqui",
+        "type": "PERSON"
+      },
+      {
+        "start": 69,
+        "end": 78,
+        "text": "boliviano",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 108,
+        "end": 132,
+        "text": "Hotel Löwengraben Luzern",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 278,
+        "end": 307,
+        "text": "Löwengraben Hotel Betriebs AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 322,
+        "end": 344,
+        "text": "Marcel Arnold-Häfliger",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 17,
+        "end": 27,
+        "text": "Cusicanqui",
+        "type": "PERSON"
+      },
+      {
+        "start": 53,
+        "end": 64,
+        "text": "CHF 6'100.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 115,
+        "end": 133,
+        "text": "M. Arnold-Häfliger",
+        "type": "PERSON"
+      },
+      {
+        "start": 135,
+        "end": 145,
+        "text": "21.05.2024",
+        "type": "DATE"
+      }
+    ],
+    [
+      {
+        "start": 6,
+        "end": 16,
+        "text": "23.05.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 110,
+        "end": 122,
+        "text": "CHF 10'250.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 140,
+        "end": 150,
+        "text": "Cusicanqui",
+        "type": "PERSON"
+      },
+      {
+        "start": 154,
+        "end": 164,
+        "text": "03.06.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 168,
+        "end": 183,
+        "text": "Ximena Lafuente",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

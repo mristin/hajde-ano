@@ -1,0 +1,159 @@
+{
+  "name": "test-en-141",
+  "description": "Request for a reference letter, coded negative reference from the logistics employer and union note, Logistik, English. Written by hand, all data is fictional.",
+  "documents": [
+    "Dear Mr Frischknecht,\n\nI left Glattpark Retail Logistics AG on 31 March 2025 after four years as a team leader in goods receipt. I still have not received my reference letter. Could you please send it to my address, Birchstrasse 96, 8057 Zürich?\n\nThank you and best regards\nIfeoma Anyanwu-Brändli",
+    "Reference (excerpt, translated)\n\n... Ms Anyanwu-Brändli carried out the tasks assigned to her to our satisfaction for the most part. She was always punctual. We wish her all the best for her future.\n\nOpfikon, 22 April 2025\nValentin Frischknecht, HR",
+    "Note Unia, 29.04.2025: \"for the most part\" is a coded negative. The client had good appraisals in 2023 and 2024, and the reference says nothing about her leadership role. Ask for a correction; otherwise claim before the Arbeitsgericht Bülach."
+  ],
+  "expected": [
+    {
+      "text": "Frischknecht",
+      "type": "PERSON"
+    },
+    {
+      "text": "Glattpark Retail Logistics AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "31 March 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Birchstrasse 96",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "8057",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Zürich",
+      "type": "CITY"
+    },
+    {
+      "text": "Ifeoma Anyanwu-Brändli",
+      "type": "PERSON"
+    },
+    {
+      "text": "Anyanwu-Brändli",
+      "type": "PERSON"
+    },
+    {
+      "text": "Opfikon",
+      "type": "CITY"
+    },
+    {
+      "text": "22 April 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Valentin Frischknecht",
+      "type": "PERSON"
+    },
+    {
+      "text": "Unia",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "29.04.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Arbeitsgericht Bülach",
+      "type": "COURT"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 8,
+        "end": 20,
+        "text": "Frischknecht",
+        "type": "PERSON"
+      },
+      {
+        "start": 30,
+        "end": 59,
+        "text": "Glattpark Retail Logistics AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 63,
+        "end": 76,
+        "text": "31 March 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 216,
+        "end": 231,
+        "text": "Birchstrasse 96",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 233,
+        "end": 237,
+        "text": "8057",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 238,
+        "end": 244,
+        "text": "Zürich",
+        "type": "CITY"
+      },
+      {
+        "start": 274,
+        "end": 296,
+        "text": "Ifeoma Anyanwu-Brändli",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 40,
+        "end": 55,
+        "text": "Anyanwu-Brändli",
+        "type": "PERSON"
+      },
+      {
+        "start": 200,
+        "end": 207,
+        "text": "Opfikon",
+        "type": "CITY"
+      },
+      {
+        "start": 209,
+        "end": 222,
+        "text": "22 April 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 223,
+        "end": 244,
+        "text": "Valentin Frischknecht",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 5,
+        "end": 9,
+        "text": "Unia",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 11,
+        "end": 21,
+        "text": "29.04.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 220,
+        "end": 241,
+        "text": "Arbeitsgericht Bülach",
+        "type": "COURT"
+      }
+    ]
+  ]
+}

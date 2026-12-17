@@ -11,6 +11,11 @@ public static partial class RegexDetector
 {
     private const RegexOptions Opts = RegexOptions.CultureInvariant | RegexOptions.ExplicitCapture;
 
+    // Whitespace inside a detected value, but never a line break: a value that ends one
+    // line and a value that starts the next must stay two values, and the case dictionary
+    // stores values with normalized whitespace, which would lose the line break.
+    private const string H = @"[^\S\r\n]";
+
     private const string Months =
         "Januar|Jänner|Februar|März|Maerz|April|Mai|Juni|Juli|August|September|Oktober"
         + "|November|Dezember|Jan|Feb|Mär|Mrz|Apr|Jun|Jul|Aug|Sep|Sept|Okt|Nov|Dez";
@@ -27,21 +32,40 @@ public static partial class RegexDetector
     [GeneratedRegex(@"\b[A-Z]{2}\d{2}(?:[ ]?[A-Z0-9]{4}){2,7}(?:[ ]?[A-Z0-9]{1,4})?\b", Opts)]
     private static partial Regex IbanRegex();
 
-    [GeneratedRegex(@"\b756[.\s]?\d{4}[.\s]?\d{4}[.\s]?\d{2}\b", Opts)]
+    [GeneratedRegex(
+        @"\b756(?:\.|" + H + @")?\d{4}(?:\.|" + H + @")?\d{4}(?:\.|" + H + @")?\d{2}\b",
+        Opts
+    )]
     private static partial Regex AhvRegex();
 
     [GeneratedRegex(
-        @"(?<![\w+])(?:(?:\+|00)\d{2,3}[\s./\-]?(?:\(0\))?[\s./\-]?\d{1,4}|0\d{2,4})(?:[\s./\-]?\d{2,4}){2,4}(?!\w)",
+        @"(?<![\w+])(?:(?:\+|00)\d{2,3}(?:[./\-]|"
+            + H
+            + @")?(?:\(0\))?(?:[./\-]|"
+            + H
+            + @")?\d{1,4}|0\d{2,4})(?:(?:[./\-]|"
+            + H
+            + @")?\d{2,4}){2,4}(?!\w)",
         Opts
     )]
     private static partial Regex PhoneRegex();
 
     [GeneratedRegex(
-        @"\b(?:\d{1,2}\.\s?\d{1,2}\.\s?(?:\d{4}|\d{2})(?!\d)|\d{4}-\d{2}-\d{2}\b|\d{1,2}\.?\s?(?:"
+        @"\b(?:\d{1,2}\."
+            + H
+            + @"?\d{1,2}\."
+            + H
+            + @"?(?:\d{4}|\d{2})(?!\d)|\d{4}-\d{2}-\d{2}\b|\d{1,2}\.?"
+            + H
+            + @"?(?:"
             + Months
-            + @")\.?\s\d{4}\b|(?:"
+            + @")\.?"
+            + H
+            + @"\d{4}\b|(?:"
             + Months
-            + @")\s\d{4}\b)",
+            + @")"
+            + H
+            + @"\d{4}\b)",
         Opts | RegexOptions.IgnoreCase
     )]
     private static partial Regex DateRegex();
@@ -53,28 +77,50 @@ public static partial class RegexDetector
     private static partial Regex BirthContextRegex();
 
     [GeneratedRegex(
-        @"(?:(?:CHF|SFr\.|Fr\.|EUR|€|USD|\$)\s?(?:\d{1,3}(?:[’'`. ]\d{3})+|\d+)(?![\d’'`])(?:[.,](?:\d{1,2}|[-–]{1,2}))?|\b(?:\d{1,3}(?:[’'`. ]\d{3})+|\d+)(?:[.,](?:\d{1,2}|[-–]{1,2}))?\s?(?:CHF|Franken|Fr\.|EUR|Euro|€))",
+        @"(?:(?:CHF|SFr\.|Fr\.|EUR|€|USD|\$)"
+            + H
+            + @"?(?:\d{1,3}(?:[’'`. ]\d{3})+|\d+)(?![\d’'`])(?:[.,](?:\d{1,2}|[-–]{1,2}))?|\b(?:\d{1,3}(?:[’'`. ]\d{3})+|\d+)(?:[.,](?:\d{1,2}|[-–]{1,2}))?"
+            + H
+            + @"?(?:CHF|Franken|Fr\.|EUR|Euro|€))",
         Opts
     )]
     private static partial Regex AmountRegex();
 
     [GeneratedRegex(
-        @"(?<=^|[\s,(])(?<code>(?:CH-|D-|A-)?(?:[1-9]\d{3}|\d{5}))\s+(?<city>\p{Lu}[\p{L}\-]+(?:\s(?:am|an\sder|bei|im|ob|a\.\s?A\.|b\.)\s?\p{Lu}[\p{L}\-]+)?)",
+        @"(?<=^|[\s,(])(?<code>(?:CH-|D-|A-)?(?:[1-9]\d{3}|\d{5}))"
+            + H
+            + @"+(?<city>\p{Lu}[\p{L}\-]+(?:"
+            + H
+            + @"(?:am|an"
+            + H
+            + @"der|bei|im|ob|a\."
+            + H
+            + @"?A\.|b\.)"
+            + H
+            + @"?\p{Lu}[\p{L}\-]+)?)",
         Opts
     )]
     private static partial Regex PostalCityRegex();
 
     [GeneratedRegex(
-        @"\b(?:\p{Lu}[\p{L}\-]*(?:strasse|straße|str\.|weg|gasse|platz|allee|ring|rain|halde|matte|quai|steig|stutz|graben|hof|berg)|\p{Lu}[\p{L}]+\s(?:Strasse|Straße|Weg|Gasse|Platz|Allee))\s\d{1,4}(?:\s?[a-zA-Z]\b)?(?!\d)",
+        @"\b(?:\p{Lu}[\p{L}\-]*(?:strasse|straße|str\.|weg|gasse|platz|allee|ring|rain|halde|matte|quai|steig|stutz|graben|hof|berg)|\p{Lu}[\p{L}]+"
+            + H
+            + @"(?:Strasse|Straße|Weg|Gasse|Platz|Allee))"
+            + H
+            + @"\d{1,4}(?:"
+            + H
+            + @"?[a-zA-Z]\b)?(?!\d)",
         Opts
     )]
     private static partial Regex StreetRegex();
 
-    [GeneratedRegex(@"\b(?:Postfach|Case\spostale)\s\d{1,6}\b", Opts)]
+    [GeneratedRegex(@"\b(?:Postfach|Case" + H + @"postale)" + H + @"\d{1,6}\b", Opts)]
     private static partial Regex PostBoxRegex();
 
     [GeneratedRegex(
-        @"(?<kw>Kunden(?:nummer|-?Nr\.?)|Kd\.-?Nr\.?|Vertrags(?:nummer|-?Nr\.?)|Polic(?:e|en)(?:nummer|-?Nr\.?)|Rechnungs(?:nummer|-?Nr\.?)|Mitglied(?:er)?(?:nummer|-?Nr\.?)|Versicherten(?:nummer|-?Nr\.?)|Konto(?:nummer|-?Nr\.?)|Referenz(?:nummer)?|Ref\.|Dossier(?:nummer|-?Nr\.?)?|Akten(?:zeichen|nummer)|Gesch(?:äfts|\.)-?(?:nummer|Nr\.?)|Verfahrens(?:nummer|-?Nr\.?)|Fall(?:nummer|-?Nr\.?)|Prozess(?:nummer|-?Nr\.?)|Betreibungs?(?:nummer|-?Nr\.?)|Betreibung|Zahlungsbefehl|Pfändung|Verlustschein|Ausweis(?:nummer|-?Nr\.?)?(?:\s+[BCFGLNS](?=\s))?|ZEMIS(?:-?Nr\.?)?|N-Nr\.?|Aufenthaltsbewilligung|Niederlassungsbewilligung)(?:\s+(?:Nr\.?|Nummer|No\.?))?\s*:?\s*(?<id>(?:[A-Z]{1,4}[\-.\s]?)?\d[\dA-Z]*(?:[./_\-][\dA-Z]+)*)",
+        @"(?<kw>Kunden(?:nummer|-?Nr\.?)|Kd\.-?Nr\.?|Vertrags(?:nummer|-?Nr\.?)|Polic(?:e|en)(?:nummer|-?Nr\.?)|Rechnungs(?:nummer|-?Nr\.?)|Mitglied(?:er)?(?:nummer|-?Nr\.?)|Versicherten(?:nummer|-?Nr\.?)|Konto(?:nummer|-?Nr\.?)|Referenz(?:nummer)?|Ref\.|Dossier(?:nummer|-?Nr\.?)?|Akten(?:zeichen|nummer)|Gesch(?:äfts|\.)-?(?:nummer|Nr\.?)|Verfahrens(?:nummer|-?Nr\.?)|Fall(?:nummer|-?Nr\.?)|Prozess(?:nummer|-?Nr\.?)|Betreibungs?(?:nummer|-?Nr\.?)|Betreibung|Zahlungsbefehl|Pfändung|Verlustschein|Ausweis(?:nummer|-?Nr\.?)?(?:\s+[BCFGLNS](?=\s))?|ZEMIS(?:-?Nr\.?)?|N-Nr\.?|Aufenthaltsbewilligung|Niederlassungsbewilligung)(?:\s+(?:Nr\.?|Nummer|No\.?))?\s*:?\s*(?<id>(?:[A-Z]{1,4}(?:[\-.]|"
+            + H
+            + @")?)?\d[\dA-Z]*(?:[./_\-][\dA-Z]+)*)",
         Opts | RegexOptions.IgnoreCase
     )]
     private static partial Regex KeywordIdRegex();
@@ -83,7 +129,7 @@ public static partial class RegexDetector
     private static partial Regex FederalCourtRegex();
 
     // Cantonal court numbers with spaces, e.g. "CIV 25 1234" or "ZK1 24 56".
-    [GeneratedRegex(@"\b[A-Z]{2,4}\d?\s\d{2}\s\d{1,6}\b", Opts)]
+    [GeneratedRegex(@"\b[A-Z]{2,4}\d?" + H + @"\d{2}" + H + @"\d{1,6}\b", Opts)]
     private static partial Regex SpacedCourtCaseRegex();
 
     [GeneratedRegex(

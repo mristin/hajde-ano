@@ -1,0 +1,209 @@
+{
+  "name": "test-c-014",
+  "description": "Social security contributions deducted but not paid, unpaid last wage and debt collection, Logistik, Emmen. Written by hand, all data is fictional.",
+  "documents": [
+    "Chronologie Levente Pálfi (ungarischer Staatsangehöriger, Staplerfahrer)\n\n01.03.2024: Stellenantritt bei der Kleinwangen Umschlag GmbH, Lager in Emmen. Lohn CHF 4'650.– brutto; AHV/IV/EO und ALV werden jeden Monat abgezogen.\nFebruar 2025: Beim Antrag auf Familienzulagen stellt die Ausgleichskasse Luzern fest, dass für Herrn Pálfi für das ganze Vorjahr keine Beiträge abgerechnet wurden. Der Auszug aus dem individuellen Konto (AHV-Nr. 756.4471.0938.52) ist leer.\n14.03.2025: Kündigung durch die Arbeitgeberin per 30.04.2025, Begründung „Umstrukturierung“.\nApril: Lohn nicht bezahlt.\n20.06.2025: Betreibungsbegehren über CHF 4'650.– plus Ferienguthaben CHF 1'120.– beim Betreibungsamt Emmen.\n02.07.2025: Zahlungsbefehl Nr. 25-118734 an Geschäftsführer Roman Felder zugestellt; Rechtsvorschlag am selben Tag.\n\nNächste Schritte: Schlichtungsgesuch an die Schlichtungsbehörde Arbeit Luzern; Meldung an die Ausgleichskasse wegen nicht abgelieferter Beiträge."
+  ],
+  "expected": [
+    {
+      "text": "Levente Pálfi",
+      "type": "PERSON"
+    },
+    {
+      "text": "ungarischer",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "01.03.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Kleinwangen Umschlag GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Emmen",
+      "type": "CITY"
+    },
+    {
+      "text": "CHF 4'650.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Februar 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Ausgleichskasse Luzern",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "Pálfi",
+      "type": "PERSON"
+    },
+    {
+      "text": "756.4471.0938.52",
+      "type": "SOCIAL_SECURITY_NUMBER"
+    },
+    {
+      "text": "14.03.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "30.04.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "20.06.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 1'120.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Betreibungsamt Emmen",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "02.07.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "25-118734",
+      "type": "DEBT_COLLECTION_REF"
+    },
+    {
+      "text": "Roman Felder",
+      "type": "PERSON"
+    },
+    {
+      "text": "Schlichtungsbehörde Arbeit Luzern",
+      "type": "GOVERNMENT_AGENCY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 12,
+        "end": 25,
+        "text": "Levente Pálfi",
+        "type": "PERSON"
+      },
+      {
+        "start": 27,
+        "end": 38,
+        "text": "ungarischer",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 74,
+        "end": 84,
+        "text": "01.03.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 109,
+        "end": 134,
+        "text": "Kleinwangen Umschlag GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 145,
+        "end": 150,
+        "text": "Emmen",
+        "type": "CITY"
+      },
+      {
+        "start": 157,
+        "end": 168,
+        "text": "CHF 4'650.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 225,
+        "end": 237,
+        "text": "Februar 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 282,
+        "end": 304,
+        "text": "Ausgleichskasse Luzern",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 326,
+        "end": 331,
+        "text": "Pálfi",
+        "type": "PERSON"
+      },
+      {
+        "start": 437,
+        "end": 453,
+        "text": "756.4471.0938.52",
+        "type": "SOCIAL_SECURITY_NUMBER"
+      },
+      {
+        "start": 465,
+        "end": 475,
+        "text": "14.03.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 515,
+        "end": 525,
+        "text": "30.04.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 585,
+        "end": 595,
+        "text": "20.06.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 622,
+        "end": 633,
+        "text": "CHF 4'650.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 654,
+        "end": 665,
+        "text": "CHF 1'120.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 671,
+        "end": 691,
+        "text": "Betreibungsamt Emmen",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 693,
+        "end": 703,
+        "text": "02.07.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 724,
+        "end": 733,
+        "text": "25-118734",
+        "type": "DEBT_COLLECTION_REF"
+      },
+      {
+        "start": 753,
+        "end": 765,
+        "text": "Roman Felder",
+        "type": "PERSON"
+      },
+      {
+        "start": 854,
+        "end": 887,
+        "text": "Schlichtungsbehörde Arbeit Luzern",
+        "type": "GOVERNMENT_AGENCY"
+      }
+    ]
+  ]
+}

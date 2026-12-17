@@ -1,0 +1,83 @@
+{
+  "name": "train-es-0096",
+  "description": "E-mail from a household cleaner to a family asking for a written contract and insurance after years of work, private household, Reinigung, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Para: thomas.gerber-sutter@bluewin.ch\nAsunto: contrato y seguro\n\nEstimados señores Gerber-Sutter:\n\nLimpio su casa en Muri bei Bern desde hace cuatro años, todos los lunes y jueves por la mañana. Ahora que me operan de la rodilla el 2 de diciembre de 2025, me he enterado de que no tengo seguro de accidentes ni de pérdida de salario porque no estoy declarada.\n\nLes pido amablemente que me declaren en la caja de compensación con el procedimiento simplificado y que firmemos un contrato escrito con mis 8 horas semanales a CHF 30.\n\nMuchas gracias,\nAlba Iris Ventura\n079 663 28 51"
+  ],
+  "expected": [
+    {
+      "text": "thomas.gerber-sutter@bluewin.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "Gerber-Sutter",
+      "type": "FAMILY"
+    },
+    {
+      "text": "Muri bei Bern",
+      "type": "CITY"
+    },
+    {
+      "text": "2 de diciembre de 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 30",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Alba Iris Ventura",
+      "type": "PERSON"
+    },
+    {
+      "text": "079 663 28 51",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 6,
+        "end": 37,
+        "text": "thomas.gerber-sutter@bluewin.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 83,
+        "end": 96,
+        "text": "Gerber-Sutter",
+        "type": "FAMILY"
+      },
+      {
+        "start": 117,
+        "end": 130,
+        "text": "Muri bei Bern",
+        "type": "CITY"
+      },
+      {
+        "start": 232,
+        "end": 254,
+        "text": "2 de diciembre de 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 522,
+        "end": 528,
+        "text": "CHF 30",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 547,
+        "end": 564,
+        "text": "Alba Iris Ventura",
+        "type": "PERSON"
+      },
+      {
+        "start": 565,
+        "end": 578,
+        "text": "079 663 28 51",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,157 @@
+{
+  "name": "train-es-0808",
+  "description": "Care assistant dismissed during sick leave in a care home, objection letter in Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Daniela Fuentes Arancibia\nIm Gässli 4\n6300 Zug\n\nSeniorenresidenz Lorzenpark\nDirección – Sr. Beat Annen\nBaarerstrasse 155\n6300 Zug\n\nZug, 8 de julio de 2024\n\nOposición al despido\n\nEstimado Sr. Annen:\n\nEl 1 de julio recibí su carta de despido. Desde el 12.06.2024 estoy de baja por enfermedad con certificado médico, por lo tanto el despido es nulo según el art. 336c CO. Me opongo también porque usted lo justificó con que \"me quejé demasiado\" de la falta de personal en la planta 3.\n\nSigo a disposición para trabajar en cuanto el médico me dé el alta.\n\nAtentamente,\nDaniela Fuentes Arancibia\nAHV 756.4410.2873.06"
+  ],
+  "expected": [
+    {
+      "text": "Daniela Fuentes Arancibia",
+      "type": "PERSON"
+    },
+    {
+      "text": "Im Gässli 4",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "6300",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Zug",
+      "type": "CITY"
+    },
+    {
+      "text": "Seniorenresidenz Lorzenpark",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Beat Annen",
+      "type": "PERSON"
+    },
+    {
+      "text": "Baarerstrasse 155",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "8 de julio de 2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Annen",
+      "type": "PERSON"
+    },
+    {
+      "text": "1 de julio",
+      "type": "DATE"
+    },
+    {
+      "text": "12.06.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "756.4410.2873.06",
+      "type": "SOCIAL_SECURITY_NUMBER"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 25,
+        "text": "Daniela Fuentes Arancibia",
+        "type": "PERSON"
+      },
+      {
+        "start": 26,
+        "end": 37,
+        "text": "Im Gässli 4",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 38,
+        "end": 42,
+        "text": "6300",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 43,
+        "end": 46,
+        "text": "Zug",
+        "type": "CITY"
+      },
+      {
+        "start": 48,
+        "end": 75,
+        "text": "Seniorenresidenz Lorzenpark",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 92,
+        "end": 102,
+        "text": "Beat Annen",
+        "type": "PERSON"
+      },
+      {
+        "start": 103,
+        "end": 120,
+        "text": "Baarerstrasse 155",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 121,
+        "end": 125,
+        "text": "6300",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 126,
+        "end": 129,
+        "text": "Zug",
+        "type": "CITY"
+      },
+      {
+        "start": 131,
+        "end": 134,
+        "text": "Zug",
+        "type": "CITY"
+      },
+      {
+        "start": 136,
+        "end": 154,
+        "text": "8 de julio de 2024",
+        "type": "DATE"
+      },
+      {
+        "start": 191,
+        "end": 196,
+        "text": "Annen",
+        "type": "PERSON"
+      },
+      {
+        "start": 202,
+        "end": 212,
+        "text": "1 de julio",
+        "type": "DATE"
+      },
+      {
+        "start": 250,
+        "end": 260,
+        "text": "12.06.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 565,
+        "end": 590,
+        "text": "Daniela Fuentes Arancibia",
+        "type": "PERSON"
+      },
+      {
+        "start": 595,
+        "end": 611,
+        "text": "756.4410.2873.06",
+        "type": "SOCIAL_SECURITY_NUMBER"
+      }
+    ]
+  ]
+}

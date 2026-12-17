@@ -1,0 +1,240 @@
+{
+  "name": "train-m-103",
+  "description": "Letter claiming overtime for a cleaner based on her own records, reply from cleaning company disputing, Reinigung. Written by hand, all data is fictional.",
+  "documents": [
+    "Gewerkschaft Unia\nRegion Bern\nMonbijoustrasse 61\n3007 Bern\n\nPurclean Facility Services AG\nHerr Thomas Gfeller, Geschäftsleitung\nFreiburgstrasse 230\n3018 Bern\n\nBern, 22. September 2025\n\nÜberstunden Frau Lucimara Ferreira dos Santos\n\nSehr geehrter Herr Gfeller\n\nFrau Lucimara Ferreira dos Santos reinigt seit dem 1. Februar 2024 Büroräume an der Laupenstrasse in Ihrem Auftrag. Ihr Arbeitsvertrag sieht 25 Stunden pro Woche vor. Gemäss ihren eigenen Aufzeichnungen, die sie täglich in ihrem Telefon festgehalten hat, leistete sie zwischen Februar und August 2025 insgesamt 186 Stunden mehr als vereinbart, weil die Fläche nach dem Umbau grösser wurde, die Einsatzzeit aber gleich blieb.\n\nBei einem Stundenlohn von CHF 21.60 ergibt dies inklusive Zuschlag von 25 % einen Betrag von CHF 5'022.–. Wir fordern Sie auf, diesen Betrag bis 15. Oktober 2025 zu bezahlen.\n\nFreundliche Grüsse\nNadia Brügger, Gewerkschaftssekretärin",
+    "Sehr geehrte Frau Brügger\n\nUnsere Objektleiterin hat für das Objekt Laupenstrasse eine Sollzeit von 5 Stunden pro Abend festgelegt. Mehrarbeit wurde nie angeordnet und nie gemeldet. Frau Ferreira hätte sich bei Frau Dragana Vukadin melden müssen. Wir lehnen die Forderung ab.\n\nFreundliche Grüsse\nT. Gfeller"
+  ],
+  "expected": [
+    {
+      "text": "Gewerkschaft Unia",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Monbijoustrasse 61",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "3007",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Bern",
+      "type": "CITY"
+    },
+    {
+      "text": "Purclean Facility Services AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Thomas Gfeller",
+      "type": "PERSON"
+    },
+    {
+      "text": "Freiburgstrasse 230",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "3018",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "22. September 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Lucimara Ferreira dos Santos",
+      "type": "PERSON"
+    },
+    {
+      "text": "Gfeller",
+      "type": "PERSON"
+    },
+    {
+      "text": "1. Februar 2024",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 21.60",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 5'022.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "15. Oktober 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Nadia Brügger",
+      "type": "PERSON"
+    },
+    {
+      "text": "Brügger",
+      "type": "PERSON"
+    },
+    {
+      "text": "Ferreira",
+      "type": "PERSON"
+    },
+    {
+      "text": "Dragana Vukadin",
+      "type": "PERSON"
+    },
+    {
+      "text": "T. Gfeller",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 17,
+        "text": "Gewerkschaft Unia",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 25,
+        "end": 29,
+        "text": "Bern",
+        "type": "CITY"
+      },
+      {
+        "start": 30,
+        "end": 48,
+        "text": "Monbijoustrasse 61",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 49,
+        "end": 53,
+        "text": "3007",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 54,
+        "end": 58,
+        "text": "Bern",
+        "type": "CITY"
+      },
+      {
+        "start": 60,
+        "end": 89,
+        "text": "Purclean Facility Services AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 95,
+        "end": 109,
+        "text": "Thomas Gfeller",
+        "type": "PERSON"
+      },
+      {
+        "start": 128,
+        "end": 147,
+        "text": "Freiburgstrasse 230",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 148,
+        "end": 152,
+        "text": "3018",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 153,
+        "end": 157,
+        "text": "Bern",
+        "type": "CITY"
+      },
+      {
+        "start": 159,
+        "end": 163,
+        "text": "Bern",
+        "type": "CITY"
+      },
+      {
+        "start": 165,
+        "end": 183,
+        "text": "22. September 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 202,
+        "end": 230,
+        "text": "Lucimara Ferreira dos Santos",
+        "type": "PERSON"
+      },
+      {
+        "start": 251,
+        "end": 258,
+        "text": "Gfeller",
+        "type": "PERSON"
+      },
+      {
+        "start": 265,
+        "end": 293,
+        "text": "Lucimara Ferreira dos Santos",
+        "type": "PERSON"
+      },
+      {
+        "start": 311,
+        "end": 326,
+        "text": "1. Februar 2024",
+        "type": "DATE"
+      },
+      {
+        "start": 712,
+        "end": 721,
+        "text": "CHF 21.60",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 779,
+        "end": 790,
+        "text": "CHF 5'022.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 831,
+        "end": 847,
+        "text": "15. Oktober 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 881,
+        "end": 894,
+        "text": "Nadia Brügger",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 18,
+        "end": 25,
+        "text": "Brügger",
+        "type": "PERSON"
+      },
+      {
+        "start": 187,
+        "end": 195,
+        "text": "Ferreira",
+        "type": "PERSON"
+      },
+      {
+        "start": 216,
+        "end": 231,
+        "text": "Dragana Vukadin",
+        "type": "PERSON"
+      },
+      {
+        "start": 296,
+        "end": 306,
+        "text": "T. Gfeller",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

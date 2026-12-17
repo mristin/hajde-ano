@@ -1,0 +1,173 @@
+{
+  "name": "train-es-0635",
+  "description": "Moving company pays piano movers per job, overtime calculation note, Logistik, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Cálculo de horas – expediente LO-0925-17 (Sr. Yoandry Leyva Portuondo, cubano)\n\nEmpresa: Klaviertransporte Allenspach GmbH, Wallisellen. Contrato: «pago por encargo», CHF 120.– por piano o caja fuerte.\n\nRegistro propio del trabajador, agosto de 2025: 19 encargos, 186 horas (incluye desplazamientos a Rapperswil, Baden y Schaffhausen). Pago recibido: CHF 2'280.–. Salario horario real: aprox. CHF 12.25.\n\nSalario de referencia en la rama: CHF 25.– por hora. Diferencia para agosto: unos CHF 2'370.–.\n\nComentario: el Sr. Leyva conserva fotos del calendario que le envía el Sr. Allenspach cada domingo. Revisar también julio."
+  ],
+  "expected": [
+    {
+      "text": "LO-0925-17",
+      "type": "CASE_NUMBER"
+    },
+    {
+      "text": "Yoandry Leyva Portuondo",
+      "type": "PERSON"
+    },
+    {
+      "text": "cubano",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Klaviertransporte Allenspach GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Wallisellen",
+      "type": "CITY"
+    },
+    {
+      "text": "CHF 120.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "agosto de 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Rapperswil",
+      "type": "CITY"
+    },
+    {
+      "text": "Baden",
+      "type": "CITY"
+    },
+    {
+      "text": "Schaffhausen",
+      "type": "CITY"
+    },
+    {
+      "text": "CHF 2'280.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 12.25",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 25.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 2'370.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Leyva",
+      "type": "PERSON"
+    },
+    {
+      "text": "Allenspach",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 30,
+        "end": 40,
+        "text": "LO-0925-17",
+        "type": "CASE_NUMBER"
+      },
+      {
+        "start": 46,
+        "end": 69,
+        "text": "Yoandry Leyva Portuondo",
+        "type": "PERSON"
+      },
+      {
+        "start": 71,
+        "end": 77,
+        "text": "cubano",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 89,
+        "end": 122,
+        "text": "Klaviertransporte Allenspach GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 124,
+        "end": 135,
+        "text": "Wallisellen",
+        "type": "CITY"
+      },
+      {
+        "start": 167,
+        "end": 176,
+        "text": "CHF 120.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 235,
+        "end": 249,
+        "text": "agosto de 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 301,
+        "end": 311,
+        "text": "Rapperswil",
+        "type": "CITY"
+      },
+      {
+        "start": 313,
+        "end": 318,
+        "text": "Baden",
+        "type": "CITY"
+      },
+      {
+        "start": 321,
+        "end": 333,
+        "text": "Schaffhausen",
+        "type": "CITY"
+      },
+      {
+        "start": 351,
+        "end": 362,
+        "text": "CHF 2'280.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 393,
+        "end": 402,
+        "text": "CHF 12.25",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 439,
+        "end": 447,
+        "text": "CHF 25.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 487,
+        "end": 498,
+        "text": "CHF 2'370.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 520,
+        "end": 525,
+        "text": "Leyva",
+        "type": "PERSON"
+      },
+      {
+        "start": 576,
+        "end": 586,
+        "text": "Allenspach",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

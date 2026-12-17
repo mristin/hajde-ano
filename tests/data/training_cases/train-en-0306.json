@@ -1,0 +1,33 @@
+{
+  "name": "train-en-0306",
+  "description": "Short SMS from a cleaner in private households about missing payslip, English, domestic work. Written by hand, all data is fictional.",
+  "documents": [
+    "Hi Mrs Ott its Kavitha. Still no salary slip for march and april. The AHV office say you did not register me. Please send by friday or I go to the union. Thanks"
+  ],
+  "expected": [
+    {
+      "text": "Ott",
+      "type": "PERSON"
+    },
+    {
+      "text": "Kavitha",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 7,
+        "end": 10,
+        "text": "Ott",
+        "type": "PERSON"
+      },
+      {
+        "start": 15,
+        "end": 22,
+        "text": "Kavitha",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

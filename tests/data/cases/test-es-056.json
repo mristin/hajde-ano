@@ -1,0 +1,208 @@
+{
+  "name": "test-es-056",
+  "description": "Claim for overtime in hotel housekeeping subcontractor and reply, Reinigung, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Correo electrónico\nDe: lucia.ferrandiz@syna.ch\nPara: personal@roomstar-services.ch\nFecha: 18.03.2025\nAsunto: horas extra Sra. Daniela Quintero Arbeláez\n\nEstimados señores:\n\nLa Sra. Daniela Quintero Arbeláez, colombiana, trabaja para Roomstar Services GmbH como camarera de pisos en el Hotel Brienzerblick Interlaken, que ha externalizado la limpieza de habitaciones a su empresa. Se le paga por habitación (CHF 6.50 por habitación limpiada), no por hora. Según sus registros, entre el 1 de diciembre de 2024 y el 28 de febrero de 2025 trabajó 112 horas más de las 42 semanales previstas.\n\nEl pago a destajo no puede quedar por debajo del salario mínimo del CCT. Les pedimos un desglose de las horas y el pago de la diferencia antes del 4 de abril de 2025.\n\nSaludos cordiales\nLucía Ferrándiz, secretaria sindical, Syna Berner Oberland",
+    "De: personal@roomstar-services.ch\nFecha: 26.03.2025\n\nSra. Ferrándiz:\nLa Sra. Quintero firmó un acuerdo por habitación. Las horas que menciona incluyen pausas. Ofrecemos CHF 800.– como gesto comercial, sin reconocimiento de deuda.\nR. Tschanz, RR. HH."
+  ],
+  "expected": [
+    {
+      "text": "lucia.ferrandiz@syna.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "personal@roomstar-services.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "18.03.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Daniela Quintero Arbeláez",
+      "type": "PERSON"
+    },
+    {
+      "text": "colombiana",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Roomstar Services GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Hotel Brienzerblick Interlaken",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "CHF 6.50",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "1 de diciembre de 2024",
+      "type": "DATE"
+    },
+    {
+      "text": "28 de febrero de 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "4 de abril de 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Lucía Ferrándiz",
+      "type": "PERSON"
+    },
+    {
+      "text": "Syna Berner Oberland",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "26.03.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Ferrándiz",
+      "type": "PERSON"
+    },
+    {
+      "text": "Quintero",
+      "type": "PERSON"
+    },
+    {
+      "text": "CHF 800.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "R. Tschanz",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 23,
+        "end": 46,
+        "text": "lucia.ferrandiz@syna.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 53,
+        "end": 82,
+        "text": "personal@roomstar-services.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 90,
+        "end": 100,
+        "text": "18.03.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 126,
+        "end": 151,
+        "text": "Daniela Quintero Arbeláez",
+        "type": "PERSON"
+      },
+      {
+        "start": 181,
+        "end": 206,
+        "text": "Daniela Quintero Arbeláez",
+        "type": "PERSON"
+      },
+      {
+        "start": 208,
+        "end": 218,
+        "text": "colombiana",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 233,
+        "end": 255,
+        "text": "Roomstar Services GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 285,
+        "end": 315,
+        "text": "Hotel Brienzerblick Interlaken",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 407,
+        "end": 415,
+        "text": "CHF 6.50",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 485,
+        "end": 507,
+        "text": "1 de diciembre de 2024",
+        "type": "DATE"
+      },
+      {
+        "start": 513,
+        "end": 534,
+        "text": "28 de febrero de 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 736,
+        "end": 754,
+        "text": "4 de abril de 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 775,
+        "end": 790,
+        "text": "Lucía Ferrándiz",
+        "type": "PERSON"
+      },
+      {
+        "start": 813,
+        "end": 833,
+        "text": "Syna Berner Oberland",
+        "type": "ORGANIZATION"
+      }
+    ],
+    [
+      {
+        "start": 4,
+        "end": 33,
+        "text": "personal@roomstar-services.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 41,
+        "end": 51,
+        "text": "26.03.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 58,
+        "end": 67,
+        "text": "Ferrándiz",
+        "type": "PERSON"
+      },
+      {
+        "start": 77,
+        "end": 85,
+        "text": "Quintero",
+        "type": "PERSON"
+      },
+      {
+        "start": 169,
+        "end": 178,
+        "text": "CHF 800.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 230,
+        "end": 240,
+        "text": "R. Tschanz",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

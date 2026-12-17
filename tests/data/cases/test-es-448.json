@@ -1,0 +1,53 @@
+{
+  "name": "test-es-448",
+  "description": "SMS reminder from a social insurance office about a missing document, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Recordatorio: Sr. Elmer Coaquira, falta el certificado de su último empleador para su solicitud en la Arbeitslosenkasse Kanton Bern, expediente ALV-BE-778213. Entregar antes del 12.09.2024."
+  ],
+  "expected": [
+    {
+      "text": "Elmer Coaquira",
+      "type": "PERSON"
+    },
+    {
+      "text": "Arbeitslosenkasse Kanton Bern",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "ALV-BE-778213",
+      "type": "CASE_NUMBER"
+    },
+    {
+      "text": "12.09.2024",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 18,
+        "end": 32,
+        "text": "Elmer Coaquira",
+        "type": "PERSON"
+      },
+      {
+        "start": 102,
+        "end": 131,
+        "text": "Arbeitslosenkasse Kanton Bern",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 144,
+        "end": 157,
+        "text": "ALV-BE-778213",
+        "type": "CASE_NUMBER"
+      },
+      {
+        "start": 178,
+        "end": 188,
+        "text": "12.09.2024",
+        "type": "DATE"
+      }
+    ]
+  ]
+}

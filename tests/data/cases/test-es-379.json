@@ -1,0 +1,145 @@
+{
+  "name": "test-es-379",
+  "description": "Painter with unpaid wages from insolvent firm, Spanish letter about insolvency compensation, construction. Written by hand, all data is fictional.",
+  "documents": [
+    "Traducción al español de la decisión\n\nArbeitslosenkasse Unia, Zahlstelle St. Gallen\nN.º de expediente: IE-2024-88213\n\nSt. Gallen, 19.12.2024\n\nSr. Gonzalo Arteaga Vilches\nRorschacher Strasse 140\n9000 St. Gallen\n\nIndemnización por insolvencia – Malergeschäft Farbtupf GmbH en liquidación\n\nSe le reconoce una indemnización por los salarios impagados de agosto a octubre de 2024 por un total de CHF 12'930.65 brutos. La quiebra fue declarada por el Kreisgericht St. Gallen el 04.11.2024. El pago se hará a su cuenta CH35 0078 1622 0459 7100 2.\n\nContra esta decisión puede presentarse oposición en el plazo de 30 días."
+  ],
+  "expected": [
+    {
+      "text": "Arbeitslosenkasse Unia",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "St. Gallen",
+      "type": "CITY"
+    },
+    {
+      "text": "IE-2024-88213",
+      "type": "CASE_NUMBER"
+    },
+    {
+      "text": "19.12.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Gonzalo Arteaga Vilches",
+      "type": "PERSON"
+    },
+    {
+      "text": "Rorschacher Strasse 140",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "9000",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Malergeschäft Farbtupf GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "CHF 12'930.65",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Kreisgericht St. Gallen",
+      "type": "COURT"
+    },
+    {
+      "text": "04.11.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "CH35 0078 1622 0459 7100 2",
+      "type": "IBAN"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 38,
+        "end": 60,
+        "text": "Arbeitslosenkasse Unia",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 73,
+        "end": 83,
+        "text": "St. Gallen",
+        "type": "CITY"
+      },
+      {
+        "start": 103,
+        "end": 116,
+        "text": "IE-2024-88213",
+        "type": "CASE_NUMBER"
+      },
+      {
+        "start": 118,
+        "end": 128,
+        "text": "St. Gallen",
+        "type": "CITY"
+      },
+      {
+        "start": 130,
+        "end": 140,
+        "text": "19.12.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 146,
+        "end": 169,
+        "text": "Gonzalo Arteaga Vilches",
+        "type": "PERSON"
+      },
+      {
+        "start": 170,
+        "end": 193,
+        "text": "Rorschacher Strasse 140",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 194,
+        "end": 198,
+        "text": "9000",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 199,
+        "end": 209,
+        "text": "St. Gallen",
+        "type": "CITY"
+      },
+      {
+        "start": 243,
+        "end": 270,
+        "text": "Malergeschäft Farbtupf GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 391,
+        "end": 404,
+        "text": "CHF 12'930.65",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 445,
+        "end": 468,
+        "text": "Kreisgericht St. Gallen",
+        "type": "COURT"
+      },
+      {
+        "start": 472,
+        "end": 482,
+        "text": "04.11.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 512,
+        "end": 538,
+        "text": "CH35 0078 1622 0459 7100 2",
+        "type": "IBAN"
+      }
+    ]
+  ]
+}

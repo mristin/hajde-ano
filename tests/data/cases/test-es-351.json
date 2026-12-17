@@ -1,0 +1,153 @@
+{
+  "name": "test-es-351",
+  "description": "Construction labourer not paid for rain days, advice note in Spanish, construction. Written by hand, all data is fictional.",
+  "documents": [
+    "Nota de asesoría – Unia Sección Valais, Sion, 04/11/2024\n\nViene el Sr. Wilmer Chicaiza Toapanta, ecuatoriano, permiso L, peón en la obra del nuevo edificio escolar de Conthey. Empleador: Betonbau Rhône Sàrl, jefe de obra Sr. Gaëtan Rossier.\n\nSegún el Sr. Chicaiza, en octubre hubo seis días de lluvia en los que el capataz los mandó a casa a las 9 de la mañana. Esos días no aparecen en la hoja de horas y no se pagaron. Según el CN (Convention nationale du secteur principal de la construction) las horas perdidas por intemperie deben pagarse o compensarse.\n\nCálculo provisional: 6 días x 8 h x CHF 27.40 = CHF 1'315.20.\n\nPróximos pasos: pedir copia del registro de horas a Rossier, escribir a la empresa. El cliente trae las fotos de su agenda el 18/11/2024.\n\nTel. cliente: 078 614 22 09"
+  ],
+  "expected": [
+    {
+      "text": "Unia Sección Valais",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Sion",
+      "type": "CITY"
+    },
+    {
+      "text": "04/11/2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Wilmer Chicaiza Toapanta",
+      "type": "PERSON"
+    },
+    {
+      "text": "ecuatoriano",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Conthey",
+      "type": "CITY"
+    },
+    {
+      "text": "Betonbau Rhône Sàrl",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Gaëtan Rossier",
+      "type": "PERSON"
+    },
+    {
+      "text": "Chicaiza",
+      "type": "PERSON"
+    },
+    {
+      "text": "CHF 27.40",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 1'315.20",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Rossier",
+      "type": "PERSON"
+    },
+    {
+      "text": "18/11/2024",
+      "type": "DATE"
+    },
+    {
+      "text": "078 614 22 09",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 19,
+        "end": 38,
+        "text": "Unia Sección Valais",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 40,
+        "end": 44,
+        "text": "Sion",
+        "type": "CITY"
+      },
+      {
+        "start": 46,
+        "end": 56,
+        "text": "04/11/2024",
+        "type": "DATE"
+      },
+      {
+        "start": 71,
+        "end": 95,
+        "text": "Wilmer Chicaiza Toapanta",
+        "type": "PERSON"
+      },
+      {
+        "start": 97,
+        "end": 108,
+        "text": "ecuatoriano",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 167,
+        "end": 174,
+        "text": "Conthey",
+        "type": "CITY"
+      },
+      {
+        "start": 187,
+        "end": 206,
+        "text": "Betonbau Rhône Sàrl",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 225,
+        "end": 239,
+        "text": "Gaëtan Rossier",
+        "type": "PERSON"
+      },
+      {
+        "start": 255,
+        "end": 263,
+        "text": "Chicaiza",
+        "type": "PERSON"
+      },
+      {
+        "start": 596,
+        "end": 605,
+        "text": "CHF 27.40",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 608,
+        "end": 620,
+        "text": "CHF 1'315.20",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 675,
+        "end": 682,
+        "text": "Rossier",
+        "type": "PERSON"
+      },
+      {
+        "start": 749,
+        "end": 759,
+        "text": "18/11/2024",
+        "type": "DATE"
+      },
+      {
+        "start": 776,
+        "end": 789,
+        "text": "078 614 22 09",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

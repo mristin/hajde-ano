@@ -1,0 +1,53 @@
+{
+  "name": "test-d-195-ch",
+  "description": "Delivery driver pays parking fines incurred during deliveries himself, Logistik, Martigny. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "M. Valter Assunçao Pinho, chauffeur chez Octodure Transports SA à Martigny, a dû payer de sa poche CHF 340.– d'amendes de stationnement reçues pendant ses livraisons. Il a conservé les amendes et les bons de livraison correspondants."
+  ],
+  "expected": [
+    {
+      "text": "Valter Assunçao Pinho",
+      "type": "PERSON"
+    },
+    {
+      "text": "Octodure Transports SA",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Martigny",
+      "type": "CITY"
+    },
+    {
+      "text": "CHF 340.–",
+      "type": "AMOUNT"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 3,
+        "end": 24,
+        "text": "Valter Assunçao Pinho",
+        "type": "PERSON"
+      },
+      {
+        "start": 41,
+        "end": 63,
+        "text": "Octodure Transports SA",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 66,
+        "end": 74,
+        "text": "Martigny",
+        "type": "CITY"
+      },
+      {
+        "start": 99,
+        "end": 108,
+        "text": "CHF 340.–",
+        "type": "AMOUNT"
+      }
+    ]
+  ]
+}

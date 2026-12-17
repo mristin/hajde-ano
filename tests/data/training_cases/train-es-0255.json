@@ -1,0 +1,63 @@
+{
+  "name": "train-es-0255",
+  "description": "Short SMS from employer announcing immediate dismissal, cleaning, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "De: 079 845 61 12\nMilagros, desde mañana no hace falta que vengas. Estás despedida sin preaviso por lo del cliente de la Seefeldstrasse. El último sueldo te lo transfiero a fin de mes. Devuélveme las llaves al buzón. – Sandra K., PuraClean Zürich"
+  ],
+  "expected": [
+    {
+      "text": "079 845 61 12",
+      "type": "PHONE"
+    },
+    {
+      "text": "Milagros",
+      "type": "PERSON"
+    },
+    {
+      "text": "Seefeldstrasse",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "Sandra K.",
+      "type": "PERSON"
+    },
+    {
+      "text": "PuraClean Zürich",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 4,
+        "end": 17,
+        "text": "079 845 61 12",
+        "type": "PHONE"
+      },
+      {
+        "start": 18,
+        "end": 26,
+        "text": "Milagros",
+        "type": "PERSON"
+      },
+      {
+        "start": 121,
+        "end": 135,
+        "text": "Seefeldstrasse",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 219,
+        "end": 228,
+        "text": "Sandra K.",
+        "type": "PERSON"
+      },
+      {
+        "start": 230,
+        "end": 246,
+        "text": "PuraClean Zürich",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

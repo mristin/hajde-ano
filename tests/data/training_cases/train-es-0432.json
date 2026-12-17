@@ -1,0 +1,79 @@
+{
+  "name": "train-es-0432",
+  "description": "Very short chat about a lost residence permit card, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "yamile: perdi mi permiso en el tren 😢 que hago\nAitor (CCSI): Tranquila. Denuncia en la policía y luego pides duplicado al OCPM con el formulario. Cuesta unos CHF 65. Tienes el número?\nyamile: si G 7731 2045"
+  ],
+  "expected": [
+    {
+      "text": "yamile",
+      "type": "PERSON"
+    },
+    {
+      "text": "Aitor",
+      "type": "PERSON"
+    },
+    {
+      "text": "CCSI",
+      "type": "ORG_ABBREVIATION"
+    },
+    {
+      "text": "OCPM",
+      "type": "ORG_ABBREVIATION"
+    },
+    {
+      "text": "CHF 65",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "G 7731 2045",
+      "type": "PERMIT_NUMBER"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 6,
+        "text": "yamile",
+        "type": "PERSON"
+      },
+      {
+        "start": 47,
+        "end": 52,
+        "text": "Aitor",
+        "type": "PERSON"
+      },
+      {
+        "start": 54,
+        "end": 58,
+        "text": "CCSI",
+        "type": "ORG_ABBREVIATION"
+      },
+      {
+        "start": 122,
+        "end": 126,
+        "text": "OCPM",
+        "type": "ORG_ABBREVIATION"
+      },
+      {
+        "start": 158,
+        "end": 164,
+        "text": "CHF 65",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 184,
+        "end": 190,
+        "text": "yamile",
+        "type": "PERSON"
+      },
+      {
+        "start": 195,
+        "end": 206,
+        "text": "G 7731 2045",
+        "type": "PERMIT_NUMBER"
+      }
+    ]
+  ]
+}

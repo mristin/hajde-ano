@@ -1,0 +1,133 @@
+{
+  "name": "test-es-371",
+  "description": "Electrician apprentice on building site, unpaid travel time, Spanish e-mail to union, construction. Written by hand, all data is fictional.",
+  "documents": [
+    "De: brayan.lozada@bluewin.ch\nEnviado: 11.03.2025\nPara: Sindicato Unia, oficina de Aarau\n\nHola, soy Brayan Lozada Correa, tengo 17 años y hago el aprendizaje de electricista en Elektro Wynental AG en Reinach AG. Cada mañana tengo que estar a las 6:15 en el taller y de ahí vamos en furgoneta a obras en Olten o Zofingen. El viaje dura casi una hora y el jefe, Sr. Marcel Hächler, dice que no cuenta como trabajo. ¿Es legal? Mi madre también quiere saber, su número es el 079 245 63 10.\n\nGracias, Brayan"
+  ],
+  "expected": [
+    {
+      "text": "brayan.lozada@bluewin.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "11.03.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Unia",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Aarau",
+      "type": "CITY"
+    },
+    {
+      "text": "Brayan Lozada Correa",
+      "type": "PERSON"
+    },
+    {
+      "text": "Elektro Wynental AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Reinach AG",
+      "type": "CITY"
+    },
+    {
+      "text": "Olten",
+      "type": "CITY"
+    },
+    {
+      "text": "Zofingen",
+      "type": "CITY"
+    },
+    {
+      "text": "Marcel Hächler",
+      "type": "PERSON"
+    },
+    {
+      "text": "079 245 63 10",
+      "type": "PHONE"
+    },
+    {
+      "text": "Brayan",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 4,
+        "end": 28,
+        "text": "brayan.lozada@bluewin.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 38,
+        "end": 48,
+        "text": "11.03.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 65,
+        "end": 69,
+        "text": "Unia",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 82,
+        "end": 87,
+        "text": "Aarau",
+        "type": "CITY"
+      },
+      {
+        "start": 99,
+        "end": 119,
+        "text": "Brayan Lozada Correa",
+        "type": "PERSON"
+      },
+      {
+        "start": 176,
+        "end": 195,
+        "text": "Elektro Wynental AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 199,
+        "end": 209,
+        "text": "Reinach AG",
+        "type": "CITY"
+      },
+      {
+        "start": 302,
+        "end": 307,
+        "text": "Olten",
+        "type": "CITY"
+      },
+      {
+        "start": 310,
+        "end": 318,
+        "text": "Zofingen",
+        "type": "CITY"
+      },
+      {
+        "start": 363,
+        "end": 377,
+        "text": "Marcel Hächler",
+        "type": "PERSON"
+      },
+      {
+        "start": 470,
+        "end": 483,
+        "text": "079 245 63 10",
+        "type": "PHONE"
+      },
+      {
+        "start": 495,
+        "end": 501,
+        "text": "Brayan",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "name": "train-es-0822",
+  "description": "Domestic worker without papers, employer kept her passport, counsellor email in Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "De: Marta Gallardo <m.gallardo@fmz-zh.ch>\nPara: equipo\nFecha: 08.08.2024\n\nResumen llamada de hoy: Sra. Wendy Paola Rosales, hondureña, 34 años, trabaja desde el verano pasado en casa de una pareja en Cologny (Chemin des Princes 14). Al llegar, la señora le pidió el pasaporte \"para guardarlo bien\" y no se lo ha devuelto. Recibe 800 francos al mes, trabaja de 7 a 22h. No conoce el apellido del señor, solo \"Monsieur Charles\".\n\nSospecha de explotación laboral; activar el protocolo interno de indicios de trata. Ella prefiere no ir a la policía de momento. Cita en Zúrich el 13.08.2024; le pagamos el billete de tren."
+  ],
+  "expected": [
+    {
+      "text": "Marta Gallardo",
+      "type": "PERSON"
+    },
+    {
+      "text": "m.gallardo@fmz-zh.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "08.08.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Wendy Paola Rosales",
+      "type": "PERSON"
+    },
+    {
+      "text": "hondureña",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Cologny",
+      "type": "CITY"
+    },
+    {
+      "text": "Chemin des Princes 14",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "800 francos",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Charles",
+      "type": "PERSON"
+    },
+    {
+      "text": "Zúrich",
+      "type": "CITY"
+    },
+    {
+      "text": "13.08.2024",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 4,
+        "end": 18,
+        "text": "Marta Gallardo",
+        "type": "PERSON"
+      },
+      {
+        "start": 20,
+        "end": 40,
+        "text": "m.gallardo@fmz-zh.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 62,
+        "end": 72,
+        "text": "08.08.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 103,
+        "end": 122,
+        "text": "Wendy Paola Rosales",
+        "type": "PERSON"
+      },
+      {
+        "start": 124,
+        "end": 133,
+        "text": "hondureña",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 200,
+        "end": 207,
+        "text": "Cologny",
+        "type": "CITY"
+      },
+      {
+        "start": 209,
+        "end": 230,
+        "text": "Chemin des Princes 14",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 329,
+        "end": 340,
+        "text": "800 francos",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 417,
+        "end": 424,
+        "text": "Charles",
+        "type": "PERSON"
+      },
+      {
+        "start": 565,
+        "end": 571,
+        "text": "Zúrich",
+        "type": "CITY"
+      },
+      {
+        "start": 575,
+        "end": 585,
+        "text": "13.08.2024",
+        "type": "DATE"
+      }
+    ]
+  ]
+}

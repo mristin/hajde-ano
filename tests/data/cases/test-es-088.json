@@ -1,0 +1,173 @@
+{
+  "name": "test-es-088",
+  "description": "Form for social assistance office, cleaner with low hours, Reinigung, Spanish translation. Written by hand, all data is fictional.",
+  "documents": [
+    "Formulario de solicitud – Sozialdienst der Stadt Biel (traducción de cortesía)\n\nApellido, nombre: Pinargote Zambrano, Washington\nFecha de nacimiento: 23.01.1983\nNacionalidad: ecuatoriana\nDirección: Mühlebrücke 7, 2502 Biel/Bienne\nTeléfono: 032 341 88 06\nN.º AVS: 756.9031.2276.48\n\nEmpleador actual: Seeland Pulito GmbH, limpieza de oficinas, contrato por horas.\nIngresos de los últimos tres meses: CHF 1'420.–, CHF 980.–, CHF 1'610.–.\nCuenta para pagos: IBAN CH29 0844 0532 1906 7713 0\n\nObservaciones: el empleador reduce las horas cada mes sin aviso; consultado con el sindicato Unia el 14.10.2024."
+  ],
+  "expected": [
+    {
+      "text": "Sozialdienst der Stadt Biel",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "Pinargote Zambrano, Washington",
+      "type": "PERSON"
+    },
+    {
+      "text": "23.01.1983",
+      "type": "DATE_OF_BIRTH"
+    },
+    {
+      "text": "ecuatoriana",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Mühlebrücke 7",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "2502",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Biel/Bienne",
+      "type": "CITY"
+    },
+    {
+      "text": "032 341 88 06",
+      "type": "PHONE"
+    },
+    {
+      "text": "756.9031.2276.48",
+      "type": "SOCIAL_SECURITY_NUMBER"
+    },
+    {
+      "text": "Seeland Pulito GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "CHF 1'420.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 980.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 1'610.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CH29 0844 0532 1906 7713 0",
+      "type": "IBAN"
+    },
+    {
+      "text": "Unia",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "14.10.2024",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 26,
+        "end": 53,
+        "text": "Sozialdienst der Stadt Biel",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 98,
+        "end": 128,
+        "text": "Pinargote Zambrano, Washington",
+        "type": "PERSON"
+      },
+      {
+        "start": 150,
+        "end": 160,
+        "text": "23.01.1983",
+        "type": "DATE_OF_BIRTH"
+      },
+      {
+        "start": 175,
+        "end": 186,
+        "text": "ecuatoriana",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 198,
+        "end": 211,
+        "text": "Mühlebrücke 7",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 213,
+        "end": 217,
+        "text": "2502",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 218,
+        "end": 229,
+        "text": "Biel/Bienne",
+        "type": "CITY"
+      },
+      {
+        "start": 240,
+        "end": 253,
+        "text": "032 341 88 06",
+        "type": "PHONE"
+      },
+      {
+        "start": 263,
+        "end": 279,
+        "text": "756.9031.2276.48",
+        "type": "SOCIAL_SECURITY_NUMBER"
+      },
+      {
+        "start": 299,
+        "end": 318,
+        "text": "Seeland Pulito GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 398,
+        "end": 409,
+        "text": "CHF 1'420.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 411,
+        "end": 420,
+        "text": "CHF 980.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 422,
+        "end": 433,
+        "text": "CHF 1'610.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 459,
+        "end": 485,
+        "text": "CH29 0844 0532 1906 7713 0",
+        "type": "IBAN"
+      },
+      {
+        "start": 580,
+        "end": 584,
+        "text": "Unia",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 588,
+        "end": 598,
+        "text": "14.10.2024",
+        "type": "DATE"
+      }
+    ]
+  ]
+}

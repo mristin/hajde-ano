@@ -1,0 +1,141 @@
+{
+  "name": "test-es-391",
+  "description": "Kitchen helper at alpine summer restaurant, no rest days, Spanish chat with counsellor, mountain hotel. Written by hand, all data is fictional.",
+  "documents": [
+    "15/07/2025 08:02 – Hernán: buenos dias sra. Wenger, aqui en el Berggasthaus Seealpsee no hemos tenido ni un dia libre desde el 1 de junio\n15/07/2025 08:03 – Hernán: el patron Sepp Manser dice q en la montaña es asi\n15/07/2025 09:30 – Brigitte Wenger: Buenos días Hernán. Por ley tiene derecho a días de descanso. ¿Anota sus horas?\n15/07/2025 09:41 – Hernán: si en un cuaderno\n15/07/2025 09:43 – Brigitte Wenger: Perfecto. Mándeme una foto de las páginas. Lo vemos cuando baje a Appenzell."
+  ],
+  "expected": [
+    {
+      "text": "15/07/2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Hernán",
+      "type": "PERSON"
+    },
+    {
+      "text": "Wenger",
+      "type": "PERSON"
+    },
+    {
+      "text": "Berggasthaus Seealpsee",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "1 de junio",
+      "type": "DATE"
+    },
+    {
+      "text": "Sepp Manser",
+      "type": "PERSON"
+    },
+    {
+      "text": "Brigitte Wenger",
+      "type": "PERSON"
+    },
+    {
+      "text": "Appenzell",
+      "type": "CITY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 10,
+        "text": "15/07/2025",
+        "type": "DATE"
+      },
+      {
+        "start": 19,
+        "end": 25,
+        "text": "Hernán",
+        "type": "PERSON"
+      },
+      {
+        "start": 44,
+        "end": 50,
+        "text": "Wenger",
+        "type": "PERSON"
+      },
+      {
+        "start": 63,
+        "end": 85,
+        "text": "Berggasthaus Seealpsee",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 127,
+        "end": 137,
+        "text": "1 de junio",
+        "type": "DATE"
+      },
+      {
+        "start": 138,
+        "end": 148,
+        "text": "15/07/2025",
+        "type": "DATE"
+      },
+      {
+        "start": 157,
+        "end": 163,
+        "text": "Hernán",
+        "type": "PERSON"
+      },
+      {
+        "start": 175,
+        "end": 186,
+        "text": "Sepp Manser",
+        "type": "PERSON"
+      },
+      {
+        "start": 215,
+        "end": 225,
+        "text": "15/07/2025",
+        "type": "DATE"
+      },
+      {
+        "start": 234,
+        "end": 249,
+        "text": "Brigitte Wenger",
+        "type": "PERSON"
+      },
+      {
+        "start": 263,
+        "end": 269,
+        "text": "Hernán",
+        "type": "PERSON"
+      },
+      {
+        "start": 331,
+        "end": 341,
+        "text": "15/07/2025",
+        "type": "DATE"
+      },
+      {
+        "start": 350,
+        "end": 356,
+        "text": "Hernán",
+        "type": "PERSON"
+      },
+      {
+        "start": 376,
+        "end": 386,
+        "text": "15/07/2025",
+        "type": "DATE"
+      },
+      {
+        "start": 395,
+        "end": 410,
+        "text": "Brigitte Wenger",
+        "type": "PERSON"
+      },
+      {
+        "start": 478,
+        "end": 487,
+        "text": "Appenzell",
+        "type": "CITY"
+      }
+    ]
+  ]
+}

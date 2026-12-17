@@ -1,0 +1,83 @@
+{
+  "name": "train-es-0772",
+  "description": "SMS from a cleaner about the supervisor's sexual messages, Reinigung, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Hola Sra. Bianchi, soy Xiomara de la limpieza en el Coop de Bellinzona. El supervisor Sr. Ivo Cattaneo me sigue mandando mensajes de noche, que si estoy sola, que le mande fotos. Ya tengo 14 capturas guardadas. Mañana 06.11 tengo turno con el, no quiero ir sola. Mi numero nuevo es 076 541 93 20."
+  ],
+  "expected": [
+    {
+      "text": "Bianchi",
+      "type": "PERSON"
+    },
+    {
+      "text": "Xiomara",
+      "type": "PERSON"
+    },
+    {
+      "text": "Coop",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Bellinzona",
+      "type": "CITY"
+    },
+    {
+      "text": "Ivo Cattaneo",
+      "type": "PERSON"
+    },
+    {
+      "text": "06.11",
+      "type": "DATE"
+    },
+    {
+      "text": "076 541 93 20",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 10,
+        "end": 17,
+        "text": "Bianchi",
+        "type": "PERSON"
+      },
+      {
+        "start": 23,
+        "end": 30,
+        "text": "Xiomara",
+        "type": "PERSON"
+      },
+      {
+        "start": 52,
+        "end": 56,
+        "text": "Coop",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 60,
+        "end": 70,
+        "text": "Bellinzona",
+        "type": "CITY"
+      },
+      {
+        "start": 90,
+        "end": 102,
+        "text": "Ivo Cattaneo",
+        "type": "PERSON"
+      },
+      {
+        "start": 218,
+        "end": 223,
+        "text": "06.11",
+        "type": "DATE"
+      },
+      {
+        "start": 282,
+        "end": 295,
+        "text": "076 541 93 20",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

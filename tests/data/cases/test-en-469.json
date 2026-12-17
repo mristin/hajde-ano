@@ -1,0 +1,83 @@
+{
+  "name": "test-en-469",
+  "description": "Short e-mail confirming a conciliation hearing, Gastro, English. Written by hand, all data is fictional.",
+  "documents": [
+    "Dear Ms Villanueva,\n\nThe Conciliation Authority for Labour Disputes of the Canton of Zug confirms your hearing on 8 October 2025 at 14:00, room 2.14, Aabachstrasse 1, Zug. Your case: SB-ZG 2025-311 against Café Rigiblick Zug AG. Please bring an ID.\n\nSecretariat"
+  ],
+  "expected": [
+    {
+      "text": "Villanueva",
+      "type": "PERSON"
+    },
+    {
+      "text": "Conciliation Authority for Labour Disputes of the Canton of Zug",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "8 October 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Aabachstrasse 1",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "Zug",
+      "type": "CITY"
+    },
+    {
+      "text": "SB-ZG 2025-311",
+      "type": "CASE_NUMBER"
+    },
+    {
+      "text": "Café Rigiblick Zug AG",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 8,
+        "end": 18,
+        "text": "Villanueva",
+        "type": "PERSON"
+      },
+      {
+        "start": 25,
+        "end": 88,
+        "text": "Conciliation Authority for Labour Disputes of the Canton of Zug",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 114,
+        "end": 128,
+        "text": "8 October 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 150,
+        "end": 165,
+        "text": "Aabachstrasse 1",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 167,
+        "end": 170,
+        "text": "Zug",
+        "type": "CITY"
+      },
+      {
+        "start": 183,
+        "end": 197,
+        "text": "SB-ZG 2025-311",
+        "type": "CASE_NUMBER"
+      },
+      {
+        "start": 206,
+        "end": 227,
+        "text": "Café Rigiblick Zug AG",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

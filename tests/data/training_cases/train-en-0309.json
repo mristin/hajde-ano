@@ -1,0 +1,109 @@
+{
+  "name": "train-en-0309",
+  "description": "E-mail of a British nanny asking about overtime and hours, English, domestic work. Written by hand, all data is fictional.",
+  "documents": [
+    "Subject: question about my hours\n\nHello,\n\nI found your address on the website of the Fachstelle Hausarbeit Genf. I am a nanny for two children in Cologny, employed directly by the parents since 2 January 2025 at CHF 4,100 per month. The contract says 45 hours but most weeks I work 55, because the father travels and the mother comes home after 8 pm. I also take the children to their grandparents in Nyon at weekends.\n\nIs this legal in Geneva? I don't want to lose the job, I just want to know my rights.\n\nBest wishes,\nHollie Pemberton\n07 Rue du Vieux-Port, 1223 Cologny"
+  ],
+  "expected": [
+    {
+      "text": "Fachstelle Hausarbeit Genf",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Cologny",
+      "type": "CITY"
+    },
+    {
+      "text": "2 January 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 4,100",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Nyon",
+      "type": "CITY"
+    },
+    {
+      "text": "Geneva",
+      "type": "CITY"
+    },
+    {
+      "text": "Hollie Pemberton",
+      "type": "PERSON"
+    },
+    {
+      "text": "07 Rue du Vieux-Port",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "1223",
+      "type": "POSTAL_CODE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 85,
+        "end": 111,
+        "text": "Fachstelle Hausarbeit Genf",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 146,
+        "end": 153,
+        "text": "Cologny",
+        "type": "CITY"
+      },
+      {
+        "start": 194,
+        "end": 208,
+        "text": "2 January 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 212,
+        "end": 221,
+        "text": "CHF 4,100",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 401,
+        "end": 405,
+        "text": "Nyon",
+        "type": "CITY"
+      },
+      {
+        "start": 437,
+        "end": 443,
+        "text": "Geneva",
+        "type": "CITY"
+      },
+      {
+        "start": 520,
+        "end": 536,
+        "text": "Hollie Pemberton",
+        "type": "PERSON"
+      },
+      {
+        "start": 537,
+        "end": 557,
+        "text": "07 Rue du Vieux-Port",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 559,
+        "end": 563,
+        "text": "1223",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 564,
+        "end": 571,
+        "text": "Cologny",
+        "type": "CITY"
+      }
+    ]
+  ]
+}

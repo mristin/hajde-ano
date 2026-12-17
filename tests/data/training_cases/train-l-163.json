@@ -1,0 +1,113 @@
+{
+  "name": "train-l-163",
+  "description": "Counsellor's checklist on minimum wage under NAV Hauswirtschaft for a housekeeper, short file note. Written by hand, all data is fictional.",
+  "documents": [
+    "Fall HW-2025-031 / Klientin: Lucineide Barbosa Teixeira, geb. 02.07.1976, AHV-Nr. 756.4417.2093.58\nArbeitgeberin: Frau Marianne Zollinger-Bänziger, Seestrasse 211, 8810 Horgen\nTätigkeit: Haushälterin, 32 Std./Woche, seit 01.03.2022\nLohn: CHF 3'150.– brutto\nNAV ZH: gelernt? nein, aber > 4 Jahre Erfahrung → Kategorie prüfen\nFerien: 4 Wochen gewährt, ab 50 Jahren? nein\nOffen: Lohnausweise 2022–2024 fehlen"
+  ],
+  "expected": [
+    {
+      "text": "HW-2025-031",
+      "type": "CASE_NUMBER"
+    },
+    {
+      "text": "Lucineide Barbosa Teixeira",
+      "type": "PERSON"
+    },
+    {
+      "text": "02.07.1976",
+      "type": "DATE_OF_BIRTH"
+    },
+    {
+      "text": "756.4417.2093.58",
+      "type": "SOCIAL_SECURITY_NUMBER"
+    },
+    {
+      "text": "Marianne Zollinger-Bänziger",
+      "type": "PERSON"
+    },
+    {
+      "text": "Seestrasse 211",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "8810",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Horgen",
+      "type": "CITY"
+    },
+    {
+      "text": "01.03.2022",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 3'150.–",
+      "type": "AMOUNT"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 5,
+        "end": 16,
+        "text": "HW-2025-031",
+        "type": "CASE_NUMBER"
+      },
+      {
+        "start": 29,
+        "end": 55,
+        "text": "Lucineide Barbosa Teixeira",
+        "type": "PERSON"
+      },
+      {
+        "start": 62,
+        "end": 72,
+        "text": "02.07.1976",
+        "type": "DATE_OF_BIRTH"
+      },
+      {
+        "start": 82,
+        "end": 98,
+        "text": "756.4417.2093.58",
+        "type": "SOCIAL_SECURITY_NUMBER"
+      },
+      {
+        "start": 119,
+        "end": 146,
+        "text": "Marianne Zollinger-Bänziger",
+        "type": "PERSON"
+      },
+      {
+        "start": 148,
+        "end": 162,
+        "text": "Seestrasse 211",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 164,
+        "end": 168,
+        "text": "8810",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 169,
+        "end": 175,
+        "text": "Horgen",
+        "type": "CITY"
+      },
+      {
+        "start": 221,
+        "end": 231,
+        "text": "01.03.2022",
+        "type": "DATE"
+      },
+      {
+        "start": 238,
+        "end": 249,
+        "text": "CHF 3'150.–",
+        "type": "AMOUNT"
+      }
+    ]
+  ]
+}

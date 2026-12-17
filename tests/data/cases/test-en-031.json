@@ -1,0 +1,156 @@
+{
+  "name": "test-en-031",
+  "description": "Demand letter for unpaid wages of a temporary banqueting waiter and agency reply, Gastro, English, two documents. Written by hand, all data is fictional.",
+  "documents": [
+    "Dear Sir or Madam,\n\nOur member Mr Thabo Mokoena-Graf was assigned by your agency to banquets at the Kongresshotel Bürgenstock Terrassen from 4 to 22 November 2024. He worked 104 hours at CHF 27.50 but was paid only for 78. The missing amount is CHF 715 gross plus holiday supplement.\n\nPlease pay by 15 January 2025.\n\nSyna, Rafael Bucher, Stans",
+    "Dear Mr Bucher,\n\nPersona Gastro Staffing AG pays exactly the hours confirmed by the client on the weekly report. For Mr Mokoena-Graf the hotel confirmed 78 hours. Please contact the hotel directly.\n\nBest regards\nJasmin Achermann, Branch Manager Lucerne"
+  ],
+  "expected": [
+    {
+      "text": "Thabo Mokoena-Graf",
+      "type": "PERSON"
+    },
+    {
+      "text": "Kongresshotel Bürgenstock Terrassen",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "4 to 22 November 2024",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 27.50",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 715",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "15 January 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Syna",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Rafael Bucher",
+      "type": "PERSON"
+    },
+    {
+      "text": "Stans",
+      "type": "CITY"
+    },
+    {
+      "text": "Bucher",
+      "type": "PERSON"
+    },
+    {
+      "text": "Persona Gastro Staffing AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Mokoena-Graf",
+      "type": "PERSON"
+    },
+    {
+      "text": "Jasmin Achermann",
+      "type": "PERSON"
+    },
+    {
+      "text": "Lucerne",
+      "type": "CITY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 34,
+        "end": 52,
+        "text": "Thabo Mokoena-Graf",
+        "type": "PERSON"
+      },
+      {
+        "start": 100,
+        "end": 135,
+        "text": "Kongresshotel Bürgenstock Terrassen",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 141,
+        "end": 162,
+        "text": "4 to 22 November 2024",
+        "type": "DATE"
+      },
+      {
+        "start": 187,
+        "end": 196,
+        "text": "CHF 27.50",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 245,
+        "end": 252,
+        "text": "CHF 715",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 299,
+        "end": 314,
+        "text": "15 January 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 317,
+        "end": 321,
+        "text": "Syna",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 323,
+        "end": 336,
+        "text": "Rafael Bucher",
+        "type": "PERSON"
+      },
+      {
+        "start": 338,
+        "end": 343,
+        "text": "Stans",
+        "type": "CITY"
+      }
+    ],
+    [
+      {
+        "start": 8,
+        "end": 14,
+        "text": "Bucher",
+        "type": "PERSON"
+      },
+      {
+        "start": 17,
+        "end": 43,
+        "text": "Persona Gastro Staffing AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 120,
+        "end": 132,
+        "text": "Mokoena-Graf",
+        "type": "PERSON"
+      },
+      {
+        "start": 212,
+        "end": 228,
+        "text": "Jasmin Achermann",
+        "type": "PERSON"
+      },
+      {
+        "start": 245,
+        "end": 252,
+        "text": "Lucerne",
+        "type": "CITY"
+      }
+    ]
+  ]
+}

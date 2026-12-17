@@ -1,0 +1,91 @@
+{
+  "name": "train-es-0713",
+  "description": "Short chat between colleagues about paternity leave at a hotel, Gastro, Spanish with Swiss German words. Written by hand, all data is fictional.",
+  "documents": [
+    "Kevin: oye mano te dieron los dias de papá??\nAlexis Ruiz: siii al final si, el chef Häfliger primero dijo q no pero la HR del Seehotel Bürgenblick le dijo q es ley\nKevin: q bien. cuantos?\nAlexis Ruiz: 10 dias, del 3.3 al 14.3, y la Ausgleichskasse paga el 80%\nKevin: buenísimo, yo pido tambien cuando nazca la mia en mayo jaja"
+  ],
+  "expected": [
+    {
+      "text": "Kevin",
+      "type": "PERSON"
+    },
+    {
+      "text": "Alexis Ruiz",
+      "type": "PERSON"
+    },
+    {
+      "text": "Häfliger",
+      "type": "PERSON"
+    },
+    {
+      "text": "Seehotel Bürgenblick",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "3.3",
+      "type": "DATE"
+    },
+    {
+      "text": "14.3",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 5,
+        "text": "Kevin",
+        "type": "PERSON"
+      },
+      {
+        "start": 45,
+        "end": 56,
+        "text": "Alexis Ruiz",
+        "type": "PERSON"
+      },
+      {
+        "start": 84,
+        "end": 92,
+        "text": "Häfliger",
+        "type": "PERSON"
+      },
+      {
+        "start": 126,
+        "end": 146,
+        "text": "Seehotel Bürgenblick",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 164,
+        "end": 169,
+        "text": "Kevin",
+        "type": "PERSON"
+      },
+      {
+        "start": 188,
+        "end": 199,
+        "text": "Alexis Ruiz",
+        "type": "PERSON"
+      },
+      {
+        "start": 214,
+        "end": 217,
+        "text": "3.3",
+        "type": "DATE"
+      },
+      {
+        "start": 221,
+        "end": 225,
+        "text": "14.3",
+        "type": "DATE"
+      },
+      {
+        "start": 260,
+        "end": 265,
+        "text": "Kevin",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

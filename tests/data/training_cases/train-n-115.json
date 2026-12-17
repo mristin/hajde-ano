@@ -1,0 +1,59 @@
+{
+  "name": "train-n-115",
+  "description": "SMS from the caretaker announcing the move-out inspection of a family's staff flat, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "Hauswart Rüegg, 08:12: Guten Morgen, Abnahme Wohnung Familie Gjoka morgen 14.11. um 10 Uhr. Bitte Backofen und Kühlschrank leer und sauber, Schlüssel alle mitbringen (4 Stück).\n\nAntwort 08:30: Guten morgen herr Rüegg, ok wir sind da. Mein mann arbeitet bis 14 uhr im Hotel, ich komme mit meine tochter. Gruss Mimoza"
+  ],
+  "expected": [
+    {
+      "text": "Rüegg",
+      "type": "PERSON"
+    },
+    {
+      "text": "Gjoka",
+      "type": "FAMILY"
+    },
+    {
+      "text": "14.11.",
+      "type": "DATE"
+    },
+    {
+      "text": "Mimoza",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 9,
+        "end": 14,
+        "text": "Rüegg",
+        "type": "PERSON"
+      },
+      {
+        "start": 61,
+        "end": 66,
+        "text": "Gjoka",
+        "type": "FAMILY"
+      },
+      {
+        "start": 74,
+        "end": 80,
+        "text": "14.11.",
+        "type": "DATE"
+      },
+      {
+        "start": 211,
+        "end": 216,
+        "text": "Rüegg",
+        "type": "PERSON"
+      },
+      {
+        "start": 309,
+        "end": 315,
+        "text": "Mimoza",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "name": "train-en-0214",
+  "description": "Delivery driver asks about holiday during sick leave, short e-mail, logistics, English. Written by hand, all data is fictional.",
+  "documents": [
+    "Subject: holidays and sick\n\nDear Mr Schwendimann,\nI am Conor Mulcahy, driver at Paketblitz Ostschweiz GmbH in Gossau. I was sick 3 weeks in July (pneumonia) exactly in my planned holidays 14.07.–01.08.2025. HR says the holidays are 'used'. I read in internet that sick days during holidays can be taken later. Is this right for Switzerland?\nThanks, Conor\n0041 79 340 17 66"
+  ],
+  "expected": [
+    {
+      "text": "Schwendimann",
+      "type": "PERSON"
+    },
+    {
+      "text": "Conor Mulcahy",
+      "type": "PERSON"
+    },
+    {
+      "text": "Paketblitz Ostschweiz GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Gossau",
+      "type": "CITY"
+    },
+    {
+      "text": "14.07.",
+      "type": "DATE"
+    },
+    {
+      "text": "01.08.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Conor",
+      "type": "PERSON"
+    },
+    {
+      "text": "0041 79 340 17 66",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 36,
+        "end": 48,
+        "text": "Schwendimann",
+        "type": "PERSON"
+      },
+      {
+        "start": 55,
+        "end": 68,
+        "text": "Conor Mulcahy",
+        "type": "PERSON"
+      },
+      {
+        "start": 80,
+        "end": 106,
+        "text": "Paketblitz Ostschweiz GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 110,
+        "end": 116,
+        "text": "Gossau",
+        "type": "CITY"
+      },
+      {
+        "start": 188,
+        "end": 194,
+        "text": "14.07.",
+        "type": "DATE"
+      },
+      {
+        "start": 195,
+        "end": 205,
+        "text": "01.08.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 349,
+        "end": 354,
+        "text": "Conor",
+        "type": "PERSON"
+      },
+      {
+        "start": 355,
+        "end": 372,
+        "text": "0041 79 340 17 66",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

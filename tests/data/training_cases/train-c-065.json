@@ -1,0 +1,83 @@
+{
+  "name": "train-c-065",
+  "description": "Waitress in Ticino dismissed after being seen talking to a union secretary, Gastro, Italian fragments. Written by hand, all data is fictional.",
+  "documents": [
+    "Sprachnachricht abgeschrieben:\n„Oi, Signora Pedrazzini, sono Larissa, Larissa Moura. Ich wollte nur sagen, heute der Chef vom Ristorante La Darsena in Tenero, il signor Gianini, hat mir die Kündigung gegeben, sofort, weil er hat gesehen ich habe mit Ihnen gesprochen vor dem Lokal am Mittwoch. Er hat gesagt ‚qui non voglio sindacalisti‘. Er hat mir den Brief gegeben, datiert 5 agosto 2025, Kündigung per fine settembre. Was kann ich machen? Obrigada.“"
+  ],
+  "expected": [
+    {
+      "text": "Pedrazzini",
+      "type": "PERSON"
+    },
+    {
+      "text": "Larissa",
+      "type": "PERSON"
+    },
+    {
+      "text": "Larissa Moura",
+      "type": "PERSON"
+    },
+    {
+      "text": "Ristorante La Darsena",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Tenero",
+      "type": "CITY"
+    },
+    {
+      "text": "Gianini",
+      "type": "PERSON"
+    },
+    {
+      "text": "5 agosto 2025",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 44,
+        "end": 54,
+        "text": "Pedrazzini",
+        "type": "PERSON"
+      },
+      {
+        "start": 61,
+        "end": 68,
+        "text": "Larissa",
+        "type": "PERSON"
+      },
+      {
+        "start": 70,
+        "end": 83,
+        "text": "Larissa Moura",
+        "type": "PERSON"
+      },
+      {
+        "start": 126,
+        "end": 147,
+        "text": "Ristorante La Darsena",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 151,
+        "end": 157,
+        "text": "Tenero",
+        "type": "CITY"
+      },
+      {
+        "start": 169,
+        "end": 176,
+        "text": "Gianini",
+        "type": "PERSON"
+      },
+      {
+        "start": 377,
+        "end": 390,
+        "text": "5 agosto 2025",
+        "type": "DATE"
+      }
+    ]
+  ]
+}

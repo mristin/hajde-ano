@@ -1,0 +1,159 @@
+{
+  "name": "test-es-201",
+  "description": "Cleaner slipped on wet floor, employer did not report accident to Suva, advice note in Spanish, Reinigung. Written by hand, all data is fictional.",
+  "documents": [
+    "Nota de asesoría – Unia Región Basilea, 04.02.2025\n\nAtendemos a la Sra. Itziar Garmendia Olaizola (española, permiso B), limpiadora en Brillantia Facility Services GmbH, que trabaja sobre todo en las oficinas de un cliente en la Aeschenvorstadt. El 14.01.2025 resbaló en un suelo recién fregado y se torció la muñeca derecha. Su jefe de equipo, el Sr. Dominik Wyss, le dijo que fuera al médico «por su cuenta» y que no hacía falta avisar a la Suva.\n\nLa Dra. le dio baja médica al 100 % hasta el 09.02.2025. Hasta hoy la empresa no ha enviado la declaración de accidente y en la nómina de enero faltan CHF 1'180.– .\n\nAcordado: enviamos hoy mismo una carta a Brillantia exigiendo la declaración de accidente a la Suva y el pago de las indemnizaciones diarias. La Sra. Garmendia trae el certificado médico y la nómina el próximo martes.\n\nTel. de la clienta: 078 614 22 90"
+  ],
+  "expected": [
+    {
+      "text": "Unia Región Basilea",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "04.02.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Itziar Garmendia Olaizola",
+      "type": "PERSON"
+    },
+    {
+      "text": "española",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Brillantia Facility Services GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Aeschenvorstadt",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "14.01.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Dominik Wyss",
+      "type": "PERSON"
+    },
+    {
+      "text": "Suva",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "09.02.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 1'180.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Brillantia",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Garmendia",
+      "type": "PERSON"
+    },
+    {
+      "text": "078 614 22 90",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 19,
+        "end": 38,
+        "text": "Unia Región Basilea",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 40,
+        "end": 50,
+        "text": "04.02.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 72,
+        "end": 97,
+        "text": "Itziar Garmendia Olaizola",
+        "type": "PERSON"
+      },
+      {
+        "start": 99,
+        "end": 107,
+        "text": "española",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 135,
+        "end": 168,
+        "text": "Brillantia Facility Services GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 229,
+        "end": 244,
+        "text": "Aeschenvorstadt",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 249,
+        "end": 259,
+        "text": "14.01.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 352,
+        "end": 364,
+        "text": "Dominik Wyss",
+        "type": "PERSON"
+      },
+      {
+        "start": 443,
+        "end": 447,
+        "text": "Suva",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 495,
+        "end": 505,
+        "text": "09.02.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 601,
+        "end": 612,
+        "text": "CHF 1'180.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 657,
+        "end": 667,
+        "text": "Brillantia",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 711,
+        "end": 715,
+        "text": "Suva",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 766,
+        "end": 775,
+        "text": "Garmendia",
+        "type": "PERSON"
+      },
+      {
+        "start": 855,
+        "end": 868,
+        "text": "078 614 22 90",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

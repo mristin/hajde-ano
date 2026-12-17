@@ -1,0 +1,172 @@
+{
+  "name": "train-es-0682-ch",
+  "description": "Electricity bill dispute because the meter belongs to the common laundry, e-mail exchange, tenancy, Spanish. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "Asunto: factura eléctrica imposible\nDe: Julian Echandia <julian.echandia@gmx.ch>\nPara: kundendienst@ewl-energie.ch\n\nBuenas tardes,\nsoy cliente n.º 600-318-772. La factura del 1.10.2024 es de CHF 684.15 por tres meses, para un estudio de 1 habitación donde vivo solo. Antes pagaba unos CHF 140.–. Creo que mi contador está conectado también a la lavandería del sótano. El administrador (Reuss Immo Verwaltung, Sr. Bachmann) dice que eso no es asunto suyo.\nDirección: Maihofstrasse 52, 6004 Lucerna.\n¿Pueden enviar un técnico?\nJulian Echandia",
+    "Grüezi Herr Echandia\nVielen Dank. Ein Techniker kommt am 22.10.2024 zwischen 8 und 12 Uhr. Sollte sich bestätigen, dass die Waschküche an Ihrem Zähler hängt, wird die Rechnung korrigiert und wir stellen die Differenz der Liegenschaftsverwaltung in Rechnung.\nFreundliche Grüsse\nSandra Gisler, Kundendienst"
+  ],
+  "expected": [
+    {
+      "text": "Julian Echandia",
+      "type": "PERSON"
+    },
+    {
+      "text": "julian.echandia@gmx.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "kundendienst@ewl-energie.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "600-318-772",
+      "type": "CUSTOMER_NUMBER"
+    },
+    {
+      "text": "1.10.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 684.15",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 140.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Reuss Immo Verwaltung",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Bachmann",
+      "type": "PERSON"
+    },
+    {
+      "text": "Maihofstrasse 52",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "6004",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Lucerna",
+      "type": "CITY"
+    },
+    {
+      "text": "Echandia",
+      "type": "PERSON"
+    },
+    {
+      "text": "22.10.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Sandra Gisler",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 40,
+        "end": 55,
+        "text": "Julian Echandia",
+        "type": "PERSON"
+      },
+      {
+        "start": 57,
+        "end": 79,
+        "text": "julian.echandia@gmx.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 87,
+        "end": 114,
+        "text": "kundendienst@ewl-energie.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 147,
+        "end": 158,
+        "text": "600-318-772",
+        "type": "CUSTOMER_NUMBER"
+      },
+      {
+        "start": 175,
+        "end": 184,
+        "text": "1.10.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 191,
+        "end": 201,
+        "text": "CHF 684.15",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 285,
+        "end": 294,
+        "text": "CHF 140.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 386,
+        "end": 407,
+        "text": "Reuss Immo Verwaltung",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 413,
+        "end": 421,
+        "text": "Bachmann",
+        "type": "PERSON"
+      },
+      {
+        "start": 466,
+        "end": 482,
+        "text": "Maihofstrasse 52",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 484,
+        "end": 488,
+        "text": "6004",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 489,
+        "end": 496,
+        "text": "Lucerna",
+        "type": "CITY"
+      },
+      {
+        "start": 525,
+        "end": 540,
+        "text": "Julian Echandia",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 12,
+        "end": 20,
+        "text": "Echandia",
+        "type": "PERSON"
+      },
+      {
+        "start": 57,
+        "end": 67,
+        "text": "22.10.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 277,
+        "end": 290,
+        "text": "Sandra Gisler",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

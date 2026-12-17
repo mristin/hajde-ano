@@ -1,0 +1,53 @@
+{
+  "name": "train-h-102",
+  "description": "SMS of an Airbnb cleaner to her boss in Geneva, French, imperfect. Written by hand, all data is fictional.",
+  "documents": [
+    "salut madame Joëlle c'est Nadège, je peux pas venir demain au studio rue de la Servette, ma fille est malade. Airbnb des gens arrivent à 15h?? Vous pouvez demander à Ilinca? Et vous me devez encore les 4 ménages de la semaine passée, 160 francs. merci"
+  ],
+  "expected": [
+    {
+      "text": "Joëlle",
+      "type": "PERSON"
+    },
+    {
+      "text": "Nadège",
+      "type": "PERSON"
+    },
+    {
+      "text": "Ilinca",
+      "type": "PERSON"
+    },
+    {
+      "text": "160 francs",
+      "type": "AMOUNT"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 13,
+        "end": 19,
+        "text": "Joëlle",
+        "type": "PERSON"
+      },
+      {
+        "start": 26,
+        "end": 32,
+        "text": "Nadège",
+        "type": "PERSON"
+      },
+      {
+        "start": 166,
+        "end": 172,
+        "text": "Ilinca",
+        "type": "PERSON"
+      },
+      {
+        "start": 234,
+        "end": 244,
+        "text": "160 francs",
+        "type": "AMOUNT"
+      }
+    ]
+  ]
+}

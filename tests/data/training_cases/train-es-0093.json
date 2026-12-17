@@ -1,0 +1,63 @@
+{
+  "name": "train-es-0093",
+  "description": "Short WhatsApp message from a cleaner to her team leader about overtime on Saturday, Reinigung, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Nayeli: Sr. Gjoni el sábado 14/06 me quedé hasta las 15 limpiando la cafetería de la Messe Basel, son 3 horas extra. Por favor apúntelas para que Basilisk Cleaning me las pague con el 25%. Gracias"
+  ],
+  "expected": [
+    {
+      "text": "Nayeli",
+      "type": "PERSON"
+    },
+    {
+      "text": "Gjoni",
+      "type": "PERSON"
+    },
+    {
+      "text": "14/06",
+      "type": "DATE"
+    },
+    {
+      "text": "Messe Basel",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Basilisk Cleaning",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 6,
+        "text": "Nayeli",
+        "type": "PERSON"
+      },
+      {
+        "start": 12,
+        "end": 17,
+        "text": "Gjoni",
+        "type": "PERSON"
+      },
+      {
+        "start": 28,
+        "end": 33,
+        "text": "14/06",
+        "type": "DATE"
+      },
+      {
+        "start": 85,
+        "end": 96,
+        "text": "Messe Basel",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 146,
+        "end": 163,
+        "text": "Basilisk Cleaning",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

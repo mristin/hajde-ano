@@ -1,0 +1,71 @@
+{
+  "name": "train-es-0221",
+  "description": "SMS exchange between a cleaner and her boss about a work accident with chemicals, Reinigung, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Sr. Lüthold, soy Gloria Insuasti. El producto de los baños me salpicó en el ojo en la escuela de Oberwinterthur. Estoy en el oculista. No puedo terminar el turno.\n\n— Lüthold: Gloria, hay que usar gafas, ya lo dije mil veces. Mañana a las 6 en el depósito igual.\n\nNo hay gafas en el carro desde hace un mes, Sr. Lüthold. El médico dice 3 días de baja. Por favor declare el accidente.\n\n— Lüthold: Ok mando la declaración. Trae el papel."
+  ],
+  "expected": [
+    {
+      "text": "Lüthold",
+      "type": "PERSON"
+    },
+    {
+      "text": "Gloria Insuasti",
+      "type": "PERSON"
+    },
+    {
+      "text": "Oberwinterthur",
+      "type": "CITY"
+    },
+    {
+      "text": "Gloria",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 4,
+        "end": 11,
+        "text": "Lüthold",
+        "type": "PERSON"
+      },
+      {
+        "start": 17,
+        "end": 32,
+        "text": "Gloria Insuasti",
+        "type": "PERSON"
+      },
+      {
+        "start": 97,
+        "end": 111,
+        "text": "Oberwinterthur",
+        "type": "CITY"
+      },
+      {
+        "start": 166,
+        "end": 173,
+        "text": "Lüthold",
+        "type": "PERSON"
+      },
+      {
+        "start": 175,
+        "end": 181,
+        "text": "Gloria",
+        "type": "PERSON"
+      },
+      {
+        "start": 311,
+        "end": 318,
+        "text": "Lüthold",
+        "type": "PERSON"
+      },
+      {
+        "start": 386,
+        "end": 393,
+        "text": "Lüthold",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

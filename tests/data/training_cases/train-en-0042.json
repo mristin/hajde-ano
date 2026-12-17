@@ -1,0 +1,53 @@
+{
+  "name": "train-en-0042",
+  "description": "Very short message from a dishwasher whose employer docks pay for being sick, Gastro, English. Written by hand, all data is fictional.",
+  "documents": [
+    "Dear Ms Zürcher, I was sick 4 days with doctor paper and Sushi Kaze Bern did not pay these days, minus 412.80 CHF. Is it right? Regards, Tenzin Norbu Gyaltsen"
+  ],
+  "expected": [
+    {
+      "text": "Zürcher",
+      "type": "PERSON"
+    },
+    {
+      "text": "Sushi Kaze Bern",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "412.80 CHF",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Tenzin Norbu Gyaltsen",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 8,
+        "end": 15,
+        "text": "Zürcher",
+        "type": "PERSON"
+      },
+      {
+        "start": 57,
+        "end": 72,
+        "text": "Sushi Kaze Bern",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 103,
+        "end": 113,
+        "text": "412.80 CHF",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 137,
+        "end": 158,
+        "text": "Tenzin Norbu Gyaltsen",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

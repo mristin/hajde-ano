@@ -1,0 +1,125 @@
+{
+  "name": "train-es-0877-ch",
+  "description": "Ski patrol employee from Argentina asks about accident insurance after a fall, WhatsApp, ski resort, Spanish. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "[03.03.2025, 19:12] Nahuel: buenas Estefi, te molesto. hoy me caí en la pista Lauberhorn haciendo el control y me torcí la rodilla\n[03.03.2025, 19:13] Nahuel: la Jungfrau Pistendienst AG dice que como era mi hora de pausa no es accidente de trabajo\n[03.03.2025, 19:20] Estefania: Uff, lo siento. Pero aunque sea fuera del trabajo, si trabajas más de 8 horas por semana estás asegurado igual contra accidentes no profesionales. Pide que lo declaren a la aseguradora\n[03.03.2025, 19:21] Nahuel: la aseguradora es la Helvetia creo\n[03.03.2025, 19:22] Estefania: Ok. Ve al médico en Interlaken mañana y guarda todo"
+  ],
+  "expected": [
+    {
+      "text": "03.03.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Nahuel",
+      "type": "PERSON"
+    },
+    {
+      "text": "Estefi",
+      "type": "PERSON"
+    },
+    {
+      "text": "Jungfrau Pistendienst AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Estefania",
+      "type": "PERSON"
+    },
+    {
+      "text": "Helvetia",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Interlaken",
+      "type": "CITY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 1,
+        "end": 11,
+        "text": "03.03.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 20,
+        "end": 26,
+        "text": "Nahuel",
+        "type": "PERSON"
+      },
+      {
+        "start": 35,
+        "end": 41,
+        "text": "Estefi",
+        "type": "PERSON"
+      },
+      {
+        "start": 132,
+        "end": 142,
+        "text": "03.03.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 151,
+        "end": 157,
+        "text": "Nahuel",
+        "type": "PERSON"
+      },
+      {
+        "start": 162,
+        "end": 186,
+        "text": "Jungfrau Pistendienst AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 250,
+        "end": 260,
+        "text": "03.03.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 269,
+        "end": 278,
+        "text": "Estefania",
+        "type": "PERSON"
+      },
+      {
+        "start": 466,
+        "end": 476,
+        "text": "03.03.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 485,
+        "end": 491,
+        "text": "Nahuel",
+        "type": "PERSON"
+      },
+      {
+        "start": 514,
+        "end": 522,
+        "text": "Helvetia",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 529,
+        "end": 539,
+        "text": "03.03.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 548,
+        "end": 557,
+        "text": "Estefania",
+        "type": "PERSON"
+      },
+      {
+        "start": 579,
+        "end": 589,
+        "text": "Interlaken",
+        "type": "CITY"
+      }
+    ]
+  ]
+}

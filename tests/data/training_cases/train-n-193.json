@@ -1,0 +1,259 @@
+{
+  "name": "train-n-193",
+  "description": "Three documents: notice of defects, deposit confirmation from bank, and conciliation summons, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "Einschreiben – Mängelrüge mit Fristansetzung\n\nSehr geehrter Herr Odermatt\n\nIm Personalzimmer Nr. 11 des Hotels Lopperblick, das ich seit 1. Dezember 2023 bewohne, ist der Radiator defekt und das Fenster undicht. Ich setze Ihnen eine Frist bis 31.10.2024. Sonst werde ich den Mietzins von CHF 540.– hinterlegen.\n\nStans, 30.09.2024\nJavad Rezaei-Tabrizi",
+    "Nidwaldner Kantonalbank\nBestätigung Hinterlegung Mietzins\n\nHinterleger: Javad Rezaei-Tabrizi, Stans\nVermieter: Hotel Lopperblick AG, Achereggstrasse 5, 6362 Stansstad\nBetrag: CHF 540.– (Mietzins November 2024)\nEinzahlung: 01.11.2024\nHinterlegungskonto: 42-118.776.3",
+    "Schlichtungsbehörde Nidwalden\nVorladung zur Schlichtungsverhandlung\n\nVerfahren SB 2024 / 317, Rezaei gegen Hotel Lopperblick AG\nVerhandlung: Donnerstag, 9. Januar 2025, 14.00 Uhr, Rathausplatz 1, Stans"
+  ],
+  "expected": [
+    {
+      "text": "Odermatt",
+      "type": "PERSON"
+    },
+    {
+      "text": "Hotels Lopperblick",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "1. Dezember 2023",
+      "type": "DATE"
+    },
+    {
+      "text": "31.10.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 540.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Stans",
+      "type": "CITY"
+    },
+    {
+      "text": "30.09.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Javad Rezaei-Tabrizi",
+      "type": "PERSON"
+    },
+    {
+      "text": "Nidwaldner Kantonalbank",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Hotel Lopperblick AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Achereggstrasse 5",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "6362",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Stansstad",
+      "type": "CITY"
+    },
+    {
+      "text": "November 2024",
+      "type": "DATE"
+    },
+    {
+      "text": "01.11.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "42-118.776.3",
+      "type": "CUSTOMER_NUMBER"
+    },
+    {
+      "text": "Schlichtungsbehörde Nidwalden",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "SB 2024 / 317",
+      "type": "CASE_NUMBER"
+    },
+    {
+      "text": "Rezaei",
+      "type": "PERSON"
+    },
+    {
+      "text": "9. Januar 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Rathausplatz 1",
+      "type": "ADDRESS"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 65,
+        "end": 73,
+        "text": "Odermatt",
+        "type": "PERSON"
+      },
+      {
+        "start": 104,
+        "end": 122,
+        "text": "Hotels Lopperblick",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 137,
+        "end": 153,
+        "text": "1. Dezember 2023",
+        "type": "DATE"
+      },
+      {
+        "start": 243,
+        "end": 253,
+        "text": "31.10.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 288,
+        "end": 297,
+        "text": "CHF 540.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 312,
+        "end": 317,
+        "text": "Stans",
+        "type": "CITY"
+      },
+      {
+        "start": 319,
+        "end": 329,
+        "text": "30.09.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 330,
+        "end": 350,
+        "text": "Javad Rezaei-Tabrizi",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 0,
+        "end": 23,
+        "text": "Nidwaldner Kantonalbank",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 72,
+        "end": 92,
+        "text": "Javad Rezaei-Tabrizi",
+        "type": "PERSON"
+      },
+      {
+        "start": 94,
+        "end": 99,
+        "text": "Stans",
+        "type": "CITY"
+      },
+      {
+        "start": 111,
+        "end": 131,
+        "text": "Hotel Lopperblick AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 133,
+        "end": 150,
+        "text": "Achereggstrasse 5",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 152,
+        "end": 156,
+        "text": "6362",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 157,
+        "end": 166,
+        "text": "Stansstad",
+        "type": "CITY"
+      },
+      {
+        "start": 175,
+        "end": 184,
+        "text": "CHF 540.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 195,
+        "end": 208,
+        "text": "November 2024",
+        "type": "DATE"
+      },
+      {
+        "start": 222,
+        "end": 232,
+        "text": "01.11.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 253,
+        "end": 265,
+        "text": "42-118.776.3",
+        "type": "CUSTOMER_NUMBER"
+      }
+    ],
+    [
+      {
+        "start": 0,
+        "end": 29,
+        "text": "Schlichtungsbehörde Nidwalden",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 79,
+        "end": 92,
+        "text": "SB 2024 / 317",
+        "type": "CASE_NUMBER"
+      },
+      {
+        "start": 94,
+        "end": 100,
+        "text": "Rezaei",
+        "type": "PERSON"
+      },
+      {
+        "start": 107,
+        "end": 127,
+        "text": "Hotel Lopperblick AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 153,
+        "end": 167,
+        "text": "9. Januar 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 180,
+        "end": 194,
+        "text": "Rathausplatz 1",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 196,
+        "end": 201,
+        "text": "Stans",
+        "type": "CITY"
+      }
+    ]
+  ]
+}

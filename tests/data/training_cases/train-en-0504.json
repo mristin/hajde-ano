@@ -1,0 +1,93 @@
+{
+  "name": "train-en-0504",
+  "description": "Holiday pay not included in hourly wage, dishwasher, short e-mail, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "From: Rahul Bhattacharjee <rahul.bhatta88@gmx.ch>\nTo: info@gastrosocial-beratung.ch\nDate: 02.10.2024\n\nHello,\nI work as dishwasher on hourly wage at Zunfthaus zur Saffran in Basel, CHF 21.50 per hour. On my payslip there is no line for holiday pay (Ferienentschädigung). My colleague says it must be 8.33 %. I worked 1'240 hours since March. Can you check this? I can send the payslips.\nThank you, Rahul"
+  ],
+  "expected": [
+    {
+      "text": "Rahul Bhattacharjee",
+      "type": "PERSON"
+    },
+    {
+      "text": "rahul.bhatta88@gmx.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "info@gastrosocial-beratung.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "02.10.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Zunfthaus zur Saffran",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Basel",
+      "type": "CITY"
+    },
+    {
+      "text": "CHF 21.50",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Rahul",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 6,
+        "end": 25,
+        "text": "Rahul Bhattacharjee",
+        "type": "PERSON"
+      },
+      {
+        "start": 27,
+        "end": 48,
+        "text": "rahul.bhatta88@gmx.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 54,
+        "end": 83,
+        "text": "info@gastrosocial-beratung.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 90,
+        "end": 100,
+        "text": "02.10.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 148,
+        "end": 169,
+        "text": "Zunfthaus zur Saffran",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 173,
+        "end": 178,
+        "text": "Basel",
+        "type": "CITY"
+      },
+      {
+        "start": 180,
+        "end": 189,
+        "text": "CHF 21.50",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 397,
+        "end": 402,
+        "text": "Rahul",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

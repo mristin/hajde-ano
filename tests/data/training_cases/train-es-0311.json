@@ -1,0 +1,178 @@
+{
+  "name": "train-es-0311",
+  "description": "Payslip dispute of a home-care assistant, union e-mail and agency reply, care work, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "De: Rubén Altamirano <r.altamirano@syna.ch>\nPara: personal@vivaheim-pflege.ch\nFecha: 04.06.2025\nAsunto: Sra. Nayeli Cortés Bautista – nómina de mayo\n\nBuenos días:\n\nNuestra afiliada, la Sra. Nayeli Cortés Bautista (n.º de personal 20417), nos ha mostrado su nómina de mayo de 2025. Se le pagaron 96 horas, aunque según su propio registro trabajó 118 horas en los domicilios de sus clientes en St. Gallen y Gossau. Tampoco se pagaron los trayectos entre clientes.\n\nLes pedimos que corrijan la nómina y paguen la diferencia, que estimamos en CHF 640.–, antes del 20.06.2025.\n\nSaludos cordiales,\nRubén Altamirano, Syna St. Gallen",
+    "Antwort übersetzt: Estimado Sr. Altamirano, solo se pagan las horas confirmadas en la aplicación de la empresa. La Sra. Cortés no registró 22 horas. Saludos, Vivaheim Pflege & Betreuung AG, Daniela Kobelt"
+  ],
+  "expected": [
+    {
+      "text": "Rubén Altamirano",
+      "type": "PERSON"
+    },
+    {
+      "text": "r.altamirano@syna.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "personal@vivaheim-pflege.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "04.06.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Nayeli Cortés Bautista",
+      "type": "PERSON"
+    },
+    {
+      "text": "20417",
+      "type": "CUSTOMER_NUMBER"
+    },
+    {
+      "text": "St. Gallen",
+      "type": "CITY"
+    },
+    {
+      "text": "Gossau",
+      "type": "CITY"
+    },
+    {
+      "text": "CHF 640.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "20.06.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Syna St. Gallen",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Altamirano",
+      "type": "PERSON"
+    },
+    {
+      "text": "Cortés",
+      "type": "PERSON"
+    },
+    {
+      "text": "Vivaheim Pflege & Betreuung AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Daniela Kobelt",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 4,
+        "end": 20,
+        "text": "Rubén Altamirano",
+        "type": "PERSON"
+      },
+      {
+        "start": 22,
+        "end": 42,
+        "text": "r.altamirano@syna.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 50,
+        "end": 77,
+        "text": "personal@vivaheim-pflege.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 85,
+        "end": 95,
+        "text": "04.06.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 109,
+        "end": 131,
+        "text": "Nayeli Cortés Bautista",
+        "type": "PERSON"
+      },
+      {
+        "start": 190,
+        "end": 212,
+        "text": "Nayeli Cortés Bautista",
+        "type": "PERSON"
+      },
+      {
+        "start": 230,
+        "end": 235,
+        "text": "20417",
+        "type": "CUSTOMER_NUMBER"
+      },
+      {
+        "start": 392,
+        "end": 402,
+        "text": "St. Gallen",
+        "type": "CITY"
+      },
+      {
+        "start": 405,
+        "end": 411,
+        "text": "Gossau",
+        "type": "CITY"
+      },
+      {
+        "start": 539,
+        "end": 548,
+        "text": "CHF 640.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 560,
+        "end": 570,
+        "text": "20.06.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 592,
+        "end": 608,
+        "text": "Rubén Altamirano",
+        "type": "PERSON"
+      },
+      {
+        "start": 610,
+        "end": 625,
+        "text": "Syna St. Gallen",
+        "type": "ORGANIZATION"
+      }
+    ],
+    [
+      {
+        "start": 32,
+        "end": 42,
+        "text": "Altamirano",
+        "type": "PERSON"
+      },
+      {
+        "start": 120,
+        "end": 126,
+        "text": "Cortés",
+        "type": "PERSON"
+      },
+      {
+        "start": 158,
+        "end": 188,
+        "text": "Vivaheim Pflege & Betreuung AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 190,
+        "end": 204,
+        "text": "Daniela Kobelt",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "name": "train-es-0206",
+  "description": "Short SMS from a cleaner reporting sick to her supervisor, Reinigung, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Hola Sra. Kälberer, soy Mabel Ticona. Hoy 08.01. no puedo ir a la Migros de Wallisellen, tengo fiebre 39. Mañana llevo el certificado. Perdón."
+  ],
+  "expected": [
+    {
+      "text": "Kälberer",
+      "type": "PERSON"
+    },
+    {
+      "text": "Mabel Ticona",
+      "type": "PERSON"
+    },
+    {
+      "text": "08.01.",
+      "type": "DATE"
+    },
+    {
+      "text": "Wallisellen",
+      "type": "CITY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 10,
+        "end": 18,
+        "text": "Kälberer",
+        "type": "PERSON"
+      },
+      {
+        "start": 24,
+        "end": 36,
+        "text": "Mabel Ticona",
+        "type": "PERSON"
+      },
+      {
+        "start": 42,
+        "end": 48,
+        "text": "08.01.",
+        "type": "DATE"
+      },
+      {
+        "start": 76,
+        "end": 87,
+        "text": "Wallisellen",
+        "type": "CITY"
+      }
+    ]
+  ]
+}

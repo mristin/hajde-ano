@@ -1,0 +1,115 @@
+{
+  "name": "train-en-0303",
+  "description": "WhatsApp chat of a nanny with her employer about cancelled hours, English, domestic work. Written by hand, all data is fictional.",
+  "documents": [
+    "[07.04.25, 06:52] Mme Delacrétaz: Hi Grace, no need to come today, Léonie has a fever and I stay home\n[07.04.25, 06:58] Grace Nyaboke: ok madam. but this is the third time this month. will you pay the day?\n[07.04.25, 07:15] Mme Delacrétaz: We pay the hours you work, that was always clear\n[07.04.25, 07:19] Grace Nyaboke: the contract says 25 hours per week fixed. i need the money for my rent\n[07.04.25, 09:40] Mme Delacrétaz: Let's talk Friday. Sandrine"
+  ],
+  "expected": [
+    {
+      "text": "Delacrétaz",
+      "type": "PERSON"
+    },
+    {
+      "text": "Grace",
+      "type": "PERSON"
+    },
+    {
+      "text": "Léonie",
+      "type": "PERSON"
+    },
+    {
+      "text": "Grace Nyaboke",
+      "type": "PERSON"
+    },
+    {
+      "text": "Sandrine",
+      "type": "PERSON"
+    },
+    {
+      "text": "07.04.25",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 1,
+        "end": 9,
+        "text": "07.04.25",
+        "type": "DATE"
+      },
+      {
+        "start": 22,
+        "end": 32,
+        "text": "Delacrétaz",
+        "type": "PERSON"
+      },
+      {
+        "start": 37,
+        "end": 42,
+        "text": "Grace",
+        "type": "PERSON"
+      },
+      {
+        "start": 67,
+        "end": 73,
+        "text": "Léonie",
+        "type": "PERSON"
+      },
+      {
+        "start": 103,
+        "end": 111,
+        "text": "07.04.25",
+        "type": "DATE"
+      },
+      {
+        "start": 120,
+        "end": 133,
+        "text": "Grace Nyaboke",
+        "type": "PERSON"
+      },
+      {
+        "start": 207,
+        "end": 215,
+        "text": "07.04.25",
+        "type": "DATE"
+      },
+      {
+        "start": 228,
+        "end": 238,
+        "text": "Delacrétaz",
+        "type": "PERSON"
+      },
+      {
+        "start": 290,
+        "end": 298,
+        "text": "07.04.25",
+        "type": "DATE"
+      },
+      {
+        "start": 307,
+        "end": 320,
+        "text": "Grace Nyaboke",
+        "type": "PERSON"
+      },
+      {
+        "start": 395,
+        "end": 403,
+        "text": "07.04.25",
+        "type": "DATE"
+      },
+      {
+        "start": 416,
+        "end": 426,
+        "text": "Delacrétaz",
+        "type": "PERSON"
+      },
+      {
+        "start": 447,
+        "end": 455,
+        "text": "Sandrine",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "name": "train-l-192-ch",
+  "description": "Chalet cleaner in Verbier paid per chalet, French complaint letter by worker. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "Madame, Monsieur,\n\nJe travaille pour Mme Danièle Vouillamoz qui loue trois chalets à Verbier. Je fais le ménage le samedi entre les locations. Elle me paie 120 francs par chalet, mais il faut souvent 7 ou 8 heures pour un chalet. Je n'ai pas de contrat, pas de fiche de salaire. Le 4 janvier 2025 elle m'a dit de ne plus venir parce que j'ai demandé un contrat.\n\nJe suis portugaise, permis B, j'habite à Le Châble, Route de Médières 6.\n\nMerci de m'aider.\nLucia Marques Pimentel\n079 573 22 81"
+  ],
+  "expected": [
+    {
+      "text": "Danièle Vouillamoz",
+      "type": "PERSON"
+    },
+    {
+      "text": "Verbier",
+      "type": "CITY"
+    },
+    {
+      "text": "120 francs",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "4 janvier 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "portugaise",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Le Châble",
+      "type": "CITY"
+    },
+    {
+      "text": "Route de Médières 6",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "Lucia Marques Pimentel",
+      "type": "PERSON"
+    },
+    {
+      "text": "079 573 22 81",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 41,
+        "end": 59,
+        "text": "Danièle Vouillamoz",
+        "type": "PERSON"
+      },
+      {
+        "start": 85,
+        "end": 92,
+        "text": "Verbier",
+        "type": "CITY"
+      },
+      {
+        "start": 156,
+        "end": 166,
+        "text": "120 francs",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 282,
+        "end": 296,
+        "text": "4 janvier 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 371,
+        "end": 381,
+        "text": "portugaise",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 404,
+        "end": 413,
+        "text": "Le Châble",
+        "type": "CITY"
+      },
+      {
+        "start": 415,
+        "end": 434,
+        "text": "Route de Médières 6",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 455,
+        "end": 477,
+        "text": "Lucia Marques Pimentel",
+        "type": "PERSON"
+      },
+      {
+        "start": 478,
+        "end": 491,
+        "text": "079 573 22 81",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

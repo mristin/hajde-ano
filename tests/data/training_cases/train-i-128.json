@@ -1,0 +1,105 @@
+{
+  "name": "train-i-128",
+  "description": "Self-written letter in imperfect German by a cook to the IV office asking about retraining, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "Sehr geehrte Herr Brändli\n\nIch bin Sabri Osmani, Dossier 756.1827.4460.39. Sie haben mir geschrieben ich muss sagen was ich will lernen für Umschulung. Ich bin 23 Jahre Koch gewesen, Pizzeria Da Gino in Schaffhausen und vorher Kosovo. Jetzt mit dem Rücken kann ich nicht mehr stehen lange.\n\nIch möchte gern etwas mit Computer oder Büro für Lager, mein Neffe arbeitet bei Logistik und sagt es gibt Kurs. Aber mein Deutsch ist nicht so gut für schreiben, vielleicht zuerst Deutschkurs?\n\nIch habe auch Frage, wer bezahlt in der Zeit, die IV oder die Arbeitslosenkasse? Ich habe noch 2 Kinder in Schule.\n\nMit freundliche Grüsse\nSabri Osmani\nMühlentalstrasse 77, 8200 Schaffhausen"
+  ],
+  "expected": [
+    {
+      "text": "Brändli",
+      "type": "PERSON"
+    },
+    {
+      "text": "Sabri Osmani",
+      "type": "PERSON"
+    },
+    {
+      "text": "756.1827.4460.39",
+      "type": "SOCIAL_SECURITY_NUMBER"
+    },
+    {
+      "text": "Pizzeria Da Gino",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Schaffhausen",
+      "type": "CITY"
+    },
+    {
+      "text": "Kosovo",
+      "type": "COUNTRY"
+    },
+    {
+      "text": "Mühlentalstrasse 77",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "8200",
+      "type": "POSTAL_CODE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 18,
+        "end": 25,
+        "text": "Brändli",
+        "type": "PERSON"
+      },
+      {
+        "start": 35,
+        "end": 47,
+        "text": "Sabri Osmani",
+        "type": "PERSON"
+      },
+      {
+        "start": 57,
+        "end": 73,
+        "text": "756.1827.4460.39",
+        "type": "SOCIAL_SECURITY_NUMBER"
+      },
+      {
+        "start": 183,
+        "end": 199,
+        "text": "Pizzeria Da Gino",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 203,
+        "end": 215,
+        "text": "Schaffhausen",
+        "type": "CITY"
+      },
+      {
+        "start": 227,
+        "end": 233,
+        "text": "Kosovo",
+        "type": "COUNTRY"
+      },
+      {
+        "start": 624,
+        "end": 636,
+        "text": "Sabri Osmani",
+        "type": "PERSON"
+      },
+      {
+        "start": 637,
+        "end": 656,
+        "text": "Mühlentalstrasse 77",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 658,
+        "end": 662,
+        "text": "8200",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 663,
+        "end": 675,
+        "text": "Schaffhausen",
+        "type": "CITY"
+      }
+    ]
+  ]
+}

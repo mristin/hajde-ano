@@ -1,0 +1,262 @@
+{
+  "name": "test-es-495-ch",
+  "description": "Claim letter from a lawyer and employer's counter-claim in debt collection, cleaning, Spanish translation. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "Avocate Léa Vuilleumier\nAvenue de la Gare 10, 1950 Sion\n\nSion, 4 de septiembre de 2025\n\nA: Valais Propreté Express Sàrl, Sr. Gérald Fournier-Bonvin\nRue de l'Industrie 22, 1950 Sion\n\nAsunto: Sra. Noemi Abarca Toledo\n\nMi clienta trabajó para ustedes como limpiadora en Crans-Montana durante la temporada de invierno, del 15.12.2024 al 15.04.2025. Les reclamo CHF 2'760.– de horas de desplazamiento no pagadas entre Sion y las estaciones. Plazo: 19.09.2025. Si no, me dirigiré a la Commission cantonale de conciliation en matière de travail.\n\nLéa Vuilleumier",
+    "Respuesta de Valais Propreté Express Sàrl, 15.09.2025 (traducción): Rechazamos la reclamación. Además hemos iniciado una poursuite contra la Sra. Abarca por CHF 380.– por un uniforme no devuelto (Office des poursuites de Sion, n.º 25-14417). G. Fournier-Bonvin"
+  ],
+  "expected": [
+    {
+      "text": "Léa Vuilleumier",
+      "type": "PERSON"
+    },
+    {
+      "text": "Avenue de la Gare 10",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "1950",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Sion",
+      "type": "CITY"
+    },
+    {
+      "text": "4 de septiembre de 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Valais Propreté Express Sàrl",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Gérald Fournier-Bonvin",
+      "type": "PERSON"
+    },
+    {
+      "text": "Rue de l'Industrie 22",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "Noemi Abarca Toledo",
+      "type": "PERSON"
+    },
+    {
+      "text": "Crans-Montana",
+      "type": "CITY"
+    },
+    {
+      "text": "15.12.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "15.04.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 2'760.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "19.09.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Commission cantonale de conciliation en matière de travail",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "15.09.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Abarca",
+      "type": "PERSON"
+    },
+    {
+      "text": "CHF 380.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Office des poursuites de Sion",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "25-14417",
+      "type": "DEBT_COLLECTION_REF"
+    },
+    {
+      "text": "G. Fournier-Bonvin",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 8,
+        "end": 23,
+        "text": "Léa Vuilleumier",
+        "type": "PERSON"
+      },
+      {
+        "start": 24,
+        "end": 44,
+        "text": "Avenue de la Gare 10",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 46,
+        "end": 50,
+        "text": "1950",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 51,
+        "end": 55,
+        "text": "Sion",
+        "type": "CITY"
+      },
+      {
+        "start": 57,
+        "end": 61,
+        "text": "Sion",
+        "type": "CITY"
+      },
+      {
+        "start": 63,
+        "end": 86,
+        "text": "4 de septiembre de 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 91,
+        "end": 119,
+        "text": "Valais Propreté Express Sàrl",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 125,
+        "end": 147,
+        "text": "Gérald Fournier-Bonvin",
+        "type": "PERSON"
+      },
+      {
+        "start": 148,
+        "end": 169,
+        "text": "Rue de l'Industrie 22",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 171,
+        "end": 175,
+        "text": "1950",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 176,
+        "end": 180,
+        "text": "Sion",
+        "type": "CITY"
+      },
+      {
+        "start": 195,
+        "end": 214,
+        "text": "Noemi Abarca Toledo",
+        "type": "PERSON"
+      },
+      {
+        "start": 267,
+        "end": 280,
+        "text": "Crans-Montana",
+        "type": "CITY"
+      },
+      {
+        "start": 319,
+        "end": 329,
+        "text": "15.12.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 333,
+        "end": 343,
+        "text": "15.04.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 357,
+        "end": 368,
+        "text": "CHF 2'760.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 413,
+        "end": 417,
+        "text": "Sion",
+        "type": "CITY"
+      },
+      {
+        "start": 443,
+        "end": 453,
+        "text": "19.09.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 479,
+        "end": 537,
+        "text": "Commission cantonale de conciliation en matière de travail",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 540,
+        "end": 555,
+        "text": "Léa Vuilleumier",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 13,
+        "end": 41,
+        "text": "Valais Propreté Express Sàrl",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 43,
+        "end": 53,
+        "text": "15.09.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 146,
+        "end": 152,
+        "text": "Abarca",
+        "type": "PERSON"
+      },
+      {
+        "start": 157,
+        "end": 166,
+        "text": "CHF 380.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 196,
+        "end": 225,
+        "text": "Office des poursuites de Sion",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 231,
+        "end": 239,
+        "text": "25-14417",
+        "type": "DEBT_COLLECTION_REF"
+      },
+      {
+        "start": 242,
+        "end": 260,
+        "text": "G. Fournier-Bonvin",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

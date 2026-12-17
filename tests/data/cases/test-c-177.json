@@ -1,0 +1,172 @@
+{
+  "name": "test-c-177",
+  "description": "Dishwasher's own hour log ignored because the time clock was broken, Gastro, Crans-Montana, French. Written by hand, all data is fictional.",
+  "documents": [
+    "[12/01/2026 23:40] Wascar: chef, je fini 23h40, plonge seul ce soir. les heures en plus vous notez?\n[12/01/2026 23:52] Chef Gilles: Oui oui, on verra à la fin du mois.\n[31/01/2026 18:05] Wascar: chef, la fiche de janvier montre 182 heures, moi j'ai 241 dans mon carnet\n[31/01/2026 18:30] Chef Gilles: Ton carnet ne compte pas. C'est la pointeuse qui compte.\n[31/01/2026 18:31] Wascar: mais la pointeuse est cassée depuis noël!!",
+    "Note, Unia Sierre: Wascar Ozuna Familia, dominicain, plongeur au restaurant Le Grenier à Crans-Montana; chef de cuisine Gilles Pitteloud. Quand l'employeur ne tient pas de décompte fiable, les notes personnelles du travailleur peuvent servir de preuve. Demander le relevé de la pointeuse et les plannings de janvier 2026."
+  ],
+  "expected": [
+    {
+      "text": "12/01/2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Wascar",
+      "type": "PERSON"
+    },
+    {
+      "text": "Gilles",
+      "type": "PERSON"
+    },
+    {
+      "text": "31/01/2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Unia",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Sierre",
+      "type": "CITY"
+    },
+    {
+      "text": "Wascar Ozuna Familia",
+      "type": "PERSON"
+    },
+    {
+      "text": "dominicain",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Le Grenier",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Crans-Montana",
+      "type": "CITY"
+    },
+    {
+      "text": "Gilles Pitteloud",
+      "type": "PERSON"
+    },
+    {
+      "text": "janvier 2026",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 1,
+        "end": 11,
+        "text": "12/01/2026",
+        "type": "DATE"
+      },
+      {
+        "start": 19,
+        "end": 25,
+        "text": "Wascar",
+        "type": "PERSON"
+      },
+      {
+        "start": 101,
+        "end": 111,
+        "text": "12/01/2026",
+        "type": "DATE"
+      },
+      {
+        "start": 124,
+        "end": 130,
+        "text": "Gilles",
+        "type": "PERSON"
+      },
+      {
+        "start": 169,
+        "end": 179,
+        "text": "31/01/2026",
+        "type": "DATE"
+      },
+      {
+        "start": 187,
+        "end": 193,
+        "text": "Wascar",
+        "type": "PERSON"
+      },
+      {
+        "start": 270,
+        "end": 280,
+        "text": "31/01/2026",
+        "type": "DATE"
+      },
+      {
+        "start": 293,
+        "end": 299,
+        "text": "Gilles",
+        "type": "PERSON"
+      },
+      {
+        "start": 359,
+        "end": 369,
+        "text": "31/01/2026",
+        "type": "DATE"
+      },
+      {
+        "start": 377,
+        "end": 383,
+        "text": "Wascar",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 6,
+        "end": 10,
+        "text": "Unia",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 11,
+        "end": 17,
+        "text": "Sierre",
+        "type": "CITY"
+      },
+      {
+        "start": 19,
+        "end": 39,
+        "text": "Wascar Ozuna Familia",
+        "type": "PERSON"
+      },
+      {
+        "start": 41,
+        "end": 51,
+        "text": "dominicain",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 76,
+        "end": 86,
+        "text": "Le Grenier",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 89,
+        "end": 102,
+        "text": "Crans-Montana",
+        "type": "CITY"
+      },
+      {
+        "start": 120,
+        "end": 136,
+        "text": "Gilles Pitteloud",
+        "type": "PERSON"
+      },
+      {
+        "start": 308,
+        "end": 320,
+        "text": "janvier 2026",
+        "type": "DATE"
+      }
+    ]
+  ]
+}

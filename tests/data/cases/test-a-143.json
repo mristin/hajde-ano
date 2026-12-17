@@ -1,0 +1,139 @@
+{
+  "name": "test-a-143",
+  "description": "Temp warehouse worker's assignment ended by SMS the day after he called in sick, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "Von: Prakash Balachandran <prakash.b@example.ch>\nAn: Syna Zürich\nDatum: 08.04.2026\nBetreff: Einsatz beendet wegen Krankheit\n\nGuten Tag\n\nIch arbeite seit dem 5. Januar 2026 über die Temporärfirma LogiStaff AG im Lager der Silberweg Distribution AG in Dietikon. Am 1. April war ich krank (Fieber) und habe am Morgen angerufen. Am 2. April schrieb mir der Disponent, Herr Remo Baumann, per SMS: «Ihr Einsatz ist per sofort beendet.»\n\nIch habe ein Arztzeugnis bis 7. April. Bekomme ich Lohn für April? Und gibt es Krankentaggeld?\n\nMit freundlichen Grüssen\nPrakash Balachandran"
+  ],
+  "expected": [
+    {
+      "text": "Prakash Balachandran",
+      "type": "PERSON"
+    },
+    {
+      "text": "prakash.b@example.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "Syna Zürich",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "08.04.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "5. Januar 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "LogiStaff AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Silberweg Distribution AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Dietikon",
+      "type": "CITY"
+    },
+    {
+      "text": "1. April",
+      "type": "DATE"
+    },
+    {
+      "text": "2. April",
+      "type": "DATE"
+    },
+    {
+      "text": "Remo Baumann",
+      "type": "PERSON"
+    },
+    {
+      "text": "7. April",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 5,
+        "end": 25,
+        "text": "Prakash Balachandran",
+        "type": "PERSON"
+      },
+      {
+        "start": 27,
+        "end": 47,
+        "text": "prakash.b@example.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 53,
+        "end": 64,
+        "text": "Syna Zürich",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 72,
+        "end": 82,
+        "text": "08.04.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 157,
+        "end": 171,
+        "text": "5. Januar 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 195,
+        "end": 207,
+        "text": "LogiStaff AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 221,
+        "end": 246,
+        "text": "Silberweg Distribution AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 250,
+        "end": 258,
+        "text": "Dietikon",
+        "type": "CITY"
+      },
+      {
+        "start": 263,
+        "end": 271,
+        "text": "1. April",
+        "type": "DATE"
+      },
+      {
+        "start": 328,
+        "end": 336,
+        "text": "2. April",
+        "type": "DATE"
+      },
+      {
+        "start": 369,
+        "end": 381,
+        "text": "Remo Baumann",
+        "type": "PERSON"
+      },
+      {
+        "start": 460,
+        "end": 468,
+        "text": "7. April",
+        "type": "DATE"
+      },
+      {
+        "start": 552,
+        "end": 572,
+        "text": "Prakash Balachandran",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

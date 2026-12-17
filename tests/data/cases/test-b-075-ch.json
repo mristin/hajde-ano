@@ -1,0 +1,242 @@
+{
+  "name": "test-b-075-ch",
+  "description": "Kitchen cut treated as a private accident, insurer's refusal and union objection, Gastro, Bern-Bümpliz. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "Suva\nAgentur Bern\n\nHerrn Vladimir Stamenkovic\nFellergutstrasse 12\n3027 Bern\n\nBern, 3. August 2026\nSchadennummer 26.31508.1\n\nVerfügung\n\nSehr geehrter Herr Stamenkovic\n\nIhre Arbeitgeberin, die Grill & Wok Bümpliz GmbH, hat uns mitgeteilt, dass Sie am 14. Juli 2026 nicht im Dienst gewesen seien. Die Schnittverletzung an der linken Hand sei demnach in der Freizeit erfolgt. Da Sie mit weniger als acht Wochenstunden angestellt sind, besteht kein Versicherungsschutz für Nichtberufsunfälle. Wir lehnen unsere Leistungspflicht ab.\n\nGegen diese Verfügung können Sie innert 30 Tagen Einsprache erheben.\n\nSuva",
+    "Unia Region Bern\n\nSuva, Agentur Bern\n\nBern, 20. August 2026\n\nEinsprache gegen die Verfügung vom 3. August 2026, Schaden 26.31508.1\n\nNamens unseres Mitglieds Vladimir Stamenkovic erheben wir Einsprache. Herr Stamenkovic arbeitet nicht weniger als acht Stunden pro Woche, sondern laut seinen Aufzeichnungen 45 bis 50 Stunden, davon offiziell abgerechnet nur 7. Den Rest bezahlt Inhaber Tuan Nguyen bar. Am 14. Juli 2026 schnitt er sich beim Gemüserüsten in der Küche; Kollegin Lan Pham hat ihn danach in die Notaufnahme gefahren. Beiliegend: Schichtplan-Fotos aus der Küchen-WhatsApp-Gruppe, Aussage von Frau Pham.\n\nFreundliche Grüsse\nDominik Ryf"
+  ],
+  "expected": [
+    {
+      "text": "Suva",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Bern",
+      "type": "CITY"
+    },
+    {
+      "text": "Vladimir Stamenkovic",
+      "type": "PERSON"
+    },
+    {
+      "text": "Fellergutstrasse 12",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "3027",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "3. August 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "26.31508.1",
+      "type": "CUSTOMER_NUMBER"
+    },
+    {
+      "text": "Stamenkovic",
+      "type": "PERSON"
+    },
+    {
+      "text": "Grill & Wok Bümpliz GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "14. Juli 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Unia Region Bern",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "20. August 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Tuan Nguyen",
+      "type": "PERSON"
+    },
+    {
+      "text": "Lan Pham",
+      "type": "PERSON"
+    },
+    {
+      "text": "Pham",
+      "type": "PERSON"
+    },
+    {
+      "text": "Dominik Ryf",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 4,
+        "text": "Suva",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 13,
+        "end": 17,
+        "text": "Bern",
+        "type": "CITY"
+      },
+      {
+        "start": 25,
+        "end": 45,
+        "text": "Vladimir Stamenkovic",
+        "type": "PERSON"
+      },
+      {
+        "start": 46,
+        "end": 65,
+        "text": "Fellergutstrasse 12",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 66,
+        "end": 70,
+        "text": "3027",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 71,
+        "end": 75,
+        "text": "Bern",
+        "type": "CITY"
+      },
+      {
+        "start": 77,
+        "end": 81,
+        "text": "Bern",
+        "type": "CITY"
+      },
+      {
+        "start": 83,
+        "end": 97,
+        "text": "3. August 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 112,
+        "end": 122,
+        "text": "26.31508.1",
+        "type": "CUSTOMER_NUMBER"
+      },
+      {
+        "start": 154,
+        "end": 165,
+        "text": "Stamenkovic",
+        "type": "PERSON"
+      },
+      {
+        "start": 191,
+        "end": 215,
+        "text": "Grill & Wok Bümpliz GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 249,
+        "end": 262,
+        "text": "14. Juli 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 598,
+        "end": 602,
+        "text": "Suva",
+        "type": "ORGANIZATION"
+      }
+    ],
+    [
+      {
+        "start": 0,
+        "end": 16,
+        "text": "Unia Region Bern",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 18,
+        "end": 22,
+        "text": "Suva",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 32,
+        "end": 36,
+        "text": "Bern",
+        "type": "CITY"
+      },
+      {
+        "start": 38,
+        "end": 42,
+        "text": "Bern",
+        "type": "CITY"
+      },
+      {
+        "start": 44,
+        "end": 59,
+        "text": "20. August 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 96,
+        "end": 110,
+        "text": "3. August 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 120,
+        "end": 130,
+        "text": "26.31508.1",
+        "type": "CUSTOMER_NUMBER"
+      },
+      {
+        "start": 157,
+        "end": 177,
+        "text": "Vladimir Stamenkovic",
+        "type": "PERSON"
+      },
+      {
+        "start": 207,
+        "end": 218,
+        "text": "Stamenkovic",
+        "type": "PERSON"
+      },
+      {
+        "start": 384,
+        "end": 395,
+        "text": "Tuan Nguyen",
+        "type": "PERSON"
+      },
+      {
+        "start": 404,
+        "end": 417,
+        "text": "14. Juli 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 475,
+        "end": 483,
+        "text": "Lan Pham",
+        "type": "PERSON"
+      },
+      {
+        "start": 607,
+        "end": 611,
+        "text": "Pham",
+        "type": "PERSON"
+      },
+      {
+        "start": 633,
+        "end": 644,
+        "text": "Dominik Ryf",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

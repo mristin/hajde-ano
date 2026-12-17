@@ -1,0 +1,73 @@
+{
+  "name": "train-m-113",
+  "description": "E-mail by a chambermaid in imperfect German asking employer for copies of her time records, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "Von: edona.mehmeti94@gmail.com\nAn: personal@hotel-lindenhof-thun.ch\nDatum: 03.03.2025\n\nBetreff: Stundenrapport bitte\n\nSehr geehrte Frau Zürcher\n\nIch bitte Sie mir die Stundenrapporte von Juni bis Dezember 2024 schicken. Ich habe gesehen auf meine Lohnabrechnung nur 160 Stunde jeden Monat aber ich habe viel mehr gearbeitet, im August fast jeden Tag 10 Stunde wegen Hochsaison. Ich habe meine eigene Liste aber ich will vergleichen mit Ihre Liste.\n\nBitte bis Ende Monat.\n\nDanke und freundliche Grüsse\nEdona Mehmeti\nZimmerstunde, Hotel Lindenhof Thun"
+  ],
+  "expected": [
+    {
+      "text": "edona.mehmeti94@gmail.com",
+      "type": "EMAIL"
+    },
+    {
+      "text": "personal@hotel-lindenhof-thun.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "03.03.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Zürcher",
+      "type": "PERSON"
+    },
+    {
+      "text": "Edona Mehmeti",
+      "type": "PERSON"
+    },
+    {
+      "text": "Hotel Lindenhof Thun",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 5,
+        "end": 30,
+        "text": "edona.mehmeti94@gmail.com",
+        "type": "EMAIL"
+      },
+      {
+        "start": 35,
+        "end": 67,
+        "text": "personal@hotel-lindenhof-thun.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 75,
+        "end": 85,
+        "text": "03.03.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 136,
+        "end": 143,
+        "text": "Zürcher",
+        "type": "PERSON"
+      },
+      {
+        "start": 501,
+        "end": 514,
+        "text": "Edona Mehmeti",
+        "type": "PERSON"
+      },
+      {
+        "start": 529,
+        "end": 549,
+        "text": "Hotel Lindenhof Thun",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "name": "train-es-0008",
+  "description": "E-mail from a hotel receptionist asking a counselling centre about night shift pay and rest days, Gastro, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "De: sofia.retamal.v@gmx.ch\nPara: consulta@fiz-info.ch\nAsunto: turnos de noche sin descanso\nFecha: 4 de marzo de 2025\n\nHola,\n\nme llamo Sofía Retamal Vergara, soy chilena y trabajo como recepcionista de noche en el Hotel Rheinpark Schaffhausen. Desde diciembre hago 6 noches seguidas y solo tengo 1 día libre. El jefe de recepción, el Sr. Thomas Imhof, dice que así lo quiere la dirección. Además en la nómina pone 'salario mensual CHF 4'250' pero sin ningún suplemento por la noche.\n\n¿Es esto legal? ¿Puedo reclamar algo retroactivamente?\n\nMuchas gracias,\nSofía\n079 822 45 13"
+  ],
+  "expected": [
+    {
+      "text": "sofia.retamal.v@gmx.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "consulta@fiz-info.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "4 de marzo de 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Sofía Retamal Vergara",
+      "type": "PERSON"
+    },
+    {
+      "text": "chilena",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Hotel Rheinpark Schaffhausen",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Thomas Imhof",
+      "type": "PERSON"
+    },
+    {
+      "text": "CHF 4'250",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Sofía",
+      "type": "PERSON"
+    },
+    {
+      "text": "079 822 45 13",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 4,
+        "end": 26,
+        "text": "sofia.retamal.v@gmx.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 33,
+        "end": 53,
+        "text": "consulta@fiz-info.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 98,
+        "end": 116,
+        "text": "4 de marzo de 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 134,
+        "end": 155,
+        "text": "Sofía Retamal Vergara",
+        "type": "PERSON"
+      },
+      {
+        "start": 161,
+        "end": 168,
+        "text": "chilena",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 213,
+        "end": 241,
+        "text": "Hotel Rheinpark Schaffhausen",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 337,
+        "end": 349,
+        "text": "Thomas Imhof",
+        "type": "PERSON"
+      },
+      {
+        "start": 430,
+        "end": 439,
+        "text": "CHF 4'250",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 555,
+        "end": 560,
+        "text": "Sofía",
+        "type": "PERSON"
+      },
+      {
+        "start": 561,
+        "end": 574,
+        "text": "079 822 45 13",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

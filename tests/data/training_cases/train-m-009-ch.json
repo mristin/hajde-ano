@@ -1,0 +1,162 @@
+{
+  "name": "train-m-009-ch",
+  "description": "Bike courier's partner account deleted by e-mail, followed by a union note. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "Von: support@velopako.ch\nAn: kadir.yilmaz84@gmx.ch\nDatum: 03.12.2025\nBetreff: Ihr Partnerkonto VP-448213\n\nHallo Kadir\n\nAufgrund wiederholter Verspätungen wurde Ihr Partnerkonto VP-448213 dauerhaft deaktiviert. Offene Gutschriften von CHF 612.35 werden nach Abzug der Gerätemiete (Fr. 89.-) überwiesen. Gegen diese Entscheidung ist kein Rechtsmittel möglich.\n\nIhr Velopako Team",
+    "Notiz Unia Zürich, 05.12.2025: Kadir Yilmaz, türkisch, Velokurier seit April 2024, ca. 45 Std./Woche. Konto ohne Anhörung gelöscht = faktisch fristlose Kündigung. Prüfen: Lohnfortzahlung während Kündigungsfrist, Spesen Velo. Telefon 079 612 08 44."
+  ],
+  "expected": [
+    {
+      "text": "support@velopako.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "kadir.yilmaz84@gmx.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "03.12.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "VP-448213",
+      "type": "CUSTOMER_NUMBER"
+    },
+    {
+      "text": "Kadir",
+      "type": "PERSON"
+    },
+    {
+      "text": "CHF 612.35",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Fr. 89.-",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Velopako",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Unia Zürich",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "05.12.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Kadir Yilmaz",
+      "type": "PERSON"
+    },
+    {
+      "text": "türkisch",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "April 2024",
+      "type": "DATE"
+    },
+    {
+      "text": "079 612 08 44",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 5,
+        "end": 24,
+        "text": "support@velopako.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 29,
+        "end": 50,
+        "text": "kadir.yilmaz84@gmx.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 58,
+        "end": 68,
+        "text": "03.12.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 95,
+        "end": 104,
+        "text": "VP-448213",
+        "type": "CUSTOMER_NUMBER"
+      },
+      {
+        "start": 112,
+        "end": 117,
+        "text": "Kadir",
+        "type": "PERSON"
+      },
+      {
+        "start": 177,
+        "end": 186,
+        "text": "VP-448213",
+        "type": "CUSTOMER_NUMBER"
+      },
+      {
+        "start": 234,
+        "end": 244,
+        "text": "CHF 612.35",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 280,
+        "end": 288,
+        "text": "Fr. 89.-",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 363,
+        "end": 371,
+        "text": "Velopako",
+        "type": "ORGANIZATION"
+      }
+    ],
+    [
+      {
+        "start": 6,
+        "end": 17,
+        "text": "Unia Zürich",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 19,
+        "end": 29,
+        "text": "05.12.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 31,
+        "end": 43,
+        "text": "Kadir Yilmaz",
+        "type": "PERSON"
+      },
+      {
+        "start": 45,
+        "end": 53,
+        "text": "türkisch",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 71,
+        "end": 81,
+        "text": "April 2024",
+        "type": "DATE"
+      },
+      {
+        "start": 233,
+        "end": 246,
+        "text": "079 612 08 44",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

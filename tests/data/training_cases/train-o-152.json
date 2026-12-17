@@ -1,0 +1,133 @@
+{
+  "name": "train-o-152",
+  "description": "WhatsApp chat of a cleaner about losing her room, French with errors, Reinigung and tenancy. Written by hand, all data is fictional.",
+  "documents": [
+    "[08:14] Sylvie ASLOCA: Bonjour Mme Ilunga, vous avez reçu la lettre du patron?\n[08:31] Bijou Ilunga: oui madame il dit je dois partir la chambre le 31 janvier parce que il me licencie\n[08:32] Bijou Ilunga: la chambre est chez lui au dessus du garage, Chemin des Vignettes 4 a Pully\n[08:33] Bijou Ilunga: je paye 650 francs par mois il prend direct sur le salaire\n[08:40] Sylvie ASLOCA: Il faut un formulaire officiel pour résilier un bail. Vous pouvez m'envoyer une photo de la lettre?\n[08:41] Bijou Ilunga: ok je envoie ce soir. monsieur Chappuis il crie beaucoup j'ai peur"
+  ],
+  "expected": [
+    {
+      "text": "Sylvie",
+      "type": "PERSON"
+    },
+    {
+      "text": "ASLOCA",
+      "type": "ORG_ABBREVIATION"
+    },
+    {
+      "text": "Ilunga",
+      "type": "PERSON"
+    },
+    {
+      "text": "Bijou Ilunga",
+      "type": "PERSON"
+    },
+    {
+      "text": "31 janvier",
+      "type": "DATE"
+    },
+    {
+      "text": "Chemin des Vignettes 4",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "Pully",
+      "type": "CITY"
+    },
+    {
+      "text": "650 francs",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Chappuis",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 8,
+        "end": 14,
+        "text": "Sylvie",
+        "type": "PERSON"
+      },
+      {
+        "start": 15,
+        "end": 21,
+        "text": "ASLOCA",
+        "type": "ORG_ABBREVIATION"
+      },
+      {
+        "start": 35,
+        "end": 41,
+        "text": "Ilunga",
+        "type": "PERSON"
+      },
+      {
+        "start": 87,
+        "end": 99,
+        "text": "Bijou Ilunga",
+        "type": "PERSON"
+      },
+      {
+        "start": 148,
+        "end": 158,
+        "text": "31 janvier",
+        "type": "DATE"
+      },
+      {
+        "start": 192,
+        "end": 204,
+        "text": "Bijou Ilunga",
+        "type": "PERSON"
+      },
+      {
+        "start": 251,
+        "end": 273,
+        "text": "Chemin des Vignettes 4",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 276,
+        "end": 281,
+        "text": "Pully",
+        "type": "CITY"
+      },
+      {
+        "start": 290,
+        "end": 302,
+        "text": "Bijou Ilunga",
+        "type": "PERSON"
+      },
+      {
+        "start": 312,
+        "end": 322,
+        "text": "650 francs",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 371,
+        "end": 377,
+        "text": "Sylvie",
+        "type": "PERSON"
+      },
+      {
+        "start": 378,
+        "end": 384,
+        "text": "ASLOCA",
+        "type": "ORG_ABBREVIATION"
+      },
+      {
+        "start": 494,
+        "end": 506,
+        "text": "Bijou Ilunga",
+        "type": "PERSON"
+      },
+      {
+        "start": 539,
+        "end": 547,
+        "text": "Chappuis",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

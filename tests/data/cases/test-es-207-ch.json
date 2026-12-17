@@ -1,0 +1,143 @@
+{
+  "name": "test-es-207-ch",
+  "description": "E-mail from counsellor to client explaining the waiting period and payment of Krankentaggeld, Gastro, Spanish. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "De: jorge.ibarguen@sit-ge.ch\nPara: lu.moncada88@gmail.com\nFecha: 17 de enero de 2025\nAsunto: Tu baja por neumonía\n\nHola Lucia:\n\nHe revisado tu contrato con Le Comptoir des Pâquis Sàrl. El convenio colectivo de la hostelería (L-GAV) obliga al empleador a asegurar el 80 % del salario en caso de enfermedad, con un plazo de espera máximo de 60 días si el patrón paga ese tiempo él mismo. Como tu baja empezó el 27 de diciembre de 2024, tienes derecho al salario desde el primer día.\n\nEn diciembre te pagaron solo CHF 2'105.–, cuando tu salario bruto es de CHF 4'260.–. Te propongo escribir a la gerente, Mme Nathalie Perrenoud, y pedir el detalle del cálculo.\n\nEnvíame por favor una copia de los certificados médicos.\n\nUn abrazo,\nJorge Ibargüen\nSIT – Syndicat interprofessionnel de travailleuses et travailleurs, Ginebra"
+  ],
+  "expected": [
+    {
+      "text": "jorge.ibarguen@sit-ge.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "lu.moncada88@gmail.com",
+      "type": "EMAIL"
+    },
+    {
+      "text": "17 de enero de 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Lucia",
+      "type": "PERSON"
+    },
+    {
+      "text": "Le Comptoir des Pâquis Sàrl",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "27 de diciembre de 2024",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 2'105.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 4'260.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Nathalie Perrenoud",
+      "type": "PERSON"
+    },
+    {
+      "text": "Jorge Ibargüen",
+      "type": "PERSON"
+    },
+    {
+      "text": "SIT",
+      "type": "ORG_ABBREVIATION"
+    },
+    {
+      "text": "Syndicat interprofessionnel de travailleuses et travailleurs",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Ginebra",
+      "type": "CITY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 4,
+        "end": 28,
+        "text": "jorge.ibarguen@sit-ge.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 35,
+        "end": 57,
+        "text": "lu.moncada88@gmail.com",
+        "type": "EMAIL"
+      },
+      {
+        "start": 65,
+        "end": 84,
+        "text": "17 de enero de 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 120,
+        "end": 125,
+        "text": "Lucia",
+        "type": "PERSON"
+      },
+      {
+        "start": 156,
+        "end": 183,
+        "text": "Le Comptoir des Pâquis Sàrl",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 409,
+        "end": 432,
+        "text": "27 de diciembre de 2024",
+        "type": "DATE"
+      },
+      {
+        "start": 511,
+        "end": 522,
+        "text": "CHF 2'105.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 554,
+        "end": 565,
+        "text": "CHF 4'260.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 606,
+        "end": 624,
+        "text": "Nathalie Perrenoud",
+        "type": "PERSON"
+      },
+      {
+        "start": 728,
+        "end": 742,
+        "text": "Jorge Ibargüen",
+        "type": "PERSON"
+      },
+      {
+        "start": 743,
+        "end": 746,
+        "text": "SIT",
+        "type": "ORG_ABBREVIATION"
+      },
+      {
+        "start": 749,
+        "end": 809,
+        "text": "Syndicat interprofessionnel de travailleuses et travailleurs",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 811,
+        "end": 818,
+        "text": "Ginebra",
+        "type": "CITY"
+      }
+    ]
+  ]
+}

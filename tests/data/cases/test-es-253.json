@@ -1,0 +1,234 @@
+{
+  "name": "test-es-253",
+  "description": "Letter contesting dismissal of a pregnant warehouse worker plus employer reply, Logistik, Spanish translation. Written by hand, all data is fictional.",
+  "documents": [
+    "Traducción al español para la clienta\n\nSyna Región Aarau\nBahnhofplatz 3\n5000 Aarau\n\nA: Mercurio Lagerlogistik AG\nRecursos Humanos, Sra. Tanja Vögtli\nIndustriestrasse 88\n5036 Oberentfelden\n\nAarau, 22 de enero de 2025\n\nDespido de la Sra. Rosmery Huallpa Condori\n\nEstimada Sra. Vögtli:\n\nCon carta del 15.01.2025 ustedes despidieron a nuestra afiliada, Sra. Huallpa, preparadora de pedidos desde marzo de 2021. La Sra. Huallpa está embarazada; les informó el 8 de enero de 2025 y les entregó el certificado de su ginecóloga. Durante el embarazo y hasta 16 semanas después del parto, un despido es nulo (art. 336c CO). Les pedimos confirmar por escrito que la relación laboral continúa.\n\nAtentamente,\nRenato Cicconi, secretario sindical",
+    "Respuesta de la empresa (traducción):\n\nEstimado Sr. Cicconi: Revisamos el expediente. Retiramos el despido del 15.01.2025. La Sra. Huallpa Condori sigue empleada en las mismas condiciones. Saludos, T. Vögtli"
+  ],
+  "expected": [
+    {
+      "text": "Syna Región Aarau",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Bahnhofplatz 3",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "5000",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Aarau",
+      "type": "CITY"
+    },
+    {
+      "text": "Mercurio Lagerlogistik AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Tanja Vögtli",
+      "type": "PERSON"
+    },
+    {
+      "text": "Industriestrasse 88",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "5036",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Oberentfelden",
+      "type": "CITY"
+    },
+    {
+      "text": "22 de enero de 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Rosmery Huallpa Condori",
+      "type": "PERSON"
+    },
+    {
+      "text": "Vögtli",
+      "type": "PERSON"
+    },
+    {
+      "text": "15.01.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Huallpa",
+      "type": "PERSON"
+    },
+    {
+      "text": "marzo de 2021",
+      "type": "DATE"
+    },
+    {
+      "text": "8 de enero de 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Renato Cicconi",
+      "type": "PERSON"
+    },
+    {
+      "text": "Cicconi",
+      "type": "PERSON"
+    },
+    {
+      "text": "Huallpa Condori",
+      "type": "PERSON"
+    },
+    {
+      "text": "T. Vögtli",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 39,
+        "end": 56,
+        "text": "Syna Región Aarau",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 57,
+        "end": 71,
+        "text": "Bahnhofplatz 3",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 72,
+        "end": 76,
+        "text": "5000",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 77,
+        "end": 82,
+        "text": "Aarau",
+        "type": "CITY"
+      },
+      {
+        "start": 87,
+        "end": 112,
+        "text": "Mercurio Lagerlogistik AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 136,
+        "end": 148,
+        "text": "Tanja Vögtli",
+        "type": "PERSON"
+      },
+      {
+        "start": 149,
+        "end": 168,
+        "text": "Industriestrasse 88",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 169,
+        "end": 173,
+        "text": "5036",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 174,
+        "end": 187,
+        "text": "Oberentfelden",
+        "type": "CITY"
+      },
+      {
+        "start": 189,
+        "end": 194,
+        "text": "Aarau",
+        "type": "CITY"
+      },
+      {
+        "start": 196,
+        "end": 215,
+        "text": "22 de enero de 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 236,
+        "end": 259,
+        "text": "Rosmery Huallpa Condori",
+        "type": "PERSON"
+      },
+      {
+        "start": 275,
+        "end": 281,
+        "text": "Vögtli",
+        "type": "PERSON"
+      },
+      {
+        "start": 298,
+        "end": 308,
+        "text": "15.01.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 354,
+        "end": 361,
+        "text": "Huallpa",
+        "type": "PERSON"
+      },
+      {
+        "start": 392,
+        "end": 405,
+        "text": "marzo de 2021",
+        "type": "DATE"
+      },
+      {
+        "start": 415,
+        "end": 422,
+        "text": "Huallpa",
+        "type": "PERSON"
+      },
+      {
+        "start": 455,
+        "end": 473,
+        "text": "8 de enero de 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 696,
+        "end": 710,
+        "text": "Renato Cicconi",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 52,
+        "end": 59,
+        "text": "Cicconi",
+        "type": "PERSON"
+      },
+      {
+        "start": 111,
+        "end": 121,
+        "text": "15.01.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 131,
+        "end": 146,
+        "text": "Huallpa Condori",
+        "type": "PERSON"
+      },
+      {
+        "start": 198,
+        "end": 207,
+        "text": "T. Vögtli",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

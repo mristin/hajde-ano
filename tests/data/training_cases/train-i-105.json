@@ -1,0 +1,43 @@
+{
+  "name": "train-i-105",
+  "description": "SMS from a cleaner to her boss asking why the unemployment fund needs the employer certificate, very short, Reinigung. Written by hand, all data is fictional.",
+  "documents": [
+    "Gueten Tag Herr Odermatt, RAV sagt ich brauche noch Arbeitgeberbescheinigung von Ihnen sonst Arbeitslosenkasse zahlt nicht. Bitte schicken bis Freitag. Danke, Svitlana Hrytsenko"
+  ],
+  "expected": [
+    {
+      "text": "Odermatt",
+      "type": "PERSON"
+    },
+    {
+      "text": "RAV",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "Svitlana Hrytsenko",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 16,
+        "end": 24,
+        "text": "Odermatt",
+        "type": "PERSON"
+      },
+      {
+        "start": 26,
+        "end": 29,
+        "text": "RAV",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 159,
+        "end": 177,
+        "text": "Svitlana Hrytsenko",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

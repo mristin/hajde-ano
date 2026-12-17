@@ -1,0 +1,122 @@
+{
+  "name": "train-es-0549",
+  "description": "Former apprentice asks for reference and holiday payout after exam, Gastro, Spanish e-mail exchange. Written by hand, all data is fictional.",
+  "documents": [
+    "De: Selena Mamani Huanca <selena.mch@hotmail.com>\nPara: info@landhaus-tuggen.ch\nFecha: 21.07.2025\n\nBuenos días Sra. Bisig:\n\nterminé mi aprendizaje de Restaurationsangestellte EBA el 31 de julio. Todavía no recibí el certificado de trabajo y me faltan 6 días de vacaciones que no pude tomar por la temporada de bodas. ¿Me los pagarán con el último salario?\n\nSaludos,\nSelena",
+    "Hallo Selena\n\nDas Zeugnis kommt diese Woche. Die Ferientage zahlen wir aus, CHF 312.–.\n\nGruss, Monika Bisig\nLandhaus Tuggen"
+  ],
+  "expected": [
+    {
+      "text": "Selena Mamani Huanca",
+      "type": "PERSON"
+    },
+    {
+      "text": "selena.mch@hotmail.com",
+      "type": "EMAIL"
+    },
+    {
+      "text": "info@landhaus-tuggen.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "21.07.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Bisig",
+      "type": "PERSON"
+    },
+    {
+      "text": "31 de julio",
+      "type": "DATE"
+    },
+    {
+      "text": "Selena",
+      "type": "PERSON"
+    },
+    {
+      "text": "CHF 312.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Monika Bisig",
+      "type": "PERSON"
+    },
+    {
+      "text": "Landhaus Tuggen",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 4,
+        "end": 24,
+        "text": "Selena Mamani Huanca",
+        "type": "PERSON"
+      },
+      {
+        "start": 26,
+        "end": 48,
+        "text": "selena.mch@hotmail.com",
+        "type": "EMAIL"
+      },
+      {
+        "start": 56,
+        "end": 79,
+        "text": "info@landhaus-tuggen.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 87,
+        "end": 97,
+        "text": "21.07.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 116,
+        "end": 121,
+        "text": "Bisig",
+        "type": "PERSON"
+      },
+      {
+        "start": 182,
+        "end": 193,
+        "text": "31 de julio",
+        "type": "DATE"
+      },
+      {
+        "start": 366,
+        "end": 372,
+        "text": "Selena",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 6,
+        "end": 12,
+        "text": "Selena",
+        "type": "PERSON"
+      },
+      {
+        "start": 76,
+        "end": 85,
+        "text": "CHF 312.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 95,
+        "end": 107,
+        "text": "Monika Bisig",
+        "type": "PERSON"
+      },
+      {
+        "start": 108,
+        "end": 123,
+        "text": "Landhaus Tuggen",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

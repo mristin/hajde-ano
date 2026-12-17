@@ -1,0 +1,93 @@
+{
+  "name": "test-es-227",
+  "description": "Hotel chambermaid with tendinitis, employer counts sick days as holiday, e-mail, Gastro, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Asunto: vacaciones descontadas durante mi baja\n\nBuenos días Sra. Kuster,\n\nle escribo porque en mi nómina de agosto pone que tomé 8 días de vacaciones entre el 05.08. y el 14.08.2024, pero en esos días yo estaba de baja por la tendinitis del hombro, tengo el certificado del Dr. Rafael Montes de Oca. Le pido que me devuelva esos días de vacaciones.\n\nTambién le recuerdo que la Suva todavía no ha recibido la declaración de enfermedad profesional que usted me prometió en julio.\n\nUn saludo,\nGuadalupe Inchaurregui\nCamarera de pisos, Hotel Weisshorn Lodge Arosa\nTel. 079 551 04 87"
+  ],
+  "expected": [
+    {
+      "text": "Kuster",
+      "type": "PERSON"
+    },
+    {
+      "text": "05.08.",
+      "type": "DATE"
+    },
+    {
+      "text": "14.08.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Rafael Montes de Oca",
+      "type": "PERSON"
+    },
+    {
+      "text": "Suva",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Guadalupe Inchaurregui",
+      "type": "PERSON"
+    },
+    {
+      "text": "Hotel Weisshorn Lodge Arosa",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "079 551 04 87",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 65,
+        "end": 71,
+        "text": "Kuster",
+        "type": "PERSON"
+      },
+      {
+        "start": 159,
+        "end": 165,
+        "text": "05.08.",
+        "type": "DATE"
+      },
+      {
+        "start": 171,
+        "end": 181,
+        "text": "14.08.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 278,
+        "end": 298,
+        "text": "Rafael Montes de Oca",
+        "type": "PERSON"
+      },
+      {
+        "start": 377,
+        "end": 381,
+        "text": "Suva",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 490,
+        "end": 512,
+        "text": "Guadalupe Inchaurregui",
+        "type": "PERSON"
+      },
+      {
+        "start": 532,
+        "end": 559,
+        "text": "Hotel Weisshorn Lodge Arosa",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 565,
+        "end": 578,
+        "text": "079 551 04 87",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

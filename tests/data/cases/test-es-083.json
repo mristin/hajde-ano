@@ -1,0 +1,165 @@
+{
+  "name": "test-es-083",
+  "description": "Subcontractor disappears without paying cleaners, main contractor refuses, Reinigung, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Correo de Unia Région Fribourg a Sarine Propreté SA, 17.06.2025\n\nMadame, Monsieur (traducción para los afectados):\n\nOcho trabajadores y trabajadoras, entre ellos la Sra. Gabriela Arteaga Soliz y el Sr. Franklin Vique, limpiaron entre marzo y mayo de 2025 el nuevo edificio de la Haute école de gestion en Friburgo como empleados de la empresa Rapid Nettoyage Loubna Sàrl, a la que ustedes subcontrataron. El gerente de esa empresa, Sr. Karim Benslimane, ha desaparecido y la empresa está en quiebra. Los salarios de abril y mayo, en total CHF 31'480.–, no se han pagado.\n\nComo empresa principal ustedes responden solidariamente. Les pedimos una reunión antes del 30 de junio de 2025.\n\nUnia Région Fribourg, Bd de Pérolles 31, 1700 Friburgo – Marta Sobrino"
+  ],
+  "expected": [
+    {
+      "text": "Unia Région Fribourg",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Sarine Propreté SA",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "17.06.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Gabriela Arteaga Soliz",
+      "type": "PERSON"
+    },
+    {
+      "text": "Franklin Vique",
+      "type": "PERSON"
+    },
+    {
+      "text": "Haute école de gestion",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Friburgo",
+      "type": "CITY"
+    },
+    {
+      "text": "Rapid Nettoyage Loubna Sàrl",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Karim Benslimane",
+      "type": "PERSON"
+    },
+    {
+      "text": "CHF 31'480.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "30 de junio de 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Bd de Pérolles 31",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "1700",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Marta Sobrino",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 10,
+        "end": 30,
+        "text": "Unia Région Fribourg",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 33,
+        "end": 51,
+        "text": "Sarine Propreté SA",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 53,
+        "end": 63,
+        "text": "17.06.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 170,
+        "end": 192,
+        "text": "Gabriela Arteaga Soliz",
+        "type": "PERSON"
+      },
+      {
+        "start": 202,
+        "end": 216,
+        "text": "Franklin Vique",
+        "type": "PERSON"
+      },
+      {
+        "start": 279,
+        "end": 301,
+        "text": "Haute école de gestion",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 305,
+        "end": 313,
+        "text": "Friburgo",
+        "type": "CITY"
+      },
+      {
+        "start": 343,
+        "end": 370,
+        "text": "Rapid Nettoyage Loubna Sàrl",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 436,
+        "end": 452,
+        "text": "Karim Benslimane",
+        "type": "PERSON"
+      },
+      {
+        "start": 539,
+        "end": 551,
+        "text": "CHF 31'480.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 663,
+        "end": 682,
+        "text": "30 de junio de 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 685,
+        "end": 705,
+        "text": "Unia Région Fribourg",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 707,
+        "end": 724,
+        "text": "Bd de Pérolles 31",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 726,
+        "end": 730,
+        "text": "1700",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 731,
+        "end": 739,
+        "text": "Friburgo",
+        "type": "CITY"
+      },
+      {
+        "start": 742,
+        "end": 755,
+        "text": "Marta Sobrino",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

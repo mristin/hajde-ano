@@ -1,0 +1,136 @@
+{
+  "name": "test-en-351",
+  "description": "Nigerian scaffolder not paid for rain days and pushed to resign, chat with union, construction, English. Written by hand, all data is fictional.",
+  "documents": [
+    "hello mr Brunner this is Ebuka Nwachukwu-Ide from the site at Baarerstrasse 88 in Zug. Foreman Reto Iseli says no pay for the 3 rain days last week, 14.10. to 16.10. Is that allowed?? Also they want me to sign paper that I leave on my own. Gerüstbau Lorzental AG. pls call 078 914 22 07",
+    "Hi Ebuka, Lukas Brunner here. Do NOT sign anything. Under the construction GAV bad-weather days are paid or covered by the Schlechtwetterentschädigung, the employer cannot just skip them. Come to our office on Thursday, bring your contract and the last payslips. Lukas"
+  ],
+  "expected": [
+    {
+      "text": "Brunner",
+      "type": "PERSON"
+    },
+    {
+      "text": "Ebuka Nwachukwu-Ide",
+      "type": "PERSON"
+    },
+    {
+      "text": "Baarerstrasse 88",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "Zug",
+      "type": "CITY"
+    },
+    {
+      "text": "Reto Iseli",
+      "type": "PERSON"
+    },
+    {
+      "text": "14.10.",
+      "type": "DATE"
+    },
+    {
+      "text": "16.10.",
+      "type": "DATE"
+    },
+    {
+      "text": "Gerüstbau Lorzental AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "078 914 22 07",
+      "type": "PHONE"
+    },
+    {
+      "text": "Ebuka",
+      "type": "PERSON"
+    },
+    {
+      "text": "Lukas Brunner",
+      "type": "PERSON"
+    },
+    {
+      "text": "Lukas",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 9,
+        "end": 16,
+        "text": "Brunner",
+        "type": "PERSON"
+      },
+      {
+        "start": 25,
+        "end": 44,
+        "text": "Ebuka Nwachukwu-Ide",
+        "type": "PERSON"
+      },
+      {
+        "start": 62,
+        "end": 78,
+        "text": "Baarerstrasse 88",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 82,
+        "end": 85,
+        "text": "Zug",
+        "type": "CITY"
+      },
+      {
+        "start": 95,
+        "end": 105,
+        "text": "Reto Iseli",
+        "type": "PERSON"
+      },
+      {
+        "start": 149,
+        "end": 155,
+        "text": "14.10.",
+        "type": "DATE"
+      },
+      {
+        "start": 159,
+        "end": 165,
+        "text": "16.10.",
+        "type": "DATE"
+      },
+      {
+        "start": 240,
+        "end": 262,
+        "text": "Gerüstbau Lorzental AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 273,
+        "end": 286,
+        "text": "078 914 22 07",
+        "type": "PHONE"
+      }
+    ],
+    [
+      {
+        "start": 3,
+        "end": 8,
+        "text": "Ebuka",
+        "type": "PERSON"
+      },
+      {
+        "start": 10,
+        "end": 23,
+        "text": "Lukas Brunner",
+        "type": "PERSON"
+      },
+      {
+        "start": 263,
+        "end": 268,
+        "text": "Lukas",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,198 @@
+{
+  "name": "test-b-102",
+  "description": "Municipality flags an overcrowded flat rented through the employer, mother and son face eviction, advice note and municipal letter, Logistik/Mietschutz, Ostermundigen. Written by hand, all data is fictional.",
+  "documents": [
+    "Gemeinde Ostermundigen\nAbteilung Sicherheit und Liegenschaften\n\nAn die Bewohnerinnen und Bewohner der Wohnung Schiessplatzweg 4, 3. OG\n\nOstermundigen, 4. September 2026\n\nBelegung der Wohnung\n\nBei einer Kontrolle am 28. August 2026 haben wir festgestellt, dass in der 3-Zimmer-Wohnung neun Personen gemeldet sind bzw. übernachten. Die Wohnung ist für diese Belegung nicht zugelassen. Wir haben die Eigentümerin, die Paketexpress Mundigen AG, aufgefordert, die Belegung bis 31. Oktober 2026 auf höchstens fünf Personen zu reduzieren.\n\nFreundliche Grüsse\nAbteilung Sicherheit und Liegenschaften",
+    "Beratungsnotiz Kirchliche Sozialberatung Ostermundigen, 10.09.2026\n\nFrau Letebrhan Gebru (52) und ihr Sohn Natnael Gebru (19), beide aus Eritrea, wohnen seit 2023 in der Wohnung am Schiessplatzweg 4. Natnael arbeitet als Sortierer bei der Paketexpress Mundigen AG, die die Wohnung an Mitarbeitende «bettweise» vergibt: Fr. 480.– pro Person, Abzug vom Lohn; die Mutter zahlt bar an den Teamleiter, Herrn Oliver Nyffenegger. Herr Nyffenegger hat ihnen nach dem Brief der Gemeinde gesagt, «die zwei, die nicht in der Firma sind, müssen zuerst gehen» – gemeint ist die Mutter.\n\nAbklärung: Gibt es einen schriftlichen Vertrag mit der Mutter? Nein, nur Quittungen auf Notizpapier. Trotzdem liegt ein Mietverhältnis vor. Weiterleitung an MV Bern; Gemeinde informieren, dass die Reduktion nicht auf Kosten einer Mieterin ohne Kündigung gehen darf."
+  ],
+  "expected": [
+    {
+      "text": "Gemeinde Ostermundigen",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "Schiessplatzweg 4",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "Ostermundigen",
+      "type": "CITY"
+    },
+    {
+      "text": "4. September 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "28. August 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Paketexpress Mundigen AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "31. Oktober 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Kirchliche Sozialberatung Ostermundigen",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "10.09.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Letebrhan Gebru",
+      "type": "PERSON"
+    },
+    {
+      "text": "Natnael Gebru",
+      "type": "PERSON"
+    },
+    {
+      "text": "Eritrea",
+      "type": "COUNTRY"
+    },
+    {
+      "text": "Natnael",
+      "type": "PERSON"
+    },
+    {
+      "text": "Fr. 480.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Oliver Nyffenegger",
+      "type": "PERSON"
+    },
+    {
+      "text": "Nyffenegger",
+      "type": "PERSON"
+    },
+    {
+      "text": "MV Bern",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 22,
+        "text": "Gemeinde Ostermundigen",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 110,
+        "end": 127,
+        "text": "Schiessplatzweg 4",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 136,
+        "end": 149,
+        "text": "Ostermundigen",
+        "type": "CITY"
+      },
+      {
+        "start": 151,
+        "end": 168,
+        "text": "4. September 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 215,
+        "end": 230,
+        "text": "28. August 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 415,
+        "end": 439,
+        "text": "Paketexpress Mundigen AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 472,
+        "end": 488,
+        "text": "31. Oktober 2026",
+        "type": "DATE"
+      }
+    ],
+    [
+      {
+        "start": 15,
+        "end": 54,
+        "text": "Kirchliche Sozialberatung Ostermundigen",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 56,
+        "end": 66,
+        "text": "10.09.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 73,
+        "end": 88,
+        "text": "Letebrhan Gebru",
+        "type": "PERSON"
+      },
+      {
+        "start": 107,
+        "end": 120,
+        "text": "Natnael Gebru",
+        "type": "PERSON"
+      },
+      {
+        "start": 137,
+        "end": 144,
+        "text": "Eritrea",
+        "type": "COUNTRY"
+      },
+      {
+        "start": 181,
+        "end": 198,
+        "text": "Schiessplatzweg 4",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 200,
+        "end": 207,
+        "text": "Natnael",
+        "type": "PERSON"
+      },
+      {
+        "start": 239,
+        "end": 263,
+        "text": "Paketexpress Mundigen AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 319,
+        "end": 328,
+        "text": "Fr. 480.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 403,
+        "end": 421,
+        "text": "Oliver Nyffenegger",
+        "type": "PERSON"
+      },
+      {
+        "start": 428,
+        "end": 439,
+        "text": "Nyffenegger",
+        "type": "PERSON"
+      },
+      {
+        "start": 731,
+        "end": 738,
+        "text": "MV Bern",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

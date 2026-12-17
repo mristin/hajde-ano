@@ -1,0 +1,33 @@
+{
+  "name": "test-es-323",
+  "description": "Two-line SMS of a carer about late salary, care work, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Sra. Nathalie buenas tardes, hoy es 8 y todavia no llega el sueldo de marzo. Tengo q pagar el alquiler. Por favor me avisa. Francisca"
+  ],
+  "expected": [
+    {
+      "text": "Nathalie",
+      "type": "PERSON"
+    },
+    {
+      "text": "Francisca",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 5,
+        "end": 13,
+        "text": "Nathalie",
+        "type": "PERSON"
+      },
+      {
+        "start": 124,
+        "end": 133,
+        "text": "Francisca",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

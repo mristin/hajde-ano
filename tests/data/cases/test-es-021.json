@@ -1,0 +1,189 @@
+{
+  "name": "test-es-021",
+  "description": "Labour court claim summary for unpaid wages of a sushi cook after restaurant closure, Gastro, Spanish translation. Written by hand, all data is fictional.",
+  "documents": [
+    "Resumen en español de la demanda presentada ante el Arbeitsgericht Zürich (expediente AH250088)\n\nDemandante: Sr. Ronald Tito Ccahuana, cocinero, domiciliado en Hohlstrasse 301, 8048 Zürich.\nDemandada: Kaiyō Sushi Concepts GmbH, en liquidación, Seefeldstrasse 75, 8008 Zürich.\n\nEl restaurante cerró el 31 de diciembre de 2024 sin previo aviso. El demandante no recibió los salarios de noviembre y diciembre (CHF 4'850.– cada uno), ni el 13.º salario proporcional (CHF 4'446.–), ni la compensación de 17 días de vacaciones.\n\nTotal reclamado: CHF 17'368.–.\n\nSe adjunta una copia del registro mercantil y la carta del gerente, Sr. Takumi Oyamada-Frei, del 20.12.2024, en la que promete pagar \"en enero\".\n\nZúrich, 3 de febrero de 2025"
+  ],
+  "expected": [
+    {
+      "text": "Arbeitsgericht Zürich",
+      "type": "COURT"
+    },
+    {
+      "text": "AH250088",
+      "type": "CASE_NUMBER"
+    },
+    {
+      "text": "Ronald Tito Ccahuana",
+      "type": "PERSON"
+    },
+    {
+      "text": "Hohlstrasse 301",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "8048",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Zürich",
+      "type": "CITY"
+    },
+    {
+      "text": "Kaiyō Sushi Concepts GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Seefeldstrasse 75",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "8008",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "31 de diciembre de 2024",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 4'850.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 4'446.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 17'368.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Takumi Oyamada-Frei",
+      "type": "PERSON"
+    },
+    {
+      "text": "20.12.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Zúrich",
+      "type": "CITY"
+    },
+    {
+      "text": "3 de febrero de 2025",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 52,
+        "end": 73,
+        "text": "Arbeitsgericht Zürich",
+        "type": "COURT"
+      },
+      {
+        "start": 86,
+        "end": 94,
+        "text": "AH250088",
+        "type": "CASE_NUMBER"
+      },
+      {
+        "start": 113,
+        "end": 133,
+        "text": "Ronald Tito Ccahuana",
+        "type": "PERSON"
+      },
+      {
+        "start": 160,
+        "end": 175,
+        "text": "Hohlstrasse 301",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 177,
+        "end": 181,
+        "text": "8048",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 182,
+        "end": 188,
+        "text": "Zürich",
+        "type": "CITY"
+      },
+      {
+        "start": 201,
+        "end": 226,
+        "text": "Kaiyō Sushi Concepts GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 244,
+        "end": 261,
+        "text": "Seefeldstrasse 75",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 263,
+        "end": 267,
+        "text": "8008",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 268,
+        "end": 274,
+        "text": "Zürich",
+        "type": "CITY"
+      },
+      {
+        "start": 301,
+        "end": 324,
+        "text": "31 de diciembre de 2024",
+        "type": "DATE"
+      },
+      {
+        "start": 407,
+        "end": 418,
+        "text": "CHF 4'850.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 463,
+        "end": 474,
+        "text": "CHF 4'446.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 540,
+        "end": 552,
+        "text": "CHF 17'368.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 627,
+        "end": 646,
+        "text": "Takumi Oyamada-Frei",
+        "type": "PERSON"
+      },
+      {
+        "start": 652,
+        "end": 662,
+        "text": "20.12.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 701,
+        "end": 707,
+        "text": "Zúrich",
+        "type": "CITY"
+      },
+      {
+        "start": 709,
+        "end": 729,
+        "text": "3 de febrero de 2025",
+        "type": "DATE"
+      }
+    ]
+  ]
+}

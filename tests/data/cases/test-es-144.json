@@ -1,0 +1,123 @@
+{
+  "name": "test-es-144",
+  "description": "Interpreter note at the social services for a dismissed courier, Spanish, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "Nota de interpretación – Sozialdienst der Stadt Uster, 14.01.2025\nIntérprete: Rodrigo Mancebo\n\nCliente: Sr. Fausto Gualpa, ecuatoriano, 52 años. Trabajó como repartidor de Expressboten Oberland GmbH hasta que la empresa quebró en noviembre. Le deben dos salarios (CHF 7'600.–). La asistente social, Sra. Jasmin Brändli, le explica que puede pedir la indemnización por insolvencia a la Arbeitslosenkasse del Cantón de Zúrich y que debe inscribir su crédito en la quiebra ante el Konkursamt Uster.\n\nEl Sr. Gualpa pregunta si pierde el permiso C por pedir ayuda social. Se le aclara que no automáticamente."
+  ],
+  "expected": [
+    {
+      "text": "Sozialdienst der Stadt Uster",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "14.01.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Rodrigo Mancebo",
+      "type": "PERSON"
+    },
+    {
+      "text": "Fausto Gualpa",
+      "type": "PERSON"
+    },
+    {
+      "text": "ecuatoriano",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Expressboten Oberland GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "CHF 7'600.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Jasmin Brändli",
+      "type": "PERSON"
+    },
+    {
+      "text": "Arbeitslosenkasse del Cantón de Zúrich",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "Konkursamt Uster",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "Gualpa",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 25,
+        "end": 53,
+        "text": "Sozialdienst der Stadt Uster",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 55,
+        "end": 65,
+        "text": "14.01.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 78,
+        "end": 93,
+        "text": "Rodrigo Mancebo",
+        "type": "PERSON"
+      },
+      {
+        "start": 108,
+        "end": 121,
+        "text": "Fausto Gualpa",
+        "type": "PERSON"
+      },
+      {
+        "start": 123,
+        "end": 134,
+        "text": "ecuatoriano",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 172,
+        "end": 198,
+        "text": "Expressboten Oberland GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 264,
+        "end": 275,
+        "text": "CHF 7'600.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 304,
+        "end": 318,
+        "text": "Jasmin Brändli",
+        "type": "PERSON"
+      },
+      {
+        "start": 385,
+        "end": 423,
+        "text": "Arbeitslosenkasse del Cantón de Zúrich",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 478,
+        "end": 494,
+        "text": "Konkursamt Uster",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 504,
+        "end": 510,
+        "text": "Gualpa",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

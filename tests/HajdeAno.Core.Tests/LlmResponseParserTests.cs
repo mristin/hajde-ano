@@ -74,24 +74,4 @@ public class LlmResponseParserTests
         );
         Assert.Single(r.Entities);
     }
-
-    [Fact]
-    public void Grammar_lists_all_labels()
-    {
-        foreach (var label in LlmPrompt.Labels)
-        {
-            Assert.Contains($"\"\\\"{label}\\\"\"", LlmPrompt.Grammar, StringComparison.Ordinal);
-        }
-    }
-
-    [Fact]
-    public void Prompt_uses_non_thinking_chat_template()
-    {
-        var p = LlmPrompt.BuildChatMlPrompt("Text");
-        Assert.EndsWith(
-            "<|im_start|>assistant\n<think>\n\n</think>\n\n",
-            p,
-            StringComparison.Ordinal
-        );
-    }
 }

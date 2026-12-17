@@ -1,0 +1,43 @@
+{
+  "name": "test-es-172",
+  "description": "SMS from a hotel reminding a worker of the key handover of her staff room, Gastro, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Sra. Paola, le recuerdo que el 31 tiene que entregar las llaves del Personalzimmer. Inspección a las 10:00 con la Frau Gisin. Si falta algo, se descuenta de la Kaution. Hotel Alpenhof Engelberg"
+  ],
+  "expected": [
+    {
+      "text": "Paola",
+      "type": "PERSON"
+    },
+    {
+      "text": "Gisin",
+      "type": "PERSON"
+    },
+    {
+      "text": "Hotel Alpenhof Engelberg",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 5,
+        "end": 10,
+        "text": "Paola",
+        "type": "PERSON"
+      },
+      {
+        "start": 119,
+        "end": 124,
+        "text": "Gisin",
+        "type": "PERSON"
+      },
+      {
+        "start": 169,
+        "end": 193,
+        "text": "Hotel Alpenhof Engelberg",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

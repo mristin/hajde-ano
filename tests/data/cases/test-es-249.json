@@ -1,0 +1,119 @@
+{
+  "name": "test-es-249",
+  "description": "Brothers working for same moving company, one injured, cousin translates, chat, Logistik, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "[Lun 10:02] Yordi: prima, los hermanos Fajardo te mandan saludos jaja. Yo me fracture el dedo del pie ayer en la mudanza en Kriens\n[Lun 10:05] Maritza: ay Yordi!! y tu hermano?\n[Lun 10:06] Yordi: Elvis está bien, él sigue trabajando. El patrón de Umzüge Pilatusblick GmbH dice que no paga nada porque fue domingo\n[Lun 10:09] Maritza: si trabajabas el domingo para ellos es accidente profesional igual. Pídele que lo declare. Tienes el nombre del seguro?\n[Lun 10:11] Yordi: dice Mobiliar en el papel\n[Lun 10:12] Maritza: ok, entonces la Mobiliar. Pide copia de la Unfallmeldung"
+  ],
+  "expected": [
+    {
+      "text": "Yordi",
+      "type": "PERSON"
+    },
+    {
+      "text": "Fajardo",
+      "type": "FAMILY"
+    },
+    {
+      "text": "Kriens",
+      "type": "CITY"
+    },
+    {
+      "text": "Maritza",
+      "type": "PERSON"
+    },
+    {
+      "text": "Elvis",
+      "type": "PERSON"
+    },
+    {
+      "text": "Umzüge Pilatusblick GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Mobiliar",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 12,
+        "end": 17,
+        "text": "Yordi",
+        "type": "PERSON"
+      },
+      {
+        "start": 39,
+        "end": 46,
+        "text": "Fajardo",
+        "type": "FAMILY"
+      },
+      {
+        "start": 124,
+        "end": 130,
+        "text": "Kriens",
+        "type": "CITY"
+      },
+      {
+        "start": 143,
+        "end": 150,
+        "text": "Maritza",
+        "type": "PERSON"
+      },
+      {
+        "start": 155,
+        "end": 160,
+        "text": "Yordi",
+        "type": "PERSON"
+      },
+      {
+        "start": 189,
+        "end": 194,
+        "text": "Yordi",
+        "type": "PERSON"
+      },
+      {
+        "start": 196,
+        "end": 201,
+        "text": "Elvis",
+        "type": "PERSON"
+      },
+      {
+        "start": 247,
+        "end": 271,
+        "text": "Umzüge Pilatusblick GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 325,
+        "end": 332,
+        "text": "Maritza",
+        "type": "PERSON"
+      },
+      {
+        "start": 466,
+        "end": 471,
+        "text": "Yordi",
+        "type": "PERSON"
+      },
+      {
+        "start": 478,
+        "end": 486,
+        "text": "Mobiliar",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 511,
+        "end": 518,
+        "text": "Maritza",
+        "type": "PERSON"
+      },
+      {
+        "start": 536,
+        "end": 544,
+        "text": "Mobiliar",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

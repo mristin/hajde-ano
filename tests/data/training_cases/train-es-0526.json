@@ -1,0 +1,139 @@
+{
+  "name": "train-es-0526",
+  "description": "Chat in group of kitchen staff about tips missing from December, Gastro, Spanish with Swiss German words. Written by hand, all data is fictional.",
+  "documents": [
+    "Grupo \"Kuchi Brasserie Lorraine\"\n[03.01.26 09:12] Joselyn: alguien recibió el Trinkgeld de diciembre??\n[03.01.26 09:15] Brian Tixi: nada. la Chefin dice q va a pagar con el Lohn de enero\n[03.01.26 09:16] Joselyn: en navidad hubo mucho, como 3000 francos fácil\n[03.01.26 09:20] mayra s.: yo le pregunte a la señora Hofstetter y me dijo q la cocina no recibe nada este año\n[03.01.26 09:22] Brian Tixi: hay q ir a la Unia, yo tengo el numero 031 385 22 11"
+  ],
+  "expected": [
+    {
+      "text": "Brasserie Lorraine",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "03.01.26",
+      "type": "DATE"
+    },
+    {
+      "text": "Joselyn",
+      "type": "PERSON"
+    },
+    {
+      "text": "Brian Tixi",
+      "type": "PERSON"
+    },
+    {
+      "text": "3000 francos",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "mayra s.",
+      "type": "PERSON"
+    },
+    {
+      "text": "Hofstetter",
+      "type": "PERSON"
+    },
+    {
+      "text": "Unia",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "031 385 22 11",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 13,
+        "end": 31,
+        "text": "Brasserie Lorraine",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 34,
+        "end": 42,
+        "text": "03.01.26",
+        "type": "DATE"
+      },
+      {
+        "start": 50,
+        "end": 57,
+        "text": "Joselyn",
+        "type": "PERSON"
+      },
+      {
+        "start": 104,
+        "end": 112,
+        "text": "03.01.26",
+        "type": "DATE"
+      },
+      {
+        "start": 120,
+        "end": 130,
+        "text": "Brian Tixi",
+        "type": "PERSON"
+      },
+      {
+        "start": 188,
+        "end": 196,
+        "text": "03.01.26",
+        "type": "DATE"
+      },
+      {
+        "start": 204,
+        "end": 211,
+        "text": "Joselyn",
+        "type": "PERSON"
+      },
+      {
+        "start": 241,
+        "end": 253,
+        "text": "3000 francos",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 261,
+        "end": 269,
+        "text": "03.01.26",
+        "type": "DATE"
+      },
+      {
+        "start": 277,
+        "end": 285,
+        "text": "mayra s.",
+        "type": "PERSON"
+      },
+      {
+        "start": 314,
+        "end": 324,
+        "text": "Hofstetter",
+        "type": "PERSON"
+      },
+      {
+        "start": 372,
+        "end": 380,
+        "text": "03.01.26",
+        "type": "DATE"
+      },
+      {
+        "start": 388,
+        "end": 398,
+        "text": "Brian Tixi",
+        "type": "PERSON"
+      },
+      {
+        "start": 414,
+        "end": 418,
+        "text": "Unia",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 439,
+        "end": 452,
+        "text": "031 385 22 11",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

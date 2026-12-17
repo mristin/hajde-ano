@@ -1,0 +1,73 @@
+{
+  "name": "test-a-115",
+  "description": "Employer keeps a cook's passport in the office, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "Herr Trần Văn Hải, Koch im Sushi-Restaurant «Sakura Bay» in Kreuzlingen, berichtet, dass sein Chef, Herr Lukas Tran, seit seiner Ankunft im Mai 2025 seinen vietnamesischen Pass im Büro aufbewahrt. Er möchte den Pass zurück, traut sich aber nicht, ihn zu verlangen."
+  ],
+  "expected": [
+    {
+      "text": "Trần Văn Hải",
+      "type": "PERSON"
+    },
+    {
+      "text": "Sakura Bay",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Kreuzlingen",
+      "type": "CITY"
+    },
+    {
+      "text": "Lukas Tran",
+      "type": "PERSON"
+    },
+    {
+      "text": "Mai 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "vietnamesischen",
+      "type": "NATIONALITY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 5,
+        "end": 17,
+        "text": "Trần Văn Hải",
+        "type": "PERSON"
+      },
+      {
+        "start": 45,
+        "end": 55,
+        "text": "Sakura Bay",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 60,
+        "end": 71,
+        "text": "Kreuzlingen",
+        "type": "CITY"
+      },
+      {
+        "start": 105,
+        "end": 115,
+        "text": "Lukas Tran",
+        "type": "PERSON"
+      },
+      {
+        "start": 140,
+        "end": 148,
+        "text": "Mai 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 156,
+        "end": 171,
+        "text": "vietnamesischen",
+        "type": "NATIONALITY"
+      }
+    ]
+  ]
+}

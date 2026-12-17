@@ -1,0 +1,63 @@
+{
+  "name": "train-en-0006",
+  "description": "Short SMS from a hotel housekeeper about not being paid for split shift breaks, Gastro, English. Written by hand, all data is fictional.",
+  "documents": [
+    "Hi Sabine, its Marisol. Today again 6 to 11 and 17 to 22 at Hotel Lindenhain, but they only pay 9h. Mr Thalmann say the waiting is my free time. Can we talk Thursday? 079 541 88 03"
+  ],
+  "expected": [
+    {
+      "text": "Sabine",
+      "type": "PERSON"
+    },
+    {
+      "text": "Marisol",
+      "type": "PERSON"
+    },
+    {
+      "text": "Hotel Lindenhain",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Thalmann",
+      "type": "PERSON"
+    },
+    {
+      "text": "079 541 88 03",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 3,
+        "end": 9,
+        "text": "Sabine",
+        "type": "PERSON"
+      },
+      {
+        "start": 15,
+        "end": 22,
+        "text": "Marisol",
+        "type": "PERSON"
+      },
+      {
+        "start": 60,
+        "end": 76,
+        "text": "Hotel Lindenhain",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 103,
+        "end": 111,
+        "text": "Thalmann",
+        "type": "PERSON"
+      },
+      {
+        "start": 167,
+        "end": 180,
+        "text": "079 541 88 03",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "name": "test-es-468",
+  "description": "Chat between siblings about the family's eviction hearing at the tenancy court, logistics, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Jhonny: mana ya llego la fecha del Mietgericht para lo del desalojo\nKaren: cuando??\nJhonny: 16 de octubre 10h, Bezirksgericht Zürich, Badenerstrasse 90\nKaren: uff. y el abogado de la familia Cusicanqui sigue siendo el sr Hofstetter?\nJhonny: si, dice q el jefe de Zollikofer Transporte no puede echarnos del piso solo porq papa ya no trabaja ahi, el contrato de alquiler es aparte\nKaren: ok yo pido libre ese dia en el trabajo"
+  ],
+  "expected": [
+    {
+      "text": "Jhonny",
+      "type": "PERSON"
+    },
+    {
+      "text": "Karen",
+      "type": "PERSON"
+    },
+    {
+      "text": "16 de octubre",
+      "type": "DATE"
+    },
+    {
+      "text": "Bezirksgericht Zürich",
+      "type": "COURT"
+    },
+    {
+      "text": "Badenerstrasse 90",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "Cusicanqui",
+      "type": "FAMILY"
+    },
+    {
+      "text": "Hofstetter",
+      "type": "PERSON"
+    },
+    {
+      "text": "Zollikofer Transporte",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 6,
+        "text": "Jhonny",
+        "type": "PERSON"
+      },
+      {
+        "start": 68,
+        "end": 73,
+        "text": "Karen",
+        "type": "PERSON"
+      },
+      {
+        "start": 84,
+        "end": 90,
+        "text": "Jhonny",
+        "type": "PERSON"
+      },
+      {
+        "start": 92,
+        "end": 105,
+        "text": "16 de octubre",
+        "type": "DATE"
+      },
+      {
+        "start": 111,
+        "end": 132,
+        "text": "Bezirksgericht Zürich",
+        "type": "COURT"
+      },
+      {
+        "start": 134,
+        "end": 151,
+        "text": "Badenerstrasse 90",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 152,
+        "end": 157,
+        "text": "Karen",
+        "type": "PERSON"
+      },
+      {
+        "start": 191,
+        "end": 201,
+        "text": "Cusicanqui",
+        "type": "FAMILY"
+      },
+      {
+        "start": 221,
+        "end": 231,
+        "text": "Hofstetter",
+        "type": "PERSON"
+      },
+      {
+        "start": 233,
+        "end": 239,
+        "text": "Jhonny",
+        "type": "PERSON"
+      },
+      {
+        "start": 263,
+        "end": 284,
+        "text": "Zollikofer Transporte",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 380,
+        "end": 385,
+        "text": "Karen",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

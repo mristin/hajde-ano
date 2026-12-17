@@ -1,0 +1,93 @@
+{
+  "name": "train-k-064",
+  "description": "WhatsApp in imperfect German: boss wants mother back before the end of the post-birth work ban, Reinigung. Written by hand, all data is fictional.",
+  "documents": [
+    "guten tag frau Imhof, hier ist Hiwet. baby ist da am 2.11. gesund alles gut 🙏 aber chef von Splendora hat angerufen, herr Bachofner, sagt ich muss am 1. dezember zurück kommen sonst er nimmt andere frau für büro Hardturm. ich darf das? ich habe noch blutung und stillen. bitte rufen sie mich an 076 548 03 19. danke viel mal. Hiwet Gebremariam"
+  ],
+  "expected": [
+    {
+      "text": "Imhof",
+      "type": "PERSON"
+    },
+    {
+      "text": "Hiwet",
+      "type": "PERSON"
+    },
+    {
+      "text": "2.11.",
+      "type": "DATE"
+    },
+    {
+      "text": "Splendora",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Bachofner",
+      "type": "PERSON"
+    },
+    {
+      "text": "1. dezember",
+      "type": "DATE"
+    },
+    {
+      "text": "076 548 03 19",
+      "type": "PHONE"
+    },
+    {
+      "text": "Hiwet Gebremariam",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 15,
+        "end": 20,
+        "text": "Imhof",
+        "type": "PERSON"
+      },
+      {
+        "start": 31,
+        "end": 36,
+        "text": "Hiwet",
+        "type": "PERSON"
+      },
+      {
+        "start": 53,
+        "end": 58,
+        "text": "2.11.",
+        "type": "DATE"
+      },
+      {
+        "start": 92,
+        "end": 101,
+        "text": "Splendora",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 122,
+        "end": 131,
+        "text": "Bachofner",
+        "type": "PERSON"
+      },
+      {
+        "start": 150,
+        "end": 161,
+        "text": "1. dezember",
+        "type": "DATE"
+      },
+      {
+        "start": 295,
+        "end": 308,
+        "text": "076 548 03 19",
+        "type": "PHONE"
+      },
+      {
+        "start": 326,
+        "end": 343,
+        "text": "Hiwet Gebremariam",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,181 @@
+{
+  "name": "train-g-168",
+  "description": "Three documents: employer's final pay slip dispute, union e-mail and boss's reply, beverage distribution in Sursee, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "Lohnabrechnung Juni 2025 – Getränke Suter Sursee AG\nMitarbeiter: Bekim Shala, AHV-Nr. 756.4471.2093.68\nGrundlohn CHF 4'850.00\nAbzug Fahrzeugschaden – CHF 1'200.00\nAbzug Natel – CHF 60.00\nAuszahlung CHF 2'912.35",
+    "Grüezi Frau Suter\n\nHerr Shala hat uns seine letzte Abrechnung gezeigt. Für den Abzug von CHF 1'200.00 «Fahrzeugschaden» gibt es keine schriftliche Vereinbarung, und das Geschäftshandy wurde ihm für die Disposition abgegeben. Wir bitten um Nachzahlung bis 31.07.2025.\n\nFreundliche Grüsse\nLivia Wey, Unia Sursee",
+    "Frau Wey, der Schaden am Lastwagen ist entstanden, weil Herr Shala in Oberkirch rückwärts in eine Rampe gefahren ist. Das ist grobfahrlässig. Den Natelabzug erstatten wir, den Rest nicht. Gruss Brigitte Suter"
+  ],
+  "expected": [
+    {
+      "text": "Getränke Suter Sursee AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Bekim Shala",
+      "type": "PERSON"
+    },
+    {
+      "text": "756.4471.2093.68",
+      "type": "SOCIAL_SECURITY_NUMBER"
+    },
+    {
+      "text": "CHF 4'850.00",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 1'200.00",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 60.00",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 2'912.35",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Suter",
+      "type": "PERSON"
+    },
+    {
+      "text": "Shala",
+      "type": "PERSON"
+    },
+    {
+      "text": "31.07.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Livia Wey",
+      "type": "PERSON"
+    },
+    {
+      "text": "Unia Sursee",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Wey",
+      "type": "PERSON"
+    },
+    {
+      "text": "Oberkirch",
+      "type": "CITY"
+    },
+    {
+      "text": "Brigitte Suter",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 27,
+        "end": 51,
+        "text": "Getränke Suter Sursee AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 65,
+        "end": 76,
+        "text": "Bekim Shala",
+        "type": "PERSON"
+      },
+      {
+        "start": 86,
+        "end": 102,
+        "text": "756.4471.2093.68",
+        "type": "SOCIAL_SECURITY_NUMBER"
+      },
+      {
+        "start": 113,
+        "end": 125,
+        "text": "CHF 4'850.00",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 150,
+        "end": 162,
+        "text": "CHF 1'200.00",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 177,
+        "end": 186,
+        "text": "CHF 60.00",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 198,
+        "end": 210,
+        "text": "CHF 2'912.35",
+        "type": "AMOUNT"
+      }
+    ],
+    [
+      {
+        "start": 12,
+        "end": 17,
+        "text": "Suter",
+        "type": "PERSON"
+      },
+      {
+        "start": 24,
+        "end": 29,
+        "text": "Shala",
+        "type": "PERSON"
+      },
+      {
+        "start": 89,
+        "end": 101,
+        "text": "CHF 1'200.00",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 255,
+        "end": 265,
+        "text": "31.07.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 287,
+        "end": 296,
+        "text": "Livia Wey",
+        "type": "PERSON"
+      },
+      {
+        "start": 298,
+        "end": 309,
+        "text": "Unia Sursee",
+        "type": "ORGANIZATION"
+      }
+    ],
+    [
+      {
+        "start": 5,
+        "end": 8,
+        "text": "Wey",
+        "type": "PERSON"
+      },
+      {
+        "start": 61,
+        "end": 66,
+        "text": "Shala",
+        "type": "PERSON"
+      },
+      {
+        "start": 70,
+        "end": 79,
+        "text": "Oberkirch",
+        "type": "CITY"
+      },
+      {
+        "start": 194,
+        "end": 208,
+        "text": "Brigitte Suter",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

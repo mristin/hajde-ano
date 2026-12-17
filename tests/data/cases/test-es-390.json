@@ -1,0 +1,179 @@
+{
+  "name": "test-es-390",
+  "description": "Demolition worker exposed to asbestos, Spanish letter to accident insurer, construction. Written by hand, all data is fictional.",
+  "documents": [
+    "Neuchâtel, 9 de enero de 2025\n\nSuva, Agencia de La Chaux-de-Fonds\nAvenue Léopold-Robert 23\n2300 La Chaux-de-Fonds\n\nAsunto: posible exposición al amianto – Sr. Wilson Caicedo Riascos, nacido el 30.10.1979\n\nSeñoras y señores:\n\nEl Sr. Caicedo trabajó del 2 al 20 de diciembre de 2024 en la demolición de un antiguo taller en Le Locle para Démolition Jura Express Sàrl. Según él, nadie les informó de que había amianto en las placas del techo y trabajaron sin mascarilla. Otro empleado de la empresa, el Sr. Damien Perrinjaquet, confirmó después que había amianto.\n\nLes pido que registren la exposición y que se haga un control médico. Adjunto su número AVS: 756.7704.1186.39.\n\nAtentamente,\nPaula Andrea Restrepo\nSIT Neuchâtel"
+  ],
+  "expected": [
+    {
+      "text": "Neuchâtel",
+      "type": "CITY"
+    },
+    {
+      "text": "9 de enero de 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Suva",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "La Chaux-de-Fonds",
+      "type": "CITY"
+    },
+    {
+      "text": "Avenue Léopold-Robert 23",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "2300",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Wilson Caicedo Riascos",
+      "type": "PERSON"
+    },
+    {
+      "text": "30.10.1979",
+      "type": "DATE_OF_BIRTH"
+    },
+    {
+      "text": "Caicedo",
+      "type": "PERSON"
+    },
+    {
+      "text": "20 de diciembre de 2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Le Locle",
+      "type": "CITY"
+    },
+    {
+      "text": "Démolition Jura Express Sàrl",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Damien Perrinjaquet",
+      "type": "PERSON"
+    },
+    {
+      "text": "756.7704.1186.39",
+      "type": "SOCIAL_SECURITY_NUMBER"
+    },
+    {
+      "text": "Paula Andrea Restrepo",
+      "type": "PERSON"
+    },
+    {
+      "text": "SIT Neuchâtel",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 9,
+        "text": "Neuchâtel",
+        "type": "CITY"
+      },
+      {
+        "start": 11,
+        "end": 29,
+        "text": "9 de enero de 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 31,
+        "end": 35,
+        "text": "Suva",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 48,
+        "end": 65,
+        "text": "La Chaux-de-Fonds",
+        "type": "CITY"
+      },
+      {
+        "start": 66,
+        "end": 90,
+        "text": "Avenue Léopold-Robert 23",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 91,
+        "end": 95,
+        "text": "2300",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 96,
+        "end": 113,
+        "text": "La Chaux-de-Fonds",
+        "type": "CITY"
+      },
+      {
+        "start": 159,
+        "end": 181,
+        "text": "Wilson Caicedo Riascos",
+        "type": "PERSON"
+      },
+      {
+        "start": 193,
+        "end": 203,
+        "text": "30.10.1979",
+        "type": "DATE_OF_BIRTH"
+      },
+      {
+        "start": 232,
+        "end": 239,
+        "text": "Caicedo",
+        "type": "PERSON"
+      },
+      {
+        "start": 257,
+        "end": 280,
+        "text": "20 de diciembre de 2024",
+        "type": "DATE"
+      },
+      {
+        "start": 322,
+        "end": 330,
+        "text": "Le Locle",
+        "type": "CITY"
+      },
+      {
+        "start": 336,
+        "end": 364,
+        "text": "Démolition Jura Express Sàrl",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 504,
+        "end": 523,
+        "text": "Damien Perrinjaquet",
+        "type": "PERSON"
+      },
+      {
+        "start": 655,
+        "end": 671,
+        "text": "756.7704.1186.39",
+        "type": "SOCIAL_SECURITY_NUMBER"
+      },
+      {
+        "start": 687,
+        "end": 708,
+        "text": "Paula Andrea Restrepo",
+        "type": "PERSON"
+      },
+      {
+        "start": 709,
+        "end": 722,
+        "text": "SIT Neuchâtel",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

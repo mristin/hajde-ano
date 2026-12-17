@@ -1,0 +1,43 @@
+{
+  "name": "test-es-462",
+  "description": "Two-line SMS reminding a worker of the labour court hearing, logistics, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Recordatorio: mañana 09:00 Tribunal de prud'hommes de Lausanne, Palais de Montbenon, sala 2. Trae pasaporte y contrato. Te espero fuera. Begoña (SIT)"
+  ],
+  "expected": [
+    {
+      "text": "Tribunal de prud'hommes de Lausanne",
+      "type": "COURT"
+    },
+    {
+      "text": "Begoña",
+      "type": "PERSON"
+    },
+    {
+      "text": "SIT",
+      "type": "ORG_ABBREVIATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 27,
+        "end": 62,
+        "text": "Tribunal de prud'hommes de Lausanne",
+        "type": "COURT"
+      },
+      {
+        "start": 137,
+        "end": 143,
+        "text": "Begoña",
+        "type": "PERSON"
+      },
+      {
+        "start": 145,
+        "end": 148,
+        "text": "SIT",
+        "type": "ORG_ABBREVIATION"
+      }
+    ]
+  ]
+}

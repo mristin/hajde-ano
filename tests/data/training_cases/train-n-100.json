@@ -1,0 +1,187 @@
+{
+  "name": "train-n-100",
+  "description": "Conciliation request for reference and salary certificate against restaurant run by a couple, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "Schlichtungsgesuch\nan die Schlichtungsbehörde des Bezirks Bremgarten\n\nGesuchsteller: Yonas Weldegiorgis, geb. 01.01.1993, Zürcherstrasse 6, 5620 Bremgarten AG\n\nGesuchsgegner: Eheleute Kunz, Restaurant Reussblick, Marktgasse 12, 5620 Bremgarten AG\n\nRechtsbegehren:\n1. Die Gesuchsgegner seien zu verpflichten, dem Gesuchsteller ein Arbeitszeugnis über die Anstellung vom 1. August 2023 bis 31. Juli 2025 auszustellen.\n2. Die Gesuchsgegner seien zu verpflichten, dem Gesuchsteller die Lohnausweise 2023, 2024 und 2025 auszustellen.\n3. Die Gesuchsgegner seien zu verpflichten, CHF 600.– zurückzuzahlen, die als «Kleidergeld» vom Lohn abgezogen wurden.\n\nBegründung: Die Eheleute Kunz führen das Restaurant als einfache Gesellschaft. Ein schriftlicher Arbeitsvertrag besteht nicht. Trotz Aufforderung vom 18.08.2025 wurden weder Zeugnis noch Lohnausweise ausgestellt.\n\nBremgarten, 10. September 2025\nYonas Weldegiorgis"
+  ],
+  "expected": [
+    {
+      "text": "Schlichtungsbehörde des Bezirks Bremgarten",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "Yonas Weldegiorgis",
+      "type": "PERSON"
+    },
+    {
+      "text": "01.01.1993",
+      "type": "DATE_OF_BIRTH"
+    },
+    {
+      "text": "Zürcherstrasse 6",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "5620",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Bremgarten AG",
+      "type": "CITY"
+    },
+    {
+      "text": "Kunz",
+      "type": "FAMILY"
+    },
+    {
+      "text": "Restaurant Reussblick",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Marktgasse 12",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "1. August 2023",
+      "type": "DATE"
+    },
+    {
+      "text": "31. Juli 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 600.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "18.08.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Bremgarten",
+      "type": "CITY"
+    },
+    {
+      "text": "10. September 2025",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 26,
+        "end": 68,
+        "text": "Schlichtungsbehörde des Bezirks Bremgarten",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 85,
+        "end": 103,
+        "text": "Yonas Weldegiorgis",
+        "type": "PERSON"
+      },
+      {
+        "start": 110,
+        "end": 120,
+        "text": "01.01.1993",
+        "type": "DATE_OF_BIRTH"
+      },
+      {
+        "start": 122,
+        "end": 138,
+        "text": "Zürcherstrasse 6",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 140,
+        "end": 144,
+        "text": "5620",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 145,
+        "end": 158,
+        "text": "Bremgarten AG",
+        "type": "CITY"
+      },
+      {
+        "start": 184,
+        "end": 188,
+        "text": "Kunz",
+        "type": "FAMILY"
+      },
+      {
+        "start": 190,
+        "end": 211,
+        "text": "Restaurant Reussblick",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 213,
+        "end": 226,
+        "text": "Marktgasse 12",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 228,
+        "end": 232,
+        "text": "5620",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 233,
+        "end": 246,
+        "text": "Bremgarten AG",
+        "type": "CITY"
+      },
+      {
+        "start": 369,
+        "end": 383,
+        "text": "1. August 2023",
+        "type": "DATE"
+      },
+      {
+        "start": 388,
+        "end": 401,
+        "text": "31. Juli 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 573,
+        "end": 582,
+        "text": "CHF 600.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 674,
+        "end": 678,
+        "text": "Kunz",
+        "type": "FAMILY"
+      },
+      {
+        "start": 799,
+        "end": 809,
+        "text": "18.08.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 863,
+        "end": 873,
+        "text": "Bremgarten",
+        "type": "CITY"
+      },
+      {
+        "start": 875,
+        "end": 893,
+        "text": "10. September 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 894,
+        "end": 912,
+        "text": "Yonas Weldegiorgis",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

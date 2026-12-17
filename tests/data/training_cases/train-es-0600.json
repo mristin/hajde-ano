@@ -1,0 +1,117 @@
+{
+  "name": "train-es-0600",
+  "description": "Chat between counsellor and cleaner about wage below cleaning CBA minimum, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Gisela (asesora): Hola Edith, ya miré tu contrato con Purline AG\nGisela (asesora): pagan CHF 19.80 la hora, pero el mínimo del convenio de limpieza para tu categoría es más alto\nedith torrico: en serio?? llevo dos años asi\nGisela (asesora): sí. Podemos reclamar la diferencia hasta 5 años atrás. Mándame todas las nóminas desde el 01.09.2023\nedith torrico: ok las tengo en una carpeta. el lunes paso por la oficina en Aarau?\nGisela (asesora): perfecto, Bahnhofstrasse 58, a las 14 h"
+  ],
+  "expected": [
+    {
+      "text": "Gisela",
+      "type": "PERSON"
+    },
+    {
+      "text": "Edith",
+      "type": "PERSON"
+    },
+    {
+      "text": "Purline AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "CHF 19.80",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "edith torrico",
+      "type": "PERSON"
+    },
+    {
+      "text": "01.09.2023",
+      "type": "DATE"
+    },
+    {
+      "text": "Aarau",
+      "type": "CITY"
+    },
+    {
+      "text": "Bahnhofstrasse 58",
+      "type": "ADDRESS"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 6,
+        "text": "Gisela",
+        "type": "PERSON"
+      },
+      {
+        "start": 23,
+        "end": 28,
+        "text": "Edith",
+        "type": "PERSON"
+      },
+      {
+        "start": 54,
+        "end": 64,
+        "text": "Purline AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 65,
+        "end": 71,
+        "text": "Gisela",
+        "type": "PERSON"
+      },
+      {
+        "start": 89,
+        "end": 98,
+        "text": "CHF 19.80",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 178,
+        "end": 191,
+        "text": "edith torrico",
+        "type": "PERSON"
+      },
+      {
+        "start": 223,
+        "end": 229,
+        "text": "Gisela",
+        "type": "PERSON"
+      },
+      {
+        "start": 331,
+        "end": 341,
+        "text": "01.09.2023",
+        "type": "DATE"
+      },
+      {
+        "start": 342,
+        "end": 355,
+        "text": "edith torrico",
+        "type": "PERSON"
+      },
+      {
+        "start": 418,
+        "end": 423,
+        "text": "Aarau",
+        "type": "CITY"
+      },
+      {
+        "start": 425,
+        "end": 431,
+        "text": "Gisela",
+        "type": "PERSON"
+      },
+      {
+        "start": 453,
+        "end": 470,
+        "text": "Bahnhofstrasse 58",
+        "type": "ADDRESS"
+      }
+    ]
+  ]
+}

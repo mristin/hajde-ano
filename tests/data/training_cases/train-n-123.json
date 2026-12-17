@@ -1,0 +1,53 @@
+{
+  "name": "train-n-123",
+  "description": "Swiss German chat message confirming a clean handover and deposit refund, Reinigung. Written by hand, all data is fictional.",
+  "documents": [
+    "Hoi Senad, d Abnahm vom Zimmer isch guet gsi, nüt z beanstande. D Kaution vo Fr. 850.- chunt nächschti Wuche ufs Konto. Gruess, Ursi vo Purclean"
+  ],
+  "expected": [
+    {
+      "text": "Senad",
+      "type": "PERSON"
+    },
+    {
+      "text": "Fr. 850.-",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Ursi",
+      "type": "PERSON"
+    },
+    {
+      "text": "Purclean",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 4,
+        "end": 9,
+        "text": "Senad",
+        "type": "PERSON"
+      },
+      {
+        "start": 77,
+        "end": 86,
+        "text": "Fr. 850.-",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 128,
+        "end": 132,
+        "text": "Ursi",
+        "type": "PERSON"
+      },
+      {
+        "start": 136,
+        "end": 144,
+        "text": "Purclean",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

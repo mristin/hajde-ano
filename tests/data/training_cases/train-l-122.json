@@ -1,0 +1,221 @@
+{
+  "name": "train-l-122",
+  "description": "Bulgarian carer charged a placement fee and travel costs by the agency, carer e-mail, agency reply and union note. Written by hand, all data is fictional.",
+  "documents": [
+    "Betreff: Abzug Lohn Februar\n\nGuten Tag Herr Brodbeck\n\nauf meine Lohnabrechnung Februar sind CHF 500 «Vermittlungsgebühr» und EUR 180 für die Busreise Sofia–Basel abgezogen. Im Vertrag steht davon nichts. Ich arbeite für Sie seit 2.2.2026 bei Frau Leuenberger in Riehen. Bitte zahlen Sie mir das zurück.\n\nDesislava Gancheva\nTel. +359 88 714 2290",
+    "Sehr geehrte Frau Gancheva\n\nDie Vermittlungsgebühr ist in unseren AGB geregelt, die Sie beim Bewerbungsgespräch in Plovdiv erhalten haben. Die Reisekosten übernimmt die Herbstlicht Betreuung GmbH nur bei einem Einsatz von mindestens 6 Monaten. Wir bitten um Verständnis.\n\nMit freundlichen Grüssen\nStefan Brodbeck, Geschäftsführer",
+    "Notiz Unia Nordwestschweiz, 03.03.2026, M. Thurnherr: Vermittlungsgebühr bei Stellensuchenden ist nach AVG unzulässig, Rückforderung CHF 500. Reisekosten: Vertrag prüfen, Spesenregelung fehlt. Frau Gancheva bringt AGB und Vertrag am 10.03.2026."
+  ],
+  "expected": [
+    {
+      "text": "Brodbeck",
+      "type": "PERSON"
+    },
+    {
+      "text": "CHF 500",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "EUR 180",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Sofia",
+      "type": "CITY"
+    },
+    {
+      "text": "Basel",
+      "type": "CITY"
+    },
+    {
+      "text": "2.2.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Leuenberger",
+      "type": "PERSON"
+    },
+    {
+      "text": "Riehen",
+      "type": "CITY"
+    },
+    {
+      "text": "Desislava Gancheva",
+      "type": "PERSON"
+    },
+    {
+      "text": "+359 88 714 2290",
+      "type": "PHONE"
+    },
+    {
+      "text": "Gancheva",
+      "type": "PERSON"
+    },
+    {
+      "text": "Plovdiv",
+      "type": "CITY"
+    },
+    {
+      "text": "Herbstlicht Betreuung GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Stefan Brodbeck",
+      "type": "PERSON"
+    },
+    {
+      "text": "Unia Nordwestschweiz",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "03.03.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "M. Thurnherr",
+      "type": "PERSON"
+    },
+    {
+      "text": "AVG",
+      "type": "ORG_ABBREVIATION"
+    },
+    {
+      "text": "10.03.2026",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 44,
+        "end": 52,
+        "text": "Brodbeck",
+        "type": "PERSON"
+      },
+      {
+        "start": 92,
+        "end": 99,
+        "text": "CHF 500",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 125,
+        "end": 132,
+        "text": "EUR 180",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 150,
+        "end": 155,
+        "text": "Sofia",
+        "type": "CITY"
+      },
+      {
+        "start": 156,
+        "end": 161,
+        "text": "Basel",
+        "type": "CITY"
+      },
+      {
+        "start": 229,
+        "end": 237,
+        "text": "2.2.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 247,
+        "end": 258,
+        "text": "Leuenberger",
+        "type": "PERSON"
+      },
+      {
+        "start": 262,
+        "end": 268,
+        "text": "Riehen",
+        "type": "CITY"
+      },
+      {
+        "start": 304,
+        "end": 322,
+        "text": "Desislava Gancheva",
+        "type": "PERSON"
+      },
+      {
+        "start": 328,
+        "end": 344,
+        "text": "+359 88 714 2290",
+        "type": "PHONE"
+      }
+    ],
+    [
+      {
+        "start": 18,
+        "end": 26,
+        "text": "Gancheva",
+        "type": "PERSON"
+      },
+      {
+        "start": 115,
+        "end": 122,
+        "text": "Plovdiv",
+        "type": "CITY"
+      },
+      {
+        "start": 169,
+        "end": 195,
+        "text": "Herbstlicht Betreuung GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 297,
+        "end": 312,
+        "text": "Stefan Brodbeck",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 6,
+        "end": 26,
+        "text": "Unia Nordwestschweiz",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 28,
+        "end": 38,
+        "text": "03.03.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 40,
+        "end": 52,
+        "text": "M. Thurnherr",
+        "type": "PERSON"
+      },
+      {
+        "start": 103,
+        "end": 106,
+        "text": "AVG",
+        "type": "ORG_ABBREVIATION"
+      },
+      {
+        "start": 133,
+        "end": 140,
+        "text": "CHF 500",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 198,
+        "end": 206,
+        "text": "Gancheva",
+        "type": "PERSON"
+      },
+      {
+        "start": 233,
+        "end": 243,
+        "text": "10.03.2026",
+        "type": "DATE"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "name": "train-en-0091",
+  "description": "Public holiday supplement missing for clinic cleaner, e-mail, Reinigung, Ticino, English. Written by hand, all data is fictional.",
+  "documents": [
+    "Dear Mr Sciaroni,\n\nOn 1 August and on 15 August I worked the full shift at the clinic in Sorengo, 8 hours each day. My payslip for August shows normal hours only. In my contract (art. 9) it is written that work on public holidays is paid with a 100 % supplement. Please correct this with the September salary.\n\nRegards,\nPradeep Venkataraman\nPulito Ticino SA, employee no. 2207"
+  ],
+  "expected": [
+    {
+      "text": "Sciaroni",
+      "type": "PERSON"
+    },
+    {
+      "text": "1 August",
+      "type": "DATE"
+    },
+    {
+      "text": "15 August",
+      "type": "DATE"
+    },
+    {
+      "text": "Sorengo",
+      "type": "CITY"
+    },
+    {
+      "text": "Pradeep Venkataraman",
+      "type": "PERSON"
+    },
+    {
+      "text": "Pulito Ticino SA",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "2207",
+      "type": "CUSTOMER_NUMBER"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 8,
+        "end": 16,
+        "text": "Sciaroni",
+        "type": "PERSON"
+      },
+      {
+        "start": 22,
+        "end": 30,
+        "text": "1 August",
+        "type": "DATE"
+      },
+      {
+        "start": 38,
+        "end": 47,
+        "text": "15 August",
+        "type": "DATE"
+      },
+      {
+        "start": 89,
+        "end": 96,
+        "text": "Sorengo",
+        "type": "CITY"
+      },
+      {
+        "start": 320,
+        "end": 340,
+        "text": "Pradeep Venkataraman",
+        "type": "PERSON"
+      },
+      {
+        "start": 341,
+        "end": 357,
+        "text": "Pulito Ticino SA",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 372,
+        "end": 376,
+        "text": "2207",
+        "type": "CUSTOMER_NUMBER"
+      }
+    ]
+  ]
+}

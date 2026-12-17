@@ -1,0 +1,109 @@
+{
+  "name": "test-en-260",
+  "description": "E-mail from an Irish hotel receptionist asking whether notice given during holiday is valid, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "Subject: notice during my holidays?\n\nHi there,\n\nmy name is Siobhán Ní Bhriain, I work at the front desk of the Lakeview Boutique Hotel in Brunnen. I was on holiday in Ireland from 2 to 16 October and when I came back there was a letter dated 7 October in my mailbox giving me notice to 30 November. Does the notice period start on 7 October or when I actually read it? The hotel manager Mr Imhof says it doesn't matter.\n\nThanks a million,\nSiobhán\n+41 79 552 08 16"
+  ],
+  "expected": [
+    {
+      "text": "Siobhán Ní Bhriain",
+      "type": "PERSON"
+    },
+    {
+      "text": "Lakeview Boutique Hotel",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Brunnen",
+      "type": "CITY"
+    },
+    {
+      "text": "Ireland",
+      "type": "COUNTRY"
+    },
+    {
+      "text": "7 October",
+      "type": "DATE"
+    },
+    {
+      "text": "30 November",
+      "type": "DATE"
+    },
+    {
+      "text": "Imhof",
+      "type": "PERSON"
+    },
+    {
+      "text": "Siobhán",
+      "type": "PERSON"
+    },
+    {
+      "text": "+41 79 552 08 16",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 59,
+        "end": 77,
+        "text": "Siobhán Ní Bhriain",
+        "type": "PERSON"
+      },
+      {
+        "start": 111,
+        "end": 134,
+        "text": "Lakeview Boutique Hotel",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 138,
+        "end": 145,
+        "text": "Brunnen",
+        "type": "CITY"
+      },
+      {
+        "start": 167,
+        "end": 174,
+        "text": "Ireland",
+        "type": "COUNTRY"
+      },
+      {
+        "start": 242,
+        "end": 251,
+        "text": "7 October",
+        "type": "DATE"
+      },
+      {
+        "start": 286,
+        "end": 297,
+        "text": "30 November",
+        "type": "DATE"
+      },
+      {
+        "start": 331,
+        "end": 340,
+        "text": "7 October",
+        "type": "DATE"
+      },
+      {
+        "start": 390,
+        "end": 395,
+        "text": "Imhof",
+        "type": "PERSON"
+      },
+      {
+        "start": 439,
+        "end": 446,
+        "text": "Siobhán",
+        "type": "PERSON"
+      },
+      {
+        "start": 447,
+        "end": 463,
+        "text": "+41 79 552 08 16",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

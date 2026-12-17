@@ -1,0 +1,133 @@
+{
+  "name": "train-es-0259",
+  "description": "E-mail asking about notice period during probation, cleaning, Spanish with mistakes. Written by hand, all data is fictional.",
+  "documents": [
+    "De: jhonny.paucar88@hotmail.com\nPara: consultas@caritas-bern.ch\nAsunto: despido en periodo de prueva\n\nbuenas, me llamo Jhonny Paucar soy peruano, empese a trabajar el 3 de marzo en Reinigungsservice Aare Blitz en Bern, Länggassstrasse 51. el 20 de marzo la jefa me dijo que me vaya en 7 dias porque estoy en la Probezeit. es legal? no tengo contrato escrito, solo whatsapp. me deben 46 horas a 23 francos la hora. gracias por ayudar\nJhonny\n079 220 74 31"
+  ],
+  "expected": [
+    {
+      "text": "jhonny.paucar88@hotmail.com",
+      "type": "EMAIL"
+    },
+    {
+      "text": "consultas@caritas-bern.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "Jhonny Paucar",
+      "type": "PERSON"
+    },
+    {
+      "text": "peruano",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "3 de marzo",
+      "type": "DATE"
+    },
+    {
+      "text": "Reinigungsservice Aare Blitz",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Bern",
+      "type": "CITY"
+    },
+    {
+      "text": "Länggassstrasse 51",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "20 de marzo",
+      "type": "DATE"
+    },
+    {
+      "text": "23 francos",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Jhonny",
+      "type": "PERSON"
+    },
+    {
+      "text": "079 220 74 31",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 4,
+        "end": 31,
+        "text": "jhonny.paucar88@hotmail.com",
+        "type": "EMAIL"
+      },
+      {
+        "start": 38,
+        "end": 63,
+        "text": "consultas@caritas-bern.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 119,
+        "end": 132,
+        "text": "Jhonny Paucar",
+        "type": "PERSON"
+      },
+      {
+        "start": 137,
+        "end": 144,
+        "text": "peruano",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 167,
+        "end": 177,
+        "text": "3 de marzo",
+        "type": "DATE"
+      },
+      {
+        "start": 181,
+        "end": 209,
+        "text": "Reinigungsservice Aare Blitz",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 213,
+        "end": 217,
+        "text": "Bern",
+        "type": "CITY"
+      },
+      {
+        "start": 219,
+        "end": 237,
+        "text": "Länggassstrasse 51",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 242,
+        "end": 253,
+        "text": "20 de marzo",
+        "type": "DATE"
+      },
+      {
+        "start": 394,
+        "end": 404,
+        "text": "23 francos",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 433,
+        "end": 439,
+        "text": "Jhonny",
+        "type": "PERSON"
+      },
+      {
+        "start": 440,
+        "end": 453,
+        "text": "079 220 74 31",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "name": "train-en-0102",
+  "description": "WhatsApp chat of a parcel driver about a deduction for a damaged van, Logistik, English. Written by hand, all data is fictional.",
+  "documents": [
+    "[07:42] Kwabena: boss say i must pay 900 francs for the mirror of the van\n[07:43] Kwabena: it was not me, the van was like this when i took it at depot Dietikon\n[07:51] Efua Sarpong: did u take photo in morning?\n[07:52] Kwabena: yes i have photo with time 06:15\n[07:52] Efua Sarpong: then send it to the union lady, Mrs Tschanz. her number 044 295 31 70\n[07:55] Kwabena: ok. Paketblitz GmbH always do this to new drivers"
+  ],
+  "expected": [
+    {
+      "text": "Kwabena",
+      "type": "PERSON"
+    },
+    {
+      "text": "900 francs",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Dietikon",
+      "type": "CITY"
+    },
+    {
+      "text": "Efua Sarpong",
+      "type": "PERSON"
+    },
+    {
+      "text": "Tschanz",
+      "type": "PERSON"
+    },
+    {
+      "text": "044 295 31 70",
+      "type": "PHONE"
+    },
+    {
+      "text": "Paketblitz GmbH",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 8,
+        "end": 15,
+        "text": "Kwabena",
+        "type": "PERSON"
+      },
+      {
+        "start": 37,
+        "end": 47,
+        "text": "900 francs",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 82,
+        "end": 89,
+        "text": "Kwabena",
+        "type": "PERSON"
+      },
+      {
+        "start": 152,
+        "end": 160,
+        "text": "Dietikon",
+        "type": "CITY"
+      },
+      {
+        "start": 169,
+        "end": 181,
+        "text": "Efua Sarpong",
+        "type": "PERSON"
+      },
+      {
+        "start": 220,
+        "end": 227,
+        "text": "Kwabena",
+        "type": "PERSON"
+      },
+      {
+        "start": 270,
+        "end": 282,
+        "text": "Efua Sarpong",
+        "type": "PERSON"
+      },
+      {
+        "start": 320,
+        "end": 327,
+        "text": "Tschanz",
+        "type": "PERSON"
+      },
+      {
+        "start": 340,
+        "end": 353,
+        "text": "044 295 31 70",
+        "type": "PHONE"
+      },
+      {
+        "start": 362,
+        "end": 369,
+        "text": "Kwabena",
+        "type": "PERSON"
+      },
+      {
+        "start": 375,
+        "end": 390,
+        "text": "Paketblitz GmbH",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

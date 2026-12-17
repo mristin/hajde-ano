@@ -1,0 +1,159 @@
+{
+  "name": "test-es-384",
+  "description": "Family of grape pickers lodged in a barn, health inspection request, Spanish complaint letter, harvest. Written by hand, all data is fictional.",
+  "documents": [
+    "A la Dirección General de Salud del cantón de Vaud\nPlace de la Riponne 10\n1014 Lausanne\n\nMorges, 2 de octubre de 2024\n\nDenuncia sobre alojamiento de vendimiadores\n\nSeñoras y señores:\n\nSomos la familia Mamani Choque, cinco adultos bolivianos que trabajan en la vendimia del Domaine de la Côte Fleurie en Féchy. Nos alojan en un granero sin ventanas, con colchones en el suelo y un solo baño químico para catorce personas. Nos descuentan 20 francos diarios por este «alojamiento».\n\nPedimos una inspección urgente. Pueden contactarnos a través de la Sra. Valeria Cusicanqui, de la Asociación Bolivia-Suiza, tel. 021 802 37 64.\n\nAtentamente,\nfamilia Mamani Choque"
+  ],
+  "expected": [
+    {
+      "text": "Dirección General de Salud del cantón de Vaud",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "Place de la Riponne 10",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "1014",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Lausanne",
+      "type": "CITY"
+    },
+    {
+      "text": "Morges",
+      "type": "CITY"
+    },
+    {
+      "text": "2 de octubre de 2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Mamani Choque",
+      "type": "FAMILY"
+    },
+    {
+      "text": "bolivianos",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Domaine de la Côte Fleurie",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Féchy",
+      "type": "CITY"
+    },
+    {
+      "text": "20 francos",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Valeria Cusicanqui",
+      "type": "PERSON"
+    },
+    {
+      "text": "Asociación Bolivia-Suiza",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "021 802 37 64",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 5,
+        "end": 50,
+        "text": "Dirección General de Salud del cantón de Vaud",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 51,
+        "end": 73,
+        "text": "Place de la Riponne 10",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 74,
+        "end": 78,
+        "text": "1014",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 79,
+        "end": 87,
+        "text": "Lausanne",
+        "type": "CITY"
+      },
+      {
+        "start": 89,
+        "end": 95,
+        "text": "Morges",
+        "type": "CITY"
+      },
+      {
+        "start": 97,
+        "end": 117,
+        "text": "2 de octubre de 2024",
+        "type": "DATE"
+      },
+      {
+        "start": 201,
+        "end": 214,
+        "text": "Mamani Choque",
+        "type": "FAMILY"
+      },
+      {
+        "start": 230,
+        "end": 240,
+        "text": "bolivianos",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 273,
+        "end": 299,
+        "text": "Domaine de la Côte Fleurie",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 303,
+        "end": 308,
+        "text": "Féchy",
+        "type": "CITY"
+      },
+      {
+        "start": 436,
+        "end": 446,
+        "text": "20 francos",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 552,
+        "end": 570,
+        "text": "Valeria Cusicanqui",
+        "type": "PERSON"
+      },
+      {
+        "start": 578,
+        "end": 602,
+        "text": "Asociación Bolivia-Suiza",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 609,
+        "end": 622,
+        "text": "021 802 37 64",
+        "type": "PHONE"
+      },
+      {
+        "start": 646,
+        "end": 659,
+        "text": "Mamani Choque",
+        "type": "FAMILY"
+      }
+    ]
+  ]
+}

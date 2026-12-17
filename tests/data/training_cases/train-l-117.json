@@ -1,0 +1,103 @@
+{
+  "name": "train-l-117",
+  "description": "French chat between a Senegalese home care worker and the agency about a cancelled shift that should be paid. Written by hand, all data is fictional.",
+  "documents": [
+    "Ndeye Coumba, 18:02: Bonsoir Mme Jeanneret, je suis devant chez M. Perrinjaquet mais personne n'ouvre\nMme Jeanneret (Assistance Domicile Littoral), 18:10: Ah pardon, sa fille l'a pris chez elle à Peseux ce soir, j'ai oublié de vous prévenir\nNdeye Coumba, 18:11: d'accord mais j'ai pris le bus depuis Marin, est-ce que l'intervention est payée?\nMme Jeanneret (Assistance Domicile Littoral), 18:25: Non, on ne facture pas au client donc pas payé, désolée\nNdeye Coumba, 18:27: c'est la troisième fois ce mois. Mon contrat dit 2 heures minimum par intervention. Je vais en parler au syndicat"
+  ],
+  "expected": [
+    {
+      "text": "Ndeye Coumba",
+      "type": "PERSON"
+    },
+    {
+      "text": "Jeanneret",
+      "type": "PERSON"
+    },
+    {
+      "text": "Perrinjaquet",
+      "type": "PERSON"
+    },
+    {
+      "text": "Assistance Domicile Littoral",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Peseux",
+      "type": "CITY"
+    },
+    {
+      "text": "Marin",
+      "type": "CITY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 12,
+        "text": "Ndeye Coumba",
+        "type": "PERSON"
+      },
+      {
+        "start": 33,
+        "end": 42,
+        "text": "Jeanneret",
+        "type": "PERSON"
+      },
+      {
+        "start": 67,
+        "end": 79,
+        "text": "Perrinjaquet",
+        "type": "PERSON"
+      },
+      {
+        "start": 106,
+        "end": 115,
+        "text": "Jeanneret",
+        "type": "PERSON"
+      },
+      {
+        "start": 117,
+        "end": 145,
+        "text": "Assistance Domicile Littoral",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 196,
+        "end": 202,
+        "text": "Peseux",
+        "type": "CITY"
+      },
+      {
+        "start": 241,
+        "end": 253,
+        "text": "Ndeye Coumba",
+        "type": "PERSON"
+      },
+      {
+        "start": 300,
+        "end": 305,
+        "text": "Marin",
+        "type": "CITY"
+      },
+      {
+        "start": 348,
+        "end": 357,
+        "text": "Jeanneret",
+        "type": "PERSON"
+      },
+      {
+        "start": 359,
+        "end": 387,
+        "text": "Assistance Domicile Littoral",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 453,
+        "end": 465,
+        "text": "Ndeye Coumba",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

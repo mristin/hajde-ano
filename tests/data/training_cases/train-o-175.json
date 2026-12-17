@@ -1,0 +1,155 @@
+{
+  "name": "train-o-175",
+  "description": "Refusal of unemployment benefits after resignation from a staff flat job, French letter to the unemployment fund, cleaning, FAMILY. Written by hand, all data is fictional.",
+  "documents": [
+    "Caisse de chômage Unia\nRue de Genève 83\n1004 Lausanne\n\nOpposition à la décision du 3 décembre 2025 – assuré n° 756.8820.1647.03\n\nMadame, Monsieur,\n\nJe m'oppose à la décision qui me suspend 31 jours d'indemnités pour chômage fautif. J'étais employée comme femme de ménage et logée chez la famille Delacrétaz, à Épalinges. J'ai démissionné le 15 octobre 2025 parce que M. Delacrétaz entrait dans ma chambre sans frapper et me faisait des remarques déplacées. J'en ai parlé à mon médecin, Dre Pascale Monnier, qui peut le confirmer.\n\nOn ne pouvait pas exiger de moi de rester. Je joins le certificat médical et les messages.\n\nVeuillez agréer mes salutations.\nMaria Fernanda Lourenço Alves\nAvenue de la Gare 3, 1066 Épalinges"
+  ],
+  "expected": [
+    {
+      "text": "Caisse de chômage Unia",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Rue de Genève 83",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "1004",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Lausanne",
+      "type": "CITY"
+    },
+    {
+      "text": "3 décembre 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "756.8820.1647.03",
+      "type": "SOCIAL_SECURITY_NUMBER"
+    },
+    {
+      "text": "Delacrétaz",
+      "type": "PERSON"
+    },
+    {
+      "text": "Épalinges",
+      "type": "CITY"
+    },
+    {
+      "text": "15 octobre 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Pascale Monnier",
+      "type": "PERSON"
+    },
+    {
+      "text": "Maria Fernanda Lourenço Alves",
+      "type": "PERSON"
+    },
+    {
+      "text": "Avenue de la Gare 3",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "1066",
+      "type": "POSTAL_CODE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 22,
+        "text": "Caisse de chômage Unia",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 23,
+        "end": 39,
+        "text": "Rue de Genève 83",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 40,
+        "end": 44,
+        "text": "1004",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 45,
+        "end": 53,
+        "text": "Lausanne",
+        "type": "CITY"
+      },
+      {
+        "start": 83,
+        "end": 98,
+        "text": "3 décembre 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 111,
+        "end": 127,
+        "text": "756.8820.1647.03",
+        "type": "SOCIAL_SECURITY_NUMBER"
+      },
+      {
+        "start": 296,
+        "end": 306,
+        "text": "Delacrétaz",
+        "type": "PERSON"
+      },
+      {
+        "start": 310,
+        "end": 319,
+        "text": "Épalinges",
+        "type": "CITY"
+      },
+      {
+        "start": 341,
+        "end": 356,
+        "text": "15 octobre 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 370,
+        "end": 380,
+        "text": "Delacrétaz",
+        "type": "PERSON"
+      },
+      {
+        "start": 490,
+        "end": 505,
+        "text": "Pascale Monnier",
+        "type": "PERSON"
+      },
+      {
+        "start": 656,
+        "end": 685,
+        "text": "Maria Fernanda Lourenço Alves",
+        "type": "PERSON"
+      },
+      {
+        "start": 686,
+        "end": 705,
+        "text": "Avenue de la Gare 3",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 707,
+        "end": 711,
+        "text": "1066",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 712,
+        "end": 721,
+        "text": "Épalinges",
+        "type": "CITY"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,231 @@
+{
+  "name": "test-a-017",
+  "description": "Pizzaiolo starts debt collection for unpaid wages, employer objects and threatens the room, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "Aktennotiz Fall Doda\n\nHerr Ermal Doda (albanischer Staatsangehöriger, Pizzaiolo) arbeitet seit zwei Saisons in der Pizzeria Mergellina an der Weite Gasse 30 in Baden, Einzelfirma von Gennaro Iannaccone. Er wohnt im Zimmer über dem Lokal.\n\nAm 03.04.2025 forderte er per Einschreiben die ausstehenden Löhne Januar bis März 2025, total CHF 9'870.–. Keine Antwort. Am 22.05.2025 stellte er beim Betreibungsamt Baden das Betreibungsbegehren; der Zahlungsbefehl Nr. 25-41873 wurde am 02.06.2025 zugestellt, Iannaccone erhob sofort Rechtsvorschlag.",
+    "Weitergeleitete Nachricht von Gennaro (WhatsApp, 03.06.2025):\n«Ermal, ti ho sempre pagato, non fare il furbo. Die Löhne sind bezahlt, bar, du hast unterschrieben. Se vai avanti con l'avvocato, ti mando via anche dalla camera. Pensaci.»",
+    "Nachtrag 10.06.2025: Herr Doda sagt, er habe nie eine Quittung unterschrieben. Ohne Anerkennung keine Rechtsöffnung, daher Schlichtungsgesuch beim Friedensrichteramt Baden. Zur Drohung mit dem Zimmer: Kündigung nur auf amtlichem Formular gültig, Herr Doda soll keine Schlüssel abgeben."
+  ],
+  "expected": [
+    {
+      "text": "Doda",
+      "type": "PERSON"
+    },
+    {
+      "text": "Ermal Doda",
+      "type": "PERSON"
+    },
+    {
+      "text": "albanischer",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Pizzeria Mergellina",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Weite Gasse 30",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "Baden",
+      "type": "CITY"
+    },
+    {
+      "text": "Gennaro Iannaccone",
+      "type": "PERSON"
+    },
+    {
+      "text": "03.04.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "März 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 9'870.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "22.05.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Betreibungsamt Baden",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "25-41873",
+      "type": "DEBT_COLLECTION_REF"
+    },
+    {
+      "text": "02.06.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Iannaccone",
+      "type": "PERSON"
+    },
+    {
+      "text": "Gennaro",
+      "type": "PERSON"
+    },
+    {
+      "text": "03.06.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Ermal",
+      "type": "PERSON"
+    },
+    {
+      "text": "10.06.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Friedensrichteramt Baden",
+      "type": "GOVERNMENT_AGENCY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 16,
+        "end": 20,
+        "text": "Doda",
+        "type": "PERSON"
+      },
+      {
+        "start": 27,
+        "end": 37,
+        "text": "Ermal Doda",
+        "type": "PERSON"
+      },
+      {
+        "start": 39,
+        "end": 50,
+        "text": "albanischer",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 115,
+        "end": 134,
+        "text": "Pizzeria Mergellina",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 142,
+        "end": 156,
+        "text": "Weite Gasse 30",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 160,
+        "end": 165,
+        "text": "Baden",
+        "type": "CITY"
+      },
+      {
+        "start": 183,
+        "end": 201,
+        "text": "Gennaro Iannaccone",
+        "type": "PERSON"
+      },
+      {
+        "start": 242,
+        "end": 252,
+        "text": "03.04.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 316,
+        "end": 325,
+        "text": "März 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 333,
+        "end": 344,
+        "text": "CHF 9'870.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 364,
+        "end": 374,
+        "text": "22.05.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 391,
+        "end": 411,
+        "text": "Betreibungsamt Baden",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 460,
+        "end": 468,
+        "text": "25-41873",
+        "type": "DEBT_COLLECTION_REF"
+      },
+      {
+        "start": 478,
+        "end": 488,
+        "text": "02.06.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 501,
+        "end": 511,
+        "text": "Iannaccone",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 30,
+        "end": 37,
+        "text": "Gennaro",
+        "type": "PERSON"
+      },
+      {
+        "start": 49,
+        "end": 59,
+        "text": "03.06.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 63,
+        "end": 68,
+        "text": "Ermal",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 9,
+        "end": 19,
+        "text": "10.06.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 26,
+        "end": 30,
+        "text": "Doda",
+        "type": "PERSON"
+      },
+      {
+        "start": 147,
+        "end": 171,
+        "text": "Friedensrichteramt Baden",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 251,
+        "end": 255,
+        "text": "Doda",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

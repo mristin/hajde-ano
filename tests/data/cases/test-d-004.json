@@ -1,0 +1,103 @@
+{
+  "name": "test-d-004",
+  "description": "Employment reference refused to a kitchen helper, Gastro, Thun. Written by hand, all data is fictional.",
+  "documents": [
+    "Herr Tenzin Dorjee (tibetischer Flüchtling, Ausweis F Nr. 2187-4410) war vom 1.9.2022 bis 30.4.2026 Küchenhilfe im Restaurant Edelweiss-Stübli in Thun. Der Inhaber, Herr Bruno Stalder, weigert sich seither, ihm ein Arbeitszeugnis auszustellen, und sagt am Telefon nur, ‚der Tenzin soll froh sein, dass er überhaupt Arbeit hatte‘."
+  ],
+  "expected": [
+    {
+      "text": "Tenzin Dorjee",
+      "type": "PERSON"
+    },
+    {
+      "text": "tibetischer",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "2187-4410",
+      "type": "PERMIT_NUMBER"
+    },
+    {
+      "text": "1.9.2022",
+      "type": "DATE"
+    },
+    {
+      "text": "30.4.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Restaurant Edelweiss-Stübli",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Thun",
+      "type": "CITY"
+    },
+    {
+      "text": "Bruno Stalder",
+      "type": "PERSON"
+    },
+    {
+      "text": "Tenzin",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 5,
+        "end": 18,
+        "text": "Tenzin Dorjee",
+        "type": "PERSON"
+      },
+      {
+        "start": 20,
+        "end": 31,
+        "text": "tibetischer",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 58,
+        "end": 67,
+        "text": "2187-4410",
+        "type": "PERMIT_NUMBER"
+      },
+      {
+        "start": 77,
+        "end": 85,
+        "text": "1.9.2022",
+        "type": "DATE"
+      },
+      {
+        "start": 90,
+        "end": 99,
+        "text": "30.4.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 115,
+        "end": 142,
+        "text": "Restaurant Edelweiss-Stübli",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 146,
+        "end": 150,
+        "text": "Thun",
+        "type": "CITY"
+      },
+      {
+        "start": 170,
+        "end": 183,
+        "text": "Bruno Stalder",
+        "type": "PERSON"
+      },
+      {
+        "start": 274,
+        "end": 280,
+        "text": "Tenzin",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

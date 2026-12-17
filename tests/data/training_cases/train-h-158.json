@@ -1,0 +1,119 @@
+{
+  "name": "train-h-158",
+  "description": "E-mail of a Glarus cleaner asking about holiday pay in hourly wage, Reinigung. Written by hand, all data is fictional.",
+  "documents": [
+    "Von: h.bennani.alaoui@gmx.ch\nAn: beratung@gewerkschaft-gl.ch\nDatum: 03.02.2025\nBetreff: Ferien bezahlt?\n\nGuten Tag\n\nIch heisse Hamza Bennani Alaoui und arbeite im Stundenlohn als Reiniger bei der Linthsauber GmbH in Näfels, meistens in Büros und in der Spinnerei Linthal. Mein Lohn ist Fr. 22.50 pro Stunde. Im Vertrag steht «Ferien im Lohn inbegriffen», aber auf der Abrechnung sehe ich keinen Ferienzuschlag separat. Letzten Sommer habe ich 2 Wochen Ferien genommen und gar nichts bekommen.\n\nIst das erlaubt? Mein Chef ist Herr Marco Hösli.\n\nVielen Dank und freundliche Grüsse\nHamza Bennani Alaoui\n077 409 63 18"
+  ],
+  "expected": [
+    {
+      "text": "h.bennani.alaoui@gmx.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "beratung@gewerkschaft-gl.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "03.02.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Hamza Bennani Alaoui",
+      "type": "PERSON"
+    },
+    {
+      "text": "Linthsauber GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Näfels",
+      "type": "CITY"
+    },
+    {
+      "text": "Spinnerei Linthal",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Fr. 22.50",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Marco Hösli",
+      "type": "PERSON"
+    },
+    {
+      "text": "077 409 63 18",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 5,
+        "end": 28,
+        "text": "h.bennani.alaoui@gmx.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 33,
+        "end": 60,
+        "text": "beratung@gewerkschaft-gl.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 68,
+        "end": 78,
+        "text": "03.02.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 127,
+        "end": 147,
+        "text": "Hamza Bennani Alaoui",
+        "type": "PERSON"
+      },
+      {
+        "start": 196,
+        "end": 212,
+        "text": "Linthsauber GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 216,
+        "end": 222,
+        "text": "Näfels",
+        "type": "CITY"
+      },
+      {
+        "start": 253,
+        "end": 270,
+        "text": "Spinnerei Linthal",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 286,
+        "end": 295,
+        "text": "Fr. 22.50",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 530,
+        "end": 541,
+        "text": "Marco Hösli",
+        "type": "PERSON"
+      },
+      {
+        "start": 579,
+        "end": 599,
+        "text": "Hamza Bennani Alaoui",
+        "type": "PERSON"
+      },
+      {
+        "start": 600,
+        "end": 613,
+        "text": "077 409 63 18",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

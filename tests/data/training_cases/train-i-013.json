@@ -1,0 +1,123 @@
+{
+  "name": "train-i-013",
+  "description": "Chat between two drivers about company dormitory and deposit deduction, mixed Romanian and German. Written by hand, all data is fictional.",
+  "documents": [
+    "Ionuț: frate, ai primit salariul? la mine au tras iar 250 CHF pentru «Kaution Zimmer»\nSorin Pârvulescu: da si la mine. Frau Gisler zice ca e garantie pentru cameră, dar am deja dat in martie\nIonuț: eu am dat 500 cash la Gisler in mână, fără chitanță\nSorin Pârvulescu: am fost la sindicat la Unia în Frauenfeld, zic că trebuie cont bancar pentru Kaution, nu din lohn\nIonuț: ok mergem împreună joi? spune la Viorel la fel, și lui i-au tras\nSorin Pârvulescu: da. iau și abrechnungen de la Thurtal Transporte"
+  ],
+  "expected": [
+    {
+      "text": "Ionuț",
+      "type": "PERSON"
+    },
+    {
+      "text": "250 CHF",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Sorin Pârvulescu",
+      "type": "PERSON"
+    },
+    {
+      "text": "Gisler",
+      "type": "PERSON"
+    },
+    {
+      "text": "Unia",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Frauenfeld",
+      "type": "CITY"
+    },
+    {
+      "text": "Viorel",
+      "type": "PERSON"
+    },
+    {
+      "text": "Thurtal Transporte",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 5,
+        "text": "Ionuț",
+        "type": "PERSON"
+      },
+      {
+        "start": 54,
+        "end": 61,
+        "text": "250 CHF",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 86,
+        "end": 102,
+        "text": "Sorin Pârvulescu",
+        "type": "PERSON"
+      },
+      {
+        "start": 124,
+        "end": 130,
+        "text": "Gisler",
+        "type": "PERSON"
+      },
+      {
+        "start": 191,
+        "end": 196,
+        "text": "Ionuț",
+        "type": "PERSON"
+      },
+      {
+        "start": 220,
+        "end": 226,
+        "text": "Gisler",
+        "type": "PERSON"
+      },
+      {
+        "start": 250,
+        "end": 266,
+        "text": "Sorin Pârvulescu",
+        "type": "PERSON"
+      },
+      {
+        "start": 291,
+        "end": 295,
+        "text": "Unia",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 299,
+        "end": 309,
+        "text": "Frauenfeld",
+        "type": "CITY"
+      },
+      {
+        "start": 366,
+        "end": 371,
+        "text": "Ionuț",
+        "type": "PERSON"
+      },
+      {
+        "start": 406,
+        "end": 412,
+        "text": "Viorel",
+        "type": "PERSON"
+      },
+      {
+        "start": 438,
+        "end": 454,
+        "text": "Sorin Pârvulescu",
+        "type": "PERSON"
+      },
+      {
+        "start": 486,
+        "end": 504,
+        "text": "Thurtal Transporte",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

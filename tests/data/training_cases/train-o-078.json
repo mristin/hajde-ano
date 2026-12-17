@@ -1,0 +1,139 @@
+{
+  "name": "train-o-078",
+  "description": "E-mail from a hotelier couple's daughter defending the staff room rent, family name mentioned, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "Von: info@hotel-edelweiss-saas.ch\nAn: n.furrer@unia.ch\nDatum: 15.04.2025\nBetreff: Ihr Schreiben vom 08.04.2025 / Herr Kiflom\n\nSehr geehrte Frau Furrer\n\nIch antworte im Namen meiner Eltern, die das Hotel seit 1987 als Familie Supersaxo führen. Herr Daniel Kiflom hat ein Einzelzimmer mit eigener Dusche im Personalhaus. Die Fr. 690.– pro Monat beinhalten Strom, Heizung, WLAN und die wöchentliche Reinigung. Das entspricht dem, was alle Angestellten bezahlen.\n\nDass wir im Winter zusätzlich Fr. 40.– für den Heizlüfter verrechnet haben, war ein Fehler, diesen Betrag erstatten wir Herrn Kiflom mit dem Aprillohn.\n\nFreundliche Grüsse\nChiara Supersaxo\nHotel Edelweiss Saas-Fee"
+  ],
+  "expected": [
+    {
+      "text": "info@hotel-edelweiss-saas.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "n.furrer@unia.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "15.04.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "08.04.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Kiflom",
+      "type": "PERSON"
+    },
+    {
+      "text": "Furrer",
+      "type": "PERSON"
+    },
+    {
+      "text": "Supersaxo",
+      "type": "PERSON"
+    },
+    {
+      "text": "Daniel Kiflom",
+      "type": "PERSON"
+    },
+    {
+      "text": "Fr. 690.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Fr. 40.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Chiara Supersaxo",
+      "type": "PERSON"
+    },
+    {
+      "text": "Hotel Edelweiss Saas-Fee",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 5,
+        "end": 33,
+        "text": "info@hotel-edelweiss-saas.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 38,
+        "end": 54,
+        "text": "n.furrer@unia.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 62,
+        "end": 72,
+        "text": "15.04.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 100,
+        "end": 110,
+        "text": "08.04.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 118,
+        "end": 124,
+        "text": "Kiflom",
+        "type": "PERSON"
+      },
+      {
+        "start": 144,
+        "end": 150,
+        "text": "Furrer",
+        "type": "PERSON"
+      },
+      {
+        "start": 225,
+        "end": 234,
+        "text": "Supersaxo",
+        "type": "PERSON"
+      },
+      {
+        "start": 248,
+        "end": 261,
+        "text": "Daniel Kiflom",
+        "type": "PERSON"
+      },
+      {
+        "start": 323,
+        "end": 332,
+        "text": "Fr. 690.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 490,
+        "end": 498,
+        "text": "Fr. 40.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 586,
+        "end": 592,
+        "text": "Kiflom",
+        "type": "PERSON"
+      },
+      {
+        "start": 632,
+        "end": 648,
+        "text": "Chiara Supersaxo",
+        "type": "PERSON"
+      },
+      {
+        "start": 649,
+        "end": 673,
+        "text": "Hotel Edelweiss Saas-Fee",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "name": "train-f-010",
+  "description": "Short SMS from waitress cancelling union appointment, Winterthur, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "Grüezi Herr Bachofner, hier Kateryna Sydorenko vom Café Rosengarten. Ich kann am 22.1. nicht kommen, Chefin hat mich eingeteilt. Geht auch 27.1. am Nachmittag? Bitte nur SMS, nicht anrufen im Geschäft. Danke, Katja"
+  ],
+  "expected": [
+    {
+      "text": "Bachofner",
+      "type": "PERSON"
+    },
+    {
+      "text": "Kateryna Sydorenko",
+      "type": "PERSON"
+    },
+    {
+      "text": "Café Rosengarten",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "22.1.",
+      "type": "DATE"
+    },
+    {
+      "text": "27.1.",
+      "type": "DATE"
+    },
+    {
+      "text": "Katja",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 12,
+        "end": 21,
+        "text": "Bachofner",
+        "type": "PERSON"
+      },
+      {
+        "start": 28,
+        "end": 46,
+        "text": "Kateryna Sydorenko",
+        "type": "PERSON"
+      },
+      {
+        "start": 51,
+        "end": 67,
+        "text": "Café Rosengarten",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 81,
+        "end": 86,
+        "text": "22.1.",
+        "type": "DATE"
+      },
+      {
+        "start": 139,
+        "end": 144,
+        "text": "27.1.",
+        "type": "DATE"
+      },
+      {
+        "start": 209,
+        "end": 214,
+        "text": "Katja",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

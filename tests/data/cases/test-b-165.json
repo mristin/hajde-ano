@@ -1,0 +1,253 @@
+{
+  "name": "test-b-165",
+  "description": "Employer ignores repeated harassment of a waitress by a regular guest, lawyer's letter on the duty of care, Gastro, Langenthal. Written by hand, all data is fictional.",
+  "documents": [
+    "Advokatur Oberaargau\nlic. iur. Daniela Hürzeler\nMarktgasse 40, 4900 Langenthal\n\nEinschreiben\nRestaurant Bahnhöfli Langenthal GmbH\nHerr Erich Moser-Ammann\nBahnhofstrasse 2\n4900 Langenthal\n\nLangenthal, 10. Juni 2026\n\nSchutz der Persönlichkeit von Frau Lisa Hoffmeister\n\nSehr geehrter Herr Moser-Ammann\n\nFrau Lisa Hoffmeister, deutsche Staatsangehörige, arbeitet seit Oktober 2024 bei Ihnen im Service. Seit Februar 2026 wird sie von einem Stammgast wiederholt bedrängt: anzügliche Bemerkungen, Berührungen am Rücken und an der Hüfte, zuletzt am 29. Mai 2026 eine Nachricht auf ihr privates Handy, deren Nummer er nur aus dem Lokal haben kann. Frau Hoffmeister hat Sie am 3. März, am 14. April und am 30. Mai 2026 darüber informiert. Sie antworteten, der Gast sei «ein guter Kunde» und sie solle «nicht so empfindlich sein».\n\nAls Arbeitgeber sind Sie verpflichtet, die Persönlichkeit Ihrer Mitarbeiterin zu schützen und sexuelle Belästigung zu verhindern – auch durch Gäste. Wir fordern Sie auf, dem betreffenden Gast umgehend ein Lokalverbot zu erteilen und uns dies bis 17. Juni 2026 schriftlich zu bestätigen. Andernfalls ist Frau Hoffmeister berechtigt, ihre Arbeit unter Lohnfortzahlung zu verweigern.\n\nFreundliche Grüsse\nD. Hürzeler"
+  ],
+  "expected": [
+    {
+      "text": "Advokatur Oberaargau",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Daniela Hürzeler",
+      "type": "PERSON"
+    },
+    {
+      "text": "Marktgasse 40",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "4900",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Langenthal",
+      "type": "CITY"
+    },
+    {
+      "text": "Restaurant Bahnhöfli Langenthal GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Erich Moser-Ammann",
+      "type": "PERSON"
+    },
+    {
+      "text": "Bahnhofstrasse 2",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "10. Juni 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Lisa Hoffmeister",
+      "type": "PERSON"
+    },
+    {
+      "text": "Moser-Ammann",
+      "type": "PERSON"
+    },
+    {
+      "text": "deutsche",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Oktober 2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Februar 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "29. Mai 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Hoffmeister",
+      "type": "PERSON"
+    },
+    {
+      "text": "3. März",
+      "type": "DATE"
+    },
+    {
+      "text": "14. April",
+      "type": "DATE"
+    },
+    {
+      "text": "30. Mai 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "17. Juni 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "D. Hürzeler",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 20,
+        "text": "Advokatur Oberaargau",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 31,
+        "end": 47,
+        "text": "Daniela Hürzeler",
+        "type": "PERSON"
+      },
+      {
+        "start": 48,
+        "end": 61,
+        "text": "Marktgasse 40",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 63,
+        "end": 67,
+        "text": "4900",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 68,
+        "end": 78,
+        "text": "Langenthal",
+        "type": "CITY"
+      },
+      {
+        "start": 93,
+        "end": 129,
+        "text": "Restaurant Bahnhöfli Langenthal GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 135,
+        "end": 153,
+        "text": "Erich Moser-Ammann",
+        "type": "PERSON"
+      },
+      {
+        "start": 154,
+        "end": 170,
+        "text": "Bahnhofstrasse 2",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 171,
+        "end": 175,
+        "text": "4900",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 176,
+        "end": 186,
+        "text": "Langenthal",
+        "type": "CITY"
+      },
+      {
+        "start": 188,
+        "end": 198,
+        "text": "Langenthal",
+        "type": "CITY"
+      },
+      {
+        "start": 200,
+        "end": 213,
+        "text": "10. Juni 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 250,
+        "end": 266,
+        "text": "Lisa Hoffmeister",
+        "type": "PERSON"
+      },
+      {
+        "start": 287,
+        "end": 299,
+        "text": "Moser-Ammann",
+        "type": "PERSON"
+      },
+      {
+        "start": 306,
+        "end": 322,
+        "text": "Lisa Hoffmeister",
+        "type": "PERSON"
+      },
+      {
+        "start": 324,
+        "end": 332,
+        "text": "deutsche",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 365,
+        "end": 377,
+        "text": "Oktober 2024",
+        "type": "DATE"
+      },
+      {
+        "start": 405,
+        "end": 417,
+        "text": "Februar 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 543,
+        "end": 555,
+        "text": "29. Mai 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 646,
+        "end": 657,
+        "text": "Hoffmeister",
+        "type": "PERSON"
+      },
+      {
+        "start": 669,
+        "end": 676,
+        "text": "3. März",
+        "type": "DATE"
+      },
+      {
+        "start": 681,
+        "end": 690,
+        "text": "14. April",
+        "type": "DATE"
+      },
+      {
+        "start": 698,
+        "end": 710,
+        "text": "30. Mai 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 1069,
+        "end": 1082,
+        "text": "17. Juni 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 1131,
+        "end": 1142,
+        "text": "Hoffmeister",
+        "type": "PERSON"
+      },
+      {
+        "start": 1224,
+        "end": 1235,
+        "text": "D. Hürzeler",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,158 @@
+{
+  "name": "train-n-197",
+  "description": "Driver's rent reduction claim for noise and heating, and landlord's counter-claim, two documents, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "Sehr geehrte Frau Hug\n\nWie besprochen bestätige ich Ihnen die Mängel in meiner Wohnung im Betriebsgebäude der Express Seeland AG, Industriering 14, 3250 Lyss:\n- Heizung im Schlafzimmer funktioniert nicht seit 18.11.2024\n- Werkstattlärm (Kompressor) ab 5 Uhr direkt unter der Wohnung\n\nIch verlange eine Herabsetzung des Mietzinses von CHF 1'090.– um 25 % ab 18.11.2024.\n\nMit freundlichen Grüssen\nSami Ben Ammar\nPersonalnummer EX-2207",
+    "Herr Ben Ammar\n\nWir weisen die Herabsetzung zurück. Die Heizung wurde am 26.11.2024 repariert. Den Kompressorlärm kannten Sie beim Einzug.\n\nZudem schulden Sie uns noch CHF 230.– für die Reinigung des Lieferwagens, die wir mit dem Dezemberlohn verrechnen.\n\nFreundliche Grüsse\nClaudia Hug, Personal Express Seeland AG"
+  ],
+  "expected": [
+    {
+      "text": "Hug",
+      "type": "PERSON"
+    },
+    {
+      "text": "Express Seeland AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Industriering 14",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "3250",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Lyss",
+      "type": "CITY"
+    },
+    {
+      "text": "18.11.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 1'090.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Sami Ben Ammar",
+      "type": "PERSON"
+    },
+    {
+      "text": "EX-2207",
+      "type": "CUSTOMER_NUMBER"
+    },
+    {
+      "text": "Ben Ammar",
+      "type": "PERSON"
+    },
+    {
+      "text": "26.11.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 230.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Claudia Hug",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 18,
+        "end": 21,
+        "text": "Hug",
+        "type": "PERSON"
+      },
+      {
+        "start": 110,
+        "end": 128,
+        "text": "Express Seeland AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 130,
+        "end": 146,
+        "text": "Industriering 14",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 148,
+        "end": 152,
+        "text": "3250",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 153,
+        "end": 157,
+        "text": "Lyss",
+        "type": "CITY"
+      },
+      {
+        "start": 209,
+        "end": 219,
+        "text": "18.11.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 334,
+        "end": 345,
+        "text": "CHF 1'090.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 357,
+        "end": 367,
+        "text": "18.11.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 395,
+        "end": 409,
+        "text": "Sami Ben Ammar",
+        "type": "PERSON"
+      },
+      {
+        "start": 425,
+        "end": 432,
+        "text": "EX-2207",
+        "type": "CUSTOMER_NUMBER"
+      }
+    ],
+    [
+      {
+        "start": 5,
+        "end": 14,
+        "text": "Ben Ammar",
+        "type": "PERSON"
+      },
+      {
+        "start": 73,
+        "end": 83,
+        "text": "26.11.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 168,
+        "end": 177,
+        "text": "CHF 230.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 275,
+        "end": 286,
+        "text": "Claudia Hug",
+        "type": "PERSON"
+      },
+      {
+        "start": 297,
+        "end": 315,
+        "text": "Express Seeland AG",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

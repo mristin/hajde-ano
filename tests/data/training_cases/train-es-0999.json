@@ -1,0 +1,211 @@
+{
+  "name": "train-es-0999",
+  "description": "Counsellor's letter to the bankruptcy office lodging a wage claim not covered by the insolvency fund, logistics, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Konkursamt Aargau, Amtsstelle Brugg\nBahnhofstrasse 5, 5200 Brugg\n\nAarau, 17 de diciembre de 2025\n\nQuiebra de Aaretal Expressdienst AG – procedimiento n.º 25-KO-0738\nInscripción de créditos (Forderungseingabe)\n\nEn nombre del trabajador Sr. Germán Ulloa Briceño, Bachstrasse 22, 5000 Aarau, inscribo los siguientes créditos en primera clase:\n– salario de agosto de 2025 (no cubierto por la indemnización por insolvencia, fuera del plazo de cuatro meses): CHF 4'615.–;\n– vacaciones no disfrutadas, 14 días: CHF 2'480.–;\n– 13.º salario prorrateado: CHF 3'076.65.\n\nLos salarios de septiembre a noviembre ya los pagó la Arbeitslosenkasse Unia; esa caja inscribirá sus propios créditos por subrogación.\n\nAdjunto: contrato, nóminas, poder.\n\nSonia Iturralde, Unia Aargau, Bachstrasse 15, 5000 Aarau"
+  ],
+  "expected": [
+    {
+      "text": "Konkursamt Aargau, Amtsstelle Brugg",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "Bahnhofstrasse 5",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "5200",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Brugg",
+      "type": "CITY"
+    },
+    {
+      "text": "Aarau",
+      "type": "CITY"
+    },
+    {
+      "text": "17 de diciembre de 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Aaretal Expressdienst AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "25-KO-0738",
+      "type": "CASE_NUMBER"
+    },
+    {
+      "text": "Germán Ulloa Briceño",
+      "type": "PERSON"
+    },
+    {
+      "text": "Bachstrasse 22",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "5000",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "CHF 4'615.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 2'480.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 3'076.65",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Arbeitslosenkasse Unia",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Sonia Iturralde",
+      "type": "PERSON"
+    },
+    {
+      "text": "Unia Aargau",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Bachstrasse 15",
+      "type": "ADDRESS"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 35,
+        "text": "Konkursamt Aargau, Amtsstelle Brugg",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 36,
+        "end": 52,
+        "text": "Bahnhofstrasse 5",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 54,
+        "end": 58,
+        "text": "5200",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 59,
+        "end": 64,
+        "text": "Brugg",
+        "type": "CITY"
+      },
+      {
+        "start": 66,
+        "end": 71,
+        "text": "Aarau",
+        "type": "CITY"
+      },
+      {
+        "start": 73,
+        "end": 96,
+        "text": "17 de diciembre de 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 109,
+        "end": 133,
+        "text": "Aaretal Expressdienst AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 154,
+        "end": 164,
+        "text": "25-KO-0738",
+        "type": "CASE_NUMBER"
+      },
+      {
+        "start": 239,
+        "end": 259,
+        "text": "Germán Ulloa Briceño",
+        "type": "PERSON"
+      },
+      {
+        "start": 261,
+        "end": 275,
+        "text": "Bachstrasse 22",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 277,
+        "end": 281,
+        "text": "5000",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 282,
+        "end": 287,
+        "text": "Aarau",
+        "type": "CITY"
+      },
+      {
+        "start": 453,
+        "end": 464,
+        "text": "CHF 4'615.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 504,
+        "end": 515,
+        "text": "CHF 2'480.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 545,
+        "end": 557,
+        "text": "CHF 3'076.65",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 614,
+        "end": 636,
+        "text": "Arbeitslosenkasse Unia",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 733,
+        "end": 748,
+        "text": "Sonia Iturralde",
+        "type": "PERSON"
+      },
+      {
+        "start": 750,
+        "end": 761,
+        "text": "Unia Aargau",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 763,
+        "end": 777,
+        "text": "Bachstrasse 15",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 779,
+        "end": 783,
+        "text": "5000",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 784,
+        "end": 789,
+        "text": "Aarau",
+        "type": "CITY"
+      }
+    ]
+  ]
+}

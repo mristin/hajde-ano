@@ -1,0 +1,43 @@
+{
+  "name": "test-es-005",
+  "description": "Short SMS about unpaid hours to the boss of a kebab restaurant, Gastro, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Sr. Karakaya buenas, faltan 46 horas de septiembre en mi sueldo, son unos CHF 1'150. Por favor revise. Gracias, Rosa Elvira Quintanilla"
+  ],
+  "expected": [
+    {
+      "text": "Karakaya",
+      "type": "PERSON"
+    },
+    {
+      "text": "CHF 1'150",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Rosa Elvira Quintanilla",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 4,
+        "end": 12,
+        "text": "Karakaya",
+        "type": "PERSON"
+      },
+      {
+        "start": 74,
+        "end": 83,
+        "text": "CHF 1'150",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 112,
+        "end": 135,
+        "text": "Rosa Elvira Quintanilla",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "name": "train-en-0219",
+  "description": "Very short SMS: worker injured on the way to work asks if Suva covers it, Reinigung, English. Written by hand, all data is fictional.",
+  "documents": [
+    "hello its Tendai. fell from bike going to work at 5am, ankle broken. i work only 6 hours per week for CleanCrew Lausanne. boss says suva not for me because less than 8 hours. ok??"
+  ],
+  "expected": [
+    {
+      "text": "Tendai",
+      "type": "PERSON"
+    },
+    {
+      "text": "CleanCrew Lausanne",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 10,
+        "end": 16,
+        "text": "Tendai",
+        "type": "PERSON"
+      },
+      {
+        "start": 102,
+        "end": 120,
+        "text": "CleanCrew Lausanne",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

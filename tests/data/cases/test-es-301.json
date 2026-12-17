@@ -1,0 +1,149 @@
+{
+  "name": "test-es-301",
+  "description": "Live-in carer working 24/7 for elderly woman, unpaid night hours, care work, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Nota de asesoría – Misión Católica de Lengua Española Basilea, 14.02.2025\n\nViene la Sra. Yolanda Cárdenas Villca, boliviana, 52 años, permiso L. Trabaja desde el 3 de noviembre de 2024 como cuidadora interna (24 horas) en casa de la Sra. Ruth Ammann-Gisler, 89 años, en Riehen. La contrató la agencia Sonnenhof Betreuung GmbH, con sede en Allschwil.\n\nSegún el contrato cobra CHF 3.400 brutos al mes, con «disponibilidad nocturna incluida». Yolanda dice que la señora se levanta tres o cuatro veces cada noche y que ella casi no duerme. Tiene libre solo el domingo por la tarde.\n\nLe explicamos el Normalarbeitsvertrag para la economía doméstica de Basilea-Ciudad y que las horas de presencia de noche se deben pagar. Le pedimos que anote durante dos semanas cada vez que se levanta.\n\nPróxima cita: 28.02.2025. Teléfono de Yolanda: 078 614 22 90."
+  ],
+  "expected": [
+    {
+      "text": "Misión Católica de Lengua Española Basilea",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "14.02.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Yolanda Cárdenas Villca",
+      "type": "PERSON"
+    },
+    {
+      "text": "boliviana",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "3 de noviembre de 2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Ruth Ammann-Gisler",
+      "type": "PERSON"
+    },
+    {
+      "text": "Riehen",
+      "type": "CITY"
+    },
+    {
+      "text": "Sonnenhof Betreuung GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Allschwil",
+      "type": "CITY"
+    },
+    {
+      "text": "CHF 3.400",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Yolanda",
+      "type": "PERSON"
+    },
+    {
+      "text": "28.02.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "078 614 22 90",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 19,
+        "end": 61,
+        "text": "Misión Católica de Lengua Española Basilea",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 63,
+        "end": 73,
+        "text": "14.02.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 89,
+        "end": 112,
+        "text": "Yolanda Cárdenas Villca",
+        "type": "PERSON"
+      },
+      {
+        "start": 114,
+        "end": 123,
+        "text": "boliviana",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 162,
+        "end": 184,
+        "text": "3 de noviembre de 2024",
+        "type": "DATE"
+      },
+      {
+        "start": 238,
+        "end": 256,
+        "text": "Ruth Ammann-Gisler",
+        "type": "PERSON"
+      },
+      {
+        "start": 270,
+        "end": 276,
+        "text": "Riehen",
+        "type": "CITY"
+      },
+      {
+        "start": 301,
+        "end": 325,
+        "text": "Sonnenhof Betreuung GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 339,
+        "end": 348,
+        "text": "Allschwil",
+        "type": "CITY"
+      },
+      {
+        "start": 375,
+        "end": 384,
+        "text": "CHF 3.400",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 440,
+        "end": 447,
+        "text": "Yolanda",
+        "type": "PERSON"
+      },
+      {
+        "start": 797,
+        "end": 807,
+        "text": "28.02.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 821,
+        "end": 828,
+        "text": "Yolanda",
+        "type": "PERSON"
+      },
+      {
+        "start": 830,
+        "end": 843,
+        "text": "078 614 22 90",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

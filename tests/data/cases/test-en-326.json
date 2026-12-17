@@ -1,0 +1,99 @@
+{
+  "name": "test-en-326",
+  "description": "Two carers swap a night shift by chat, care and domestic work, English. Written by hand, all data is fictional.",
+  "documents": [
+    "Rhea: can u take my night at Mr Gisler on 14.3.? my son has school play\nDuc Anh: ok but then u take my sunday 23.3. at Frau Arnold in Altdorf\nRhea: deal 👍 i tell Benedikt from the office"
+  ],
+  "expected": [
+    {
+      "text": "Rhea",
+      "type": "PERSON"
+    },
+    {
+      "text": "Gisler",
+      "type": "PERSON"
+    },
+    {
+      "text": "14.3.",
+      "type": "DATE"
+    },
+    {
+      "text": "Duc Anh",
+      "type": "PERSON"
+    },
+    {
+      "text": "23.3.",
+      "type": "DATE"
+    },
+    {
+      "text": "Arnold",
+      "type": "PERSON"
+    },
+    {
+      "text": "Altdorf",
+      "type": "CITY"
+    },
+    {
+      "text": "Benedikt",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 4,
+        "text": "Rhea",
+        "type": "PERSON"
+      },
+      {
+        "start": 32,
+        "end": 38,
+        "text": "Gisler",
+        "type": "PERSON"
+      },
+      {
+        "start": 42,
+        "end": 47,
+        "text": "14.3.",
+        "type": "DATE"
+      },
+      {
+        "start": 72,
+        "end": 79,
+        "text": "Duc Anh",
+        "type": "PERSON"
+      },
+      {
+        "start": 110,
+        "end": 115,
+        "text": "23.3.",
+        "type": "DATE"
+      },
+      {
+        "start": 124,
+        "end": 130,
+        "text": "Arnold",
+        "type": "PERSON"
+      },
+      {
+        "start": 134,
+        "end": 141,
+        "text": "Altdorf",
+        "type": "CITY"
+      },
+      {
+        "start": 142,
+        "end": 146,
+        "text": "Rhea",
+        "type": "PERSON"
+      },
+      {
+        "start": 162,
+        "end": 170,
+        "text": "Benedikt",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "name": "test-en-137",
+  "description": "Written warning to a forklift driver for phone use, with his comment, Logistik, English. Written by hand, all data is fictional.",
+  "documents": [
+    "Written warning\n\nEmployee: Mr Wojciech Grzybowski, personnel no. 11873\n\nOn 07.10.2025 at about 14:20 you were seen using a mobile phone while driving a forklift in aisle 12 of our warehouse in Spreitenbach. This endangers you and your colleagues and violates the safety instructions you signed. In case of a repeat, we will terminate your employment.\n\nLimmattal Warenlogistik AG\nSabrina Hunziker, Site Manager\n\nEmployee's comment: I was not on a private call. It was the scanner app on the company phone, which the team leader told us to use when the hand scanners are charging. W.G."
+  ],
+  "expected": [
+    {
+      "text": "Wojciech Grzybowski",
+      "type": "PERSON"
+    },
+    {
+      "text": "11873",
+      "type": "CUSTOMER_NUMBER"
+    },
+    {
+      "text": "07.10.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Spreitenbach",
+      "type": "CITY"
+    },
+    {
+      "text": "Limmattal Warenlogistik AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Sabrina Hunziker",
+      "type": "PERSON"
+    },
+    {
+      "text": "W.G.",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 30,
+        "end": 49,
+        "text": "Wojciech Grzybowski",
+        "type": "PERSON"
+      },
+      {
+        "start": 65,
+        "end": 70,
+        "text": "11873",
+        "type": "CUSTOMER_NUMBER"
+      },
+      {
+        "start": 75,
+        "end": 85,
+        "text": "07.10.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 193,
+        "end": 205,
+        "text": "Spreitenbach",
+        "type": "CITY"
+      },
+      {
+        "start": 352,
+        "end": 378,
+        "text": "Limmattal Warenlogistik AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 379,
+        "end": 395,
+        "text": "Sabrina Hunziker",
+        "type": "PERSON"
+      },
+      {
+        "start": 579,
+        "end": 583,
+        "text": "W.G.",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

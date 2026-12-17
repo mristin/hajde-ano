@@ -1,0 +1,87 @@
+{
+  "name": "train-o-174",
+  "description": "Albanian-French mixed SMS chat of a hotel cleaner about sudden schedule cuts, Reinigung. Written by hand, all data is fictional.",
+  "documents": [
+    "Drita: Përshëndetje Blerina, a je në punë?\nBlerina Mehmetaj: po. madame Favre a dit cette semaine seulement 12 heures pour moi\nDrita: Pse? kontrata është 80%\nBlerina Mehmetaj: elle dit l'hôtel il y a pas de clients. Mais les autres filles font 40 heures\nDrita: Shkruaj çdo ditë sa orë ke punuar. Nesër telefonoj sindikatën në Montreux\nBlerina Mehmetaj: ok faleminderit motër"
+  ],
+  "expected": [
+    {
+      "text": "Drita",
+      "type": "PERSON"
+    },
+    {
+      "text": "Blerina",
+      "type": "PERSON"
+    },
+    {
+      "text": "Blerina Mehmetaj",
+      "type": "PERSON"
+    },
+    {
+      "text": "Favre",
+      "type": "PERSON"
+    },
+    {
+      "text": "Montreux",
+      "type": "CITY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 5,
+        "text": "Drita",
+        "type": "PERSON"
+      },
+      {
+        "start": 20,
+        "end": 27,
+        "text": "Blerina",
+        "type": "PERSON"
+      },
+      {
+        "start": 43,
+        "end": 59,
+        "text": "Blerina Mehmetaj",
+        "type": "PERSON"
+      },
+      {
+        "start": 72,
+        "end": 77,
+        "text": "Favre",
+        "type": "PERSON"
+      },
+      {
+        "start": 127,
+        "end": 132,
+        "text": "Drita",
+        "type": "PERSON"
+      },
+      {
+        "start": 158,
+        "end": 174,
+        "text": "Blerina Mehmetaj",
+        "type": "PERSON"
+      },
+      {
+        "start": 254,
+        "end": 259,
+        "text": "Drita",
+        "type": "PERSON"
+      },
+      {
+        "start": 326,
+        "end": 334,
+        "text": "Montreux",
+        "type": "CITY"
+      },
+      {
+        "start": 335,
+        "end": 351,
+        "text": "Blerina Mehmetaj",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

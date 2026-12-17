@@ -1,0 +1,79 @@
+{
+  "name": "train-j-119",
+  "description": "Short SMS of a minor working in a kebab shop told to hide from the labour inspectorate, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "Screenshot von Serkan Doğru, 17 J., Aushilfe im Bosporus Grill, Olten\n\nMo 08:47 Hakan Abi: Heute frei, Laden zu, Kontrolle vom Arbeitsinspektorat 😬 sag niemand dass du hier arbeitest\nMo 08:49 Ich: Warum? Ich hab doch Vertrag\nMo 08:52 Hakan Abi: Kein Vertrag mehr, alles bar. Du kriegst 1500 Fr. für März."
+  ],
+  "expected": [
+    {
+      "text": "Serkan Doğru",
+      "type": "PERSON"
+    },
+    {
+      "text": "Bosporus Grill",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Olten",
+      "type": "CITY"
+    },
+    {
+      "text": "Hakan",
+      "type": "PERSON"
+    },
+    {
+      "text": "Arbeitsinspektorat",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "1500 Fr.",
+      "type": "AMOUNT"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 15,
+        "end": 27,
+        "text": "Serkan Doğru",
+        "type": "PERSON"
+      },
+      {
+        "start": 48,
+        "end": 62,
+        "text": "Bosporus Grill",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 64,
+        "end": 69,
+        "text": "Olten",
+        "type": "CITY"
+      },
+      {
+        "start": 80,
+        "end": 85,
+        "text": "Hakan",
+        "type": "PERSON"
+      },
+      {
+        "start": 127,
+        "end": 145,
+        "text": "Arbeitsinspektorat",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 234,
+        "end": 239,
+        "text": "Hakan",
+        "type": "PERSON"
+      },
+      {
+        "start": 286,
+        "end": 294,
+        "text": "1500 Fr.",
+        "type": "AMOUNT"
+      }
+    ]
+  ]
+}

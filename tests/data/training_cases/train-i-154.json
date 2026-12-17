@@ -1,0 +1,256 @@
+{
+  "name": "train-i-154",
+  "description": "Claim letter to a staffing agency for unpaid overtime in hotel housekeeping, and agency reply, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "Unia Region Bern\nMonbijoustrasse 61\n3007 Bern\n\nEinschreiben\nKronenfeld Staffing GmbH\nz. Hd. Herrn Mattia Bernasconi\nLaupenstrasse 9\n3008 Bern\n\nBern, 10. Juni 2025\n\nLohnforderung Frau Kanchana Wongsuwan\n\nSehr geehrter Herr Bernasconi\n\nFrau Kanchana Wongsuwan war vom 3. März 2025 bis 16. Mai 2025 von Ihnen an das Hotel Aarbogen in Thun verliehen und als Zimmerfrau eingesetzt. Gemäss ihren Notizen und den Dienstplänen des Hotels arbeitete sie 62 Stunden mehr, als Sie abgerechnet haben.\n\nNach GAV Personalverleih ist die Verleiherin für die korrekte Lohnzahlung verantwortlich. Wir fordern CHF 1'587.20 brutto zuzüglich Ferienentschädigung bis 30. Juni 2025.\n\nFreundliche Grüsse\nJolanda Ruchti, Gewerkschaftssekretärin",
+    "Sehr geehrte Frau Ruchti\n\nWir rechnen ausschliesslich die vom Einsatzbetrieb visierten Rapporte ab. Das Hotel Aarbogen hat für Frau Wongsuwan keine Mehrstunden bestätigt. Wir leiten Ihre Forderung an den Kunden weiter.\n\nFreundliche Grüsse\nM. Bernasconi\nKronenfeld Staffing GmbH"
+  ],
+  "expected": [
+    {
+      "text": "Unia Region Bern",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Monbijoustrasse 61",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "3007",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Bern",
+      "type": "CITY"
+    },
+    {
+      "text": "Kronenfeld Staffing GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Mattia Bernasconi",
+      "type": "PERSON"
+    },
+    {
+      "text": "Laupenstrasse 9",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "3008",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "10. Juni 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Kanchana Wongsuwan",
+      "type": "PERSON"
+    },
+    {
+      "text": "Bernasconi",
+      "type": "PERSON"
+    },
+    {
+      "text": "3. März 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "16. Mai 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Hotel Aarbogen",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Thun",
+      "type": "CITY"
+    },
+    {
+      "text": "CHF 1'587.20",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "30. Juni 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Jolanda Ruchti",
+      "type": "PERSON"
+    },
+    {
+      "text": "Ruchti",
+      "type": "PERSON"
+    },
+    {
+      "text": "Wongsuwan",
+      "type": "PERSON"
+    },
+    {
+      "text": "M. Bernasconi",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 16,
+        "text": "Unia Region Bern",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 17,
+        "end": 35,
+        "text": "Monbijoustrasse 61",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 36,
+        "end": 40,
+        "text": "3007",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 41,
+        "end": 45,
+        "text": "Bern",
+        "type": "CITY"
+      },
+      {
+        "start": 60,
+        "end": 84,
+        "text": "Kronenfeld Staffing GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 98,
+        "end": 115,
+        "text": "Mattia Bernasconi",
+        "type": "PERSON"
+      },
+      {
+        "start": 116,
+        "end": 131,
+        "text": "Laupenstrasse 9",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 132,
+        "end": 136,
+        "text": "3008",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 137,
+        "end": 141,
+        "text": "Bern",
+        "type": "CITY"
+      },
+      {
+        "start": 143,
+        "end": 147,
+        "text": "Bern",
+        "type": "CITY"
+      },
+      {
+        "start": 149,
+        "end": 162,
+        "text": "10. Juni 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 183,
+        "end": 201,
+        "text": "Kanchana Wongsuwan",
+        "type": "PERSON"
+      },
+      {
+        "start": 222,
+        "end": 232,
+        "text": "Bernasconi",
+        "type": "PERSON"
+      },
+      {
+        "start": 239,
+        "end": 257,
+        "text": "Kanchana Wongsuwan",
+        "type": "PERSON"
+      },
+      {
+        "start": 266,
+        "end": 278,
+        "text": "3. März 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 283,
+        "end": 295,
+        "text": "16. Mai 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 313,
+        "end": 327,
+        "text": "Hotel Aarbogen",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 331,
+        "end": 335,
+        "text": "Thun",
+        "type": "CITY"
+      },
+      {
+        "start": 591,
+        "end": 603,
+        "text": "CHF 1'587.20",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 645,
+        "end": 658,
+        "text": "30. Juni 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 680,
+        "end": 694,
+        "text": "Jolanda Ruchti",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 18,
+        "end": 24,
+        "text": "Ruchti",
+        "type": "PERSON"
+      },
+      {
+        "start": 104,
+        "end": 118,
+        "text": "Hotel Aarbogen",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 132,
+        "end": 141,
+        "text": "Wongsuwan",
+        "type": "PERSON"
+      },
+      {
+        "start": 239,
+        "end": 252,
+        "text": "M. Bernasconi",
+        "type": "PERSON"
+      },
+      {
+        "start": 253,
+        "end": 277,
+        "text": "Kronenfeld Staffing GmbH",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,204 @@
+{
+  "name": "test-c-063-ch",
+  "description": "Piece rate per hotel room below the cleaning minimum wage, Reinigung, Grindelwald. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "[05.01.26 17:48] Mayerly: Fatima hoy hice 19 zimmer, es imposible alles gut putzen\n[05.01.26 17:50] Fatima Vorarbeiterin: Mayerly, pro Zimmer 9 Franken, so ist es. Wer schneller ist, verdient mehr.\n[05.01.26 17:52] Mayerly: aber ich arbeite 9 stunden für 171 franken. unia sagt minimum ist mehr\n[05.01.26 18:15] Fatima Vorarbeiterin: Rede mit Herrn Steuri, nicht mit mir. Und keine Unia-Geschichten in der Gruppe.",
+    "Beraternotiz, 8.1.2026: Mayerly Tatiana Sepulveda, Kolumbianerin, reinigt Zimmer in der Lodge Holenstein in Grindelwald. Arbeitgeberin ist die Steuri Housekeeping GmbH. Bezahlt wird im Akkord pro Zimmer; die effektive Arbeitszeit wird nirgends erfasst. Auch beim Akkordlohn muss der Mindestlohn pro Stunde erreicht werden. Mayerly schreibt ab sofort Beginn und Ende jeder Schicht auf und fotografiert den Zimmerplan."
+  ],
+  "expected": [
+    {
+      "text": "05.01.26",
+      "type": "DATE"
+    },
+    {
+      "text": "Mayerly",
+      "type": "PERSON"
+    },
+    {
+      "text": "Fatima",
+      "type": "PERSON"
+    },
+    {
+      "text": "9 Franken",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "171 franken",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "unia",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Steuri",
+      "type": "PERSON"
+    },
+    {
+      "text": "Unia",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "8.1.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Mayerly Tatiana Sepulveda",
+      "type": "PERSON"
+    },
+    {
+      "text": "Kolumbianerin",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Lodge Holenstein",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Grindelwald",
+      "type": "CITY"
+    },
+    {
+      "text": "Steuri Housekeeping GmbH",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 1,
+        "end": 9,
+        "text": "05.01.26",
+        "type": "DATE"
+      },
+      {
+        "start": 17,
+        "end": 24,
+        "text": "Mayerly",
+        "type": "PERSON"
+      },
+      {
+        "start": 26,
+        "end": 32,
+        "text": "Fatima",
+        "type": "PERSON"
+      },
+      {
+        "start": 84,
+        "end": 92,
+        "text": "05.01.26",
+        "type": "DATE"
+      },
+      {
+        "start": 100,
+        "end": 106,
+        "text": "Fatima",
+        "type": "PERSON"
+      },
+      {
+        "start": 122,
+        "end": 129,
+        "text": "Mayerly",
+        "type": "PERSON"
+      },
+      {
+        "start": 142,
+        "end": 151,
+        "text": "9 Franken",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 199,
+        "end": 207,
+        "text": "05.01.26",
+        "type": "DATE"
+      },
+      {
+        "start": 215,
+        "end": 222,
+        "text": "Mayerly",
+        "type": "PERSON"
+      },
+      {
+        "start": 255,
+        "end": 266,
+        "text": "171 franken",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 268,
+        "end": 272,
+        "text": "unia",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 296,
+        "end": 304,
+        "text": "05.01.26",
+        "type": "DATE"
+      },
+      {
+        "start": 312,
+        "end": 318,
+        "text": "Fatima",
+        "type": "PERSON"
+      },
+      {
+        "start": 349,
+        "end": 355,
+        "text": "Steuri",
+        "type": "PERSON"
+      },
+      {
+        "start": 382,
+        "end": 386,
+        "text": "Unia",
+        "type": "ORGANIZATION"
+      }
+    ],
+    [
+      {
+        "start": 14,
+        "end": 22,
+        "text": "8.1.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 24,
+        "end": 49,
+        "text": "Mayerly Tatiana Sepulveda",
+        "type": "PERSON"
+      },
+      {
+        "start": 51,
+        "end": 64,
+        "text": "Kolumbianerin",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 88,
+        "end": 104,
+        "text": "Lodge Holenstein",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 108,
+        "end": 119,
+        "text": "Grindelwald",
+        "type": "CITY"
+      },
+      {
+        "start": 143,
+        "end": 167,
+        "text": "Steuri Housekeeping GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 323,
+        "end": 330,
+        "text": "Mayerly",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

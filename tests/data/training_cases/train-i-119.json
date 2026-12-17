@@ -1,0 +1,195 @@
+{
+  "name": "train-i-119",
+  "description": "Registration form for the unemployment fund filled out by a logistics worker, field-style text, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "Antrag auf Arbeitslosenentschädigung – Angaben der versicherten Person\n\nName, Vorname: Popescu, Ionela\nGeburtsdatum: 22.08.1987\nAHV-Nr.: 756.6603.1149.20\nAdresse: Industriestrasse 14a, 6300 Zug\nTelefon: +41 77 238 91 45\nNationalität: rumänisch\nAufenthaltsbewilligung: B, Nr. ZG-B-0049172\n\nLetzte Arbeitgeberin: Baarer Umschlag AG, Zug\nFunktion: Lagermitarbeiterin\nDauer: 01.09.2023 – 28.02.2026\nKündigung durch: Arbeitgeberin (Reorganisation)\nLetzter Monatslohn brutto: CHF 4'720.–\n\nGewählte Kasse: Arbeitslosenkasse des Kantons Zug\nBankverbindung: IBAN CH37 0078 7000 5527 3091 8\n\nOrt, Datum: Zug, 02.03.2026"
+  ],
+  "expected": [
+    {
+      "text": "Popescu",
+      "type": "PERSON"
+    },
+    {
+      "text": "Ionela",
+      "type": "PERSON"
+    },
+    {
+      "text": "22.08.1987",
+      "type": "DATE_OF_BIRTH"
+    },
+    {
+      "text": "756.6603.1149.20",
+      "type": "SOCIAL_SECURITY_NUMBER"
+    },
+    {
+      "text": "Industriestrasse 14a",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "6300",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Zug",
+      "type": "CITY"
+    },
+    {
+      "text": "+41 77 238 91 45",
+      "type": "PHONE"
+    },
+    {
+      "text": "rumänisch",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "ZG-B-0049172",
+      "type": "PERMIT_NUMBER"
+    },
+    {
+      "text": "Baarer Umschlag AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "01.09.2023",
+      "type": "DATE"
+    },
+    {
+      "text": "28.02.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 4'720.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Arbeitslosenkasse des Kantons Zug",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "CH37 0078 7000 5527 3091 8",
+      "type": "IBAN"
+    },
+    {
+      "text": "02.03.2026",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 87,
+        "end": 94,
+        "text": "Popescu",
+        "type": "PERSON"
+      },
+      {
+        "start": 96,
+        "end": 102,
+        "text": "Ionela",
+        "type": "PERSON"
+      },
+      {
+        "start": 117,
+        "end": 127,
+        "text": "22.08.1987",
+        "type": "DATE_OF_BIRTH"
+      },
+      {
+        "start": 137,
+        "end": 153,
+        "text": "756.6603.1149.20",
+        "type": "SOCIAL_SECURITY_NUMBER"
+      },
+      {
+        "start": 163,
+        "end": 183,
+        "text": "Industriestrasse 14a",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 185,
+        "end": 189,
+        "text": "6300",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 190,
+        "end": 193,
+        "text": "Zug",
+        "type": "CITY"
+      },
+      {
+        "start": 203,
+        "end": 219,
+        "text": "+41 77 238 91 45",
+        "type": "PHONE"
+      },
+      {
+        "start": 234,
+        "end": 243,
+        "text": "rumänisch",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 275,
+        "end": 287,
+        "text": "ZG-B-0049172",
+        "type": "PERMIT_NUMBER"
+      },
+      {
+        "start": 311,
+        "end": 329,
+        "text": "Baarer Umschlag AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 331,
+        "end": 334,
+        "text": "Zug",
+        "type": "CITY"
+      },
+      {
+        "start": 371,
+        "end": 381,
+        "text": "01.09.2023",
+        "type": "DATE"
+      },
+      {
+        "start": 384,
+        "end": 394,
+        "text": "28.02.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 470,
+        "end": 481,
+        "text": "CHF 4'720.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 499,
+        "end": 532,
+        "text": "Arbeitslosenkasse des Kantons Zug",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 554,
+        "end": 580,
+        "text": "CH37 0078 7000 5527 3091 8",
+        "type": "IBAN"
+      },
+      {
+        "start": 594,
+        "end": 597,
+        "text": "Zug",
+        "type": "CITY"
+      },
+      {
+        "start": 599,
+        "end": 609,
+        "text": "02.03.2026",
+        "type": "DATE"
+      }
+    ]
+  ]
+}

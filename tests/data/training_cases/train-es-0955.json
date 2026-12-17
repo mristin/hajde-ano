@@ -1,0 +1,53 @@
+{
+  "name": "train-es-0955",
+  "description": "Short SMS from worker about wage seizure miscalculated, Gastro, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Hola Don Ferran, la Betreibungsamt me quita ahora 900 francos cada mes del sueldo en el Hotel Bellavista Arosa y me quedan solo 1'700 para todo. Tengo 2 niños. Eso es legal?? Kelvin"
+  ],
+  "expected": [
+    {
+      "text": "Ferran",
+      "type": "PERSON"
+    },
+    {
+      "text": "900 francos",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Hotel Bellavista Arosa",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Kelvin",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 9,
+        "end": 15,
+        "text": "Ferran",
+        "type": "PERSON"
+      },
+      {
+        "start": 50,
+        "end": 61,
+        "text": "900 francos",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 88,
+        "end": 110,
+        "text": "Hotel Bellavista Arosa",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 175,
+        "end": 181,
+        "text": "Kelvin",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "name": "train-es-0806",
+  "description": "Transcribed voice message, hospital patient transport assistant on call without pay, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Transcripción mensaje de voz, recibido el 19.11.2024, 07:52\n\n\"Buenos días, habla Esteban Carrasco Lillo, trabajo de auxiliar de transporte de pacientes en el Kantonsspital Baden. Mire, le llamo porque desde el verano me ponen de piquete, de Pikettdienst dicen, los fines de semana. Tengo que estar a quince minutos del hospital con el teléfono encendido y no me pagan nada si no me llaman. El último fin de semana, el 16 y 17 de noviembre, no pude ni ir al cumpleaños de mi hija en Wettingen. Mi jefe, el señor Lüthi, dice que eso está incluido en el salario. Por favor llámeme al 079 214 66 30, después de las tres. Gracias.\""
+  ],
+  "expected": [
+    {
+      "text": "19.11.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Esteban Carrasco Lillo",
+      "type": "PERSON"
+    },
+    {
+      "text": "Kantonsspital Baden",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "16 y 17 de noviembre",
+      "type": "DATE"
+    },
+    {
+      "text": "Wettingen",
+      "type": "CITY"
+    },
+    {
+      "text": "Lüthi",
+      "type": "PERSON"
+    },
+    {
+      "text": "079 214 66 30",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 42,
+        "end": 52,
+        "text": "19.11.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 81,
+        "end": 103,
+        "text": "Esteban Carrasco Lillo",
+        "type": "PERSON"
+      },
+      {
+        "start": 158,
+        "end": 177,
+        "text": "Kantonsspital Baden",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 418,
+        "end": 438,
+        "text": "16 y 17 de noviembre",
+        "type": "DATE"
+      },
+      {
+        "start": 482,
+        "end": 491,
+        "text": "Wettingen",
+        "type": "CITY"
+      },
+      {
+        "start": 511,
+        "end": 516,
+        "text": "Lüthi",
+        "type": "PERSON"
+      },
+      {
+        "start": 581,
+        "end": 594,
+        "text": "079 214 66 30",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

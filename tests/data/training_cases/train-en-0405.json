@@ -1,0 +1,63 @@
+{
+  "name": "train-en-0405",
+  "description": "SMS from agency worker about deduction for safety shoes, construction logistics, short English. Written by hand, all data is fictional.",
+  "documents": [
+    "hello its Wiktor from Bülach. agency Proxima Temp took 85 CHF for safety shoes from my salary but they told me shoes are free. also they keep 1 hour per day for \"break\" even when i dont take break. can u help? my number 076 330 81 47"
+  ],
+  "expected": [
+    {
+      "text": "Wiktor",
+      "type": "PERSON"
+    },
+    {
+      "text": "Bülach",
+      "type": "CITY"
+    },
+    {
+      "text": "Proxima Temp",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "85 CHF",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "076 330 81 47",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 10,
+        "end": 16,
+        "text": "Wiktor",
+        "type": "PERSON"
+      },
+      {
+        "start": 22,
+        "end": 28,
+        "text": "Bülach",
+        "type": "CITY"
+      },
+      {
+        "start": 37,
+        "end": 49,
+        "text": "Proxima Temp",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 55,
+        "end": 61,
+        "text": "85 CHF",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 220,
+        "end": 233,
+        "text": "076 330 81 47",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,221 @@
+{
+  "name": "test-e-160",
+  "description": "Restaurant owner misspells his waiter's name in chats about unpaid evenings, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "Kopie WhatsApp (von Herrn Valdrin Krasniqi der Syna Winterthur übergeben, 7.12.2026)\n\n[28.11.26 16:02] Chef Bruno: krasnici heute abend kommst du 17 uhr, bankett\n[28.11.26 16:05] Valdrin: ok aber letzte 3 bankett sind nicht auf lohn\n[28.11.26 16:20] Chef Bruno: Krasnici du bekommst essen und trinkgeld, das ist genug für bankett\n[28.11.26 16:21] Valdrin: trinkgeld behaltet der chef service\n[28.11.26 16:40] Chef Bruno: dann such dir andere stelle\n\nZusatz Syna: „Chef Bruno“ ist Herr Bruno Ackeret, Inhaber Landgasthof Hirschen Elgg GmbH. Herr Krasniqi (Kosovo) hat die Bankettabende vom 7.11., 14.11. und 21.11.2026 mit je ca. 6 Stunden notiert."
+  ],
+  "expected": [
+    {
+      "text": "Valdrin Krasniqi",
+      "type": "PERSON"
+    },
+    {
+      "text": "Syna Winterthur",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "7.12.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "28.11.26",
+      "type": "DATE"
+    },
+    {
+      "text": "Bruno",
+      "type": "PERSON"
+    },
+    {
+      "text": "krasnici",
+      "type": "PERSON"
+    },
+    {
+      "text": "Valdrin",
+      "type": "PERSON"
+    },
+    {
+      "text": "Krasnici",
+      "type": "PERSON"
+    },
+    {
+      "text": "Syna",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Bruno Ackeret",
+      "type": "PERSON"
+    },
+    {
+      "text": "Landgasthof Hirschen Elgg GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Krasniqi",
+      "type": "PERSON"
+    },
+    {
+      "text": "Kosovo",
+      "type": "COUNTRY"
+    },
+    {
+      "text": "7.11.",
+      "type": "DATE"
+    },
+    {
+      "text": "14.11.",
+      "type": "DATE"
+    },
+    {
+      "text": "21.11.2026",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 26,
+        "end": 42,
+        "text": "Valdrin Krasniqi",
+        "type": "PERSON"
+      },
+      {
+        "start": 47,
+        "end": 62,
+        "text": "Syna Winterthur",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 74,
+        "end": 83,
+        "text": "7.12.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 87,
+        "end": 95,
+        "text": "28.11.26",
+        "type": "DATE"
+      },
+      {
+        "start": 108,
+        "end": 113,
+        "text": "Bruno",
+        "type": "PERSON"
+      },
+      {
+        "start": 115,
+        "end": 123,
+        "text": "krasnici",
+        "type": "PERSON"
+      },
+      {
+        "start": 163,
+        "end": 171,
+        "text": "28.11.26",
+        "type": "DATE"
+      },
+      {
+        "start": 179,
+        "end": 186,
+        "text": "Valdrin",
+        "type": "PERSON"
+      },
+      {
+        "start": 234,
+        "end": 242,
+        "text": "28.11.26",
+        "type": "DATE"
+      },
+      {
+        "start": 255,
+        "end": 260,
+        "text": "Bruno",
+        "type": "PERSON"
+      },
+      {
+        "start": 262,
+        "end": 270,
+        "text": "Krasnici",
+        "type": "PERSON"
+      },
+      {
+        "start": 331,
+        "end": 339,
+        "text": "28.11.26",
+        "type": "DATE"
+      },
+      {
+        "start": 347,
+        "end": 354,
+        "text": "Valdrin",
+        "type": "PERSON"
+      },
+      {
+        "start": 393,
+        "end": 401,
+        "text": "28.11.26",
+        "type": "DATE"
+      },
+      {
+        "start": 414,
+        "end": 419,
+        "text": "Bruno",
+        "type": "PERSON"
+      },
+      {
+        "start": 457,
+        "end": 461,
+        "text": "Syna",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 469,
+        "end": 474,
+        "text": "Bruno",
+        "type": "PERSON"
+      },
+      {
+        "start": 485,
+        "end": 498,
+        "text": "Bruno Ackeret",
+        "type": "PERSON"
+      },
+      {
+        "start": 508,
+        "end": 538,
+        "text": "Landgasthof Hirschen Elgg GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 545,
+        "end": 553,
+        "text": "Krasniqi",
+        "type": "PERSON"
+      },
+      {
+        "start": 555,
+        "end": 561,
+        "text": "Kosovo",
+        "type": "COUNTRY"
+      },
+      {
+        "start": 589,
+        "end": 594,
+        "text": "7.11.",
+        "type": "DATE"
+      },
+      {
+        "start": 596,
+        "end": 602,
+        "text": "14.11.",
+        "type": "DATE"
+      },
+      {
+        "start": 607,
+        "end": 617,
+        "text": "21.11.2026",
+        "type": "DATE"
+      }
+    ]
+  ]
+}

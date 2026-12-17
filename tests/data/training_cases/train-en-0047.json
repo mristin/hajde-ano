@@ -1,0 +1,95 @@
+{
+  "name": "train-en-0047",
+  "description": "Text messages between a hotel bartender and her colleague about unpaid closing hours, Gastro, English. Written by hand, all data is fictional.",
+  "documents": [
+    "Ayesha: did u see the new rule? clock out at 00:30 even if bar closes 1:00\nNiamh: yes Lorenz said its \"to save costs\". we still clean till 1:45\nAyesha: thats like 1h15 free every night. 5 nights = 6h a week\nNiamh: I'm writing everything in my phone notes. u should too\nAyesha: ok. lets go to Syna together? Niamh I'm scared Lorenz finds out\nNiamh: he can't fire us for asking, Syna said so on the phone"
+  ],
+  "expected": [
+    {
+      "text": "Ayesha",
+      "type": "PERSON"
+    },
+    {
+      "text": "Niamh",
+      "type": "PERSON"
+    },
+    {
+      "text": "Lorenz",
+      "type": "PERSON"
+    },
+    {
+      "text": "Syna",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 6,
+        "text": "Ayesha",
+        "type": "PERSON"
+      },
+      {
+        "start": 75,
+        "end": 80,
+        "text": "Niamh",
+        "type": "PERSON"
+      },
+      {
+        "start": 86,
+        "end": 92,
+        "text": "Lorenz",
+        "type": "PERSON"
+      },
+      {
+        "start": 144,
+        "end": 150,
+        "text": "Ayesha",
+        "type": "PERSON"
+      },
+      {
+        "start": 207,
+        "end": 212,
+        "text": "Niamh",
+        "type": "PERSON"
+      },
+      {
+        "start": 269,
+        "end": 275,
+        "text": "Ayesha",
+        "type": "PERSON"
+      },
+      {
+        "start": 292,
+        "end": 296,
+        "text": "Syna",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 307,
+        "end": 312,
+        "text": "Niamh",
+        "type": "PERSON"
+      },
+      {
+        "start": 324,
+        "end": 330,
+        "text": "Lorenz",
+        "type": "PERSON"
+      },
+      {
+        "start": 341,
+        "end": 346,
+        "text": "Niamh",
+        "type": "PERSON"
+      },
+      {
+        "start": 377,
+        "end": 381,
+        "text": "Syna",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "name": "train-n-134",
+  "description": "Chat message: cleaning firm wants to deduct missing curtains from a flat deposit, Italian, Reinigung. Written by hand, all data is fictional.",
+  "documents": [
+    "Ciao Lorena, sono Dragana. Il signor Bernasconi della Pulizie Ceresio SA ha fatto il controllo dell'appartamento stamattina. Dice che mancano 2 tende e vuole 240 franchi dalla cauzione. Ma le tende non c'erano mai! Domani passo da te all'OCST a Lugano con le foto dell'entrata, va bene?"
+  ],
+  "expected": [
+    {
+      "text": "Lorena",
+      "type": "PERSON"
+    },
+    {
+      "text": "Dragana",
+      "type": "PERSON"
+    },
+    {
+      "text": "Bernasconi",
+      "type": "PERSON"
+    },
+    {
+      "text": "Pulizie Ceresio SA",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "240 franchi",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "OCST",
+      "type": "ORG_ABBREVIATION"
+    },
+    {
+      "text": "Lugano",
+      "type": "CITY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 5,
+        "end": 11,
+        "text": "Lorena",
+        "type": "PERSON"
+      },
+      {
+        "start": 18,
+        "end": 25,
+        "text": "Dragana",
+        "type": "PERSON"
+      },
+      {
+        "start": 37,
+        "end": 47,
+        "text": "Bernasconi",
+        "type": "PERSON"
+      },
+      {
+        "start": 54,
+        "end": 72,
+        "text": "Pulizie Ceresio SA",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 158,
+        "end": 169,
+        "text": "240 franchi",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 238,
+        "end": 242,
+        "text": "OCST",
+        "type": "ORG_ABBREVIATION"
+      },
+      {
+        "start": 245,
+        "end": 251,
+        "text": "Lugano",
+        "type": "CITY"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "name": "test-es-033",
+  "description": "Short WhatsApp of a cleaner in a hotel kitchen asking about holiday pay, Gastro, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Buenas tardes señor Ríos, soy Fernanda de la cocina del Hotel Sonnmatt. Me dijeron que en el sueldo por hora ya está incluida la vacación, pero en mi nómina no dice nada. ¿Cuánto es? Gracias"
+  ],
+  "expected": [
+    {
+      "text": "Ríos",
+      "type": "PERSON"
+    },
+    {
+      "text": "Fernanda",
+      "type": "PERSON"
+    },
+    {
+      "text": "Hotel Sonnmatt",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 20,
+        "end": 24,
+        "text": "Ríos",
+        "type": "PERSON"
+      },
+      {
+        "start": 30,
+        "end": 38,
+        "text": "Fernanda",
+        "type": "PERSON"
+      },
+      {
+        "start": 56,
+        "end": 70,
+        "text": "Hotel Sonnmatt",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

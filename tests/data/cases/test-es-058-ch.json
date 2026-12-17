@@ -1,0 +1,205 @@
+{
+  "name": "test-es-058-ch",
+  "description": "Conciliation request for unpaid surcharges and hours, office cleaning, Reinigung, Spanish translation. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "Traducción al español – Solicitud de conciliación\n\nA la Schlichtungsbehörde Arbeitsrecht del distrito de Lucerna\n\nParte demandante: Sr. Edwin Patricio Lojano Guaman, nacido el 17.06.1988, Maihofstrasse 77, 6006 Lucerna, representado por Unia Zentralschweiz.\n\nParte demandada: Pilatus Gebäudeunterhalt AG, Industriestrasse 9, 6010 Kriens.\n\nPretensiones:\n1. Pago de CHF 3'912.40 brutos por suplementos de noche y de domingo no abonados entre el 1.1.2024 y el 31.10.2024.\n2. Pago de CHF 1'140.– brutos por 38 horas de trabajo no registradas.\n3. Entrega de un certificado de trabajo.\n\nFundamentación: el demandante limpia los locales de un supermercado en Emmenbrücke de 22:00 a 02:00 h. El CCT de la limpieza prevé un suplemento del 25 % para el trabajo nocturno. La demandada nunca lo pagó.\n\nLucerna, 2 de diciembre de 2024\nUnia Zentralschweiz, Fabian Imfeld"
+  ],
+  "expected": [
+    {
+      "text": "Schlichtungsbehörde Arbeitsrecht del distrito de Lucerna",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "Edwin Patricio Lojano Guaman",
+      "type": "PERSON"
+    },
+    {
+      "text": "17.06.1988",
+      "type": "DATE_OF_BIRTH"
+    },
+    {
+      "text": "Maihofstrasse 77",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "6006",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Lucerna",
+      "type": "CITY"
+    },
+    {
+      "text": "Unia Zentralschweiz",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Pilatus Gebäudeunterhalt AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Industriestrasse 9",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "6010",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Kriens",
+      "type": "CITY"
+    },
+    {
+      "text": "CHF 3'912.40",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "1.1.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "31.10.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 1'140.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Emmenbrücke",
+      "type": "CITY"
+    },
+    {
+      "text": "2 de diciembre de 2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Fabian Imfeld",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 56,
+        "end": 112,
+        "text": "Schlichtungsbehörde Arbeitsrecht del distrito de Lucerna",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 136,
+        "end": 164,
+        "text": "Edwin Patricio Lojano Guaman",
+        "type": "PERSON"
+      },
+      {
+        "start": 176,
+        "end": 186,
+        "text": "17.06.1988",
+        "type": "DATE_OF_BIRTH"
+      },
+      {
+        "start": 188,
+        "end": 204,
+        "text": "Maihofstrasse 77",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 206,
+        "end": 210,
+        "text": "6006",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 211,
+        "end": 218,
+        "text": "Lucerna",
+        "type": "CITY"
+      },
+      {
+        "start": 237,
+        "end": 256,
+        "text": "Unia Zentralschweiz",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 276,
+        "end": 303,
+        "text": "Pilatus Gebäudeunterhalt AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 305,
+        "end": 323,
+        "text": "Industriestrasse 9",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 325,
+        "end": 329,
+        "text": "6010",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 330,
+        "end": 336,
+        "text": "Kriens",
+        "type": "CITY"
+      },
+      {
+        "start": 364,
+        "end": 376,
+        "text": "CHF 3'912.40",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 443,
+        "end": 451,
+        "text": "1.1.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 457,
+        "end": 467,
+        "text": "31.10.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 480,
+        "end": 491,
+        "text": "CHF 1'140.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 652,
+        "end": 663,
+        "text": "Emmenbrücke",
+        "type": "CITY"
+      },
+      {
+        "start": 790,
+        "end": 797,
+        "text": "Lucerna",
+        "type": "CITY"
+      },
+      {
+        "start": 799,
+        "end": 821,
+        "text": "2 de diciembre de 2024",
+        "type": "DATE"
+      },
+      {
+        "start": 822,
+        "end": 841,
+        "text": "Unia Zentralschweiz",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 843,
+        "end": 856,
+        "text": "Fabian Imfeld",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,209 @@
+{
+  "name": "test-es-485",
+  "description": "Legal aid application for a labour court case translated for the client, cleaning, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Solicitud de asistencia jurídica gratuita (unentgeltliche Rechtspflege) – explicación en español\n\nTribunal: Arbeitsgericht Luzern, caso 3K 25 118\nSolicitante: Sra. Brígida Ayala Rojas, paraguaya, nacida el 17.06.1988, Maihofstrasse 59, 6006 Luzern\nAbogado propuesto: MLaw Severin Durrer, Kanzlei am Kasernenplatz, Luzern\n\nIngresos: salario de limpiadora en Reinigungsprofis Pilatus AG, CHF 2'780.– netos al mes; ayuda del Sozialamt der Stadt Luzern de CHF 620.–.\nGastos: alquiler CHF 1'390.–, caja de enfermedad CHF 412.–, dos hijos.\nCuenta: CH38 0900 0000 6147 3302 9.\n\nLa Sra. Ayala reclama a su empleador CHF 11'200.– por horas no pagadas y despido abusivo. Sin abogado no puede seguir el procedimiento en alemán."
+  ],
+  "expected": [
+    {
+      "text": "Arbeitsgericht Luzern",
+      "type": "COURT"
+    },
+    {
+      "text": "3K 25 118",
+      "type": "CASE_NUMBER"
+    },
+    {
+      "text": "Brígida Ayala Rojas",
+      "type": "PERSON"
+    },
+    {
+      "text": "paraguaya",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "17.06.1988",
+      "type": "DATE_OF_BIRTH"
+    },
+    {
+      "text": "Maihofstrasse 59",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "6006",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Luzern",
+      "type": "CITY"
+    },
+    {
+      "text": "Severin Durrer",
+      "type": "PERSON"
+    },
+    {
+      "text": "Kanzlei am Kasernenplatz",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Reinigungsprofis Pilatus AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "CHF 2'780.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Sozialamt der Stadt Luzern",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "CHF 620.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 1'390.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 412.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CH38 0900 0000 6147 3302 9",
+      "type": "IBAN"
+    },
+    {
+      "text": "Ayala",
+      "type": "PERSON"
+    },
+    {
+      "text": "CHF 11'200.–",
+      "type": "AMOUNT"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 108,
+        "end": 129,
+        "text": "Arbeitsgericht Luzern",
+        "type": "COURT"
+      },
+      {
+        "start": 136,
+        "end": 145,
+        "text": "3K 25 118",
+        "type": "CASE_NUMBER"
+      },
+      {
+        "start": 164,
+        "end": 183,
+        "text": "Brígida Ayala Rojas",
+        "type": "PERSON"
+      },
+      {
+        "start": 185,
+        "end": 194,
+        "text": "paraguaya",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 206,
+        "end": 216,
+        "text": "17.06.1988",
+        "type": "DATE_OF_BIRTH"
+      },
+      {
+        "start": 218,
+        "end": 234,
+        "text": "Maihofstrasse 59",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 236,
+        "end": 240,
+        "text": "6006",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 241,
+        "end": 247,
+        "text": "Luzern",
+        "type": "CITY"
+      },
+      {
+        "start": 272,
+        "end": 286,
+        "text": "Severin Durrer",
+        "type": "PERSON"
+      },
+      {
+        "start": 288,
+        "end": 312,
+        "text": "Kanzlei am Kasernenplatz",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 314,
+        "end": 320,
+        "text": "Luzern",
+        "type": "CITY"
+      },
+      {
+        "start": 357,
+        "end": 384,
+        "text": "Reinigungsprofis Pilatus AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 386,
+        "end": 397,
+        "text": "CHF 2'780.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 422,
+        "end": 448,
+        "text": "Sozialamt der Stadt Luzern",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 452,
+        "end": 461,
+        "text": "CHF 620.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 480,
+        "end": 491,
+        "text": "CHF 1'390.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 512,
+        "end": 521,
+        "text": "CHF 412.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 542,
+        "end": 568,
+        "text": "CH38 0900 0000 6147 3302 9",
+        "type": "IBAN"
+      },
+      {
+        "start": 579,
+        "end": 584,
+        "text": "Ayala",
+        "type": "PERSON"
+      },
+      {
+        "start": 608,
+        "end": 620,
+        "text": "CHF 11'200.–",
+        "type": "AMOUNT"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "name": "test-es-327",
+  "description": "Employment contract excerpt of a home-care agency, translated, care work, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Extracto del contrato de trabajo (traducción)\n\nEntre Silberhaar Seniorenhilfe AG, Pilatusstrasse 31, 6003 Luzern (empleadora)\ny la Sra. Rocío del Carmen Saldívar, nacida el 11.04.1975, número AVS 756.8820.4163.05 (empleada)\n\nArt. 3 Inicio: 01.07.2024. Período de prueba: 3 meses.\nArt. 5 Salario: CHF 24.50 por hora efectivamente trabajada en casa de la clientela. Las suplencias en fines de semana se pagan con un suplemento de CHF 3.–.\nArt. 7 El tiempo de trayecto entre clientes no se remunera.\nArt. 9 Salario a la cuenta IBAN CH63 0483 5012 3456 7100 0."
+  ],
+  "expected": [
+    {
+      "text": "Silberhaar Seniorenhilfe AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Pilatusstrasse 31",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "6003",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Luzern",
+      "type": "CITY"
+    },
+    {
+      "text": "Rocío del Carmen Saldívar",
+      "type": "PERSON"
+    },
+    {
+      "text": "11.04.1975",
+      "type": "DATE_OF_BIRTH"
+    },
+    {
+      "text": "756.8820.4163.05",
+      "type": "SOCIAL_SECURITY_NUMBER"
+    },
+    {
+      "text": "01.07.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 24.50",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 3.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CH63 0483 5012 3456 7100 0",
+      "type": "IBAN"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 53,
+        "end": 80,
+        "text": "Silberhaar Seniorenhilfe AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 82,
+        "end": 99,
+        "text": "Pilatusstrasse 31",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 101,
+        "end": 105,
+        "text": "6003",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 106,
+        "end": 112,
+        "text": "Luzern",
+        "type": "CITY"
+      },
+      {
+        "start": 136,
+        "end": 161,
+        "text": "Rocío del Carmen Saldívar",
+        "type": "PERSON"
+      },
+      {
+        "start": 173,
+        "end": 183,
+        "text": "11.04.1975",
+        "type": "DATE_OF_BIRTH"
+      },
+      {
+        "start": 196,
+        "end": 212,
+        "text": "756.8820.4163.05",
+        "type": "SOCIAL_SECURITY_NUMBER"
+      },
+      {
+        "start": 240,
+        "end": 250,
+        "text": "01.07.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 296,
+        "end": 305,
+        "text": "CHF 24.50",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 428,
+        "end": 435,
+        "text": "CHF 3.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 529,
+        "end": 555,
+        "text": "CH63 0483 5012 3456 7100 0",
+        "type": "IBAN"
+      }
+    ]
+  ]
+}

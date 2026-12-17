@@ -1,0 +1,53 @@
+{
+  "name": "train-n-105",
+  "description": "Short SMS asking when the deposit for a staff studio comes back, French, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "Bonjour M. Gfeller, c'est Aminata Kanté-Ndour. J'ai rendu les clés du studio de la Pinte du Moléson hier à 18h, tout était propre. Quand est-ce que je récupère ma caution de 1200 francs? Merci de me répondre."
+  ],
+  "expected": [
+    {
+      "text": "Gfeller",
+      "type": "PERSON"
+    },
+    {
+      "text": "Aminata Kanté-Ndour",
+      "type": "PERSON"
+    },
+    {
+      "text": "Pinte du Moléson",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "1200 francs",
+      "type": "AMOUNT"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 11,
+        "end": 18,
+        "text": "Gfeller",
+        "type": "PERSON"
+      },
+      {
+        "start": 26,
+        "end": 45,
+        "text": "Aminata Kanté-Ndour",
+        "type": "PERSON"
+      },
+      {
+        "start": 83,
+        "end": 99,
+        "text": "Pinte du Moléson",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 174,
+        "end": 185,
+        "text": "1200 francs",
+        "type": "AMOUNT"
+      }
+    ]
+  ]
+}

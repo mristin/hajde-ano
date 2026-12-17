@@ -1,0 +1,136 @@
+{
+  "name": "test-en-222",
+  "description": "E-mail from a hotel HR manager in English replying about gradual return to work, plus worker's reaction by SMS, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "From: hr@grandhotel-vitznau-bay.ch\nTo: m.amponsah@bluewin.ch\nDate: 18 July 2025\nSubject: Your return to work\n\nDear Ms Amponsah,\n\nThank you for sending the medical certificate of Dr. Anouk Vuilleumier. As of 21 July 2025 you are 50 % fit for work. We can offer you breakfast service from 06:30 to 10:30, five days a week. Your salary will be paid at 50 %; for the remaining 50 % the sickness insurer (CSS) continues to pay 80 %.\n\nKind regards\nThomas Scheuber\nHR, Vitznau Bay Hotel Betriebs AG",
+    "SMS from Mercy Amponsah to counsellor, 18.07.2025: they want me at 6.30 but the first train from Küssnacht is 6.12 and my doctor said no stairs, breakfast room is up the stairs. what do i say??"
+  ],
+  "expected": [
+    {
+      "text": "hr@grandhotel-vitznau-bay.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "m.amponsah@bluewin.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "18 July 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Amponsah",
+      "type": "PERSON"
+    },
+    {
+      "text": "Anouk Vuilleumier",
+      "type": "PERSON"
+    },
+    {
+      "text": "21 July 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "CSS",
+      "type": "ORG_ABBREVIATION"
+    },
+    {
+      "text": "Thomas Scheuber",
+      "type": "PERSON"
+    },
+    {
+      "text": "Vitznau Bay Hotel Betriebs AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Mercy Amponsah",
+      "type": "PERSON"
+    },
+    {
+      "text": "18.07.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Küssnacht",
+      "type": "CITY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 6,
+        "end": 34,
+        "text": "hr@grandhotel-vitznau-bay.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 39,
+        "end": 60,
+        "text": "m.amponsah@bluewin.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 67,
+        "end": 79,
+        "text": "18 July 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 118,
+        "end": 126,
+        "text": "Amponsah",
+        "type": "PERSON"
+      },
+      {
+        "start": 182,
+        "end": 199,
+        "text": "Anouk Vuilleumier",
+        "type": "PERSON"
+      },
+      {
+        "start": 207,
+        "end": 219,
+        "text": "21 July 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 400,
+        "end": 403,
+        "text": "CSS",
+        "type": "ORG_ABBREVIATION"
+      },
+      {
+        "start": 442,
+        "end": 457,
+        "text": "Thomas Scheuber",
+        "type": "PERSON"
+      },
+      {
+        "start": 462,
+        "end": 491,
+        "text": "Vitznau Bay Hotel Betriebs AG",
+        "type": "ORGANIZATION"
+      }
+    ],
+    [
+      {
+        "start": 9,
+        "end": 23,
+        "text": "Mercy Amponsah",
+        "type": "PERSON"
+      },
+      {
+        "start": 39,
+        "end": 49,
+        "text": "18.07.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 97,
+        "end": 106,
+        "text": "Küssnacht",
+        "type": "CITY"
+      }
+    ]
+  ]
+}

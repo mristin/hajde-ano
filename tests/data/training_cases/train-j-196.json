@@ -1,0 +1,204 @@
+{
+  "name": "train-j-196",
+  "description": "Employer letter terminating fixed seasonal contract early, with worker's reply in imperfect German, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "Bergrestaurant Gamsalp\nFamilie Abderhalden\n9658 Wildhaus\n\nHerr Rangi Taufa\nc/o Personalunterkunft Gamsalp\n9658 Wildhaus\n\nWildhaus, 16. Februar 2026\n\nVorzeitige Beendigung Saisonvertrag\n\nLieber Rangi\n\nWegen Schneemangel schliessen wir das Bergrestaurant bereits am 28. Februar 2026 statt wie geplant am 6. April 2026. Dein Vertrag endet deshalb ebenfalls am 28. Februar 2026. Die Unterkunft kannst du bis 2. März 2026 benutzen.\n\nWir danken dir für deinen Einsatz.\nFamilie Abderhalden",
+    "Hallo Familie Abderhalden\nIch verstehe Schnee ist nicht gut. Aber Vertrag ist befristet bis 6. April, ich habe unterschrieben und auch Sie. Gewerkschaft sagt, man kann befristet nicht einfach früher stoppen, Lohn bis 6. April muss bezahlt werden, das ist CHF 4'180.– brutto. Bitte sagen Sie mir was Sie machen.\nGruss Rangi Taufa, 079 553 70 21"
+  ],
+  "expected": [
+    {
+      "text": "Bergrestaurant Gamsalp",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Abderhalden",
+      "type": "FAMILY"
+    },
+    {
+      "text": "9658",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Wildhaus",
+      "type": "CITY"
+    },
+    {
+      "text": "Rangi Taufa",
+      "type": "PERSON"
+    },
+    {
+      "text": "Personalunterkunft Gamsalp",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "16. Februar 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Rangi",
+      "type": "PERSON"
+    },
+    {
+      "text": "28. Februar 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "6. April 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "2. März 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "6. April",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 4'180.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "079 553 70 21",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 22,
+        "text": "Bergrestaurant Gamsalp",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 31,
+        "end": 42,
+        "text": "Abderhalden",
+        "type": "FAMILY"
+      },
+      {
+        "start": 43,
+        "end": 47,
+        "text": "9658",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 48,
+        "end": 56,
+        "text": "Wildhaus",
+        "type": "CITY"
+      },
+      {
+        "start": 63,
+        "end": 74,
+        "text": "Rangi Taufa",
+        "type": "PERSON"
+      },
+      {
+        "start": 79,
+        "end": 105,
+        "text": "Personalunterkunft Gamsalp",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 106,
+        "end": 110,
+        "text": "9658",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 111,
+        "end": 119,
+        "text": "Wildhaus",
+        "type": "CITY"
+      },
+      {
+        "start": 121,
+        "end": 129,
+        "text": "Wildhaus",
+        "type": "CITY"
+      },
+      {
+        "start": 131,
+        "end": 147,
+        "text": "16. Februar 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 193,
+        "end": 198,
+        "text": "Rangi",
+        "type": "PERSON"
+      },
+      {
+        "start": 264,
+        "end": 280,
+        "text": "28. Februar 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 302,
+        "end": 315,
+        "text": "6. April 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 357,
+        "end": 373,
+        "text": "28. Februar 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 404,
+        "end": 416,
+        "text": "2. März 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 471,
+        "end": 482,
+        "text": "Abderhalden",
+        "type": "FAMILY"
+      }
+    ],
+    [
+      {
+        "start": 14,
+        "end": 25,
+        "text": "Abderhalden",
+        "type": "FAMILY"
+      },
+      {
+        "start": 92,
+        "end": 100,
+        "text": "6. April",
+        "type": "DATE"
+      },
+      {
+        "start": 217,
+        "end": 225,
+        "text": "6. April",
+        "type": "DATE"
+      },
+      {
+        "start": 255,
+        "end": 266,
+        "text": "CHF 4'180.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 317,
+        "end": 328,
+        "text": "Rangi Taufa",
+        "type": "PERSON"
+      },
+      {
+        "start": 330,
+        "end": 343,
+        "text": "079 553 70 21",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

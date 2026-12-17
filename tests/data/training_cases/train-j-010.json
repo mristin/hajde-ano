@@ -1,0 +1,63 @@
+{
+  "name": "train-j-010",
+  "description": "Short SMS reminder about a court hearing, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "Hoi Wanchai, Erinnerung: morgen 10.15 Schlichtungsbehörde Winterthur, Lagerhausstrasse 6, 2. Stock. Bring Lohnabrechnungen + Kündigung mit. Gruss Nadine (Unia)"
+  ],
+  "expected": [
+    {
+      "text": "Wanchai",
+      "type": "PERSON"
+    },
+    {
+      "text": "Schlichtungsbehörde Winterthur",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "Lagerhausstrasse 6",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "Nadine",
+      "type": "PERSON"
+    },
+    {
+      "text": "Unia",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 4,
+        "end": 11,
+        "text": "Wanchai",
+        "type": "PERSON"
+      },
+      {
+        "start": 38,
+        "end": 68,
+        "text": "Schlichtungsbehörde Winterthur",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 70,
+        "end": 88,
+        "text": "Lagerhausstrasse 6",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 146,
+        "end": 152,
+        "text": "Nadine",
+        "type": "PERSON"
+      },
+      {
+        "start": 154,
+        "end": 158,
+        "text": "Unia",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,184 @@
+{
+  "name": "train-m-180",
+  "description": "Family-run café orders holidays during notice period and refuses payout of the rest, letter and union note, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "Café Rüegg\nMarktgasse 4, 8180 Bülach\n\nBülach, 28. Februar 2026\n\nLiebe Senait\n\nWir bestätigen deine Kündigung per 30. April 2026. Bis dahin beziehst du ab dem 13. April deine restlichen 12 Ferientage. Die übrigen 4 Tage zahlen wir nicht aus, da du ja selber gekündigt hast.\n\nFreundliche Grüsse\nFamilie Rüegg",
+    "Notiz Unia Zürich, 05.03.2026\n\nSenait Habtemariam-Weldu, eritreische Staatsangehörige, Service 60 % im Café Rüegg. Laut Abrechnung Februar 16 Ferientage Guthaben. Dass sie selbst gekündigt hat, ändert nichts am Anspruch: die 4 Tage müssen ausbezahlt werden, ca. CHF 612.– brutto. Brief an die Familie Rüegg schreiben, Frist 20.03.2026."
+  ],
+  "expected": [
+    {
+      "text": "Café Rüegg",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Marktgasse 4",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "8180",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Bülach",
+      "type": "CITY"
+    },
+    {
+      "text": "28. Februar 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Senait",
+      "type": "PERSON"
+    },
+    {
+      "text": "30. April 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "13. April",
+      "type": "DATE"
+    },
+    {
+      "text": "Rüegg",
+      "type": "FAMILY"
+    },
+    {
+      "text": "Unia Zürich",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "05.03.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Senait Habtemariam-Weldu",
+      "type": "PERSON"
+    },
+    {
+      "text": "eritreische",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "CHF 612.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "20.03.2026",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 10,
+        "text": "Café Rüegg",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 11,
+        "end": 23,
+        "text": "Marktgasse 4",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 25,
+        "end": 29,
+        "text": "8180",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 30,
+        "end": 36,
+        "text": "Bülach",
+        "type": "CITY"
+      },
+      {
+        "start": 38,
+        "end": 44,
+        "text": "Bülach",
+        "type": "CITY"
+      },
+      {
+        "start": 46,
+        "end": 62,
+        "text": "28. Februar 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 70,
+        "end": 76,
+        "text": "Senait",
+        "type": "PERSON"
+      },
+      {
+        "start": 113,
+        "end": 127,
+        "text": "30. April 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 158,
+        "end": 167,
+        "text": "13. April",
+        "type": "DATE"
+      },
+      {
+        "start": 301,
+        "end": 306,
+        "text": "Rüegg",
+        "type": "FAMILY"
+      }
+    ],
+    [
+      {
+        "start": 6,
+        "end": 17,
+        "text": "Unia Zürich",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 19,
+        "end": 29,
+        "text": "05.03.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 31,
+        "end": 55,
+        "text": "Senait Habtemariam-Weldu",
+        "type": "PERSON"
+      },
+      {
+        "start": 57,
+        "end": 68,
+        "text": "eritreische",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 103,
+        "end": 113,
+        "text": "Café Rüegg",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 262,
+        "end": 271,
+        "text": "CHF 612.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 301,
+        "end": 306,
+        "text": "Rüegg",
+        "type": "FAMILY"
+      },
+      {
+        "start": 324,
+        "end": 334,
+        "text": "20.03.2026",
+        "type": "DATE"
+      }
+    ]
+  ]
+}

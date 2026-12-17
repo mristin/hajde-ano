@@ -1,0 +1,103 @@
+{
+  "name": "train-e-003-ch",
+  "description": "Staff room deposit withheld after cleaning job ended, worker's own message, Reinigung. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "Hallo Frau Wenger ich bin Ljiljana Markovic, ich habe bei Sauber & Co. Reinigungen GmbH in Basel geputzt bis 31.10. Chef Herr Nüssli hat mir auch Zimer gegeben in Kleinhüningerstrasse 40 und ich habe 1500 Franken Depot bezahlt bar. Jetzt er sagt Depot ist weg wegen Schaden aber das war schon kaputt wo ich gekommen bin. Was kann ich machen? Meine Nummer 076 482 19 03"
+  ],
+  "expected": [
+    {
+      "text": "Wenger",
+      "type": "PERSON"
+    },
+    {
+      "text": "Ljiljana Markovic",
+      "type": "PERSON"
+    },
+    {
+      "text": "Sauber & Co. Reinigungen GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Basel",
+      "type": "CITY"
+    },
+    {
+      "text": "31.10.",
+      "type": "DATE"
+    },
+    {
+      "text": "Nüssli",
+      "type": "PERSON"
+    },
+    {
+      "text": "Kleinhüningerstrasse 40",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "1500 Franken",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "076 482 19 03",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 11,
+        "end": 17,
+        "text": "Wenger",
+        "type": "PERSON"
+      },
+      {
+        "start": 26,
+        "end": 43,
+        "text": "Ljiljana Markovic",
+        "type": "PERSON"
+      },
+      {
+        "start": 58,
+        "end": 87,
+        "text": "Sauber & Co. Reinigungen GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 91,
+        "end": 96,
+        "text": "Basel",
+        "type": "CITY"
+      },
+      {
+        "start": 109,
+        "end": 115,
+        "text": "31.10.",
+        "type": "DATE"
+      },
+      {
+        "start": 126,
+        "end": 132,
+        "text": "Nüssli",
+        "type": "PERSON"
+      },
+      {
+        "start": 163,
+        "end": 186,
+        "text": "Kleinhüningerstrasse 40",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 200,
+        "end": 212,
+        "text": "1500 Franken",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 355,
+        "end": 368,
+        "text": "076 482 19 03",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

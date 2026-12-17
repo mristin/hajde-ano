@@ -1,0 +1,129 @@
+{
+  "name": "train-es-0414",
+  "description": "Social worker e-mail about a family's family allowances blocked after agency job change, family, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Asunto: Asignaciones familiares – familia Choque\n\nEstimada Sra. Kälberer:\n\nle escribo desde el servicio social de la parroquia de San Antonio en Wil. La familia Choque (tres hijos de 4, 7 y 11 años) no recibe las asignaciones familiares desde el 1 de abril de 2025. El padre trabajaba hasta marzo para la agencia Ostwind Personal AG y ahora está empleado directamente por Bäckerei Thurtal GmbH. La nueva caja de compensación (Ausgleichskasse Gewerbe St. Gallen) dice que todavía falta el formulario de la antigua caja.\n\nSon CHF 800 por mes que la familia necesita urgentemente. ¿Podría usted confirmar la baja en su caja?\n\nSaludos cordiales,\nAlejandra Puyol Sendra\nTrabajadora social\n071 911 37 20"
+  ],
+  "expected": [
+    {
+      "text": "Choque",
+      "type": "FAMILY"
+    },
+    {
+      "text": "Kälberer",
+      "type": "PERSON"
+    },
+    {
+      "text": "parroquia de San Antonio",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Wil",
+      "type": "CITY"
+    },
+    {
+      "text": "1 de abril de 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Ostwind Personal AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Bäckerei Thurtal GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Ausgleichskasse Gewerbe St. Gallen",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "CHF 800",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Alejandra Puyol Sendra",
+      "type": "PERSON"
+    },
+    {
+      "text": "071 911 37 20",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 42,
+        "end": 48,
+        "text": "Choque",
+        "type": "FAMILY"
+      },
+      {
+        "start": 64,
+        "end": 72,
+        "text": "Kälberer",
+        "type": "PERSON"
+      },
+      {
+        "start": 117,
+        "end": 141,
+        "text": "parroquia de San Antonio",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 145,
+        "end": 148,
+        "text": "Wil",
+        "type": "CITY"
+      },
+      {
+        "start": 161,
+        "end": 167,
+        "text": "Choque",
+        "type": "FAMILY"
+      },
+      {
+        "start": 246,
+        "end": 264,
+        "text": "1 de abril de 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 313,
+        "end": 332,
+        "text": "Ostwind Personal AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 372,
+        "end": 393,
+        "text": "Bäckerei Thurtal GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 426,
+        "end": 460,
+        "text": "Ausgleichskasse Gewerbe St. Gallen",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 524,
+        "end": 531,
+        "text": "CHF 800",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 642,
+        "end": 664,
+        "text": "Alejandra Puyol Sendra",
+        "type": "PERSON"
+      },
+      {
+        "start": 684,
+        "end": 697,
+        "text": "071 911 37 20",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

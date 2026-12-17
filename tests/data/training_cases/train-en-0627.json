@@ -1,0 +1,103 @@
+{
+  "name": "train-en-0627",
+  "description": "Rider's English complaint to the platform about tips withheld, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "Subject: Missing tips – rider ID ZH-55803\n\nHello Support,\n\nI checked my weekly statements from 1 October to 15 December 2024 and the tips that customers wrote in the app are not in my payout. Customer at Schaffhauserstrasse 340 told me she gave me CHF 10 on 12 November and it is not there. In total I count at least CHF 236 missing.\n\nPlease send me a full list of tips. If not, I will go to the Kantonales Amt für Wirtschaft und Arbeit.\n\nRegards,\nBenedict Kariuki Njoroge"
+  ],
+  "expected": [
+    {
+      "text": "ZH-55803",
+      "type": "CUSTOMER_NUMBER"
+    },
+    {
+      "text": "1 October",
+      "type": "DATE"
+    },
+    {
+      "text": "15 December 2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Schaffhauserstrasse 340",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "CHF 10",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "12 November",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 236",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Kantonales Amt für Wirtschaft und Arbeit",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "Benedict Kariuki Njoroge",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 33,
+        "end": 41,
+        "text": "ZH-55803",
+        "type": "CUSTOMER_NUMBER"
+      },
+      {
+        "start": 95,
+        "end": 104,
+        "text": "1 October",
+        "type": "DATE"
+      },
+      {
+        "start": 108,
+        "end": 124,
+        "text": "15 December 2024",
+        "type": "DATE"
+      },
+      {
+        "start": 204,
+        "end": 227,
+        "text": "Schaffhauserstrasse 340",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 248,
+        "end": 254,
+        "text": "CHF 10",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 258,
+        "end": 269,
+        "text": "12 November",
+        "type": "DATE"
+      },
+      {
+        "start": 317,
+        "end": 324,
+        "text": "CHF 236",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 396,
+        "end": 436,
+        "text": "Kantonales Amt für Wirtschaft und Arbeit",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 448,
+        "end": 472,
+        "text": "Benedict Kariuki Njoroge",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

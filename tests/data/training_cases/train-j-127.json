@@ -1,0 +1,116 @@
+{
+  "name": "train-j-127",
+  "description": "Interpreted voice message of a burned dishwasher told to hide a work accident, with employer e-mail, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "Transkript Sprachnachricht von Yamen Al-Hariri, 22.01.2026 (aus dem Arabischen, Dolmetscher Herr Fadi Tannous)\n\n«Ich habe mich in der Küche verbrannt, an der Fritteuse, linke Hand, am 19. Januar. Die Chefin, Frau Brändli vom Restaurant Zur Alten Mühle in Wil, hat gesagt, ich soll sagen, es ist zu Hause passiert, sonst wird die Versicherung teurer. Ich war zwei Tage nicht arbeiten, jetzt sagt sie, diese Tage zahlt sie nicht.»",
+    "Von: c.braendli@altemuehle-wil.ch\nBetreff: Ihre Anfrage\n\nSehr geehrte Damen und Herren\nHerr Al-Hariri hat uns keinen Unfall gemeldet. Wir haben keine Kenntnis von einem Arbeitsunfall in unserem Betrieb.\nFreundliche Grüsse\nClaudia Brändli"
+  ],
+  "expected": [
+    {
+      "text": "Yamen Al-Hariri",
+      "type": "PERSON"
+    },
+    {
+      "text": "22.01.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Fadi Tannous",
+      "type": "PERSON"
+    },
+    {
+      "text": "19. Januar",
+      "type": "DATE"
+    },
+    {
+      "text": "Brändli",
+      "type": "PERSON"
+    },
+    {
+      "text": "Restaurant Zur Alten Mühle",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Wil",
+      "type": "CITY"
+    },
+    {
+      "text": "c.braendli@altemuehle-wil.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "Al-Hariri",
+      "type": "PERSON"
+    },
+    {
+      "text": "Claudia Brändli",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 31,
+        "end": 46,
+        "text": "Yamen Al-Hariri",
+        "type": "PERSON"
+      },
+      {
+        "start": 48,
+        "end": 58,
+        "text": "22.01.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 97,
+        "end": 109,
+        "text": "Fadi Tannous",
+        "type": "PERSON"
+      },
+      {
+        "start": 184,
+        "end": 194,
+        "text": "19. Januar",
+        "type": "DATE"
+      },
+      {
+        "start": 213,
+        "end": 220,
+        "text": "Brändli",
+        "type": "PERSON"
+      },
+      {
+        "start": 225,
+        "end": 251,
+        "text": "Restaurant Zur Alten Mühle",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 255,
+        "end": 258,
+        "text": "Wil",
+        "type": "CITY"
+      }
+    ],
+    [
+      {
+        "start": 5,
+        "end": 33,
+        "text": "c.braendli@altemuehle-wil.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 92,
+        "end": 101,
+        "text": "Al-Hariri",
+        "type": "PERSON"
+      },
+      {
+        "start": 222,
+        "end": 237,
+        "text": "Claudia Brändli",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

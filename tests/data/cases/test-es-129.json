@@ -1,0 +1,83 @@
+{
+  "name": "test-es-129",
+  "description": "Voice message transcript of a Cuban warehouse worker about bullying by a team leader, Spanish, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "Mensaje de voz transcrito, 30/10/2024\n\n\"Oye, Marlene, soy Yunior. Mira, el jefe de equipo, el tal Dragan, me sigue gritando delante de todos en el almacén de Möbelversand Thurgau, me dice cubano vago y cosas así. Hoy me quitó la carretilla y me puso a cargar a mano. Tengo grabado un audio. ¿Me llamas? Al 076 731 54 20, después de las seis.\""
+  ],
+  "expected": [
+    {
+      "text": "30/10/2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Marlene",
+      "type": "PERSON"
+    },
+    {
+      "text": "Yunior",
+      "type": "PERSON"
+    },
+    {
+      "text": "Dragan",
+      "type": "PERSON"
+    },
+    {
+      "text": "Möbelversand Thurgau",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "cubano",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "076 731 54 20",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 27,
+        "end": 37,
+        "text": "30/10/2024",
+        "type": "DATE"
+      },
+      {
+        "start": 45,
+        "end": 52,
+        "text": "Marlene",
+        "type": "PERSON"
+      },
+      {
+        "start": 58,
+        "end": 64,
+        "text": "Yunior",
+        "type": "PERSON"
+      },
+      {
+        "start": 98,
+        "end": 104,
+        "text": "Dragan",
+        "type": "PERSON"
+      },
+      {
+        "start": 158,
+        "end": 178,
+        "text": "Möbelversand Thurgau",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 188,
+        "end": 194,
+        "text": "cubano",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 306,
+        "end": 319,
+        "text": "076 731 54 20",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

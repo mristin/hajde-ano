@@ -1,0 +1,93 @@
+{
+  "name": "train-n-099",
+  "description": "E-mail from a courier contesting deductions for lost parcels, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "Von: cheikh.faye.ndiaye@bluewin.ch\nAn: lohn@velo-blitz-bern.ch\nDatum: 18. Juli 2025\nBetreff: Abzug Juni\n\nGuten Tag Herr Wenger\n\nAuf meiner Lohnabrechnung Juni steht «Verlust Sendungen» CHF 340.–. Ich habe alle Pakete laut Scanner zugestellt, die Fotos sind in der App. Zwei Pakete wurden nach meiner Zustellung bei der Adresse Lorrainestrasse 15 gestohlen, das ist nicht meine Schuld.\n\nIch habe auch nie einen Vertrag unterschrieben, in dem steht, dass ich für Verluste bezahle. Ich bitte um Rückzahlung mit dem Juli-Lohn.\n\nFreundliche Grüsse\nCheikh Faye Ndiaye, Kurier Nr. K-218"
+  ],
+  "expected": [
+    {
+      "text": "cheikh.faye.ndiaye@bluewin.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "lohn@velo-blitz-bern.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "18. Juli 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Wenger",
+      "type": "PERSON"
+    },
+    {
+      "text": "CHF 340.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Lorrainestrasse 15",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "Cheikh Faye Ndiaye",
+      "type": "PERSON"
+    },
+    {
+      "text": "K-218",
+      "type": "CUSTOMER_NUMBER"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 5,
+        "end": 34,
+        "text": "cheikh.faye.ndiaye@bluewin.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 39,
+        "end": 62,
+        "text": "lohn@velo-blitz-bern.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 70,
+        "end": 83,
+        "text": "18. Juli 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 120,
+        "end": 126,
+        "text": "Wenger",
+        "type": "PERSON"
+      },
+      {
+        "start": 185,
+        "end": 194,
+        "text": "CHF 340.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 327,
+        "end": 345,
+        "text": "Lorrainestrasse 15",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 543,
+        "end": 561,
+        "text": "Cheikh Faye Ndiaye",
+        "type": "PERSON"
+      },
+      {
+        "start": 574,
+        "end": 579,
+        "text": "K-218",
+        "type": "CUSTOMER_NUMBER"
+      }
+    ]
+  ]
+}

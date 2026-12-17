@@ -1,0 +1,113 @@
+{
+  "name": "train-m-169",
+  "description": "Hotel housekeeper asks about holiday pay included in hourly rate, English e-mail, Reinigung. Written by hand, all data is fictional.",
+  "documents": [
+    "From: siriporn.k88@gmail.com\nTo: beratung@unia.ch\nSubject: holiday money question\n\nDear Sir or Madam,\n\nmy name is Siriporn Wongsuwan, I am from Thailand and I work since 1 August 2024 for Roomwise Housekeeping AG. I clean rooms in two hotels near the airport in Kloten. My contract says \"holiday compensation is included in the hourly rate of CHF 21.10\". On my payslip there is only one line with the hours and this rate.\n\nMy colleague says the holiday money must be written separately, otherwise it is not paid. Is this true? I never had paid holidays in 16 months. My manager Mr. Kevin Oberholzer says this is normal for hourly workers.\n\nThank you very much,\nSiriporn"
+  ],
+  "expected": [
+    {
+      "text": "siriporn.k88@gmail.com",
+      "type": "EMAIL"
+    },
+    {
+      "text": "beratung@unia.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "Siriporn Wongsuwan",
+      "type": "PERSON"
+    },
+    {
+      "text": "Thailand",
+      "type": "COUNTRY"
+    },
+    {
+      "text": "1 August 2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Roomwise Housekeeping AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Kloten",
+      "type": "CITY"
+    },
+    {
+      "text": "CHF 21.10",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Kevin Oberholzer",
+      "type": "PERSON"
+    },
+    {
+      "text": "Siriporn",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 6,
+        "end": 28,
+        "text": "siriporn.k88@gmail.com",
+        "type": "EMAIL"
+      },
+      {
+        "start": 33,
+        "end": 49,
+        "text": "beratung@unia.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 114,
+        "end": 132,
+        "text": "Siriporn Wongsuwan",
+        "type": "PERSON"
+      },
+      {
+        "start": 144,
+        "end": 152,
+        "text": "Thailand",
+        "type": "COUNTRY"
+      },
+      {
+        "start": 170,
+        "end": 183,
+        "text": "1 August 2024",
+        "type": "DATE"
+      },
+      {
+        "start": 188,
+        "end": 212,
+        "text": "Roomwise Housekeeping AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 262,
+        "end": 268,
+        "text": "Kloten",
+        "type": "CITY"
+      },
+      {
+        "start": 343,
+        "end": 352,
+        "text": "CHF 21.10",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 582,
+        "end": 598,
+        "text": "Kevin Oberholzer",
+        "type": "PERSON"
+      },
+      {
+        "start": 661,
+        "end": 669,
+        "text": "Siriporn",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "name": "train-es-0133",
+  "description": "E-mail of a Honduran woman asking about a certificate of employment from a logistics firm, Logistik, Spanish with mistakes. Written by hand, all data is fictional.",
+  "documents": [
+    "Asunto: certificado de trabajo\n\nhola buenas tardes, mi nombre es Kenia Maradiaga soy de Honduras, trabaje 2 años y medio en Rotsee Verpackung AG en Ebikon empaquetando pedidos, hasta el 31.10.2024. Les pedi el Arbeitszeugnis varias veces pero el señor Bucher de personal no me contesta. Ahora la RAV me pide para buscar trabajo. Que puedo hacer? mi correo es kenia.mrdg@hotmail.com y mi numero +41 78 615 09 24. gracias por su ayuda"
+  ],
+  "expected": [
+    {
+      "text": "Kenia Maradiaga",
+      "type": "PERSON"
+    },
+    {
+      "text": "Honduras",
+      "type": "COUNTRY"
+    },
+    {
+      "text": "Rotsee Verpackung AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Ebikon",
+      "type": "CITY"
+    },
+    {
+      "text": "31.10.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Bucher",
+      "type": "PERSON"
+    },
+    {
+      "text": "RAV",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "kenia.mrdg@hotmail.com",
+      "type": "EMAIL"
+    },
+    {
+      "text": "+41 78 615 09 24",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 65,
+        "end": 80,
+        "text": "Kenia Maradiaga",
+        "type": "PERSON"
+      },
+      {
+        "start": 88,
+        "end": 96,
+        "text": "Honduras",
+        "type": "COUNTRY"
+      },
+      {
+        "start": 124,
+        "end": 144,
+        "text": "Rotsee Verpackung AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 148,
+        "end": 154,
+        "text": "Ebikon",
+        "type": "CITY"
+      },
+      {
+        "start": 186,
+        "end": 196,
+        "text": "31.10.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 252,
+        "end": 258,
+        "text": "Bucher",
+        "type": "PERSON"
+      },
+      {
+        "start": 296,
+        "end": 299,
+        "text": "RAV",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 359,
+        "end": 381,
+        "text": "kenia.mrdg@hotmail.com",
+        "type": "EMAIL"
+      },
+      {
+        "start": 394,
+        "end": 410,
+        "text": "+41 78 615 09 24",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

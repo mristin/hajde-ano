@@ -1,0 +1,71 @@
+{
+  "name": "train-es-0546",
+  "description": "SMS exchange between kitchen chef and commis about changed shift plan, Gastro, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Chef Tiziano: Esteban el plan cambia, mañana entras 7:00 hasta 13:00 y otra vez 17:00 a 23:30. Hay boda en el Schloss Wartensee.",
+    "Esteban: chef el plan se publica 2 semanas antes, yo ya tengo cita médica mañana a las 15. Y el domingo pasado tampoco me dieron el libre.",
+    "Chef Tiziano: hablamos mañana con la Sra. Gmür."
+  ],
+  "expected": [
+    {
+      "text": "Tiziano",
+      "type": "PERSON"
+    },
+    {
+      "text": "Esteban",
+      "type": "PERSON"
+    },
+    {
+      "text": "Schloss Wartensee",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Gmür",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 5,
+        "end": 12,
+        "text": "Tiziano",
+        "type": "PERSON"
+      },
+      {
+        "start": 14,
+        "end": 21,
+        "text": "Esteban",
+        "type": "PERSON"
+      },
+      {
+        "start": 110,
+        "end": 127,
+        "text": "Schloss Wartensee",
+        "type": "ORGANIZATION"
+      }
+    ],
+    [
+      {
+        "start": 0,
+        "end": 7,
+        "text": "Esteban",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 5,
+        "end": 12,
+        "text": "Tiziano",
+        "type": "PERSON"
+      },
+      {
+        "start": 42,
+        "end": 46,
+        "text": "Gmür",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

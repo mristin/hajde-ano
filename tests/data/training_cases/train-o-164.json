@@ -1,0 +1,103 @@
+{
+  "name": "train-o-164",
+  "description": "Self-written letter in imperfect French by a Kosovar dishwasher to his employer, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "Fribourg le 5.12.2025\n\nMonsieur Clément\n\nJe suis Valdrin Rexhepi plongeur chez vous au restaurant L'Escargot d'Or depuis le 1 mai. Vous a dit moi que je suis en temps d'essai encore mais ca fait 7 mois. Vous me paye 3200 francs mais dans le contrat c'est 3650. Aussi les pourboire je ne recois jamais rien.\n\nSvp je veux la différence pour tous les mois. Mon compte: CH81 0076 8300 1422 5907 6.\n\nMerci\nValdrin"
+  ],
+  "expected": [
+    {
+      "text": "Fribourg",
+      "type": "CITY"
+    },
+    {
+      "text": "5.12.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Clément",
+      "type": "PERSON"
+    },
+    {
+      "text": "Valdrin Rexhepi",
+      "type": "PERSON"
+    },
+    {
+      "text": "L'Escargot d'Or",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "1 mai",
+      "type": "DATE"
+    },
+    {
+      "text": "3200 francs",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CH81 0076 8300 1422 5907 6",
+      "type": "IBAN"
+    },
+    {
+      "text": "Valdrin",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 8,
+        "text": "Fribourg",
+        "type": "CITY"
+      },
+      {
+        "start": 12,
+        "end": 21,
+        "text": "5.12.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 32,
+        "end": 39,
+        "text": "Clément",
+        "type": "PERSON"
+      },
+      {
+        "start": 49,
+        "end": 64,
+        "text": "Valdrin Rexhepi",
+        "type": "PERSON"
+      },
+      {
+        "start": 98,
+        "end": 113,
+        "text": "L'Escargot d'Or",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 124,
+        "end": 129,
+        "text": "1 mai",
+        "type": "DATE"
+      },
+      {
+        "start": 216,
+        "end": 227,
+        "text": "3200 francs",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 366,
+        "end": 392,
+        "text": "CH81 0076 8300 1422 5907 6",
+        "type": "IBAN"
+      },
+      {
+        "start": 401,
+        "end": 408,
+        "text": "Valdrin",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

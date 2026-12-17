@@ -1,0 +1,63 @@
+{
+  "name": "train-es-0568",
+  "description": "Very short SMS from caretaker about key handover, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Sr. Ospina, mañana 14/08 a las 7 entrego las llaves del edificio de Seestrasse 210 a la Sra. Isenschmid. Le aviso si pasa algo. Saludos, Gonzalo"
+  ],
+  "expected": [
+    {
+      "text": "Ospina",
+      "type": "PERSON"
+    },
+    {
+      "text": "14/08",
+      "type": "DATE"
+    },
+    {
+      "text": "Seestrasse 210",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "Isenschmid",
+      "type": "PERSON"
+    },
+    {
+      "text": "Gonzalo",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 4,
+        "end": 10,
+        "text": "Ospina",
+        "type": "PERSON"
+      },
+      {
+        "start": 19,
+        "end": 24,
+        "text": "14/08",
+        "type": "DATE"
+      },
+      {
+        "start": 68,
+        "end": 82,
+        "text": "Seestrasse 210",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 93,
+        "end": 103,
+        "text": "Isenschmid",
+        "type": "PERSON"
+      },
+      {
+        "start": 137,
+        "end": 144,
+        "text": "Gonzalo",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

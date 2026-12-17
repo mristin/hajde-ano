@@ -1,0 +1,149 @@
+{
+  "name": "test-e-085",
+  "description": "Employer refuses to fill in the unemployment insurance certificate for a letter sorter, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "Guten Tag Herr Zürcher\n\nIch war bei Ihnen in der Sprechstunde am Montag. Wie besprochen: Mein letzter Arbeitstag bei der Briefzentrum Unterland Sortierdienste GmbH in Bülach war der 31. Oktober 2026. Das RAV Bülach braucht die Arbeitgeberbescheinigung, sonst bekomme ich kein Taggeld. Frau Esther Kuhn vom Büro sagt, die Chefin, Frau Gisela Moos, füllt das „erst aus, wenn die Uniform zurück ist“. Ich habe die Uniform am 3.11. abgegeben, mit Quittung!\n\nMeine Personalnummer war 4471-B, AHV-Nr. 756.5528.0913.62.\n\nMerci für Ihre Hilfe.\nPélagie Nguimbous Eyenga\nRafzerstrasse 14, 8180 Bülach"
+  ],
+  "expected": [
+    {
+      "text": "Zürcher",
+      "type": "PERSON"
+    },
+    {
+      "text": "Briefzentrum Unterland Sortierdienste GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Bülach",
+      "type": "CITY"
+    },
+    {
+      "text": "31. Oktober 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "RAV Bülach",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "Esther Kuhn",
+      "type": "PERSON"
+    },
+    {
+      "text": "Gisela Moos",
+      "type": "PERSON"
+    },
+    {
+      "text": "3.11.",
+      "type": "DATE"
+    },
+    {
+      "text": "4471-B",
+      "type": "CUSTOMER_NUMBER"
+    },
+    {
+      "text": "756.5528.0913.62",
+      "type": "SOCIAL_SECURITY_NUMBER"
+    },
+    {
+      "text": "Pélagie Nguimbous Eyenga",
+      "type": "PERSON"
+    },
+    {
+      "text": "Rafzerstrasse 14",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "8180",
+      "type": "POSTAL_CODE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 15,
+        "end": 22,
+        "text": "Zürcher",
+        "type": "PERSON"
+      },
+      {
+        "start": 121,
+        "end": 163,
+        "text": "Briefzentrum Unterland Sortierdienste GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 167,
+        "end": 173,
+        "text": "Bülach",
+        "type": "CITY"
+      },
+      {
+        "start": 182,
+        "end": 198,
+        "text": "31. Oktober 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 204,
+        "end": 214,
+        "text": "RAV Bülach",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 290,
+        "end": 301,
+        "text": "Esther Kuhn",
+        "type": "PERSON"
+      },
+      {
+        "start": 334,
+        "end": 345,
+        "text": "Gisela Moos",
+        "type": "PERSON"
+      },
+      {
+        "start": 422,
+        "end": 427,
+        "text": "3.11.",
+        "type": "DATE"
+      },
+      {
+        "start": 479,
+        "end": 485,
+        "text": "4471-B",
+        "type": "CUSTOMER_NUMBER"
+      },
+      {
+        "start": 495,
+        "end": 511,
+        "text": "756.5528.0913.62",
+        "type": "SOCIAL_SECURITY_NUMBER"
+      },
+      {
+        "start": 536,
+        "end": 560,
+        "text": "Pélagie Nguimbous Eyenga",
+        "type": "PERSON"
+      },
+      {
+        "start": 561,
+        "end": 577,
+        "text": "Rafzerstrasse 14",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 579,
+        "end": 583,
+        "text": "8180",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 584,
+        "end": 590,
+        "text": "Bülach",
+        "type": "CITY"
+      }
+    ]
+  ]
+}

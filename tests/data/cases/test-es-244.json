@@ -1,0 +1,139 @@
+{
+  "name": "test-es-244",
+  "description": "Cook's burns and refusal of employer to pay first two days, short letter, Gastro, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Sr. Sepp Arnold-Zgraggen\nRestaurant Rössli Altdorf\nTellsgasse 4\n6460 Altdorf\n\nAltdorf, 11.12.2024\n\nSr. Arnold-Zgraggen:\n\nel 25.11.2024 sufrí quemaduras en la mano derecha en su cocina y estuve de baja hasta el 06.12.2024. La Suva paga el 80 % a partir del tercer día. Los dos primeros días los debe pagar el empleador, también al 80 % como mínimo. En mi nómina de noviembre esos dos días no aparecen (CHF 287.–).\n\nLe pido que me los pague con la nómina de diciembre.\n\nSaludos,\nLeandro Paucar Huillca"
+  ],
+  "expected": [
+    {
+      "text": "Sepp Arnold-Zgraggen",
+      "type": "PERSON"
+    },
+    {
+      "text": "Restaurant Rössli Altdorf",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Tellsgasse 4",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "6460",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Altdorf",
+      "type": "CITY"
+    },
+    {
+      "text": "11.12.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Arnold-Zgraggen",
+      "type": "PERSON"
+    },
+    {
+      "text": "25.11.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "06.12.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Suva",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "CHF 287.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Leandro Paucar Huillca",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 4,
+        "end": 24,
+        "text": "Sepp Arnold-Zgraggen",
+        "type": "PERSON"
+      },
+      {
+        "start": 25,
+        "end": 50,
+        "text": "Restaurant Rössli Altdorf",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 51,
+        "end": 63,
+        "text": "Tellsgasse 4",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 64,
+        "end": 68,
+        "text": "6460",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 69,
+        "end": 76,
+        "text": "Altdorf",
+        "type": "CITY"
+      },
+      {
+        "start": 78,
+        "end": 85,
+        "text": "Altdorf",
+        "type": "CITY"
+      },
+      {
+        "start": 87,
+        "end": 97,
+        "text": "11.12.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 103,
+        "end": 118,
+        "text": "Arnold-Zgraggen",
+        "type": "PERSON"
+      },
+      {
+        "start": 124,
+        "end": 134,
+        "text": "25.11.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 210,
+        "end": 220,
+        "text": "06.12.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 225,
+        "end": 229,
+        "text": "Suva",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 401,
+        "end": 410,
+        "text": "CHF 287.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 477,
+        "end": 499,
+        "text": "Leandro Paucar Huillca",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "name": "test-es-091",
+  "description": "Cleaner on call at airport, waiting time unpaid, Reinigung, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Nota de expediente – Unia, oficina de Kloten, 03.03.2025, expediente KL-0331\n\nEl Sr. Joel Alcívar Macías limpia aviones en el aeropuerto de Zúrich para Skyclean Ground Services AG, que es subcontratista de una empresa de handling. Trabaja con turnos partidos y, entre un avión y otro, tiene que esperar en la sala del personal sin poder irse, a veces dos o tres horas. La empresa registra solo el tiempo «en el avión».\n\nSegún él, en enero estuvo 176 horas en el aeropuerto y le pagaron 121. Muestra capturas de la app de planificación. Su jefe de turno es el Sr. Gökhan Yıldırım.\n\nEl tiempo de espera en el lugar de trabajo a disposición del empleador es tiempo de trabajo. Reclamar 55 horas a CHF 24.70 = CHF 1'358.50."
+  ],
+  "expected": [
+    {
+      "text": "Unia",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Kloten",
+      "type": "CITY"
+    },
+    {
+      "text": "03.03.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "KL-0331",
+      "type": "CASE_NUMBER"
+    },
+    {
+      "text": "Joel Alcívar Macías",
+      "type": "PERSON"
+    },
+    {
+      "text": "Zúrich",
+      "type": "CITY"
+    },
+    {
+      "text": "Skyclean Ground Services AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Gökhan Yıldırım",
+      "type": "PERSON"
+    },
+    {
+      "text": "CHF 24.70",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 1'358.50",
+      "type": "AMOUNT"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 21,
+        "end": 25,
+        "text": "Unia",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 38,
+        "end": 44,
+        "text": "Kloten",
+        "type": "CITY"
+      },
+      {
+        "start": 46,
+        "end": 56,
+        "text": "03.03.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 69,
+        "end": 76,
+        "text": "KL-0331",
+        "type": "CASE_NUMBER"
+      },
+      {
+        "start": 85,
+        "end": 104,
+        "text": "Joel Alcívar Macías",
+        "type": "PERSON"
+      },
+      {
+        "start": 140,
+        "end": 146,
+        "text": "Zúrich",
+        "type": "CITY"
+      },
+      {
+        "start": 152,
+        "end": 179,
+        "text": "Skyclean Ground Services AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 563,
+        "end": 578,
+        "text": "Gökhan Yıldırım",
+        "type": "PERSON"
+      },
+      {
+        "start": 694,
+        "end": 703,
+        "text": "CHF 24.70",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 706,
+        "end": 718,
+        "text": "CHF 1'358.50",
+        "type": "AMOUNT"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,220 @@
+{
+  "name": "train-m-121",
+  "description": "Temp worker's hours on agency timesheet differ from client's gate records, advice note plus timesheet excerpt, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "Beratungsnotiz Unia Nordwestschweiz, 07.08.2025\n\nHerr Radosław Kmiecik, polnischer Staatsangehöriger, Ausweis L, ist über die Tempora Einsatz AG an das Paketzentrum der Speedline Hub AG in Frenkendorf verliehen. Der Einsatzbetrieb lässt den Stundenrapport jede Woche vom Schichtleiter unterschreiben, die Tempora zahlt aber nach eigenen Pauschalen (8 Stunden pro Schicht), obwohl die Schichten oft länger dauern.\n\nHerr Kmiecik hat sich die Badge-Zeiten vom Drehkreuz (Kopie Personalbüro) besorgt. Differenz Mai bis Juli 2025: 46.5 Stunden.\n\nGAV Personalverleih: der Verleiher muss die effektiv geleisteten Stunden bezahlen. Forderung an Tempora vorbereiten. Ansprechperson dort: Frau Ursina Gadient.",
+    "Stundenrapport KW 27 – Kmiecik Radosław – Einsatz Speedline Hub Frenkendorf\nMo 30.06.2025 05:00–14:10\nDi 01.07.2025 05:00–15:25\nMi 02.07.2025 05:00–13:55\nDo 03.07.2025 05:00–15:40\nFr 04.07.2025 05:00–14:30\nVisum Schichtleiter: M. Burkhalter\nAbgerechnet durch Tempora: 5 x 8.00 Std."
+  ],
+  "expected": [
+    {
+      "text": "Unia Nordwestschweiz",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "07.08.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Radosław Kmiecik",
+      "type": "PERSON"
+    },
+    {
+      "text": "polnischer",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Tempora Einsatz AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Speedline Hub AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Frenkendorf",
+      "type": "CITY"
+    },
+    {
+      "text": "Tempora",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Kmiecik",
+      "type": "PERSON"
+    },
+    {
+      "text": "Ursina Gadient",
+      "type": "PERSON"
+    },
+    {
+      "text": "Radosław",
+      "type": "PERSON"
+    },
+    {
+      "text": "Speedline Hub",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "30.06.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "01.07.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "02.07.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "03.07.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "04.07.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "M. Burkhalter",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 15,
+        "end": 35,
+        "text": "Unia Nordwestschweiz",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 37,
+        "end": 47,
+        "text": "07.08.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 54,
+        "end": 70,
+        "text": "Radosław Kmiecik",
+        "type": "PERSON"
+      },
+      {
+        "start": 72,
+        "end": 82,
+        "text": "polnischer",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 126,
+        "end": 144,
+        "text": "Tempora Einsatz AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 169,
+        "end": 185,
+        "text": "Speedline Hub AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 189,
+        "end": 200,
+        "text": "Frenkendorf",
+        "type": "CITY"
+      },
+      {
+        "start": 305,
+        "end": 312,
+        "text": "Tempora",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 419,
+        "end": 426,
+        "text": "Kmiecik",
+        "type": "PERSON"
+      },
+      {
+        "start": 637,
+        "end": 644,
+        "text": "Tempora",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 684,
+        "end": 698,
+        "text": "Ursina Gadient",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 23,
+        "end": 30,
+        "text": "Kmiecik",
+        "type": "PERSON"
+      },
+      {
+        "start": 31,
+        "end": 39,
+        "text": "Radosław",
+        "type": "PERSON"
+      },
+      {
+        "start": 50,
+        "end": 63,
+        "text": "Speedline Hub",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 64,
+        "end": 75,
+        "text": "Frenkendorf",
+        "type": "CITY"
+      },
+      {
+        "start": 79,
+        "end": 89,
+        "text": "30.06.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 105,
+        "end": 115,
+        "text": "01.07.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 131,
+        "end": 141,
+        "text": "02.07.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 157,
+        "end": 167,
+        "text": "03.07.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 183,
+        "end": 193,
+        "text": "04.07.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 227,
+        "end": 240,
+        "text": "M. Burkhalter",
+        "type": "PERSON"
+      },
+      {
+        "start": 259,
+        "end": 266,
+        "text": "Tempora",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

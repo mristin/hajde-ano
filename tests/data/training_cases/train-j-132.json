@@ -1,0 +1,159 @@
+{
+  "name": "train-j-132",
+  "description": "WhatsApp of a warehouse worker dismissed during sick leave after an accident, French, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "Conversation transmise par Mme Christelle Mbarga Essomba, magasinière, Meyrin, le 5 février 2026\n\n[03/02/2026 10:12] Christelle: Bonjour M. Favre, je suis toujours en arrêt, le médecin a prolongé jusqu'au 28 février. Je vous envoie le certificat 📎\n[03/02/2026 11:47] Jérôme Favre – Entrepôts Arve-Fret: Bien reçu. Par contre je dois vous informer que nous mettons fin au contrat au 31 mars, la lettre suit.\n[03/02/2026 11:50] Christelle: Mais je suis en arrêt après l'accident au quai, vous pouvez pas me licencier maintenant ?!\n[03/02/2026 12:30] Jérôme Favre – Entrepôts Arve-Fret: C'est une décision de la direction. La Suva s'occupe de vous."
+  ],
+  "expected": [
+    {
+      "text": "Christelle Mbarga Essomba",
+      "type": "PERSON"
+    },
+    {
+      "text": "Meyrin",
+      "type": "CITY"
+    },
+    {
+      "text": "5 février 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "03/02/2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Christelle",
+      "type": "PERSON"
+    },
+    {
+      "text": "Favre",
+      "type": "PERSON"
+    },
+    {
+      "text": "28 février",
+      "type": "DATE"
+    },
+    {
+      "text": "Jérôme Favre",
+      "type": "PERSON"
+    },
+    {
+      "text": "Entrepôts Arve-Fret",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "31 mars",
+      "type": "DATE"
+    },
+    {
+      "text": "Suva",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 31,
+        "end": 56,
+        "text": "Christelle Mbarga Essomba",
+        "type": "PERSON"
+      },
+      {
+        "start": 71,
+        "end": 77,
+        "text": "Meyrin",
+        "type": "CITY"
+      },
+      {
+        "start": 82,
+        "end": 96,
+        "text": "5 février 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 99,
+        "end": 109,
+        "text": "03/02/2026",
+        "type": "DATE"
+      },
+      {
+        "start": 117,
+        "end": 127,
+        "text": "Christelle",
+        "type": "PERSON"
+      },
+      {
+        "start": 140,
+        "end": 145,
+        "text": "Favre",
+        "type": "PERSON"
+      },
+      {
+        "start": 205,
+        "end": 215,
+        "text": "28 février",
+        "type": "DATE"
+      },
+      {
+        "start": 249,
+        "end": 259,
+        "text": "03/02/2026",
+        "type": "DATE"
+      },
+      {
+        "start": 267,
+        "end": 279,
+        "text": "Jérôme Favre",
+        "type": "PERSON"
+      },
+      {
+        "start": 282,
+        "end": 301,
+        "text": "Entrepôts Arve-Fret",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 382,
+        "end": 389,
+        "text": "31 mars",
+        "type": "DATE"
+      },
+      {
+        "start": 408,
+        "end": 418,
+        "text": "03/02/2026",
+        "type": "DATE"
+      },
+      {
+        "start": 426,
+        "end": 436,
+        "text": "Christelle",
+        "type": "PERSON"
+      },
+      {
+        "start": 530,
+        "end": 540,
+        "text": "03/02/2026",
+        "type": "DATE"
+      },
+      {
+        "start": 548,
+        "end": 560,
+        "text": "Jérôme Favre",
+        "type": "PERSON"
+      },
+      {
+        "start": 563,
+        "end": 582,
+        "text": "Entrepôts Arve-Fret",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 623,
+        "end": 627,
+        "text": "Suva",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,181 @@
+{
+  "name": "train-l-097",
+  "description": "Hotel in Meiringen dismisses a pregnant seasonal waitress, her reply and a union note, Gastro, three documents. Written by hand, all data is fictional.",
+  "documents": [
+    "Hotel Reichenbachfall Meiringen\nMeiringen, 14.02.2025\n\nFrau Tamara Jovičević-Lalić\nPersonalhaus, Zimmer 7\n\nKündigung\n\nSehr geehrte Frau Jovičević-Lalić\n\nHiermit kündigen wir das Arbeitsverhältnis unter Einhaltung der Frist auf den 15.03.2025. Das Personalzimmer ist bis zu diesem Datum zu räumen.\n\nFreundliche Grüsse\nBeat Glatthard, Direktor",
+    "Sehr geehrter Herr Glatthard, ich habe Ihnen am 10.02.2025 gesagt, dass ich schwanger bin. Ich bin nicht einverstanden mit der Kündigung und möchte weiter arbeiten. Tamara Jovičević-Lalić",
+    "Notiz Unia, 18.02.2025 (M. Abplanalp): Kündigung während Schwangerschaft nichtig (Art. 336c OR). Frau Jovičević hat ihren Widerspruch schriftlich gemacht, gut. Arztbestätigung Dr. Huggler beilegen. Brief an Glatthard heute. Tel. Klientin 078 297 15 63."
+  ],
+  "expected": [
+    {
+      "text": "Hotel Reichenbachfall Meiringen",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Meiringen",
+      "type": "CITY"
+    },
+    {
+      "text": "14.02.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Tamara Jovičević-Lalić",
+      "type": "PERSON"
+    },
+    {
+      "text": "Jovičević-Lalić",
+      "type": "PERSON"
+    },
+    {
+      "text": "15.03.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Beat Glatthard",
+      "type": "PERSON"
+    },
+    {
+      "text": "Glatthard",
+      "type": "PERSON"
+    },
+    {
+      "text": "10.02.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Unia",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "18.02.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "M. Abplanalp",
+      "type": "PERSON"
+    },
+    {
+      "text": "Jovičević",
+      "type": "PERSON"
+    },
+    {
+      "text": "Huggler",
+      "type": "PERSON"
+    },
+    {
+      "text": "078 297 15 63",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 31,
+        "text": "Hotel Reichenbachfall Meiringen",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 32,
+        "end": 41,
+        "text": "Meiringen",
+        "type": "CITY"
+      },
+      {
+        "start": 43,
+        "end": 53,
+        "text": "14.02.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 60,
+        "end": 82,
+        "text": "Tamara Jovičević-Lalić",
+        "type": "PERSON"
+      },
+      {
+        "start": 136,
+        "end": 151,
+        "text": "Jovičević-Lalić",
+        "type": "PERSON"
+      },
+      {
+        "start": 231,
+        "end": 241,
+        "text": "15.03.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 317,
+        "end": 331,
+        "text": "Beat Glatthard",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 19,
+        "end": 28,
+        "text": "Glatthard",
+        "type": "PERSON"
+      },
+      {
+        "start": 48,
+        "end": 58,
+        "text": "10.02.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 165,
+        "end": 187,
+        "text": "Tamara Jovičević-Lalić",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 6,
+        "end": 10,
+        "text": "Unia",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 12,
+        "end": 22,
+        "text": "18.02.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 24,
+        "end": 36,
+        "text": "M. Abplanalp",
+        "type": "PERSON"
+      },
+      {
+        "start": 102,
+        "end": 111,
+        "text": "Jovičević",
+        "type": "PERSON"
+      },
+      {
+        "start": 180,
+        "end": 187,
+        "text": "Huggler",
+        "type": "PERSON"
+      },
+      {
+        "start": 207,
+        "end": 216,
+        "text": "Glatthard",
+        "type": "PERSON"
+      },
+      {
+        "start": 238,
+        "end": 251,
+        "text": "078 297 15 63",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

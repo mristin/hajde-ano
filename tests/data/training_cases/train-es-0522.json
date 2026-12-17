@@ -1,0 +1,58 @@
+{
+  "name": "train-es-0522",
+  "description": "SMS from employer to dishwasher cancelling shift at short notice, Gastro, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Marlon hoy no vengas, poca reserva. Mañana turno partido 11-14 y 18-22. Saludos, Sandro / Osteria Lago Maggiore Ascona",
+    "Sandro ya es la tercera vez esta semana, yo necesito las horas. El contrato dice 42 horas. Marlon"
+  ],
+  "expected": [
+    {
+      "text": "Marlon",
+      "type": "PERSON"
+    },
+    {
+      "text": "Sandro",
+      "type": "PERSON"
+    },
+    {
+      "text": "Osteria Lago Maggiore Ascona",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 6,
+        "text": "Marlon",
+        "type": "PERSON"
+      },
+      {
+        "start": 81,
+        "end": 87,
+        "text": "Sandro",
+        "type": "PERSON"
+      },
+      {
+        "start": 90,
+        "end": 118,
+        "text": "Osteria Lago Maggiore Ascona",
+        "type": "ORGANIZATION"
+      }
+    ],
+    [
+      {
+        "start": 0,
+        "end": 6,
+        "text": "Sandro",
+        "type": "PERSON"
+      },
+      {
+        "start": 91,
+        "end": 97,
+        "text": "Marlon",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

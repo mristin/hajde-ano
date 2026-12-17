@@ -1,0 +1,63 @@
+{
+  "name": "test-d-155",
+  "description": "Forklift licence course deducted from wages although the employer registered him, Logistik, Härkingen. Written by hand, all data is fictional.",
+  "documents": [
+    "Herrn Obada Zein, Lagerist bei der Gäupark Distribution AG in Härkingen, wurden Fr. 650.– für den Staplerausweis vom Lohn abgezogen, obwohl die Firma ihn selbst zum Kurs angemeldet hatte. Die Abrechnung datiert vom 25.11.2026."
+  ],
+  "expected": [
+    {
+      "text": "Obada Zein",
+      "type": "PERSON"
+    },
+    {
+      "text": "Gäupark Distribution AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Härkingen",
+      "type": "CITY"
+    },
+    {
+      "text": "Fr. 650.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "25.11.2026",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 6,
+        "end": 16,
+        "text": "Obada Zein",
+        "type": "PERSON"
+      },
+      {
+        "start": 35,
+        "end": 58,
+        "text": "Gäupark Distribution AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 62,
+        "end": 71,
+        "text": "Härkingen",
+        "type": "CITY"
+      },
+      {
+        "start": 80,
+        "end": 89,
+        "text": "Fr. 650.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 215,
+        "end": 225,
+        "text": "25.11.2026",
+        "type": "DATE"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,154 @@
+{
+  "name": "train-es-0919",
+  "description": "Naturalisation language certificate dispute and employer confirmation, cleaning, two documents, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Correo de la Sra. Marisol Valdivieso a la oficina de asesoría, 03.06.2025\n\nBuenos días, la Bürgerrechtsbehörde de St. Gallen no acepta mi certificado fide de alemán porque dice que el examen escrito tiene A1 y necesito A2. Pero el oral es B1. Yo trabajo 12 años en Reinigungsdienst Säntis AG y escribo los informes de turno en alemán. ¿Sirve una carta de mi jefa? Mi número de solicitud es BR-SG-24-3390.\nGracias, Marisol",
+    "Confirmación (traducida) – Reinigungsdienst Säntis AG, Rorschacher Strasse 150, 9000 St. Gallen\n\nSt. Gallen, 10.06.2025\n\nConfirmamos que la Sra. Marisol Valdivieso trabaja para nuestra empresa desde el 01.03.2013, desde 2019 como encargada de turno. Redacta cada día los informes de trabajo y las listas de control en alemán y se comunica sin dificultad con los clientes.\n\nPatricia Eugster, Recursos Humanos"
+  ],
+  "expected": [
+    {
+      "text": "Marisol Valdivieso",
+      "type": "PERSON"
+    },
+    {
+      "text": "03.06.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Bürgerrechtsbehörde de St. Gallen",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "Reinigungsdienst Säntis AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "BR-SG-24-3390",
+      "type": "CASE_NUMBER"
+    },
+    {
+      "text": "Marisol",
+      "type": "PERSON"
+    },
+    {
+      "text": "Rorschacher Strasse 150",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "9000",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "St. Gallen",
+      "type": "CITY"
+    },
+    {
+      "text": "10.06.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "01.03.2013",
+      "type": "DATE"
+    },
+    {
+      "text": "Patricia Eugster",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 18,
+        "end": 36,
+        "text": "Marisol Valdivieso",
+        "type": "PERSON"
+      },
+      {
+        "start": 63,
+        "end": 73,
+        "text": "03.06.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 91,
+        "end": 124,
+        "text": "Bürgerrechtsbehörde de St. Gallen",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 265,
+        "end": 291,
+        "text": "Reinigungsdienst Säntis AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 390,
+        "end": 403,
+        "text": "BR-SG-24-3390",
+        "type": "CASE_NUMBER"
+      },
+      {
+        "start": 414,
+        "end": 421,
+        "text": "Marisol",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 27,
+        "end": 53,
+        "text": "Reinigungsdienst Säntis AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 55,
+        "end": 78,
+        "text": "Rorschacher Strasse 150",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 80,
+        "end": 84,
+        "text": "9000",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 85,
+        "end": 95,
+        "text": "St. Gallen",
+        "type": "CITY"
+      },
+      {
+        "start": 97,
+        "end": 107,
+        "text": "St. Gallen",
+        "type": "CITY"
+      },
+      {
+        "start": 109,
+        "end": 119,
+        "text": "10.06.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 145,
+        "end": 163,
+        "text": "Marisol Valdivieso",
+        "type": "PERSON"
+      },
+      {
+        "start": 202,
+        "end": 212,
+        "text": "01.03.2013",
+        "type": "DATE"
+      },
+      {
+        "start": 373,
+        "end": 389,
+        "text": "Patricia Eugster",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

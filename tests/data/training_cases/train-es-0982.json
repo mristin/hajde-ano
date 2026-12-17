@@ -1,0 +1,133 @@
+{
+  "name": "train-es-0982",
+  "description": "Worker's e-mail to the HR department contesting the calculation of a wage seizure, logistics, Spanish with German terms. Written by hand, all data is fictional.",
+  "documents": [
+    "Asunto: Lohnpfändung – cálculo equivocado\n\nBuenos días señora Kunz,\n\nle escribo por la Lohnpfändung en mi salario. Soy Edwin Mauricio Pastrana, número de personal 40-11873, conductor de carretilla en el centro de distribución de Silvertruck Logistics AG en Oftringen.\n\nEn la Pfändungsurkunde del Betreibungsamt Zofingen dice que mi mínimo vital es de CHF 3'420.– porque tengo dos hijos a cargo. Pero en la nómina de octubre me dejaron solo CHF 2'980.–. Creo que ustedes usaron el mínimo vital de una persona sola.\n\nPor favor corrijan el cálculo y devuélvanme la diferencia de CHF 440.–. Adjunto la Pfändungsurkunde del 19.09.2025.\n\nGracias.\nEdwin Pastrana\nedwin.pastrana87@gmx.ch"
+  ],
+  "expected": [
+    {
+      "text": "Kunz",
+      "type": "PERSON"
+    },
+    {
+      "text": "Edwin Mauricio Pastrana",
+      "type": "PERSON"
+    },
+    {
+      "text": "40-11873",
+      "type": "CUSTOMER_NUMBER"
+    },
+    {
+      "text": "Silvertruck Logistics AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Oftringen",
+      "type": "CITY"
+    },
+    {
+      "text": "Betreibungsamt Zofingen",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "CHF 3'420.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 2'980.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 440.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "19.09.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Edwin Pastrana",
+      "type": "PERSON"
+    },
+    {
+      "text": "edwin.pastrana87@gmx.ch",
+      "type": "EMAIL"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 62,
+        "end": 66,
+        "text": "Kunz",
+        "type": "PERSON"
+      },
+      {
+        "start": 119,
+        "end": 142,
+        "text": "Edwin Mauricio Pastrana",
+        "type": "PERSON"
+      },
+      {
+        "start": 163,
+        "end": 171,
+        "text": "40-11873",
+        "type": "CUSTOMER_NUMBER"
+      },
+      {
+        "start": 229,
+        "end": 253,
+        "text": "Silvertruck Logistics AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 257,
+        "end": 266,
+        "text": "Oftringen",
+        "type": "CITY"
+      },
+      {
+        "start": 296,
+        "end": 319,
+        "text": "Betreibungsamt Zofingen",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 351,
+        "end": 362,
+        "text": "CHF 3'420.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 440,
+        "end": 451,
+        "text": "CHF 2'980.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 576,
+        "end": 585,
+        "text": "CHF 440.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 619,
+        "end": 629,
+        "text": "19.09.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 641,
+        "end": 655,
+        "text": "Edwin Pastrana",
+        "type": "PERSON"
+      },
+      {
+        "start": 656,
+        "end": 679,
+        "text": "edwin.pastrana87@gmx.ch",
+        "type": "EMAIL"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,248 @@
+{
+  "name": "train-n-112",
+  "description": "Restaurant owner offsets damages against a staff room deposit, union note disputes it, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "Restaurant Talgarten\nInhaber Thomas Brändli\nHauptstrasse 61\n3812 Wilderswil\n\nWilderswil, 22.10.2025\n\nHerr Sivakumar Thangarajah\npostlagernd\n3800 Interlaken\n\nAbrechnung Personalzimmer\n\nGrüezi Herr Thangarajah\n\nBei der Zimmerabgabe vom 17.10.2025 haben wir folgende Schäden festgestellt: Brandfleck auf dem Teppich (Fr. 380.-), Vorhang zerrissen (Fr. 75.-), Endreinigung (Fr. 150.-). Diese Beträge verrechnen wir mit Ihrem Depot von Fr. 500.-. Den offenen Rest von Fr. 105.- bitten wir Sie innert 30 Tagen zu überweisen.\n\nFreundliche Grüsse\nT. Brändli",
+    "Notiz GBO (Gewerkschaftsbund Berner Oberland), 28.10.2025: Herr Thangarajah sagt, der Brandfleck stamme vom Vormieter, er habe beim Einzug im Mai 2024 Fotos gemacht. Die Reinigung hat er selbst gemacht. Kein gemeinsames Protokoll. Antwort an Brändli: Forderung bestritten, Depot zurück."
+  ],
+  "expected": [
+    {
+      "text": "Restaurant Talgarten",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Thomas Brändli",
+      "type": "PERSON"
+    },
+    {
+      "text": "Hauptstrasse 61",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "3812",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Wilderswil",
+      "type": "CITY"
+    },
+    {
+      "text": "22.10.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Sivakumar Thangarajah",
+      "type": "PERSON"
+    },
+    {
+      "text": "3800",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Interlaken",
+      "type": "CITY"
+    },
+    {
+      "text": "Thangarajah",
+      "type": "PERSON"
+    },
+    {
+      "text": "17.10.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Fr. 380.-",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Fr. 75.-",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Fr. 150.-",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Fr. 500.-",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Fr. 105.-",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "T. Brändli",
+      "type": "PERSON"
+    },
+    {
+      "text": "GBO",
+      "type": "ORG_ABBREVIATION"
+    },
+    {
+      "text": "Gewerkschaftsbund Berner Oberland",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "28.10.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Mai 2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Brändli",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 20,
+        "text": "Restaurant Talgarten",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 29,
+        "end": 43,
+        "text": "Thomas Brändli",
+        "type": "PERSON"
+      },
+      {
+        "start": 44,
+        "end": 59,
+        "text": "Hauptstrasse 61",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 60,
+        "end": 64,
+        "text": "3812",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 65,
+        "end": 75,
+        "text": "Wilderswil",
+        "type": "CITY"
+      },
+      {
+        "start": 77,
+        "end": 87,
+        "text": "Wilderswil",
+        "type": "CITY"
+      },
+      {
+        "start": 89,
+        "end": 99,
+        "text": "22.10.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 106,
+        "end": 127,
+        "text": "Sivakumar Thangarajah",
+        "type": "PERSON"
+      },
+      {
+        "start": 140,
+        "end": 144,
+        "text": "3800",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 145,
+        "end": 155,
+        "text": "Interlaken",
+        "type": "CITY"
+      },
+      {
+        "start": 196,
+        "end": 207,
+        "text": "Thangarajah",
+        "type": "PERSON"
+      },
+      {
+        "start": 234,
+        "end": 244,
+        "text": "17.10.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 314,
+        "end": 323,
+        "text": "Fr. 380.-",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 345,
+        "end": 353,
+        "text": "Fr. 75.-",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 370,
+        "end": 379,
+        "text": "Fr. 150.-",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 431,
+        "end": 440,
+        "text": "Fr. 500.-",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 463,
+        "end": 472,
+        "text": "Fr. 105.-",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 539,
+        "end": 549,
+        "text": "T. Brändli",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 6,
+        "end": 9,
+        "text": "GBO",
+        "type": "ORG_ABBREVIATION"
+      },
+      {
+        "start": 11,
+        "end": 44,
+        "text": "Gewerkschaftsbund Berner Oberland",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 47,
+        "end": 57,
+        "text": "28.10.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 64,
+        "end": 75,
+        "text": "Thangarajah",
+        "type": "PERSON"
+      },
+      {
+        "start": 142,
+        "end": 150,
+        "text": "Mai 2024",
+        "type": "DATE"
+      },
+      {
+        "start": 242,
+        "end": 249,
+        "text": "Brändli",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

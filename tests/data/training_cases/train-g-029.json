@@ -1,0 +1,123 @@
+{
+  "name": "train-g-029",
+  "description": "French WhatsApp messages between a Senegalese warehouse worker and his sister about a dismissal, French. Written by hand, all data is fictional.",
+  "documents": [
+    "Awa: Mamadou tu as eu des nouvelles de l'entrepôt ?\nMamadou Ndiaye: oui ils m'ont donné la lettre ce matin. fin du contrat le 30 avril\nAwa: c'est à cause de ton dos ?\nMamadou Ndiaye: ils disent restructuration. mais seulement moi et Abdou on part, les deux qui étaient malades cet hiver\nAwa: va voir le syndicat à Bâle, la dame Mme Fankhauser elle m'a aidé l'année passée\nMamadou Ndiaye: je vais appeler lundi. elle a un numéro ?\nAwa: 061 690 33 12"
+  ],
+  "expected": [
+    {
+      "text": "Awa",
+      "type": "PERSON"
+    },
+    {
+      "text": "Mamadou",
+      "type": "PERSON"
+    },
+    {
+      "text": "Mamadou Ndiaye",
+      "type": "PERSON"
+    },
+    {
+      "text": "30 avril",
+      "type": "DATE"
+    },
+    {
+      "text": "Abdou",
+      "type": "PERSON"
+    },
+    {
+      "text": "Bâle",
+      "type": "CITY"
+    },
+    {
+      "text": "Fankhauser",
+      "type": "PERSON"
+    },
+    {
+      "text": "061 690 33 12",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 3,
+        "text": "Awa",
+        "type": "PERSON"
+      },
+      {
+        "start": 5,
+        "end": 12,
+        "text": "Mamadou",
+        "type": "PERSON"
+      },
+      {
+        "start": 52,
+        "end": 66,
+        "text": "Mamadou Ndiaye",
+        "type": "PERSON"
+      },
+      {
+        "start": 126,
+        "end": 134,
+        "text": "30 avril",
+        "type": "DATE"
+      },
+      {
+        "start": 135,
+        "end": 138,
+        "text": "Awa",
+        "type": "PERSON"
+      },
+      {
+        "start": 167,
+        "end": 181,
+        "text": "Mamadou Ndiaye",
+        "type": "PERSON"
+      },
+      {
+        "start": 233,
+        "end": 238,
+        "text": "Abdou",
+        "type": "PERSON"
+      },
+      {
+        "start": 287,
+        "end": 290,
+        "text": "Awa",
+        "type": "PERSON"
+      },
+      {
+        "start": 314,
+        "end": 318,
+        "text": "Bâle",
+        "type": "CITY"
+      },
+      {
+        "start": 332,
+        "end": 342,
+        "text": "Fankhauser",
+        "type": "PERSON"
+      },
+      {
+        "start": 372,
+        "end": 386,
+        "text": "Mamadou Ndiaye",
+        "type": "PERSON"
+      },
+      {
+        "start": 430,
+        "end": 433,
+        "text": "Awa",
+        "type": "PERSON"
+      },
+      {
+        "start": 435,
+        "end": 448,
+        "text": "061 690 33 12",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

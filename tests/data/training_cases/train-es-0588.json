@@ -1,0 +1,105 @@
+{
+  "name": "train-es-0588",
+  "description": "WhatsApp between caretaker and building manager about night calls, Spanish and German mixed. Written by hand, all data is fictional.",
+  "documents": [
+    "[12/12/2024 02:14] Sr. Leuthold Verwaltung: Herr Robalino, Wasserschaden im 3. Stock Haus B, bitte sofort kommen\n[12/12/2024 02:31] Ubaldo Robalino: ya voy, estoy llegando. Cierro el agua general\n[12/12/2024 04:50] Ubaldo Robalino: listo, el agua está parada. El inquilino del 3B no estaba, entré con la llave maestra con el vecino Sr. Schärer de testigo\n[12/12/2024 08:05] Sr. Leuthold Verwaltung: Danke. Bitte Rapport schreiben\n[12/12/2024 08:10] Ubaldo Robalino: ok. Pero esta es la cuarta noche este mes, quiero que me paguen las horas de noche como dice el contrato, 2 h 36 min hoy"
+  ],
+  "expected": [
+    {
+      "text": "12/12/2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Leuthold",
+      "type": "PERSON"
+    },
+    {
+      "text": "Robalino",
+      "type": "PERSON"
+    },
+    {
+      "text": "Ubaldo Robalino",
+      "type": "PERSON"
+    },
+    {
+      "text": "Schärer",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 1,
+        "end": 11,
+        "text": "12/12/2024",
+        "type": "DATE"
+      },
+      {
+        "start": 23,
+        "end": 31,
+        "text": "Leuthold",
+        "type": "PERSON"
+      },
+      {
+        "start": 49,
+        "end": 57,
+        "text": "Robalino",
+        "type": "PERSON"
+      },
+      {
+        "start": 114,
+        "end": 124,
+        "text": "12/12/2024",
+        "type": "DATE"
+      },
+      {
+        "start": 132,
+        "end": 147,
+        "text": "Ubaldo Robalino",
+        "type": "PERSON"
+      },
+      {
+        "start": 197,
+        "end": 207,
+        "text": "12/12/2024",
+        "type": "DATE"
+      },
+      {
+        "start": 215,
+        "end": 230,
+        "text": "Ubaldo Robalino",
+        "type": "PERSON"
+      },
+      {
+        "start": 336,
+        "end": 343,
+        "text": "Schärer",
+        "type": "PERSON"
+      },
+      {
+        "start": 356,
+        "end": 366,
+        "text": "12/12/2024",
+        "type": "DATE"
+      },
+      {
+        "start": 378,
+        "end": 386,
+        "text": "Leuthold",
+        "type": "PERSON"
+      },
+      {
+        "start": 431,
+        "end": 441,
+        "text": "12/12/2024",
+        "type": "DATE"
+      },
+      {
+        "start": 449,
+        "end": 464,
+        "text": "Ubaldo Robalino",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,144 @@
+{
+  "name": "train-h-029",
+  "description": "Request to correct a poor reference letter for an office cleaner, with excerpt of the reference, Reinigung. Written by hand, all data is fictional.",
+  "documents": [
+    "ARBEITSZEUGNIS (Auszug)\n\nFrau Shqipe Haliti, geboren am 21.04.1986, war vom 01.06.2021 bis 31.12.2025 in unserem Unternehmen als Reinigungsmitarbeiterin im Nachtdienst tätig. Sie reinigte Büroräume unserer Kunden in Zürich-West.\n\nFrau Haliti war bemüht, die ihr übertragenen Aufgaben zu erledigen. Ihr Verhalten gegenüber Vorgesetzten war korrekt. Sie verlässt uns auf eigenen Wunsch.\n\nZürich, 31.12.2025\nNitidus Gebäudeservice AG\nBeat Zollinger, Bereichsleiter",
+    "Sehr geehrter Herr Zollinger\n\nIch bitte Sie, mein Arbeitszeugnis zu korrigieren. «War bemüht» heisst, dass ich schlecht gearbeitet habe, das stimmt nicht. Ich hatte in viereinhalb Jahren nie eine Reklamation und habe neue Mitarbeiterinnen eingearbeitet, z.B. Frau Edona Gashi-Ramadani. Das soll auch drin stehen.\n\nBitte schicken Sie mir das neue Zeugnis bis 20. Januar 2026.\n\nFreundliche Grüsse\nShqipe Haliti"
+  ],
+  "expected": [
+    {
+      "text": "Shqipe Haliti",
+      "type": "PERSON"
+    },
+    {
+      "text": "21.04.1986",
+      "type": "DATE_OF_BIRTH"
+    },
+    {
+      "text": "01.06.2021",
+      "type": "DATE"
+    },
+    {
+      "text": "31.12.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Zürich",
+      "type": "CITY"
+    },
+    {
+      "text": "Haliti",
+      "type": "PERSON"
+    },
+    {
+      "text": "Nitidus Gebäudeservice AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Beat Zollinger",
+      "type": "PERSON"
+    },
+    {
+      "text": "Zollinger",
+      "type": "PERSON"
+    },
+    {
+      "text": "Edona Gashi-Ramadani",
+      "type": "PERSON"
+    },
+    {
+      "text": "20. Januar 2026",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 30,
+        "end": 43,
+        "text": "Shqipe Haliti",
+        "type": "PERSON"
+      },
+      {
+        "start": 56,
+        "end": 66,
+        "text": "21.04.1986",
+        "type": "DATE_OF_BIRTH"
+      },
+      {
+        "start": 76,
+        "end": 86,
+        "text": "01.06.2021",
+        "type": "DATE"
+      },
+      {
+        "start": 91,
+        "end": 101,
+        "text": "31.12.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 216,
+        "end": 222,
+        "text": "Zürich",
+        "type": "CITY"
+      },
+      {
+        "start": 235,
+        "end": 241,
+        "text": "Haliti",
+        "type": "PERSON"
+      },
+      {
+        "start": 386,
+        "end": 392,
+        "text": "Zürich",
+        "type": "CITY"
+      },
+      {
+        "start": 394,
+        "end": 404,
+        "text": "31.12.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 405,
+        "end": 430,
+        "text": "Nitidus Gebäudeservice AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 431,
+        "end": 445,
+        "text": "Beat Zollinger",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 19,
+        "end": 28,
+        "text": "Zollinger",
+        "type": "PERSON"
+      },
+      {
+        "start": 264,
+        "end": 284,
+        "text": "Edona Gashi-Ramadani",
+        "type": "PERSON"
+      },
+      {
+        "start": 358,
+        "end": 373,
+        "text": "20. Januar 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 395,
+        "end": 408,
+        "text": "Shqipe Haliti",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

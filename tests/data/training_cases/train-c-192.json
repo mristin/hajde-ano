@@ -1,0 +1,103 @@
+{
+  "name": "train-c-192",
+  "description": "Head chef contests a service charge bill for his staff flat that includes hotel costs, Gastro, Mietschutz. Written by hand, all data is fictional.",
+  "documents": [
+    "Betreff: Nebenkosten Wohnung Voa Davos Lai 12, 7077 Valbella\n\nSehr geehrte Frau Arpagaus\n\nich habe die Nebenkostenabrechnung für unsere Personalwohnung vom Hotel Parpaner Hof bekommen. Sie verlangen Nachzahlung CHF 1'870.45. Wir zahlen schon jeden Monat CHF 250.– Akonto. In der Abrechnung steht «Hauswart Hotel» und «Schneeräumung Parkplatz Hotel», das ist nicht unsere Wohnung. Bitte schicken Sie mir die Belege. Bis ich die Belege habe, ich zahle nicht.\n\nMit freundlichen Grüssen\nRubén Saldaña Ortiz, Küchenchef\nTel. 079 640 08 32"
+  ],
+  "expected": [
+    {
+      "text": "Voa Davos Lai 12",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "7077",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Valbella",
+      "type": "CITY"
+    },
+    {
+      "text": "Arpagaus",
+      "type": "PERSON"
+    },
+    {
+      "text": "Hotel Parpaner Hof",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "CHF 1'870.45",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 250.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Rubén Saldaña Ortiz",
+      "type": "PERSON"
+    },
+    {
+      "text": "079 640 08 32",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 29,
+        "end": 45,
+        "text": "Voa Davos Lai 12",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 47,
+        "end": 51,
+        "text": "7077",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 52,
+        "end": 60,
+        "text": "Valbella",
+        "type": "CITY"
+      },
+      {
+        "start": 80,
+        "end": 88,
+        "text": "Arpagaus",
+        "type": "PERSON"
+      },
+      {
+        "start": 156,
+        "end": 174,
+        "text": "Hotel Parpaner Hof",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 211,
+        "end": 223,
+        "text": "CHF 1'870.45",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 254,
+        "end": 263,
+        "text": "CHF 250.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 483,
+        "end": 502,
+        "text": "Rubén Saldaña Ortiz",
+        "type": "PERSON"
+      },
+      {
+        "start": 520,
+        "end": 533,
+        "text": "079 640 08 32",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

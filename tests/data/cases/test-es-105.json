@@ -1,0 +1,63 @@
+{
+  "name": "test-es-105",
+  "description": "SMS from a temp worker about cancelled assignment, Spanish, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "Hola Sra. Kronenberg, soy Itziar Goikoetxea. La agencia FlexLager Personal me canceló la misión en el almacén de Rothenburg ayer a las 22h para hoy. Dicen que no pagan nada. ¿Es legal? Mi número es 076 390 81 17."
+  ],
+  "expected": [
+    {
+      "text": "Kronenberg",
+      "type": "PERSON"
+    },
+    {
+      "text": "Itziar Goikoetxea",
+      "type": "PERSON"
+    },
+    {
+      "text": "FlexLager Personal",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Rothenburg",
+      "type": "CITY"
+    },
+    {
+      "text": "076 390 81 17",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 10,
+        "end": 20,
+        "text": "Kronenberg",
+        "type": "PERSON"
+      },
+      {
+        "start": 26,
+        "end": 43,
+        "text": "Itziar Goikoetxea",
+        "type": "PERSON"
+      },
+      {
+        "start": 56,
+        "end": 74,
+        "text": "FlexLager Personal",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 113,
+        "end": 123,
+        "text": "Rothenburg",
+        "type": "CITY"
+      },
+      {
+        "start": 198,
+        "end": 211,
+        "text": "076 390 81 17",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

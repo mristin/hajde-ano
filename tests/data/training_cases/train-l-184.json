@@ -1,0 +1,112 @@
+{
+  "name": "train-l-184",
+  "description": "Employer of housekeeper asks about deduction for room and board, short e-mail and counsellor's answer. Written by hand, all data is fictional.",
+  "documents": [
+    "Guten Tag\nUnsere Haushälterin Frau Leticia Bernal wohnt bei uns im Gästezimmer und isst mit. Wir ziehen ihr CHF 1'200.– pro Monat ab. Sie sagt, das sei zu viel. Was ist korrekt?\nMfG Ruedi Kälberer, Thun",
+    "Sehr geehrter Herr Kälberer\nFür Kost und Logis dürfen bei Hausangestellten höchstens die AHV-Ansätze angerechnet werden, aktuell CHF 990.– pro Monat. Der Abzug von CHF 1'200.– ist zu hoch; die Differenz ist Frau Bernal rückwirkend zu erstatten.\nFreundliche Grüsse\nSabine Zaugg, Fachstelle Arbeitsrecht Thun"
+  ],
+  "expected": [
+    {
+      "text": "Leticia Bernal",
+      "type": "PERSON"
+    },
+    {
+      "text": "CHF 1'200.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Ruedi Kälberer",
+      "type": "PERSON"
+    },
+    {
+      "text": "Thun",
+      "type": "CITY"
+    },
+    {
+      "text": "Kälberer",
+      "type": "PERSON"
+    },
+    {
+      "text": "CHF 990.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Bernal",
+      "type": "PERSON"
+    },
+    {
+      "text": "Sabine Zaugg",
+      "type": "PERSON"
+    },
+    {
+      "text": "Fachstelle Arbeitsrecht Thun",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 35,
+        "end": 49,
+        "text": "Leticia Bernal",
+        "type": "PERSON"
+      },
+      {
+        "start": 108,
+        "end": 119,
+        "text": "CHF 1'200.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 182,
+        "end": 196,
+        "text": "Ruedi Kälberer",
+        "type": "PERSON"
+      },
+      {
+        "start": 198,
+        "end": 202,
+        "text": "Thun",
+        "type": "CITY"
+      }
+    ],
+    [
+      {
+        "start": 19,
+        "end": 27,
+        "text": "Kälberer",
+        "type": "PERSON"
+      },
+      {
+        "start": 129,
+        "end": 138,
+        "text": "CHF 990.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 164,
+        "end": 175,
+        "text": "CHF 1'200.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 212,
+        "end": 218,
+        "text": "Bernal",
+        "type": "PERSON"
+      },
+      {
+        "start": 264,
+        "end": 276,
+        "text": "Sabine Zaugg",
+        "type": "PERSON"
+      },
+      {
+        "start": 278,
+        "end": 306,
+        "text": "Fachstelle Arbeitsrecht Thun",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

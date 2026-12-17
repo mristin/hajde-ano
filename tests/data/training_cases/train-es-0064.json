@@ -1,0 +1,153 @@
+{
+  "name": "train-es-0064",
+  "description": "Payslip dispute calculation note for a hotel room attendant employed by a cleaning subcontractor, Reinigung, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Hoja de cálculo – expediente UN-25-0388\nAfiliada: Sra. Ana Leonor Sotomayor Iturralde\nEmpleador: Roomwise Hotelreinigung AG (subcontratista del Hotel Alpenrose Grindelwald)\nPeríodo: 1.6.2024 – 30.11.2024\n\nLa empresa paga por habitación limpiada (CHF 6.80 por habitación), no por hora. Según sus propias notas, la Sra. Sotomayor limpiaba unas 15 habitaciones en 7,5 horas, es decir CHF 102.– por día, CHF 13.60 por hora. Salario mínimo CCT: CHF 20.35 por hora.\n\nDiferencia estimada: 116 días × 7,5 h × CHF 6.75 = CHF 5'872.50 brutos, más vacaciones.\n\nIBAN de la afiliada para el pago: CH62 0079 0016 2448 9053 7."
+  ],
+  "expected": [
+    {
+      "text": "UN-25-0388",
+      "type": "CASE_NUMBER"
+    },
+    {
+      "text": "Ana Leonor Sotomayor Iturralde",
+      "type": "PERSON"
+    },
+    {
+      "text": "Roomwise Hotelreinigung AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Hotel Alpenrose Grindelwald",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "1.6.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "30.11.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 6.80",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Sotomayor",
+      "type": "PERSON"
+    },
+    {
+      "text": "CHF 102.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 13.60",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 20.35",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 6.75",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 5'872.50",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CH62 0079 0016 2448 9053 7",
+      "type": "IBAN"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 29,
+        "end": 39,
+        "text": "UN-25-0388",
+        "type": "CASE_NUMBER"
+      },
+      {
+        "start": 55,
+        "end": 85,
+        "text": "Ana Leonor Sotomayor Iturralde",
+        "type": "PERSON"
+      },
+      {
+        "start": 97,
+        "end": 123,
+        "text": "Roomwise Hotelreinigung AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 144,
+        "end": 171,
+        "text": "Hotel Alpenrose Grindelwald",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 182,
+        "end": 190,
+        "text": "1.6.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 193,
+        "end": 203,
+        "text": "30.11.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 246,
+        "end": 254,
+        "text": "CHF 6.80",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 318,
+        "end": 327,
+        "text": "Sotomayor",
+        "type": "PERSON"
+      },
+      {
+        "start": 381,
+        "end": 390,
+        "text": "CHF 102.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 400,
+        "end": 409,
+        "text": "CHF 13.60",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 440,
+        "end": 449,
+        "text": "CHF 20.35",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 501,
+        "end": 509,
+        "text": "CHF 6.75",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 512,
+        "end": 524,
+        "text": "CHF 5'872.50",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 584,
+        "end": 610,
+        "text": "CH62 0079 0016 2448 9053 7",
+        "type": "IBAN"
+      }
+    ]
+  ]
+}

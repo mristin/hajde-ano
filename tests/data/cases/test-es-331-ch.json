@@ -1,0 +1,113 @@
+{
+  "name": "test-es-331-ch",
+  "description": "Social insurance contributions not paid for a domestic worker, AHV extract shows gaps, domestic work, Spanish. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "Nota de asesoría – 6 de noviembre de 2024\nAsesor: Raul Echenique\n\nLa Sra. Elvira Nahui Sulca (AVS 756.3197.6620.84) trajo su extracto de cuenta individual de la Ausgleichskasse des Kantons Bern. Trabajó desde 2019 como empleada doméstica para la Sra. Barbara Zürcher-Imhof en Spiez. En los recibos de salario siempre aparecía la deducción AHV/IV/EO, pero en el extracto no figura ninguna cotización de esa empleadora.\n\nEs decir, la Sra. Zürcher-Imhof descontaba las cotizaciones y no las pagaba. Diferencia estimada de cotizaciones: CHF 6.900.\n\nPasos: pedir a la caja de compensación una corrección del extracto (Berichtigung) y adjuntar los recibos. Considerar denuncia penal. Contacto: elvira.nahui@bluewin.ch"
+  ],
+  "expected": [
+    {
+      "text": "6 de noviembre de 2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Raul Echenique",
+      "type": "PERSON"
+    },
+    {
+      "text": "Elvira Nahui Sulca",
+      "type": "PERSON"
+    },
+    {
+      "text": "756.3197.6620.84",
+      "type": "SOCIAL_SECURITY_NUMBER"
+    },
+    {
+      "text": "Ausgleichskasse des Kantons Bern",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "Barbara Zürcher-Imhof",
+      "type": "PERSON"
+    },
+    {
+      "text": "Spiez",
+      "type": "CITY"
+    },
+    {
+      "text": "Zürcher-Imhof",
+      "type": "PERSON"
+    },
+    {
+      "text": "CHF 6.900",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "elvira.nahui@bluewin.ch",
+      "type": "EMAIL"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 19,
+        "end": 41,
+        "text": "6 de noviembre de 2024",
+        "type": "DATE"
+      },
+      {
+        "start": 50,
+        "end": 64,
+        "text": "Raul Echenique",
+        "type": "PERSON"
+      },
+      {
+        "start": 74,
+        "end": 92,
+        "text": "Elvira Nahui Sulca",
+        "type": "PERSON"
+      },
+      {
+        "start": 98,
+        "end": 114,
+        "text": "756.3197.6620.84",
+        "type": "SOCIAL_SECURITY_NUMBER"
+      },
+      {
+        "start": 161,
+        "end": 193,
+        "text": "Ausgleichskasse des Kantons Bern",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 251,
+        "end": 272,
+        "text": "Barbara Zürcher-Imhof",
+        "type": "PERSON"
+      },
+      {
+        "start": 276,
+        "end": 281,
+        "text": "Spiez",
+        "type": "CITY"
+      },
+      {
+        "start": 437,
+        "end": 450,
+        "text": "Zürcher-Imhof",
+        "type": "PERSON"
+      },
+      {
+        "start": 533,
+        "end": 542,
+        "text": "CHF 6.900",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 688,
+        "end": 711,
+        "text": "elvira.nahui@bluewin.ch",
+        "type": "EMAIL"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,175 @@
+{
+  "name": "train-en-0686",
+  "description": "Three documents: defect notice, landlord reply and counsellor note on broken heating, cleaning worker, English. Written by hand, all data is fictional.",
+  "documents": [
+    "Dear Mr Zumsteg,\nthe heating in my flat at Dornacherstrasse 133, 4053 Basel, has not worked since 12 November 2024. Inside it is 14 degrees. Please repair it within 5 days.\nKwame Boateng-Siegrist",
+    "Mr Boateng-Siegrist, the part is ordered, the heating company Wärmetechnik Birseck AG will come when it arrives. In the meantime use the electric heater in the cellar. W. Zumsteg, 15.11.2024",
+    "Note, Mieterinnen- und Mieterverband beider Basel, 02.12.2024: heating still broken (3 weeks). Client's electricity bill will rise. Claim reduction 30 % for the period from 12 November 2024, approx. CHF 380 per month on rent of CHF 1,270, plus extra power costs. Letter sent today. Next contact 09.12.2024."
+  ],
+  "expected": [
+    {
+      "text": "Zumsteg",
+      "type": "PERSON"
+    },
+    {
+      "text": "Dornacherstrasse 133",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "4053",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Basel",
+      "type": "CITY"
+    },
+    {
+      "text": "12 November 2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Kwame Boateng-Siegrist",
+      "type": "PERSON"
+    },
+    {
+      "text": "Boateng-Siegrist",
+      "type": "PERSON"
+    },
+    {
+      "text": "Wärmetechnik Birseck AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "W. Zumsteg",
+      "type": "PERSON"
+    },
+    {
+      "text": "15.11.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Mieterinnen- und Mieterverband beider Basel",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "02.12.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 380",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 1,270",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "09.12.2024",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 8,
+        "end": 15,
+        "text": "Zumsteg",
+        "type": "PERSON"
+      },
+      {
+        "start": 43,
+        "end": 63,
+        "text": "Dornacherstrasse 133",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 65,
+        "end": 69,
+        "text": "4053",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 70,
+        "end": 75,
+        "text": "Basel",
+        "type": "CITY"
+      },
+      {
+        "start": 98,
+        "end": 114,
+        "text": "12 November 2024",
+        "type": "DATE"
+      },
+      {
+        "start": 173,
+        "end": 195,
+        "text": "Kwame Boateng-Siegrist",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 3,
+        "end": 19,
+        "text": "Boateng-Siegrist",
+        "type": "PERSON"
+      },
+      {
+        "start": 62,
+        "end": 85,
+        "text": "Wärmetechnik Birseck AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 168,
+        "end": 178,
+        "text": "W. Zumsteg",
+        "type": "PERSON"
+      },
+      {
+        "start": 180,
+        "end": 190,
+        "text": "15.11.2024",
+        "type": "DATE"
+      }
+    ],
+    [
+      {
+        "start": 6,
+        "end": 49,
+        "text": "Mieterinnen- und Mieterverband beider Basel",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 51,
+        "end": 61,
+        "text": "02.12.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 173,
+        "end": 189,
+        "text": "12 November 2024",
+        "type": "DATE"
+      },
+      {
+        "start": 199,
+        "end": 206,
+        "text": "CHF 380",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 228,
+        "end": 237,
+        "text": "CHF 1,270",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 295,
+        "end": 305,
+        "text": "09.12.2024",
+        "type": "DATE"
+      }
+    ]
+  ]
+}

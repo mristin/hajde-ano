@@ -1,0 +1,83 @@
+{
+  "name": "test-es-373",
+  "description": "Short SMS reminder from counsellor about conciliation hearing, Spanish, construction. Written by hand, all data is fictional.",
+  "documents": [
+    "Sr. Galarza, le recuerdo la audiencia en la Friedensrichteramt Kreise 3+9 Zürich el jueves 13.02.2025 a las 14:00, Morgartenstrasse 5. Traiga las nóminas de Hochbau Sihlfeld. Saludos, Nerea (CASA de Asesoría)"
+  ],
+  "expected": [
+    {
+      "text": "Galarza",
+      "type": "PERSON"
+    },
+    {
+      "text": "Friedensrichteramt Kreise 3+9 Zürich",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "13.02.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Morgartenstrasse 5",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "Hochbau Sihlfeld",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Nerea",
+      "type": "PERSON"
+    },
+    {
+      "text": "CASA de Asesoría",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 4,
+        "end": 11,
+        "text": "Galarza",
+        "type": "PERSON"
+      },
+      {
+        "start": 44,
+        "end": 80,
+        "text": "Friedensrichteramt Kreise 3+9 Zürich",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 91,
+        "end": 101,
+        "text": "13.02.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 115,
+        "end": 133,
+        "text": "Morgartenstrasse 5",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 157,
+        "end": 173,
+        "text": "Hochbau Sihlfeld",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 184,
+        "end": 189,
+        "text": "Nerea",
+        "type": "PERSON"
+      },
+      {
+        "start": 191,
+        "end": 207,
+        "text": "CASA de Asesoría",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

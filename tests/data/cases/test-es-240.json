@@ -1,0 +1,139 @@
+{
+  "name": "test-es-240",
+  "description": "Decision of unemployment fund on availability after illness, Spanish translation, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "Traducción al español de la decisión de la Arbeitslosenkasse Kanton Luzern del 18.02.2025\n\nAsegurada: Sra. Ximena Olarte Bravo, Maihofstrasse 61, 6006 Luzern\nN.º AHV: 756.8821.4407.33\nN.º de asegurada: ALK-LU-4482107\n\nLa asegurada estuvo incapacitada para trabajar por enfermedad del 06.01.2025 al 14.02.2025. Durante los primeros 30 días de enfermedad la caja paga la indemnización. Del 05.02.2025 al 14.02.2025 no existe derecho, porque la asegurada no estaba apta para el trabajo y no tiene seguro de indemnización diaria propio.\n\nImporte deducido: CHF 1'247.70.\n\nContra esta decisión puede interponerse oposición en el plazo de 30 días ante la caja."
+  ],
+  "expected": [
+    {
+      "text": "Arbeitslosenkasse Kanton Luzern",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "18.02.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Ximena Olarte Bravo",
+      "type": "PERSON"
+    },
+    {
+      "text": "Maihofstrasse 61",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "6006",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Luzern",
+      "type": "CITY"
+    },
+    {
+      "text": "756.8821.4407.33",
+      "type": "SOCIAL_SECURITY_NUMBER"
+    },
+    {
+      "text": "ALK-LU-4482107",
+      "type": "CUSTOMER_NUMBER"
+    },
+    {
+      "text": "06.01.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "14.02.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "05.02.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 1'247.70",
+      "type": "AMOUNT"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 43,
+        "end": 74,
+        "text": "Arbeitslosenkasse Kanton Luzern",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 79,
+        "end": 89,
+        "text": "18.02.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 107,
+        "end": 126,
+        "text": "Ximena Olarte Bravo",
+        "type": "PERSON"
+      },
+      {
+        "start": 128,
+        "end": 144,
+        "text": "Maihofstrasse 61",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 146,
+        "end": 150,
+        "text": "6006",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 151,
+        "end": 157,
+        "text": "Luzern",
+        "type": "CITY"
+      },
+      {
+        "start": 167,
+        "end": 183,
+        "text": "756.8821.4407.33",
+        "type": "SOCIAL_SECURITY_NUMBER"
+      },
+      {
+        "start": 202,
+        "end": 216,
+        "text": "ALK-LU-4482107",
+        "type": "CUSTOMER_NUMBER"
+      },
+      {
+        "start": 284,
+        "end": 294,
+        "text": "06.01.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 298,
+        "end": 308,
+        "text": "14.02.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 388,
+        "end": 398,
+        "text": "05.02.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 402,
+        "end": 412,
+        "text": "14.02.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 552,
+        "end": 564,
+        "text": "CHF 1'247.70",
+        "type": "AMOUNT"
+      }
+    ]
+  ]
+}

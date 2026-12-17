@@ -1,0 +1,178 @@
+{
+  "name": "train-o-120",
+  "description": "Email exchange between a counsellor and a hotel HR about a Ukrainian mother and daughter, both in housekeeping, permit S, German. Written by hand, all data is fictional.",
+  "documents": [
+    "Von: Lea Brändli <lea.braendli@heks.ch>\nAn: personal@seehotel-brunnen.ch\nDatum: 10.04.2026\n\nGuten Tag Herr Felber\n\nFrau Halyna Hnatyshyn und ihre Tochter Iryna Hnatyshyn (beide Schutzstatus S) sind seit Dezember bei Ihnen im Housekeeping. Im Arbeitsvertrag steht ein Monatslohn, abgerechnet wird aber im Stundenlohn ohne Ferienzuschlag. Zudem werden beiden je Fr. 520.– für ein gemeinsames Zimmer abgezogen, also Fr. 1'040.– für ein Zimmer. Können wir das bereinigen?\n\nFreundliche Grüsse\nLea Brändli, HEKS Zentralschweiz",
+    "Von: Marcel Felber <personal@seehotel-brunnen.ch>\nDatum: 13.04.2026\n\nSehr geehrte Frau Brändli, Sie haben recht mit dem Zimmer, das war ein Fehler unserer Buchhaltung. Wir korrigieren ab April und erstatten die Differenz. Beim Lohnmodell sehe ich kein Problem. Gruss M. Felber, Seehotel Brunnen"
+  ],
+  "expected": [
+    {
+      "text": "Lea Brändli",
+      "type": "PERSON"
+    },
+    {
+      "text": "lea.braendli@heks.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "personal@seehotel-brunnen.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "10.04.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Felber",
+      "type": "PERSON"
+    },
+    {
+      "text": "Halyna Hnatyshyn",
+      "type": "PERSON"
+    },
+    {
+      "text": "Iryna Hnatyshyn",
+      "type": "PERSON"
+    },
+    {
+      "text": "Fr. 520.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Fr. 1'040.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "HEKS Zentralschweiz",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Marcel Felber",
+      "type": "PERSON"
+    },
+    {
+      "text": "13.04.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Brändli",
+      "type": "PERSON"
+    },
+    {
+      "text": "M. Felber",
+      "type": "PERSON"
+    },
+    {
+      "text": "Seehotel Brunnen",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 5,
+        "end": 16,
+        "text": "Lea Brändli",
+        "type": "PERSON"
+      },
+      {
+        "start": 18,
+        "end": 38,
+        "text": "lea.braendli@heks.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 44,
+        "end": 72,
+        "text": "personal@seehotel-brunnen.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 80,
+        "end": 90,
+        "text": "10.04.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 107,
+        "end": 113,
+        "text": "Felber",
+        "type": "PERSON"
+      },
+      {
+        "start": 120,
+        "end": 136,
+        "text": "Halyna Hnatyshyn",
+        "type": "PERSON"
+      },
+      {
+        "start": 154,
+        "end": 169,
+        "text": "Iryna Hnatyshyn",
+        "type": "PERSON"
+      },
+      {
+        "start": 360,
+        "end": 369,
+        "text": "Fr. 520.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 413,
+        "end": 424,
+        "text": "Fr. 1'040.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 488,
+        "end": 499,
+        "text": "Lea Brändli",
+        "type": "PERSON"
+      },
+      {
+        "start": 501,
+        "end": 520,
+        "text": "HEKS Zentralschweiz",
+        "type": "ORGANIZATION"
+      }
+    ],
+    [
+      {
+        "start": 5,
+        "end": 18,
+        "text": "Marcel Felber",
+        "type": "PERSON"
+      },
+      {
+        "start": 20,
+        "end": 48,
+        "text": "personal@seehotel-brunnen.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 57,
+        "end": 67,
+        "text": "13.04.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 87,
+        "end": 94,
+        "text": "Brändli",
+        "type": "PERSON"
+      },
+      {
+        "start": 267,
+        "end": 276,
+        "text": "M. Felber",
+        "type": "PERSON"
+      },
+      {
+        "start": 278,
+        "end": 294,
+        "text": "Seehotel Brunnen",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "name": "train-m-155",
+  "description": "Short SMS asking for payout of the holiday balance, Reinigung. Written by hand, all data is fictional.",
+  "documents": [
+    "Hoi Sandra, wann bekomme ich das Ferienguthaben ausbezahlt? Mein letzter Tag war 30.11. und laut Abrechnung habe ich noch 9,5 Tage. Meine neue Nummer ist 077 318 04 61. Gruss Yohannes"
+  ],
+  "expected": [
+    {
+      "text": "Sandra",
+      "type": "PERSON"
+    },
+    {
+      "text": "30.11.",
+      "type": "DATE"
+    },
+    {
+      "text": "077 318 04 61",
+      "type": "PHONE"
+    },
+    {
+      "text": "Yohannes",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 4,
+        "end": 10,
+        "text": "Sandra",
+        "type": "PERSON"
+      },
+      {
+        "start": 81,
+        "end": 87,
+        "text": "30.11.",
+        "type": "DATE"
+      },
+      {
+        "start": 154,
+        "end": 167,
+        "text": "077 318 04 61",
+        "type": "PHONE"
+      },
+      {
+        "start": 175,
+        "end": 183,
+        "text": "Yohannes",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

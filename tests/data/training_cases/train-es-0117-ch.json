@@ -1,0 +1,139 @@
+{
+  "name": "train-es-0117-ch",
+  "description": "E-mail from a social worker on a family evicted from a room provided by the husband's warehouse employer, Logistik and Mietschutz, Spanish. Contains a family. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "Asunto: Familia Tituana – habitación en el almacén\nDe: s.rohrbach@sozialdienst-emmen.ch\nPara: asesoria@mieterverband-luzern.ch\nFecha: 27.01.2025\n\nEstimada colega:\n\nLe escribo por la familia Tituana (padre, madre y dos niños). El padre trabaja como mozo de carga en Seetal Lager & Transport AG en Emmenbrücke. Desde 2022 viven en dos habitaciones encima del almacén, Gerliswilstrasse 95, por CHF 900.– al mes descontados del sueldo. El 20.01.2025 el patrón les dio un papel escrito a mano: tienen que irse antes del 28.02.2025, porque quiere usar el espacio como oficina.\n\n¿Pueden ustedes revisar la validez de esta rescisión? Me parece que no se usó el formulario oficial. La familia habla solo español; puedo acompañarles.\n\nSaludos cordiales,\nSabine Rohrbach\nSozialdienst Emmen"
+  ],
+  "expected": [
+    {
+      "text": "Tituana",
+      "type": "FAMILY"
+    },
+    {
+      "text": "s.rohrbach@sozialdienst-emmen.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "asesoria@mieterverband-luzern.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "27.01.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Seetal Lager & Transport AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Emmenbrücke",
+      "type": "CITY"
+    },
+    {
+      "text": "Gerliswilstrasse 95",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "CHF 900.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "20.01.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "28.02.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Sabine Rohrbach",
+      "type": "PERSON"
+    },
+    {
+      "text": "Sozialdienst Emmen",
+      "type": "GOVERNMENT_AGENCY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 16,
+        "end": 23,
+        "text": "Tituana",
+        "type": "FAMILY"
+      },
+      {
+        "start": 55,
+        "end": 87,
+        "text": "s.rohrbach@sozialdienst-emmen.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 94,
+        "end": 126,
+        "text": "asesoria@mieterverband-luzern.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 134,
+        "end": 144,
+        "text": "27.01.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 190,
+        "end": 197,
+        "text": "Tituana",
+        "type": "FAMILY"
+      },
+      {
+        "start": 265,
+        "end": 292,
+        "text": "Seetal Lager & Transport AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 296,
+        "end": 307,
+        "text": "Emmenbrücke",
+        "type": "CITY"
+      },
+      {
+        "start": 366,
+        "end": 385,
+        "text": "Gerliswilstrasse 95",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 391,
+        "end": 400,
+        "text": "CHF 900.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 435,
+        "end": 445,
+        "text": "20.01.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 515,
+        "end": 525,
+        "text": "28.02.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 744,
+        "end": 759,
+        "text": "Sabine Rohrbach",
+        "type": "PERSON"
+      },
+      {
+        "start": 760,
+        "end": 778,
+        "text": "Sozialdienst Emmen",
+        "type": "GOVERNMENT_AGENCY"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "name": "train-es-0854",
+  "description": "Short SMS from a seasonal ski rental worker about a dismissal without notice, ski resort, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Hola Sra. Brügger soy Maite Olabarrieta del alquiler de esquís Snowpoint Saas-Fee. Hoy 03.02. el jefe me dijo que no vuelva mañana, sin carta ni nada. Me deben todo enero, CHF 3'980.–. Que hago?? Mi numero es +41 77 502 61 88"
+  ],
+  "expected": [
+    {
+      "text": "Brügger",
+      "type": "PERSON"
+    },
+    {
+      "text": "Maite Olabarrieta",
+      "type": "PERSON"
+    },
+    {
+      "text": "Snowpoint Saas-Fee",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "03.02.",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 3'980.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "+41 77 502 61 88",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 10,
+        "end": 17,
+        "text": "Brügger",
+        "type": "PERSON"
+      },
+      {
+        "start": 22,
+        "end": 39,
+        "text": "Maite Olabarrieta",
+        "type": "PERSON"
+      },
+      {
+        "start": 63,
+        "end": 81,
+        "text": "Snowpoint Saas-Fee",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 87,
+        "end": 93,
+        "text": "03.02.",
+        "type": "DATE"
+      },
+      {
+        "start": 172,
+        "end": 183,
+        "text": "CHF 3'980.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 209,
+        "end": 225,
+        "text": "+41 77 502 61 88",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

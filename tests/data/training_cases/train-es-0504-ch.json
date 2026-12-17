@@ -1,0 +1,139 @@
+{
+  "name": "train-es-0504-ch",
+  "description": "Holiday pay percentage missing on hourly payslips, dishwasher, Gastro, Spanish e-mail. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "De: Rodolfo Benavidez <rodo.benavidez@bluewin.ch>\nPara: beratung@syna.ch\nFecha: 3 de febrero de 2026\nAsunto: vacaciones no pagadas\n\nBuenas tardes,\n\ntrabajo por horas como lavaplatos en la Trattoria Ponte Vecchio en Lugano (empresa Ristoranti Ceresio SA). Cobro CHF 21.50 la hora. En las nóminas nunca aparece la Ferienentschädigung, el jefe Sr. Fabio Rezzonico dice que ya está \"incluida\". En enero no trabajé porque el local cerró dos semanas y no me pagaron nada.\n\nMi número de AVS es 756.4812.0397.26. ¿Pueden calcular cuánto me deben desde el 15.06.2024?\n\nGracias,\nRodolfo Benavidez\n+41 76 338 05 71"
+  ],
+  "expected": [
+    {
+      "text": "Rodolfo Benavidez",
+      "type": "PERSON"
+    },
+    {
+      "text": "rodo.benavidez@bluewin.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "beratung@syna.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "3 de febrero de 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Trattoria Ponte Vecchio",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Lugano",
+      "type": "CITY"
+    },
+    {
+      "text": "Ristoranti Ceresio SA",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "CHF 21.50",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Fabio Rezzonico",
+      "type": "PERSON"
+    },
+    {
+      "text": "756.4812.0397.26",
+      "type": "SOCIAL_SECURITY_NUMBER"
+    },
+    {
+      "text": "15.06.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "+41 76 338 05 71",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 4,
+        "end": 21,
+        "text": "Rodolfo Benavidez",
+        "type": "PERSON"
+      },
+      {
+        "start": 23,
+        "end": 48,
+        "text": "rodo.benavidez@bluewin.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 56,
+        "end": 72,
+        "text": "beratung@syna.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 80,
+        "end": 100,
+        "text": "3 de febrero de 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 188,
+        "end": 211,
+        "text": "Trattoria Ponte Vecchio",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 215,
+        "end": 221,
+        "text": "Lugano",
+        "type": "CITY"
+      },
+      {
+        "start": 231,
+        "end": 252,
+        "text": "Ristoranti Ceresio SA",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 261,
+        "end": 270,
+        "text": "CHF 21.50",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 345,
+        "end": 360,
+        "text": "Fabio Rezzonico",
+        "type": "PERSON"
+      },
+      {
+        "start": 487,
+        "end": 503,
+        "text": "756.4812.0397.26",
+        "type": "SOCIAL_SECURITY_NUMBER"
+      },
+      {
+        "start": 547,
+        "end": 557,
+        "text": "15.06.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 569,
+        "end": 586,
+        "text": "Rodolfo Benavidez",
+        "type": "PERSON"
+      },
+      {
+        "start": 587,
+        "end": 603,
+        "text": "+41 76 338 05 71",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "name": "test-es-192",
+  "description": "Chat with a tenants' adviser about a rent increase in a cleaning company's lodging, Geneva, Reinigung, Spanish with French. Written by hand, all data is fictional.",
+  "documents": [
+    "[18:02] Katherine: buenas tardes señor Duc, la gérance me mandó un papel que dice \"avis de majoration de loyer\" de 750 francos a 900 francos desde el 1er octubre\n[18:05] Thibault Duc: Bonsoir Katherine. ¿Viene con el formulario oficial y con una razón? Mándeme una foto.\n[18:07] Katherine: [foto]\n[18:15] Thibault Duc: Gracias. El formulario está bien, pero no da ninguna razón precisa. Tiene 30 días para impugnar en la Commission de conciliation en matière de baux et loyers. Pase el jueves a las 17h a la permanencia en Rue des Gares 12."
+  ],
+  "expected": [
+    {
+      "text": "Katherine",
+      "type": "PERSON"
+    },
+    {
+      "text": "Duc",
+      "type": "PERSON"
+    },
+    {
+      "text": "750 francos",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "900 francos",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "1er octubre",
+      "type": "DATE"
+    },
+    {
+      "text": "Thibault Duc",
+      "type": "PERSON"
+    },
+    {
+      "text": "Commission de conciliation en matière de baux et loyers",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "Rue des Gares 12",
+      "type": "ADDRESS"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 8,
+        "end": 17,
+        "text": "Katherine",
+        "type": "PERSON"
+      },
+      {
+        "start": 39,
+        "end": 42,
+        "text": "Duc",
+        "type": "PERSON"
+      },
+      {
+        "start": 115,
+        "end": 126,
+        "text": "750 francos",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 129,
+        "end": 140,
+        "text": "900 francos",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 150,
+        "end": 161,
+        "text": "1er octubre",
+        "type": "DATE"
+      },
+      {
+        "start": 170,
+        "end": 182,
+        "text": "Thibault Duc",
+        "type": "PERSON"
+      },
+      {
+        "start": 192,
+        "end": 201,
+        "text": "Katherine",
+        "type": "PERSON"
+      },
+      {
+        "start": 279,
+        "end": 288,
+        "text": "Katherine",
+        "type": "PERSON"
+      },
+      {
+        "start": 305,
+        "end": 317,
+        "text": "Thibault Duc",
+        "type": "PERSON"
+      },
+      {
+        "start": 421,
+        "end": 476,
+        "text": "Commission de conciliation en matière de baux et loyers",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 523,
+        "end": 539,
+        "text": "Rue des Gares 12",
+        "type": "ADDRESS"
+      }
+    ]
+  ]
+}

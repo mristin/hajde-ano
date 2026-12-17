@@ -1,0 +1,203 @@
+{
+  "name": "test-es-106",
+  "description": "Conciliation request of a van driver for unpaid expenses, Spanish translation, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "Solicitud de conciliación (traducción)\n\nA la Friedensrichteramt Dübendorf\n\nDemandante: Sr. Hernán Alcides Montúfar Rivas, nacido el 03.11.1987, Usterstrasse 7, 8600 Dübendorf\nRepresentado por: Unia Zúrich-Schaffhausen, Sr. Florian Zemp-Aregger\n\nDemandada: Swiftline Delivery GmbH, Riedmattstrasse 14, 8153 Rümlang\n\nObjeto: El demandante trabajó como repartidor con furgoneta de la demandada del 01.02.2023 al 31.08.2024. Utilizó su teléfono privado para la aplicación de rutas y nunca recibió el reembolso prometido de CHF 50.– mensuales. Además se le descontaron CHF 1'800.– por un golpe en el furgón sin que se demostrara culpa grave.\n\nPetición: pago de CHF 2'750.– más intereses.\n\nZúrich, 14.10.2024"
+  ],
+  "expected": [
+    {
+      "text": "Friedensrichteramt Dübendorf",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "Hernán Alcides Montúfar Rivas",
+      "type": "PERSON"
+    },
+    {
+      "text": "03.11.1987",
+      "type": "DATE_OF_BIRTH"
+    },
+    {
+      "text": "Usterstrasse 7",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "8600",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Dübendorf",
+      "type": "CITY"
+    },
+    {
+      "text": "Unia Zúrich-Schaffhausen",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Florian Zemp-Aregger",
+      "type": "PERSON"
+    },
+    {
+      "text": "Swiftline Delivery GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Riedmattstrasse 14",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "8153",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Rümlang",
+      "type": "CITY"
+    },
+    {
+      "text": "01.02.2023",
+      "type": "DATE"
+    },
+    {
+      "text": "31.08.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 50.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 1'800.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 2'750.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Zúrich",
+      "type": "CITY"
+    },
+    {
+      "text": "14.10.2024",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 45,
+        "end": 73,
+        "text": "Friedensrichteramt Dübendorf",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 91,
+        "end": 120,
+        "text": "Hernán Alcides Montúfar Rivas",
+        "type": "PERSON"
+      },
+      {
+        "start": 132,
+        "end": 142,
+        "text": "03.11.1987",
+        "type": "DATE_OF_BIRTH"
+      },
+      {
+        "start": 144,
+        "end": 158,
+        "text": "Usterstrasse 7",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 160,
+        "end": 164,
+        "text": "8600",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 165,
+        "end": 174,
+        "text": "Dübendorf",
+        "type": "CITY"
+      },
+      {
+        "start": 193,
+        "end": 217,
+        "text": "Unia Zúrich-Schaffhausen",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 223,
+        "end": 243,
+        "text": "Florian Zemp-Aregger",
+        "type": "PERSON"
+      },
+      {
+        "start": 256,
+        "end": 279,
+        "text": "Swiftline Delivery GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 281,
+        "end": 299,
+        "text": "Riedmattstrasse 14",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 301,
+        "end": 305,
+        "text": "8153",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 306,
+        "end": 313,
+        "text": "Rümlang",
+        "type": "CITY"
+      },
+      {
+        "start": 395,
+        "end": 405,
+        "text": "01.02.2023",
+        "type": "DATE"
+      },
+      {
+        "start": 409,
+        "end": 419,
+        "text": "31.08.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 519,
+        "end": 527,
+        "text": "CHF 50.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 564,
+        "end": 575,
+        "text": "CHF 1'800.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 656,
+        "end": 667,
+        "text": "CHF 2'750.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 684,
+        "end": 690,
+        "text": "Zúrich",
+        "type": "CITY"
+      },
+      {
+        "start": 692,
+        "end": 702,
+        "text": "14.10.2024",
+        "type": "DATE"
+      }
+    ]
+  ]
+}

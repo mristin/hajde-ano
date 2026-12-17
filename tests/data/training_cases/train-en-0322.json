@@ -1,0 +1,63 @@
+{
+  "name": "train-en-0322",
+  "description": "SMS of an Eritrean home helper to the agency about unpaid hours, English, domestic work. Written by hand, all data is fictional.",
+  "documents": [
+    "Hello Mr Kuster. This is Yemane Ghebrekidan Tewolde. In october Hauswerk Limmattal paid me only 61 hours but I worked 84 at the clients in Dietikon and Schlieren. I send you the photos of the signed sheets. Please correct, I need the 23 hours. Thank you."
+  ],
+  "expected": [
+    {
+      "text": "Kuster",
+      "type": "PERSON"
+    },
+    {
+      "text": "Yemane Ghebrekidan Tewolde",
+      "type": "PERSON"
+    },
+    {
+      "text": "Hauswerk Limmattal",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Dietikon",
+      "type": "CITY"
+    },
+    {
+      "text": "Schlieren",
+      "type": "CITY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 9,
+        "end": 15,
+        "text": "Kuster",
+        "type": "PERSON"
+      },
+      {
+        "start": 25,
+        "end": 51,
+        "text": "Yemane Ghebrekidan Tewolde",
+        "type": "PERSON"
+      },
+      {
+        "start": 64,
+        "end": 82,
+        "text": "Hauswerk Limmattal",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 139,
+        "end": 147,
+        "text": "Dietikon",
+        "type": "CITY"
+      },
+      {
+        "start": 152,
+        "end": 161,
+        "text": "Schlieren",
+        "type": "CITY"
+      }
+    ]
+  ]
+}

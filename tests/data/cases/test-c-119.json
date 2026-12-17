@@ -1,0 +1,93 @@
+{
+  "name": "test-c-119",
+  "description": "Dishwasher told that a lower wage applies to Ukrainians in the first year, Gastro, Sargans. Written by hand, all data is fictional.",
+  "documents": [
+    "Guten Tag, ich bin Ihor Kozachenko, Abwascher im Restaurant Castels in Sargans. Mein Lohn ist 3'250 Franken für 100 %, also 42 Stunden. Der Chef, Herr Bärtsch, sagt, das ist der Lohn für Ukrainer im ersten Jahr. Stimmt das? Die Schweizer Kollegin in der Küche bekommt mehr. Danke für Antwort, 077 504 66 21."
+  ],
+  "expected": [
+    {
+      "text": "Ihor Kozachenko",
+      "type": "PERSON"
+    },
+    {
+      "text": "Restaurant Castels",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Sargans",
+      "type": "CITY"
+    },
+    {
+      "text": "3'250 Franken",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Bärtsch",
+      "type": "PERSON"
+    },
+    {
+      "text": "Ukrainer",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Schweizer",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "077 504 66 21",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 19,
+        "end": 34,
+        "text": "Ihor Kozachenko",
+        "type": "PERSON"
+      },
+      {
+        "start": 49,
+        "end": 67,
+        "text": "Restaurant Castels",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 71,
+        "end": 78,
+        "text": "Sargans",
+        "type": "CITY"
+      },
+      {
+        "start": 94,
+        "end": 107,
+        "text": "3'250 Franken",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 151,
+        "end": 158,
+        "text": "Bärtsch",
+        "type": "PERSON"
+      },
+      {
+        "start": 187,
+        "end": 195,
+        "text": "Ukrainer",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 228,
+        "end": 237,
+        "text": "Schweizer",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 293,
+        "end": 306,
+        "text": "077 504 66 21",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

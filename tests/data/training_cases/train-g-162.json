@@ -1,0 +1,192 @@
+{
+  "name": "train-g-162",
+  "description": "Supermarket regional warehouse in Dierikon, warning letter and the worker's reply in imperfect German, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "Verwarnung\n\nHerr Lamin Jallow\nEbikonerstrasse 14a\n6030 Ebikon\n\nDierikon, 12. März 2025\n\nSehr geehrter Herr Jallow\n\nAm 10.03.2025 haben Sie die Kommissionierung der Tour 417 (Filialen Stans und Hergiswil) mit 46 Minuten Verspätung abgeschlossen. Bereits am 21.02.2025 wurden Sie mündlich verwarnt. Wir weisen Sie darauf hin, dass im Wiederholungsfall die Kündigung erfolgen kann.\n\nFreundliche Grüsse\nRigi Detailhandel Logistik AG\nSeraina Schuler, Teamleiterin Kommissionierung",
+    "Guten Tag Frau Schuler\n\nIch habe Ihre Brief bekommen. Am 10. März der Scanner war kaputt fast eine Stunde, Kollege Edon war auch dabei und hat Technik angerufen. Ich habe nicht langsam gemacht. Bitte nehmen Sie Verwarnung zurück.\n\nLamin Jallow\nPersonalnummer 30-55871"
+  ],
+  "expected": [
+    {
+      "text": "Lamin Jallow",
+      "type": "PERSON"
+    },
+    {
+      "text": "Ebikonerstrasse 14a",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "6030",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Ebikon",
+      "type": "CITY"
+    },
+    {
+      "text": "Dierikon",
+      "type": "CITY"
+    },
+    {
+      "text": "12. März 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Jallow",
+      "type": "PERSON"
+    },
+    {
+      "text": "10.03.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Stans",
+      "type": "CITY"
+    },
+    {
+      "text": "Hergiswil",
+      "type": "CITY"
+    },
+    {
+      "text": "21.02.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Rigi Detailhandel Logistik AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Seraina Schuler",
+      "type": "PERSON"
+    },
+    {
+      "text": "Schuler",
+      "type": "PERSON"
+    },
+    {
+      "text": "10. März",
+      "type": "DATE"
+    },
+    {
+      "text": "Edon",
+      "type": "PERSON"
+    },
+    {
+      "text": "30-55871",
+      "type": "CUSTOMER_NUMBER"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 17,
+        "end": 29,
+        "text": "Lamin Jallow",
+        "type": "PERSON"
+      },
+      {
+        "start": 30,
+        "end": 49,
+        "text": "Ebikonerstrasse 14a",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 50,
+        "end": 54,
+        "text": "6030",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 55,
+        "end": 61,
+        "text": "Ebikon",
+        "type": "CITY"
+      },
+      {
+        "start": 63,
+        "end": 71,
+        "text": "Dierikon",
+        "type": "CITY"
+      },
+      {
+        "start": 73,
+        "end": 86,
+        "text": "12. März 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 107,
+        "end": 113,
+        "text": "Jallow",
+        "type": "PERSON"
+      },
+      {
+        "start": 118,
+        "end": 128,
+        "text": "10.03.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 183,
+        "end": 188,
+        "text": "Stans",
+        "type": "CITY"
+      },
+      {
+        "start": 193,
+        "end": 202,
+        "text": "Hergiswil",
+        "type": "CITY"
+      },
+      {
+        "start": 256,
+        "end": 266,
+        "text": "21.02.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 399,
+        "end": 428,
+        "text": "Rigi Detailhandel Logistik AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 429,
+        "end": 444,
+        "text": "Seraina Schuler",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 15,
+        "end": 22,
+        "text": "Schuler",
+        "type": "PERSON"
+      },
+      {
+        "start": 57,
+        "end": 65,
+        "text": "10. März",
+        "type": "DATE"
+      },
+      {
+        "start": 115,
+        "end": 119,
+        "text": "Edon",
+        "type": "PERSON"
+      },
+      {
+        "start": 231,
+        "end": 243,
+        "text": "Lamin Jallow",
+        "type": "PERSON"
+      },
+      {
+        "start": 259,
+        "end": 267,
+        "text": "30-55871",
+        "type": "CUSTOMER_NUMBER"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,133 @@
+{
+  "name": "test-c-180",
+  "description": "Driver dismissed after refusing to drive an overloaded truck, objection letter, Logistik, Interlaken. Written by hand, all data is fictional.",
+  "documents": [
+    "Einschreiben\nGsteig Transporte AG\nIndustriestrasse 5\n3812 Wilderswil\n\nInterlaken, 24. Oktober 2025\n\nEinsprache gegen die Kündigung vom 20. Oktober 2025\n\nSehr geehrte Damen und Herren\n\nAm 17. Oktober 2025 habe ich mich geweigert, mit einem Lastwagen zu fahren, der laut Lieferschein um 2,3 Tonnen überladen war. Ich habe das dem Disponenten, Herrn Ritter, sofort gesagt und Fotos vom Lieferschein gemacht. Drei Tage später haben Sie mir ohne Begründung gekündigt.\nIch habe nur das Gesetz eingehalten und meine Sicherheit und die der anderen geschützt. Eine Kündigung deswegen ist missbräuchlich. Ich erhebe Einsprache und verlange eine schriftliche Begründung.\n\nFreundliche Grüsse\nWilmar Andrés Quiceno, Kolumbianer\nwilmar.quiceno@example.com"
+  ],
+  "expected": [
+    {
+      "text": "Gsteig Transporte AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Industriestrasse 5",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "3812",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Wilderswil",
+      "type": "CITY"
+    },
+    {
+      "text": "Interlaken",
+      "type": "CITY"
+    },
+    {
+      "text": "24. Oktober 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "20. Oktober 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "17. Oktober 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Ritter",
+      "type": "PERSON"
+    },
+    {
+      "text": "Wilmar Andrés Quiceno",
+      "type": "PERSON"
+    },
+    {
+      "text": "Kolumbianer",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "wilmar.quiceno@example.com",
+      "type": "EMAIL"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 13,
+        "end": 33,
+        "text": "Gsteig Transporte AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 34,
+        "end": 52,
+        "text": "Industriestrasse 5",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 53,
+        "end": 57,
+        "text": "3812",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 58,
+        "end": 68,
+        "text": "Wilderswil",
+        "type": "CITY"
+      },
+      {
+        "start": 70,
+        "end": 80,
+        "text": "Interlaken",
+        "type": "CITY"
+      },
+      {
+        "start": 82,
+        "end": 98,
+        "text": "24. Oktober 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 135,
+        "end": 151,
+        "text": "20. Oktober 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 187,
+        "end": 203,
+        "text": "17. Oktober 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 347,
+        "end": 353,
+        "text": "Ritter",
+        "type": "PERSON"
+      },
+      {
+        "start": 680,
+        "end": 701,
+        "text": "Wilmar Andrés Quiceno",
+        "type": "PERSON"
+      },
+      {
+        "start": 703,
+        "end": 714,
+        "text": "Kolumbianer",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 715,
+        "end": 741,
+        "text": "wilmar.quiceno@example.com",
+        "type": "EMAIL"
+      }
+    ]
+  ]
+}

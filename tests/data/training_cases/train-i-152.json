@@ -1,0 +1,107 @@
+{
+  "name": "train-i-152",
+  "description": "SMS from temp agency calling a cook for a same-day assignment, then cancelling, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "Mundaun Temp: Hoi Nuno, kannst du heute ab 11h im Rest. Steinbock in Chur einspringen? Koch krank. Adresse Grabenstrasse 41. Gruss Fabienne\n\nNuno: ja ok bin um 10.45 dort\n\nMundaun Temp: Sorry Nuno, Kunde hat abgesagt, brauchen dich doch nicht. Melde mich.\n\nNuno: bin schon im zug von landquart, wer zahlt das??"
+  ],
+  "expected": [
+    {
+      "text": "Mundaun Temp",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Nuno",
+      "type": "PERSON"
+    },
+    {
+      "text": "Rest. Steinbock",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Chur",
+      "type": "CITY"
+    },
+    {
+      "text": "Grabenstrasse 41",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "Fabienne",
+      "type": "PERSON"
+    },
+    {
+      "text": "landquart",
+      "type": "CITY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 12,
+        "text": "Mundaun Temp",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 18,
+        "end": 22,
+        "text": "Nuno",
+        "type": "PERSON"
+      },
+      {
+        "start": 50,
+        "end": 65,
+        "text": "Rest. Steinbock",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 69,
+        "end": 73,
+        "text": "Chur",
+        "type": "CITY"
+      },
+      {
+        "start": 107,
+        "end": 123,
+        "text": "Grabenstrasse 41",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 131,
+        "end": 139,
+        "text": "Fabienne",
+        "type": "PERSON"
+      },
+      {
+        "start": 141,
+        "end": 145,
+        "text": "Nuno",
+        "type": "PERSON"
+      },
+      {
+        "start": 172,
+        "end": 184,
+        "text": "Mundaun Temp",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 192,
+        "end": 196,
+        "text": "Nuno",
+        "type": "PERSON"
+      },
+      {
+        "start": 257,
+        "end": 261,
+        "text": "Nuno",
+        "type": "PERSON"
+      },
+      {
+        "start": 284,
+        "end": 293,
+        "text": "landquart",
+        "type": "CITY"
+      }
+    ]
+  ]
+}

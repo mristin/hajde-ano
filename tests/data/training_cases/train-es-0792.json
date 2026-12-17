@@ -1,0 +1,161 @@
+{
+  "name": "train-es-0792",
+  "description": "Chat between a waiter and a union secretary about homophobic mobbing, Gastro, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "[14/02/2025 23:15] Mauricio Peláez: buenas noches Andrés, perdona. hoy otra vez en la cocina del Gasthof Zum Seetaler Hirschen me dejaron un dibujo asqueroso en mi taquilla y el cocinero se rió\n[14/02/2025 23:16] Mauricio Peláez: el patron, Werner Fischbacher, dice que \"son bromas de hombres\"\n[14/02/2025 23:30] Andrés Calderón (Unia): Mauricio, guarda el dibujo y haz foto. Eso no es broma, es acoso por tu orientación y el empleador tiene que protegerte\n[14/02/2025 23:31] Andrés Calderón (Unia): mañana a las 10 en la oficina de Luzern, Weggisgasse 29. traes el contrato\n[14/02/2025 23:33] Mauricio Peláez: vale gracias. tengo miedo de perder el trabajo"
+  ],
+  "expected": [
+    {
+      "text": "14/02/2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Mauricio Peláez",
+      "type": "PERSON"
+    },
+    {
+      "text": "Andrés",
+      "type": "PERSON"
+    },
+    {
+      "text": "Gasthof Zum Seetaler Hirschen",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Werner Fischbacher",
+      "type": "PERSON"
+    },
+    {
+      "text": "Andrés Calderón",
+      "type": "PERSON"
+    },
+    {
+      "text": "Unia",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Mauricio",
+      "type": "PERSON"
+    },
+    {
+      "text": "Luzern",
+      "type": "CITY"
+    },
+    {
+      "text": "Weggisgasse 29",
+      "type": "ADDRESS"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 1,
+        "end": 11,
+        "text": "14/02/2025",
+        "type": "DATE"
+      },
+      {
+        "start": 19,
+        "end": 34,
+        "text": "Mauricio Peláez",
+        "type": "PERSON"
+      },
+      {
+        "start": 50,
+        "end": 56,
+        "text": "Andrés",
+        "type": "PERSON"
+      },
+      {
+        "start": 97,
+        "end": 126,
+        "text": "Gasthof Zum Seetaler Hirschen",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 195,
+        "end": 205,
+        "text": "14/02/2025",
+        "type": "DATE"
+      },
+      {
+        "start": 213,
+        "end": 228,
+        "text": "Mauricio Peláez",
+        "type": "PERSON"
+      },
+      {
+        "start": 241,
+        "end": 259,
+        "text": "Werner Fischbacher",
+        "type": "PERSON"
+      },
+      {
+        "start": 295,
+        "end": 305,
+        "text": "14/02/2025",
+        "type": "DATE"
+      },
+      {
+        "start": 313,
+        "end": 328,
+        "text": "Andrés Calderón",
+        "type": "PERSON"
+      },
+      {
+        "start": 330,
+        "end": 334,
+        "text": "Unia",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 337,
+        "end": 345,
+        "text": "Mauricio",
+        "type": "PERSON"
+      },
+      {
+        "start": 458,
+        "end": 468,
+        "text": "14/02/2025",
+        "type": "DATE"
+      },
+      {
+        "start": 476,
+        "end": 491,
+        "text": "Andrés Calderón",
+        "type": "PERSON"
+      },
+      {
+        "start": 493,
+        "end": 497,
+        "text": "Unia",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 533,
+        "end": 539,
+        "text": "Luzern",
+        "type": "CITY"
+      },
+      {
+        "start": 541,
+        "end": 555,
+        "text": "Weggisgasse 29",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 576,
+        "end": 586,
+        "text": "14/02/2025",
+        "type": "DATE"
+      },
+      {
+        "start": 594,
+        "end": 609,
+        "text": "Mauricio Peláez",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

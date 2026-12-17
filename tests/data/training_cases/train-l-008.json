@@ -1,0 +1,184 @@
+{
+  "name": "train-l-008",
+  "description": "E-mail exchange about a roofer's 'Schlechtwetter' hours and the agency's reply, French, two documents. Written by hand, all data is fictional.",
+  "documents": [
+    "De : Inês Albuquerque <i.albuquerque@sit-geneve.ch>\nÀ : planification@flextoit.ch\nDate : 14 janvier 2026\nObjet : M. Wellington Barbosa da Silva – heures d'intempéries\n\nBonjour,\n\nM. Wellington Barbosa da Silva, couvreur placé par FlexToit Intérim Sàrl chez Couvertures Salève SA à Carouge, nous signale que les journées d'intempéries des 9, 10 et 11 décembre 2025 n'ont pas été payées. Selon la CCT, ces heures doivent être indemnisées par l'employeur, qui peut ensuite s'adresser à la caisse de chômage. Il s'agit d'environ CHF 760.–.\n\nMerci de nous transmettre les décomptes.\n\nInês Albuquerque\nSIT – Syndicat interprofessionnel de travailleuses et travailleurs",
+    "Madame,\n\nNous vous informons que M. Barbosa da Silva n'était pas inscrit pour ces journées, le client nous ayant annoncé l'arrêt du chantier la veille. Nous ne pouvons pas facturer des heures non effectuées. Nous restons à disposition.\n\nGaëlle Rochat\nFlexToit Intérim Sàrl, Genève"
+  ],
+  "expected": [
+    {
+      "text": "Inês Albuquerque",
+      "type": "PERSON"
+    },
+    {
+      "text": "i.albuquerque@sit-geneve.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "planification@flextoit.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "14 janvier 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Wellington Barbosa da Silva",
+      "type": "PERSON"
+    },
+    {
+      "text": "FlexToit Intérim Sàrl",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Couvertures Salève SA",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Carouge",
+      "type": "CITY"
+    },
+    {
+      "text": "11 décembre 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 760.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "SIT",
+      "type": "ORG_ABBREVIATION"
+    },
+    {
+      "text": "Syndicat interprofessionnel de travailleuses et travailleurs",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Barbosa da Silva",
+      "type": "PERSON"
+    },
+    {
+      "text": "Gaëlle Rochat",
+      "type": "PERSON"
+    },
+    {
+      "text": "Genève",
+      "type": "CITY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 5,
+        "end": 21,
+        "text": "Inês Albuquerque",
+        "type": "PERSON"
+      },
+      {
+        "start": 23,
+        "end": 50,
+        "text": "i.albuquerque@sit-geneve.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 56,
+        "end": 81,
+        "text": "planification@flextoit.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 89,
+        "end": 104,
+        "text": "14 janvier 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 116,
+        "end": 143,
+        "text": "Wellington Barbosa da Silva",
+        "type": "PERSON"
+      },
+      {
+        "start": 181,
+        "end": 208,
+        "text": "Wellington Barbosa da Silva",
+        "type": "PERSON"
+      },
+      {
+        "start": 229,
+        "end": 250,
+        "text": "FlexToit Intérim Sàrl",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 256,
+        "end": 277,
+        "text": "Couvertures Salève SA",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 280,
+        "end": 287,
+        "text": "Carouge",
+        "type": "CITY"
+      },
+      {
+        "start": 346,
+        "end": 362,
+        "text": "11 décembre 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 524,
+        "end": 533,
+        "text": "CHF 760.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 578,
+        "end": 594,
+        "text": "Inês Albuquerque",
+        "type": "PERSON"
+      },
+      {
+        "start": 595,
+        "end": 598,
+        "text": "SIT",
+        "type": "ORG_ABBREVIATION"
+      },
+      {
+        "start": 601,
+        "end": 661,
+        "text": "Syndicat interprofessionnel de travailleuses et travailleurs",
+        "type": "ORGANIZATION"
+      }
+    ],
+    [
+      {
+        "start": 36,
+        "end": 52,
+        "text": "Barbosa da Silva",
+        "type": "PERSON"
+      },
+      {
+        "start": 237,
+        "end": 250,
+        "text": "Gaëlle Rochat",
+        "type": "PERSON"
+      },
+      {
+        "start": 251,
+        "end": 272,
+        "text": "FlexToit Intérim Sàrl",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 274,
+        "end": 280,
+        "text": "Genève",
+        "type": "CITY"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "name": "train-a-095",
+  "description": "Driver's pension and AHV contributions missing, two sentences, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "Urs Zimmerli, Chauffeur bei der Glatttal Express AG in Bassersdorf, hat im IK-Auszug für 2024 nur CHF 18'200 Einkommen statt rund CHF 62'000. Er fragt, ob die Firma auch die Pensionskassenbeiträge nicht überwiesen hat; wir fragen bei der Ausgleichskasse und der Vorsorgeeinrichtung nach."
+  ],
+  "expected": [
+    {
+      "text": "Urs Zimmerli",
+      "type": "PERSON"
+    },
+    {
+      "text": "Glatttal Express AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Bassersdorf",
+      "type": "CITY"
+    },
+    {
+      "text": "CHF 18'200",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 62'000",
+      "type": "AMOUNT"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 12,
+        "text": "Urs Zimmerli",
+        "type": "PERSON"
+      },
+      {
+        "start": 32,
+        "end": 51,
+        "text": "Glatttal Express AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 55,
+        "end": 66,
+        "text": "Bassersdorf",
+        "type": "CITY"
+      },
+      {
+        "start": 98,
+        "end": 108,
+        "text": "CHF 18'200",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 130,
+        "end": 140,
+        "text": "CHF 62'000",
+        "type": "AMOUNT"
+      }
+    ]
+  ]
+}

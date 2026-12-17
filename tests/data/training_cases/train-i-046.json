@@ -1,0 +1,103 @@
+{
+  "name": "train-i-046",
+  "description": "Chat between Brazilian housekeeper and friend about cramped staff room and threat, Portuguese and German. Written by hand, all data is fictional.",
+  "documents": [
+    "Jaqueline: amiga o quarto do hotel é horrível, 3 camas num quarto de 10 m2, janela não abre\nRafa Bezerra: e quanto eles cobram?\nJaqueline: 690 francos cada uma!! tira direto do salário\nRafa Bezerra: isso não pode. vai no Mieterberatung Kriens-Horw, eles falam português às quintas\nJaqueline: tenho medo, a gerente Frau Kälin disse «wer reklamiert, kann gehen»\nRafa Bezerra: eu vou contigo. Hotel Sonnenberg-Krienseregg né?\nJaqueline: sim"
+  ],
+  "expected": [
+    {
+      "text": "Jaqueline",
+      "type": "PERSON"
+    },
+    {
+      "text": "Rafa Bezerra",
+      "type": "PERSON"
+    },
+    {
+      "text": "690 francos",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Mieterberatung Kriens-Horw",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Kälin",
+      "type": "PERSON"
+    },
+    {
+      "text": "Hotel Sonnenberg-Krienseregg",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 9,
+        "text": "Jaqueline",
+        "type": "PERSON"
+      },
+      {
+        "start": 92,
+        "end": 104,
+        "text": "Rafa Bezerra",
+        "type": "PERSON"
+      },
+      {
+        "start": 128,
+        "end": 137,
+        "text": "Jaqueline",
+        "type": "PERSON"
+      },
+      {
+        "start": 139,
+        "end": 150,
+        "text": "690 francos",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 185,
+        "end": 197,
+        "text": "Rafa Bezerra",
+        "type": "PERSON"
+      },
+      {
+        "start": 221,
+        "end": 247,
+        "text": "Mieterberatung Kriens-Horw",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 281,
+        "end": 290,
+        "text": "Jaqueline",
+        "type": "PERSON"
+      },
+      {
+        "start": 319,
+        "end": 324,
+        "text": "Kälin",
+        "type": "PERSON"
+      },
+      {
+        "start": 360,
+        "end": 372,
+        "text": "Rafa Bezerra",
+        "type": "PERSON"
+      },
+      {
+        "start": 390,
+        "end": 418,
+        "text": "Hotel Sonnenberg-Krienseregg",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 423,
+        "end": 432,
+        "text": "Jaqueline",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

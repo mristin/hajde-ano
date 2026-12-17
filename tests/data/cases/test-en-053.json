@@ -1,0 +1,158 @@
+{
+  "name": "test-en-053",
+  "description": "Private household cleaner dismissed by a family, two documents, English, Reinigung. Written by hand, all data is fictional.",
+  "documents": [
+    "File note, Beratungsstelle für Hausangestellte Zürich, 22 January 2025\n\nMs Rosalind Abenojar (Filipino, 54) has cleaned for the Vontobel-Steiger family at Hadlaubstrasse 61, 8006 Zürich, every Tuesday and Friday since spring 2019, 6 hours a day at CHF 28 per hour, paid in cash. No social insurance contributions were ever paid. On 17 January 2025 Mrs Vontobel-Steiger told her by phone not to come any more because \"the children are grown up\".\n\nShe is owed at least one month notice and the employer must register her with the compensation office retroactively. We will write to the Vontobel-Steiger family first.",
+    "Dear Ms Abenojar,\n\nwe regret that you feel unfairly treated. We always treated you like a member of the household. We are willing to pay CHF 1,344 as a goodbye gift, but we did not consider you an employee.\n\nKind regards\nC. Vontobel-Steiger"
+  ],
+  "expected": [
+    {
+      "text": "Beratungsstelle für Hausangestellte Zürich",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "22 January 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Rosalind Abenojar",
+      "type": "PERSON"
+    },
+    {
+      "text": "Filipino",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Vontobel-Steiger",
+      "type": "FAMILY"
+    },
+    {
+      "text": "Hadlaubstrasse 61",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "8006",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Zürich",
+      "type": "CITY"
+    },
+    {
+      "text": "CHF 28",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "17 January 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Abenojar",
+      "type": "PERSON"
+    },
+    {
+      "text": "CHF 1,344",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "C. Vontobel-Steiger",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 11,
+        "end": 53,
+        "text": "Beratungsstelle für Hausangestellte Zürich",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 55,
+        "end": 70,
+        "text": "22 January 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 75,
+        "end": 92,
+        "text": "Rosalind Abenojar",
+        "type": "PERSON"
+      },
+      {
+        "start": 94,
+        "end": 102,
+        "text": "Filipino",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 128,
+        "end": 144,
+        "text": "Vontobel-Steiger",
+        "type": "FAMILY"
+      },
+      {
+        "start": 155,
+        "end": 172,
+        "text": "Hadlaubstrasse 61",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 174,
+        "end": 178,
+        "text": "8006",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 179,
+        "end": 185,
+        "text": "Zürich",
+        "type": "CITY"
+      },
+      {
+        "start": 248,
+        "end": 254,
+        "text": "CHF 28",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 332,
+        "end": 347,
+        "text": "17 January 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 352,
+        "end": 368,
+        "text": "Vontobel-Steiger",
+        "type": "FAMILY"
+      },
+      {
+        "start": 584,
+        "end": 600,
+        "text": "Vontobel-Steiger",
+        "type": "FAMILY"
+      }
+    ],
+    [
+      {
+        "start": 8,
+        "end": 16,
+        "text": "Abenojar",
+        "type": "PERSON"
+      },
+      {
+        "start": 137,
+        "end": 146,
+        "text": "CHF 1,344",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 221,
+        "end": 240,
+        "text": "C. Vontobel-Steiger",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

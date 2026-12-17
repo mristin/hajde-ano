@@ -1,0 +1,143 @@
+{
+  "name": "train-o-098",
+  "description": "E-mail from an Afghan kitchen help, in imperfect German, about losing his bed in a shared flat when hours were cut, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "Von: m.sharifi.zh@gmx.ch\nAn: beratung@kirchliche-fachstelle-arbeit.ch\nBetreff: Hilfe bitte\n\nGuten Tag\n\nIch heisse Mustafa Sharifi, ich bin aus Afghanistan, Ausweis F. Ich arbeite Küche bei Food Corner Altstetten GmbH. Chef hat mir Bett gegeben in Wohnung von Firma in Schlieren, ich zahle 500 Fr. pro Monat, er nimmt von Lohn.\n\nSeit 1. November er gibt mir nur 40% Arbeit, Lohn ist nur 1'600 Fr. Nach Abzug Bett und Nebenkosten 120 Fr. bleibt fast nichts. Jetzt er sagt wenn ich nicht mehr zahle muss ich raus bis 15. Dezember.\n\nWas kann ich machen? Mein Telefon 078 690 33 17.\n\nDanke\nMustafa"
+  ],
+  "expected": [
+    {
+      "text": "m.sharifi.zh@gmx.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "beratung@kirchliche-fachstelle-arbeit.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "Mustafa Sharifi",
+      "type": "PERSON"
+    },
+    {
+      "text": "Afghanistan",
+      "type": "COUNTRY"
+    },
+    {
+      "text": "Food Corner Altstetten GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Schlieren",
+      "type": "CITY"
+    },
+    {
+      "text": "500 Fr.",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "1. November",
+      "type": "DATE"
+    },
+    {
+      "text": "1'600 Fr.",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "120 Fr.",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "15. Dezember",
+      "type": "DATE"
+    },
+    {
+      "text": "078 690 33 17",
+      "type": "PHONE"
+    },
+    {
+      "text": "Mustafa",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 5,
+        "end": 24,
+        "text": "m.sharifi.zh@gmx.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 29,
+        "end": 69,
+        "text": "beratung@kirchliche-fachstelle-arbeit.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 114,
+        "end": 129,
+        "text": "Mustafa Sharifi",
+        "type": "PERSON"
+      },
+      {
+        "start": 143,
+        "end": 154,
+        "text": "Afghanistan",
+        "type": "COUNTRY"
+      },
+      {
+        "start": 189,
+        "end": 216,
+        "text": "Food Corner Altstetten GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 268,
+        "end": 277,
+        "text": "Schlieren",
+        "type": "CITY"
+      },
+      {
+        "start": 289,
+        "end": 296,
+        "text": "500 Fr.",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 333,
+        "end": 344,
+        "text": "1. November",
+        "type": "DATE"
+      },
+      {
+        "start": 386,
+        "end": 395,
+        "text": "1'600 Fr.",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 428,
+        "end": 435,
+        "text": "120 Fr.",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 514,
+        "end": 526,
+        "text": "15. Dezember",
+        "type": "DATE"
+      },
+      {
+        "start": 563,
+        "end": 576,
+        "text": "078 690 33 17",
+        "type": "PHONE"
+      },
+      {
+        "start": 585,
+        "end": 592,
+        "text": "Mustafa",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

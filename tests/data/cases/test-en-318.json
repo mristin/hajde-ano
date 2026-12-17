@@ -1,0 +1,103 @@
+{
+  "name": "test-en-318",
+  "description": "Brazilian cleaner writes to her counsellor in imperfect English about lost cleaning jobs, care and domestic work, English. Written by hand, all data is fictional.",
+  "documents": [
+    "hello sra Weibel, is Joelma from the cleaning houses, we speak in the office in Biel. now the lady from Nidau, sra Kocher, she send me message she dont want me anymore because her friend say i take too long. i work for her 3 years!! every tuesday 4 hours, 30 francs one hour. she pay me only cash, never paper. she say also i must give back the key and she dont pay the last 2 weeks, is 240 francs. also the other house in Port, the man say he go in vacation 6 weeks and dont pay me in this time. it is normal?? my phone is 079 870 15 63. obrigada"
+  ],
+  "expected": [
+    {
+      "text": "Weibel",
+      "type": "PERSON"
+    },
+    {
+      "text": "Joelma",
+      "type": "PERSON"
+    },
+    {
+      "text": "Biel",
+      "type": "CITY"
+    },
+    {
+      "text": "Nidau",
+      "type": "CITY"
+    },
+    {
+      "text": "Kocher",
+      "type": "PERSON"
+    },
+    {
+      "text": "30 francs",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "240 francs",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "079 870 15 63",
+      "type": "PHONE"
+    },
+    {
+      "text": "Port",
+      "type": "CITY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 10,
+        "end": 16,
+        "text": "Weibel",
+        "type": "PERSON"
+      },
+      {
+        "start": 21,
+        "end": 27,
+        "text": "Joelma",
+        "type": "PERSON"
+      },
+      {
+        "start": 80,
+        "end": 84,
+        "text": "Biel",
+        "type": "CITY"
+      },
+      {
+        "start": 104,
+        "end": 109,
+        "text": "Nidau",
+        "type": "CITY"
+      },
+      {
+        "start": 115,
+        "end": 121,
+        "text": "Kocher",
+        "type": "PERSON"
+      },
+      {
+        "start": 256,
+        "end": 265,
+        "text": "30 francs",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 387,
+        "end": 397,
+        "text": "240 francs",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 423,
+        "end": 427,
+        "text": "Port",
+        "type": "CITY"
+      },
+      {
+        "start": 524,
+        "end": 537,
+        "text": "079 870 15 63",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

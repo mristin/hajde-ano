@@ -1,0 +1,159 @@
+{
+  "name": "train-j-029-ch",
+  "description": "Lawyer e-mail to client explaining a judgment and the appeal deadline, Gastro. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "Von: Raphael Kündig <kuendig@kanzlei-muehlebach.ch>\nAn: Emre Dogan <emre.dogan92@gmail.com>\nDatum: 10.12.2025\nBetreff: Urteil Arbeitsgericht Luzern – Ihr Verfahren 3C 25 77\n\nGuten Tag Herr Dogan\n\nHeute ist das Urteil eingetroffen. Das Gericht spricht Ihnen CHF 9'150.– zu (Lohn für die Kündigungsfrist und Überzeit). Die Forderung der Pizzeria Seetal GmbH auf Rückzahlung von Fr. 1'200.– Vorschuss hat das Gericht verrechnet, so dass netto CHF 7'950.– bleiben.\n\nDie Gegenseite kann innert 30 Tagen Berufung beim Kantonsgericht Luzern erheben. Wird keine Berufung eingereicht, wird das Urteil am 26.01.2026 rechtskräftig, und wir können gegebenenfalls betreiben.\n\nFreundliche Grüsse\nRaphael Kündig"
+  ],
+  "expected": [
+    {
+      "text": "Raphael Kündig",
+      "type": "PERSON"
+    },
+    {
+      "text": "kuendig@kanzlei-muehlebach.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "Emre Dogan",
+      "type": "PERSON"
+    },
+    {
+      "text": "emre.dogan92@gmail.com",
+      "type": "EMAIL"
+    },
+    {
+      "text": "10.12.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Arbeitsgericht Luzern",
+      "type": "COURT"
+    },
+    {
+      "text": "3C 25 77",
+      "type": "CASE_NUMBER"
+    },
+    {
+      "text": "Dogan",
+      "type": "PERSON"
+    },
+    {
+      "text": "CHF 9'150.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Pizzeria Seetal GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Fr. 1'200.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 7'950.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Kantonsgericht Luzern",
+      "type": "COURT"
+    },
+    {
+      "text": "26.01.2026",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 5,
+        "end": 19,
+        "text": "Raphael Kündig",
+        "type": "PERSON"
+      },
+      {
+        "start": 21,
+        "end": 50,
+        "text": "kuendig@kanzlei-muehlebach.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 56,
+        "end": 66,
+        "text": "Emre Dogan",
+        "type": "PERSON"
+      },
+      {
+        "start": 68,
+        "end": 90,
+        "text": "emre.dogan92@gmail.com",
+        "type": "EMAIL"
+      },
+      {
+        "start": 99,
+        "end": 109,
+        "text": "10.12.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 126,
+        "end": 147,
+        "text": "Arbeitsgericht Luzern",
+        "type": "COURT"
+      },
+      {
+        "start": 164,
+        "end": 172,
+        "text": "3C 25 77",
+        "type": "CASE_NUMBER"
+      },
+      {
+        "start": 189,
+        "end": 194,
+        "text": "Dogan",
+        "type": "PERSON"
+      },
+      {
+        "start": 257,
+        "end": 268,
+        "text": "CHF 9'150.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 335,
+        "end": 355,
+        "text": "Pizzeria Seetal GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 376,
+        "end": 387,
+        "text": "Fr. 1'200.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 440,
+        "end": 451,
+        "text": "CHF 7'950.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 512,
+        "end": 533,
+        "text": "Kantonsgericht Luzern",
+        "type": "COURT"
+      },
+      {
+        "start": 595,
+        "end": 605,
+        "text": "26.01.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 682,
+        "end": 696,
+        "text": "Raphael Kündig",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

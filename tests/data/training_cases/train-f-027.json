@@ -1,0 +1,117 @@
+{
+  "name": "train-f-027",
+  "description": "SMS exchange between pizza delivery rider and owner about scooter damage deduction, Winterthur, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "Luan: Hallo Herr Morina, warum 650 abgezogen? Ich hatte keinen Unfall\nBesim Morina: Roller hat Kratzer und Spiegel kaputt. Du fährst immer\nLuan: Andere fahren auch, Denis und Hüseyin auch mit dem Roller. Und Spiegel war schon so wo ich angefangen habe am 1.2.\nBesim Morina: Dann zahl halt nur die hälfte. Fr. 325.- und fertig\nLuan: Nein. Ich gehe zu Gewerkschaft\nBesim Morina: Dann brauchst du am Wochenende nicht mehr kommen. Pizza Express Töss braucht keine Problem"
+  ],
+  "expected": [
+    {
+      "text": "Luan",
+      "type": "PERSON"
+    },
+    {
+      "text": "Morina",
+      "type": "PERSON"
+    },
+    {
+      "text": "Besim Morina",
+      "type": "PERSON"
+    },
+    {
+      "text": "Denis",
+      "type": "PERSON"
+    },
+    {
+      "text": "Hüseyin",
+      "type": "PERSON"
+    },
+    {
+      "text": "1.2.",
+      "type": "DATE"
+    },
+    {
+      "text": "Fr. 325.-",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Pizza Express Töss",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 4,
+        "text": "Luan",
+        "type": "PERSON"
+      },
+      {
+        "start": 17,
+        "end": 23,
+        "text": "Morina",
+        "type": "PERSON"
+      },
+      {
+        "start": 70,
+        "end": 82,
+        "text": "Besim Morina",
+        "type": "PERSON"
+      },
+      {
+        "start": 139,
+        "end": 143,
+        "text": "Luan",
+        "type": "PERSON"
+      },
+      {
+        "start": 165,
+        "end": 170,
+        "text": "Denis",
+        "type": "PERSON"
+      },
+      {
+        "start": 175,
+        "end": 182,
+        "text": "Hüseyin",
+        "type": "PERSON"
+      },
+      {
+        "start": 255,
+        "end": 259,
+        "text": "1.2.",
+        "type": "DATE"
+      },
+      {
+        "start": 260,
+        "end": 272,
+        "text": "Besim Morina",
+        "type": "PERSON"
+      },
+      {
+        "start": 305,
+        "end": 314,
+        "text": "Fr. 325.-",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 326,
+        "end": 330,
+        "text": "Luan",
+        "type": "PERSON"
+      },
+      {
+        "start": 363,
+        "end": 375,
+        "text": "Besim Morina",
+        "type": "PERSON"
+      },
+      {
+        "start": 427,
+        "end": 445,
+        "text": "Pizza Express Töss",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

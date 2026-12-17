@@ -1,0 +1,109 @@
+{
+  "name": "test-en-274",
+  "description": "E-mail from an American au-pair-turned-cleaner asking about notice in a private household, Reinigung. Written by hand, all data is fictional.",
+  "documents": [
+    "Hi,\n\nI'm Madison Kowalczyk, a US citizen with an L permit. I've been cleaning and doing childcare for the Bachofen-Rey family in Küsnacht since 15 May 2024 (24 hours a week, CHF 28 per hour). Last night Mrs Bachofen-Rey told me they don't need me after Friday because they are moving to Singapore. There's no written contract. How much notice am I entitled to, and is there a standard contract for household workers in the canton of Zürich?\n\nThanks so much!\nMadison\nmadison.kowalczyk@outlook.com"
+  ],
+  "expected": [
+    {
+      "text": "Madison Kowalczyk",
+      "type": "PERSON"
+    },
+    {
+      "text": "US",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Bachofen-Rey",
+      "type": "FAMILY"
+    },
+    {
+      "text": "Küsnacht",
+      "type": "CITY"
+    },
+    {
+      "text": "15 May 2024",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 28",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Singapore",
+      "type": "COUNTRY"
+    },
+    {
+      "text": "Madison",
+      "type": "PERSON"
+    },
+    {
+      "text": "madison.kowalczyk@outlook.com",
+      "type": "EMAIL"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 9,
+        "end": 26,
+        "text": "Madison Kowalczyk",
+        "type": "PERSON"
+      },
+      {
+        "start": 30,
+        "end": 32,
+        "text": "US",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 106,
+        "end": 118,
+        "text": "Bachofen-Rey",
+        "type": "FAMILY"
+      },
+      {
+        "start": 129,
+        "end": 137,
+        "text": "Küsnacht",
+        "type": "CITY"
+      },
+      {
+        "start": 144,
+        "end": 155,
+        "text": "15 May 2024",
+        "type": "DATE"
+      },
+      {
+        "start": 174,
+        "end": 180,
+        "text": "CHF 28",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 207,
+        "end": 219,
+        "text": "Bachofen-Rey",
+        "type": "FAMILY"
+      },
+      {
+        "start": 287,
+        "end": 296,
+        "text": "Singapore",
+        "type": "COUNTRY"
+      },
+      {
+        "start": 458,
+        "end": 465,
+        "text": "Madison",
+        "type": "PERSON"
+      },
+      {
+        "start": 466,
+        "end": 495,
+        "text": "madison.kowalczyk@outlook.com",
+        "type": "EMAIL"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,231 @@
+{
+  "name": "test-b-041-ch",
+  "description": "Flat sublet by the cleaning employer terminated with an informal letter at the end of the job, Schlichtungsgesuch, Reinigung/Mietschutz, Pratteln. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "An die Schlichtungsstelle für Mietangelegenheiten Basel-Landschaft\nRheinstrasse 12\n4410 Liestal\n\nGesuch um Feststellung der Nichtigkeit einer Kündigung\n\nGesuchstellerin: Snjezana Kolaric, Gartenstrasse 47, 4133 Pratteln\nGesuchsgegnerin: Nova Clean Services GmbH, Kraftwerkstrasse 4, 4133 Pratteln\n\nSehr geehrte Damen und Herren\n\nIch arbeite seit 2021 für die Nova Clean Services GmbH. Die Firma hat die Wohnung an der Gartenstrasse 47 von der Hausbesitzerin gemietet und vermietet sie an mich weiter, für Fr. 1'290.– im Monat. Am 2. Juli 2026 habe ich meine Stelle gekündigt, weil ich eine bessere Arbeit gefunden habe. Am 6. Juli 2026 bekam ich einen Brief vom Chef, Herr Adrian Furler: «Mit Ende Arbeitsvertrag per 31.8. endet auch die Wohnung. Bitte Schlüssel ins Büro.»\n\nDas ist kein amtliches Formular, und die Frist ist viel zu kurz. Ich bitte festzustellen, dass diese Kündigung nichtig ist. Ich lebe in der Wohnung mit meinem Sohn Luka Kolaric, der in Pratteln in die Schule geht.\n\nPratteln, 20. Juli 2026\nSnjezana Kolaric\n\nBeilagen: Untermietvertrag, Brief vom 6. Juli 2026"
+  ],
+  "expected": [
+    {
+      "text": "Schlichtungsstelle für Mietangelegenheiten Basel-Landschaft",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "Rheinstrasse 12",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "4410",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Liestal",
+      "type": "CITY"
+    },
+    {
+      "text": "Snjezana Kolaric",
+      "type": "PERSON"
+    },
+    {
+      "text": "Gartenstrasse 47",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "4133",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Pratteln",
+      "type": "CITY"
+    },
+    {
+      "text": "Nova Clean Services GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Kraftwerkstrasse 4",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "Fr. 1'290.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "2. Juli 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "6. Juli 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Adrian Furler",
+      "type": "PERSON"
+    },
+    {
+      "text": "31.8.",
+      "type": "DATE"
+    },
+    {
+      "text": "Luka Kolaric",
+      "type": "PERSON"
+    },
+    {
+      "text": "20. Juli 2026",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 7,
+        "end": 66,
+        "text": "Schlichtungsstelle für Mietangelegenheiten Basel-Landschaft",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 67,
+        "end": 82,
+        "text": "Rheinstrasse 12",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 83,
+        "end": 87,
+        "text": "4410",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 88,
+        "end": 95,
+        "text": "Liestal",
+        "type": "CITY"
+      },
+      {
+        "start": 170,
+        "end": 186,
+        "text": "Snjezana Kolaric",
+        "type": "PERSON"
+      },
+      {
+        "start": 188,
+        "end": 204,
+        "text": "Gartenstrasse 47",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 206,
+        "end": 210,
+        "text": "4133",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 211,
+        "end": 219,
+        "text": "Pratteln",
+        "type": "CITY"
+      },
+      {
+        "start": 237,
+        "end": 261,
+        "text": "Nova Clean Services GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 263,
+        "end": 281,
+        "text": "Kraftwerkstrasse 4",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 283,
+        "end": 287,
+        "text": "4133",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 288,
+        "end": 296,
+        "text": "Pratteln",
+        "type": "CITY"
+      },
+      {
+        "start": 359,
+        "end": 383,
+        "text": "Nova Clean Services GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 418,
+        "end": 434,
+        "text": "Gartenstrasse 47",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 505,
+        "end": 516,
+        "text": "Fr. 1'290.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 530,
+        "end": 542,
+        "text": "2. Juli 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 623,
+        "end": 635,
+        "text": "6. Juli 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 673,
+        "end": 686,
+        "text": "Adrian Furler",
+        "type": "PERSON"
+      },
+      {
+        "start": 717,
+        "end": 722,
+        "text": "31.8.",
+        "type": "DATE"
+      },
+      {
+        "start": 939,
+        "end": 951,
+        "text": "Luka Kolaric",
+        "type": "PERSON"
+      },
+      {
+        "start": 960,
+        "end": 968,
+        "text": "Pratteln",
+        "type": "CITY"
+      },
+      {
+        "start": 990,
+        "end": 998,
+        "text": "Pratteln",
+        "type": "CITY"
+      },
+      {
+        "start": 1000,
+        "end": 1013,
+        "text": "20. Juli 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 1014,
+        "end": 1030,
+        "text": "Snjezana Kolaric",
+        "type": "PERSON"
+      },
+      {
+        "start": 1070,
+        "end": 1082,
+        "text": "6. Juli 2026",
+        "type": "DATE"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "name": "train-g-189",
+  "description": "Food courier on e-bike in Zug, French-speaking Senegalese worker writes in French to a counselling centre, Logistik, French. Written by hand, all data is fictional.",
+  "documents": [
+    "Bonjour Madame Meyer-Ndiaye,\n\nJe m'appelle Ousmane Faye, je suis livreur à vélo pour la société Pédale Zoug Express Sàrl à Zug depuis avril. On me paie 5 francs par livraison, sans salaire horaire. Les jours de pluie, je fais parfois seulement 6 livraisons en 5 heures, donc 30 francs.\n\nLe patron, M. Florian Schwerzmann, dit que je suis indépendant, mais je dois porter la veste de la société et accepter toutes les commandes. Je n'ai jamais reçu de fiche de salaire.\n\nMon numéro: 078 903 26 15. Je parle aussi wolof, un peu allemand.\n\nMerci beaucoup,\nOusmane"
+  ],
+  "expected": [
+    {
+      "text": "Meyer-Ndiaye",
+      "type": "PERSON"
+    },
+    {
+      "text": "Ousmane Faye",
+      "type": "PERSON"
+    },
+    {
+      "text": "Pédale Zoug Express Sàrl",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Zug",
+      "type": "CITY"
+    },
+    {
+      "text": "5 francs",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "30 francs",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Florian Schwerzmann",
+      "type": "PERSON"
+    },
+    {
+      "text": "078 903 26 15",
+      "type": "PHONE"
+    },
+    {
+      "text": "Ousmane",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 15,
+        "end": 27,
+        "text": "Meyer-Ndiaye",
+        "type": "PERSON"
+      },
+      {
+        "start": 43,
+        "end": 55,
+        "text": "Ousmane Faye",
+        "type": "PERSON"
+      },
+      {
+        "start": 96,
+        "end": 120,
+        "text": "Pédale Zoug Express Sàrl",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 123,
+        "end": 126,
+        "text": "Zug",
+        "type": "CITY"
+      },
+      {
+        "start": 152,
+        "end": 160,
+        "text": "5 francs",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 275,
+        "end": 284,
+        "text": "30 francs",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 301,
+        "end": 320,
+        "text": "Florian Schwerzmann",
+        "type": "PERSON"
+      },
+      {
+        "start": 482,
+        "end": 495,
+        "text": "078 903 26 15",
+        "type": "PHONE"
+      },
+      {
+        "start": 553,
+        "end": 560,
+        "text": "Ousmane",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,178 @@
+{
+  "name": "train-a-174",
+  "description": "Head waiter threatened with invalid non-compete clause, e-mail, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "Von: Florian Weidmann <f.weidmann@example.de>\nAn: rechtsberatung@unia-sh.example.ch\nDatum: 14.04.2025\nBetreff: Konkurrenzverbot?\n\nGuten Tag\n\nIch bin Chef de Service im Restaurant Güterhof in Schaffhausen (Güterhof Gastro AG) und habe auf Ende Juni gekündigt, weil ich eine Stelle im Hotel Bahnhof in Schaffhausen bekommen habe. Mein Chef, Herr Urs Meyer-Tobler, sagt nun, im Vertrag stehe ein Konkurrenzverbot: zwei Jahre keine Arbeit in der Gastronomie im Kanton, sonst Konventionalstrafe CHF 20'000.–.\n\nIch habe als Chef de Service keine Einsicht in Lieferanten oder Kalkulation, nur in die Reservationen. Die Gäste kommen wegen der Küche, nicht wegen mir.\n\nIst das gültig? Ich bin deutscher Staatsbürger, seit 2021 in der Schweiz, Ausweis B.\n\nFreundliche Grüsse\nFlorian Weidmann",
+    "Antwort Unia, 16.04.2025: Ein Konkurrenzverbot ist nur verbindlich, wenn Einblick in den Kundenkreis oder Geschäftsgeheimnisse besteht und deren Verwendung den Arbeitgeber erheblich schädigen könnte. Bei einem Servicechef, dessen Gäste wegen des Betriebs kommen, ist das in der Regel nicht der Fall; zwei Jahre im ganzen Kanton wären zudem übermässig. Wir empfehlen, die Stelle anzutreten. Gerne Vertrag zur Prüfung schicken. Gruss, Jana Hofer"
+  ],
+  "expected": [
+    {
+      "text": "Florian Weidmann",
+      "type": "PERSON"
+    },
+    {
+      "text": "f.weidmann@example.de",
+      "type": "EMAIL"
+    },
+    {
+      "text": "rechtsberatung@unia-sh.example.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "14.04.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Restaurant Güterhof",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Schaffhausen",
+      "type": "CITY"
+    },
+    {
+      "text": "Güterhof Gastro AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Hotel Bahnhof",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Urs Meyer-Tobler",
+      "type": "PERSON"
+    },
+    {
+      "text": "CHF 20'000.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "deutscher",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Schweiz",
+      "type": "COUNTRY"
+    },
+    {
+      "text": "Unia",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "16.04.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Jana Hofer",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 5,
+        "end": 21,
+        "text": "Florian Weidmann",
+        "type": "PERSON"
+      },
+      {
+        "start": 23,
+        "end": 44,
+        "text": "f.weidmann@example.de",
+        "type": "EMAIL"
+      },
+      {
+        "start": 50,
+        "end": 83,
+        "text": "rechtsberatung@unia-sh.example.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 91,
+        "end": 101,
+        "text": "14.04.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 168,
+        "end": 187,
+        "text": "Restaurant Güterhof",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 191,
+        "end": 203,
+        "text": "Schaffhausen",
+        "type": "CITY"
+      },
+      {
+        "start": 205,
+        "end": 223,
+        "text": "Güterhof Gastro AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 283,
+        "end": 296,
+        "text": "Hotel Bahnhof",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 300,
+        "end": 312,
+        "text": "Schaffhausen",
+        "type": "CITY"
+      },
+      {
+        "start": 344,
+        "end": 360,
+        "text": "Urs Meyer-Tobler",
+        "type": "PERSON"
+      },
+      {
+        "start": 490,
+        "end": 502,
+        "text": "CHF 20'000.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 684,
+        "end": 693,
+        "text": "deutscher",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 725,
+        "end": 732,
+        "text": "Schweiz",
+        "type": "COUNTRY"
+      },
+      {
+        "start": 765,
+        "end": 781,
+        "text": "Florian Weidmann",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 8,
+        "end": 12,
+        "text": "Unia",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 14,
+        "end": 24,
+        "text": "16.04.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 433,
+        "end": 443,
+        "text": "Jana Hofer",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

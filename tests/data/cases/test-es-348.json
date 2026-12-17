@@ -1,0 +1,129 @@
+{
+  "name": "test-es-348",
+  "description": "Placement agency recruits carers in Spain with misleading ad, counsellor e-mail to authority, care work, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "De: asesoria.hogar@kath-zug.ch\nPara: Amt für Wirtschaft und Arbeit des Kantons Zug\nFecha: 17.06.2025\nAsunto: Indicio – agencia de colocación sin autorización\n\nEstimadas señoras y señores:\n\nen las últimas semanas nos han consultado cuatro cuidadoras de Andalucía reclutadas por la agencia Cuidados Alpinos S.L., con sede en Málaga, que anuncia «trabajo en Suiza, 4.000 euros netos». En Suiza las mujeres trabajan después para hogares en Baar y Cham y cobran mucho menos. Por lo que sabemos, la agencia no tiene autorización de colocación transfronteriza.\n\nUna de ellas, la Sra. Remedios Carrasco Utrera, está dispuesta a declarar.\n\nSaludos cordiales,\nInmaculada Peñalver\nServicio de asesoría para trabajadoras del hogar"
+  ],
+  "expected": [
+    {
+      "text": "asesoria.hogar@kath-zug.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "Amt für Wirtschaft und Arbeit des Kantons Zug",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "17.06.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Cuidados Alpinos S.L.",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Málaga",
+      "type": "CITY"
+    },
+    {
+      "text": "Suiza",
+      "type": "COUNTRY"
+    },
+    {
+      "text": "4.000 euros",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Baar",
+      "type": "CITY"
+    },
+    {
+      "text": "Cham",
+      "type": "CITY"
+    },
+    {
+      "text": "Remedios Carrasco Utrera",
+      "type": "PERSON"
+    },
+    {
+      "text": "Inmaculada Peñalver",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 4,
+        "end": 30,
+        "text": "asesoria.hogar@kath-zug.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 37,
+        "end": 82,
+        "text": "Amt für Wirtschaft und Arbeit des Kantons Zug",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 90,
+        "end": 100,
+        "text": "17.06.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 288,
+        "end": 309,
+        "text": "Cuidados Alpinos S.L.",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 323,
+        "end": 329,
+        "text": "Málaga",
+        "type": "CITY"
+      },
+      {
+        "start": 355,
+        "end": 360,
+        "text": "Suiza",
+        "type": "COUNTRY"
+      },
+      {
+        "start": 362,
+        "end": 373,
+        "text": "4.000 euros",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 385,
+        "end": 390,
+        "text": "Suiza",
+        "type": "COUNTRY"
+      },
+      {
+        "start": 436,
+        "end": 440,
+        "text": "Baar",
+        "type": "CITY"
+      },
+      {
+        "start": 443,
+        "end": 447,
+        "text": "Cham",
+        "type": "CITY"
+      },
+      {
+        "start": 577,
+        "end": 601,
+        "text": "Remedios Carrasco Utrera",
+        "type": "PERSON"
+      },
+      {
+        "start": 650,
+        "end": 669,
+        "text": "Inmaculada Peñalver",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,226 @@
+{
+  "name": "test-b-050",
+  "description": "Compensation office confirms a 'self-employed' van driver is an employee, decision letter and union note, Logistik, Bern-Bümpliz. Written by hand, all data is fictional.",
+  "documents": [
+    "Ausgleichskasse des Kantons Bern\nAbteilung Beiträge\n\nHerrn Gernot Pichler\nKeltenstrasse 98\n3018 Bern\n\nBern, 22. Juli 2026\nIhr Zeichen: Statusabklärung, unser Zeichen BEI-26-55871\n\nBeitragsrechtliche Qualifikation Ihrer Tätigkeit für die Zack Zustellservice GmbH\n\nSehr geehrter Herr Pichler\n\nGestützt auf Ihre Angaben und die Unterlagen der Zack Zustellservice GmbH qualifizieren wir Ihre Tätigkeit als Kurierfahrer seit dem 1. November 2024 als unselbständige Erwerbstätigkeit. Massgebend sind insbesondere die Weisungsgebundenheit bezüglich Touren und Arbeitszeiten, das fehlende Unternehmerrisiko und die Eingliederung in die Betriebsorganisation.\n\nDie Zack Zustellservice GmbH wird als Arbeitgeberin für die paritätischen Beiträge auf den ausbezahlten Entgelten erfasst. Gegen diese Verfügung kann innert 30 Tagen Einsprache erhoben werden.\n\nFreundliche Grüsse\nAusgleichskasse des Kantons Bern",
+    "Notiz Unia Bern, 28.07.2026: Gernot (Österreicher, aus Graz) bringt die Verfügung. Jetzt Lohnforderung stellen: Ferienentschädigung, Spesen für Privatfahrzeug (er fährt mit eigenem Caddy), Rückforderung der «Systemgebühr» von Fr. 149.– pro Monat, die Zack ihm abgezogen hat. Kontakt Zack: Geschäftsführerin Melanie Hadorn."
+  ],
+  "expected": [
+    {
+      "text": "Ausgleichskasse des Kantons Bern",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "Gernot Pichler",
+      "type": "PERSON"
+    },
+    {
+      "text": "Keltenstrasse 98",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "3018",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Bern",
+      "type": "CITY"
+    },
+    {
+      "text": "22. Juli 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "BEI-26-55871",
+      "type": "CASE_NUMBER"
+    },
+    {
+      "text": "Zack Zustellservice GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Pichler",
+      "type": "PERSON"
+    },
+    {
+      "text": "1. November 2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Unia Bern",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "28.07.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Gernot",
+      "type": "PERSON"
+    },
+    {
+      "text": "Österreicher",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Graz",
+      "type": "CITY"
+    },
+    {
+      "text": "Fr. 149.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Zack",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Melanie Hadorn",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 32,
+        "text": "Ausgleichskasse des Kantons Bern",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 59,
+        "end": 73,
+        "text": "Gernot Pichler",
+        "type": "PERSON"
+      },
+      {
+        "start": 74,
+        "end": 90,
+        "text": "Keltenstrasse 98",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 91,
+        "end": 95,
+        "text": "3018",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 96,
+        "end": 100,
+        "text": "Bern",
+        "type": "CITY"
+      },
+      {
+        "start": 102,
+        "end": 106,
+        "text": "Bern",
+        "type": "CITY"
+      },
+      {
+        "start": 108,
+        "end": 121,
+        "text": "22. Juli 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 166,
+        "end": 178,
+        "text": "BEI-26-55871",
+        "type": "CASE_NUMBER"
+      },
+      {
+        "start": 237,
+        "end": 261,
+        "text": "Zack Zustellservice GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 282,
+        "end": 289,
+        "text": "Pichler",
+        "type": "PERSON"
+      },
+      {
+        "start": 340,
+        "end": 364,
+        "text": "Zack Zustellservice GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 424,
+        "end": 440,
+        "text": "1. November 2024",
+        "type": "DATE"
+      },
+      {
+        "start": 655,
+        "end": 679,
+        "text": "Zack Zustellservice GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 864,
+        "end": 896,
+        "text": "Ausgleichskasse des Kantons Bern",
+        "type": "GOVERNMENT_AGENCY"
+      }
+    ],
+    [
+      {
+        "start": 6,
+        "end": 15,
+        "text": "Unia Bern",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 17,
+        "end": 27,
+        "text": "28.07.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 29,
+        "end": 35,
+        "text": "Gernot",
+        "type": "PERSON"
+      },
+      {
+        "start": 37,
+        "end": 49,
+        "text": "Österreicher",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 55,
+        "end": 59,
+        "text": "Graz",
+        "type": "CITY"
+      },
+      {
+        "start": 226,
+        "end": 235,
+        "text": "Fr. 149.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 251,
+        "end": 255,
+        "text": "Zack",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 283,
+        "end": 287,
+        "text": "Zack",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 307,
+        "end": 321,
+        "text": "Melanie Hadorn",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

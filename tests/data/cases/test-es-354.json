@@ -1,0 +1,73 @@
+{
+  "name": "test-es-354",
+  "description": "Short SMS from a roofer about a fall at work, Spanish, construction. Written by hand, all data is fictional.",
+  "documents": [
+    "Hola Sra. Kuster, soy Jhonatan Pinargote. Me cai del andamio ayer en la obra de Hinwil, me rompi la muñeca. El jefe de Dachdecker Fehr GmbH dice que no avise a la Suva todavia. Que hago? 076 309 81 55"
+  ],
+  "expected": [
+    {
+      "text": "Kuster",
+      "type": "PERSON"
+    },
+    {
+      "text": "Jhonatan Pinargote",
+      "type": "PERSON"
+    },
+    {
+      "text": "Hinwil",
+      "type": "CITY"
+    },
+    {
+      "text": "Dachdecker Fehr GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Suva",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "076 309 81 55",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 10,
+        "end": 16,
+        "text": "Kuster",
+        "type": "PERSON"
+      },
+      {
+        "start": 22,
+        "end": 40,
+        "text": "Jhonatan Pinargote",
+        "type": "PERSON"
+      },
+      {
+        "start": 80,
+        "end": 86,
+        "text": "Hinwil",
+        "type": "CITY"
+      },
+      {
+        "start": 119,
+        "end": 139,
+        "text": "Dachdecker Fehr GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 163,
+        "end": 167,
+        "text": "Suva",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 187,
+        "end": 200,
+        "text": "076 309 81 55",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

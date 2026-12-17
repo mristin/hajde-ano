@@ -1,0 +1,149 @@
+{
+  "name": "test-a-031",
+  "description": "Hourly-paid cleaner never received holiday pay, Reinigung. Written by hand, all data is fictional.",
+  "documents": [
+    "Notiz Erstberatung, 08.04.2026\n\nRosa Frei (Schweizerin, 52) putzt seit acht Jahren im Stundenlohn für die Reinigung Bär GmbH in Uster, zuletzt Treppenhäuser in Nänikon und Greifensee. Inhaber ist Ernst Bär, ihr direkter Vorgesetzter dessen Schwiegersohn, Herr Wolf.\n\nAuf keiner Abrechnung ist ein Ferienzuschlag ausgewiesen. Als sie nachfragte, meinte Wolf, das sei «im Stundenlohn von Fr. 23.40 schon drin». Im Vertrag steht davon nichts. Unter den Kolleginnen heisst es, Bär habe das «schon immer so gemacht».\n\nFrau Frei will vorerst nicht kündigen, möchte aber wissen, was ihr zusteht. Grobe Schätzung für die letzten fünf Jahre: rund CHF 7'800. Hinweis an sie: Verjährung nach fünf Jahren, also bald schriftlich einfordern."
+  ],
+  "expected": [
+    {
+      "text": "08.04.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Rosa Frei",
+      "type": "PERSON"
+    },
+    {
+      "text": "Schweizerin",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Reinigung Bär GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Uster",
+      "type": "CITY"
+    },
+    {
+      "text": "Nänikon",
+      "type": "CITY"
+    },
+    {
+      "text": "Greifensee",
+      "type": "CITY"
+    },
+    {
+      "text": "Ernst Bär",
+      "type": "PERSON"
+    },
+    {
+      "text": "Wolf",
+      "type": "PERSON"
+    },
+    {
+      "text": "Fr. 23.40",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Bär",
+      "type": "PERSON"
+    },
+    {
+      "text": "Frei",
+      "type": "PERSON"
+    },
+    {
+      "text": "CHF 7'800",
+      "type": "AMOUNT"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 20,
+        "end": 30,
+        "text": "08.04.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 32,
+        "end": 41,
+        "text": "Rosa Frei",
+        "type": "PERSON"
+      },
+      {
+        "start": 43,
+        "end": 54,
+        "text": "Schweizerin",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 106,
+        "end": 124,
+        "text": "Reinigung Bär GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 128,
+        "end": 133,
+        "text": "Uster",
+        "type": "CITY"
+      },
+      {
+        "start": 160,
+        "end": 167,
+        "text": "Nänikon",
+        "type": "CITY"
+      },
+      {
+        "start": 172,
+        "end": 182,
+        "text": "Greifensee",
+        "type": "CITY"
+      },
+      {
+        "start": 196,
+        "end": 205,
+        "text": "Ernst Bär",
+        "type": "PERSON"
+      },
+      {
+        "start": 260,
+        "end": 264,
+        "text": "Wolf",
+        "type": "PERSON"
+      },
+      {
+        "start": 352,
+        "end": 356,
+        "text": "Wolf",
+        "type": "PERSON"
+      },
+      {
+        "start": 386,
+        "end": 395,
+        "text": "Fr. 23.40",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 473,
+        "end": 476,
+        "text": "Bär",
+        "type": "PERSON"
+      },
+      {
+        "start": 518,
+        "end": 522,
+        "text": "Frei",
+        "type": "PERSON"
+      },
+      {
+        "start": 638,
+        "end": 647,
+        "text": "CHF 7'800",
+        "type": "AMOUNT"
+      }
+    ]
+  ]
+}

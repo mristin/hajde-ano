@@ -1,0 +1,123 @@
+{
+  "name": "test-es-066",
+  "description": "Hours sheet manipulation by supervisor, file note, Reinigung, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Nota interna, Syna Sankt Gallen, 25.06.2024 – J. Dalmau\n\nLa Sra. Kenia Rosario Batista trae fotos de su hoja de horas de mayo: ella anotó 132 horas; la hoja que entregó la jefa de objeto, Sra. Marlies Thür, a la oficina de Ostschweiz Hauswartung AG pone 104. Se ven tachaduras. Según la Sra. Rosario otras compañeras (Dilcia, Angélica) han notado lo mismo.\n\nA reclamar: 28 horas x CHF 21.60 = CHF 604.80 más suplemento de vacaciones. Pedir a la empresa el registro electrónico del sistema de fichaje (app «TimeTap»)."
+  ],
+  "expected": [
+    {
+      "text": "Syna Sankt Gallen",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "25.06.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "J. Dalmau",
+      "type": "PERSON"
+    },
+    {
+      "text": "Kenia Rosario Batista",
+      "type": "PERSON"
+    },
+    {
+      "text": "Marlies Thür",
+      "type": "PERSON"
+    },
+    {
+      "text": "Ostschweiz Hauswartung AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Rosario",
+      "type": "PERSON"
+    },
+    {
+      "text": "Dilcia",
+      "type": "PERSON"
+    },
+    {
+      "text": "Angélica",
+      "type": "PERSON"
+    },
+    {
+      "text": "CHF 21.60",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 604.80",
+      "type": "AMOUNT"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 14,
+        "end": 31,
+        "text": "Syna Sankt Gallen",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 33,
+        "end": 43,
+        "text": "25.06.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 46,
+        "end": 55,
+        "text": "J. Dalmau",
+        "type": "PERSON"
+      },
+      {
+        "start": 65,
+        "end": 86,
+        "text": "Kenia Rosario Batista",
+        "type": "PERSON"
+      },
+      {
+        "start": 193,
+        "end": 205,
+        "text": "Marlies Thür",
+        "type": "PERSON"
+      },
+      {
+        "start": 223,
+        "end": 248,
+        "text": "Ostschweiz Hauswartung AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 292,
+        "end": 299,
+        "text": "Rosario",
+        "type": "PERSON"
+      },
+      {
+        "start": 318,
+        "end": 324,
+        "text": "Dilcia",
+        "type": "PERSON"
+      },
+      {
+        "start": 326,
+        "end": 334,
+        "text": "Angélica",
+        "type": "PERSON"
+      },
+      {
+        "start": 381,
+        "end": 390,
+        "text": "CHF 21.60",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 393,
+        "end": 403,
+        "text": "CHF 604.80",
+        "type": "AMOUNT"
+      }
+    ]
+  ]
+}

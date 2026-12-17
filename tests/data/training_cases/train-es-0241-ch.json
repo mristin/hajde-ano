@@ -1,0 +1,83 @@
+{
+  "name": "train-es-0241-ch",
+  "description": "SMS from a hotel housekeeper to her counsellor about being pressured to return early after surgery, Gastro, Spanish. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "Hola Sra. Bachmann-Ortega, soy Dulce Maria Peralta del Hotel Säntisblick Appenzell. La gobernanta Frau Inauen me llamó 3 veces hoy, quiere que vuelva el 20.10. aunque el médico me dio baja hasta el 03.11. Dice que si no vengo pierdo la temporada de invierno. Qué hago?? 076 455 02 19"
+  ],
+  "expected": [
+    {
+      "text": "Bachmann-Ortega",
+      "type": "PERSON"
+    },
+    {
+      "text": "Dulce Maria Peralta",
+      "type": "PERSON"
+    },
+    {
+      "text": "Hotel Säntisblick Appenzell",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Inauen",
+      "type": "PERSON"
+    },
+    {
+      "text": "20.10.",
+      "type": "DATE"
+    },
+    {
+      "text": "03.11.",
+      "type": "DATE"
+    },
+    {
+      "text": "076 455 02 19",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 10,
+        "end": 25,
+        "text": "Bachmann-Ortega",
+        "type": "PERSON"
+      },
+      {
+        "start": 31,
+        "end": 50,
+        "text": "Dulce Maria Peralta",
+        "type": "PERSON"
+      },
+      {
+        "start": 55,
+        "end": 82,
+        "text": "Hotel Säntisblick Appenzell",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 103,
+        "end": 109,
+        "text": "Inauen",
+        "type": "PERSON"
+      },
+      {
+        "start": 153,
+        "end": 159,
+        "text": "20.10.",
+        "type": "DATE"
+      },
+      {
+        "start": 198,
+        "end": 204,
+        "text": "03.11.",
+        "type": "DATE"
+      },
+      {
+        "start": 270,
+        "end": 283,
+        "text": "076 455 02 19",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

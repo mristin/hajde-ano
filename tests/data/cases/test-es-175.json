@@ -1,0 +1,85 @@
+{
+  "name": "test-es-175",
+  "description": "Chat about a landlord-employer who changed the lock of a room, Reinigung, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "yesica: jose me cambiaron la cerradura de la pieza!! todas mis cosas adentro. el señor Hug dice que hasta que pague los 300 francos no me abre. que hago\njose: eso no puede hacer!! llama a la policía ahora mismo y mañana llama a Ivonne de la Unia\nyesica: ok. tengo miedo que me bote del trabajo tambien"
+  ],
+  "expected": [
+    {
+      "text": "yesica",
+      "type": "PERSON"
+    },
+    {
+      "text": "jose",
+      "type": "PERSON"
+    },
+    {
+      "text": "Hug",
+      "type": "PERSON"
+    },
+    {
+      "text": "300 francos",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Ivonne",
+      "type": "PERSON"
+    },
+    {
+      "text": "Unia",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 6,
+        "text": "yesica",
+        "type": "PERSON"
+      },
+      {
+        "start": 8,
+        "end": 12,
+        "text": "jose",
+        "type": "PERSON"
+      },
+      {
+        "start": 87,
+        "end": 90,
+        "text": "Hug",
+        "type": "PERSON"
+      },
+      {
+        "start": 120,
+        "end": 131,
+        "text": "300 francos",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 153,
+        "end": 157,
+        "text": "jose",
+        "type": "PERSON"
+      },
+      {
+        "start": 228,
+        "end": 234,
+        "text": "Ivonne",
+        "type": "PERSON"
+      },
+      {
+        "start": 241,
+        "end": 245,
+        "text": "Unia",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 246,
+        "end": 252,
+        "text": "yesica",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

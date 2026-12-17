@@ -1,0 +1,111 @@
+{
+  "name": "train-g-014",
+  "description": "Short SMS exchange between two delivery drivers about unpaid Saturday, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "Renato: bisch du au am samstig gfahre für dä Hofer?\nIlir: ja 7 bis 15 uhr, Liestal und Sissach\nRenato: er seit samstig isch freiwillig und zahlt nüt 😡\nIlir: ich han schriftlich 120 fr versproche becho, han no d sms vo ihm\nRenato: schick mir die bitte, ich gang mit em Marco am mäntig zur Unia"
+  ],
+  "expected": [
+    {
+      "text": "Renato",
+      "type": "PERSON"
+    },
+    {
+      "text": "Hofer",
+      "type": "PERSON"
+    },
+    {
+      "text": "Ilir",
+      "type": "PERSON"
+    },
+    {
+      "text": "Liestal",
+      "type": "CITY"
+    },
+    {
+      "text": "Sissach",
+      "type": "CITY"
+    },
+    {
+      "text": "120 fr",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Marco",
+      "type": "PERSON"
+    },
+    {
+      "text": "Unia",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 6,
+        "text": "Renato",
+        "type": "PERSON"
+      },
+      {
+        "start": 45,
+        "end": 50,
+        "text": "Hofer",
+        "type": "PERSON"
+      },
+      {
+        "start": 52,
+        "end": 56,
+        "text": "Ilir",
+        "type": "PERSON"
+      },
+      {
+        "start": 75,
+        "end": 82,
+        "text": "Liestal",
+        "type": "CITY"
+      },
+      {
+        "start": 87,
+        "end": 94,
+        "text": "Sissach",
+        "type": "CITY"
+      },
+      {
+        "start": 95,
+        "end": 101,
+        "text": "Renato",
+        "type": "PERSON"
+      },
+      {
+        "start": 151,
+        "end": 155,
+        "text": "Ilir",
+        "type": "PERSON"
+      },
+      {
+        "start": 177,
+        "end": 183,
+        "text": "120 fr",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 222,
+        "end": 228,
+        "text": "Renato",
+        "type": "PERSON"
+      },
+      {
+        "start": 268,
+        "end": 273,
+        "text": "Marco",
+        "type": "PERSON"
+      },
+      {
+        "start": 288,
+        "end": 292,
+        "text": "Unia",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

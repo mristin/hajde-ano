@@ -1,0 +1,177 @@
+{
+  "name": "train-k-099",
+  "description": "Request to correct a reference letter that mentions pregnancy absences, family-run hotel, Gastro and housekeeping. Written by hand, all data is fictional.",
+  "documents": [
+    "Einschreiben\n\nHotel Rhonegarten\nFamilie Imboden\nKantonsstrasse 9\n3930 Visp\n\nBrig, 3. März 2026\n\nBerichtigung Arbeitszeugnis – Frau Pemba Lhamu Gurung\n\nSehr geehrte Damen und Herren\n\nFrau Pemba Lhamu Gurung war vom 1. Mai 2022 bis 31. Januar 2026 als Etagengouvernante in Ihrem Hotel tätig. Im Arbeitszeugnis vom 31. Januar 2026 steht der Satz: «Aufgrund ihrer Schwangerschaft fiel Frau Gurung im Jahr 2025 mehrere Monate aus.»\n\nDer Hinweis auf eine Schwangerschaft gehört nicht in ein Arbeitszeugnis; er erschwert die Stellensuche und verstösst gegen das Wohlwollensgebot. Wir ersuchen die Familie Imboden, den Satz zu streichen und Frau Gurung bis 17. März 2026 ein berichtigtes Zeugnis zuzustellen.\n\nFreundliche Grüsse\nUnia Oberwallis\nBeat Zenhäusern"
+  ],
+  "expected": [
+    {
+      "text": "Hotel Rhonegarten",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Imboden",
+      "type": "FAMILY"
+    },
+    {
+      "text": "Kantonsstrasse 9",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "3930",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Visp",
+      "type": "CITY"
+    },
+    {
+      "text": "Brig",
+      "type": "CITY"
+    },
+    {
+      "text": "3. März 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Pemba Lhamu Gurung",
+      "type": "PERSON"
+    },
+    {
+      "text": "1. Mai 2022",
+      "type": "DATE"
+    },
+    {
+      "text": "31. Januar 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Gurung",
+      "type": "PERSON"
+    },
+    {
+      "text": "17. März 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Unia Oberwallis",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Beat Zenhäusern",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 14,
+        "end": 31,
+        "text": "Hotel Rhonegarten",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 40,
+        "end": 47,
+        "text": "Imboden",
+        "type": "FAMILY"
+      },
+      {
+        "start": 48,
+        "end": 64,
+        "text": "Kantonsstrasse 9",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 65,
+        "end": 69,
+        "text": "3930",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 70,
+        "end": 74,
+        "text": "Visp",
+        "type": "CITY"
+      },
+      {
+        "start": 76,
+        "end": 80,
+        "text": "Brig",
+        "type": "CITY"
+      },
+      {
+        "start": 82,
+        "end": 94,
+        "text": "3. März 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 131,
+        "end": 149,
+        "text": "Pemba Lhamu Gurung",
+        "type": "PERSON"
+      },
+      {
+        "start": 187,
+        "end": 205,
+        "text": "Pemba Lhamu Gurung",
+        "type": "PERSON"
+      },
+      {
+        "start": 214,
+        "end": 225,
+        "text": "1. Mai 2022",
+        "type": "DATE"
+      },
+      {
+        "start": 230,
+        "end": 245,
+        "text": "31. Januar 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 312,
+        "end": 327,
+        "text": "31. Januar 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 386,
+        "end": 392,
+        "text": "Gurung",
+        "type": "PERSON"
+      },
+      {
+        "start": 598,
+        "end": 605,
+        "text": "Imboden",
+        "type": "FAMILY"
+      },
+      {
+        "start": 638,
+        "end": 644,
+        "text": "Gurung",
+        "type": "PERSON"
+      },
+      {
+        "start": 649,
+        "end": 662,
+        "text": "17. März 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 721,
+        "end": 736,
+        "text": "Unia Oberwallis",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 737,
+        "end": 752,
+        "text": "Beat Zenhäusern",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

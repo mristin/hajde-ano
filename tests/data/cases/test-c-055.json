@@ -1,0 +1,73 @@
+{
+  "name": "test-c-055",
+  "description": "Coded negative reference letter for a deputy dispatcher, Logistik, Interlaken. Written by hand, all data is fictional.",
+  "documents": [
+    "Guten Tag Herr Michel\n\nIch habe das Arbeitszeugnis von der Oberland Paket & Kurier AG bekommen. Dort steht: „Er bemühte sich, die ihm übertragenen Aufgaben zu erledigen.“ Über meine Arbeit als Stellvertreter vom Disponenten steht nichts. Ich bin 2 Jahre ohne einen Unfall gefahren und habe die neuen Kollegen eingeführt, auch Herr Gyger kann das bestätigen.\nBitte korrigieren Sie das Zeugnis wie mein Vorschlag im Anhang. Ich brauche es für meine Bewerbung bei der Post.\n\nMit freundlichen Grüssen\nDmytro Yaremchuk\nInterlaken"
+  ],
+  "expected": [
+    {
+      "text": "Michel",
+      "type": "PERSON"
+    },
+    {
+      "text": "Oberland Paket & Kurier AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Gyger",
+      "type": "PERSON"
+    },
+    {
+      "text": "Post",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Dmytro Yaremchuk",
+      "type": "PERSON"
+    },
+    {
+      "text": "Interlaken",
+      "type": "CITY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 15,
+        "end": 21,
+        "text": "Michel",
+        "type": "PERSON"
+      },
+      {
+        "start": 59,
+        "end": 85,
+        "text": "Oberland Paket & Kurier AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 331,
+        "end": 336,
+        "text": "Gyger",
+        "type": "PERSON"
+      },
+      {
+        "start": 465,
+        "end": 469,
+        "text": "Post",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 497,
+        "end": 513,
+        "text": "Dmytro Yaremchuk",
+        "type": "PERSON"
+      },
+      {
+        "start": 514,
+        "end": 524,
+        "text": "Interlaken",
+        "type": "CITY"
+      }
+    ]
+  ]
+}

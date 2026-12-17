@@ -1,0 +1,63 @@
+{
+  "name": "train-o-092",
+  "description": "SMS from a hotel housekeeper about an unannounced room inspection and extra charges, Reinigung. Written by hand, all data is fictional.",
+  "documents": [
+    "Guten Tag Frau Ammann, hier ist Sabitha aus dem Personalhaus vom Waldhotel Sonnmatt. Heute hat Chef ohne fragen mein Zimmer aufgemacht und gesagt ich muss Fr. 45.– bezahlen für Wasserkocher, wegen Strom. Ist das normal? Lg Sabitha Ramanathan"
+  ],
+  "expected": [
+    {
+      "text": "Ammann",
+      "type": "PERSON"
+    },
+    {
+      "text": "Sabitha",
+      "type": "PERSON"
+    },
+    {
+      "text": "Waldhotel Sonnmatt",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Fr. 45.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Sabitha Ramanathan",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 15,
+        "end": 21,
+        "text": "Ammann",
+        "type": "PERSON"
+      },
+      {
+        "start": 32,
+        "end": 39,
+        "text": "Sabitha",
+        "type": "PERSON"
+      },
+      {
+        "start": 65,
+        "end": 83,
+        "text": "Waldhotel Sonnmatt",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 155,
+        "end": 163,
+        "text": "Fr. 45.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 223,
+        "end": 241,
+        "text": "Sabitha Ramanathan",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

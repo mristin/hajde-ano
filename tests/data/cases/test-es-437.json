@@ -1,0 +1,113 @@
+{
+  "name": "test-es-437",
+  "description": "Conciliation hearing minutes about overtime of a temp chef, gastro, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Resumen en español del acta de la audiencia de conciliación\nFriedensrichteramt Kreise 4 und 5 Zürich, 28.04.2025, expediente FV250311\n\nDemandante: Sr. Hernán Altamirano Viale, cocinero\nDemandada: Gastrojob Partner AG\n\nEl demandante reclama CHF 3'940.– por 98 horas extra en el Restaurant Langstrasse Kantine entre agosto y noviembre de 2024. La demandada, representada por la Sra. Larissa Odermatt, alega que las horas no fueron autorizadas por el cliente.\n\nAcuerdo: la demandada paga CHF 2'800.– netos de todo cargo hasta el 30.05.2025. Con esto las partes se declaran saldadas."
+  ],
+  "expected": [
+    {
+      "text": "Friedensrichteramt Kreise 4 und 5 Zürich",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "28.04.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "FV250311",
+      "type": "CASE_NUMBER"
+    },
+    {
+      "text": "Hernán Altamirano Viale",
+      "type": "PERSON"
+    },
+    {
+      "text": "Gastrojob Partner AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "CHF 3'940.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Restaurant Langstrasse Kantine",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Larissa Odermatt",
+      "type": "PERSON"
+    },
+    {
+      "text": "CHF 2'800.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "30.05.2025",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 60,
+        "end": 100,
+        "text": "Friedensrichteramt Kreise 4 und 5 Zürich",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 102,
+        "end": 112,
+        "text": "28.04.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 125,
+        "end": 133,
+        "text": "FV250311",
+        "type": "CASE_NUMBER"
+      },
+      {
+        "start": 151,
+        "end": 174,
+        "text": "Hernán Altamirano Viale",
+        "type": "PERSON"
+      },
+      {
+        "start": 196,
+        "end": 216,
+        "text": "Gastrojob Partner AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 240,
+        "end": 251,
+        "text": "CHF 3'940.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 277,
+        "end": 307,
+        "text": "Restaurant Langstrasse Kantine",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 381,
+        "end": 397,
+        "text": "Larissa Odermatt",
+        "type": "PERSON"
+      },
+      {
+        "start": 485,
+        "end": 496,
+        "text": "CHF 2'800.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 526,
+        "end": 536,
+        "text": "30.05.2025",
+        "type": "DATE"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "name": "test-en-140",
+  "description": "WhatsApp of a parcel driver asked to pay for stolen parcels, misspelled boss name, Logistik, English. Written by hand, all data is fictional.",
+  "documents": [
+    "Hi Daniela, sorry to write on sunday. the boss mr hofsteter says i must pay for the parcels that got stolen from the van in Bülach, 3 parcels, CHF 340. i locked the van, only 2 min at the door. is that legal?? – Samwel"
+  ],
+  "expected": [
+    {
+      "text": "Daniela",
+      "type": "PERSON"
+    },
+    {
+      "text": "hofsteter",
+      "type": "PERSON"
+    },
+    {
+      "text": "Bülach",
+      "type": "CITY"
+    },
+    {
+      "text": "CHF 340",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Samwel",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 3,
+        "end": 10,
+        "text": "Daniela",
+        "type": "PERSON"
+      },
+      {
+        "start": 50,
+        "end": 59,
+        "text": "hofsteter",
+        "type": "PERSON"
+      },
+      {
+        "start": 124,
+        "end": 130,
+        "text": "Bülach",
+        "type": "CITY"
+      },
+      {
+        "start": 143,
+        "end": 150,
+        "text": "CHF 340",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 212,
+        "end": 218,
+        "text": "Samwel",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

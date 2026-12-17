@@ -1,0 +1,319 @@
+{
+  "name": "train-b-119",
+  "description": "Bike courier's expenses unpaid, two reminders and a dismissive reply calling him self-employed, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "Moritz Engel\nMoserstrasse 14\n3014 Bern\n\nKurierwerk Bern GmbH\nz. H. Herrn Dominik Leuthold\nWylerstrasse 90\n3014 Bern\n\nBern, 5. Oktober 2026\n\nMahnung – Spesen und Velopauschale August 2026\n\nSehr geehrter Herr Leuthold\n\nFür den Monat August 2026 schulden Sie mir die vereinbarte Velopauschale von Fr. 150.– sowie Handyspesen von Fr. 50.–. Bitte überweisen Sie Fr. 200.– bis 15. Oktober 2026.\n\nGruss\nMoritz Engel",
+    "2. Mahnung\n\nBern, 22. Oktober 2026\n\nHerr Leuthold, Sie haben auf meine Mahnung vom 5. Oktober 2026 nicht reagiert. Inzwischen fehlen auch die Spesen für September (Fr. 200.–). Total Fr. 400.–. Letzte Frist: 31. Oktober 2026. Danach leite ich die Betreibung ein.\n\nM. Engel",
+    "E-Mail von Dominik Leuthold, 30.10.2026: «Moritz, du bist selbständig, Spesen sind dein Problem. Steht so im Partnervertrag.»\n\nNotiz Syna Bern, 3.11.2026: Partnervertrag gelesen – Kurierwerk teilt die Schichten ein, gibt Kleidung und Zonen vor; Scheinselbständigkeit wahrscheinlich. Betreibung vorerst zurückstellen, zuerst Statusabklärung bei der Ausgleichskasse des Kantons Bern."
+  ],
+  "expected": [
+    {
+      "text": "Moritz Engel",
+      "type": "PERSON"
+    },
+    {
+      "text": "Moserstrasse 14",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "3014",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Bern",
+      "type": "CITY"
+    },
+    {
+      "text": "Kurierwerk Bern GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Dominik Leuthold",
+      "type": "PERSON"
+    },
+    {
+      "text": "Wylerstrasse 90",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "5. Oktober 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "August 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Leuthold",
+      "type": "PERSON"
+    },
+    {
+      "text": "Fr. 150.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Fr. 50.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Fr. 200.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "15. Oktober 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "22. Oktober 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Fr. 400.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "31. Oktober 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "M. Engel",
+      "type": "PERSON"
+    },
+    {
+      "text": "30.10.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Moritz",
+      "type": "PERSON"
+    },
+    {
+      "text": "Syna Bern",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "3.11.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Kurierwerk",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Ausgleichskasse des Kantons Bern",
+      "type": "GOVERNMENT_AGENCY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 12,
+        "text": "Moritz Engel",
+        "type": "PERSON"
+      },
+      {
+        "start": 13,
+        "end": 28,
+        "text": "Moserstrasse 14",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 29,
+        "end": 33,
+        "text": "3014",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 34,
+        "end": 38,
+        "text": "Bern",
+        "type": "CITY"
+      },
+      {
+        "start": 40,
+        "end": 60,
+        "text": "Kurierwerk Bern GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 73,
+        "end": 89,
+        "text": "Dominik Leuthold",
+        "type": "PERSON"
+      },
+      {
+        "start": 90,
+        "end": 105,
+        "text": "Wylerstrasse 90",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 106,
+        "end": 110,
+        "text": "3014",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 111,
+        "end": 115,
+        "text": "Bern",
+        "type": "CITY"
+      },
+      {
+        "start": 117,
+        "end": 121,
+        "text": "Bern",
+        "type": "CITY"
+      },
+      {
+        "start": 123,
+        "end": 138,
+        "text": "5. Oktober 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 175,
+        "end": 186,
+        "text": "August 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 207,
+        "end": 215,
+        "text": "Leuthold",
+        "type": "PERSON"
+      },
+      {
+        "start": 231,
+        "end": 242,
+        "text": "August 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 294,
+        "end": 303,
+        "text": "Fr. 150.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 326,
+        "end": 334,
+        "text": "Fr. 50.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 357,
+        "end": 366,
+        "text": "Fr. 200.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 371,
+        "end": 387,
+        "text": "15. Oktober 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 396,
+        "end": 408,
+        "text": "Moritz Engel",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 12,
+        "end": 16,
+        "text": "Bern",
+        "type": "CITY"
+      },
+      {
+        "start": 18,
+        "end": 34,
+        "text": "22. Oktober 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 41,
+        "end": 49,
+        "text": "Leuthold",
+        "type": "PERSON"
+      },
+      {
+        "start": 83,
+        "end": 98,
+        "text": "5. Oktober 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 164,
+        "end": 173,
+        "text": "Fr. 200.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 182,
+        "end": 191,
+        "text": "Fr. 400.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 207,
+        "end": 223,
+        "text": "31. Oktober 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 263,
+        "end": 271,
+        "text": "M. Engel",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 11,
+        "end": 27,
+        "text": "Dominik Leuthold",
+        "type": "PERSON"
+      },
+      {
+        "start": 29,
+        "end": 39,
+        "text": "30.10.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 42,
+        "end": 48,
+        "text": "Moritz",
+        "type": "PERSON"
+      },
+      {
+        "start": 133,
+        "end": 142,
+        "text": "Syna Bern",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 144,
+        "end": 153,
+        "text": "3.11.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 180,
+        "end": 190,
+        "text": "Kurierwerk",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 348,
+        "end": 380,
+        "text": "Ausgleichskasse des Kantons Bern",
+        "type": "GOVERNMENT_AGENCY"
+      }
+    ]
+  ]
+}

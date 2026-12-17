@@ -1,0 +1,59 @@
+{
+  "name": "train-n-192",
+  "description": "Very short chat: cleaner reports no hot water in room for two weeks, Reinigung. Written by hand, all data is fictional.",
+  "documents": [
+    "sakthi 14:02: madam warmwasser 2 woche nicht\nsakthi 14:03: chef sagt geduld. ich zahlen trotzdem 700\nFrau Lanz 14:20: Danke Sakthivel, ich rufe morgen bei Brillant Gebäudepflege an."
+  ],
+  "expected": [
+    {
+      "text": "sakthi",
+      "type": "PERSON"
+    },
+    {
+      "text": "Lanz",
+      "type": "PERSON"
+    },
+    {
+      "text": "Sakthivel",
+      "type": "PERSON"
+    },
+    {
+      "text": "Brillant Gebäudepflege",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 6,
+        "text": "sakthi",
+        "type": "PERSON"
+      },
+      {
+        "start": 45,
+        "end": 51,
+        "text": "sakthi",
+        "type": "PERSON"
+      },
+      {
+        "start": 106,
+        "end": 110,
+        "text": "Lanz",
+        "type": "PERSON"
+      },
+      {
+        "start": 124,
+        "end": 133,
+        "text": "Sakthivel",
+        "type": "PERSON"
+      },
+      {
+        "start": 155,
+        "end": 177,
+        "text": "Brillant Gebäudepflege",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

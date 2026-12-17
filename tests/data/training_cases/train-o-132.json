@@ -1,0 +1,162 @@
+{
+  "name": "train-o-132",
+  "description": "French e-mail from a hotel owner family to a cleaner's union rep, and the rep's reply, about a mother and son in housekeeping, two documents. Written by hand, all data is fictional.",
+  "documents": [
+    "De: direction@hotel-les-sapins.ch\nÀ: m.berthoud@syna.ch\nDate: 11.03.2026\nObjet: famille Raharimanana\n\nMonsieur Berthoud,\n\nNous sommes une petite entreprise familiale, mon mari et moi dirigeons l'Hôtel Les Sapins à Champéry depuis 20 ans. La famille Raharimanana (la mère et son fils) fait le ménage chez nous. Nous avons dû réduire leurs heures parce que la saison a été mauvaise. Ils parlent maintenant de licenciement abusif, ce que nous ne comprenons pas.\n\nCordialement,\nMartine Berra-Défago",
+    "Madame Berra-Défago,\n\nUne réduction unilatérale des heures prévues au contrat équivaut à une modification du contrat et nécessite un congé-modification avec respect du délai. Les heures manquantes de février (au total environ CHF 2'350.– pour les deux) restent dues.\n\nJe vous propose un entretien le 18 mars 2026 à Monthey.\n\nMichel Berthoud, Syna Valais"
+  ],
+  "expected": [
+    {
+      "text": "direction@hotel-les-sapins.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "m.berthoud@syna.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "11.03.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Raharimanana",
+      "type": "FAMILY"
+    },
+    {
+      "text": "Berthoud",
+      "type": "PERSON"
+    },
+    {
+      "text": "Hôtel Les Sapins",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Champéry",
+      "type": "CITY"
+    },
+    {
+      "text": "Martine Berra-Défago",
+      "type": "PERSON"
+    },
+    {
+      "text": "Berra-Défago",
+      "type": "PERSON"
+    },
+    {
+      "text": "CHF 2'350.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "18 mars 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Monthey",
+      "type": "CITY"
+    },
+    {
+      "text": "Michel Berthoud",
+      "type": "PERSON"
+    },
+    {
+      "text": "Syna Valais",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 4,
+        "end": 33,
+        "text": "direction@hotel-les-sapins.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 37,
+        "end": 55,
+        "text": "m.berthoud@syna.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 62,
+        "end": 72,
+        "text": "11.03.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 88,
+        "end": 100,
+        "text": "Raharimanana",
+        "type": "FAMILY"
+      },
+      {
+        "start": 111,
+        "end": 119,
+        "text": "Berthoud",
+        "type": "PERSON"
+      },
+      {
+        "start": 195,
+        "end": 211,
+        "text": "Hôtel Les Sapins",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 214,
+        "end": 222,
+        "text": "Champéry",
+        "type": "CITY"
+      },
+      {
+        "start": 249,
+        "end": 261,
+        "text": "Raharimanana",
+        "type": "FAMILY"
+      },
+      {
+        "start": 474,
+        "end": 494,
+        "text": "Martine Berra-Défago",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 7,
+        "end": 19,
+        "text": "Berra-Défago",
+        "type": "PERSON"
+      },
+      {
+        "start": 226,
+        "end": 237,
+        "text": "CHF 2'350.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 300,
+        "end": 312,
+        "text": "18 mars 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 315,
+        "end": 322,
+        "text": "Monthey",
+        "type": "CITY"
+      },
+      {
+        "start": 325,
+        "end": 340,
+        "text": "Michel Berthoud",
+        "type": "PERSON"
+      },
+      {
+        "start": 342,
+        "end": 353,
+        "text": "Syna Valais",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

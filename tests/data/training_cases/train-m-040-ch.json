@@ -1,0 +1,93 @@
+{
+  "name": "train-m-040-ch",
+  "description": "SMS from a dispatcher to a delivery driver about the route and fuel at his own cost, French, Logistik. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "Salut Joel, demain tournée Yverdon–Orbe–Vallorbe, départ dépôt 5h30. Le camion est chez Garage du Nozon, tu le prends là-bas. Plein à ta charge comme d'hab, on déduit 85 francs si tu le ramènes vide. Kevin – Nord Vaudois Transports Sàrl"
+  ],
+  "expected": [
+    {
+      "text": "Joel",
+      "type": "PERSON"
+    },
+    {
+      "text": "Yverdon",
+      "type": "CITY"
+    },
+    {
+      "text": "Orbe",
+      "type": "CITY"
+    },
+    {
+      "text": "Vallorbe",
+      "type": "CITY"
+    },
+    {
+      "text": "Garage du Nozon",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "85 francs",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Kevin",
+      "type": "PERSON"
+    },
+    {
+      "text": "Nord Vaudois Transports Sàrl",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 6,
+        "end": 10,
+        "text": "Joel",
+        "type": "PERSON"
+      },
+      {
+        "start": 27,
+        "end": 34,
+        "text": "Yverdon",
+        "type": "CITY"
+      },
+      {
+        "start": 35,
+        "end": 39,
+        "text": "Orbe",
+        "type": "CITY"
+      },
+      {
+        "start": 40,
+        "end": 48,
+        "text": "Vallorbe",
+        "type": "CITY"
+      },
+      {
+        "start": 88,
+        "end": 103,
+        "text": "Garage du Nozon",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 167,
+        "end": 176,
+        "text": "85 francs",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 200,
+        "end": 205,
+        "text": "Kevin",
+        "type": "PERSON"
+      },
+      {
+        "start": 208,
+        "end": 236,
+        "text": "Nord Vaudois Transports Sàrl",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

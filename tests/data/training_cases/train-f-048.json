@@ -1,0 +1,73 @@
+{
+  "name": "train-f-048",
+  "description": "Short e-mail from grill restaurant worker asking about holiday pay included in hourly wage, Winterthur, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "Betreff: Frage Ferienlohn\n\nGuten Tag\n\nIch arbeite im Stundenlohn im Grill Restaurant Sarajevski Ćevap in Winterthur-Seen. Auf meiner Abrechnung steht nur «CHF 25.– pro Stunde inkl. alles». Der Chef Herr Mirsad Hadžiahmetović sagt, die Ferien sind da schon drin. Ich habe seit 2023 nie Ferien bezahlt bekommen. Ist das so erlaubt?\n\nDanke und Gruss\nEmina Kovačević-Delić\nemina.kd@gmail.com"
+  ],
+  "expected": [
+    {
+      "text": "Sarajevski Ćevap",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Winterthur-Seen",
+      "type": "CITY"
+    },
+    {
+      "text": "CHF 25.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Mirsad Hadžiahmetović",
+      "type": "PERSON"
+    },
+    {
+      "text": "Emina Kovačević-Delić",
+      "type": "PERSON"
+    },
+    {
+      "text": "emina.kd@gmail.com",
+      "type": "EMAIL"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 85,
+        "end": 101,
+        "text": "Sarajevski Ćevap",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 105,
+        "end": 120,
+        "text": "Winterthur-Seen",
+        "type": "CITY"
+      },
+      {
+        "start": 155,
+        "end": 163,
+        "text": "CHF 25.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 203,
+        "end": 224,
+        "text": "Mirsad Hadžiahmetović",
+        "type": "PERSON"
+      },
+      {
+        "start": 347,
+        "end": 368,
+        "text": "Emina Kovačević-Delić",
+        "type": "PERSON"
+      },
+      {
+        "start": 369,
+        "end": 387,
+        "text": "emina.kd@gmail.com",
+        "type": "EMAIL"
+      }
+    ]
+  ]
+}

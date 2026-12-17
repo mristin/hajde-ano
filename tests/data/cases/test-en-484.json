@@ -1,0 +1,99 @@
+{
+  "name": "test-en-484",
+  "description": "E-mail from a client to her counsellor about the Nakamura family's landlord, cleaning and tenancy, English. Written by hand, all data is fictional.",
+  "documents": [
+    "Subject: Neighbours need help too\n\nDear Ms Probst,\n\nThank you again for helping me last month. I am writing because of my neighbours, the Nakamura family on the second floor at Bielstrasse 41 in Solothurn. Mr Nakamura cleans at the same company as me, Aarglanz Gebäudereinigung AG, and the flat belongs to our boss. Now he got a notice after he asked for his overtime. They have three small children and do not speak German well.\n\nCan they come to your office on Thursday 13 November? Their phone is 032 623 70 15.\n\nBest wishes,\nHaruka Ishii"
+  ],
+  "expected": [
+    {
+      "text": "Probst",
+      "type": "PERSON"
+    },
+    {
+      "text": "Nakamura",
+      "type": "FAMILY"
+    },
+    {
+      "text": "Bielstrasse 41",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "Solothurn",
+      "type": "CITY"
+    },
+    {
+      "text": "Aarglanz Gebäudereinigung AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "13 November",
+      "type": "DATE"
+    },
+    {
+      "text": "032 623 70 15",
+      "type": "PHONE"
+    },
+    {
+      "text": "Haruka Ishii",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 43,
+        "end": 49,
+        "text": "Probst",
+        "type": "PERSON"
+      },
+      {
+        "start": 138,
+        "end": 146,
+        "text": "Nakamura",
+        "type": "FAMILY"
+      },
+      {
+        "start": 177,
+        "end": 191,
+        "text": "Bielstrasse 41",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 195,
+        "end": 204,
+        "text": "Solothurn",
+        "type": "CITY"
+      },
+      {
+        "start": 209,
+        "end": 217,
+        "text": "Nakamura",
+        "type": "FAMILY"
+      },
+      {
+        "start": 252,
+        "end": 280,
+        "text": "Aarglanz Gebäudereinigung AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 472,
+        "end": 483,
+        "text": "13 November",
+        "type": "DATE"
+      },
+      {
+        "start": 500,
+        "end": 513,
+        "text": "032 623 70 15",
+        "type": "PHONE"
+      },
+      {
+        "start": 529,
+        "end": 541,
+        "text": "Haruka Ishii",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "name": "train-en-0904",
+  "description": "SMS from a cleaner to her counsellor about the social services cutting her support, cleaning, English. Written by hand, all data is fictional.",
+  "documents": [
+    "Hi Mrs Odermatt its Joy Adeyemi. Sozialdienst Emmen called, they cut my support by 15% from next month because I didnt go to the job coaching on 3 March. I was sick, I have the doctor paper. What can I do? I cant pay the rent at Gerliswilstrasse with 15% less. Pls call me 078 205 63 19"
+  ],
+  "expected": [
+    {
+      "text": "Odermatt",
+      "type": "PERSON"
+    },
+    {
+      "text": "Joy Adeyemi",
+      "type": "PERSON"
+    },
+    {
+      "text": "Sozialdienst Emmen",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "3 March",
+      "type": "DATE"
+    },
+    {
+      "text": "Gerliswilstrasse",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "078 205 63 19",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 7,
+        "end": 15,
+        "text": "Odermatt",
+        "type": "PERSON"
+      },
+      {
+        "start": 20,
+        "end": 31,
+        "text": "Joy Adeyemi",
+        "type": "PERSON"
+      },
+      {
+        "start": 33,
+        "end": 51,
+        "text": "Sozialdienst Emmen",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 145,
+        "end": 152,
+        "text": "3 March",
+        "type": "DATE"
+      },
+      {
+        "start": 229,
+        "end": 245,
+        "text": "Gerliswilstrasse",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 273,
+        "end": 286,
+        "text": "078 205 63 19",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

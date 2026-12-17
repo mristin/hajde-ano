@@ -1,0 +1,63 @@
+{
+  "name": "train-es-0171",
+  "description": "SMS asking a counsellor whether the boss may enter the staff room without notice, Spanish, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "Hola Sr. Etienne, perdone la hora. El dueño del bar Le Tonneau d'Or entra a mi cuarto cuando yo no estoy, hoy encontré la puerta abierta y mis cosas movidas. Pago 500 francos al mes. ¿Puede hacer eso? Soy Nayeli, la de la consulta del martes 11.03.2025."
+  ],
+  "expected": [
+    {
+      "text": "Etienne",
+      "type": "PERSON"
+    },
+    {
+      "text": "Le Tonneau d'Or",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "500 francos",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Nayeli",
+      "type": "PERSON"
+    },
+    {
+      "text": "11.03.2025",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 9,
+        "end": 16,
+        "text": "Etienne",
+        "type": "PERSON"
+      },
+      {
+        "start": 52,
+        "end": 67,
+        "text": "Le Tonneau d'Or",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 163,
+        "end": 174,
+        "text": "500 francos",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 205,
+        "end": 211,
+        "text": "Nayeli",
+        "type": "PERSON"
+      },
+      {
+        "start": 242,
+        "end": 252,
+        "text": "11.03.2025",
+        "type": "DATE"
+      }
+    ]
+  ]
+}

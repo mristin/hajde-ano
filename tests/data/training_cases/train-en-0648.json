@@ -1,0 +1,126 @@
+{
+  "name": "train-en-0648",
+  "description": "Payslip query of a moving company employee with unclear deductions, short email and reply, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "Dear Ms Odermatt, on my payslip for November 2024 there is a deduction of CHF 375.00 called \"Diverses\". What is it for? Staff no. 10-0384. Thanks, Kunle Adebisi-Rohner",
+    "Dear Mr Adebisi-Rohner, the deduction concerns the fine for the van parked at Seestrasse 55 in Küssnacht on 7 November 2024 and the company jacket you did not return. Regards, Irène Odermatt, Brunner Umzüge Rigi AG"
+  ],
+  "expected": [
+    {
+      "text": "Odermatt",
+      "type": "PERSON"
+    },
+    {
+      "text": "November 2024",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 375.00",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "10-0384",
+      "type": "CUSTOMER_NUMBER"
+    },
+    {
+      "text": "Kunle Adebisi-Rohner",
+      "type": "PERSON"
+    },
+    {
+      "text": "Adebisi-Rohner",
+      "type": "PERSON"
+    },
+    {
+      "text": "Seestrasse 55",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "Küssnacht",
+      "type": "CITY"
+    },
+    {
+      "text": "7 November 2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Irène Odermatt",
+      "type": "PERSON"
+    },
+    {
+      "text": "Brunner Umzüge Rigi AG",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 8,
+        "end": 16,
+        "text": "Odermatt",
+        "type": "PERSON"
+      },
+      {
+        "start": 36,
+        "end": 49,
+        "text": "November 2024",
+        "type": "DATE"
+      },
+      {
+        "start": 74,
+        "end": 84,
+        "text": "CHF 375.00",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 130,
+        "end": 137,
+        "text": "10-0384",
+        "type": "CUSTOMER_NUMBER"
+      },
+      {
+        "start": 147,
+        "end": 167,
+        "text": "Kunle Adebisi-Rohner",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 8,
+        "end": 22,
+        "text": "Adebisi-Rohner",
+        "type": "PERSON"
+      },
+      {
+        "start": 78,
+        "end": 91,
+        "text": "Seestrasse 55",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 95,
+        "end": 104,
+        "text": "Küssnacht",
+        "type": "CITY"
+      },
+      {
+        "start": 108,
+        "end": 123,
+        "text": "7 November 2024",
+        "type": "DATE"
+      },
+      {
+        "start": 176,
+        "end": 190,
+        "text": "Irène Odermatt",
+        "type": "PERSON"
+      },
+      {
+        "start": 192,
+        "end": 214,
+        "text": "Brunner Umzüge Rigi AG",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "name": "train-es-0679",
+  "description": "SMS from a tenant about a broken heating system in winter, tenancy, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Sra. Kaufmann perdone la hora. Sin calefacción desde el 6.1. y fuera -8 grados. El Hauswart Herr Zumstein dice q la pieza llega la proxima semana. Tengo un bebé de 4 meses. Puedo comprar un radiador eléctrico y descontarlo del alquiler?? Cuesta 129.– fr. Graciela"
+  ],
+  "expected": [
+    {
+      "text": "Kaufmann",
+      "type": "PERSON"
+    },
+    {
+      "text": "6.1.",
+      "type": "DATE"
+    },
+    {
+      "text": "Zumstein",
+      "type": "PERSON"
+    },
+    {
+      "text": "129.– fr.",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Graciela",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 5,
+        "end": 13,
+        "text": "Kaufmann",
+        "type": "PERSON"
+      },
+      {
+        "start": 56,
+        "end": 60,
+        "text": "6.1.",
+        "type": "DATE"
+      },
+      {
+        "start": 97,
+        "end": 105,
+        "text": "Zumstein",
+        "type": "PERSON"
+      },
+      {
+        "start": 245,
+        "end": 254,
+        "text": "129.– fr.",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 255,
+        "end": 263,
+        "text": "Graciela",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

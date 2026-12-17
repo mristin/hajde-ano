@@ -1,0 +1,117 @@
+{
+  "name": "test-en-102",
+  "description": "WhatsApp chat between two drivers about a van mirror deducted from salary, Logistik, English. Written by hand, all data is fictional.",
+  "documents": [
+    "[07:42] Tharshan: bro the boss Kessler took 650 francs from my salary for the mirror of the van\n[07:43] Nilu: which van\n[07:43] Tharshan: the white sprinter. it was already broken when i took it in Dietikon, i told the dispatcher same day\n[07:45] Nilu: talk to Mrs Wanjiru at the union, she helped my cousin. 044 291 73 18\n[07:46] Tharshan: ok thanks. Kurierwerk Limmat GmbH is really crazy\n[07:46] Nilu: screenshot everything"
+  ],
+  "expected": [
+    {
+      "text": "Tharshan",
+      "type": "PERSON"
+    },
+    {
+      "text": "Kessler",
+      "type": "PERSON"
+    },
+    {
+      "text": "650 francs",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Nilu",
+      "type": "PERSON"
+    },
+    {
+      "text": "Dietikon",
+      "type": "CITY"
+    },
+    {
+      "text": "Wanjiru",
+      "type": "PERSON"
+    },
+    {
+      "text": "044 291 73 18",
+      "type": "PHONE"
+    },
+    {
+      "text": "Kurierwerk Limmat GmbH",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 8,
+        "end": 16,
+        "text": "Tharshan",
+        "type": "PERSON"
+      },
+      {
+        "start": 31,
+        "end": 38,
+        "text": "Kessler",
+        "type": "PERSON"
+      },
+      {
+        "start": 44,
+        "end": 54,
+        "text": "650 francs",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 104,
+        "end": 108,
+        "text": "Nilu",
+        "type": "PERSON"
+      },
+      {
+        "start": 128,
+        "end": 136,
+        "text": "Tharshan",
+        "type": "PERSON"
+      },
+      {
+        "start": 198,
+        "end": 206,
+        "text": "Dietikon",
+        "type": "CITY"
+      },
+      {
+        "start": 247,
+        "end": 251,
+        "text": "Nilu",
+        "type": "PERSON"
+      },
+      {
+        "start": 265,
+        "end": 272,
+        "text": "Wanjiru",
+        "type": "PERSON"
+      },
+      {
+        "start": 309,
+        "end": 322,
+        "text": "044 291 73 18",
+        "type": "PHONE"
+      },
+      {
+        "start": 331,
+        "end": 339,
+        "text": "Tharshan",
+        "type": "PERSON"
+      },
+      {
+        "start": 352,
+        "end": 374,
+        "text": "Kurierwerk Limmat GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 399,
+        "end": 403,
+        "text": "Nilu",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

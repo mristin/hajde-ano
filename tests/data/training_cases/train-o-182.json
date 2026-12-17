@@ -1,0 +1,105 @@
+{
+  "name": "train-o-182",
+  "description": "French chat between two cleaners organizing a joint complaint, Reinigung. Written by hand, all data is fictional.",
+  "documents": [
+    "Groupe «Filles Nettoyage Gare»\n\nSamira B.: les filles vous avez vu la paie? encore 2 heures en moins pour tout le monde\nGordana: oui moi aussi. 21.50 de l'heure et ils comptent pas le temps pour aller d'un bureau à l'autre\nMaricel: Moi j'ai écrit à Mme Anthamatten de Netlux Romandie, pas de réponse depuis le 2 mai\nSamira B.: On va toutes ensemble chez Unia jeudi? Rendez-vous Place de la Riponne 4 à 17h\nGordana: ok je viens avec mes fiches"
+  ],
+  "expected": [
+    {
+      "text": "Samira B.",
+      "type": "PERSON"
+    },
+    {
+      "text": "Gordana",
+      "type": "PERSON"
+    },
+    {
+      "text": "Maricel",
+      "type": "PERSON"
+    },
+    {
+      "text": "Anthamatten",
+      "type": "PERSON"
+    },
+    {
+      "text": "Netlux Romandie",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "2 mai",
+      "type": "DATE"
+    },
+    {
+      "text": "Unia",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Place de la Riponne 4",
+      "type": "ADDRESS"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 32,
+        "end": 41,
+        "text": "Samira B.",
+        "type": "PERSON"
+      },
+      {
+        "start": 120,
+        "end": 127,
+        "text": "Gordana",
+        "type": "PERSON"
+      },
+      {
+        "start": 223,
+        "end": 230,
+        "text": "Maricel",
+        "type": "PERSON"
+      },
+      {
+        "start": 253,
+        "end": 264,
+        "text": "Anthamatten",
+        "type": "PERSON"
+      },
+      {
+        "start": 268,
+        "end": 283,
+        "text": "Netlux Romandie",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 310,
+        "end": 315,
+        "text": "2 mai",
+        "type": "DATE"
+      },
+      {
+        "start": 316,
+        "end": 325,
+        "text": "Samira B.",
+        "type": "PERSON"
+      },
+      {
+        "start": 354,
+        "end": 358,
+        "text": "Unia",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 378,
+        "end": 399,
+        "text": "Place de la Riponne 4",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 406,
+        "end": 413,
+        "text": "Gordana",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

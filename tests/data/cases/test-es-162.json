@@ -1,0 +1,105 @@
+{
+  "name": "test-es-162",
+  "description": "Chat between two hotel workers about a rent deposit paid in cash, Gastro, Spanish with Swiss German words. Written by hand, all data is fictional.",
+  "documents": [
+    "[02/08/24 18:44] Wanda: oye Yoselin la Verwaltung dice q tenemos q pagar 2 meses de garantia 2800 fr pa la casa del Seerose, tu pagaste eso??\n[02/08/24 18:51] Yoselin: si yo pague pero en el banco, es Mietkaution en una cuenta a mi nombre\n[02/08/24 18:52] Yoselin: no le des cash al jefe!! nunca Wanda\n[02/08/24 18:52] Wanda: ok gracias mana"
+  ],
+  "expected": [
+    {
+      "text": "02/08/24",
+      "type": "DATE"
+    },
+    {
+      "text": "Wanda",
+      "type": "PERSON"
+    },
+    {
+      "text": "Yoselin",
+      "type": "PERSON"
+    },
+    {
+      "text": "2800 fr",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Seerose",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 1,
+        "end": 9,
+        "text": "02/08/24",
+        "type": "DATE"
+      },
+      {
+        "start": 17,
+        "end": 22,
+        "text": "Wanda",
+        "type": "PERSON"
+      },
+      {
+        "start": 28,
+        "end": 35,
+        "text": "Yoselin",
+        "type": "PERSON"
+      },
+      {
+        "start": 93,
+        "end": 100,
+        "text": "2800 fr",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 116,
+        "end": 123,
+        "text": "Seerose",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 143,
+        "end": 151,
+        "text": "02/08/24",
+        "type": "DATE"
+      },
+      {
+        "start": 159,
+        "end": 166,
+        "text": "Yoselin",
+        "type": "PERSON"
+      },
+      {
+        "start": 240,
+        "end": 248,
+        "text": "02/08/24",
+        "type": "DATE"
+      },
+      {
+        "start": 256,
+        "end": 263,
+        "text": "Yoselin",
+        "type": "PERSON"
+      },
+      {
+        "start": 296,
+        "end": 301,
+        "text": "Wanda",
+        "type": "PERSON"
+      },
+      {
+        "start": 303,
+        "end": 311,
+        "text": "02/08/24",
+        "type": "DATE"
+      },
+      {
+        "start": 319,
+        "end": 324,
+        "text": "Wanda",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

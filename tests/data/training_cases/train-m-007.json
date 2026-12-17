@@ -1,0 +1,73 @@
+{
+  "name": "train-m-007",
+  "description": "Swiss German SMS from a parcel courier to his subcontractor boss about unpaid pay and a parking fine, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "Hoi Reto, isch de Marcelo. Die Fr. 2'150 für Oktober sind immer no nöd cho. Du hesch gseit bis 5.11. Ich bruuch s Geld für d Miete. Und d Busse vo de Polizei (Fr. 120) zahl ich nöd, s isch din Lieferwage. Marcelo Teixeira"
+  ],
+  "expected": [
+    {
+      "text": "Reto",
+      "type": "PERSON"
+    },
+    {
+      "text": "Marcelo",
+      "type": "PERSON"
+    },
+    {
+      "text": "Fr. 2'150",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "5.11.",
+      "type": "DATE"
+    },
+    {
+      "text": "Fr. 120",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Marcelo Teixeira",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 4,
+        "end": 8,
+        "text": "Reto",
+        "type": "PERSON"
+      },
+      {
+        "start": 18,
+        "end": 25,
+        "text": "Marcelo",
+        "type": "PERSON"
+      },
+      {
+        "start": 31,
+        "end": 40,
+        "text": "Fr. 2'150",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 95,
+        "end": 100,
+        "text": "5.11.",
+        "type": "DATE"
+      },
+      {
+        "start": 159,
+        "end": 166,
+        "text": "Fr. 120",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 205,
+        "end": 221,
+        "text": "Marcelo Teixeira",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

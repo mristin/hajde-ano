@@ -1,0 +1,178 @@
+{
+  "name": "test-es-374",
+  "description": "Cook at ski hotel dismissed during sick leave, Spanish advice note and employer letter, mountain hotel, two documents. Written by hand, all data is fictional.",
+  "documents": [
+    "Nota de asesoría – Unia, oficina de Brig, 21.02.2025\n\nLa Sra. Xiomara Betancur Ospina, colombiana, cocinera en el Hotel Feegletscher Saas-Fee (Saastal Hotels AG), se lesionó la rodilla esquiando en su día libre el 02.02.2025. Tiene certificado médico hasta el 28.02.2025. El 10.02.2025 recibió la carta de despido con efecto inmediato.\n\nEl despido durante la incapacidad está en periodo de protección (art. 336c CO) y por tanto es nulo. Además el accidente no profesional está cubierto por la Suva. Escribir al hotel hoy mismo.",
+    "Saas-Fee, 10. Februar 2025\n\nSehr geehrte Frau Betancur\n\nWir kündigen das Arbeitsverhältnis per sofort, da Sie während der Hochsaison ausfallen. Der Lohn bis 10.02.2025 wird Ihnen überwiesen.\n\nFreundliche Grüsse\nKonrad Zurbriggen, Direktor\nSaastal Hotels AG"
+  ],
+  "expected": [
+    {
+      "text": "Unia",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Brig",
+      "type": "CITY"
+    },
+    {
+      "text": "21.02.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Xiomara Betancur Ospina",
+      "type": "PERSON"
+    },
+    {
+      "text": "colombiana",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Hotel Feegletscher Saas-Fee",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Saastal Hotels AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "02.02.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "28.02.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "10.02.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Suva",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Saas-Fee",
+      "type": "CITY"
+    },
+    {
+      "text": "10. Februar 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Betancur",
+      "type": "PERSON"
+    },
+    {
+      "text": "Konrad Zurbriggen",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 19,
+        "end": 23,
+        "text": "Unia",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 36,
+        "end": 40,
+        "text": "Brig",
+        "type": "CITY"
+      },
+      {
+        "start": 42,
+        "end": 52,
+        "text": "21.02.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 62,
+        "end": 85,
+        "text": "Xiomara Betancur Ospina",
+        "type": "PERSON"
+      },
+      {
+        "start": 87,
+        "end": 97,
+        "text": "colombiana",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 114,
+        "end": 141,
+        "text": "Hotel Feegletscher Saas-Fee",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 143,
+        "end": 160,
+        "text": "Saastal Hotels AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 214,
+        "end": 224,
+        "text": "02.02.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 260,
+        "end": 270,
+        "text": "28.02.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 275,
+        "end": 285,
+        "text": "10.02.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 493,
+        "end": 497,
+        "text": "Suva",
+        "type": "ORGANIZATION"
+      }
+    ],
+    [
+      {
+        "start": 0,
+        "end": 8,
+        "text": "Saas-Fee",
+        "type": "CITY"
+      },
+      {
+        "start": 10,
+        "end": 26,
+        "text": "10. Februar 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 46,
+        "end": 54,
+        "text": "Betancur",
+        "type": "PERSON"
+      },
+      {
+        "start": 157,
+        "end": 167,
+        "text": "10.02.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 211,
+        "end": 228,
+        "text": "Konrad Zurbriggen",
+        "type": "PERSON"
+      },
+      {
+        "start": 239,
+        "end": 256,
+        "text": "Saastal Hotels AG",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

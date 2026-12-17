@@ -1,0 +1,153 @@
+{
+  "name": "test-es-272",
+  "description": "Chat between two cleaners about notice given to a colleague on maternity leave, Reinigung, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Marisol: Kathe, sabes que a la Wendy le mandaron el despido estando de licencia de maternidad??\nKathe: noo en serio? si tuvo la bebé en marzo\nMarisol: sí, la carta es del 2 de mayo. Dice la jefa Frau Kocher que el contrato termina el 30 de junio\nKathe: eso no se puede, mi hermana trabajaba en Bern y le dijeron en el sindicato que hasta 16 semanas después del parto no te pueden echar\nMarisol: eso le dije. Le paso el número de la señora de Syna, Marta Lizcano, 031 381 24 79\nKathe: perfecto 👍 y que no firme nada de Putzteam Aaretal"
+  ],
+  "expected": [
+    {
+      "text": "Marisol",
+      "type": "PERSON"
+    },
+    {
+      "text": "Kathe",
+      "type": "PERSON"
+    },
+    {
+      "text": "Wendy",
+      "type": "PERSON"
+    },
+    {
+      "text": "2 de mayo",
+      "type": "DATE"
+    },
+    {
+      "text": "Kocher",
+      "type": "PERSON"
+    },
+    {
+      "text": "30 de junio",
+      "type": "DATE"
+    },
+    {
+      "text": "Bern",
+      "type": "CITY"
+    },
+    {
+      "text": "Syna",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Marta Lizcano",
+      "type": "PERSON"
+    },
+    {
+      "text": "031 381 24 79",
+      "type": "PHONE"
+    },
+    {
+      "text": "Putzteam Aaretal",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 7,
+        "text": "Marisol",
+        "type": "PERSON"
+      },
+      {
+        "start": 9,
+        "end": 14,
+        "text": "Kathe",
+        "type": "PERSON"
+      },
+      {
+        "start": 31,
+        "end": 36,
+        "text": "Wendy",
+        "type": "PERSON"
+      },
+      {
+        "start": 96,
+        "end": 101,
+        "text": "Kathe",
+        "type": "PERSON"
+      },
+      {
+        "start": 142,
+        "end": 149,
+        "text": "Marisol",
+        "type": "PERSON"
+      },
+      {
+        "start": 171,
+        "end": 180,
+        "text": "2 de mayo",
+        "type": "DATE"
+      },
+      {
+        "start": 200,
+        "end": 206,
+        "text": "Kocher",
+        "type": "PERSON"
+      },
+      {
+        "start": 234,
+        "end": 245,
+        "text": "30 de junio",
+        "type": "DATE"
+      },
+      {
+        "start": 246,
+        "end": 251,
+        "text": "Kathe",
+        "type": "PERSON"
+      },
+      {
+        "start": 294,
+        "end": 298,
+        "text": "Bern",
+        "type": "CITY"
+      },
+      {
+        "start": 386,
+        "end": 393,
+        "text": "Marisol",
+        "type": "PERSON"
+      },
+      {
+        "start": 442,
+        "end": 446,
+        "text": "Syna",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 448,
+        "end": 461,
+        "text": "Marta Lizcano",
+        "type": "PERSON"
+      },
+      {
+        "start": 463,
+        "end": 476,
+        "text": "031 381 24 79",
+        "type": "PHONE"
+      },
+      {
+        "start": 477,
+        "end": 482,
+        "text": "Kathe",
+        "type": "PERSON"
+      },
+      {
+        "start": 518,
+        "end": 534,
+        "text": "Putzteam Aaretal",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

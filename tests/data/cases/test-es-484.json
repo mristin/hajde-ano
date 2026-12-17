@@ -1,0 +1,83 @@
+{
+  "name": "test-es-484",
+  "description": "SMS exchange with the employer threatening to sue a cook, Gastro, Spanish with German. Written by hand, all data is fictional.",
+  "documents": [
+    "Sr. Nyffeler (Gasthaus Linde Wynigen): Sr. Abelardo, si no devuelve las llaves de la habitación hasta el viernes lo denuncio y le pongo una Betreibung por 500 francos de limpieza.\nAbelardo Choquehuanca Laime: señor yo le di las llaves a la señora Erika el lunes 14 de abril, ella me dijo danke. y usted me debe todavia las propinas de marzo."
+  ],
+  "expected": [
+    {
+      "text": "Nyffeler",
+      "type": "PERSON"
+    },
+    {
+      "text": "Gasthaus Linde Wynigen",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Abelardo",
+      "type": "PERSON"
+    },
+    {
+      "text": "500 francos",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Abelardo Choquehuanca Laime",
+      "type": "PERSON"
+    },
+    {
+      "text": "Erika",
+      "type": "PERSON"
+    },
+    {
+      "text": "14 de abril",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 4,
+        "end": 12,
+        "text": "Nyffeler",
+        "type": "PERSON"
+      },
+      {
+        "start": 14,
+        "end": 36,
+        "text": "Gasthaus Linde Wynigen",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 43,
+        "end": 51,
+        "text": "Abelardo",
+        "type": "PERSON"
+      },
+      {
+        "start": 155,
+        "end": 166,
+        "text": "500 francos",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 180,
+        "end": 207,
+        "text": "Abelardo Choquehuanca Laime",
+        "type": "PERSON"
+      },
+      {
+        "start": 247,
+        "end": 252,
+        "text": "Erika",
+        "type": "PERSON"
+      },
+      {
+        "start": 262,
+        "end": 273,
+        "text": "14 de abril",
+        "type": "DATE"
+      }
+    ]
+  ]
+}

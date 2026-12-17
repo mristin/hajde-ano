@@ -1,0 +1,129 @@
+{
+  "name": "test-es-160",
+  "description": "Intake form at a tenants' association about a verbal eviction from a staff room, care home cleaning, Reinigung, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Ficha de consulta – ASLOCA Genève (permanencia en español)\n\nFecha: 15/01/2025\nNombre: Nayeli Choque Huarachi\nTeléfono: +41 76 318 44 02\nCorreo: nayeli.choque@gmx.ch\nDirección: Rue de Carouge 61, 1205 Genève\nEmpleador / arrendador: Résidence Les Tilleuls Sàrl (residencia de ancianos, limpieza)\nTipo de vivienda: chambre de personnel\nProblema: aviso verbal de desalojo para el 31/01/2025 tras el fin del contrato de trabajo; ninguna carta.\nAlquiler: CHF 700.– / mes\nSeguimiento: explicar que la rescisión verbal no vale; carta a la residencia."
+  ],
+  "expected": [
+    {
+      "text": "ASLOCA",
+      "type": "ORG_ABBREVIATION"
+    },
+    {
+      "text": "Genève",
+      "type": "CITY"
+    },
+    {
+      "text": "15/01/2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Nayeli Choque Huarachi",
+      "type": "PERSON"
+    },
+    {
+      "text": "+41 76 318 44 02",
+      "type": "PHONE"
+    },
+    {
+      "text": "nayeli.choque@gmx.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "Rue de Carouge 61",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "1205",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Résidence Les Tilleuls Sàrl",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "31/01/2025",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 700.–",
+      "type": "AMOUNT"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 20,
+        "end": 26,
+        "text": "ASLOCA",
+        "type": "ORG_ABBREVIATION"
+      },
+      {
+        "start": 27,
+        "end": 33,
+        "text": "Genève",
+        "type": "CITY"
+      },
+      {
+        "start": 67,
+        "end": 77,
+        "text": "15/01/2025",
+        "type": "DATE"
+      },
+      {
+        "start": 86,
+        "end": 108,
+        "text": "Nayeli Choque Huarachi",
+        "type": "PERSON"
+      },
+      {
+        "start": 119,
+        "end": 135,
+        "text": "+41 76 318 44 02",
+        "type": "PHONE"
+      },
+      {
+        "start": 144,
+        "end": 164,
+        "text": "nayeli.choque@gmx.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 176,
+        "end": 193,
+        "text": "Rue de Carouge 61",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 195,
+        "end": 199,
+        "text": "1205",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 200,
+        "end": 206,
+        "text": "Genève",
+        "type": "CITY"
+      },
+      {
+        "start": 231,
+        "end": 258,
+        "text": "Résidence Les Tilleuls Sàrl",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 376,
+        "end": 386,
+        "text": "31/01/2025",
+        "type": "DATE"
+      },
+      {
+        "start": 449,
+        "end": 458,
+        "text": "CHF 700.–",
+        "type": "AMOUNT"
+      }
+    ]
+  ]
+}

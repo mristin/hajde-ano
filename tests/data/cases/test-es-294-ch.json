@@ -1,0 +1,123 @@
+{
+  "name": "test-es-294-ch",
+  "description": "Letter from employer warning before dismissal and advice comment, Gastro, Spanish translation. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "Traducción de la advertencia escrita\n\nRestaurant Sonnenberg Kreuzlingen AG, 22.07.2024\n\nSr. Rubén Dario Escobar:\n\nEl 19.07.2024 usted no se presentó a su turno sin avisar. Es la segunda vez este año. Le advertimos formalmente que en caso de repetirse procederemos a un despido inmediato.\n\nAtentamente,\nClaudia Ammann, gerente\n\nComentario de la asesora (Unia Thurgau, Frauenfeld): El Sr. Escobar dice que el 19 de julio estaba en urgencias del hospital de Münsterlingen y que llamó al restaurante a las 9:30; tiene el informe médico. Contestar por escrito a la Sra. Ammann que la advertencia es infundada y pedir que se retire del expediente."
+  ],
+  "expected": [
+    {
+      "text": "Restaurant Sonnenberg Kreuzlingen AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "22.07.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Rubén Dario Escobar",
+      "type": "PERSON"
+    },
+    {
+      "text": "19.07.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Claudia Ammann",
+      "type": "PERSON"
+    },
+    {
+      "text": "Unia Thurgau",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Frauenfeld",
+      "type": "CITY"
+    },
+    {
+      "text": "Escobar",
+      "type": "PERSON"
+    },
+    {
+      "text": "19 de julio",
+      "type": "DATE"
+    },
+    {
+      "text": "Münsterlingen",
+      "type": "CITY"
+    },
+    {
+      "text": "Ammann",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 38,
+        "end": 74,
+        "text": "Restaurant Sonnenberg Kreuzlingen AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 76,
+        "end": 86,
+        "text": "22.07.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 92,
+        "end": 111,
+        "text": "Rubén Dario Escobar",
+        "type": "PERSON"
+      },
+      {
+        "start": 117,
+        "end": 127,
+        "text": "19.07.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 302,
+        "end": 316,
+        "text": "Claudia Ammann",
+        "type": "PERSON"
+      },
+      {
+        "start": 353,
+        "end": 365,
+        "text": "Unia Thurgau",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 367,
+        "end": 377,
+        "text": "Frauenfeld",
+        "type": "CITY"
+      },
+      {
+        "start": 387,
+        "end": 394,
+        "text": "Escobar",
+        "type": "PERSON"
+      },
+      {
+        "start": 407,
+        "end": 418,
+        "text": "19 de julio",
+        "type": "DATE"
+      },
+      {
+        "start": 455,
+        "end": 468,
+        "text": "Münsterlingen",
+        "type": "CITY"
+      },
+      {
+        "start": 565,
+        "end": 571,
+        "text": "Ammann",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

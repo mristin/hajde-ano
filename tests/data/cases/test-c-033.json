@@ -1,0 +1,126 @@
+{
+  "name": "test-c-033",
+  "description": "Deductions for returned work clothes and a key found again, Reinigung, Interlaken. Written by hand, all data is fictional.",
+  "documents": [
+    "Guten Tag Herr Abegglen. Ich habe meine Lohnabrechnung Juli gesehen. Abzug Arbeitskleidung 180 CHF und Schlüssel verloren 250 CHF. Die Kleider habe ich zurückgegeben, gewaschen, Frau Seiler hat gesehen. Der Schlüssel war nicht verloren, er war im Auto von Kollegin Nayeli und sie hat ihn am nächsten Tag zurückgebracht. Bitte geben Sie mir das Geld zurück. Danke, Paola Andrea Benjumea",
+    "Paola, bei Austritt werden die Kleider immer verrechnet, das steht im Personalreglement. Für den Schlüssel mussten wir beim Kunden, der Residenz Goldey, den Zylinder austauschen lassen, das kostet. Gruss M. Abegglen, Bödeli Reinigungen AG, Interlaken"
+  ],
+  "expected": [
+    {
+      "text": "Abegglen",
+      "type": "PERSON"
+    },
+    {
+      "text": "180 CHF",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "250 CHF",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Seiler",
+      "type": "PERSON"
+    },
+    {
+      "text": "Nayeli",
+      "type": "PERSON"
+    },
+    {
+      "text": "Paola Andrea Benjumea",
+      "type": "PERSON"
+    },
+    {
+      "text": "Paola",
+      "type": "PERSON"
+    },
+    {
+      "text": "Residenz Goldey",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "M. Abegglen",
+      "type": "PERSON"
+    },
+    {
+      "text": "Bödeli Reinigungen AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Interlaken",
+      "type": "CITY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 15,
+        "end": 23,
+        "text": "Abegglen",
+        "type": "PERSON"
+      },
+      {
+        "start": 91,
+        "end": 98,
+        "text": "180 CHF",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 122,
+        "end": 129,
+        "text": "250 CHF",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 183,
+        "end": 189,
+        "text": "Seiler",
+        "type": "PERSON"
+      },
+      {
+        "start": 265,
+        "end": 271,
+        "text": "Nayeli",
+        "type": "PERSON"
+      },
+      {
+        "start": 364,
+        "end": 385,
+        "text": "Paola Andrea Benjumea",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 0,
+        "end": 5,
+        "text": "Paola",
+        "type": "PERSON"
+      },
+      {
+        "start": 136,
+        "end": 151,
+        "text": "Residenz Goldey",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 204,
+        "end": 215,
+        "text": "M. Abegglen",
+        "type": "PERSON"
+      },
+      {
+        "start": 217,
+        "end": 238,
+        "text": "Bödeli Reinigungen AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 240,
+        "end": 250,
+        "text": "Interlaken",
+        "type": "CITY"
+      }
+    ]
+  ]
+}

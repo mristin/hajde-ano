@@ -1,0 +1,103 @@
+{
+  "name": "train-es-0400",
+  "description": "Hotel management reply refusing overtime of seasonal waiter, Spanish translation, Gastro seasonal. Written by hand, all data is fictional.",
+  "documents": [
+    "Traducción del alemán – correo de Alpenhof Wildhaus AG, 12.11.2024\n\nSr. Abelleira:\n\nEl Sr. Brayan Ocampo Giraldo trabajó en nuestro hotel durante la temporada de verano 2024 (del 15.05. al 20.10.2024). Las horas extra que reclama no fueron ordenadas por la dirección. Además, el Sr. Ocampo firmó cada mes su hoja de horas sin objeciones. No vemos motivo para pagar los CHF 2'960.– reclamados.\n\nCon un saludo cordial\nSandra Bösch-Rutz, directora"
+  ],
+  "expected": [
+    {
+      "text": "Alpenhof Wildhaus AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "12.11.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Abelleira",
+      "type": "PERSON"
+    },
+    {
+      "text": "Brayan Ocampo Giraldo",
+      "type": "PERSON"
+    },
+    {
+      "text": "15.05.",
+      "type": "DATE"
+    },
+    {
+      "text": "20.10.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Ocampo",
+      "type": "PERSON"
+    },
+    {
+      "text": "CHF 2'960.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Sandra Bösch-Rutz",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 34,
+        "end": 54,
+        "text": "Alpenhof Wildhaus AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 56,
+        "end": 66,
+        "text": "12.11.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 72,
+        "end": 81,
+        "text": "Abelleira",
+        "type": "PERSON"
+      },
+      {
+        "start": 91,
+        "end": 112,
+        "text": "Brayan Ocampo Giraldo",
+        "type": "PERSON"
+      },
+      {
+        "start": 179,
+        "end": 185,
+        "text": "15.05.",
+        "type": "DATE"
+      },
+      {
+        "start": 189,
+        "end": 199,
+        "text": "20.10.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 283,
+        "end": 289,
+        "text": "Ocampo",
+        "type": "PERSON"
+      },
+      {
+        "start": 369,
+        "end": 380,
+        "text": "CHF 2'960.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 416,
+        "end": 433,
+        "text": "Sandra Bösch-Rutz",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

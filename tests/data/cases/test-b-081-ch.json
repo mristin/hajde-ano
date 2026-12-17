@@ -1,0 +1,250 @@
+{
+  "name": "test-b-081-ch",
+  "description": "Cook's night supplements unpaid, WhatsApp chat with misspelled names and union note, Gastro, Thun. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "[09.11.26, 00:37] Rosa: Hansruedi hat heute wieder gesagt kein nachtzuschlag, wir sind «familienbetrieb»\n[09.11.26, 00:38] Mia Kranjcec: mama ich hab dir gesagt geh zur gewerkschaft\n[09.11.26, 00:41] Rosa: ja aber Wolf ist nicht schlecht mensch. er hat uns geholfen mit wohnung 2019\n[09.11.26, 00:42] Mia Kranjcec: das ist egal. du bist jeden freitag samstag bis 1 uhr in der küche. das ist gesetz\n[09.11.26, 00:44] Rosa: ok schreib du der frau von unia, die kranjcec Rosa, sie weiss nicht wer ich bin",
+    "Notiz Unia Thun, 12.11.2026, M. Schenk: Rosa Kranjcec (Kroatin, 52, Köchin) im Restaurant Sonne in Thun-Dürrenast, Betreiber Hansruedi Wolf (Einzelfirma Wolf Gastronomie). Tochter Mia hat den Kontakt gemacht. Arbeitet seit 2019 Fr/Sa bis 01:00, kein Nachtzuschlag, keine Zeiterfassung. Wolfs Argument «Familienbetrieb» ist unbeachtlich, sie ist nicht verwandt. Rosa will vorsichtig vorgehen, erst Gespräch mit Wolf."
+  ],
+  "expected": [
+    {
+      "text": "09.11.26",
+      "type": "DATE"
+    },
+    {
+      "text": "Rosa",
+      "type": "PERSON"
+    },
+    {
+      "text": "Hansruedi",
+      "type": "PERSON"
+    },
+    {
+      "text": "Mia Kranjcec",
+      "type": "PERSON"
+    },
+    {
+      "text": "Wolf",
+      "type": "PERSON"
+    },
+    {
+      "text": "unia",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "kranjcec Rosa",
+      "type": "PERSON"
+    },
+    {
+      "text": "Unia Thun",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "12.11.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "M. Schenk",
+      "type": "PERSON"
+    },
+    {
+      "text": "Rosa Kranjcec",
+      "type": "PERSON"
+    },
+    {
+      "text": "Kroatin",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Restaurant Sonne",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Thun-Dürrenast",
+      "type": "CITY"
+    },
+    {
+      "text": "Hansruedi Wolf",
+      "type": "PERSON"
+    },
+    {
+      "text": "Wolf Gastronomie",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Mia",
+      "type": "PERSON"
+    },
+    {
+      "text": "Wolfs",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 1,
+        "end": 9,
+        "text": "09.11.26",
+        "type": "DATE"
+      },
+      {
+        "start": 18,
+        "end": 22,
+        "text": "Rosa",
+        "type": "PERSON"
+      },
+      {
+        "start": 24,
+        "end": 33,
+        "text": "Hansruedi",
+        "type": "PERSON"
+      },
+      {
+        "start": 106,
+        "end": 114,
+        "text": "09.11.26",
+        "type": "DATE"
+      },
+      {
+        "start": 123,
+        "end": 135,
+        "text": "Mia Kranjcec",
+        "type": "PERSON"
+      },
+      {
+        "start": 183,
+        "end": 191,
+        "text": "09.11.26",
+        "type": "DATE"
+      },
+      {
+        "start": 200,
+        "end": 204,
+        "text": "Rosa",
+        "type": "PERSON"
+      },
+      {
+        "start": 214,
+        "end": 218,
+        "text": "Wolf",
+        "type": "PERSON"
+      },
+      {
+        "start": 284,
+        "end": 292,
+        "text": "09.11.26",
+        "type": "DATE"
+      },
+      {
+        "start": 301,
+        "end": 313,
+        "text": "Mia Kranjcec",
+        "type": "PERSON"
+      },
+      {
+        "start": 399,
+        "end": 407,
+        "text": "09.11.26",
+        "type": "DATE"
+      },
+      {
+        "start": 416,
+        "end": 420,
+        "text": "Rosa",
+        "type": "PERSON"
+      },
+      {
+        "start": 449,
+        "end": 453,
+        "text": "unia",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 459,
+        "end": 472,
+        "text": "kranjcec Rosa",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 6,
+        "end": 15,
+        "text": "Unia Thun",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 17,
+        "end": 27,
+        "text": "12.11.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 29,
+        "end": 38,
+        "text": "M. Schenk",
+        "type": "PERSON"
+      },
+      {
+        "start": 40,
+        "end": 53,
+        "text": "Rosa Kranjcec",
+        "type": "PERSON"
+      },
+      {
+        "start": 55,
+        "end": 62,
+        "text": "Kroatin",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 79,
+        "end": 95,
+        "text": "Restaurant Sonne",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 99,
+        "end": 113,
+        "text": "Thun-Dürrenast",
+        "type": "CITY"
+      },
+      {
+        "start": 125,
+        "end": 139,
+        "text": "Hansruedi Wolf",
+        "type": "PERSON"
+      },
+      {
+        "start": 153,
+        "end": 169,
+        "text": "Wolf Gastronomie",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 180,
+        "end": 183,
+        "text": "Mia",
+        "type": "PERSON"
+      },
+      {
+        "start": 286,
+        "end": 291,
+        "text": "Wolfs",
+        "type": "PERSON"
+      },
+      {
+        "start": 361,
+        "end": 365,
+        "text": "Rosa",
+        "type": "PERSON"
+      },
+      {
+        "start": 410,
+        "end": 414,
+        "text": "Wolf",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

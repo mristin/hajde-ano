@@ -1,0 +1,174 @@
+{
+  "name": "test-c-058",
+  "description": "Employer claims driving licence costs back without written agreement and starts debt collection, Logistik, Sargans. Written by hand, all data is fictional.",
+  "documents": [
+    "Hallo, ich bin Zoltán Beke, LKW-Fahrer bei der Seez Transport AG in Sargans. Ich habe gekündigt per 31.3.2026, weil ich neue Stelle in Buchs habe. Jetzt will die Firma 6'400 Franken zurück für den Ausweis Kategorie C und CE, sie haben bezahlt im 2024. Im Vertrag steht nichts davon, nur Herr Good hat mündlich gesagt: „Wenn du 3 Jahre bleibst, ist gratis.“ Gestern ist ein Zahlungsbefehl gekommen vom Betreibungsamt Sargans, Nummer 260412. Was muss ich machen? Ist dringend.\nZoltán, 078 120 88 64",
+    "Antwort Unia Sargans, 20.3.2026: Lieber Zoltán, erheben Sie sofort Rechtsvorschlag, die Frist beträgt nur 10 Tage ab Zustellung. Eine Pflicht, Ausbildungskosten zurückzuzahlen, braucht eine klare Vereinbarung, die vor der Ausbildung getroffen wurde. Eine mündliche Bemerkung von Herrn Good genügt kaum. Bringen Sie den Zahlungsbefehl und den Arbeitsvertrag am 24.3.2026 vorbei."
+  ],
+  "expected": [
+    {
+      "text": "Zoltán Beke",
+      "type": "PERSON"
+    },
+    {
+      "text": "Seez Transport AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Sargans",
+      "type": "CITY"
+    },
+    {
+      "text": "31.3.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Buchs",
+      "type": "CITY"
+    },
+    {
+      "text": "6'400 Franken",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Good",
+      "type": "PERSON"
+    },
+    {
+      "text": "Betreibungsamt Sargans",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "260412",
+      "type": "DEBT_COLLECTION_REF"
+    },
+    {
+      "text": "Zoltán",
+      "type": "PERSON"
+    },
+    {
+      "text": "078 120 88 64",
+      "type": "PHONE"
+    },
+    {
+      "text": "Unia",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "20.3.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "24.3.2026",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 15,
+        "end": 26,
+        "text": "Zoltán Beke",
+        "type": "PERSON"
+      },
+      {
+        "start": 47,
+        "end": 64,
+        "text": "Seez Transport AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 68,
+        "end": 75,
+        "text": "Sargans",
+        "type": "CITY"
+      },
+      {
+        "start": 100,
+        "end": 109,
+        "text": "31.3.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 135,
+        "end": 140,
+        "text": "Buchs",
+        "type": "CITY"
+      },
+      {
+        "start": 168,
+        "end": 181,
+        "text": "6'400 Franken",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 292,
+        "end": 296,
+        "text": "Good",
+        "type": "PERSON"
+      },
+      {
+        "start": 401,
+        "end": 423,
+        "text": "Betreibungsamt Sargans",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 432,
+        "end": 438,
+        "text": "260412",
+        "type": "DEBT_COLLECTION_REF"
+      },
+      {
+        "start": 475,
+        "end": 481,
+        "text": "Zoltán",
+        "type": "PERSON"
+      },
+      {
+        "start": 483,
+        "end": 496,
+        "text": "078 120 88 64",
+        "type": "PHONE"
+      }
+    ],
+    [
+      {
+        "start": 8,
+        "end": 12,
+        "text": "Unia",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 13,
+        "end": 20,
+        "text": "Sargans",
+        "type": "CITY"
+      },
+      {
+        "start": 22,
+        "end": 31,
+        "text": "20.3.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 40,
+        "end": 46,
+        "text": "Zoltán",
+        "type": "PERSON"
+      },
+      {
+        "start": 285,
+        "end": 289,
+        "text": "Good",
+        "type": "PERSON"
+      },
+      {
+        "start": 360,
+        "end": 369,
+        "text": "24.3.2026",
+        "type": "DATE"
+      }
+    ]
+  ]
+}

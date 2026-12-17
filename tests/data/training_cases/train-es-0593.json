@@ -1,0 +1,113 @@
+{
+  "name": "train-es-0593",
+  "description": "Short note: cleaner's ID card and bank details for wage claim, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Datos para la reclamación – Sr. Henry Changoluisa\nEmpleador: Kristall Reinigungen GmbH, Industriestrasse 22, 6300 Zug\nPermiso B n.º ZG-B-0277154\nIBAN: CH59 0078 7000 3314 9925 6 (Zuger Kantonalbank)\nSalario pendiente: CHF 1'864.35 (octubre)\nTel.: 079 202 77 41"
+  ],
+  "expected": [
+    {
+      "text": "Henry Changoluisa",
+      "type": "PERSON"
+    },
+    {
+      "text": "Kristall Reinigungen GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Industriestrasse 22",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "6300",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Zug",
+      "type": "CITY"
+    },
+    {
+      "text": "ZG-B-0277154",
+      "type": "PERMIT_NUMBER"
+    },
+    {
+      "text": "CH59 0078 7000 3314 9925 6",
+      "type": "IBAN"
+    },
+    {
+      "text": "Zuger Kantonalbank",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "CHF 1'864.35",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "079 202 77 41",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 32,
+        "end": 49,
+        "text": "Henry Changoluisa",
+        "type": "PERSON"
+      },
+      {
+        "start": 61,
+        "end": 86,
+        "text": "Kristall Reinigungen GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 88,
+        "end": 107,
+        "text": "Industriestrasse 22",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 109,
+        "end": 113,
+        "text": "6300",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 114,
+        "end": 117,
+        "text": "Zug",
+        "type": "CITY"
+      },
+      {
+        "start": 132,
+        "end": 144,
+        "text": "ZG-B-0277154",
+        "type": "PERMIT_NUMBER"
+      },
+      {
+        "start": 151,
+        "end": 177,
+        "text": "CH59 0078 7000 3314 9925 6",
+        "type": "IBAN"
+      },
+      {
+        "start": 179,
+        "end": 197,
+        "text": "Zuger Kantonalbank",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 218,
+        "end": 230,
+        "text": "CHF 1'864.35",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 247,
+        "end": 260,
+        "text": "079 202 77 41",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

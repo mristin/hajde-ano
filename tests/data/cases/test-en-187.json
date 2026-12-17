@@ -1,0 +1,96 @@
+{
+  "name": "test-en-187",
+  "description": "Two documents: e-mail asking for deposit statement and bank reply, English, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "Dear Sir or Madam\n\nI rented a staff room from Hotel Waldhaus Lenzerheide until 30.11.2025 and my deposit of CHF 1,000 is on a rent deposit account with you (account no. 40-882117-5). The hotel did not object within the deadline. Please pay it out to me.\n\nKind regards\nJoseph Mensah-Bonsu\nIBAN CH85 0900 0000 1577 3920 4",
+    "Dear Mr Mensah-Bonsu\n\nWe need either a release signed by both parties or a final court decision, or proof that one year has passed since the end of the lease without any claim from the landlord. Please send us the signed release from the hotel.\n\nKind regards\nGraubündner Mietkautionsbank, Customer Service"
+  ],
+  "expected": [
+    {
+      "text": "Hotel Waldhaus Lenzerheide",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "30.11.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 1,000",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "40-882117-5",
+      "type": "CUSTOMER_NUMBER"
+    },
+    {
+      "text": "Joseph Mensah-Bonsu",
+      "type": "PERSON"
+    },
+    {
+      "text": "CH85 0900 0000 1577 3920 4",
+      "type": "IBAN"
+    },
+    {
+      "text": "Mensah-Bonsu",
+      "type": "PERSON"
+    },
+    {
+      "text": "Graubündner Mietkautionsbank",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 46,
+        "end": 72,
+        "text": "Hotel Waldhaus Lenzerheide",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 79,
+        "end": 89,
+        "text": "30.11.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 108,
+        "end": 117,
+        "text": "CHF 1,000",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 169,
+        "end": 180,
+        "text": "40-882117-5",
+        "type": "CUSTOMER_NUMBER"
+      },
+      {
+        "start": 268,
+        "end": 287,
+        "text": "Joseph Mensah-Bonsu",
+        "type": "PERSON"
+      },
+      {
+        "start": 293,
+        "end": 319,
+        "text": "CH85 0900 0000 1577 3920 4",
+        "type": "IBAN"
+      }
+    ],
+    [
+      {
+        "start": 8,
+        "end": 20,
+        "text": "Mensah-Bonsu",
+        "type": "PERSON"
+      },
+      {
+        "start": 259,
+        "end": 287,
+        "text": "Graubündner Mietkautionsbank",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

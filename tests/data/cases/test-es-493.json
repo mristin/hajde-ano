@@ -1,0 +1,123 @@
+{
+  "name": "test-es-493",
+  "description": "Note on a worker entered in the debt collection register because of a fake claim by a former employer, logistics, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Nota interna – Fachstelle Schuldenberatung Kanton Solothurn, 05.03.2026\nAsesor: Patricio Herrera Vial\n\nEl Sr. Ezequiel Mardones (argentino, permiso B) no consigue piso porque en el extracto de la Betreibungsamt Thal-Gäu aparece una Betreibung de CHF 9'800.– de Gäu Express Transporte AG, su antiguo empleador. Él hizo Rechtsvorschlag el 12.09.2025 y la empresa nunca siguió con la Rechtsöffnung.\n\nDesde el 1.1.2026 se le puede pedir a la Betreibungsamt que no comunique la Betreibung a terceros (Art. 8a Abs. 3 lit. d SchKG), porque han pasado más de tres meses. Formulario rellenado con él hoy. Coste CHF 40.–."
+  ],
+  "expected": [
+    {
+      "text": "Fachstelle Schuldenberatung Kanton Solothurn",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "05.03.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Patricio Herrera Vial",
+      "type": "PERSON"
+    },
+    {
+      "text": "Ezequiel Mardones",
+      "type": "PERSON"
+    },
+    {
+      "text": "argentino",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Betreibungsamt Thal-Gäu",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "CHF 9'800.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Gäu Express Transporte AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "12.09.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "1.1.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 40.–",
+      "type": "AMOUNT"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 15,
+        "end": 59,
+        "text": "Fachstelle Schuldenberatung Kanton Solothurn",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 61,
+        "end": 71,
+        "text": "05.03.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 80,
+        "end": 101,
+        "text": "Patricio Herrera Vial",
+        "type": "PERSON"
+      },
+      {
+        "start": 110,
+        "end": 127,
+        "text": "Ezequiel Mardones",
+        "type": "PERSON"
+      },
+      {
+        "start": 129,
+        "end": 138,
+        "text": "argentino",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 196,
+        "end": 219,
+        "text": "Betreibungsamt Thal-Gäu",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 246,
+        "end": 257,
+        "text": "CHF 9'800.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 261,
+        "end": 286,
+        "text": "Gäu Express Transporte AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 337,
+        "end": 347,
+        "text": "12.09.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 406,
+        "end": 414,
+        "text": "1.1.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 602,
+        "end": 610,
+        "text": "CHF 40.–",
+        "type": "AMOUNT"
+      }
+    ]
+  ]
+}

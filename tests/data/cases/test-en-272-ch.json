@@ -1,0 +1,115 @@
+{
+  "name": "test-en-272-ch",
+  "description": "SMS exchange of a warehouse worker sacked on the spot for refusing overtime, Logistik. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "Shift lead Darko (14:02): if u leave now dont come back tmrw\nKofi (14:03): my shift finish at 14:00, I told you I must pick my kid from kita\nShift lead Darko (14:05): then ur fired. Stapelwerk doesnt need people like u\nKofi (14:30): Mr Darko Ilic I want this in writing please. I worked here since 12.09.2022\n\n(Messages forwarded to the Unia office Aarau on 19.03.2025 by Kofi Mensah-Bonsu, 076 455 70 92)"
+  ],
+  "expected": [
+    {
+      "text": "Darko",
+      "type": "PERSON"
+    },
+    {
+      "text": "Kofi",
+      "type": "PERSON"
+    },
+    {
+      "text": "Stapelwerk",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Darko Ilic",
+      "type": "PERSON"
+    },
+    {
+      "text": "12.09.2022",
+      "type": "DATE"
+    },
+    {
+      "text": "Aarau",
+      "type": "CITY"
+    },
+    {
+      "text": "19.03.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Kofi Mensah-Bonsu",
+      "type": "PERSON"
+    },
+    {
+      "text": "076 455 70 92",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 11,
+        "end": 16,
+        "text": "Darko",
+        "type": "PERSON"
+      },
+      {
+        "start": 61,
+        "end": 65,
+        "text": "Kofi",
+        "type": "PERSON"
+      },
+      {
+        "start": 152,
+        "end": 157,
+        "text": "Darko",
+        "type": "PERSON"
+      },
+      {
+        "start": 182,
+        "end": 192,
+        "text": "Stapelwerk",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 219,
+        "end": 223,
+        "text": "Kofi",
+        "type": "PERSON"
+      },
+      {
+        "start": 236,
+        "end": 246,
+        "text": "Darko Ilic",
+        "type": "PERSON"
+      },
+      {
+        "start": 298,
+        "end": 308,
+        "text": "12.09.2022",
+        "type": "DATE"
+      },
+      {
+        "start": 349,
+        "end": 354,
+        "text": "Aarau",
+        "type": "CITY"
+      },
+      {
+        "start": 358,
+        "end": 368,
+        "text": "19.03.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 372,
+        "end": 389,
+        "text": "Kofi Mensah-Bonsu",
+        "type": "PERSON"
+      },
+      {
+        "start": 391,
+        "end": 404,
+        "text": "076 455 70 92",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

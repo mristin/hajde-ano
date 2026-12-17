@@ -1,0 +1,82 @@
+{
+  "name": "test-en-415",
+  "description": "Couple of seasonal workers ask about child allowance, short English e-mail and reply, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "Hello,\nmy husband and me work since December in the Berghaus Chäserrugg restaurant in Unterwasser, both on L permit. Our son lives with us. The boss says no Kinderzulage for L permit. Is it true?\nThank you, Lerma",
+    "Dear Lerma,\n\nthat is not correct. Employees with an L permit also have a right to family allowances in the canton of St. Gallen if the child lives in Switzerland, CHF 230 per month. Only one parent can receive it. Please ask the employer to register the claim with the Familienausgleichskasse; if he refuses, we can write to him.\n\nBest wishes\nBeratungsstelle Toggenburg"
+  ],
+  "expected": [
+    {
+      "text": "Berghaus Chäserrugg",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Unterwasser",
+      "type": "CITY"
+    },
+    {
+      "text": "Lerma",
+      "type": "PERSON"
+    },
+    {
+      "text": "Switzerland",
+      "type": "COUNTRY"
+    },
+    {
+      "text": "CHF 230",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Beratungsstelle Toggenburg",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 52,
+        "end": 71,
+        "text": "Berghaus Chäserrugg",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 86,
+        "end": 97,
+        "text": "Unterwasser",
+        "type": "CITY"
+      },
+      {
+        "start": 207,
+        "end": 212,
+        "text": "Lerma",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 5,
+        "end": 10,
+        "text": "Lerma",
+        "type": "PERSON"
+      },
+      {
+        "start": 150,
+        "end": 161,
+        "text": "Switzerland",
+        "type": "COUNTRY"
+      },
+      {
+        "start": 163,
+        "end": 170,
+        "text": "CHF 230",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 343,
+        "end": 369,
+        "text": "Beratungsstelle Toggenburg",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

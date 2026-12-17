@@ -1,0 +1,53 @@
+{
+  "name": "train-n-006",
+  "description": "SMS dismissal of a kitchen helper without notice period, short, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "Von: +41 79 552 08 13\nMo 14:02\n\nTenzin morgen nicht mehr kommen. Du bist fertig bei uns. Lohn kommt Ende Monat. Schlüssel bei Sandra abgeben. Grill Corner Wil"
+  ],
+  "expected": [
+    {
+      "text": "+41 79 552 08 13",
+      "type": "PHONE"
+    },
+    {
+      "text": "Tenzin",
+      "type": "PERSON"
+    },
+    {
+      "text": "Sandra",
+      "type": "PERSON"
+    },
+    {
+      "text": "Grill Corner Wil",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 5,
+        "end": 21,
+        "text": "+41 79 552 08 13",
+        "type": "PHONE"
+      },
+      {
+        "start": 32,
+        "end": 38,
+        "text": "Tenzin",
+        "type": "PERSON"
+      },
+      {
+        "start": 126,
+        "end": 132,
+        "text": "Sandra",
+        "type": "PERSON"
+      },
+      {
+        "start": 142,
+        "end": 158,
+        "text": "Grill Corner Wil",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "name": "test-en-370",
+  "description": "Thai cleaner of holiday flats in Saas-Fee paid for fewer hours than worked by the owner couple, e-mail to counsellor, seasonal cleaning, English. Written by hand, all data is fictional.",
+  "documents": [
+    "Subject: help please about my work\n\nHello Mrs Imboden,\n\nI am Siriporn Thongchaiyaphum, I am working cleaning holiday apartments in Saas-Fee for the Supersaxo couple since December. They pay me CHF 22 for one hour but only the hours they decide, not real hours. Saturday is change day, I clean 9 apartments alone from 9 to 19 o'clock but they pay 6 hours. I live in a studio from them at Obere Gasse 12 and they say if I am not happy I can go. My permit is B, I am married with Swiss man. My number 079 662 03 81.\n\nThank you\nSiri"
+  ],
+  "expected": [
+    {
+      "text": "Imboden",
+      "type": "PERSON"
+    },
+    {
+      "text": "Siriporn Thongchaiyaphum",
+      "type": "PERSON"
+    },
+    {
+      "text": "Saas-Fee",
+      "type": "CITY"
+    },
+    {
+      "text": "Supersaxo",
+      "type": "FAMILY"
+    },
+    {
+      "text": "CHF 22",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Obere Gasse 12",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "Swiss",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "079 662 03 81",
+      "type": "PHONE"
+    },
+    {
+      "text": "Siri",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 46,
+        "end": 53,
+        "text": "Imboden",
+        "type": "PERSON"
+      },
+      {
+        "start": 61,
+        "end": 85,
+        "text": "Siriporn Thongchaiyaphum",
+        "type": "PERSON"
+      },
+      {
+        "start": 131,
+        "end": 139,
+        "text": "Saas-Fee",
+        "type": "CITY"
+      },
+      {
+        "start": 148,
+        "end": 157,
+        "text": "Supersaxo",
+        "type": "FAMILY"
+      },
+      {
+        "start": 193,
+        "end": 199,
+        "text": "CHF 22",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 387,
+        "end": 401,
+        "text": "Obere Gasse 12",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 477,
+        "end": 482,
+        "text": "Swiss",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 498,
+        "end": 511,
+        "text": "079 662 03 81",
+        "type": "PHONE"
+      },
+      {
+        "start": 524,
+        "end": 528,
+        "text": "Siri",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

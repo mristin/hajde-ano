@@ -1,0 +1,193 @@
+{
+  "name": "test-es-274-ch",
+  "description": "Form for unemployment registration listing termination details, Logistik, Spanish. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "Solicitud de indemnización por desempleo – datos del último empleo (borrador en español para el cliente)\n\nApellido, nombre: Saldana Ruiz, Gerardo\nFecha de nacimiento: 23.06.1979\nN.º AVS: 756.8302.1145.60\nDirección: Bernstrasse 19, 3072 Ostermundigen\nTeléfono: 079 840 15 27\n\nÚltimo empleador: Wankdorf Stapler- und Lagerdienst AG, Freiburgstrasse 455, 3018 Bern\nActividad: carretillero\nInicio: 01.10.2019\nDespido recibido el: 26.02.2025, por: empleador\nFin del contrato: 30.04.2025\nMotivo indicado: reestructuración del almacén\nÚltimo salario bruto mensual: CHF 5'010.–\n\nInscripción en el RAV Bern-Ost el 03.03.2025."
+  ],
+  "expected": [
+    {
+      "text": "Saldana Ruiz",
+      "type": "PERSON"
+    },
+    {
+      "text": "Gerardo",
+      "type": "PERSON"
+    },
+    {
+      "text": "23.06.1979",
+      "type": "DATE_OF_BIRTH"
+    },
+    {
+      "text": "756.8302.1145.60",
+      "type": "SOCIAL_SECURITY_NUMBER"
+    },
+    {
+      "text": "Bernstrasse 19",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "3072",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Ostermundigen",
+      "type": "CITY"
+    },
+    {
+      "text": "079 840 15 27",
+      "type": "PHONE"
+    },
+    {
+      "text": "Wankdorf Stapler- und Lagerdienst AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Freiburgstrasse 455",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "3018",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Bern",
+      "type": "CITY"
+    },
+    {
+      "text": "01.10.2019",
+      "type": "DATE"
+    },
+    {
+      "text": "26.02.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "30.04.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 5'010.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "RAV Bern-Ost",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "03.03.2025",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 124,
+        "end": 136,
+        "text": "Saldana Ruiz",
+        "type": "PERSON"
+      },
+      {
+        "start": 138,
+        "end": 145,
+        "text": "Gerardo",
+        "type": "PERSON"
+      },
+      {
+        "start": 167,
+        "end": 177,
+        "text": "23.06.1979",
+        "type": "DATE_OF_BIRTH"
+      },
+      {
+        "start": 187,
+        "end": 203,
+        "text": "756.8302.1145.60",
+        "type": "SOCIAL_SECURITY_NUMBER"
+      },
+      {
+        "start": 215,
+        "end": 229,
+        "text": "Bernstrasse 19",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 231,
+        "end": 235,
+        "text": "3072",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 236,
+        "end": 249,
+        "text": "Ostermundigen",
+        "type": "CITY"
+      },
+      {
+        "start": 260,
+        "end": 273,
+        "text": "079 840 15 27",
+        "type": "PHONE"
+      },
+      {
+        "start": 293,
+        "end": 329,
+        "text": "Wankdorf Stapler- und Lagerdienst AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 331,
+        "end": 350,
+        "text": "Freiburgstrasse 455",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 352,
+        "end": 356,
+        "text": "3018",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 357,
+        "end": 361,
+        "text": "Bern",
+        "type": "CITY"
+      },
+      {
+        "start": 394,
+        "end": 404,
+        "text": "01.10.2019",
+        "type": "DATE"
+      },
+      {
+        "start": 426,
+        "end": 436,
+        "text": "26.02.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 471,
+        "end": 481,
+        "text": "30.04.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 558,
+        "end": 569,
+        "text": "CHF 5'010.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 589,
+        "end": 601,
+        "text": "RAV Bern-Ost",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 605,
+        "end": 615,
+        "text": "03.03.2025",
+        "type": "DATE"
+      }
+    ]
+  ]
+}

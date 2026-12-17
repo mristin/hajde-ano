@@ -1,0 +1,63 @@
+{
+  "name": "test-es-055",
+  "description": "Short SMS about night surcharge, cleaning of shopping centre, Reinigung, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Sr. Kälberer, soy Wilmer Ocampo del turno de noche del centro comercial Glatt. Desde el 1.10. no me pagan el 25 % de noche. Le pido que lo corrija o voy a Syna. Mi numero 076 918 02 47"
+  ],
+  "expected": [
+    {
+      "text": "Kälberer",
+      "type": "PERSON"
+    },
+    {
+      "text": "Wilmer Ocampo",
+      "type": "PERSON"
+    },
+    {
+      "text": "1.10.",
+      "type": "DATE"
+    },
+    {
+      "text": "Syna",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "076 918 02 47",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 4,
+        "end": 12,
+        "text": "Kälberer",
+        "type": "PERSON"
+      },
+      {
+        "start": 18,
+        "end": 31,
+        "text": "Wilmer Ocampo",
+        "type": "PERSON"
+      },
+      {
+        "start": 88,
+        "end": 93,
+        "text": "1.10.",
+        "type": "DATE"
+      },
+      {
+        "start": 155,
+        "end": 159,
+        "text": "Syna",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 171,
+        "end": 184,
+        "text": "076 918 02 47",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

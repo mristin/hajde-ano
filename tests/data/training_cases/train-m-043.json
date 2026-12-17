@@ -1,0 +1,95 @@
+{
+  "name": "train-m-043",
+  "description": "Ukrainian group chat of meal couriers about a tariff cut and unpaid kilometres. Written by hand, all data is fictional.",
+  "documents": [
+    "Telegram, Gruppe «Kur'ery Basel»\n\nMykola Shevchuk-Dovhan: хлопці, Bitefox знову змінили тарифи, тепер CHF 5.50 за доставку\nOlena P.: і за кілометри нічого. я вчора їздила до Муттенца\nMykola Shevchuk-Dovhan: є хтось, хто знає юриста? Unia каже приходити у вівторок\nOlena P.: я піду з тобою"
+  ],
+  "expected": [
+    {
+      "text": "Basel",
+      "type": "CITY"
+    },
+    {
+      "text": "Mykola Shevchuk-Dovhan",
+      "type": "PERSON"
+    },
+    {
+      "text": "Bitefox",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "CHF 5.50",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Olena P.",
+      "type": "PERSON"
+    },
+    {
+      "text": "Муттенца",
+      "type": "CITY"
+    },
+    {
+      "text": "Unia",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 26,
+        "end": 31,
+        "text": "Basel",
+        "type": "CITY"
+      },
+      {
+        "start": 34,
+        "end": 56,
+        "text": "Mykola Shevchuk-Dovhan",
+        "type": "PERSON"
+      },
+      {
+        "start": 66,
+        "end": 73,
+        "text": "Bitefox",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 102,
+        "end": 110,
+        "text": "CHF 5.50",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 123,
+        "end": 131,
+        "text": "Olena P.",
+        "type": "PERSON"
+      },
+      {
+        "start": 174,
+        "end": 182,
+        "text": "Муттенца",
+        "type": "CITY"
+      },
+      {
+        "start": 183,
+        "end": 205,
+        "text": "Mykola Shevchuk-Dovhan",
+        "type": "PERSON"
+      },
+      {
+        "start": 233,
+        "end": 237,
+        "text": "Unia",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 264,
+        "end": 272,
+        "text": "Olena P.",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

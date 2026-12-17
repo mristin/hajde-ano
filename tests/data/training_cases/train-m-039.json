@@ -1,0 +1,112 @@
+{
+  "name": "train-m-039",
+  "description": "Portuguese e-mail of a parcel courier charged for van damage, with counsellor's note, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "Olá Sra. Brändli,\n\nsou o Cleber, falei com a senhora na quarta. A empresa Entrega Já Logística GmbH mandou hoje a carta: dizem que eu devo pagar CHF 2'480 pelo dano no furgão (batida em Regensdorf no dia 21/10/2025). Mas o furgão é deles e eles disseram que tinha seguro. Eu ganho 190 francos por dia. Não tenho esse dinheiro.\n\nObrigado,\nCleber Antunes Vasconcelos",
+    "Notiz Brändli, 24.10.2025: Schadenersatz nur bei Grobfahrlässigkeit, Art. 321e OR. Firma sieht ihn als Subunternehmer, Status prüfen. Kopie der Versicherungspolice verlangen."
+  ],
+  "expected": [
+    {
+      "text": "Brändli",
+      "type": "PERSON"
+    },
+    {
+      "text": "Cleber",
+      "type": "PERSON"
+    },
+    {
+      "text": "Entrega Já Logística GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "CHF 2'480",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Regensdorf",
+      "type": "CITY"
+    },
+    {
+      "text": "21/10/2025",
+      "type": "DATE"
+    },
+    {
+      "text": "190 francos",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Cleber Antunes Vasconcelos",
+      "type": "PERSON"
+    },
+    {
+      "text": "24.10.2025",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 9,
+        "end": 16,
+        "text": "Brändli",
+        "type": "PERSON"
+      },
+      {
+        "start": 25,
+        "end": 31,
+        "text": "Cleber",
+        "type": "PERSON"
+      },
+      {
+        "start": 74,
+        "end": 99,
+        "text": "Entrega Já Logística GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 145,
+        "end": 154,
+        "text": "CHF 2'480",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 186,
+        "end": 196,
+        "text": "Regensdorf",
+        "type": "CITY"
+      },
+      {
+        "start": 204,
+        "end": 214,
+        "text": "21/10/2025",
+        "type": "DATE"
+      },
+      {
+        "start": 281,
+        "end": 292,
+        "text": "190 francos",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 338,
+        "end": 364,
+        "text": "Cleber Antunes Vasconcelos",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 6,
+        "end": 13,
+        "text": "Brändli",
+        "type": "PERSON"
+      },
+      {
+        "start": 15,
+        "end": 25,
+        "text": "24.10.2025",
+        "type": "DATE"
+      }
+    ]
+  ]
+}

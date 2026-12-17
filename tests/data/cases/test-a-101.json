@@ -1,0 +1,168 @@
+{
+  "name": "test-a-101",
+  "description": "Voice message: driver told to leave the company flat after sick leave and wage held back until keys are returned, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "Transkript Sprachnachricht (2:14 Min.), eingegangen am 22.09.2025 um 23.05 Uhr, von Arsim Gjergjaj\n\n«Jo, grüezi Frau Moser, Arsim da, Gjergjaj. Entschuldigung, so spät. Also, heute hat der Herr Wipf vom Büro gesagt, ich muss bis Ende Monat raus aus der Wohnung, wo die Firma uns gibt, an der Überlandstrasse 9. Weil ich zwei Wochen krank war mit dem Fuss. Und den Lohn vom August hat er auch noch nicht gemacht, er sagt, zuerst Schlüssel zurück, dann Lohn. Ich habe Frau und zwei Kinder hier, wo sollen wir hin? Die Firma ist Wipf Transporte, also Wipf Transport und Logistik GmbH in Dietikon, Sie wissen ja. Bitte rufen Sie zurück, 076 228 41 05.»",
+    "Rückruf 23.09.2025: Herr Gjergjaj (kosovarischer Staatsangehöriger, Ausweis B) hat einen eigenen Mietvertrag mit der Firma, unterschrieben 2023, Kopie bringt er. Kündigung nur mündlich. Augustlohn CHF 5'020 netto offen. Zurückbehalten des Lohns wegen Schlüssel ist unzulässig. Brief an Wipf heute raus."
+  ],
+  "expected": [
+    {
+      "text": "22.09.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Arsim Gjergjaj",
+      "type": "PERSON"
+    },
+    {
+      "text": "Moser",
+      "type": "PERSON"
+    },
+    {
+      "text": "Arsim",
+      "type": "PERSON"
+    },
+    {
+      "text": "Gjergjaj",
+      "type": "PERSON"
+    },
+    {
+      "text": "Wipf",
+      "type": "PERSON"
+    },
+    {
+      "text": "Überlandstrasse 9",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "Wipf Transporte",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Wipf Transport und Logistik GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Dietikon",
+      "type": "CITY"
+    },
+    {
+      "text": "076 228 41 05",
+      "type": "PHONE"
+    },
+    {
+      "text": "23.09.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "kosovarischer",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "CHF 5'020",
+      "type": "AMOUNT"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 55,
+        "end": 65,
+        "text": "22.09.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 84,
+        "end": 98,
+        "text": "Arsim Gjergjaj",
+        "type": "PERSON"
+      },
+      {
+        "start": 117,
+        "end": 122,
+        "text": "Moser",
+        "type": "PERSON"
+      },
+      {
+        "start": 124,
+        "end": 129,
+        "text": "Arsim",
+        "type": "PERSON"
+      },
+      {
+        "start": 134,
+        "end": 142,
+        "text": "Gjergjaj",
+        "type": "PERSON"
+      },
+      {
+        "start": 194,
+        "end": 198,
+        "text": "Wipf",
+        "type": "PERSON"
+      },
+      {
+        "start": 292,
+        "end": 309,
+        "text": "Überlandstrasse 9",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 526,
+        "end": 541,
+        "text": "Wipf Transporte",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 548,
+        "end": 580,
+        "text": "Wipf Transport und Logistik GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 584,
+        "end": 592,
+        "text": "Dietikon",
+        "type": "CITY"
+      },
+      {
+        "start": 633,
+        "end": 646,
+        "text": "076 228 41 05",
+        "type": "PHONE"
+      }
+    ],
+    [
+      {
+        "start": 8,
+        "end": 18,
+        "text": "23.09.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 25,
+        "end": 33,
+        "text": "Gjergjaj",
+        "type": "PERSON"
+      },
+      {
+        "start": 35,
+        "end": 48,
+        "text": "kosovarischer",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 197,
+        "end": 206,
+        "text": "CHF 5'020",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 286,
+        "end": 290,
+        "text": "Wipf",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

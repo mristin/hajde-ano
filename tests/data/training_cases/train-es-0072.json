@@ -1,0 +1,103 @@
+{
+  "name": "train-es-0072",
+  "description": "WhatsApp messages between a cleaning team leader and a worker about unpaid waiting time at a construction site cleaning, Reinigung, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Edwin Caicedo: Jairo mañana a las 6 en la obra de Dübendorf, final cleaning de los pisos\nJairo: ok jefe. la semana pasada esperamos 2 horas a que los pintores terminaran, eso se paga?\nEdwin Caicedo: no, el cliente no paga la espera, entonces nosotros tampoco\nJairo: pero yo estaba ahí, no me podía ir\nEdwin Caicedo: habla con Patrik en la oficina de Bauclean Final AG, yo no decido\nJairo: ya le escribí el 2/10 y no contesta"
+  ],
+  "expected": [
+    {
+      "text": "Edwin Caicedo",
+      "type": "PERSON"
+    },
+    {
+      "text": "Jairo",
+      "type": "PERSON"
+    },
+    {
+      "text": "Dübendorf",
+      "type": "CITY"
+    },
+    {
+      "text": "Patrik",
+      "type": "PERSON"
+    },
+    {
+      "text": "Bauclean Final AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "2/10",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 13,
+        "text": "Edwin Caicedo",
+        "type": "PERSON"
+      },
+      {
+        "start": 15,
+        "end": 20,
+        "text": "Jairo",
+        "type": "PERSON"
+      },
+      {
+        "start": 50,
+        "end": 59,
+        "text": "Dübendorf",
+        "type": "CITY"
+      },
+      {
+        "start": 89,
+        "end": 94,
+        "text": "Jairo",
+        "type": "PERSON"
+      },
+      {
+        "start": 184,
+        "end": 197,
+        "text": "Edwin Caicedo",
+        "type": "PERSON"
+      },
+      {
+        "start": 259,
+        "end": 264,
+        "text": "Jairo",
+        "type": "PERSON"
+      },
+      {
+        "start": 301,
+        "end": 314,
+        "text": "Edwin Caicedo",
+        "type": "PERSON"
+      },
+      {
+        "start": 326,
+        "end": 332,
+        "text": "Patrik",
+        "type": "PERSON"
+      },
+      {
+        "start": 350,
+        "end": 367,
+        "text": "Bauclean Final AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 382,
+        "end": 387,
+        "text": "Jairo",
+        "type": "PERSON"
+      },
+      {
+        "start": 406,
+        "end": 410,
+        "text": "2/10",
+        "type": "DATE"
+      }
+    ]
+  ]
+}

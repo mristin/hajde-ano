@@ -1,0 +1,160 @@
+{
+  "name": "train-a-155",
+  "description": "E-mail exchange between lawyer and warehouse worker about dismissal during sick leave, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "Von: Patrick Schwarzenbach <patrick.sch@example.ch>\nAn: lic. iur. Andrea Gubser <gubser@advokatur-stadthaus.example.ch>\nDatum: 5. Mai 2025\n\nGuten Tag Frau Gubser\n\nIch habe heute die Kündigung von der Logistikzentrum Grüze AG bekommen, datiert 30. April. Ich bin aber seit dem 14. April krankgeschrieben (Bandscheibe). Ich bin im vierten Dienstjahr. Der Teamleiter, Herr Ivan Petrić, hat am Telefon gesagt, «das läuft jetzt so». Ist das gültig?\n\nGruss\nPatrick Schwarzenbach",
+    "Von: Andrea Gubser\nAn: Patrick Schwarzenbach\nDatum: 6. Mai 2025\n\nLieber Herr Schwarzenbach\n\nNein. Ab dem zweiten bis und mit fünftem Dienstjahr gilt eine Sperrfrist von 90 Tagen. Eine Kündigung während dieser Zeit ist nichtig, sie muss nach Ablauf der Sperrfrist neu ausgesprochen werden. Ich schreibe der Firma heute noch. Bitte schicken Sie mir alle Arztzeugnisse und den Arbeitsvertrag.\n\nFreundliche Grüsse\nAndrea Gubser"
+  ],
+  "expected": [
+    {
+      "text": "Patrick Schwarzenbach",
+      "type": "PERSON"
+    },
+    {
+      "text": "patrick.sch@example.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "Andrea Gubser",
+      "type": "PERSON"
+    },
+    {
+      "text": "gubser@advokatur-stadthaus.example.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "5. Mai 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Gubser",
+      "type": "PERSON"
+    },
+    {
+      "text": "Logistikzentrum Grüze AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "30. April",
+      "type": "DATE"
+    },
+    {
+      "text": "14. April",
+      "type": "DATE"
+    },
+    {
+      "text": "Ivan Petrić",
+      "type": "PERSON"
+    },
+    {
+      "text": "6. Mai 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Schwarzenbach",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 5,
+        "end": 26,
+        "text": "Patrick Schwarzenbach",
+        "type": "PERSON"
+      },
+      {
+        "start": 28,
+        "end": 50,
+        "text": "patrick.sch@example.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 66,
+        "end": 79,
+        "text": "Andrea Gubser",
+        "type": "PERSON"
+      },
+      {
+        "start": 81,
+        "end": 118,
+        "text": "gubser@advokatur-stadthaus.example.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 127,
+        "end": 138,
+        "text": "5. Mai 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 155,
+        "end": 161,
+        "text": "Gubser",
+        "type": "PERSON"
+      },
+      {
+        "start": 200,
+        "end": 224,
+        "text": "Logistikzentrum Grüze AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 243,
+        "end": 252,
+        "text": "30. April",
+        "type": "DATE"
+      },
+      {
+        "start": 276,
+        "end": 285,
+        "text": "14. April",
+        "type": "DATE"
+      },
+      {
+        "start": 370,
+        "end": 381,
+        "text": "Ivan Petrić",
+        "type": "PERSON"
+      },
+      {
+        "start": 451,
+        "end": 472,
+        "text": "Patrick Schwarzenbach",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 5,
+        "end": 18,
+        "text": "Andrea Gubser",
+        "type": "PERSON"
+      },
+      {
+        "start": 23,
+        "end": 44,
+        "text": "Patrick Schwarzenbach",
+        "type": "PERSON"
+      },
+      {
+        "start": 52,
+        "end": 63,
+        "text": "6. Mai 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 77,
+        "end": 90,
+        "text": "Schwarzenbach",
+        "type": "PERSON"
+      },
+      {
+        "start": 410,
+        "end": 423,
+        "text": "Andrea Gubser",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

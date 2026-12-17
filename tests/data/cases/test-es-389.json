@@ -1,0 +1,139 @@
+{
+  "name": "test-es-389",
+  "description": "Couple working as cleaners in holiday apartments, end-of-season deductions, Spanish advice note, seasonal cleaning. Written by hand, all data is fictional.",
+  "documents": [
+    "Asesoría – Centro Social Protestante, Ginebra, antena de Champéry\nFecha: 24.04.2025\n\nLos esposos Ordóñez, guatemaltecos, trabajaron la temporada de invierno limpiando apartamentos de vacaciones para Chalets Clean Portes du Soleil Sàrl en Champéry y Morgins. Cobraban por apartamento limpiado (CHF 28.–), sin salario por hora. Los sábados limpiaban hasta 14 apartamentos cada uno.\n\nAl final de la temporada la empresa descontó CHF 1'200.– «por quejas de clientes» sin ninguna prueba. El gerente es el Sr. Loïc Défago, tel. 024 479 11 03.\n\nCalcular salario mínimo por hora según el CCT de limpieza de Suiza romanda y comparar. Pedir la lista de apartamentos limpiados."
+  ],
+  "expected": [
+    {
+      "text": "Centro Social Protestante",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Ginebra",
+      "type": "CITY"
+    },
+    {
+      "text": "Champéry",
+      "type": "CITY"
+    },
+    {
+      "text": "24.04.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Ordóñez",
+      "type": "FAMILY"
+    },
+    {
+      "text": "guatemaltecos",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Chalets Clean Portes du Soleil Sàrl",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Morgins",
+      "type": "CITY"
+    },
+    {
+      "text": "CHF 28.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 1'200.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Loïc Défago",
+      "type": "PERSON"
+    },
+    {
+      "text": "024 479 11 03",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 11,
+        "end": 36,
+        "text": "Centro Social Protestante",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 38,
+        "end": 45,
+        "text": "Ginebra",
+        "type": "CITY"
+      },
+      {
+        "start": 57,
+        "end": 65,
+        "text": "Champéry",
+        "type": "CITY"
+      },
+      {
+        "start": 73,
+        "end": 83,
+        "text": "24.04.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 97,
+        "end": 104,
+        "text": "Ordóñez",
+        "type": "FAMILY"
+      },
+      {
+        "start": 106,
+        "end": 119,
+        "text": "guatemaltecos",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 199,
+        "end": 234,
+        "text": "Chalets Clean Portes du Soleil Sàrl",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 238,
+        "end": 246,
+        "text": "Champéry",
+        "type": "CITY"
+      },
+      {
+        "start": 249,
+        "end": 256,
+        "text": "Morgins",
+        "type": "CITY"
+      },
+      {
+        "start": 293,
+        "end": 301,
+        "text": "CHF 28.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 426,
+        "end": 437,
+        "text": "CHF 1'200.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 504,
+        "end": 515,
+        "text": "Loïc Défago",
+        "type": "PERSON"
+      },
+      {
+        "start": 522,
+        "end": 535,
+        "text": "024 479 11 03",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

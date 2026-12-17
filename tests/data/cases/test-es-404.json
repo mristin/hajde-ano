@@ -1,0 +1,129 @@
+{
+  "name": "test-es-404",
+  "description": "Family from Bolivia living in employer's flat, permit tied to job, cleaning, Spanish file note with family surname. Written by hand, all data is fictional.",
+  "documents": [
+    "Nota de expediente – Misión Católica de Lengua Española Basel\n\nFecha: 17/06/2024\nConsejera: Inés Valbuena\n\nLa familia Mamani Choque vive desde marzo en un piso de dos habitaciones en la Elsässerstrasse 118, 4056 Basel, que pertenece a su empleador, la empresa de limpieza Rheinblick Facility Services GmbH. El marido trabaja allí de noche, la esposa limpia oficinas por las mañanas. El alquiler de CHF 1'650.– se descuenta directamente del salario de él.\n\nAhora el empleador amenaza con despedirlo y les exige dejar el piso en 30 días. Los Mamani Choque temen además perder el permiso L, porque depende de este contrato.\n\nPróximos pasos: contactar a la Schlichtungsstelle für Mietstreitigkeiten Basel-Stadt y pedir cita con el Amt für Migration und Bürgerrecht."
+  ],
+  "expected": [
+    {
+      "text": "Misión Católica de Lengua Española Basel",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "17/06/2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Inés Valbuena",
+      "type": "PERSON"
+    },
+    {
+      "text": "Mamani Choque",
+      "type": "FAMILY"
+    },
+    {
+      "text": "Elsässerstrasse 118",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "4056",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Basel",
+      "type": "CITY"
+    },
+    {
+      "text": "Rheinblick Facility Services GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "CHF 1'650.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Schlichtungsstelle für Mietstreitigkeiten Basel-Stadt",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "Amt für Migration und Bürgerrecht",
+      "type": "GOVERNMENT_AGENCY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 21,
+        "end": 61,
+        "text": "Misión Católica de Lengua Española Basel",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 70,
+        "end": 80,
+        "text": "17/06/2024",
+        "type": "DATE"
+      },
+      {
+        "start": 92,
+        "end": 105,
+        "text": "Inés Valbuena",
+        "type": "PERSON"
+      },
+      {
+        "start": 118,
+        "end": 131,
+        "text": "Mamani Choque",
+        "type": "FAMILY"
+      },
+      {
+        "start": 186,
+        "end": 205,
+        "text": "Elsässerstrasse 118",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 207,
+        "end": 211,
+        "text": "4056",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 212,
+        "end": 217,
+        "text": "Basel",
+        "type": "CITY"
+      },
+      {
+        "start": 272,
+        "end": 305,
+        "text": "Rheinblick Facility Services GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 398,
+        "end": 409,
+        "text": "CHF 1'650.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 540,
+        "end": 553,
+        "text": "Mamani Choque",
+        "type": "FAMILY"
+      },
+      {
+        "start": 653,
+        "end": 706,
+        "text": "Schlichtungsstelle für Mietstreitigkeiten Basel-Stadt",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 727,
+        "end": 760,
+        "text": "Amt für Migration und Bürgerrecht",
+        "type": "GOVERNMENT_AGENCY"
+      }
+    ]
+  ]
+}

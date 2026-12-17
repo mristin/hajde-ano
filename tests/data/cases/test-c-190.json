@@ -1,0 +1,83 @@
+{
+  "name": "test-c-190",
+  "description": "No payslips and unexplained fluctuating wage payments, Reinigung, Emmen. Written by hand, all data is fictional.",
+  "documents": [
+    "Notiz: Delia Ccoyllo Huarancca, Peruanerin, Reinigerin bei der Gersag Facility GmbH in Emmen, erhält seit Januar 2026 keine Lohnabrechnungen mehr; die Zahlungen auf ihr Konto schwanken ohne Erklärung zwischen CHF 1'480.– und CHF 2'210.–."
+  ],
+  "expected": [
+    {
+      "text": "Delia Ccoyllo Huarancca",
+      "type": "PERSON"
+    },
+    {
+      "text": "Peruanerin",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Gersag Facility GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Emmen",
+      "type": "CITY"
+    },
+    {
+      "text": "Januar 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 1'480.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 2'210.–",
+      "type": "AMOUNT"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 7,
+        "end": 30,
+        "text": "Delia Ccoyllo Huarancca",
+        "type": "PERSON"
+      },
+      {
+        "start": 32,
+        "end": 42,
+        "text": "Peruanerin",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 63,
+        "end": 83,
+        "text": "Gersag Facility GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 87,
+        "end": 92,
+        "text": "Emmen",
+        "type": "CITY"
+      },
+      {
+        "start": 106,
+        "end": 117,
+        "text": "Januar 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 209,
+        "end": 220,
+        "text": "CHF 1'480.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 225,
+        "end": 236,
+        "text": "CHF 2'210.–",
+        "type": "AMOUNT"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "name": "train-h-115",
+  "description": "Contact form message of a Ukrainian cleaner of short-term rental flats in Lausanne, French, imperfect. Written by hand, all data is fictional.",
+  "documents": [
+    "Bonjour, je m'appelle Oksana Hrytsenko, je suis ukrainienne avec permis S (S-0945512). Je travaille pour Cocon Conciergerie à Lausanne, on nettoie des appartements de location courte durée. Ils paient 22 francs par appartement, peu importe la taille. Hier j'ai fait 6 appartements en 9 heures. Est-ce que c'est légal? Mon chef c'est M. Thibaut Ecoffey. Mon numéro 077 902 41 18. Merci beaucoup."
+  ],
+  "expected": [
+    {
+      "text": "Oksana Hrytsenko",
+      "type": "PERSON"
+    },
+    {
+      "text": "ukrainienne",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "S-0945512",
+      "type": "PERMIT_NUMBER"
+    },
+    {
+      "text": "Cocon Conciergerie",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Lausanne",
+      "type": "CITY"
+    },
+    {
+      "text": "22 francs",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Thibaut Ecoffey",
+      "type": "PERSON"
+    },
+    {
+      "text": "077 902 41 18",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 22,
+        "end": 38,
+        "text": "Oksana Hrytsenko",
+        "type": "PERSON"
+      },
+      {
+        "start": 48,
+        "end": 59,
+        "text": "ukrainienne",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 75,
+        "end": 84,
+        "text": "S-0945512",
+        "type": "PERMIT_NUMBER"
+      },
+      {
+        "start": 105,
+        "end": 123,
+        "text": "Cocon Conciergerie",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 126,
+        "end": 134,
+        "text": "Lausanne",
+        "type": "CITY"
+      },
+      {
+        "start": 201,
+        "end": 210,
+        "text": "22 francs",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 336,
+        "end": 351,
+        "text": "Thibaut Ecoffey",
+        "type": "PERSON"
+      },
+      {
+        "start": 364,
+        "end": 377,
+        "text": "077 902 41 18",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

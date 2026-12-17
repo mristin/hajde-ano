@@ -1,0 +1,168 @@
+{
+  "name": "train-es-0847",
+  "description": "Cleaner employed directly by an elderly woman in Lausanne, family members dispute hours, chat and counsellor note in Spanish, family mentioned. Written by hand, all data is fictional.",
+  "documents": [
+    "[21/05/2024 18:40] Socorro: buenas tardes, soy la que limpia donde la señora Favre. Sus hijos, los Favre-Ducret, me dicen que solo trabajo 2 horas y no 4 como siempre\n[21/05/2024 18:41] Socorro: y no quieren pagar abril, 340 francos\n[21/05/2024 19:05] Sindicato Unia Vaud: Buenas tardes Socorro, ¿tiene algún papel o mensajes de la señora con las horas?\n[21/05/2024 19:07] Socorro: ella me anotaba todo en un cuaderno, lo tengo yo",
+    "Nota Unia Vaud, 23.05.2024: Socorro Plasencia Vela, empleada por la Sra. Odette Favre (88 años), Avenue de Béthusy 30, Lausanne. Los hijos tienen ahora un poder. Pedir el pago de abril por carta, adjuntando copia del cuaderno."
+  ],
+  "expected": [
+    {
+      "text": "21/05/2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Socorro",
+      "type": "PERSON"
+    },
+    {
+      "text": "Favre",
+      "type": "PERSON"
+    },
+    {
+      "text": "Favre-Ducret",
+      "type": "FAMILY"
+    },
+    {
+      "text": "340 francos",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Unia Vaud",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "23.05.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Socorro Plasencia Vela",
+      "type": "PERSON"
+    },
+    {
+      "text": "Odette Favre",
+      "type": "PERSON"
+    },
+    {
+      "text": "Avenue de Béthusy 30",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "Lausanne",
+      "type": "CITY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 1,
+        "end": 11,
+        "text": "21/05/2024",
+        "type": "DATE"
+      },
+      {
+        "start": 19,
+        "end": 26,
+        "text": "Socorro",
+        "type": "PERSON"
+      },
+      {
+        "start": 77,
+        "end": 82,
+        "text": "Favre",
+        "type": "PERSON"
+      },
+      {
+        "start": 99,
+        "end": 111,
+        "text": "Favre-Ducret",
+        "type": "FAMILY"
+      },
+      {
+        "start": 168,
+        "end": 178,
+        "text": "21/05/2024",
+        "type": "DATE"
+      },
+      {
+        "start": 186,
+        "end": 193,
+        "text": "Socorro",
+        "type": "PERSON"
+      },
+      {
+        "start": 221,
+        "end": 232,
+        "text": "340 francos",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 234,
+        "end": 244,
+        "text": "21/05/2024",
+        "type": "DATE"
+      },
+      {
+        "start": 262,
+        "end": 271,
+        "text": "Unia Vaud",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 287,
+        "end": 294,
+        "text": "Socorro",
+        "type": "PERSON"
+      },
+      {
+        "start": 355,
+        "end": 365,
+        "text": "21/05/2024",
+        "type": "DATE"
+      },
+      {
+        "start": 373,
+        "end": 380,
+        "text": "Socorro",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 5,
+        "end": 14,
+        "text": "Unia Vaud",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 16,
+        "end": 26,
+        "text": "23.05.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 28,
+        "end": 50,
+        "text": "Socorro Plasencia Vela",
+        "type": "PERSON"
+      },
+      {
+        "start": 73,
+        "end": 85,
+        "text": "Odette Favre",
+        "type": "PERSON"
+      },
+      {
+        "start": 97,
+        "end": 117,
+        "text": "Avenue de Béthusy 30",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 119,
+        "end": 127,
+        "text": "Lausanne",
+        "type": "CITY"
+      }
+    ]
+  ]
+}

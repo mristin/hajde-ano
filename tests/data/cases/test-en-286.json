@@ -1,0 +1,83 @@
+{
+  "name": "test-en-286",
+  "description": "SMS from a Romanian cleaner asking about notice received on the last day of the month, Reinigung. Written by hand, all data is fictional.",
+  "documents": [
+    "Bună ziua / hello Mrs Keller, its Ionela Dumitrescu. I got letter from FreshSpace Cleaning on 31.10 evening, they give notice to end of november. But postman bring it 1.11 because I was not home, I took it at post office 4.11. Does my notice go to end of december then? Thanks, Ionela"
+  ],
+  "expected": [
+    {
+      "text": "Keller",
+      "type": "PERSON"
+    },
+    {
+      "text": "Ionela Dumitrescu",
+      "type": "PERSON"
+    },
+    {
+      "text": "FreshSpace Cleaning",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "31.10",
+      "type": "DATE"
+    },
+    {
+      "text": "1.11",
+      "type": "DATE"
+    },
+    {
+      "text": "4.11",
+      "type": "DATE"
+    },
+    {
+      "text": "Ionela",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 22,
+        "end": 28,
+        "text": "Keller",
+        "type": "PERSON"
+      },
+      {
+        "start": 34,
+        "end": 51,
+        "text": "Ionela Dumitrescu",
+        "type": "PERSON"
+      },
+      {
+        "start": 71,
+        "end": 90,
+        "text": "FreshSpace Cleaning",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 94,
+        "end": 99,
+        "text": "31.10",
+        "type": "DATE"
+      },
+      {
+        "start": 167,
+        "end": 171,
+        "text": "1.11",
+        "type": "DATE"
+      },
+      {
+        "start": 221,
+        "end": 225,
+        "text": "4.11",
+        "type": "DATE"
+      },
+      {
+        "start": 278,
+        "end": 284,
+        "text": "Ionela",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

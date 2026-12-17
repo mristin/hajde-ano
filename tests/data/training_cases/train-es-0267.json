@@ -1,0 +1,205 @@
+{
+  "name": "train-es-0267",
+  "description": "Unemployment insurance form excerpt after dismissal during illness, Gastro, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Solicitud de prestaciones – Arbeitslosenkasse Unia, Basel (copia en español para la asegurada)\n\nApellido, nombre: Morales Quintero, Diana Carolina\nFecha de nacimiento: 02.02.1991\nN.º AVS: 756.9031.4478.12\nDirección: Klybeckstrasse 144, 4057 Basel\nIBAN: CH39 0900 0000 4061 2289 5\n\nÚltimo empleador: Kaffeestube Zum Lällekönig GmbH, Rheinsprung 7, 4051 Basel\nDuración: 15.08.2022 – 30.04.2025\nMotivo del fin: despido por el empleador\n\nObservación de la asesora (L. Gutzwiller): El despido fue entregado el 17.03.2025, durante la incapacidad laboral (desde el 03.03.2025). Se ha impugnado; posible prolongación del contrato hasta el 30.06.2025. Indemnización diaria provisional."
+  ],
+  "expected": [
+    {
+      "text": "Arbeitslosenkasse Unia",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Basel",
+      "type": "CITY"
+    },
+    {
+      "text": "Morales Quintero",
+      "type": "PERSON"
+    },
+    {
+      "text": "Diana Carolina",
+      "type": "PERSON"
+    },
+    {
+      "text": "02.02.1991",
+      "type": "DATE_OF_BIRTH"
+    },
+    {
+      "text": "756.9031.4478.12",
+      "type": "SOCIAL_SECURITY_NUMBER"
+    },
+    {
+      "text": "Klybeckstrasse 144",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "4057",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "CH39 0900 0000 4061 2289 5",
+      "type": "IBAN"
+    },
+    {
+      "text": "Kaffeestube Zum Lällekönig GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Rheinsprung 7",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "4051",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "15.08.2022",
+      "type": "DATE"
+    },
+    {
+      "text": "30.04.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "L. Gutzwiller",
+      "type": "PERSON"
+    },
+    {
+      "text": "17.03.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "03.03.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "30.06.2025",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 28,
+        "end": 50,
+        "text": "Arbeitslosenkasse Unia",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 52,
+        "end": 57,
+        "text": "Basel",
+        "type": "CITY"
+      },
+      {
+        "start": 114,
+        "end": 130,
+        "text": "Morales Quintero",
+        "type": "PERSON"
+      },
+      {
+        "start": 132,
+        "end": 146,
+        "text": "Diana Carolina",
+        "type": "PERSON"
+      },
+      {
+        "start": 168,
+        "end": 178,
+        "text": "02.02.1991",
+        "type": "DATE_OF_BIRTH"
+      },
+      {
+        "start": 188,
+        "end": 204,
+        "text": "756.9031.4478.12",
+        "type": "SOCIAL_SECURITY_NUMBER"
+      },
+      {
+        "start": 216,
+        "end": 234,
+        "text": "Klybeckstrasse 144",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 236,
+        "end": 240,
+        "text": "4057",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 241,
+        "end": 246,
+        "text": "Basel",
+        "type": "CITY"
+      },
+      {
+        "start": 253,
+        "end": 279,
+        "text": "CH39 0900 0000 4061 2289 5",
+        "type": "IBAN"
+      },
+      {
+        "start": 299,
+        "end": 330,
+        "text": "Kaffeestube Zum Lällekönig GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 332,
+        "end": 345,
+        "text": "Rheinsprung 7",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 347,
+        "end": 351,
+        "text": "4051",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 352,
+        "end": 357,
+        "text": "Basel",
+        "type": "CITY"
+      },
+      {
+        "start": 368,
+        "end": 378,
+        "text": "15.08.2022",
+        "type": "DATE"
+      },
+      {
+        "start": 381,
+        "end": 391,
+        "text": "30.04.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 461,
+        "end": 474,
+        "text": "L. Gutzwiller",
+        "type": "PERSON"
+      },
+      {
+        "start": 505,
+        "end": 515,
+        "text": "17.03.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 558,
+        "end": 568,
+        "text": "03.03.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 631,
+        "end": 641,
+        "text": "30.06.2025",
+        "type": "DATE"
+      }
+    ]
+  ]
+}

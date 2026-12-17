@@ -1,0 +1,83 @@
+{
+  "name": "train-es-0784-ch",
+  "description": "SMS of a truck driver's wife reporting that her husband was isolated after testifying for a colleague, Logistik, Spanish. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "Buenas noches, le escribe Monica, la esposa de Ricardo Benalcazar. Desde que él declaró a favor del compañero Dragan en la Schlichtungsbehörde Dielsdorf, en Trans-Alp Spedition Regensdorf no le dan rutas, lo tienen lavando camiones todo el dia y le quitaron las dietas, son como CHF 400 menos al mes. Él no quiere molestar pero yo lo veo mal. Gracias. 078 223 67 01"
+  ],
+  "expected": [
+    {
+      "text": "Monica",
+      "type": "PERSON"
+    },
+    {
+      "text": "Ricardo Benalcazar",
+      "type": "PERSON"
+    },
+    {
+      "text": "Dragan",
+      "type": "PERSON"
+    },
+    {
+      "text": "Schlichtungsbehörde Dielsdorf",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "Trans-Alp Spedition Regensdorf",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "CHF 400",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "078 223 67 01",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 26,
+        "end": 32,
+        "text": "Monica",
+        "type": "PERSON"
+      },
+      {
+        "start": 47,
+        "end": 65,
+        "text": "Ricardo Benalcazar",
+        "type": "PERSON"
+      },
+      {
+        "start": 110,
+        "end": 116,
+        "text": "Dragan",
+        "type": "PERSON"
+      },
+      {
+        "start": 123,
+        "end": 152,
+        "text": "Schlichtungsbehörde Dielsdorf",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 157,
+        "end": 187,
+        "text": "Trans-Alp Spedition Regensdorf",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 279,
+        "end": 286,
+        "text": "CHF 400",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 352,
+        "end": 365,
+        "text": "078 223 67 01",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,175 @@
+{
+  "name": "train-j-068",
+  "description": "WhatsApp in French, Senegalese delivery driver asks whether the employer may keep his residence card. Written by hand, all data is fictional.",
+  "documents": [
+    "[21/03/2025 08:02] Moustapha: bonjour mr Rossier c moustapha. le patron de RapidLivraison a garder mon permis B depuis lundi il dit c pour la police des assurances\n[21/03/2025 08:03] Moustapha: c normal?\n[21/03/2025 08:40] Julien Rossier: Bonjour Moustapha, non, ce n'est pas normal. Votre permis est un document personnel. Il peut faire une copie, c'est tout.\n[21/03/2025 08:41] Julien Rossier: Comment s'appelle le patron?\n[21/03/2025 08:45] Moustapha: Mr Kessler, dépôt à Crissier\n[21/03/2025 08:46] Julien Rossier: Je l'appelle ce matin. Envoyez-moi votre numéro de permis svp.\n[21/03/2025 08:52] Moustapha: B 4106 7723"
+  ],
+  "expected": [
+    {
+      "text": "Moustapha",
+      "type": "PERSON"
+    },
+    {
+      "text": "moustapha",
+      "type": "PERSON"
+    },
+    {
+      "text": "Rossier",
+      "type": "PERSON"
+    },
+    {
+      "text": "Julien Rossier",
+      "type": "PERSON"
+    },
+    {
+      "text": "RapidLivraison",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Kessler",
+      "type": "PERSON"
+    },
+    {
+      "text": "Crissier",
+      "type": "CITY"
+    },
+    {
+      "text": "B 4106 7723",
+      "type": "PERMIT_NUMBER"
+    },
+    {
+      "text": "21/03/2025",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 1,
+        "end": 11,
+        "text": "21/03/2025",
+        "type": "DATE"
+      },
+      {
+        "start": 19,
+        "end": 28,
+        "text": "Moustapha",
+        "type": "PERSON"
+      },
+      {
+        "start": 41,
+        "end": 48,
+        "text": "Rossier",
+        "type": "PERSON"
+      },
+      {
+        "start": 51,
+        "end": 60,
+        "text": "moustapha",
+        "type": "PERSON"
+      },
+      {
+        "start": 75,
+        "end": 89,
+        "text": "RapidLivraison",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 165,
+        "end": 175,
+        "text": "21/03/2025",
+        "type": "DATE"
+      },
+      {
+        "start": 183,
+        "end": 192,
+        "text": "Moustapha",
+        "type": "PERSON"
+      },
+      {
+        "start": 205,
+        "end": 215,
+        "text": "21/03/2025",
+        "type": "DATE"
+      },
+      {
+        "start": 223,
+        "end": 237,
+        "text": "Julien Rossier",
+        "type": "PERSON"
+      },
+      {
+        "start": 247,
+        "end": 256,
+        "text": "Moustapha",
+        "type": "PERSON"
+      },
+      {
+        "start": 362,
+        "end": 372,
+        "text": "21/03/2025",
+        "type": "DATE"
+      },
+      {
+        "start": 380,
+        "end": 394,
+        "text": "Julien Rossier",
+        "type": "PERSON"
+      },
+      {
+        "start": 426,
+        "end": 436,
+        "text": "21/03/2025",
+        "type": "DATE"
+      },
+      {
+        "start": 444,
+        "end": 453,
+        "text": "Moustapha",
+        "type": "PERSON"
+      },
+      {
+        "start": 458,
+        "end": 465,
+        "text": "Kessler",
+        "type": "PERSON"
+      },
+      {
+        "start": 475,
+        "end": 483,
+        "text": "Crissier",
+        "type": "CITY"
+      },
+      {
+        "start": 485,
+        "end": 495,
+        "text": "21/03/2025",
+        "type": "DATE"
+      },
+      {
+        "start": 503,
+        "end": 517,
+        "text": "Julien Rossier",
+        "type": "PERSON"
+      },
+      {
+        "start": 583,
+        "end": 593,
+        "text": "21/03/2025",
+        "type": "DATE"
+      },
+      {
+        "start": 601,
+        "end": 610,
+        "text": "Moustapha",
+        "type": "PERSON"
+      },
+      {
+        "start": 612,
+        "end": 623,
+        "text": "B 4106 7723",
+        "type": "PERMIT_NUMBER"
+      }
+    ]
+  ]
+}

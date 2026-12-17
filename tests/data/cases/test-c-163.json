@@ -1,0 +1,73 @@
+{
+  "name": "test-c-163",
+  "description": "Hourly wage below the cleaning CLA and no 13th salary, Reinigung, Sargans. Written by hand, all data is fictional.",
+  "documents": [
+    "Kurz notiert: Diana Marcela Agudelo, Kolumbianerin, Unterhaltsreinigerin bei der Seeztal Glanz GmbH in Sargans, erhält CHF 19.20 pro Stunde und keinen 13. Monatslohn, obwohl beides im GAV geregelt ist. Der Chef, Herr Tinner, sagt, der GAV gelte „nur für die grossen Firmen“."
+  ],
+  "expected": [
+    {
+      "text": "Diana Marcela Agudelo",
+      "type": "PERSON"
+    },
+    {
+      "text": "Kolumbianerin",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Seeztal Glanz GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Sargans",
+      "type": "CITY"
+    },
+    {
+      "text": "CHF 19.20",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Tinner",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 14,
+        "end": 35,
+        "text": "Diana Marcela Agudelo",
+        "type": "PERSON"
+      },
+      {
+        "start": 37,
+        "end": 50,
+        "text": "Kolumbianerin",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 81,
+        "end": 99,
+        "text": "Seeztal Glanz GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 103,
+        "end": 110,
+        "text": "Sargans",
+        "type": "CITY"
+      },
+      {
+        "start": 119,
+        "end": 128,
+        "text": "CHF 19.20",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 217,
+        "end": 223,
+        "text": "Tinner",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

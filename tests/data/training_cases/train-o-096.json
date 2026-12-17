@@ -1,0 +1,53 @@
+{
+  "name": "train-o-096",
+  "description": "Short French SMS of a cleaner about rent deducted twice in one month, French. Written by hand, all data is fictional.",
+  "documents": [
+    "Bonjour M. Favre, c'est Adjoa Mensah. Sur ma fiche d'octobre, Nettoyage Pro Chablais a retenu 2 fois le loyer du studio, 2 x 680 francs. J'ai seulement 1'420 sur le compte. Je peux venir demain à la permanence?"
+  ],
+  "expected": [
+    {
+      "text": "Favre",
+      "type": "PERSON"
+    },
+    {
+      "text": "Adjoa Mensah",
+      "type": "PERSON"
+    },
+    {
+      "text": "Nettoyage Pro Chablais",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "680 francs",
+      "type": "AMOUNT"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 11,
+        "end": 16,
+        "text": "Favre",
+        "type": "PERSON"
+      },
+      {
+        "start": 24,
+        "end": 36,
+        "text": "Adjoa Mensah",
+        "type": "PERSON"
+      },
+      {
+        "start": 62,
+        "end": 84,
+        "text": "Nettoyage Pro Chablais",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 125,
+        "end": 135,
+        "text": "680 francs",
+        "type": "AMOUNT"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "name": "test-en-280",
+  "description": "Telegram chat of a Ukrainian waitress dismissed with too short notice, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "Olena: Good evening. Today restaurant Seegarten Rapperswil give me paper: contract end 15 November. Today is 1 November. I work there from June 2023. Is 2 weeks correct??\nCounsellor (Rahel): Hi Olena, no. After the first year the notice period is at least one month, and it always ends at the end of a month unless your contract says otherwise. So the earliest end is 31 December. Can you send me the paper and your contract?\nOlena: yes I send now. Manager name is Frau Gämperle\nRahel: Thanks. Don't sign anything else for now."
+  ],
+  "expected": [
+    {
+      "text": "Olena",
+      "type": "PERSON"
+    },
+    {
+      "text": "Seegarten Rapperswil",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "15 November",
+      "type": "DATE"
+    },
+    {
+      "text": "1 November",
+      "type": "DATE"
+    },
+    {
+      "text": "June 2023",
+      "type": "DATE"
+    },
+    {
+      "text": "Rahel",
+      "type": "PERSON"
+    },
+    {
+      "text": "31 December",
+      "type": "DATE"
+    },
+    {
+      "text": "Gämperle",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 5,
+        "text": "Olena",
+        "type": "PERSON"
+      },
+      {
+        "start": 38,
+        "end": 58,
+        "text": "Seegarten Rapperswil",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 87,
+        "end": 98,
+        "text": "15 November",
+        "type": "DATE"
+      },
+      {
+        "start": 109,
+        "end": 119,
+        "text": "1 November",
+        "type": "DATE"
+      },
+      {
+        "start": 139,
+        "end": 148,
+        "text": "June 2023",
+        "type": "DATE"
+      },
+      {
+        "start": 183,
+        "end": 188,
+        "text": "Rahel",
+        "type": "PERSON"
+      },
+      {
+        "start": 194,
+        "end": 199,
+        "text": "Olena",
+        "type": "PERSON"
+      },
+      {
+        "start": 368,
+        "end": 379,
+        "text": "31 December",
+        "type": "DATE"
+      },
+      {
+        "start": 426,
+        "end": 431,
+        "text": "Olena",
+        "type": "PERSON"
+      },
+      {
+        "start": 470,
+        "end": 478,
+        "text": "Gämperle",
+        "type": "PERSON"
+      },
+      {
+        "start": 479,
+        "end": 484,
+        "text": "Rahel",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

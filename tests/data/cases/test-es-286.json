@@ -1,0 +1,119 @@
+{
+  "name": "test-es-286",
+  "description": "Couple of hotel night porter and cleaner, debt collection after dismissal, advice note, Gastro, Spanish, family. Written by hand, all data is fictional.",
+  "documents": [
+    "Nota de asesoría – Fachstelle Schulden und Arbeit, Thun, 10.03.2025\n\nLos esposos Aranguren vienen con un aviso de embargo de la Betreibungsamt Oberland, Dienststelle Thun (n.º de ejecución 31045788). Acreedor: Hotel Schadau Riviera AG, por CHF 3'180.– de «préstamo de personal».\n\nHistoria: ambos trabajaban en el hotel (él portero de noche, ella limpieza). En diciembre de 2024 el hotel los despidió a los dos con efecto inmediato después de que él se quejara del horario. El hotel descontó el préstamo del último salario solo en parte y ahora persigue el resto.\n\nPor otro lado, el despido inmediato parece injustificado: los Aranguren tienen derecho al salario del plazo de preaviso (un mes cada uno), unos CHF 7'900.– en total, que se pueden compensar con la deuda.\n\nAcciones: oposición a la ejecución (hecha hoy en la ventanilla), carta al hotel, revisar plazo para demanda."
+  ],
+  "expected": [
+    {
+      "text": "Fachstelle Schulden und Arbeit",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Thun",
+      "type": "CITY"
+    },
+    {
+      "text": "10.03.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Aranguren",
+      "type": "FAMILY"
+    },
+    {
+      "text": "Betreibungsamt Oberland, Dienststelle Thun",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "31045788",
+      "type": "DEBT_COLLECTION_REF"
+    },
+    {
+      "text": "Hotel Schadau Riviera AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "CHF 3'180.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "diciembre de 2024",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 7'900.–",
+      "type": "AMOUNT"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 19,
+        "end": 49,
+        "text": "Fachstelle Schulden und Arbeit",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 51,
+        "end": 55,
+        "text": "Thun",
+        "type": "CITY"
+      },
+      {
+        "start": 57,
+        "end": 67,
+        "text": "10.03.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 81,
+        "end": 90,
+        "text": "Aranguren",
+        "type": "FAMILY"
+      },
+      {
+        "start": 128,
+        "end": 170,
+        "text": "Betreibungsamt Oberland, Dienststelle Thun",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 189,
+        "end": 197,
+        "text": "31045788",
+        "type": "DEBT_COLLECTION_REF"
+      },
+      {
+        "start": 210,
+        "end": 234,
+        "text": "Hotel Schadau Riviera AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 240,
+        "end": 251,
+        "text": "CHF 3'180.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 360,
+        "end": 377,
+        "text": "diciembre de 2024",
+        "type": "DATE"
+      },
+      {
+        "start": 626,
+        "end": 635,
+        "text": "Aranguren",
+        "type": "FAMILY"
+      },
+      {
+        "start": 708,
+        "end": 719,
+        "text": "CHF 7'900.–",
+        "type": "AMOUNT"
+      }
+    ]
+  ]
+}

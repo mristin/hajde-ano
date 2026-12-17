@@ -1,0 +1,209 @@
+{
+  "name": "train-f-040",
+  "description": "Chat with momo restaurant owner, advice note and union letter about unpaid split-shift hours, three documents, Zürich, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "Tenzin: Pemba la, why my salary only 3100 this month?\nPemba Sherpa: you were sick 3 days\nTenzin: but I bring doctor paper. And you dont count time between lunch and dinner when I stay prepare momos\nPemba Sherpa: that is break, everybody same",
+    "Notiz Unia, 09.12.2025, A. Vukelić: Herr Tenzin Norbu Lhatsang (Koch, Himalaya Momo House, Militärstrasse 52, 8004 Zürich) bereitet zwischen den Diensten täglich ca. 2 Stunden Teigtaschen vor = Arbeitszeit. Krankheitstage mit Zeugnis zu bezahlen. Brief an Inhaber Pemba Sherpa.",
+    "Sehr geehrter Herr Sherpa\n\nHerr Tenzin Norbu Lhatsang hat uns beauftragt, seine Lohnansprüche geltend zu machen. Wir fordern Sie auf, ihm die Lohnkürzung für die Krankheitstage im November von Fr. 420.– sowie die Vorbereitungszeit von rund 44 Stunden im November (Fr. 1'135.20) bis 23. Dezember 2025 nachzuzahlen.\n\nFreundliche Grüsse\nAna Vukelić, Gewerkschaft Unia"
+  ],
+  "expected": [
+    {
+      "text": "Tenzin",
+      "type": "PERSON"
+    },
+    {
+      "text": "Pemba",
+      "type": "PERSON"
+    },
+    {
+      "text": "Pemba Sherpa",
+      "type": "PERSON"
+    },
+    {
+      "text": "Unia",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "09.12.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "A. Vukelić",
+      "type": "PERSON"
+    },
+    {
+      "text": "Tenzin Norbu Lhatsang",
+      "type": "PERSON"
+    },
+    {
+      "text": "Himalaya Momo House",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Militärstrasse 52",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "8004",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Zürich",
+      "type": "CITY"
+    },
+    {
+      "text": "Sherpa",
+      "type": "PERSON"
+    },
+    {
+      "text": "Fr. 420.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Fr. 1'135.20",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "23. Dezember 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Ana Vukelić",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 6,
+        "text": "Tenzin",
+        "type": "PERSON"
+      },
+      {
+        "start": 8,
+        "end": 13,
+        "text": "Pemba",
+        "type": "PERSON"
+      },
+      {
+        "start": 54,
+        "end": 66,
+        "text": "Pemba Sherpa",
+        "type": "PERSON"
+      },
+      {
+        "start": 89,
+        "end": 95,
+        "text": "Tenzin",
+        "type": "PERSON"
+      },
+      {
+        "start": 198,
+        "end": 210,
+        "text": "Pemba Sherpa",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 6,
+        "end": 10,
+        "text": "Unia",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 12,
+        "end": 22,
+        "text": "09.12.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 24,
+        "end": 34,
+        "text": "A. Vukelić",
+        "type": "PERSON"
+      },
+      {
+        "start": 41,
+        "end": 62,
+        "text": "Tenzin Norbu Lhatsang",
+        "type": "PERSON"
+      },
+      {
+        "start": 70,
+        "end": 89,
+        "text": "Himalaya Momo House",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 91,
+        "end": 108,
+        "text": "Militärstrasse 52",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 110,
+        "end": 114,
+        "text": "8004",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 115,
+        "end": 121,
+        "text": "Zürich",
+        "type": "CITY"
+      },
+      {
+        "start": 264,
+        "end": 276,
+        "text": "Pemba Sherpa",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 19,
+        "end": 25,
+        "text": "Sherpa",
+        "type": "PERSON"
+      },
+      {
+        "start": 32,
+        "end": 53,
+        "text": "Tenzin Norbu Lhatsang",
+        "type": "PERSON"
+      },
+      {
+        "start": 193,
+        "end": 202,
+        "text": "Fr. 420.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 264,
+        "end": 276,
+        "text": "Fr. 1'135.20",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 282,
+        "end": 299,
+        "text": "23. Dezember 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 334,
+        "end": 345,
+        "text": "Ana Vukelić",
+        "type": "PERSON"
+      },
+      {
+        "start": 360,
+        "end": 364,
+        "text": "Unia",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

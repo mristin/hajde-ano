@@ -1,0 +1,65 @@
+{
+  "name": "train-l-172-ch",
+  "description": "SMS exchange between cleaner and employer about key and last pay. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "Herr Vögeli: Grüessech Frau Avdic, ich han de Schlüssel no nöd zrugg übercho.\nAzra: Guten Tag. Ich gebe Schlüssel wenn Sie mir die letzte 2 Monate zahlen. Fr. 960.-\nHerr Vögeli: Das isch Erpressig. Ich lüte de Polizei a.\nAzra: Bitte. Dann ich erzähle Polizei auch dass ich 4 Jahre schwarz arbeite bei Ihnen."
+  ],
+  "expected": [
+    {
+      "text": "Vögeli",
+      "type": "PERSON"
+    },
+    {
+      "text": "Avdic",
+      "type": "PERSON"
+    },
+    {
+      "text": "Azra",
+      "type": "PERSON"
+    },
+    {
+      "text": "Fr. 960.-",
+      "type": "AMOUNT"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 5,
+        "end": 11,
+        "text": "Vögeli",
+        "type": "PERSON"
+      },
+      {
+        "start": 28,
+        "end": 33,
+        "text": "Avdic",
+        "type": "PERSON"
+      },
+      {
+        "start": 78,
+        "end": 82,
+        "text": "Azra",
+        "type": "PERSON"
+      },
+      {
+        "start": 155,
+        "end": 164,
+        "text": "Fr. 960.-",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 170,
+        "end": 176,
+        "text": "Vögeli",
+        "type": "PERSON"
+      },
+      {
+        "start": 221,
+        "end": 225,
+        "text": "Azra",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "name": "train-h-082",
+  "description": "Email from hotel housekeeper in Neuchâtel-border town La Neuveville to employer about unpaid public holidays, French. Written by hand, all data is fictional.",
+  "documents": [
+    "Objet : jours fériés\n\nBonjour Monsieur Gerber,\n\nje vous écris pour les jours fériés de Noël, Nouvel An et Pâques. J'ai travaillé le 25.12.2024, le 1.1.2025 et le 21.4.2025 dans les chambres, mais sur les fiches de salaire il n'y a pas de supplément ni de jour de compensation.\n\nMa collègue Rahel a eu la même chose. Pouvez-vous vérifier s'il vous plaît?\n\nCordialement\nCristina Mendes Lopes\nfemme de chambre, Hôtel du Vieux-Bourg, La Neuveville"
+  ],
+  "expected": [
+    {
+      "text": "Gerber",
+      "type": "PERSON"
+    },
+    {
+      "text": "25.12.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "1.1.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "21.4.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Rahel",
+      "type": "PERSON"
+    },
+    {
+      "text": "Cristina Mendes Lopes",
+      "type": "PERSON"
+    },
+    {
+      "text": "Hôtel du Vieux-Bourg",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "La Neuveville",
+      "type": "CITY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 39,
+        "end": 45,
+        "text": "Gerber",
+        "type": "PERSON"
+      },
+      {
+        "start": 132,
+        "end": 142,
+        "text": "25.12.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 147,
+        "end": 155,
+        "text": "1.1.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 162,
+        "end": 171,
+        "text": "21.4.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 290,
+        "end": 295,
+        "text": "Rahel",
+        "type": "PERSON"
+      },
+      {
+        "start": 368,
+        "end": 389,
+        "text": "Cristina Mendes Lopes",
+        "type": "PERSON"
+      },
+      {
+        "start": 408,
+        "end": 428,
+        "text": "Hôtel du Vieux-Bourg",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 430,
+        "end": 443,
+        "text": "La Neuveville",
+        "type": "CITY"
+      }
+    ]
+  ]
+}

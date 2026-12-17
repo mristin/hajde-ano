@@ -1,0 +1,172 @@
+{
+  "name": "test-es-013",
+  "description": "Employer letter terminating employment and staff room together, with counsellor note, Gastro, Spanish translation. Written by hand, all data is fictional.",
+  "documents": [
+    "(Traducción) Gasthof Sternen Wildhaus, Kurt Ammann Gastronomie\nHauptstrasse 61, 9658 Wildhaus\n\nSra. Daniela Fernanda Agüero\n\nWildhaus, 28.02.2025\n\nRescisión\n\nPor la presente rescindimos su contrato de trabajo para el 31.03.2025. La habitación del personal debe quedar libre y limpia ese mismo día. Los salarios pendientes se compensan con los costes de la habitación y de las comidas.\n\nKurt Ammann",
+    "Nota del asesor, 03.03.2025: La Sra. Agüero tiene pendientes unos CHF 2'480.– de salario y 9 días de vacaciones. La compensación con la habitación no está permitida más allá del mínimo vital. Escribir a Ammann y pedir prórroga para la habitación. – Jordi Puigvert, Unia Ostschweiz-Graubünden"
+  ],
+  "expected": [
+    {
+      "text": "Gasthof Sternen Wildhaus",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Kurt Ammann Gastronomie",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Hauptstrasse 61",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "9658",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Wildhaus",
+      "type": "CITY"
+    },
+    {
+      "text": "Daniela Fernanda Agüero",
+      "type": "PERSON"
+    },
+    {
+      "text": "28.02.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "31.03.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Kurt Ammann",
+      "type": "PERSON"
+    },
+    {
+      "text": "03.03.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Agüero",
+      "type": "PERSON"
+    },
+    {
+      "text": "CHF 2'480.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Ammann",
+      "type": "PERSON"
+    },
+    {
+      "text": "Jordi Puigvert",
+      "type": "PERSON"
+    },
+    {
+      "text": "Unia Ostschweiz-Graubünden",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 13,
+        "end": 37,
+        "text": "Gasthof Sternen Wildhaus",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 39,
+        "end": 62,
+        "text": "Kurt Ammann Gastronomie",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 63,
+        "end": 78,
+        "text": "Hauptstrasse 61",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 80,
+        "end": 84,
+        "text": "9658",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 85,
+        "end": 93,
+        "text": "Wildhaus",
+        "type": "CITY"
+      },
+      {
+        "start": 100,
+        "end": 123,
+        "text": "Daniela Fernanda Agüero",
+        "type": "PERSON"
+      },
+      {
+        "start": 125,
+        "end": 133,
+        "text": "Wildhaus",
+        "type": "CITY"
+      },
+      {
+        "start": 135,
+        "end": 145,
+        "text": "28.02.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 217,
+        "end": 227,
+        "text": "31.03.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 386,
+        "end": 397,
+        "text": "Kurt Ammann",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 17,
+        "end": 27,
+        "text": "03.03.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 37,
+        "end": 43,
+        "text": "Agüero",
+        "type": "PERSON"
+      },
+      {
+        "start": 66,
+        "end": 77,
+        "text": "CHF 2'480.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 203,
+        "end": 209,
+        "text": "Ammann",
+        "type": "PERSON"
+      },
+      {
+        "start": 249,
+        "end": 263,
+        "text": "Jordi Puigvert",
+        "type": "PERSON"
+      },
+      {
+        "start": 265,
+        "end": 291,
+        "text": "Unia Ostschweiz-Graubünden",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

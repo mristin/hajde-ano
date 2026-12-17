@@ -1,0 +1,93 @@
+{
+  "name": "train-k-035",
+  "description": "Wife writes for courier who collapsed from heatstroke in van, boss treats it as illness, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "Guten Tag\n\nIch schreibe für meinen Mann Oleksandr Kravets, er spricht noch wenig Deutsch. Er fährt Pakete für die Paketflink GmbH, Subunternehmer für einen grossen Paketdienst. Am 13. August ist er im Lieferwagen ohne Klimaanlage kollabiert, Hitzschlag, zwei Tage im Spital in Rheinfelden. Der Chef, Herr Babić, sagt, das ist Krankheit, nicht Unfall, und zahlt nur zwei Tage. Ist das richtig? Er ist noch bis 31.08. krankgeschrieben.\n\nMit freundlichen Grüssen\nIryna Kravets, 076 811 49 02"
+  ],
+  "expected": [
+    {
+      "text": "Oleksandr Kravets",
+      "type": "PERSON"
+    },
+    {
+      "text": "Paketflink GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "13. August",
+      "type": "DATE"
+    },
+    {
+      "text": "Rheinfelden",
+      "type": "CITY"
+    },
+    {
+      "text": "Babić",
+      "type": "PERSON"
+    },
+    {
+      "text": "31.08.",
+      "type": "DATE"
+    },
+    {
+      "text": "Iryna Kravets",
+      "type": "PERSON"
+    },
+    {
+      "text": "076 811 49 02",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 40,
+        "end": 57,
+        "text": "Oleksandr Kravets",
+        "type": "PERSON"
+      },
+      {
+        "start": 114,
+        "end": 129,
+        "text": "Paketflink GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 180,
+        "end": 190,
+        "text": "13. August",
+        "type": "DATE"
+      },
+      {
+        "start": 277,
+        "end": 288,
+        "text": "Rheinfelden",
+        "type": "CITY"
+      },
+      {
+        "start": 305,
+        "end": 310,
+        "text": "Babić",
+        "type": "PERSON"
+      },
+      {
+        "start": 409,
+        "end": 415,
+        "text": "31.08.",
+        "type": "DATE"
+      },
+      {
+        "start": 460,
+        "end": 473,
+        "text": "Iryna Kravets",
+        "type": "PERSON"
+      },
+      {
+        "start": 475,
+        "end": 488,
+        "text": "076 811 49 02",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

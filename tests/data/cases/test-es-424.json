@@ -1,0 +1,113 @@
+{
+  "name": "test-es-424",
+  "description": "Undocumented domestic worker asks about AHV registration and regularization, Spanish advice note. Written by hand, all data is fictional.",
+  "documents": [
+    "Nota de asesoría – Collectif de soutien aux sans-papiers, Lausanne, 30/10/2024\n\nLa Sra. Nancy, boliviana, 41 años, sin permiso, trabaja desde hace seis años como empleada doméstica en tres hogares de Pully y Lutry. Solo una empleadora, la Sra. Sylvie Mercanton, la declara con el sistema «chèque service». Las otras dos le pagan en efectivo CHF 25.– la hora.\n\nQuiere saber si puede presentar una solicitud de regularización por caso de rigor (art. 30 LEI). Le explicamos que hace falta prueba de estancia y de autonomía financiera. Pedirle cartas de las tres empleadoras y extractos de la caja AVS. Su número AVS: 756.6047.1182.73."
+  ],
+  "expected": [
+    {
+      "text": "Collectif de soutien aux sans-papiers",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Lausanne",
+      "type": "CITY"
+    },
+    {
+      "text": "30/10/2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Nancy",
+      "type": "PERSON"
+    },
+    {
+      "text": "boliviana",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Pully",
+      "type": "CITY"
+    },
+    {
+      "text": "Lutry",
+      "type": "CITY"
+    },
+    {
+      "text": "Sylvie Mercanton",
+      "type": "PERSON"
+    },
+    {
+      "text": "CHF 25.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "756.6047.1182.73",
+      "type": "SOCIAL_SECURITY_NUMBER"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 19,
+        "end": 56,
+        "text": "Collectif de soutien aux sans-papiers",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 58,
+        "end": 66,
+        "text": "Lausanne",
+        "type": "CITY"
+      },
+      {
+        "start": 68,
+        "end": 78,
+        "text": "30/10/2024",
+        "type": "DATE"
+      },
+      {
+        "start": 88,
+        "end": 93,
+        "text": "Nancy",
+        "type": "PERSON"
+      },
+      {
+        "start": 95,
+        "end": 104,
+        "text": "boliviana",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 200,
+        "end": 205,
+        "text": "Pully",
+        "type": "CITY"
+      },
+      {
+        "start": 208,
+        "end": 213,
+        "text": "Lutry",
+        "type": "CITY"
+      },
+      {
+        "start": 244,
+        "end": 260,
+        "text": "Sylvie Mercanton",
+        "type": "PERSON"
+      },
+      {
+        "start": 341,
+        "end": 349,
+        "text": "CHF 25.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 614,
+        "end": 630,
+        "text": "756.6047.1182.73",
+        "type": "SOCIAL_SECURITY_NUMBER"
+      }
+    ]
+  ]
+}

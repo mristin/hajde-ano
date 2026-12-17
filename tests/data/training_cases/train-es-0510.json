@@ -1,0 +1,161 @@
+{
+  "name": "train-es-0510",
+  "description": "Employer letter refusing holiday payout after resignation, hotel housekeeping, Gastro, Spanish translation. Written by hand, all data is fictional.",
+  "documents": [
+    "Traducción al español de la carta del empleador\n\nHotel Seeterrasse Brunnen\nAxenstrasse 31\n6440 Brunnen\n\nSra. Josefina Alcántara Reyes\nGersauerstrasse 7\n6440 Brunnen\n\nBrunnen, 05.01.2026\n\nLiquidación final\n\nEstimada Sra. Alcántara:\n\nAcusamos recibo de su renuncia del 30.11.2025. Según nuestros registros usted tomó más vacaciones de las que le correspondían; por ello descontamos 3 días, es decir CHF 512.70, de su último salario. El saldo de CHF 1'976.15 se transferirá a su cuenta CH58 0077 7008 3141 5926 5.\n\nAtentamente,\nRegula Inderbitzin, administración"
+  ],
+  "expected": [
+    {
+      "text": "Hotel Seeterrasse Brunnen",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Axenstrasse 31",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "6440",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Brunnen",
+      "type": "CITY"
+    },
+    {
+      "text": "Josefina Alcántara Reyes",
+      "type": "PERSON"
+    },
+    {
+      "text": "Gersauerstrasse 7",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "05.01.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Alcántara",
+      "type": "PERSON"
+    },
+    {
+      "text": "30.11.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 512.70",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 1'976.15",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CH58 0077 7008 3141 5926 5",
+      "type": "IBAN"
+    },
+    {
+      "text": "Regula Inderbitzin",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 49,
+        "end": 74,
+        "text": "Hotel Seeterrasse Brunnen",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 75,
+        "end": 89,
+        "text": "Axenstrasse 31",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 90,
+        "end": 94,
+        "text": "6440",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 95,
+        "end": 102,
+        "text": "Brunnen",
+        "type": "CITY"
+      },
+      {
+        "start": 109,
+        "end": 133,
+        "text": "Josefina Alcántara Reyes",
+        "type": "PERSON"
+      },
+      {
+        "start": 134,
+        "end": 151,
+        "text": "Gersauerstrasse 7",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 152,
+        "end": 156,
+        "text": "6440",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 157,
+        "end": 164,
+        "text": "Brunnen",
+        "type": "CITY"
+      },
+      {
+        "start": 166,
+        "end": 173,
+        "text": "Brunnen",
+        "type": "CITY"
+      },
+      {
+        "start": 175,
+        "end": 185,
+        "text": "05.01.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 220,
+        "end": 229,
+        "text": "Alcántara",
+        "type": "PERSON"
+      },
+      {
+        "start": 267,
+        "end": 277,
+        "text": "30.11.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 397,
+        "end": 407,
+        "text": "CHF 512.70",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 443,
+        "end": 455,
+        "text": "CHF 1'976.15",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 483,
+        "end": 509,
+        "text": "CH58 0077 7008 3141 5926 5",
+        "type": "IBAN"
+      },
+      {
+        "start": 525,
+        "end": 543,
+        "text": "Regula Inderbitzin",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

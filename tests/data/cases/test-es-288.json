@@ -1,0 +1,123 @@
+{
+  "name": "test-es-288",
+  "description": "Counsellor's checklist e-mail on notice periods for a temporary agency worker, Logistik, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Asunto: Tu despido de la agencia temporal\n\nHola Edwin:\n\nRespecto a tu mensaje del 07.04.2025: trabajas a través de Temporis Personal AG, cedido al almacén de Kältekette Rontal AG en Rothenburg desde el 13 de enero de 2025. Según el CCT del trabajo temporal, los plazos son:\n– primeros tres meses: 2 días laborables,\n– del cuarto al sexto mes: 7 días,\n– a partir del séptimo mes: los plazos del CO.\n\nTe despidieron el 4 de abril con efecto al 8 de abril. Estás todavía en los tres primeros meses, así que el plazo de dos días está bien. Lo que sí debes revisar: que te paguen las vacaciones (8,33 %) y el feriado del Viernes Santo. Tu último salario por hora era de CHF 26.80.\n\nSi la agencia no paga, escríbeme: veronica.pozo@kab-luzern.ch\n\nSaludos,\nVerónica Pozo Lindarte"
+  ],
+  "expected": [
+    {
+      "text": "Edwin",
+      "type": "PERSON"
+    },
+    {
+      "text": "07.04.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Temporis Personal AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Kältekette Rontal AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Rothenburg",
+      "type": "CITY"
+    },
+    {
+      "text": "13 de enero de 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "4 de abril",
+      "type": "DATE"
+    },
+    {
+      "text": "8 de abril",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 26.80",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "veronica.pozo@kab-luzern.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "Verónica Pozo Lindarte",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 48,
+        "end": 53,
+        "text": "Edwin",
+        "type": "PERSON"
+      },
+      {
+        "start": 82,
+        "end": 92,
+        "text": "07.04.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 115,
+        "end": 135,
+        "text": "Temporis Personal AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 158,
+        "end": 178,
+        "text": "Kältekette Rontal AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 182,
+        "end": 192,
+        "text": "Rothenburg",
+        "type": "CITY"
+      },
+      {
+        "start": 202,
+        "end": 221,
+        "text": "13 de enero de 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 417,
+        "end": 427,
+        "text": "4 de abril",
+        "type": "DATE"
+      },
+      {
+        "start": 442,
+        "end": 452,
+        "text": "8 de abril",
+        "type": "DATE"
+      },
+      {
+        "start": 665,
+        "end": 674,
+        "text": "CHF 26.80",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 711,
+        "end": 738,
+        "text": "veronica.pozo@kab-luzern.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 749,
+        "end": 771,
+        "text": "Verónica Pozo Lindarte",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

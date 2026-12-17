@@ -1,0 +1,53 @@
+{
+  "name": "train-f-143",
+  "description": "Very short phone note on a Peruvian hotel cleaner in Lausanne, French, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "Tél. 14h20, 08.05.2025 – Mme Rosa Elvira Ccahuana appelle: Hôtel Agora Flon lui doit 3 jours fériés payés. Rappeler au 078 990 31 64 demain matin. – sl"
+  ],
+  "expected": [
+    {
+      "text": "08.05.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Rosa Elvira Ccahuana",
+      "type": "PERSON"
+    },
+    {
+      "text": "Hôtel Agora Flon",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "078 990 31 64",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 12,
+        "end": 22,
+        "text": "08.05.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 29,
+        "end": 49,
+        "text": "Rosa Elvira Ccahuana",
+        "type": "PERSON"
+      },
+      {
+        "start": 59,
+        "end": 75,
+        "text": "Hôtel Agora Flon",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 119,
+        "end": 132,
+        "text": "078 990 31 64",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

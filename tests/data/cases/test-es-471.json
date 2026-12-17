@@ -1,0 +1,143 @@
+{
+  "name": "test-es-471",
+  "description": "Counsellor e-mail explaining the steps after a failed conciliation in a tenancy dispute, Gastro, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Hola Sra. Zulay Pacheco:\n\nComo hablamos ayer, la audiencia del 8 de julio en la Commission de conciliation en matière de baux à loyer de Genève terminó sin acuerdo. La Régie Mont-Blanc Gestion SA mantiene que usted debe dejar el studio de la Rue de Carouge 66 porque ya no trabaja en el Café des Bastions.\n\nUsted ha recibido la autorización de proceder (autorisation de procéder). Tiene 30 días, hasta el 7 de agosto de 2025, para presentar la demanda ante el Tribunal des baux et loyers. Si no lo hace, la rescisión queda firme. El procedimiento es gratuito.\n\nYa he preparado el borrador. Pase por la oficina el lunes con su permiso de residencia (permiso B n.º E 4471 028) y las últimas tres nóminas.\n\nSaludos cordiales,\nEsteban Larraín\nPermanence juridique des Pâquis, Genève\n022 304 48 60"
+  ],
+  "expected": [
+    {
+      "text": "Zulay Pacheco",
+      "type": "PERSON"
+    },
+    {
+      "text": "8 de julio",
+      "type": "DATE"
+    },
+    {
+      "text": "Commission de conciliation en matière de baux à loyer de Genève",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "Régie Mont-Blanc Gestion SA",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Rue de Carouge 66",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "Café des Bastions",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "7 de agosto de 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Tribunal des baux et loyers",
+      "type": "COURT"
+    },
+    {
+      "text": "E 4471 028",
+      "type": "PERMIT_NUMBER"
+    },
+    {
+      "text": "Esteban Larraín",
+      "type": "PERSON"
+    },
+    {
+      "text": "Permanence juridique des Pâquis",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Genève",
+      "type": "CITY"
+    },
+    {
+      "text": "022 304 48 60",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 10,
+        "end": 23,
+        "text": "Zulay Pacheco",
+        "type": "PERSON"
+      },
+      {
+        "start": 63,
+        "end": 73,
+        "text": "8 de julio",
+        "type": "DATE"
+      },
+      {
+        "start": 80,
+        "end": 143,
+        "text": "Commission de conciliation en matière de baux à loyer de Genève",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 168,
+        "end": 195,
+        "text": "Régie Mont-Blanc Gestion SA",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 242,
+        "end": 259,
+        "text": "Rue de Carouge 66",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 287,
+        "end": 304,
+        "text": "Café des Bastions",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 405,
+        "end": 424,
+        "text": "7 de agosto de 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 460,
+        "end": 487,
+        "text": "Tribunal des baux et loyers",
+        "type": "COURT"
+      },
+      {
+        "start": 663,
+        "end": 673,
+        "text": "E 4471 028",
+        "type": "PERMIT_NUMBER"
+      },
+      {
+        "start": 723,
+        "end": 738,
+        "text": "Esteban Larraín",
+        "type": "PERSON"
+      },
+      {
+        "start": 739,
+        "end": 770,
+        "text": "Permanence juridique des Pâquis",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 772,
+        "end": 778,
+        "text": "Genève",
+        "type": "CITY"
+      },
+      {
+        "start": 779,
+        "end": 792,
+        "text": "022 304 48 60",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

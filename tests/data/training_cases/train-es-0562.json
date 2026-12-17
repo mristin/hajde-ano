@@ -1,0 +1,107 @@
+{
+  "name": "train-es-0562",
+  "description": "Chat between two cleaners about a sudden schedule cut, office cleaning, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Nayeli: oye te dijeron algo a ti? a mi la Kälin me quito los sabados en la torre de Oerlikon\nMaryuri: siii a mi tambien, dice que el cliente quiere menos horas\nNayeli: pero eso son como 400 fr menos al mes 😡\nMaryuri: yo voy a ir al sindicato el jueves, a la Unia de la Stauffacherstrasse\nNayeli: llevame contigo porfa\nMaryuri: ok te paso a buscar 17:30"
+  ],
+  "expected": [
+    {
+      "text": "Nayeli",
+      "type": "PERSON"
+    },
+    {
+      "text": "Kälin",
+      "type": "PERSON"
+    },
+    {
+      "text": "Oerlikon",
+      "type": "CITY"
+    },
+    {
+      "text": "Maryuri",
+      "type": "PERSON"
+    },
+    {
+      "text": "400 fr",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Unia",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Stauffacherstrasse",
+      "type": "ADDRESS"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 6,
+        "text": "Nayeli",
+        "type": "PERSON"
+      },
+      {
+        "start": 42,
+        "end": 47,
+        "text": "Kälin",
+        "type": "PERSON"
+      },
+      {
+        "start": 84,
+        "end": 92,
+        "text": "Oerlikon",
+        "type": "CITY"
+      },
+      {
+        "start": 93,
+        "end": 100,
+        "text": "Maryuri",
+        "type": "PERSON"
+      },
+      {
+        "start": 160,
+        "end": 166,
+        "text": "Nayeli",
+        "type": "PERSON"
+      },
+      {
+        "start": 186,
+        "end": 192,
+        "text": "400 fr",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 208,
+        "end": 215,
+        "text": "Maryuri",
+        "type": "PERSON"
+      },
+      {
+        "start": 258,
+        "end": 262,
+        "text": "Unia",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 269,
+        "end": 287,
+        "text": "Stauffacherstrasse",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 288,
+        "end": 294,
+        "text": "Nayeli",
+        "type": "PERSON"
+      },
+      {
+        "start": 318,
+        "end": 325,
+        "text": "Maryuri",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "name": "train-l-102",
+  "description": "Cameroonian carer living with a family, no contract, no days off, French e-mail to a union. Written by hand, all data is fictional.",
+  "documents": [
+    "Bonjour Madame,\n\nJe travaille depuis le 1er mars 2025 chez la famille Rochat à Chêne-Bougeries, je m'occupe de la grand-mère qui a Alzheimer. Je dors dans sa chambre sur un lit pliant parce qu'elle se lève la nuit. La fille, Corinne, me paie 2'400 francs par mois en espèces, sans fiche de salaire.\n\nJe n'ai pas de contrat écrit et pas de jour de congé depuis trois semaines. Elle dit que je suis logée et nourrie donc c'est normal. Est-ce que le SIT peut m'aider? Je ne veux pas perdre ma chambre avant d'avoir trouvé autre chose.\n\nMon numéro: 076 509 27 18\n\nMerci beaucoup\nJoséphine Mbarga Ateba"
+  ],
+  "expected": [
+    {
+      "text": "1er mars 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Rochat",
+      "type": "FAMILY"
+    },
+    {
+      "text": "Chêne-Bougeries",
+      "type": "CITY"
+    },
+    {
+      "text": "Corinne",
+      "type": "PERSON"
+    },
+    {
+      "text": "2'400 francs",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "SIT",
+      "type": "ORG_ABBREVIATION"
+    },
+    {
+      "text": "076 509 27 18",
+      "type": "PHONE"
+    },
+    {
+      "text": "Joséphine Mbarga Ateba",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 40,
+        "end": 53,
+        "text": "1er mars 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 70,
+        "end": 76,
+        "text": "Rochat",
+        "type": "FAMILY"
+      },
+      {
+        "start": 79,
+        "end": 94,
+        "text": "Chêne-Bougeries",
+        "type": "CITY"
+      },
+      {
+        "start": 225,
+        "end": 232,
+        "text": "Corinne",
+        "type": "PERSON"
+      },
+      {
+        "start": 242,
+        "end": 254,
+        "text": "2'400 francs",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 447,
+        "end": 450,
+        "text": "SIT",
+        "type": "ORG_ABBREVIATION"
+      },
+      {
+        "start": 545,
+        "end": 558,
+        "text": "076 509 27 18",
+        "type": "PHONE"
+      },
+      {
+        "start": 575,
+        "end": 597,
+        "text": "Joséphine Mbarga Ateba",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

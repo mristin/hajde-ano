@@ -1,0 +1,53 @@
+{
+  "name": "train-m-124",
+  "description": "Very short file note after a phone call: worker found old time sheets, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "Tel. 11.12.2025, 09.40: Frau Gülsüm Akbaba hat die alten Stundenblätter vom Café Sonnhalde in einer Schachtel gefunden (Jan.–Apr. 2024). Bringt sie am Montag vorbei. Ihr Chef, Herr Matter, hat ihr gestern gesagt, sie solle nicht \"die Vergangenheit aufwärmen\"."
+  ],
+  "expected": [
+    {
+      "text": "11.12.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Gülsüm Akbaba",
+      "type": "PERSON"
+    },
+    {
+      "text": "Café Sonnhalde",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Matter",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 5,
+        "end": 15,
+        "text": "11.12.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 29,
+        "end": 42,
+        "text": "Gülsüm Akbaba",
+        "type": "PERSON"
+      },
+      {
+        "start": 76,
+        "end": 90,
+        "text": "Café Sonnhalde",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 181,
+        "end": 187,
+        "text": "Matter",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

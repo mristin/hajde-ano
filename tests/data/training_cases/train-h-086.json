@@ -1,0 +1,63 @@
+{
+  "name": "train-h-086",
+  "description": "Very short SMS in French from union secretary to cleaner confirming an appointment in Bienne, French. Written by hand, all data is fictional.",
+  "documents": [
+    "Bonjour Mme Sahin, rdv confirmé jeudi 13.03 à 10h à la Rue de la Gare 50, 2e étage. Apportez contrat + 3 fiches de salaire. Cordialement, A. Châtelain, Unia"
+  ],
+  "expected": [
+    {
+      "text": "Sahin",
+      "type": "PERSON"
+    },
+    {
+      "text": "13.03",
+      "type": "DATE"
+    },
+    {
+      "text": "Rue de la Gare 50",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "A. Châtelain",
+      "type": "PERSON"
+    },
+    {
+      "text": "Unia",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 12,
+        "end": 17,
+        "text": "Sahin",
+        "type": "PERSON"
+      },
+      {
+        "start": 38,
+        "end": 43,
+        "text": "13.03",
+        "type": "DATE"
+      },
+      {
+        "start": 55,
+        "end": 72,
+        "text": "Rue de la Gare 50",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 138,
+        "end": 150,
+        "text": "A. Châtelain",
+        "type": "PERSON"
+      },
+      {
+        "start": 152,
+        "end": 156,
+        "text": "Unia",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

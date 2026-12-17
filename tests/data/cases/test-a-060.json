@@ -1,0 +1,155 @@
+{
+  "name": "test-a-060",
+  "description": "Sick dispatcher left without wages because sickness benefits were apparently never reported, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "Beratungsnotiz 05.11.2025\n\nHerr Arun Pathmanathan, Schweizer, in Uster aufgewachsen, Disponent bei der Greifensee Freight AG in Uster. Seit 01.09.2025 krankgeschrieben (Erschöpfung), Zeugnisse von Dr. med. Leutwyler liegen vor.\n\nDie Arbeitgeberin zahlt seit Oktober 2025 keinen Lohn mehr. Die Krankentaggeldversicherung, die Groupe Mutuel (Vertrag 88-41920-K), sagt am Telefon, eine Krankmeldung sei nie eingegangen. Der HR-Leiter, Herr Simon Ochsenbein, behauptet: «Wir haben gemeldet, das muss bei denen liegen.»\n\nOffen: Oktoberlohn CHF 6'120 brutto.\nVorgehen: Krankheit direkt bei der Groupe Mutuel melden, schriftlich bei der Greifensee Freight die Lohnfortzahlung und eine Kopie der angeblichen Meldung verlangen."
+  ],
+  "expected": [
+    {
+      "text": "05.11.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Arun Pathmanathan",
+      "type": "PERSON"
+    },
+    {
+      "text": "Schweizer",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Uster",
+      "type": "CITY"
+    },
+    {
+      "text": "Greifensee Freight AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "01.09.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Leutwyler",
+      "type": "PERSON"
+    },
+    {
+      "text": "Oktober 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Groupe Mutuel",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "88-41920-K",
+      "type": "CUSTOMER_NUMBER"
+    },
+    {
+      "text": "Simon Ochsenbein",
+      "type": "PERSON"
+    },
+    {
+      "text": "CHF 6'120",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Greifensee Freight",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 15,
+        "end": 25,
+        "text": "05.11.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 32,
+        "end": 49,
+        "text": "Arun Pathmanathan",
+        "type": "PERSON"
+      },
+      {
+        "start": 51,
+        "end": 60,
+        "text": "Schweizer",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 65,
+        "end": 70,
+        "text": "Uster",
+        "type": "CITY"
+      },
+      {
+        "start": 103,
+        "end": 124,
+        "text": "Greifensee Freight AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 128,
+        "end": 133,
+        "text": "Uster",
+        "type": "CITY"
+      },
+      {
+        "start": 140,
+        "end": 150,
+        "text": "01.09.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 206,
+        "end": 215,
+        "text": "Leutwyler",
+        "type": "PERSON"
+      },
+      {
+        "start": 258,
+        "end": 270,
+        "text": "Oktober 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 325,
+        "end": 338,
+        "text": "Groupe Mutuel",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 348,
+        "end": 358,
+        "text": "88-41920-K",
+        "type": "CUSTOMER_NUMBER"
+      },
+      {
+        "start": 437,
+        "end": 453,
+        "text": "Simon Ochsenbein",
+        "type": "PERSON"
+      },
+      {
+        "start": 535,
+        "end": 544,
+        "text": "CHF 6'120",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 588,
+        "end": 601,
+        "text": "Groupe Mutuel",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 630,
+        "end": 648,
+        "text": "Greifensee Freight",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

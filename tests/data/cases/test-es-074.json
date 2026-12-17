@@ -1,0 +1,43 @@
+{
+  "name": "test-es-074",
+  "description": "Very short WhatsApp, cleaner asks union about Sunday hours, Reinigung, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Hola soy Brayan de Hofmatt Reinigung, el domingo 6.4. me hicieron trabajar 9 horas sin pausa. se paga extra o no?? gracias"
+  ],
+  "expected": [
+    {
+      "text": "Brayan",
+      "type": "PERSON"
+    },
+    {
+      "text": "Hofmatt Reinigung",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "6.4.",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 9,
+        "end": 15,
+        "text": "Brayan",
+        "type": "PERSON"
+      },
+      {
+        "start": 19,
+        "end": 36,
+        "text": "Hofmatt Reinigung",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 49,
+        "end": 53,
+        "text": "6.4.",
+        "type": "DATE"
+      }
+    ]
+  ]
+}

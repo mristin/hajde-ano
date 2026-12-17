@@ -1,0 +1,99 @@
+{
+  "name": "train-m-161",
+  "description": "HR e-mail offsetting holiday balance against minus hours at termination, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "Von: personal@transalpin-cargo.ch\nAn: oksana.tkachuk.b@gmx.ch\nDatum: 15.01.2026\nBetreff: Schlussabrechnung\n\nGuten Tag Frau Tkachuk-Bondar\n\nWie besprochen endet Ihr Arbeitsverhältnis mit der Transalpin Cargo AG per 28.02.2026. Gemäss unserer Zeiterfassung haben Sie per Ende Januar noch 7 Ferientage zugute. Gleichzeitig weist Ihr Zeitkonto 52 Minusstunden auf, die im Herbst wegen der tiefen Auftragslage entstanden sind.\n\nWir werden das Ferienguthaben mit den Minusstunden verrechnen. Daraus ergibt sich kein Auszahlungsbetrag. Die Schlussabrechnung erhalten Sie Anfang März.\n\nFreundliche Grüsse\nNadine Rüfenacht\nHR Transalpin Cargo AG, Frenkendorf"
+  ],
+  "expected": [
+    {
+      "text": "personal@transalpin-cargo.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "oksana.tkachuk.b@gmx.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "15.01.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Tkachuk-Bondar",
+      "type": "PERSON"
+    },
+    {
+      "text": "Transalpin Cargo AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "28.02.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Nadine Rüfenacht",
+      "type": "PERSON"
+    },
+    {
+      "text": "Frenkendorf",
+      "type": "CITY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 5,
+        "end": 33,
+        "text": "personal@transalpin-cargo.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 38,
+        "end": 61,
+        "text": "oksana.tkachuk.b@gmx.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 69,
+        "end": 79,
+        "text": "15.01.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 123,
+        "end": 137,
+        "text": "Tkachuk-Bondar",
+        "type": "PERSON"
+      },
+      {
+        "start": 190,
+        "end": 209,
+        "text": "Transalpin Cargo AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 214,
+        "end": 224,
+        "text": "28.02.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 597,
+        "end": 613,
+        "text": "Nadine Rüfenacht",
+        "type": "PERSON"
+      },
+      {
+        "start": 617,
+        "end": 636,
+        "text": "Transalpin Cargo AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 638,
+        "end": 649,
+        "text": "Frenkendorf",
+        "type": "CITY"
+      }
+    ]
+  ]
+}

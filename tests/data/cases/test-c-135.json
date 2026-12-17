@@ -1,0 +1,218 @@
+{
+  "name": "test-c-135",
+  "description": "Driver and snow clearer with family told to leave the flat above the garage overnight after early end of contract, Logistik, Grindelwald. Written by hand, all data is fictional.",
+  "documents": [
+    "[14.04.25 18:22] Chef Ruedi: Nikola, Saison fertig. Morgen Schlüssel abgeben, die Wohnung brauche ich für meinen Sohn.\n[14.04.25 18:30] Nikola: Ruedi, mein vertrag ist bis 30. april und die miete für april habe ich bezahlt, 750 fr\n[14.04.25 18:31] Chef Ruedi: Vertrag ist wegen Schneemangel vorbei. Morgen 10 Uhr.\n[14.04.25 18:40] Nikola: ich bin mit frau und baby, wohin sollen wir?",
+    "Notiz Unia Berner Oberland, 15.4.2025: Nikola Gyurov, Bulgare, Chauffeur und Schneeräumer bei der Ruedi Bernet Transporte GmbH. Er wohnt mit Frau und Kind in der 2-Zimmer-Wohnung über der Garage, Gydisdorfweg 7, 3818 Grindelwald, Miete Fr. 750.– monatlich. Der Arbeitsvertrag ist bis 30.4.2025 befristet; Schneemangel ist Betriebsrisiko und kein Grund für eine vorzeitige Auflösung. Für die Wohnung braucht es eine Kündigung auf dem amtlichen Formular. Familie bleibt in der Wohnung, Brief an Herrn Bernet heute."
+  ],
+  "expected": [
+    {
+      "text": "14.04.25",
+      "type": "DATE"
+    },
+    {
+      "text": "Ruedi",
+      "type": "PERSON"
+    },
+    {
+      "text": "Nikola",
+      "type": "PERSON"
+    },
+    {
+      "text": "30. april",
+      "type": "DATE"
+    },
+    {
+      "text": "Unia Berner Oberland",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "15.4.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Nikola Gyurov",
+      "type": "PERSON"
+    },
+    {
+      "text": "Bulgare",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Ruedi Bernet Transporte GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Gydisdorfweg 7",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "3818",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Grindelwald",
+      "type": "CITY"
+    },
+    {
+      "text": "Fr. 750.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "30.4.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Bernet",
+      "type": "PERSON"
+    },
+    {
+      "text": "750 fr",
+      "type": "AMOUNT"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 1,
+        "end": 9,
+        "text": "14.04.25",
+        "type": "DATE"
+      },
+      {
+        "start": 22,
+        "end": 27,
+        "text": "Ruedi",
+        "type": "PERSON"
+      },
+      {
+        "start": 29,
+        "end": 35,
+        "text": "Nikola",
+        "type": "PERSON"
+      },
+      {
+        "start": 120,
+        "end": 128,
+        "text": "14.04.25",
+        "type": "DATE"
+      },
+      {
+        "start": 136,
+        "end": 142,
+        "text": "Nikola",
+        "type": "PERSON"
+      },
+      {
+        "start": 144,
+        "end": 149,
+        "text": "Ruedi",
+        "type": "PERSON"
+      },
+      {
+        "start": 172,
+        "end": 181,
+        "text": "30. april",
+        "type": "DATE"
+      },
+      {
+        "start": 224,
+        "end": 230,
+        "text": "750 fr",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 232,
+        "end": 240,
+        "text": "14.04.25",
+        "type": "DATE"
+      },
+      {
+        "start": 253,
+        "end": 258,
+        "text": "Ruedi",
+        "type": "PERSON"
+      },
+      {
+        "start": 315,
+        "end": 323,
+        "text": "14.04.25",
+        "type": "DATE"
+      },
+      {
+        "start": 331,
+        "end": 337,
+        "text": "Nikola",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 6,
+        "end": 26,
+        "text": "Unia Berner Oberland",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 28,
+        "end": 37,
+        "text": "15.4.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 39,
+        "end": 52,
+        "text": "Nikola Gyurov",
+        "type": "PERSON"
+      },
+      {
+        "start": 54,
+        "end": 61,
+        "text": "Bulgare",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 98,
+        "end": 126,
+        "text": "Ruedi Bernet Transporte GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 196,
+        "end": 210,
+        "text": "Gydisdorfweg 7",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 212,
+        "end": 216,
+        "text": "3818",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 217,
+        "end": 228,
+        "text": "Grindelwald",
+        "type": "CITY"
+      },
+      {
+        "start": 236,
+        "end": 245,
+        "text": "Fr. 750.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 284,
+        "end": 293,
+        "text": "30.4.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 499,
+        "end": 505,
+        "text": "Bernet",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

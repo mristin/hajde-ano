@@ -1,0 +1,132 @@
+{
+  "name": "test-c-198",
+  "description": "Alleged overpayment deducted at once below the subsistence minimum, Gastro, Sargans. Written by hand, all data is fictional.",
+  "documents": [
+    "Guten Tag\nIch bin Milagros Yucra Chambi, Köchin im Restaurant Schlossberg in Sargans. Der Chef, Herr Zimmerli, sagt, er habe mir seit Januar 2025 aus Versehen zu viel bezahlt, ein Fehler im Lohnprogramm, 180 Franken pro Monat. Jetzt hat er 1'980 Franken auf einmal vom Novemberlohn abgezogen. Ich habe nur noch 1'640 Franken bekommen und kann die Miete nicht bezahlen.\nDarf er das?\nMilagros, aus Peru",
+    "Antwort der Beraterin, 4.12.2025: Eine Rückforderung kann berechtigt sein, wenn wirklich zu viel bezahlt wurde. Verrechnen darf die Arbeitgeberin aber nur, soweit Ihnen das Existenzminimum bleibt. Wir verlangen die Abrechnungen ab Januar 2025 und eine Ratenzahlung."
+  ],
+  "expected": [
+    {
+      "text": "Milagros Yucra Chambi",
+      "type": "PERSON"
+    },
+    {
+      "text": "Restaurant Schlossberg",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Sargans",
+      "type": "CITY"
+    },
+    {
+      "text": "Zimmerli",
+      "type": "PERSON"
+    },
+    {
+      "text": "Januar 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "180 Franken",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "1'980 Franken",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "1'640 Franken",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Milagros",
+      "type": "PERSON"
+    },
+    {
+      "text": "Peru",
+      "type": "COUNTRY"
+    },
+    {
+      "text": "4.12.2025",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 18,
+        "end": 39,
+        "text": "Milagros Yucra Chambi",
+        "type": "PERSON"
+      },
+      {
+        "start": 51,
+        "end": 73,
+        "text": "Restaurant Schlossberg",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 77,
+        "end": 84,
+        "text": "Sargans",
+        "type": "CITY"
+      },
+      {
+        "start": 101,
+        "end": 109,
+        "text": "Zimmerli",
+        "type": "PERSON"
+      },
+      {
+        "start": 134,
+        "end": 145,
+        "text": "Januar 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 204,
+        "end": 215,
+        "text": "180 Franken",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 240,
+        "end": 253,
+        "text": "1'980 Franken",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 311,
+        "end": 324,
+        "text": "1'640 Franken",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 382,
+        "end": 390,
+        "text": "Milagros",
+        "type": "PERSON"
+      },
+      {
+        "start": 396,
+        "end": 400,
+        "text": "Peru",
+        "type": "COUNTRY"
+      }
+    ],
+    [
+      {
+        "start": 23,
+        "end": 32,
+        "text": "4.12.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 231,
+        "end": 242,
+        "text": "Januar 2025",
+        "type": "DATE"
+      }
+    ]
+  ]
+}

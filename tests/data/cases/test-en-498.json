@@ -1,0 +1,135 @@
+{
+  "name": "test-en-498",
+  "description": "Letter of a debt collection agency on behalf of a temporary agency and union reply about a couple, Logistik, English. Written by hand, all data is fictional.",
+  "documents": [
+    "Dear Mr and Mrs Petrović,\n\nThank you for your visit on 14 August 2025. Our file shows that you both received payment orders from the Betreibungsamt Dietikon for CHF 1,350 each, filed by Flexwork Limmattal AG for \"advance on wages\" during your assignment at Rotkreuz Paketzentrum in Spreitenbach.\n\nThe Petrović couple confirmed to us that they never received an advance. The objection you filed is valid; the agency must now go to court if it wants to continue. Please send us any new letter immediately.\n\nKind regards,\nNatalia Brunnschweiler\nUnia Zürich-Schaffhausen, Dietikon office\nDietikon, 20 August 2025"
+  ],
+  "expected": [
+    {
+      "text": "Petrović",
+      "type": "FAMILY"
+    },
+    {
+      "text": "14 August 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Betreibungsamt Dietikon",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "CHF 1,350",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Flexwork Limmattal AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Rotkreuz Paketzentrum",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Spreitenbach",
+      "type": "CITY"
+    },
+    {
+      "text": "Natalia Brunnschweiler",
+      "type": "PERSON"
+    },
+    {
+      "text": "Unia Zürich-Schaffhausen",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Dietikon",
+      "type": "CITY"
+    },
+    {
+      "text": "20 August 2025",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 16,
+        "end": 24,
+        "text": "Petrović",
+        "type": "FAMILY"
+      },
+      {
+        "start": 55,
+        "end": 69,
+        "text": "14 August 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 133,
+        "end": 156,
+        "text": "Betreibungsamt Dietikon",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 161,
+        "end": 170,
+        "text": "CHF 1,350",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 186,
+        "end": 207,
+        "text": "Flexwork Limmattal AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 257,
+        "end": 278,
+        "text": "Rotkreuz Paketzentrum",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 282,
+        "end": 294,
+        "text": "Spreitenbach",
+        "type": "CITY"
+      },
+      {
+        "start": 301,
+        "end": 309,
+        "text": "Petrović",
+        "type": "FAMILY"
+      },
+      {
+        "start": 519,
+        "end": 541,
+        "text": "Natalia Brunnschweiler",
+        "type": "PERSON"
+      },
+      {
+        "start": 542,
+        "end": 566,
+        "text": "Unia Zürich-Schaffhausen",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 568,
+        "end": 576,
+        "text": "Dietikon",
+        "type": "CITY"
+      },
+      {
+        "start": 584,
+        "end": 592,
+        "text": "Dietikon",
+        "type": "CITY"
+      },
+      {
+        "start": 594,
+        "end": 608,
+        "text": "20 August 2025",
+        "type": "DATE"
+      }
+    ]
+  ]
+}

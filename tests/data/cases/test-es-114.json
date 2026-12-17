@@ -1,0 +1,109 @@
+{
+  "name": "test-es-114",
+  "description": "Family of a parcel sorter facing unemployment insurance sanction, advice note in Spanish, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "Centro de asesoría para migrantes – Biel/Bienne\nActa de consulta del 3 de diciembre de 2024\n\nAcude la familia Sarmiento Lluco (padre, madre y una hija mayor de edad). El padre trabajó tres años en el centro de clasificación de Colis Jura-Seeland SA en Lyss y fue despedido en agosto. La Arbeitslosenkasse Unia le suspendió 12 días de indemnización porque la empresa afirma que rechazó un puesto en otro turno.\n\nLos Sarmiento Lluco traen una carta del 18.11.2024 con número de expediente ALV-24-55102. Plazo de oposición: 30 días.\n\nSe prepara la oposición; la hija traducirá en la próxima cita. Teléfono de la familia: 032 512 77 04."
+  ],
+  "expected": [
+    {
+      "text": "Biel/Bienne",
+      "type": "CITY"
+    },
+    {
+      "text": "3 de diciembre de 2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Sarmiento Lluco",
+      "type": "FAMILY"
+    },
+    {
+      "text": "Colis Jura-Seeland SA",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Lyss",
+      "type": "CITY"
+    },
+    {
+      "text": "Arbeitslosenkasse Unia",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "18.11.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "ALV-24-55102",
+      "type": "CASE_NUMBER"
+    },
+    {
+      "text": "032 512 77 04",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 36,
+        "end": 47,
+        "text": "Biel/Bienne",
+        "type": "CITY"
+      },
+      {
+        "start": 69,
+        "end": 91,
+        "text": "3 de diciembre de 2024",
+        "type": "DATE"
+      },
+      {
+        "start": 110,
+        "end": 125,
+        "text": "Sarmiento Lluco",
+        "type": "FAMILY"
+      },
+      {
+        "start": 227,
+        "end": 248,
+        "text": "Colis Jura-Seeland SA",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 252,
+        "end": 256,
+        "text": "Lyss",
+        "type": "CITY"
+      },
+      {
+        "start": 287,
+        "end": 309,
+        "text": "Arbeitslosenkasse Unia",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 415,
+        "end": 430,
+        "text": "Sarmiento Lluco",
+        "type": "FAMILY"
+      },
+      {
+        "start": 451,
+        "end": 461,
+        "text": "18.11.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 487,
+        "end": 499,
+        "text": "ALV-24-55102",
+        "type": "CASE_NUMBER"
+      },
+      {
+        "start": 618,
+        "end": 631,
+        "text": "032 512 77 04",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

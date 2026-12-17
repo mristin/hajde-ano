@@ -1,0 +1,214 @@
+{
+  "name": "test-c-117-ch",
+  "description": "Kitchen knife accident declared by the employer as a non-occupational accident, letter to the insurer, Gastro, Crans-Montana, French. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "Allianz Suisse\nService sinistres accidents\n\nCrans-Montana, le 9 février 2026\n\nConcerne: sinistre n° 7.554.302.118, accident du 14 janvier 2026\n\nMadame, Monsieur,\n\nJe suis cuisinier au restaurant Le Chamois Rouge à Crans-Montana, mon employeur est Chamois Rouge SA. Le 14 janvier 2026, je me suis coupé profondément la main gauche avec une mandoline, en cuisine, pendant le service de midi. Mon chef, M. Antoine Cordonier, m'a dit de dire à l'hôpital de Sierre que c'était à la maison. J'ai dit la vérité aux médecins.\nVotre lettre du 2 février 2026 indique que l'employeur a déclaré un accident non professionnel. Ce n'est pas correct. Mon collègue David Fehér était à côté de moi et peut le confirmer.\nJe vous prie de corriger le dossier.\n\nBence Szalontai\nRue Centrale 41, 3963 Crans-Montana",
+    "Lettre relue avec Mme Lambiel, Unia Valais. M. Szalontai est hongrois, il parle bien français mais voulait être sûr des termes."
+  ],
+  "expected": [
+    {
+      "text": "Allianz Suisse",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Crans-Montana",
+      "type": "CITY"
+    },
+    {
+      "text": "9 février 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "7.554.302.118",
+      "type": "CUSTOMER_NUMBER"
+    },
+    {
+      "text": "14 janvier 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Le Chamois Rouge",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Chamois Rouge SA",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Antoine Cordonier",
+      "type": "PERSON"
+    },
+    {
+      "text": "Sierre",
+      "type": "CITY"
+    },
+    {
+      "text": "2 février 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "David Fehér",
+      "type": "PERSON"
+    },
+    {
+      "text": "Bence Szalontai",
+      "type": "PERSON"
+    },
+    {
+      "text": "Rue Centrale 41",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "3963",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Lambiel",
+      "type": "PERSON"
+    },
+    {
+      "text": "Unia Valais",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Szalontai",
+      "type": "PERSON"
+    },
+    {
+      "text": "hongrois",
+      "type": "NATIONALITY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 14,
+        "text": "Allianz Suisse",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 44,
+        "end": 57,
+        "text": "Crans-Montana",
+        "type": "CITY"
+      },
+      {
+        "start": 62,
+        "end": 76,
+        "text": "9 février 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 100,
+        "end": 113,
+        "text": "7.554.302.118",
+        "type": "CUSTOMER_NUMBER"
+      },
+      {
+        "start": 127,
+        "end": 142,
+        "text": "14 janvier 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 195,
+        "end": 211,
+        "text": "Le Chamois Rouge",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 214,
+        "end": 227,
+        "text": "Crans-Montana",
+        "type": "CITY"
+      },
+      {
+        "start": 247,
+        "end": 263,
+        "text": "Chamois Rouge SA",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 268,
+        "end": 283,
+        "text": "14 janvier 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 403,
+        "end": 420,
+        "text": "Antoine Cordonier",
+        "type": "PERSON"
+      },
+      {
+        "start": 453,
+        "end": 459,
+        "text": "Sierre",
+        "type": "CITY"
+      },
+      {
+        "start": 534,
+        "end": 548,
+        "text": "2 février 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 649,
+        "end": 660,
+        "text": "David Fehér",
+        "type": "PERSON"
+      },
+      {
+        "start": 741,
+        "end": 756,
+        "text": "Bence Szalontai",
+        "type": "PERSON"
+      },
+      {
+        "start": 757,
+        "end": 772,
+        "text": "Rue Centrale 41",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 774,
+        "end": 778,
+        "text": "3963",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 779,
+        "end": 792,
+        "text": "Crans-Montana",
+        "type": "CITY"
+      }
+    ],
+    [
+      {
+        "start": 22,
+        "end": 29,
+        "text": "Lambiel",
+        "type": "PERSON"
+      },
+      {
+        "start": 31,
+        "end": 42,
+        "text": "Unia Valais",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 47,
+        "end": 56,
+        "text": "Szalontai",
+        "type": "PERSON"
+      },
+      {
+        "start": 61,
+        "end": 69,
+        "text": "hongrois",
+        "type": "NATIONALITY"
+      }
+    ]
+  ]
+}

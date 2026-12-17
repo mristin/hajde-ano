@@ -1,0 +1,106 @@
+{
+  "name": "test-es-455-ch",
+  "description": "SMS from a debt collection agency to a kitchen worker, Gastro, Spanish. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "INKASSO HELVETIA: Estimado Sr. Montoya Arbelaez, su deuda ref. IH-7720431 de CHF 486.50 sigue abierta. Pague hoy a CH71 0483 5099 1023 4000 0 o llame al 044 515 90 30. Sin pago iniciaremos la Betreibung.",
+    "Hernan, eso es una agencia de cobro, no la Betreibungsamt. No pagues nada hasta que lo miremos juntos el jueves. Trae la factura original del gimnasio. – Lucia (Caritas Schaffhausen)"
+  ],
+  "expected": [
+    {
+      "text": "INKASSO HELVETIA",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Montoya Arbelaez",
+      "type": "PERSON"
+    },
+    {
+      "text": "IH-7720431",
+      "type": "CUSTOMER_NUMBER"
+    },
+    {
+      "text": "CHF 486.50",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CH71 0483 5099 1023 4000 0",
+      "type": "IBAN"
+    },
+    {
+      "text": "044 515 90 30",
+      "type": "PHONE"
+    },
+    {
+      "text": "Hernan",
+      "type": "PERSON"
+    },
+    {
+      "text": "Lucia",
+      "type": "PERSON"
+    },
+    {
+      "text": "Caritas Schaffhausen",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 16,
+        "text": "INKASSO HELVETIA",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 31,
+        "end": 47,
+        "text": "Montoya Arbelaez",
+        "type": "PERSON"
+      },
+      {
+        "start": 63,
+        "end": 73,
+        "text": "IH-7720431",
+        "type": "CUSTOMER_NUMBER"
+      },
+      {
+        "start": 77,
+        "end": 87,
+        "text": "CHF 486.50",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 115,
+        "end": 141,
+        "text": "CH71 0483 5099 1023 4000 0",
+        "type": "IBAN"
+      },
+      {
+        "start": 153,
+        "end": 166,
+        "text": "044 515 90 30",
+        "type": "PHONE"
+      }
+    ],
+    [
+      {
+        "start": 0,
+        "end": 6,
+        "text": "Hernan",
+        "type": "PERSON"
+      },
+      {
+        "start": 154,
+        "end": 159,
+        "text": "Lucia",
+        "type": "PERSON"
+      },
+      {
+        "start": 161,
+        "end": 181,
+        "text": "Caritas Schaffhausen",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

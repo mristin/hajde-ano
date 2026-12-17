@@ -1,0 +1,113 @@
+{
+  "name": "train-f-107",
+  "description": "E-mail of a hotel receptionist in Montreux contesting a deduction for a cash shortfall, French, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "De: lea.bourquin-meyer@bluemail.ch\nÀ: direction@hotel-mirabelle-montreux.ch\nDate: 9 août 2025\nObjet: Retenue sur salaire juillet\n\nMadame Perroud,\n\nJ'ai constaté sur ma fiche de salaire de juillet une retenue de CHF 340.– avec la mention «différence de caisse 26.07». Je n'étais pas seule à la réception ce soir-là, mon collègue Nuno et la stagiaire avaient aussi accès à la caisse. Je n'ai jamais signé d'accord pour de telles retenues.\n\nJe vous demande de me rembourser ce montant sur le salaire d'août, sur mon compte CH29 0076 7000 S521 9843 6.\n\nAvec mes salutations,\nLéa Bourquin-Meyer\nRéceptionniste, Hôtel Mirabelle"
+  ],
+  "expected": [
+    {
+      "text": "lea.bourquin-meyer@bluemail.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "direction@hotel-mirabelle-montreux.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "9 août 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Perroud",
+      "type": "PERSON"
+    },
+    {
+      "text": "CHF 340.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "26.07",
+      "type": "DATE"
+    },
+    {
+      "text": "Nuno",
+      "type": "PERSON"
+    },
+    {
+      "text": "CH29 0076 7000 S521 9843 6",
+      "type": "IBAN"
+    },
+    {
+      "text": "Léa Bourquin-Meyer",
+      "type": "PERSON"
+    },
+    {
+      "text": "Hôtel Mirabelle",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 4,
+        "end": 34,
+        "text": "lea.bourquin-meyer@bluemail.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 38,
+        "end": 75,
+        "text": "direction@hotel-mirabelle-montreux.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 82,
+        "end": 93,
+        "text": "9 août 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 137,
+        "end": 144,
+        "text": "Perroud",
+        "type": "PERSON"
+      },
+      {
+        "start": 211,
+        "end": 220,
+        "text": "CHF 340.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 259,
+        "end": 264,
+        "text": "26.07",
+        "type": "DATE"
+      },
+      {
+        "start": 328,
+        "end": 332,
+        "text": "Nuno",
+        "type": "PERSON"
+      },
+      {
+        "start": 520,
+        "end": 546,
+        "text": "CH29 0076 7000 S521 9843 6",
+        "type": "IBAN"
+      },
+      {
+        "start": 571,
+        "end": 589,
+        "text": "Léa Bourquin-Meyer",
+        "type": "PERSON"
+      },
+      {
+        "start": 606,
+        "end": 621,
+        "text": "Hôtel Mirabelle",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

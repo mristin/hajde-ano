@@ -1,0 +1,63 @@
+{
+  "name": "train-h-089",
+  "description": "Cleaner in Langenthal writes WhatsApp to her boss in mixed Albanian and German about pay, Reinigung. Written by hand, all data is fictional.",
+  "documents": [
+    "Mirëdita shefi. Herr Kohler, lohn oktober noch nicht da, heute ist 8.11. Ich muss miete zahlen 1'150 fr. Ju lutem bitte heute überweisen. Shkurte (Schulhaus Kreuzfeld abend team)"
+  ],
+  "expected": [
+    {
+      "text": "Kohler",
+      "type": "PERSON"
+    },
+    {
+      "text": "8.11.",
+      "type": "DATE"
+    },
+    {
+      "text": "1'150 fr",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Shkurte",
+      "type": "PERSON"
+    },
+    {
+      "text": "Schulhaus Kreuzfeld",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 21,
+        "end": 27,
+        "text": "Kohler",
+        "type": "PERSON"
+      },
+      {
+        "start": 67,
+        "end": 72,
+        "text": "8.11.",
+        "type": "DATE"
+      },
+      {
+        "start": 95,
+        "end": 103,
+        "text": "1'150 fr",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 138,
+        "end": 145,
+        "text": "Shkurte",
+        "type": "PERSON"
+      },
+      {
+        "start": 147,
+        "end": 166,
+        "text": "Schulhaus Kreuzfeld",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

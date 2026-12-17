@@ -1,0 +1,202 @@
+{
+  "name": "train-b-117",
+  "description": "Surcharge on a staff flat because the employee's partner lives there, letter and tenants' adviser's e-mail, Gastro, Mietschutz. Written by hand, all data is fictional.",
+  "documents": [
+    "Landgasthof Sonne\nSonne Kriegstetten AG\nHauptstrasse 61, 4566 Kriegstetten\n\nFrau Edina Begović\nPersonalwohnung im Haus\n\nKriegstetten, 1. Oktober 2026\n\nWie wir festgestellt haben, wohnt Ihr Partner, Herr Damir Softić, seit einiger Zeit ebenfalls in der Personalwohnung. Die Wohnung ist nur für Angestellte bestimmt. Ab 1. November 2026 verrechnen wir für ihn einen Zuschlag von Fr. 400.– pro Monat, der von Ihrem Lohn abgezogen wird. Andernfalls muss Herr Softić ausziehen.\n\nFreundliche Grüsse\nHeidi Stuber, Gastgeberin",
+    "Liebe Frau Begović\n\nLaut Mietvertrag vom 1. April 2025 mieten Sie eine 2-Zimmer-Wohnung für Fr. 950.–. Wer mit Ihnen darin wohnt, ist Ihre Sache, solange die Wohnung nicht überbelegt ist. Der «Zuschlag» ist eine einseitige Mietzinserhöhung und bräuchte das amtliche Formular. Auch ein Abzug vom Lohn ohne Ihr Einverständnis ist nicht zulässig.\n\nAntworten Sie Frau Stuber bitte schriftlich, dass Sie den Zuschlag nicht akzeptieren – einen Entwurf habe ich beigelegt.\n\nFreundliche Grüsse\nNicole Affolter\nMieterinnen- und Mieterverband Solothurn"
+  ],
+  "expected": [
+    {
+      "text": "Landgasthof Sonne",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Sonne Kriegstetten AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Hauptstrasse 61",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "4566",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Kriegstetten",
+      "type": "CITY"
+    },
+    {
+      "text": "Edina Begović",
+      "type": "PERSON"
+    },
+    {
+      "text": "1. Oktober 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Damir Softić",
+      "type": "PERSON"
+    },
+    {
+      "text": "1. November 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Fr. 400.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Softić",
+      "type": "PERSON"
+    },
+    {
+      "text": "Heidi Stuber",
+      "type": "PERSON"
+    },
+    {
+      "text": "Begović",
+      "type": "PERSON"
+    },
+    {
+      "text": "1. April 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Fr. 950.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Stuber",
+      "type": "PERSON"
+    },
+    {
+      "text": "Nicole Affolter",
+      "type": "PERSON"
+    },
+    {
+      "text": "Mieterinnen- und Mieterverband Solothurn",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 17,
+        "text": "Landgasthof Sonne",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 18,
+        "end": 39,
+        "text": "Sonne Kriegstetten AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 40,
+        "end": 55,
+        "text": "Hauptstrasse 61",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 57,
+        "end": 61,
+        "text": "4566",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 62,
+        "end": 74,
+        "text": "Kriegstetten",
+        "type": "CITY"
+      },
+      {
+        "start": 81,
+        "end": 94,
+        "text": "Edina Begović",
+        "type": "PERSON"
+      },
+      {
+        "start": 120,
+        "end": 132,
+        "text": "Kriegstetten",
+        "type": "CITY"
+      },
+      {
+        "start": 134,
+        "end": 149,
+        "text": "1. Oktober 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 203,
+        "end": 215,
+        "text": "Damir Softić",
+        "type": "PERSON"
+      },
+      {
+        "start": 318,
+        "end": 334,
+        "text": "1. November 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 377,
+        "end": 386,
+        "text": "Fr. 400.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 455,
+        "end": 461,
+        "text": "Softić",
+        "type": "PERSON"
+      },
+      {
+        "start": 493,
+        "end": 505,
+        "text": "Heidi Stuber",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 11,
+        "end": 18,
+        "text": "Begović",
+        "type": "PERSON"
+      },
+      {
+        "start": 41,
+        "end": 54,
+        "text": "1. April 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 92,
+        "end": 101,
+        "text": "Fr. 950.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 364,
+        "end": 370,
+        "text": "Stuber",
+        "type": "PERSON"
+      },
+      {
+        "start": 486,
+        "end": 501,
+        "text": "Nicole Affolter",
+        "type": "PERSON"
+      },
+      {
+        "start": 502,
+        "end": 542,
+        "text": "Mieterinnen- und Mieterverband Solothurn",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

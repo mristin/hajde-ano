@@ -1,0 +1,173 @@
+{
+  "name": "train-l-002",
+  "description": "WhatsApp chat of a painter's helper about missing wages, worker's imperfect German, Maler. Written by hand, all data is fictional.",
+  "documents": [
+    "[07.10.25, 18:42] Dumitru: hallo frau sigrist, hier ist dumitru von baustelle in Wallisellen\n[07.10.25, 18:43] Dumitru: chef Farbwerk Brunner GmbH hat lohn september noch nicht bezahlt. er sagt nächste woche, aber sagt immer so\n[07.10.25, 18:44] Dumitru: auch ferien geld fehlt seit märz\n[07.10.25, 19:10] Tanja Sigrist: Hallo Dumitru, danke. Bitte bringen Sie am Donnerstag den Arbeitsvertrag und die letzten Lohnabrechnungen ins Büro an der Werdstrasse 36. Wie viel bekommen Sie pro Monat?\n[07.10.25, 19:15] Dumitru: 4400 franken netto, schwarz nix, alles mit abrechnung\n[07.10.25, 19:16] Dumitru: mein kolege Ilie Rotaru auch nicht bezahlt"
+  ],
+  "expected": [
+    {
+      "text": "07.10.25",
+      "type": "DATE"
+    },
+    {
+      "text": "Dumitru",
+      "type": "PERSON"
+    },
+    {
+      "text": "dumitru",
+      "type": "PERSON"
+    },
+    {
+      "text": "sigrist",
+      "type": "PERSON"
+    },
+    {
+      "text": "Wallisellen",
+      "type": "CITY"
+    },
+    {
+      "text": "Farbwerk Brunner GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Tanja Sigrist",
+      "type": "PERSON"
+    },
+    {
+      "text": "Werdstrasse 36",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "4400 franken",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Ilie Rotaru",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 1,
+        "end": 9,
+        "text": "07.10.25",
+        "type": "DATE"
+      },
+      {
+        "start": 18,
+        "end": 25,
+        "text": "Dumitru",
+        "type": "PERSON"
+      },
+      {
+        "start": 38,
+        "end": 45,
+        "text": "sigrist",
+        "type": "PERSON"
+      },
+      {
+        "start": 56,
+        "end": 63,
+        "text": "dumitru",
+        "type": "PERSON"
+      },
+      {
+        "start": 81,
+        "end": 92,
+        "text": "Wallisellen",
+        "type": "CITY"
+      },
+      {
+        "start": 94,
+        "end": 102,
+        "text": "07.10.25",
+        "type": "DATE"
+      },
+      {
+        "start": 111,
+        "end": 118,
+        "text": "Dumitru",
+        "type": "PERSON"
+      },
+      {
+        "start": 125,
+        "end": 146,
+        "text": "Farbwerk Brunner GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 229,
+        "end": 237,
+        "text": "07.10.25",
+        "type": "DATE"
+      },
+      {
+        "start": 246,
+        "end": 253,
+        "text": "Dumitru",
+        "type": "PERSON"
+      },
+      {
+        "start": 289,
+        "end": 297,
+        "text": "07.10.25",
+        "type": "DATE"
+      },
+      {
+        "start": 306,
+        "end": 319,
+        "text": "Tanja Sigrist",
+        "type": "PERSON"
+      },
+      {
+        "start": 327,
+        "end": 334,
+        "text": "Dumitru",
+        "type": "PERSON"
+      },
+      {
+        "start": 443,
+        "end": 457,
+        "text": "Werdstrasse 36",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 493,
+        "end": 501,
+        "text": "07.10.25",
+        "type": "DATE"
+      },
+      {
+        "start": 510,
+        "end": 517,
+        "text": "Dumitru",
+        "type": "PERSON"
+      },
+      {
+        "start": 519,
+        "end": 531,
+        "text": "4400 franken",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 574,
+        "end": 582,
+        "text": "07.10.25",
+        "type": "DATE"
+      },
+      {
+        "start": 591,
+        "end": 598,
+        "text": "Dumitru",
+        "type": "PERSON"
+      },
+      {
+        "start": 612,
+        "end": 623,
+        "text": "Ilie Rotaru",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

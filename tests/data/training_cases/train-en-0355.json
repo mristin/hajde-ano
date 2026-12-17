@@ -1,0 +1,83 @@
+{
+  "name": "train-en-0355",
+  "description": "Short SMS from a site worker about an accident and missing Suva notification, construction, English. Written by hand, all data is fictional.",
+  "documents": [
+    "Hi Mr Steiner, its Kwabena from the Hochdorf site. I fell from the ladder on 6 March, wrist broken. Boss from Baulux Hochbau says no Suva, he will pay me cash. Doctor wants the accident form. What can I do?? 076 291 08 35"
+  ],
+  "expected": [
+    {
+      "text": "Steiner",
+      "type": "PERSON"
+    },
+    {
+      "text": "Kwabena",
+      "type": "PERSON"
+    },
+    {
+      "text": "Hochdorf",
+      "type": "CITY"
+    },
+    {
+      "text": "6 March",
+      "type": "DATE"
+    },
+    {
+      "text": "Baulux Hochbau",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Suva",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "076 291 08 35",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 6,
+        "end": 13,
+        "text": "Steiner",
+        "type": "PERSON"
+      },
+      {
+        "start": 19,
+        "end": 26,
+        "text": "Kwabena",
+        "type": "PERSON"
+      },
+      {
+        "start": 36,
+        "end": 44,
+        "text": "Hochdorf",
+        "type": "CITY"
+      },
+      {
+        "start": 77,
+        "end": 84,
+        "text": "6 March",
+        "type": "DATE"
+      },
+      {
+        "start": 110,
+        "end": 124,
+        "text": "Baulux Hochbau",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 133,
+        "end": 137,
+        "text": "Suva",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 208,
+        "end": 221,
+        "text": "076 291 08 35",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

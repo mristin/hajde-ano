@@ -1,0 +1,53 @@
+{
+  "name": "train-es-0727",
+  "description": "SMS, pregnant warehouse worker forced to lift heavy boxes, Logistik, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Sra. Pilar buenas, soy Daniela Arismendi. Estoy de 5 meses y hoy otra vez el Vorarbeiter Marco me puso a cargar cajas de 20 kilos en Lagerhaus Pratteln. Le mostre el papel del medico y lo tiro. Mañana tengo turno a las 6. Q hago?"
+  ],
+  "expected": [
+    {
+      "text": "Pilar",
+      "type": "PERSON"
+    },
+    {
+      "text": "Daniela Arismendi",
+      "type": "PERSON"
+    },
+    {
+      "text": "Marco",
+      "type": "PERSON"
+    },
+    {
+      "text": "Lagerhaus Pratteln",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 5,
+        "end": 10,
+        "text": "Pilar",
+        "type": "PERSON"
+      },
+      {
+        "start": 23,
+        "end": 40,
+        "text": "Daniela Arismendi",
+        "type": "PERSON"
+      },
+      {
+        "start": 89,
+        "end": 94,
+        "text": "Marco",
+        "type": "PERSON"
+      },
+      {
+        "start": 133,
+        "end": 151,
+        "text": "Lagerhaus Pratteln",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

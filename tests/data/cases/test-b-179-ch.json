@@ -1,0 +1,112 @@
+{
+  "name": "test-b-179-ch",
+  "description": "Staff flat above a nightclub unbearably loud on weekends, short tenant's message and adviser reply, Gastro/Mietschutz, Ostermundigen. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "Nachricht an MV Bern, 6.9.2026, von Renas Aktürk: Ich bin Barkeeper im Club Mondschein in Ostermundigen und wohne in der Wohnung vom Chef darüber, Poststrasse 12. Am Freitag und Samstag Bass bis 5 Uhr, ich kann nicht schlafen, auch nicht wenn ich frei habe. Miete 1'100 Fr. Chef (Herr Dario Locher) sagt, das wusstest du vorher.",
+    "Antwort MV Bern: Lieber Herr Aktürk, auch wenn Sie den Lärm kannten, darf er die zulässigen Grenzwerte nicht überschreiten. Bitte messen Sie zwei Wochenenden lang mit einer Lärm-App und notieren Sie Uhrzeit und Dauer. Dann Mängelrüge und Herabsetzungsbegehren. Gruss, Team Beratung"
+  ],
+  "expected": [
+    {
+      "text": "MV Bern",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "6.9.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Renas Aktürk",
+      "type": "PERSON"
+    },
+    {
+      "text": "Club Mondschein",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Ostermundigen",
+      "type": "CITY"
+    },
+    {
+      "text": "Poststrasse 12",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "1'100 Fr.",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Dario Locher",
+      "type": "PERSON"
+    },
+    {
+      "text": "Aktürk",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 13,
+        "end": 20,
+        "text": "MV Bern",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 22,
+        "end": 30,
+        "text": "6.9.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 36,
+        "end": 48,
+        "text": "Renas Aktürk",
+        "type": "PERSON"
+      },
+      {
+        "start": 71,
+        "end": 86,
+        "text": "Club Mondschein",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 90,
+        "end": 103,
+        "text": "Ostermundigen",
+        "type": "CITY"
+      },
+      {
+        "start": 147,
+        "end": 161,
+        "text": "Poststrasse 12",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 264,
+        "end": 273,
+        "text": "1'100 Fr.",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 285,
+        "end": 297,
+        "text": "Dario Locher",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 8,
+        "end": 15,
+        "text": "MV Bern",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 29,
+        "end": 35,
+        "text": "Aktürk",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

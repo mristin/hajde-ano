@@ -1,0 +1,73 @@
+{
+  "name": "train-es-0738",
+  "description": "Short SMS of a waitress whose maternity allowance has not been paid, Gastro, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Hola Don Efraín, soy Kenia Bustamante. Ya pasaron 6 semanas desde que nacio Matías y la Ausgleichskasse Zürich no me pago nada de la maternidad. En el restaurante dicen que mandaron el formulario el 4/11. Que hago?? mi tel 076 318 40 27"
+  ],
+  "expected": [
+    {
+      "text": "Efraín",
+      "type": "PERSON"
+    },
+    {
+      "text": "Kenia Bustamante",
+      "type": "PERSON"
+    },
+    {
+      "text": "Matías",
+      "type": "PERSON"
+    },
+    {
+      "text": "Ausgleichskasse Zürich",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "4/11",
+      "type": "DATE"
+    },
+    {
+      "text": "076 318 40 27",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 9,
+        "end": 15,
+        "text": "Efraín",
+        "type": "PERSON"
+      },
+      {
+        "start": 21,
+        "end": 37,
+        "text": "Kenia Bustamante",
+        "type": "PERSON"
+      },
+      {
+        "start": 76,
+        "end": 82,
+        "text": "Matías",
+        "type": "PERSON"
+      },
+      {
+        "start": 88,
+        "end": 110,
+        "text": "Ausgleichskasse Zürich",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 199,
+        "end": 203,
+        "text": "4/11",
+        "type": "DATE"
+      },
+      {
+        "start": 223,
+        "end": 236,
+        "text": "076 318 40 27",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,155 @@
+{
+  "name": "train-es-0294-ch",
+  "description": "Couple of cleaners dismissed after complaining about unpaid travel time, family surname, cleaning, Spanish email. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "De: consultas@ccsi-ticino.ch\nPara: famiglia.lucero@gmail.com\nFecha: 05/03/2025\n\nEstimados señores Lucero:\n\nGracias por su visita en Bellinzona. Les resumo: los dos trabajan desde 2021 para Splendor Pulizie SA, Via San Gottardo 60, 6500 Bellinzona, limpiando oficinas en distintos pueblos del valle. El 14/02/2025 reclamaron el pago del tiempo de trayecto entre clientes. El 26/02/2025 la empresa les despidió a ambos para el 30/04/2025.\n\nEl despido como represalia por una reclamación legítima es abusivo. Deben oponerse por escrito antes del 30/04/2025 (art. 336b CO), si no pierden el derecho a la indemnización. Les adjunto un modelo de carta. El tiempo de trayecto no pagado lo estimamos en CHF 5'740.– para los dos.\n\nCordiales saludos,\nLaura Pedrazzini Solis"
+  ],
+  "expected": [
+    {
+      "text": "consultas@ccsi-ticino.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "famiglia.lucero@gmail.com",
+      "type": "EMAIL"
+    },
+    {
+      "text": "05/03/2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Lucero",
+      "type": "FAMILY"
+    },
+    {
+      "text": "Bellinzona",
+      "type": "CITY"
+    },
+    {
+      "text": "Splendor Pulizie SA",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Via San Gottardo 60",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "6500",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "14/02/2025",
+      "type": "DATE"
+    },
+    {
+      "text": "26/02/2025",
+      "type": "DATE"
+    },
+    {
+      "text": "30/04/2025",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 5'740.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Laura Pedrazzini Solis",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 4,
+        "end": 28,
+        "text": "consultas@ccsi-ticino.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 35,
+        "end": 60,
+        "text": "famiglia.lucero@gmail.com",
+        "type": "EMAIL"
+      },
+      {
+        "start": 68,
+        "end": 78,
+        "text": "05/03/2025",
+        "type": "DATE"
+      },
+      {
+        "start": 98,
+        "end": 104,
+        "text": "Lucero",
+        "type": "FAMILY"
+      },
+      {
+        "start": 132,
+        "end": 142,
+        "text": "Bellinzona",
+        "type": "CITY"
+      },
+      {
+        "start": 189,
+        "end": 208,
+        "text": "Splendor Pulizie SA",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 210,
+        "end": 229,
+        "text": "Via San Gottardo 60",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 231,
+        "end": 235,
+        "text": "6500",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 236,
+        "end": 246,
+        "text": "Bellinzona",
+        "type": "CITY"
+      },
+      {
+        "start": 302,
+        "end": 312,
+        "text": "14/02/2025",
+        "type": "DATE"
+      },
+      {
+        "start": 374,
+        "end": 384,
+        "text": "26/02/2025",
+        "type": "DATE"
+      },
+      {
+        "start": 425,
+        "end": 435,
+        "text": "30/04/2025",
+        "type": "DATE"
+      },
+      {
+        "start": 543,
+        "end": 553,
+        "text": "30/04/2025",
+        "type": "DATE"
+      },
+      {
+        "start": 695,
+        "end": 706,
+        "text": "CHF 5'740.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 741,
+        "end": 763,
+        "text": "Laura Pedrazzini Solis",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

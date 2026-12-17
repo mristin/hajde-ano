@@ -1,0 +1,152 @@
+{
+  "name": "test-a-145",
+  "description": "Household cleaner paid in cash is refused a salary certificate for her tax return, Reinigung. Written by hand, all data is fictional.",
+  "documents": [
+    "[14.03.26, 10:02] Oksana: Guten Tag Frau Bachofen, ich brauche Lohnausweis 2025 für Steuererklärung. Können Sie bitte schicken?\n[14.03.26, 18:47] Frau Bachofen: Oksana, Sie waren doch nur Aushilfe, da gibt es keinen Lohnausweis.\n[15.03.26, 08:15] Oksana: Ich habe elf Monate jede Woche 20 Stunden gearbeitet. Steueramt sagt ich brauche.\n[15.03.26, 08:40] Frau Bachofen: Dann sagen Sie dem Steueramt halt, Sie haben schwarz gearbeitet haha",
+    "Notiz: Oksana Hnatiuk, Ukrainerin (Status S), wohnt in Kreuzlingen, putzte von Februar bis Dezember 2025 Privathaushalte für die Haushaltsservice Bachofen GmbH. Lohn immer bar. Die Steuerverwaltung des Kantons Thurgau verlangt einen Lohnausweis. Vorgehen: Lohnausweis und Abrechnung der Sozialversicherungen schriftlich einfordern; IK-Auszug bestellen."
+  ],
+  "expected": [
+    {
+      "text": "14.03.26",
+      "type": "DATE"
+    },
+    {
+      "text": "Oksana",
+      "type": "PERSON"
+    },
+    {
+      "text": "Bachofen",
+      "type": "PERSON"
+    },
+    {
+      "text": "15.03.26",
+      "type": "DATE"
+    },
+    {
+      "text": "Oksana Hnatiuk",
+      "type": "PERSON"
+    },
+    {
+      "text": "Ukrainerin",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Kreuzlingen",
+      "type": "CITY"
+    },
+    {
+      "text": "Dezember 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Haushaltsservice Bachofen GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Steuerverwaltung des Kantons Thurgau",
+      "type": "GOVERNMENT_AGENCY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 1,
+        "end": 9,
+        "text": "14.03.26",
+        "type": "DATE"
+      },
+      {
+        "start": 18,
+        "end": 24,
+        "text": "Oksana",
+        "type": "PERSON"
+      },
+      {
+        "start": 41,
+        "end": 49,
+        "text": "Bachofen",
+        "type": "PERSON"
+      },
+      {
+        "start": 129,
+        "end": 137,
+        "text": "14.03.26",
+        "type": "DATE"
+      },
+      {
+        "start": 151,
+        "end": 159,
+        "text": "Bachofen",
+        "type": "PERSON"
+      },
+      {
+        "start": 161,
+        "end": 167,
+        "text": "Oksana",
+        "type": "PERSON"
+      },
+      {
+        "start": 230,
+        "end": 238,
+        "text": "15.03.26",
+        "type": "DATE"
+      },
+      {
+        "start": 247,
+        "end": 253,
+        "text": "Oksana",
+        "type": "PERSON"
+      },
+      {
+        "start": 338,
+        "end": 346,
+        "text": "15.03.26",
+        "type": "DATE"
+      },
+      {
+        "start": 360,
+        "end": 368,
+        "text": "Bachofen",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 7,
+        "end": 21,
+        "text": "Oksana Hnatiuk",
+        "type": "PERSON"
+      },
+      {
+        "start": 23,
+        "end": 33,
+        "text": "Ukrainerin",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 55,
+        "end": 66,
+        "text": "Kreuzlingen",
+        "type": "CITY"
+      },
+      {
+        "start": 91,
+        "end": 104,
+        "text": "Dezember 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 129,
+        "end": 159,
+        "text": "Haushaltsservice Bachofen GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 181,
+        "end": 217,
+        "text": "Steuerverwaltung des Kantons Thurgau",
+        "type": "GOVERNMENT_AGENCY"
+      }
+    ]
+  ]
+}

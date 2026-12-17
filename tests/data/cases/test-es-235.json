@@ -1,0 +1,143 @@
+{
+  "name": "test-es-235",
+  "description": "Driver's e-mail asking about Suva daily allowance calculation including overtime, Logistik, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "De: wilson.arevalo.t@outlook.com\nPara: asesoria@sindicato-unia-bern.ch\n6 de agosto de 2024\n\nBuenas tardes,\n\nsoy chofer de reparto en Frischdienst Emmental GmbH. Me lesioné la rodilla el 2 de julio de 2024 al bajar del camión en Burgdorf. La Suva me paga CHF 131.20 al día, pero yo ganaba más porque hacía muchas horas extra (en mayo y junio más de CHF 5'600.– al mes). ¿Tienen que contar las horas extra? Mi jefe, el Sr. Ueli Rüfenacht, dice que no.\n\nMi número de siniestro es 12.60873.24.9.\n\nGracias,\nWilson Arévalo Toapanta\nTel. +41 78 902 15 63"
+  ],
+  "expected": [
+    {
+      "text": "wilson.arevalo.t@outlook.com",
+      "type": "EMAIL"
+    },
+    {
+      "text": "asesoria@sindicato-unia-bern.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "6 de agosto de 2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Frischdienst Emmental GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "2 de julio de 2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Burgdorf",
+      "type": "CITY"
+    },
+    {
+      "text": "Suva",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "CHF 131.20",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 5'600.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Ueli Rüfenacht",
+      "type": "PERSON"
+    },
+    {
+      "text": "12.60873.24.9",
+      "type": "CASE_NUMBER"
+    },
+    {
+      "text": "Wilson Arévalo Toapanta",
+      "type": "PERSON"
+    },
+    {
+      "text": "+41 78 902 15 63",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 4,
+        "end": 32,
+        "text": "wilson.arevalo.t@outlook.com",
+        "type": "EMAIL"
+      },
+      {
+        "start": 39,
+        "end": 70,
+        "text": "asesoria@sindicato-unia-bern.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 71,
+        "end": 90,
+        "text": "6 de agosto de 2024",
+        "type": "DATE"
+      },
+      {
+        "start": 133,
+        "end": 159,
+        "text": "Frischdienst Emmental GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 186,
+        "end": 204,
+        "text": "2 de julio de 2024",
+        "type": "DATE"
+      },
+      {
+        "start": 228,
+        "end": 236,
+        "text": "Burgdorf",
+        "type": "CITY"
+      },
+      {
+        "start": 241,
+        "end": 245,
+        "text": "Suva",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 254,
+        "end": 264,
+        "text": "CHF 131.20",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 348,
+        "end": 359,
+        "text": "CHF 5'600.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 421,
+        "end": 435,
+        "text": "Ueli Rüfenacht",
+        "type": "PERSON"
+      },
+      {
+        "start": 477,
+        "end": 490,
+        "text": "12.60873.24.9",
+        "type": "CASE_NUMBER"
+      },
+      {
+        "start": 502,
+        "end": 525,
+        "text": "Wilson Arévalo Toapanta",
+        "type": "PERSON"
+      },
+      {
+        "start": 531,
+        "end": 547,
+        "text": "+41 78 902 15 63",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

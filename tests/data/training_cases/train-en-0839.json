@@ -1,0 +1,53 @@
+{
+  "name": "train-en-0839",
+  "description": "Short SMS of an undeclared babysitter about unpaid evenings, private household, English. Written by hand, all data is fictional.",
+  "documents": [
+    "hi Mrs Favre, its Yasmin. You still owe me for the 4 evenings in November, 4 x 60 = 240 francs. please twint to 078 991 24 63. thank you!"
+  ],
+  "expected": [
+    {
+      "text": "Favre",
+      "type": "PERSON"
+    },
+    {
+      "text": "Yasmin",
+      "type": "PERSON"
+    },
+    {
+      "text": "240 francs",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "078 991 24 63",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 7,
+        "end": 12,
+        "text": "Favre",
+        "type": "PERSON"
+      },
+      {
+        "start": 18,
+        "end": 24,
+        "text": "Yasmin",
+        "type": "PERSON"
+      },
+      {
+        "start": 84,
+        "end": 94,
+        "text": "240 francs",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 112,
+        "end": 125,
+        "text": "078 991 24 63",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

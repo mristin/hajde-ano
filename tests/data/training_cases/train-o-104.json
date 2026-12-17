@@ -1,0 +1,63 @@
+{
+  "name": "train-o-104",
+  "description": "Short SMS from a dishwasher whose wife was dismissed from the same restaurant. Written by hand, all data is fictional.",
+  "documents": [
+    "Hallo Herr Zbinden, hier Tashi Lhundup. Meine Frau Pema hat heute im Restaurant Linde Muri die Kündigung bekommen, mündlich, sofort. Ich arbeite weiter dort in der Küche. Darf der Chef das? Sie ist schwanger, 4. Monat. Rufen Sie bitte an 076 318 70 45"
+  ],
+  "expected": [
+    {
+      "text": "Zbinden",
+      "type": "PERSON"
+    },
+    {
+      "text": "Tashi Lhundup",
+      "type": "PERSON"
+    },
+    {
+      "text": "Pema",
+      "type": "PERSON"
+    },
+    {
+      "text": "Restaurant Linde Muri",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "076 318 70 45",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 11,
+        "end": 18,
+        "text": "Zbinden",
+        "type": "PERSON"
+      },
+      {
+        "start": 25,
+        "end": 38,
+        "text": "Tashi Lhundup",
+        "type": "PERSON"
+      },
+      {
+        "start": 51,
+        "end": 55,
+        "text": "Pema",
+        "type": "PERSON"
+      },
+      {
+        "start": 69,
+        "end": 90,
+        "text": "Restaurant Linde Muri",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 238,
+        "end": 251,
+        "text": "076 318 70 45",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,133 @@
+{
+  "name": "train-es-0516-ch",
+  "description": "Family of three working in a pizzeria, wages withheld, Gastro, Spanish WhatsApp. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "[14:02] Lucia: Buenas, le escribo por lo que le conté de la familia Benitez\n[14:03] Lucia: los tres (papá, mamá y el hijo) trabajan en la Pizzeria Bella Napoli en Wil y desde julio no cobran\n[14:05] Lucia: el dueño, un tal Gennaro, dice que pagará cuando venga la temporada\n[14:09] Hernan Quiroga (Syna St. Gallen): Que vengan el martes 9 de septiembre a la oficina en St. Gallen con contratos y nóminas\n[14:10] Hernan Quiroga (Syna St. Gallen): y que no firmen nada nuevo\n[14:11] Lucia: ok, se lo digo, gracias!!"
+  ],
+  "expected": [
+    {
+      "text": "Lucia",
+      "type": "PERSON"
+    },
+    {
+      "text": "Benitez",
+      "type": "FAMILY"
+    },
+    {
+      "text": "Pizzeria Bella Napoli",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Wil",
+      "type": "CITY"
+    },
+    {
+      "text": "Gennaro",
+      "type": "PERSON"
+    },
+    {
+      "text": "Hernan Quiroga",
+      "type": "PERSON"
+    },
+    {
+      "text": "Syna St. Gallen",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "9 de septiembre",
+      "type": "DATE"
+    },
+    {
+      "text": "St. Gallen",
+      "type": "CITY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 8,
+        "end": 13,
+        "text": "Lucia",
+        "type": "PERSON"
+      },
+      {
+        "start": 68,
+        "end": 75,
+        "text": "Benitez",
+        "type": "FAMILY"
+      },
+      {
+        "start": 84,
+        "end": 89,
+        "text": "Lucia",
+        "type": "PERSON"
+      },
+      {
+        "start": 138,
+        "end": 159,
+        "text": "Pizzeria Bella Napoli",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 163,
+        "end": 166,
+        "text": "Wil",
+        "type": "CITY"
+      },
+      {
+        "start": 199,
+        "end": 204,
+        "text": "Lucia",
+        "type": "PERSON"
+      },
+      {
+        "start": 223,
+        "end": 230,
+        "text": "Gennaro",
+        "type": "PERSON"
+      },
+      {
+        "start": 282,
+        "end": 296,
+        "text": "Hernan Quiroga",
+        "type": "PERSON"
+      },
+      {
+        "start": 298,
+        "end": 313,
+        "text": "Syna St. Gallen",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 337,
+        "end": 352,
+        "text": "9 de septiembre",
+        "type": "DATE"
+      },
+      {
+        "start": 369,
+        "end": 379,
+        "text": "St. Gallen",
+        "type": "CITY"
+      },
+      {
+        "start": 412,
+        "end": 426,
+        "text": "Hernan Quiroga",
+        "type": "PERSON"
+      },
+      {
+        "start": 428,
+        "end": 443,
+        "text": "Syna St. Gallen",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 481,
+        "end": 486,
+        "text": "Lucia",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

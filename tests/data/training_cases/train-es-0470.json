@@ -1,0 +1,103 @@
+{
+  "name": "train-es-0470",
+  "description": "Chat between two workers about a failed conciliation hearing over final pay, waitress, Gastro, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Yanelis: mana fuiste ayer a lo de la schlichtig?\nCarmen Rosa: siii. el jefe de Chez Mario no vino ni nada, mando a una abogada\nYanelis: y q paso\nCarmen Rosa: me ofrecieron 1500 franco y yo dije q no, me deben como 3200 del finiquito\nYanelis: diablo. y ahora?\nCarmen Rosa: la señora del gericht dijo q me dan un papel pa ir al tribunal. la de Unia (Rahel) me ayuda\nYanelis: dale mana tu puede"
+  ],
+  "expected": [
+    {
+      "text": "Yanelis",
+      "type": "PERSON"
+    },
+    {
+      "text": "Carmen Rosa",
+      "type": "PERSON"
+    },
+    {
+      "text": "Chez Mario",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "1500 franco",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Unia",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Rahel",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 7,
+        "text": "Yanelis",
+        "type": "PERSON"
+      },
+      {
+        "start": 49,
+        "end": 60,
+        "text": "Carmen Rosa",
+        "type": "PERSON"
+      },
+      {
+        "start": 79,
+        "end": 89,
+        "text": "Chez Mario",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 127,
+        "end": 134,
+        "text": "Yanelis",
+        "type": "PERSON"
+      },
+      {
+        "start": 145,
+        "end": 156,
+        "text": "Carmen Rosa",
+        "type": "PERSON"
+      },
+      {
+        "start": 172,
+        "end": 183,
+        "text": "1500 franco",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 233,
+        "end": 240,
+        "text": "Yanelis",
+        "type": "PERSON"
+      },
+      {
+        "start": 259,
+        "end": 270,
+        "text": "Carmen Rosa",
+        "type": "PERSON"
+      },
+      {
+        "start": 342,
+        "end": 346,
+        "text": "Unia",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 348,
+        "end": 353,
+        "text": "Rahel",
+        "type": "PERSON"
+      },
+      {
+        "start": 364,
+        "end": 371,
+        "text": "Yanelis",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

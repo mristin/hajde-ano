@@ -1,0 +1,139 @@
+{
+  "name": "train-m-099",
+  "description": "Portuguese-German chat between cleaner and counsellor about a payslip with missing Sunday hours, Reinigung. Written by hand, all data is fictional.",
+  "documents": [
+    "Telma: Boa tarde Sra. Moser, mandei foto do Lohnzettel. Domingos 2.2., 9.2. e 23.2. não estão lá\nFrau Moser: Danke Telma, ich sehe es. Haben Sie die Dienstpläne von Ihrem Chef, Herrn Ruch?\nTelma: sim tenho no telemóvel. Herr Ruch sagt Sonntag zahlt Spital Emmental nicht an Cristalclean\nFrau Moser: Das ist nicht Ihr Problem. Ihr Arbeitgeber muss zahlen. Kommen Sie am 4.3. um 15 Uhr?\nTelma: sim obrigada"
+  ],
+  "expected": [
+    {
+      "text": "Telma",
+      "type": "PERSON"
+    },
+    {
+      "text": "Moser",
+      "type": "PERSON"
+    },
+    {
+      "text": "2.2.",
+      "type": "DATE"
+    },
+    {
+      "text": "9.2.",
+      "type": "DATE"
+    },
+    {
+      "text": "23.2.",
+      "type": "DATE"
+    },
+    {
+      "text": "Ruch",
+      "type": "PERSON"
+    },
+    {
+      "text": "Spital Emmental",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Cristalclean",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "4.3.",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 5,
+        "text": "Telma",
+        "type": "PERSON"
+      },
+      {
+        "start": 22,
+        "end": 27,
+        "text": "Moser",
+        "type": "PERSON"
+      },
+      {
+        "start": 65,
+        "end": 69,
+        "text": "2.2.",
+        "type": "DATE"
+      },
+      {
+        "start": 71,
+        "end": 75,
+        "text": "9.2.",
+        "type": "DATE"
+      },
+      {
+        "start": 78,
+        "end": 83,
+        "text": "23.2.",
+        "type": "DATE"
+      },
+      {
+        "start": 102,
+        "end": 107,
+        "text": "Moser",
+        "type": "PERSON"
+      },
+      {
+        "start": 115,
+        "end": 120,
+        "text": "Telma",
+        "type": "PERSON"
+      },
+      {
+        "start": 183,
+        "end": 187,
+        "text": "Ruch",
+        "type": "PERSON"
+      },
+      {
+        "start": 189,
+        "end": 194,
+        "text": "Telma",
+        "type": "PERSON"
+      },
+      {
+        "start": 225,
+        "end": 229,
+        "text": "Ruch",
+        "type": "PERSON"
+      },
+      {
+        "start": 249,
+        "end": 264,
+        "text": "Spital Emmental",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 274,
+        "end": 286,
+        "text": "Cristalclean",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 292,
+        "end": 297,
+        "text": "Moser",
+        "type": "PERSON"
+      },
+      {
+        "start": 369,
+        "end": 373,
+        "text": "4.3.",
+        "type": "DATE"
+      },
+      {
+        "start": 385,
+        "end": 390,
+        "text": "Telma",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

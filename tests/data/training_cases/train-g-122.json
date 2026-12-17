@@ -1,0 +1,73 @@
+{
+  "name": "train-g-122",
+  "description": "Short e-mail of a removal company to a client-facing worker cancelling shifts, French, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "De: planning@moveo-geneve.ch\nÀ: luis.c.quispe@gmail.com\nObjet: Planning semaine 47\n\nBonjour Luis,\n\nPas de déménagement pour toi cette semaine, les chantiers de Thônex et Vernier sont annulés. Tu n'es donc pas payé. On te recontacte.\n\nCordialement\nMoveo Genève Sàrl – Planning"
+  ],
+  "expected": [
+    {
+      "text": "planning@moveo-geneve.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "luis.c.quispe@gmail.com",
+      "type": "EMAIL"
+    },
+    {
+      "text": "Luis",
+      "type": "PERSON"
+    },
+    {
+      "text": "Thônex",
+      "type": "CITY"
+    },
+    {
+      "text": "Vernier",
+      "type": "CITY"
+    },
+    {
+      "text": "Moveo Genève Sàrl",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 4,
+        "end": 28,
+        "text": "planning@moveo-geneve.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 32,
+        "end": 55,
+        "text": "luis.c.quispe@gmail.com",
+        "type": "EMAIL"
+      },
+      {
+        "start": 92,
+        "end": 96,
+        "text": "Luis",
+        "type": "PERSON"
+      },
+      {
+        "start": 160,
+        "end": 166,
+        "text": "Thônex",
+        "type": "CITY"
+      },
+      {
+        "start": 170,
+        "end": 177,
+        "text": "Vernier",
+        "type": "CITY"
+      },
+      {
+        "start": 247,
+        "end": 264,
+        "text": "Moveo Genève Sàrl",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "name": "test-es-431",
+  "description": "Temp worker's wage withheld for alleged damage to a forklift, logistics, Spanish advice note. Written by hand, all data is fictional.",
+  "documents": [
+    "Ficha de consulta – Syna Basel, 14/03/2025\n\nNombre: Franklin Ochoa Valdiviezo\nOrigen: Ecuador, permiso B\nAgencia: Rheinpersonal Temporär AG, Basel\nEmpresa usuaria: Hülftenbach Verteilzentrum AG, Pratteln\n\nEl 26.02.2025 el cliente rozó con una carretilla elevadora una estantería. La agencia le retuvo CHF 1'500.– de la nómina de febrero como «franquicia» del seguro, sin que él firmara nada. No tiene licencia oficial de carretillero, el jefe del almacén, Sr. Spichtig, lo mandó a conducir igual.\n\nValoración: el trabajador responde solo por culpa; retención sin acuerdo escrito no válida y por encima del mínimo vital. Reclamar por escrito."
+  ],
+  "expected": [
+    {
+      "text": "Syna Basel",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "14/03/2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Franklin Ochoa Valdiviezo",
+      "type": "PERSON"
+    },
+    {
+      "text": "Ecuador",
+      "type": "COUNTRY"
+    },
+    {
+      "text": "Rheinpersonal Temporär AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Basel",
+      "type": "CITY"
+    },
+    {
+      "text": "Hülftenbach Verteilzentrum AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Pratteln",
+      "type": "CITY"
+    },
+    {
+      "text": "26.02.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 1'500.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Spichtig",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 20,
+        "end": 30,
+        "text": "Syna Basel",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 32,
+        "end": 42,
+        "text": "14/03/2025",
+        "type": "DATE"
+      },
+      {
+        "start": 52,
+        "end": 77,
+        "text": "Franklin Ochoa Valdiviezo",
+        "type": "PERSON"
+      },
+      {
+        "start": 86,
+        "end": 93,
+        "text": "Ecuador",
+        "type": "COUNTRY"
+      },
+      {
+        "start": 114,
+        "end": 139,
+        "text": "Rheinpersonal Temporär AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 141,
+        "end": 146,
+        "text": "Basel",
+        "type": "CITY"
+      },
+      {
+        "start": 164,
+        "end": 193,
+        "text": "Hülftenbach Verteilzentrum AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 195,
+        "end": 203,
+        "text": "Pratteln",
+        "type": "CITY"
+      },
+      {
+        "start": 208,
+        "end": 218,
+        "text": "26.02.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 301,
+        "end": 312,
+        "text": "CHF 1'500.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 460,
+        "end": 468,
+        "text": "Spichtig",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

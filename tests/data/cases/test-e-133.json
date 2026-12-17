@@ -1,0 +1,83 @@
+{
+  "name": "test-e-133",
+  "description": "Two-sentence note with word-like names about an unpaid salary, Reinigung. Written by hand, all data is fictional.",
+  "documents": [
+    "Frau Ursula Wolf, Unterhaltsreinigerin bei der Reinigungsservice Sonne & Stern GmbH in Zofingen, hat den Lohn, der Anfang März 2026 fällig war, bis heute nicht erhalten (3450 Franken netto). Herr Sonne, der Inhaber, sagt, die Firma warte selbst noch auf Geld von der Stiftung Rosengarten, für die sie das Altersheim reinigt."
+  ],
+  "expected": [
+    {
+      "text": "Ursula Wolf",
+      "type": "PERSON"
+    },
+    {
+      "text": "Reinigungsservice Sonne & Stern GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Zofingen",
+      "type": "CITY"
+    },
+    {
+      "text": "März 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "3450 Franken",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Sonne",
+      "type": "PERSON"
+    },
+    {
+      "text": "Stiftung Rosengarten",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 5,
+        "end": 16,
+        "text": "Ursula Wolf",
+        "type": "PERSON"
+      },
+      {
+        "start": 47,
+        "end": 83,
+        "text": "Reinigungsservice Sonne & Stern GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 87,
+        "end": 95,
+        "text": "Zofingen",
+        "type": "CITY"
+      },
+      {
+        "start": 122,
+        "end": 131,
+        "text": "März 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 170,
+        "end": 182,
+        "text": "3450 Franken",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 196,
+        "end": 201,
+        "text": "Sonne",
+        "type": "PERSON"
+      },
+      {
+        "start": 267,
+        "end": 287,
+        "text": "Stiftung Rosengarten",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

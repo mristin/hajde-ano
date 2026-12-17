@@ -1,0 +1,91 @@
+{
+  "name": "train-en-0333",
+  "description": "Afghan domestic helper chats with a counsellor about a lowered hourly wage, English, domestic work. Written by hand, all data is fictional.",
+  "documents": [
+    "Zarghuna: Salam, the lady I clean for in Köniz says from now she pays 20 francs per hour not 25\nCounsellor: Hi Zarghuna, did you sign anything new?\nZarghuna: no nothing\nCounsellor: Then the old wage stays until she gives proper notice. What is her name?\nZarghuna: Mrs Liechti-Blaser, Schwarzenburgstrasse 160\nCounsellor: Thank you. Come to the drop-in on 9 January, we write to her together."
+  ],
+  "expected": [
+    {
+      "text": "Zarghuna",
+      "type": "PERSON"
+    },
+    {
+      "text": "Köniz",
+      "type": "CITY"
+    },
+    {
+      "text": "20 francs",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Liechti-Blaser",
+      "type": "PERSON"
+    },
+    {
+      "text": "Schwarzenburgstrasse 160",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "9 January",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 8,
+        "text": "Zarghuna",
+        "type": "PERSON"
+      },
+      {
+        "start": 41,
+        "end": 46,
+        "text": "Köniz",
+        "type": "CITY"
+      },
+      {
+        "start": 70,
+        "end": 79,
+        "text": "20 francs",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 111,
+        "end": 119,
+        "text": "Zarghuna",
+        "type": "PERSON"
+      },
+      {
+        "start": 148,
+        "end": 156,
+        "text": "Zarghuna",
+        "type": "PERSON"
+      },
+      {
+        "start": 254,
+        "end": 262,
+        "text": "Zarghuna",
+        "type": "PERSON"
+      },
+      {
+        "start": 268,
+        "end": 282,
+        "text": "Liechti-Blaser",
+        "type": "PERSON"
+      },
+      {
+        "start": 284,
+        "end": 308,
+        "text": "Schwarzenburgstrasse 160",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 355,
+        "end": 364,
+        "text": "9 January",
+        "type": "DATE"
+      }
+    ]
+  ]
+}

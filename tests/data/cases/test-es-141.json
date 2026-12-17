@@ -1,0 +1,93 @@
+{
+  "name": "test-es-141",
+  "description": "Advice note on a night-shift parcel loader without break room, Spanish, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "Nota – Unia Zug, 03.06.2025\n\nEl Sr. Brayan Steven Lozada Henao, colombiano, carga camiones de noche (22:00–06:00) en el depósito de Innerschweizer Paketdienst AG en Cham. No hay sala de descanso: los trabajadores comen sentados en palés. Las pausas de 30 minutos no se pagan aunque no pueden salir de la nave. Su contrato es por 42 horas semanales a CHF 4'150.– brutos, sin suplemento nocturno.\n\nSe calcula el suplemento adeudado desde enero de 2024. Se recomienda anotar cada pausa interrumpida. Próxima cita: 17.06.2025."
+  ],
+  "expected": [
+    {
+      "text": "Unia Zug",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "03.06.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Brayan Steven Lozada Henao",
+      "type": "PERSON"
+    },
+    {
+      "text": "colombiano",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Innerschweizer Paketdienst AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Cham",
+      "type": "CITY"
+    },
+    {
+      "text": "CHF 4'150.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "17.06.2025",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 7,
+        "end": 15,
+        "text": "Unia Zug",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 17,
+        "end": 27,
+        "text": "03.06.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 36,
+        "end": 62,
+        "text": "Brayan Steven Lozada Henao",
+        "type": "PERSON"
+      },
+      {
+        "start": 64,
+        "end": 74,
+        "text": "colombiano",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 132,
+        "end": 161,
+        "text": "Innerschweizer Paketdienst AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 165,
+        "end": 169,
+        "text": "Cham",
+        "type": "CITY"
+      },
+      {
+        "start": 350,
+        "end": 361,
+        "text": "CHF 4'150.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 511,
+        "end": 521,
+        "text": "17.06.2025",
+        "type": "DATE"
+      }
+    ]
+  ]
+}

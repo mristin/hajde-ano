@@ -1,0 +1,43 @@
+{
+  "name": "train-f-122",
+  "description": "Very short Telegram message from a Ukrainian dishwasher in Sion, French with mistakes, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "bonjour c Mykola du Relais du Rhône, le patron Michellod veut que je signe papier démission sinon il dit il appelle migration. je signe pas. aide?"
+  ],
+  "expected": [
+    {
+      "text": "Mykola",
+      "type": "PERSON"
+    },
+    {
+      "text": "Relais du Rhône",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Michellod",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 10,
+        "end": 16,
+        "text": "Mykola",
+        "type": "PERSON"
+      },
+      {
+        "start": 20,
+        "end": 35,
+        "text": "Relais du Rhône",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 47,
+        "end": 56,
+        "text": "Michellod",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

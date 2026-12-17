@@ -1,0 +1,113 @@
+{
+  "name": "train-es-0224",
+  "description": "Message from a daughter about her parents, both injured in a car accident on the way to an early cleaning shift, Spanish, couple. Written by hand, all data is fictional.",
+  "documents": [
+    "Correo recibido en info@sit-syndicat.ch el 12.03.2025\n\nBuenos días,\nmis padres, los esposos Tumbaco, trabajan los dos para Éclat Propreté Services SA en Ginebra, limpiando oficinas de 5 a 8 de la mañana. El 3 de marzo tuvieron un accidente con el coche en la Route de Meyrin yendo al trabajo. Mi papá tiene costillas rotas y mi mamá una conmoción cerebral.\n\nLa empresa dice que como trabajan solo 15 horas por semana no están asegurados contra accidentes no profesionales y que tienen que ir a su caja de enfermedad. ¿Es verdad? Nos han pedido CHF 300.– de franquicia en el hospital.\n\nGracias,\nKaren Tumbaco\n076 309 44 81"
+  ],
+  "expected": [
+    {
+      "text": "info@sit-syndicat.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "12.03.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Tumbaco",
+      "type": "PERSON"
+    },
+    {
+      "text": "Éclat Propreté Services SA",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Ginebra",
+      "type": "CITY"
+    },
+    {
+      "text": "3 de marzo",
+      "type": "DATE"
+    },
+    {
+      "text": "Route de Meyrin",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "CHF 300.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Karen Tumbaco",
+      "type": "PERSON"
+    },
+    {
+      "text": "076 309 44 81",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 19,
+        "end": 39,
+        "text": "info@sit-syndicat.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 43,
+        "end": 53,
+        "text": "12.03.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 92,
+        "end": 99,
+        "text": "Tumbaco",
+        "type": "PERSON"
+      },
+      {
+        "start": 123,
+        "end": 149,
+        "text": "Éclat Propreté Services SA",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 153,
+        "end": 160,
+        "text": "Ginebra",
+        "type": "CITY"
+      },
+      {
+        "start": 207,
+        "end": 217,
+        "text": "3 de marzo",
+        "type": "DATE"
+      },
+      {
+        "start": 259,
+        "end": 274,
+        "text": "Route de Meyrin",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 544,
+        "end": 553,
+        "text": "CHF 300.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 594,
+        "end": 607,
+        "text": "Karen Tumbaco",
+        "type": "PERSON"
+      },
+      {
+        "start": 608,
+        "end": 621,
+        "text": "076 309 44 81",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

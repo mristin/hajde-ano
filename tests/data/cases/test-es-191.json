@@ -1,0 +1,129 @@
+{
+  "name": "test-es-191",
+  "description": "Translated handover protocol of a staff flat at a rehabilitation clinic, housekeeping, Reinigung, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Protocolo de entrega de vivienda (traducción)\n\nFecha de la inspección: 28.02.2025, 09:30\nInmueble: Alosenstrasse 7, apartamento 3, 6315 Oberägeri\nArrendador: Ägerital Reha AG\nInquilino: Edwin Ramiro Quisbert Apaza, n.º de personal 40217\n\nEstado:\n– cocina: horno sucio (limpieza CHF 80.–)\n– baño: junta de silicona con moho, desgaste normal\n– dormitorio: agujeros de clavos, desgaste normal\n– llaves: 3 de 3 devueltas\n\nTotal a cargo del inquilino: CHF 80.–\nObservaciones del inquilino: «El moho ya estaba al entrar, ver protocolo del 01.05.2022.»\n\nFirmas: E. Quisbert / S. Iten (Hausdienst)"
+  ],
+  "expected": [
+    {
+      "text": "28.02.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Alosenstrasse 7",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "6315",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Oberägeri",
+      "type": "CITY"
+    },
+    {
+      "text": "Ägerital Reha AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Edwin Ramiro Quisbert Apaza",
+      "type": "PERSON"
+    },
+    {
+      "text": "40217",
+      "type": "CUSTOMER_NUMBER"
+    },
+    {
+      "text": "CHF 80.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "01.05.2022",
+      "type": "DATE"
+    },
+    {
+      "text": "E. Quisbert",
+      "type": "PERSON"
+    },
+    {
+      "text": "S. Iten",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 71,
+        "end": 81,
+        "text": "28.02.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 99,
+        "end": 114,
+        "text": "Alosenstrasse 7",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 131,
+        "end": 135,
+        "text": "6315",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 136,
+        "end": 145,
+        "text": "Oberägeri",
+        "type": "CITY"
+      },
+      {
+        "start": 158,
+        "end": 174,
+        "text": "Ägerital Reha AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 186,
+        "end": 213,
+        "text": "Edwin Ramiro Quisbert Apaza",
+        "type": "PERSON"
+      },
+      {
+        "start": 231,
+        "end": 236,
+        "text": "40217",
+        "type": "CUSTOMER_NUMBER"
+      },
+      {
+        "start": 278,
+        "end": 286,
+        "text": "CHF 80.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 447,
+        "end": 455,
+        "text": "CHF 80.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 533,
+        "end": 543,
+        "text": "01.05.2022",
+        "type": "DATE"
+      },
+      {
+        "start": 555,
+        "end": 566,
+        "text": "E. Quisbert",
+        "type": "PERSON"
+      },
+      {
+        "start": 569,
+        "end": 576,
+        "text": "S. Iten",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

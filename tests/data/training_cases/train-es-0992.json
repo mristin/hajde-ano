@@ -1,0 +1,133 @@
+{
+  "name": "train-es-0992",
+  "description": "Short e-mail from worker to the debt collection office asking to stop a wage seizure after paying the debt, cleaning, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "De: liliana.portocarrero@yahoo.es\nA: betreibungsamt@stadt-luzern.ch\nFecha: 03.03.2025\nAsunto: Betreibung 22510344 – ya pagado\n\nBuenos días,\nel 20 de febrero pagué el saldo de CHF 1'186.70 directamente al acreedor (Inkasso Pilatus AG). Adjunto el comprobante. Aun así mi empleador, Reinigungsdienst Seetal GmbH, me descontó otra vez el embargo en la nómina de febrero. Les pido que avisen a la empresa que paren el embargo y que me devuelvan lo cobrado de más.\nSaludos\nLiliana Portocarrero Saavedra, Baselstrasse 37, 6003 Luzern"
+  ],
+  "expected": [
+    {
+      "text": "liliana.portocarrero@yahoo.es",
+      "type": "EMAIL"
+    },
+    {
+      "text": "betreibungsamt@stadt-luzern.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "03.03.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "22510344",
+      "type": "DEBT_COLLECTION_REF"
+    },
+    {
+      "text": "20 de febrero",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 1'186.70",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Inkasso Pilatus AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Reinigungsdienst Seetal GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Liliana Portocarrero Saavedra",
+      "type": "PERSON"
+    },
+    {
+      "text": "Baselstrasse 37",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "6003",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Luzern",
+      "type": "CITY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 4,
+        "end": 33,
+        "text": "liliana.portocarrero@yahoo.es",
+        "type": "EMAIL"
+      },
+      {
+        "start": 37,
+        "end": 67,
+        "text": "betreibungsamt@stadt-luzern.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 75,
+        "end": 85,
+        "text": "03.03.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 105,
+        "end": 113,
+        "text": "22510344",
+        "type": "DEBT_COLLECTION_REF"
+      },
+      {
+        "start": 143,
+        "end": 156,
+        "text": "20 de febrero",
+        "type": "DATE"
+      },
+      {
+        "start": 175,
+        "end": 187,
+        "text": "CHF 1'186.70",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 214,
+        "end": 232,
+        "text": "Inkasso Pilatus AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 281,
+        "end": 309,
+        "text": "Reinigungsdienst Seetal GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 468,
+        "end": 497,
+        "text": "Liliana Portocarrero Saavedra",
+        "type": "PERSON"
+      },
+      {
+        "start": 499,
+        "end": 514,
+        "text": "Baselstrasse 37",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 516,
+        "end": 520,
+        "text": "6003",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 521,
+        "end": 527,
+        "text": "Luzern",
+        "type": "CITY"
+      }
+    ]
+  ]
+}

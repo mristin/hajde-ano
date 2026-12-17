@@ -1,0 +1,73 @@
+{
+  "name": "train-m-105",
+  "description": "Short SMS from warehouse worker: time clock broken for weeks, hours written on paper by foreman, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "Grüezi Herr Imhof, hier Bogdan Rusu vom Lager Logimax Oensingen. Stempeluhr ist seit 3 Wochen kaputt, Vorarbeiter Kälin schreibt Stunden auf Zettel, aber meine Nachtschicht am 14.10. fehlt. Darf ich Foto von meinem Kalender schicken?"
+  ],
+  "expected": [
+    {
+      "text": "Imhof",
+      "type": "PERSON"
+    },
+    {
+      "text": "Bogdan Rusu",
+      "type": "PERSON"
+    },
+    {
+      "text": "Logimax",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Oensingen",
+      "type": "CITY"
+    },
+    {
+      "text": "Kälin",
+      "type": "PERSON"
+    },
+    {
+      "text": "14.10.",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 12,
+        "end": 17,
+        "text": "Imhof",
+        "type": "PERSON"
+      },
+      {
+        "start": 24,
+        "end": 35,
+        "text": "Bogdan Rusu",
+        "type": "PERSON"
+      },
+      {
+        "start": 46,
+        "end": 53,
+        "text": "Logimax",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 54,
+        "end": 63,
+        "text": "Oensingen",
+        "type": "CITY"
+      },
+      {
+        "start": 114,
+        "end": 119,
+        "text": "Kälin",
+        "type": "PERSON"
+      },
+      {
+        "start": 176,
+        "end": 182,
+        "text": "14.10.",
+        "type": "DATE"
+      }
+    ]
+  ]
+}

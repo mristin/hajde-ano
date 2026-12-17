@@ -1,0 +1,159 @@
+{
+  "name": "train-i-102-ch",
+  "description": "WhatsApp chat between a delivery driver and a union secretary about a Suva letter cutting daily allowance, Logistik. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "[14.01.26, 08:12] Tomas: hallo frau keller, suva hat brief geschickt, sie zahlen ab 31.1. nichts mehr\n[14.01.26, 08:13] Tomas: sie sagen knie ist wieder gut aber ich kann nicht treppe laufen mit pakete\n[14.01.26, 08:40] Nadja Keller Unia: Guten Morgen Tomas. Bitte fotografieren Sie den ganzen Brief, auch die Rückseite. Steht dort «Verfügung» oder nur «Mitteilung»?\n[14.01.26, 08:44] Tomas: verfügung. schadennummer 23.48119.25.7\n[14.01.26, 08:45] Tomas: und swiftpost ruft jeden tag an ich soll kommen\n[14.01.26, 08:51] Nadja Keller Unia: Ok. Gegen eine Verfügung haben Sie 30 Tage für Einsprache. Gehen Sie bitte nochmals zu Dr. Hürlimann und lassen Sie ein Zeugnis schreiben, was genau nicht geht. Termin bei mir am Montag 19.1. um 14 Uhr, Strassburgstrasse 11."
+  ],
+  "expected": [
+    {
+      "text": "Tomas",
+      "type": "PERSON"
+    },
+    {
+      "text": "keller",
+      "type": "PERSON"
+    },
+    {
+      "text": "suva",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "31.1.",
+      "type": "DATE"
+    },
+    {
+      "text": "Nadja Keller",
+      "type": "PERSON"
+    },
+    {
+      "text": "Unia",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "23.48119.25.7",
+      "type": "CASE_NUMBER"
+    },
+    {
+      "text": "swiftpost",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Hürlimann",
+      "type": "PERSON"
+    },
+    {
+      "text": "19.1.",
+      "type": "DATE"
+    },
+    {
+      "text": "Strassburgstrasse 11",
+      "type": "ADDRESS"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 18,
+        "end": 23,
+        "text": "Tomas",
+        "type": "PERSON"
+      },
+      {
+        "start": 36,
+        "end": 42,
+        "text": "keller",
+        "type": "PERSON"
+      },
+      {
+        "start": 44,
+        "end": 48,
+        "text": "suva",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 84,
+        "end": 89,
+        "text": "31.1.",
+        "type": "DATE"
+      },
+      {
+        "start": 120,
+        "end": 125,
+        "text": "Tomas",
+        "type": "PERSON"
+      },
+      {
+        "start": 220,
+        "end": 232,
+        "text": "Nadja Keller",
+        "type": "PERSON"
+      },
+      {
+        "start": 233,
+        "end": 237,
+        "text": "Unia",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 252,
+        "end": 257,
+        "text": "Tomas",
+        "type": "PERSON"
+      },
+      {
+        "start": 385,
+        "end": 390,
+        "text": "Tomas",
+        "type": "PERSON"
+      },
+      {
+        "start": 417,
+        "end": 430,
+        "text": "23.48119.25.7",
+        "type": "CASE_NUMBER"
+      },
+      {
+        "start": 449,
+        "end": 454,
+        "text": "Tomas",
+        "type": "PERSON"
+      },
+      {
+        "start": 460,
+        "end": 469,
+        "text": "swiftpost",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 522,
+        "end": 534,
+        "text": "Nadja Keller",
+        "type": "PERSON"
+      },
+      {
+        "start": 535,
+        "end": 539,
+        "text": "Unia",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 632,
+        "end": 641,
+        "text": "Hürlimann",
+        "type": "PERSON"
+      },
+      {
+        "start": 727,
+        "end": 732,
+        "text": "19.1.",
+        "type": "DATE"
+      },
+      {
+        "start": 744,
+        "end": 764,
+        "text": "Strassburgstrasse 11",
+        "type": "ADDRESS"
+      }
+    ]
+  ]
+}

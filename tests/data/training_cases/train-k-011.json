@@ -1,0 +1,113 @@
+{
+  "name": "train-k-011",
+  "description": "Room attendant asks union for help after slip in guest bathroom, told to book sick days as holidays, English, Reinigung. Written by hand, all data is fictional.",
+  "documents": [
+    "Subject: accident at work – please help\n\nDear Mrs. Hänggi,\n\nmy name is Maricel Dumalagan, I work as room attendant for Clean Peak Services GmbH at the Hotel Lindenhof Brunnen. On 19 March 2025 I slipped in a guest bathroom and hurt my back. The doctor gave me sick leave until 6 April. My supervisor Mr. Ilir Selmanaj told me to write the days as holidays, because otherwise the agency loses the hotel contract. I did not sign anything, but I already lost CHF 840 on my March payslip.\n\nCan I come to your office on Thursday? My number is +41 78 640 22 91.\n\nThank you,\nMaricel"
+  ],
+  "expected": [
+    {
+      "text": "Hänggi",
+      "type": "PERSON"
+    },
+    {
+      "text": "Maricel Dumalagan",
+      "type": "PERSON"
+    },
+    {
+      "text": "Clean Peak Services GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Hotel Lindenhof Brunnen",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "19 March 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "6 April",
+      "type": "DATE"
+    },
+    {
+      "text": "Ilir Selmanaj",
+      "type": "PERSON"
+    },
+    {
+      "text": "CHF 840",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "+41 78 640 22 91",
+      "type": "PHONE"
+    },
+    {
+      "text": "Maricel",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 51,
+        "end": 57,
+        "text": "Hänggi",
+        "type": "PERSON"
+      },
+      {
+        "start": 71,
+        "end": 88,
+        "text": "Maricel Dumalagan",
+        "type": "PERSON"
+      },
+      {
+        "start": 119,
+        "end": 143,
+        "text": "Clean Peak Services GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 151,
+        "end": 174,
+        "text": "Hotel Lindenhof Brunnen",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 179,
+        "end": 192,
+        "text": "19 March 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 277,
+        "end": 284,
+        "text": "6 April",
+        "type": "DATE"
+      },
+      {
+        "start": 304,
+        "end": 317,
+        "text": "Ilir Selmanaj",
+        "type": "PERSON"
+      },
+      {
+        "start": 456,
+        "end": 463,
+        "text": "CHF 840",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 538,
+        "end": 554,
+        "text": "+41 78 640 22 91",
+        "type": "PHONE"
+      },
+      {
+        "start": 568,
+        "end": 575,
+        "text": "Maricel",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

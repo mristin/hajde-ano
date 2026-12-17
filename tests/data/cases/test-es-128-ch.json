@@ -1,0 +1,113 @@
+{
+  "name": "test-es-128-ch",
+  "description": "Debt collection against a former delivery driver for van damage, file note in Spanish, Logistik. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "Nota de expediente – 16 de abril de 2025\n\nEl Sr. Leonel Cabanas Ruiz, argentino, ex repartidor de Kiwi Kurier GmbH en St. Gallen, recibió un mandamiento de pago de la Betreibungsamt St. Gallen (n.º de ejecución 25-302281) por CHF 4'360.55 en concepto de daños a la furgoneta.\n\nEl Sr. Cabanas dice que el golpe lo dio otro conductor en el turno anterior y que nunca firmó un acta. Se le explica que puede hacer oposición (Rechtsvorschlag) en 10 días; lo hace hoy mismo en la oficina. Copia guardada en el expediente AS-25-0193."
+  ],
+  "expected": [
+    {
+      "text": "16 de abril de 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Leonel Cabanas Ruiz",
+      "type": "PERSON"
+    },
+    {
+      "text": "argentino",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Kiwi Kurier GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "St. Gallen",
+      "type": "CITY"
+    },
+    {
+      "text": "Betreibungsamt St. Gallen",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "25-302281",
+      "type": "DEBT_COLLECTION_REF"
+    },
+    {
+      "text": "CHF 4'360.55",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Cabanas",
+      "type": "PERSON"
+    },
+    {
+      "text": "AS-25-0193",
+      "type": "CASE_NUMBER"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 21,
+        "end": 40,
+        "text": "16 de abril de 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 49,
+        "end": 68,
+        "text": "Leonel Cabanas Ruiz",
+        "type": "PERSON"
+      },
+      {
+        "start": 70,
+        "end": 79,
+        "text": "argentino",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 98,
+        "end": 114,
+        "text": "Kiwi Kurier GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 118,
+        "end": 128,
+        "text": "St. Gallen",
+        "type": "CITY"
+      },
+      {
+        "start": 167,
+        "end": 192,
+        "text": "Betreibungsamt St. Gallen",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 211,
+        "end": 220,
+        "text": "25-302281",
+        "type": "DEBT_COLLECTION_REF"
+      },
+      {
+        "start": 226,
+        "end": 238,
+        "text": "CHF 4'360.55",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 284,
+        "end": 291,
+        "text": "Cabanas",
+        "type": "PERSON"
+      },
+      {
+        "start": 515,
+        "end": 525,
+        "text": "AS-25-0193",
+        "type": "CASE_NUMBER"
+      }
+    ]
+  ]
+}

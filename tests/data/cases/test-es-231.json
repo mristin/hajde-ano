@@ -1,0 +1,113 @@
+{
+  "name": "test-es-231",
+  "description": "Waiter with long COVID, employer pressures him to resign, advice note, Gastro, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Hoja de consulta – Syna Región Zúrich, 10.10.2024\n\nNombre: Joaquín Albornoz Retamal, chileno, 38 años\nEmpleador: Zunfthaus zur Waage Gastronomie GmbH, camarero desde 2018\n\nTras una infección en marzo sigue con fatiga crónica. Trabaja al 50 % por prescripción médica desde el 15.05.2024. La empresa le paga el 50 % del salario y el seguro (Limmat Assekuranz Kollektiv) el 80 % de la otra mitad. La gerente, Sra. Ladina Bezzola, le propuso firmar una «rescisión de mutuo acuerdo» con fecha 31.10.2024 «para que pueda descansar».\n\nConsejo: no firmar. Con la rescisión de mutuo acuerdo perdería la protección contra el despido y posiblemente el derecho a indemnizaciones diarias tras el fin del contrato. Preguntar al seguro por el paso al seguro individual.\n\nSeguimiento por correo: joaquin.albornoz@gmx.ch"
+  ],
+  "expected": [
+    {
+      "text": "Syna Región Zúrich",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "10.10.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Joaquín Albornoz Retamal",
+      "type": "PERSON"
+    },
+    {
+      "text": "chileno",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Zunfthaus zur Waage Gastronomie GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "15.05.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Limmat Assekuranz Kollektiv",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Ladina Bezzola",
+      "type": "PERSON"
+    },
+    {
+      "text": "31.10.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "joaquin.albornoz@gmx.ch",
+      "type": "EMAIL"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 19,
+        "end": 37,
+        "text": "Syna Región Zúrich",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 39,
+        "end": 49,
+        "text": "10.10.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 59,
+        "end": 83,
+        "text": "Joaquín Albornoz Retamal",
+        "type": "PERSON"
+      },
+      {
+        "start": 85,
+        "end": 92,
+        "text": "chileno",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 113,
+        "end": 149,
+        "text": "Zunfthaus zur Waage Gastronomie GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 275,
+        "end": 285,
+        "text": "15.05.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 339,
+        "end": 366,
+        "text": "Limmat Assekuranz Kollektiv",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 411,
+        "end": 425,
+        "text": "Ladina Bezzola",
+        "type": "PERSON"
+      },
+      {
+        "start": 488,
+        "end": 498,
+        "text": "31.10.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 780,
+        "end": 803,
+        "text": "joaquin.albornoz@gmx.ch",
+        "type": "EMAIL"
+      }
+    ]
+  ]
+}

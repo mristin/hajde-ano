@@ -1,0 +1,242 @@
+{
+  "name": "train-i-133",
+  "description": "Insurer letter to a cleaning company employee: case closed after medical examination, worker considered fit, plus her short reply, Reinigung. Written by hand, all data is fictional.",
+  "documents": [
+    "SWICA Krankenversicherung AG\nRömerstrasse 38, 8401 Winterthur\n\nFrau Gordana Vuković\nFeldeggstrasse 19\n8008 Zürich\n\nWinterthur, 18. November 2025\nLeistungsfall 11-0388741 / Arbeitgeberin: Perlweiss Facility Services AG\n\nSehr geehrte Frau Vuković\n\nGestützt auf das vertrauensärztliche Gutachten von Dr. med. Cornelia Bachofen vom 6. November 2025 sind Sie in einer angepassten Tätigkeit (leichte Reinigung, ohne Überkopfarbeiten) ab 1. Dezember 2025 zu 100 % arbeitsfähig. Wir räumen Ihnen eine Übergangsfrist bis 31. Januar 2026 ein, um eine solche Stelle zu finden. Danach stellen wir die Taggeldzahlungen ein.\n\nFreundliche Grüsse\nSWICA, Patrick Eberhard",
+    "Herr Eberhard, ich habe nur Arbeit bei Perlweiss gelernt, da gibt es keine leichte Reinigung, alles Büro mit Leiter und Fenster. Meine Ärztin Dr. Seraina Caduff-Brunold sagt, ich bin nicht gesund. Ich mache Einsprache. G. Vuković"
+  ],
+  "expected": [
+    {
+      "text": "SWICA Krankenversicherung AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Römerstrasse 38",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "8401",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Winterthur",
+      "type": "CITY"
+    },
+    {
+      "text": "Gordana Vuković",
+      "type": "PERSON"
+    },
+    {
+      "text": "Feldeggstrasse 19",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "8008",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Zürich",
+      "type": "CITY"
+    },
+    {
+      "text": "18. November 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "11-0388741",
+      "type": "CASE_NUMBER"
+    },
+    {
+      "text": "Perlweiss Facility Services AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Vuković",
+      "type": "PERSON"
+    },
+    {
+      "text": "Cornelia Bachofen",
+      "type": "PERSON"
+    },
+    {
+      "text": "6. November 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "1. Dezember 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "31. Januar 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "SWICA",
+      "type": "ORG_ABBREVIATION"
+    },
+    {
+      "text": "Patrick Eberhard",
+      "type": "PERSON"
+    },
+    {
+      "text": "Eberhard",
+      "type": "PERSON"
+    },
+    {
+      "text": "Perlweiss",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Seraina Caduff-Brunold",
+      "type": "PERSON"
+    },
+    {
+      "text": "G. Vuković",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 28,
+        "text": "SWICA Krankenversicherung AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 29,
+        "end": 44,
+        "text": "Römerstrasse 38",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 46,
+        "end": 50,
+        "text": "8401",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 51,
+        "end": 61,
+        "text": "Winterthur",
+        "type": "CITY"
+      },
+      {
+        "start": 68,
+        "end": 83,
+        "text": "Gordana Vuković",
+        "type": "PERSON"
+      },
+      {
+        "start": 84,
+        "end": 101,
+        "text": "Feldeggstrasse 19",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 102,
+        "end": 106,
+        "text": "8008",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 107,
+        "end": 113,
+        "text": "Zürich",
+        "type": "CITY"
+      },
+      {
+        "start": 115,
+        "end": 125,
+        "text": "Winterthur",
+        "type": "CITY"
+      },
+      {
+        "start": 127,
+        "end": 144,
+        "text": "18. November 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 159,
+        "end": 169,
+        "text": "11-0388741",
+        "type": "CASE_NUMBER"
+      },
+      {
+        "start": 187,
+        "end": 217,
+        "text": "Perlweiss Facility Services AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 237,
+        "end": 244,
+        "text": "Vuković",
+        "type": "PERSON"
+      },
+      {
+        "start": 306,
+        "end": 323,
+        "text": "Cornelia Bachofen",
+        "type": "PERSON"
+      },
+      {
+        "start": 328,
+        "end": 344,
+        "text": "6. November 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 431,
+        "end": 447,
+        "text": "1. Dezember 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 512,
+        "end": 527,
+        "text": "31. Januar 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 631,
+        "end": 636,
+        "text": "SWICA",
+        "type": "ORG_ABBREVIATION"
+      },
+      {
+        "start": 638,
+        "end": 654,
+        "text": "Patrick Eberhard",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 5,
+        "end": 13,
+        "text": "Eberhard",
+        "type": "PERSON"
+      },
+      {
+        "start": 39,
+        "end": 48,
+        "text": "Perlweiss",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 146,
+        "end": 168,
+        "text": "Seraina Caduff-Brunold",
+        "type": "PERSON"
+      },
+      {
+        "start": 219,
+        "end": 229,
+        "text": "G. Vuković",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,219 @@
+{
+  "name": "test-es-131-ch",
+  "description": "Three documents on unpaid notice period of a warehouse forklift driver: chat, union letter, employer reply, Spanish, Logistik. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "Ignacio: buenas Sra. Lüthold, me echaron hoy sin preaviso de Seetal Paletten AG, dicen que por llegar tarde 2 veces\nIgnacio: llevo 4 años ahi\nLüthold: Hola Ignacio, guarda la carta y ven mañana a las 9 a la oficina.",
+    "Unia Lucerna\nSra. Corina Lüthold\n\nSeetal Paletten AG\nGewerbering 9\n6274 Eschenbach LU\n\nLucerna, 23.09.2024\n\nDespido inmediato del Sr. Ignacio Bermudez Arcos\n\nUn retraso de pocos minutos en dos ocasiones no justifica un despido inmediato. Reclamamos el salario del período de preaviso de dos meses, CHF 9'840.– brutos, más una indemnización de CHF 4'920.–.",
+    "Estimada Sra. Lüthold:\n\nMantenemos el despido. El Sr. Bermudez había sido advertido por escrito el 12.08.2024. No obstante, para evitar un litigio ofrecemos CHF 5'000.– netos como liquidación final.\n\nThomas Arnet, gerente"
+  ],
+  "expected": [
+    {
+      "text": "Ignacio",
+      "type": "PERSON"
+    },
+    {
+      "text": "Lüthold",
+      "type": "PERSON"
+    },
+    {
+      "text": "Seetal Paletten AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Unia Lucerna",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Corina Lüthold",
+      "type": "PERSON"
+    },
+    {
+      "text": "Gewerbering 9",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "6274",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Eschenbach LU",
+      "type": "CITY"
+    },
+    {
+      "text": "Lucerna",
+      "type": "CITY"
+    },
+    {
+      "text": "23.09.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Ignacio Bermudez Arcos",
+      "type": "PERSON"
+    },
+    {
+      "text": "CHF 9'840.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 4'920.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Bermudez",
+      "type": "PERSON"
+    },
+    {
+      "text": "12.08.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 5'000.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Thomas Arnet",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 7,
+        "text": "Ignacio",
+        "type": "PERSON"
+      },
+      {
+        "start": 21,
+        "end": 28,
+        "text": "Lüthold",
+        "type": "PERSON"
+      },
+      {
+        "start": 61,
+        "end": 79,
+        "text": "Seetal Paletten AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 116,
+        "end": 123,
+        "text": "Ignacio",
+        "type": "PERSON"
+      },
+      {
+        "start": 142,
+        "end": 149,
+        "text": "Lüthold",
+        "type": "PERSON"
+      },
+      {
+        "start": 156,
+        "end": 163,
+        "text": "Ignacio",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 0,
+        "end": 12,
+        "text": "Unia Lucerna",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 18,
+        "end": 32,
+        "text": "Corina Lüthold",
+        "type": "PERSON"
+      },
+      {
+        "start": 34,
+        "end": 52,
+        "text": "Seetal Paletten AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 53,
+        "end": 66,
+        "text": "Gewerbering 9",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 67,
+        "end": 71,
+        "text": "6274",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 72,
+        "end": 85,
+        "text": "Eschenbach LU",
+        "type": "CITY"
+      },
+      {
+        "start": 87,
+        "end": 94,
+        "text": "Lucerna",
+        "type": "CITY"
+      },
+      {
+        "start": 96,
+        "end": 106,
+        "text": "23.09.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 134,
+        "end": 156,
+        "text": "Ignacio Bermudez Arcos",
+        "type": "PERSON"
+      },
+      {
+        "start": 298,
+        "end": 309,
+        "text": "CHF 9'840.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 343,
+        "end": 354,
+        "text": "CHF 4'920.–",
+        "type": "AMOUNT"
+      }
+    ],
+    [
+      {
+        "start": 14,
+        "end": 21,
+        "text": "Lüthold",
+        "type": "PERSON"
+      },
+      {
+        "start": 54,
+        "end": 62,
+        "text": "Bermudez",
+        "type": "PERSON"
+      },
+      {
+        "start": 99,
+        "end": 109,
+        "text": "12.08.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 157,
+        "end": 168,
+        "text": "CHF 5'000.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 200,
+        "end": 212,
+        "text": "Thomas Arnet",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

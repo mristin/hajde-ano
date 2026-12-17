@@ -1,0 +1,73 @@
+{
+  "name": "train-o-170",
+  "description": "Very short French e-mail from a courier asking for an appointment, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "Bonjour,\nje m'appelle Youssef Benkirane, livreur pour Colibri Express Vaud. On m'a retiré CHF 340.– sur le salaire de novembre pour un colis perdu. Puis-je avoir un rendez-vous à Yverdon? Mon tél: 079 640 33 18.\nMerci, Y. Benkirane"
+  ],
+  "expected": [
+    {
+      "text": "Youssef Benkirane",
+      "type": "PERSON"
+    },
+    {
+      "text": "Colibri Express Vaud",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "CHF 340.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Yverdon",
+      "type": "CITY"
+    },
+    {
+      "text": "079 640 33 18",
+      "type": "PHONE"
+    },
+    {
+      "text": "Y. Benkirane",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 22,
+        "end": 39,
+        "text": "Youssef Benkirane",
+        "type": "PERSON"
+      },
+      {
+        "start": 54,
+        "end": 74,
+        "text": "Colibri Express Vaud",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 90,
+        "end": 99,
+        "text": "CHF 340.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 179,
+        "end": 186,
+        "text": "Yverdon",
+        "type": "CITY"
+      },
+      {
+        "start": 197,
+        "end": 210,
+        "text": "079 640 33 18",
+        "type": "PHONE"
+      },
+      {
+        "start": 219,
+        "end": 231,
+        "text": "Y. Benkirane",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

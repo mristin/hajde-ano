@@ -1,0 +1,201 @@
+{
+  "name": "train-k-102",
+  "description": "WhatsApp messages from a warehouse worker about racist insults by a team leader, Logistik, imperfect German. Written by hand, all data is fictional.",
+  "documents": [
+    "[07.02.25, 21:14] Kidane: hallo frau steiner, ich bin Kidane Tesfamariam vom lager in Hägendorf\n[07.02.25, 21:15] Kidane: heute wieder teamleiter Roger sagt zu mir \"geh zurück in busch affe\" vor alle kollegen\n[07.02.25, 21:15] Kidane: auch Yonas hat gehört und Fabio\n[07.02.25, 21:17] Kidane: ich habe video 12 sekunden mit handy, ist das gut?\n[07.02.25, 21:30] Bettina Steiner: Hallo Kidane, danke, bitte Video nicht löschen und mir schicken. Schreib auf, wann es schon passiert ist. Wie heisst Roger mit Nachname?\n[07.02.25, 21:41] Kidane: Roger Bürgi. firma ist Swisspack Fulfillment AG\n[07.02.25, 21:42] Kidane: ich habe angst dann kündigung, ich habe nur ausweis F"
+  ],
+  "expected": [
+    {
+      "text": "07.02.25",
+      "type": "DATE"
+    },
+    {
+      "text": "Kidane",
+      "type": "PERSON"
+    },
+    {
+      "text": "Kidane Tesfamariam",
+      "type": "PERSON"
+    },
+    {
+      "text": "Hägendorf",
+      "type": "CITY"
+    },
+    {
+      "text": "Roger",
+      "type": "PERSON"
+    },
+    {
+      "text": "Yonas",
+      "type": "PERSON"
+    },
+    {
+      "text": "Fabio",
+      "type": "PERSON"
+    },
+    {
+      "text": "Bettina Steiner",
+      "type": "PERSON"
+    },
+    {
+      "text": "steiner",
+      "type": "PERSON"
+    },
+    {
+      "text": "Roger Bürgi",
+      "type": "PERSON"
+    },
+    {
+      "text": "Swisspack Fulfillment AG",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 1,
+        "end": 9,
+        "text": "07.02.25",
+        "type": "DATE"
+      },
+      {
+        "start": 18,
+        "end": 24,
+        "text": "Kidane",
+        "type": "PERSON"
+      },
+      {
+        "start": 37,
+        "end": 44,
+        "text": "steiner",
+        "type": "PERSON"
+      },
+      {
+        "start": 54,
+        "end": 72,
+        "text": "Kidane Tesfamariam",
+        "type": "PERSON"
+      },
+      {
+        "start": 86,
+        "end": 95,
+        "text": "Hägendorf",
+        "type": "CITY"
+      },
+      {
+        "start": 97,
+        "end": 105,
+        "text": "07.02.25",
+        "type": "DATE"
+      },
+      {
+        "start": 114,
+        "end": 120,
+        "text": "Kidane",
+        "type": "PERSON"
+      },
+      {
+        "start": 146,
+        "end": 151,
+        "text": "Roger",
+        "type": "PERSON"
+      },
+      {
+        "start": 210,
+        "end": 218,
+        "text": "07.02.25",
+        "type": "DATE"
+      },
+      {
+        "start": 227,
+        "end": 233,
+        "text": "Kidane",
+        "type": "PERSON"
+      },
+      {
+        "start": 240,
+        "end": 245,
+        "text": "Yonas",
+        "type": "PERSON"
+      },
+      {
+        "start": 261,
+        "end": 266,
+        "text": "Fabio",
+        "type": "PERSON"
+      },
+      {
+        "start": 268,
+        "end": 276,
+        "text": "07.02.25",
+        "type": "DATE"
+      },
+      {
+        "start": 285,
+        "end": 291,
+        "text": "Kidane",
+        "type": "PERSON"
+      },
+      {
+        "start": 345,
+        "end": 353,
+        "text": "07.02.25",
+        "type": "DATE"
+      },
+      {
+        "start": 362,
+        "end": 377,
+        "text": "Bettina Steiner",
+        "type": "PERSON"
+      },
+      {
+        "start": 385,
+        "end": 391,
+        "text": "Kidane",
+        "type": "PERSON"
+      },
+      {
+        "start": 496,
+        "end": 501,
+        "text": "Roger",
+        "type": "PERSON"
+      },
+      {
+        "start": 517,
+        "end": 525,
+        "text": "07.02.25",
+        "type": "DATE"
+      },
+      {
+        "start": 534,
+        "end": 540,
+        "text": "Kidane",
+        "type": "PERSON"
+      },
+      {
+        "start": 542,
+        "end": 553,
+        "text": "Roger Bürgi",
+        "type": "PERSON"
+      },
+      {
+        "start": 565,
+        "end": 589,
+        "text": "Swisspack Fulfillment AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 591,
+        "end": 599,
+        "text": "07.02.25",
+        "type": "DATE"
+      },
+      {
+        "start": 608,
+        "end": 614,
+        "text": "Kidane",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

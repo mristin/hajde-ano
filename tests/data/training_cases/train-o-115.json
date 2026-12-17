@@ -1,0 +1,190 @@
+{
+  "name": "train-o-115",
+  "description": "Employer reply from a family-run pizzeria refusing to pay vacation to the owner's nephew, and union counter-letter, two documents, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "Pizzeria Bella Vista Spreitenbach\nFam. Ruggiero\n\nSpett. Unia,\n\nwir haben Ihren Brief bekommen wegen Herrn Matteo Ruggiero. Matteo ist unser Neffe, er hat bei uns gewohnt und gegessen ohne zu zahlen. Ferien hat er im August 4 Wochen in Kalabrien gemacht. Deshalb schulden wir nichts. In der Familie Ruggiero macht man das so.\n\nSaluti\nGiuseppina und Antonio Ruggiero",
+    "Unia Aargau, Bahnhofstrasse 41, 5000 Aarau\nAarau, 02.10.2025\n\nSehr geehrte Frau Ruggiero, sehr geehrter Herr Ruggiero\n\nAuch für Familienangehörige gilt der L-GAV, sobald ein Arbeitsvertrag besteht. Kost und Logis dürfen nur zu den GAV-Ansätzen angerechnet werden. Die vier Wochen im August waren unbezahlt, wie die Lohnabrechnung zeigt. Wir fordern CHF 3'962.40 Ferienlohn bis 20.10.2025.\n\nFreundliche Grüsse\nAlessia Fontana"
+  ],
+  "expected": [
+    {
+      "text": "Pizzeria Bella Vista Spreitenbach",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Ruggiero",
+      "type": "PERSON"
+    },
+    {
+      "text": "Unia",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Matteo Ruggiero",
+      "type": "PERSON"
+    },
+    {
+      "text": "Matteo",
+      "type": "PERSON"
+    },
+    {
+      "text": "Giuseppina",
+      "type": "PERSON"
+    },
+    {
+      "text": "Antonio Ruggiero",
+      "type": "PERSON"
+    },
+    {
+      "text": "Unia Aargau",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Bahnhofstrasse 41",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "5000",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Aarau",
+      "type": "CITY"
+    },
+    {
+      "text": "02.10.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 3'962.40",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "20.10.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Alessia Fontana",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 33,
+        "text": "Pizzeria Bella Vista Spreitenbach",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 39,
+        "end": 47,
+        "text": "Ruggiero",
+        "type": "PERSON"
+      },
+      {
+        "start": 56,
+        "end": 60,
+        "text": "Unia",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 106,
+        "end": 121,
+        "text": "Matteo Ruggiero",
+        "type": "PERSON"
+      },
+      {
+        "start": 123,
+        "end": 129,
+        "text": "Matteo",
+        "type": "PERSON"
+      },
+      {
+        "start": 298,
+        "end": 306,
+        "text": "Ruggiero",
+        "type": "PERSON"
+      },
+      {
+        "start": 333,
+        "end": 343,
+        "text": "Giuseppina",
+        "type": "PERSON"
+      },
+      {
+        "start": 348,
+        "end": 364,
+        "text": "Antonio Ruggiero",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 0,
+        "end": 11,
+        "text": "Unia Aargau",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 13,
+        "end": 30,
+        "text": "Bahnhofstrasse 41",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 32,
+        "end": 36,
+        "text": "5000",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 37,
+        "end": 42,
+        "text": "Aarau",
+        "type": "CITY"
+      },
+      {
+        "start": 43,
+        "end": 48,
+        "text": "Aarau",
+        "type": "CITY"
+      },
+      {
+        "start": 50,
+        "end": 60,
+        "text": "02.10.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 80,
+        "end": 88,
+        "text": "Ruggiero",
+        "type": "PERSON"
+      },
+      {
+        "start": 109,
+        "end": 117,
+        "text": "Ruggiero",
+        "type": "PERSON"
+      },
+      {
+        "start": 349,
+        "end": 361,
+        "text": "CHF 3'962.40",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 377,
+        "end": 387,
+        "text": "20.10.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 409,
+        "end": 424,
+        "text": "Alessia Fontana",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

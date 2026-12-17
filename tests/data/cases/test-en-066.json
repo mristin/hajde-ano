@@ -1,0 +1,87 @@
+{
+  "name": "test-en-066",
+  "description": "Chat between cleaning team lead and worker about extra unpaid Saturday shift, English, Reinigung. Written by hand, all data is fictional.",
+  "documents": [
+    "Sandro (Teamleader): Ana tomorrow saturday 7am the fitness centre Sihlcity, deep cleaning, 5h\nAna Clara: again? last 2 saturdays were not paid sandro\nSandro (Teamleader): its compensated with free time, Mr Bachmann said\nAna Clara: which free time? I work mo-fr. I want 25% extra like the contract says\nSandro (Teamleader): talk to office then. +41 44 290 17 70\nAna Clara: ok I will call monday. and I keep this chat"
+  ],
+  "expected": [
+    {
+      "text": "Sandro",
+      "type": "PERSON"
+    },
+    {
+      "text": "Ana",
+      "type": "PERSON"
+    },
+    {
+      "text": "Ana Clara",
+      "type": "PERSON"
+    },
+    {
+      "text": "Bachmann",
+      "type": "PERSON"
+    },
+    {
+      "text": "+41 44 290 17 70",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 6,
+        "text": "Sandro",
+        "type": "PERSON"
+      },
+      {
+        "start": 21,
+        "end": 24,
+        "text": "Ana",
+        "type": "PERSON"
+      },
+      {
+        "start": 94,
+        "end": 103,
+        "text": "Ana Clara",
+        "type": "PERSON"
+      },
+      {
+        "start": 150,
+        "end": 156,
+        "text": "Sandro",
+        "type": "PERSON"
+      },
+      {
+        "start": 206,
+        "end": 214,
+        "text": "Bachmann",
+        "type": "PERSON"
+      },
+      {
+        "start": 220,
+        "end": 229,
+        "text": "Ana Clara",
+        "type": "PERSON"
+      },
+      {
+        "start": 302,
+        "end": 308,
+        "text": "Sandro",
+        "type": "PERSON"
+      },
+      {
+        "start": 344,
+        "end": 360,
+        "text": "+41 44 290 17 70",
+        "type": "PHONE"
+      },
+      {
+        "start": 361,
+        "end": 370,
+        "text": "Ana Clara",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

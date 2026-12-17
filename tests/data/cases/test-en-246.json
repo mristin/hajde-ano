@@ -1,0 +1,136 @@
+{
+  "name": "test-en-246",
+  "description": "Employer's English notice asking sick housekeeper to see the company's doctor, with her reply, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "Dear Ms Bautista,\n\nYour sick notes have been issued by phone consultation only. In accordance with your contract (clause 11), we ask you to attend an examination by our medical examiner, Dr. Raphael Gmür, at the Arztpraxis Höheweg Interlaken on 12 November 2025 at 09:00. The costs are paid by us.\n\nRegards,\nCarmen Ritschard\nHR, Jungfraublick Resort Interlaken AG",
+    "Dear Ms Ritschard, I will go to the appointment. But please note my own doctor, Dr. Hiroshi Tanabe-Wyss, saw me in person on 3 November and 10 November. I attach the reports. Rosalinda Bautista, +41 77 455 90 31"
+  ],
+  "expected": [
+    {
+      "text": "Bautista",
+      "type": "PERSON"
+    },
+    {
+      "text": "Raphael Gmür",
+      "type": "PERSON"
+    },
+    {
+      "text": "Arztpraxis Höheweg Interlaken",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "12 November 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Carmen Ritschard",
+      "type": "PERSON"
+    },
+    {
+      "text": "Jungfraublick Resort Interlaken AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Ritschard",
+      "type": "PERSON"
+    },
+    {
+      "text": "Hiroshi Tanabe-Wyss",
+      "type": "PERSON"
+    },
+    {
+      "text": "3 November",
+      "type": "DATE"
+    },
+    {
+      "text": "10 November",
+      "type": "DATE"
+    },
+    {
+      "text": "Rosalinda Bautista",
+      "type": "PERSON"
+    },
+    {
+      "text": "+41 77 455 90 31",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 8,
+        "end": 16,
+        "text": "Bautista",
+        "type": "PERSON"
+      },
+      {
+        "start": 191,
+        "end": 203,
+        "text": "Raphael Gmür",
+        "type": "PERSON"
+      },
+      {
+        "start": 212,
+        "end": 241,
+        "text": "Arztpraxis Höheweg Interlaken",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 245,
+        "end": 261,
+        "text": "12 November 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 308,
+        "end": 324,
+        "text": "Carmen Ritschard",
+        "type": "PERSON"
+      },
+      {
+        "start": 329,
+        "end": 363,
+        "text": "Jungfraublick Resort Interlaken AG",
+        "type": "ORGANIZATION"
+      }
+    ],
+    [
+      {
+        "start": 8,
+        "end": 17,
+        "text": "Ritschard",
+        "type": "PERSON"
+      },
+      {
+        "start": 84,
+        "end": 103,
+        "text": "Hiroshi Tanabe-Wyss",
+        "type": "PERSON"
+      },
+      {
+        "start": 125,
+        "end": 135,
+        "text": "3 November",
+        "type": "DATE"
+      },
+      {
+        "start": 140,
+        "end": 151,
+        "text": "10 November",
+        "type": "DATE"
+      },
+      {
+        "start": 175,
+        "end": 193,
+        "text": "Rosalinda Bautista",
+        "type": "PERSON"
+      },
+      {
+        "start": 195,
+        "end": 211,
+        "text": "+41 77 455 90 31",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

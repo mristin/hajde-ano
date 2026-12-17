@@ -1,0 +1,123 @@
+{
+  "name": "train-h-026",
+  "description": "WhatsApp chat in mixed Albanian and German between a cleaner and her sister about a wage deduction, Reinigung. Written by hand, all data is fictional.",
+  "documents": [
+    "Drita: moter a ke kohe sot? kam problem me punen\nVlora: po, cfare ka ndodh?\nDrita: shefi Wüthrich ma ka zbrit 250 franka nga paga, thot qe e kam prish nje makine per pastrim\nDrita: ich habe nix kaputt gemacht, die maschine war schon alt\nVlora: shkruaj ne WhatsApp çka ka thon, mos fshij asgje\nVlora: shko te Unia ne Schaffhausen, aty e kam pas edhe une problemin me Spiegelrein Munot\nDrita: ok, e enjte me 12.2. kam termin"
+  ],
+  "expected": [
+    {
+      "text": "Drita",
+      "type": "PERSON"
+    },
+    {
+      "text": "Vlora",
+      "type": "PERSON"
+    },
+    {
+      "text": "Wüthrich",
+      "type": "PERSON"
+    },
+    {
+      "text": "250 franka",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Unia",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Schaffhausen",
+      "type": "CITY"
+    },
+    {
+      "text": "Spiegelrein Munot",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "12.2.",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 5,
+        "text": "Drita",
+        "type": "PERSON"
+      },
+      {
+        "start": 49,
+        "end": 54,
+        "text": "Vlora",
+        "type": "PERSON"
+      },
+      {
+        "start": 76,
+        "end": 81,
+        "text": "Drita",
+        "type": "PERSON"
+      },
+      {
+        "start": 89,
+        "end": 97,
+        "text": "Wüthrich",
+        "type": "PERSON"
+      },
+      {
+        "start": 110,
+        "end": 120,
+        "text": "250 franka",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 174,
+        "end": 179,
+        "text": "Drita",
+        "type": "PERSON"
+      },
+      {
+        "start": 237,
+        "end": 242,
+        "text": "Vlora",
+        "type": "PERSON"
+      },
+      {
+        "start": 293,
+        "end": 298,
+        "text": "Vlora",
+        "type": "PERSON"
+      },
+      {
+        "start": 308,
+        "end": 312,
+        "text": "Unia",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 316,
+        "end": 328,
+        "text": "Schaffhausen",
+        "type": "CITY"
+      },
+      {
+        "start": 366,
+        "end": 383,
+        "text": "Spiegelrein Munot",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 384,
+        "end": 389,
+        "text": "Drita",
+        "type": "PERSON"
+      },
+      {
+        "start": 406,
+        "end": 411,
+        "text": "12.2.",
+        "type": "DATE"
+      }
+    ]
+  ]
+}

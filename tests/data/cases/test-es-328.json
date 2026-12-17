@@ -1,0 +1,83 @@
+{
+  "name": "test-es-328",
+  "description": "Voice message of a male carer about racist insults from client's son, care work, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Audio transcrito, 02/10/2024:\n«Hola Sra. Benítez, soy Yeison Andrés Cuartas. Mire, el hijo del señor Gerber, el que se llama Reto, vino otra vez anoche borracho y me insultó, me dijo que me vuelva a Colombia, que aquí no queremos gente como yo. Yo hablé con la agencia, con la señora de Pflegeteam Emmental, y me dicen que aguante, que es un cliente importante. Ya no aguanto más. ¿Puedo dejar el trabajo sin perder el paro?»"
+  ],
+  "expected": [
+    {
+      "text": "02/10/2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Benítez",
+      "type": "PERSON"
+    },
+    {
+      "text": "Yeison Andrés Cuartas",
+      "type": "PERSON"
+    },
+    {
+      "text": "Gerber",
+      "type": "PERSON"
+    },
+    {
+      "text": "Reto",
+      "type": "PERSON"
+    },
+    {
+      "text": "Colombia",
+      "type": "COUNTRY"
+    },
+    {
+      "text": "Pflegeteam Emmental",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 18,
+        "end": 28,
+        "text": "02/10/2024",
+        "type": "DATE"
+      },
+      {
+        "start": 41,
+        "end": 48,
+        "text": "Benítez",
+        "type": "PERSON"
+      },
+      {
+        "start": 54,
+        "end": 75,
+        "text": "Yeison Andrés Cuartas",
+        "type": "PERSON"
+      },
+      {
+        "start": 101,
+        "end": 107,
+        "text": "Gerber",
+        "type": "PERSON"
+      },
+      {
+        "start": 125,
+        "end": 129,
+        "text": "Reto",
+        "type": "PERSON"
+      },
+      {
+        "start": 199,
+        "end": 207,
+        "text": "Colombia",
+        "type": "COUNTRY"
+      },
+      {
+        "start": 287,
+        "end": 306,
+        "text": "Pflegeteam Emmental",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

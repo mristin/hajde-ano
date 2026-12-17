@@ -1,0 +1,149 @@
+{
+  "name": "test-en-154",
+  "description": "Deposit for a staff room not returned, e-mail from a former waiter, English, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "From: yaw.oforiatta@gmail.com\nTo: info@ristorante-lacolonna.ch\nDate: 21.02.2025\nSubject: Deposit staff room\n\nDear Mr Bernasconi,\n\nI worked as a waiter at Ristorante La Colonna in Locarno until 31.01.2025 and lived in the staff room in Via Varenna 18. When I moved in on 01.04.2023 I paid a deposit of CHF 1,200 in cash to your wife. I left the room clean and gave the key back on 31.01.2025.\n\nThree weeks later I still did not receive the deposit. Please transfer it to my account IBAN CH62 0076 4301 5522 9081 7 at Banca dello Stato.\n\nBest regards\nYaw Ofori-Atta"
+  ],
+  "expected": [
+    {
+      "text": "yaw.oforiatta@gmail.com",
+      "type": "EMAIL"
+    },
+    {
+      "text": "info@ristorante-lacolonna.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "21.02.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Bernasconi",
+      "type": "PERSON"
+    },
+    {
+      "text": "Ristorante La Colonna",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Locarno",
+      "type": "CITY"
+    },
+    {
+      "text": "31.01.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Via Varenna 18",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "01.04.2023",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 1,200",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CH62 0076 4301 5522 9081 7",
+      "type": "IBAN"
+    },
+    {
+      "text": "Banca dello Stato",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Yaw Ofori-Atta",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 6,
+        "end": 29,
+        "text": "yaw.oforiatta@gmail.com",
+        "type": "EMAIL"
+      },
+      {
+        "start": 34,
+        "end": 62,
+        "text": "info@ristorante-lacolonna.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 69,
+        "end": 79,
+        "text": "21.02.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 117,
+        "end": 127,
+        "text": "Bernasconi",
+        "type": "PERSON"
+      },
+      {
+        "start": 154,
+        "end": 175,
+        "text": "Ristorante La Colonna",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 179,
+        "end": 186,
+        "text": "Locarno",
+        "type": "CITY"
+      },
+      {
+        "start": 193,
+        "end": 203,
+        "text": "31.01.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 235,
+        "end": 249,
+        "text": "Via Varenna 18",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 270,
+        "end": 280,
+        "text": "01.04.2023",
+        "type": "DATE"
+      },
+      {
+        "start": 301,
+        "end": 310,
+        "text": "CHF 1,200",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 380,
+        "end": 390,
+        "text": "31.01.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 486,
+        "end": 512,
+        "text": "CH62 0076 4301 5522 9081 7",
+        "type": "IBAN"
+      },
+      {
+        "start": 516,
+        "end": 533,
+        "text": "Banca dello Stato",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 549,
+        "end": 563,
+        "text": "Yaw Ofori-Atta",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

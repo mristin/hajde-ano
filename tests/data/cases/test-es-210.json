@@ -1,0 +1,133 @@
+{
+  "name": "test-es-210",
+  "description": "Couple working in hotel housekeeping, one injured, staff flat at risk, advice note, Gastro, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Consulta del 26.08.2024 – Unia Alto Valais, oficina de Visp\n\nEl matrimonio Benítez, ambos de Ecuador, trabaja desde la temporada de invierno en el Hotel Gornergrat Panorama en Zermatt: él en la cocina, ella en las habitaciones. Viven en un estudio del hotel por el que se les descuenta CHF 900.– al mes.\n\nEl 05.08.2024 ella se cayó con el carro de ropa en el ascensor de servicio y se fracturó el codo. Desde entonces está de baja. El director, Sr. Reto Imboden, les ha dicho que si ella no puede trabajar «la habitación es para personal activo» y que deben dejarla a final de septiembre.\n\nExplicamos: el accidente lo cubre la Suva (80 % del salario); la vivienda de servicio no puede rescindirse así sin más. Escribiremos al hotel. Contacto: 079 805 31 46."
+  ],
+  "expected": [
+    {
+      "text": "26.08.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Unia Alto Valais",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Visp",
+      "type": "CITY"
+    },
+    {
+      "text": "Benítez",
+      "type": "FAMILY"
+    },
+    {
+      "text": "Ecuador",
+      "type": "COUNTRY"
+    },
+    {
+      "text": "Hotel Gornergrat Panorama",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Zermatt",
+      "type": "CITY"
+    },
+    {
+      "text": "CHF 900.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "05.08.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Reto Imboden",
+      "type": "PERSON"
+    },
+    {
+      "text": "Suva",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "079 805 31 46",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 13,
+        "end": 23,
+        "text": "26.08.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 26,
+        "end": 42,
+        "text": "Unia Alto Valais",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 55,
+        "end": 59,
+        "text": "Visp",
+        "type": "CITY"
+      },
+      {
+        "start": 75,
+        "end": 82,
+        "text": "Benítez",
+        "type": "FAMILY"
+      },
+      {
+        "start": 93,
+        "end": 100,
+        "text": "Ecuador",
+        "type": "COUNTRY"
+      },
+      {
+        "start": 147,
+        "end": 172,
+        "text": "Hotel Gornergrat Panorama",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 176,
+        "end": 183,
+        "text": "Zermatt",
+        "type": "CITY"
+      },
+      {
+        "start": 286,
+        "end": 295,
+        "text": "CHF 900.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 308,
+        "end": 318,
+        "text": "05.08.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 449,
+        "end": 461,
+        "text": "Reto Imboden",
+        "type": "PERSON"
+      },
+      {
+        "start": 627,
+        "end": 631,
+        "text": "Suva",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 743,
+        "end": 756,
+        "text": "079 805 31 46",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

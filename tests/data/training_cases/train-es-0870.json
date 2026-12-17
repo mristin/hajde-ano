@@ -1,0 +1,152 @@
+{
+  "name": "train-es-0870",
+  "description": "Reminder letter from a ski resort restaurant to a former waitress claiming she owes money for a broken window, plus her reply, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Bergrestaurant Gämsstübli\nPostfach 33\n3920 Zermatt\n\nZermatt, 10.04.2025\n\nSra. Milagros Tenorio Urbina\n\nSegundo recordatorio\n\nLe recordamos que nos debe CHF 780.– por la reparación de la ventana del dormitorio del personal que rompió el 22 de marzo. Si no paga en 10 días, iniciaremos una Betreibung.\n\nSaludos, Gämsstübli Gastro GmbH, R. Perren",
+    "Señor Perren, yo no rompí ninguna ventana. Esa noche yo estaba trabajando hasta las 23h, se lo puede decir mi colega Brenda. La ventana ya estaba rota cuando llegué en diciembre, tengo fotos del 15.12.2024. No voy a pagar. Milagros Tenorio"
+  ],
+  "expected": [
+    {
+      "text": "Bergrestaurant Gämsstübli",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "3920",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Zermatt",
+      "type": "CITY"
+    },
+    {
+      "text": "10.04.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Milagros Tenorio Urbina",
+      "type": "PERSON"
+    },
+    {
+      "text": "CHF 780.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "22 de marzo",
+      "type": "DATE"
+    },
+    {
+      "text": "Gämsstübli Gastro GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "R. Perren",
+      "type": "PERSON"
+    },
+    {
+      "text": "Perren",
+      "type": "PERSON"
+    },
+    {
+      "text": "Brenda",
+      "type": "PERSON"
+    },
+    {
+      "text": "15.12.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Milagros Tenorio",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 25,
+        "text": "Bergrestaurant Gämsstübli",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 38,
+        "end": 42,
+        "text": "3920",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 43,
+        "end": 50,
+        "text": "Zermatt",
+        "type": "CITY"
+      },
+      {
+        "start": 52,
+        "end": 59,
+        "text": "Zermatt",
+        "type": "CITY"
+      },
+      {
+        "start": 61,
+        "end": 71,
+        "text": "10.04.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 78,
+        "end": 101,
+        "text": "Milagros Tenorio Urbina",
+        "type": "PERSON"
+      },
+      {
+        "start": 152,
+        "end": 161,
+        "text": "CHF 780.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 236,
+        "end": 247,
+        "text": "22 de marzo",
+        "type": "DATE"
+      },
+      {
+        "start": 310,
+        "end": 332,
+        "text": "Gämsstübli Gastro GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 334,
+        "end": 343,
+        "text": "R. Perren",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 6,
+        "end": 12,
+        "text": "Perren",
+        "type": "PERSON"
+      },
+      {
+        "start": 117,
+        "end": 123,
+        "text": "Brenda",
+        "type": "PERSON"
+      },
+      {
+        "start": 195,
+        "end": 205,
+        "text": "15.12.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 223,
+        "end": 239,
+        "text": "Milagros Tenorio",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

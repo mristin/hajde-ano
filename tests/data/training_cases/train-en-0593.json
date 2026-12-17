@@ -1,0 +1,53 @@
+{
+  "name": "train-en-0593",
+  "description": "Very short SMS: cleaner informs counsellor she got her outstanding wage, English. Written by hand, all data is fictional.",
+  "documents": [
+    "Hi Mrs Cattaneo, money from Lumina Pulizie came today, 1'860 francs. Thank you so much!! Divya"
+  ],
+  "expected": [
+    {
+      "text": "Cattaneo",
+      "type": "PERSON"
+    },
+    {
+      "text": "Lumina Pulizie",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "1'860 francs",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Divya",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 7,
+        "end": 15,
+        "text": "Cattaneo",
+        "type": "PERSON"
+      },
+      {
+        "start": 28,
+        "end": 42,
+        "text": "Lumina Pulizie",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 55,
+        "end": 67,
+        "text": "1'860 francs",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 89,
+        "end": 94,
+        "text": "Divya",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

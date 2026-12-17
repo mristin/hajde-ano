@@ -1,0 +1,143 @@
+{
+  "name": "test-en-330",
+  "description": "Senegalese cleaner deactivated by a household cleaning platform, complaint e-mail, care and domestic work, English. Written by hand, all data is fictional.",
+  "documents": [
+    "To: support@putzblitz-app.ch\nDate: 19.08.2025\nSubject: My account 88-41027 was deactivated\n\nHello,\n\nmy name is Ousmane Pathé Diagne. I clean private apartments in Zürich and Dübendorf through your app since March 2024. On 15 August 2025 I received a message that my account is deactivated because my rating is under 4.5. Nobody called me, and I do not know which client complained.\n\nIn the last 12 months I earned about CHF 21,000 with PutzBlitz, this is my main income. You decide my hours, my prices and my clients, so I think I am your employee, not independent. I ask you to reactivate my account or to pay me the notice period.\n\nI am in contact with Unia and I send a copy to Ms Katharina Ruckstuhl there.\n\nOusmane Diagne\n079 566 21 37"
+  ],
+  "expected": [
+    {
+      "text": "support@putzblitz-app.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "19.08.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "88-41027",
+      "type": "CUSTOMER_NUMBER"
+    },
+    {
+      "text": "Ousmane Pathé Diagne",
+      "type": "PERSON"
+    },
+    {
+      "text": "Zürich",
+      "type": "CITY"
+    },
+    {
+      "text": "Dübendorf",
+      "type": "CITY"
+    },
+    {
+      "text": "March 2024",
+      "type": "DATE"
+    },
+    {
+      "text": "15 August 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 21,000",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "PutzBlitz",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Unia",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Katharina Ruckstuhl",
+      "type": "PERSON"
+    },
+    {
+      "text": "Ousmane Diagne",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 4,
+        "end": 28,
+        "text": "support@putzblitz-app.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 35,
+        "end": 45,
+        "text": "19.08.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 66,
+        "end": 74,
+        "text": "88-41027",
+        "type": "CUSTOMER_NUMBER"
+      },
+      {
+        "start": 111,
+        "end": 131,
+        "text": "Ousmane Pathé Diagne",
+        "type": "PERSON"
+      },
+      {
+        "start": 163,
+        "end": 169,
+        "text": "Zürich",
+        "type": "CITY"
+      },
+      {
+        "start": 174,
+        "end": 183,
+        "text": "Dübendorf",
+        "type": "CITY"
+      },
+      {
+        "start": 207,
+        "end": 217,
+        "text": "March 2024",
+        "type": "DATE"
+      },
+      {
+        "start": 222,
+        "end": 236,
+        "text": "15 August 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 420,
+        "end": 430,
+        "text": "CHF 21,000",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 436,
+        "end": 445,
+        "text": "PutzBlitz",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 655,
+        "end": 659,
+        "text": "Unia",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 684,
+        "end": 703,
+        "text": "Katharina Ruckstuhl",
+        "type": "PERSON"
+      },
+      {
+        "start": 712,
+        "end": 726,
+        "text": "Ousmane Diagne",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

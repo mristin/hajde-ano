@@ -1,0 +1,226 @@
+{
+  "name": "train-e-059",
+  "description": "Employer cuts electricity in a cleaner's company flat after dismissal, email exchange with the tenants' association, Reinigung. Written by hand, all data is fictional.",
+  "documents": [
+    "Von: Khadija Benali <khadija.benali@example.com>\nAn: info@mieterverband-sh.example.ch\nDatum: 12. Januar 2026\n\nGuten Tag\nIch habe bis 31. Dezember bei der Rheinfall Reinigungen GmbH gearbeitet und wohne noch in der Wohnung der Firma, Zentralstrasse 9 in Neuhausen am Rheinfall. Mein Mietvertrag läuft unabhängig vom Arbeitsvertrag, ich zahle die Miete von 1'120 Franken jetzt selbst per Einzahlung. Seit dem 9. Januar habe ich keinen Strom mehr. Das Elektrizitätswerk sagt, der Zähler läuft auf die Firma und Herr Graf von der Firma hat ihn abmelden lassen. Ich habe zwei Kinder und es ist kalt. Was kann ich tun?\nKhadija Benali, Marokkanerin, Tel. 078 455 90 12",
+    "Von: Pia Ritzmann <info@mieterverband-sh.example.ch>\nAn: Khadija Benali\nDatum: 12. Januar 2026\n\nLiebe Frau Benali\nDas ist eine unzulässige Massnahme. Wir haben Herrn Michael Graf heute telefonisch aufgefordert, den Strom bis morgen 12 Uhr wieder einzuschalten. Falls das nicht geschieht, beantragen wir beim Bezirksgericht Schaffhausen superprovisorische Massnahmen. Bitte rufen Sie mich morgen um 13 Uhr an.\nPia Ritzmann, Mieterinnen- und Mieterverband Schaffhausen"
+  ],
+  "expected": [
+    {
+      "text": "Khadija Benali",
+      "type": "PERSON"
+    },
+    {
+      "text": "khadija.benali@example.com",
+      "type": "EMAIL"
+    },
+    {
+      "text": "info@mieterverband-sh.example.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "12. Januar 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "31. Dezember",
+      "type": "DATE"
+    },
+    {
+      "text": "Rheinfall Reinigungen GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Zentralstrasse 9",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "Neuhausen am Rheinfall",
+      "type": "CITY"
+    },
+    {
+      "text": "1'120 Franken",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "9. Januar",
+      "type": "DATE"
+    },
+    {
+      "text": "Graf",
+      "type": "PERSON"
+    },
+    {
+      "text": "Marokkanerin",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "078 455 90 12",
+      "type": "PHONE"
+    },
+    {
+      "text": "Pia Ritzmann",
+      "type": "PERSON"
+    },
+    {
+      "text": "Benali",
+      "type": "PERSON"
+    },
+    {
+      "text": "Michael Graf",
+      "type": "PERSON"
+    },
+    {
+      "text": "Bezirksgericht Schaffhausen",
+      "type": "COURT"
+    },
+    {
+      "text": "Mieterinnen- und Mieterverband Schaffhausen",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 5,
+        "end": 19,
+        "text": "Khadija Benali",
+        "type": "PERSON"
+      },
+      {
+        "start": 21,
+        "end": 47,
+        "text": "khadija.benali@example.com",
+        "type": "EMAIL"
+      },
+      {
+        "start": 53,
+        "end": 85,
+        "text": "info@mieterverband-sh.example.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 93,
+        "end": 108,
+        "text": "12. Januar 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 133,
+        "end": 145,
+        "text": "31. Dezember",
+        "type": "DATE"
+      },
+      {
+        "start": 154,
+        "end": 180,
+        "text": "Rheinfall Reinigungen GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 233,
+        "end": 249,
+        "text": "Zentralstrasse 9",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 253,
+        "end": 275,
+        "text": "Neuhausen am Rheinfall",
+        "type": "CITY"
+      },
+      {
+        "start": 355,
+        "end": 368,
+        "text": "1'120 Franken",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 407,
+        "end": 416,
+        "text": "9. Januar",
+        "type": "DATE"
+      },
+      {
+        "start": 513,
+        "end": 517,
+        "text": "Graf",
+        "type": "PERSON"
+      },
+      {
+        "start": 613,
+        "end": 627,
+        "text": "Khadija Benali",
+        "type": "PERSON"
+      },
+      {
+        "start": 629,
+        "end": 641,
+        "text": "Marokkanerin",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 648,
+        "end": 661,
+        "text": "078 455 90 12",
+        "type": "PHONE"
+      }
+    ],
+    [
+      {
+        "start": 5,
+        "end": 17,
+        "text": "Pia Ritzmann",
+        "type": "PERSON"
+      },
+      {
+        "start": 19,
+        "end": 51,
+        "text": "info@mieterverband-sh.example.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 57,
+        "end": 71,
+        "text": "Khadija Benali",
+        "type": "PERSON"
+      },
+      {
+        "start": 79,
+        "end": 94,
+        "text": "12. Januar 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 107,
+        "end": 113,
+        "text": "Benali",
+        "type": "PERSON"
+      },
+      {
+        "start": 166,
+        "end": 178,
+        "text": "Michael Graf",
+        "type": "PERSON"
+      },
+      {
+        "start": 308,
+        "end": 335,
+        "text": "Bezirksgericht Schaffhausen",
+        "type": "COURT"
+      },
+      {
+        "start": 409,
+        "end": 421,
+        "text": "Pia Ritzmann",
+        "type": "PERSON"
+      },
+      {
+        "start": 423,
+        "end": 466,
+        "text": "Mieterinnen- und Mieterverband Schaffhausen",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "name": "test-en-167",
+  "description": "Two documents: tenant complaint about bedbugs in hotel staff housing and hotel answer, English, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "Dear HR team,\n\nI am writing again about the bedbugs in the staff building at Hirschengraben 22. I reported it on 2 June and on 16 June 2025. My arms and back are full of bites and I cannot sleep. I am paying CHF 720 for this room. Please send pest control as soon as possible, otherwise I will contact a tenants association.\n\nThank you\nPriyanka Raghunathan\nHousekeeping, Grand Hotel Bellerive au Lac",
+    "Dear Ms Raghunathan\n\nWe are sorry for the inconvenience. Kammerjäger Huber AG will treat the building on 1 July 2025. Please wash all your clothes at 60 degrees beforehand. As a gesture we will reduce the July rent by CHF 200.\n\nBest regards\nSandro Mettler\nHR Manager"
+  ],
+  "expected": [
+    {
+      "text": "Hirschengraben 22",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "2 June",
+      "type": "DATE"
+    },
+    {
+      "text": "16 June 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 720",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Priyanka Raghunathan",
+      "type": "PERSON"
+    },
+    {
+      "text": "Grand Hotel Bellerive au Lac",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Raghunathan",
+      "type": "PERSON"
+    },
+    {
+      "text": "Kammerjäger Huber AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "1 July 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 200",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Sandro Mettler",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 77,
+        "end": 94,
+        "text": "Hirschengraben 22",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 113,
+        "end": 119,
+        "text": "2 June",
+        "type": "DATE"
+      },
+      {
+        "start": 127,
+        "end": 139,
+        "text": "16 June 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 208,
+        "end": 215,
+        "text": "CHF 720",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 336,
+        "end": 356,
+        "text": "Priyanka Raghunathan",
+        "type": "PERSON"
+      },
+      {
+        "start": 371,
+        "end": 399,
+        "text": "Grand Hotel Bellerive au Lac",
+        "type": "ORGANIZATION"
+      }
+    ],
+    [
+      {
+        "start": 8,
+        "end": 19,
+        "text": "Raghunathan",
+        "type": "PERSON"
+      },
+      {
+        "start": 57,
+        "end": 77,
+        "text": "Kammerjäger Huber AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 105,
+        "end": 116,
+        "text": "1 July 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 218,
+        "end": 225,
+        "text": "CHF 200",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 241,
+        "end": 255,
+        "text": "Sandro Mettler",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

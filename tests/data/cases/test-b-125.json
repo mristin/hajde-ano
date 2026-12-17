@@ -1,0 +1,305 @@
+{
+  "name": "test-b-125",
+  "description": "Promised bonus for a head chef not paid, lawyer's letter and owner's reply with Italian fragments, Gastro, Langenthal. Written by hand, all data is fictional.",
+  "documents": [
+    "Rechtsanwalt Thomas Lerf\nTalstrasse 18, 4900 Langenthal\n\nEinschreiben\nOsteria Porta Romana GmbH\nHerr Massimo Tarantino\nJurastrasse 30\n4900 Langenthal\n\nLangenthal, 28. Januar 2026\n\nUmsatzbeteiligung 2025 – Herr Markus Feichtinger\n\nSehr geehrter Herr Tarantino\n\nHerr Markus Feichtinger, österreichischer Staatsangehöriger, war bis 31. Dezember 2025 Küchenchef in Ihrer Osteria. Gemäss Zusatzvereinbarung vom 15. Februar 2025 steht ihm eine Beteiligung von 2 % am Jahresumsatz der Küche zu, sofern dieser CHF 900'000.– übersteigt. Laut der Umsatzübersicht, die Sie selbst im Team-Chat geteilt haben, betrug der Küchenumsatz 2025 CHF 1'042'300.–. Die Beteiligung beträgt somit CHF 20'846.–.\n\nIch fordere Sie auf, den Betrag bis 15. Februar 2026 zu überweisen.\n\nFreundliche Grüsse\nTh. Lerf",
+    "Massimo Tarantino an RA Lerf, E-Mail vom 3. Februar 2026:\n\nEgregio avvocato, la Zusatzvereinbarung era solo «un'idea» per motivare Markus, non un contratto vero. Il fatturato nel chat era lordo, con le bevande! Senza bevande non arriviamo a 900'000. Distinti saluti, M. Tarantino",
+    "Notiz Lerf, 5.2.2026: Vereinbarung ist schriftlich, von beiden unterschrieben. Getränke? Wortlaut prüfen: «Umsatz Küche» – Getränke nicht ausdrücklich ausgeschlossen. Buchhaltungsauszug verlangen. Feichtinger (jetzt in Linz) einverstanden mit Schlichtungsgesuch."
+  ],
+  "expected": [
+    {
+      "text": "Thomas Lerf",
+      "type": "PERSON"
+    },
+    {
+      "text": "Talstrasse 18",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "4900",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Langenthal",
+      "type": "CITY"
+    },
+    {
+      "text": "Osteria Porta Romana GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Massimo Tarantino",
+      "type": "PERSON"
+    },
+    {
+      "text": "Jurastrasse 30",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "28. Januar 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Markus Feichtinger",
+      "type": "PERSON"
+    },
+    {
+      "text": "Tarantino",
+      "type": "PERSON"
+    },
+    {
+      "text": "österreichischer",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "31. Dezember 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "15. Februar 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 900'000.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 1'042'300.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 20'846.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "15. Februar 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Th. Lerf",
+      "type": "PERSON"
+    },
+    {
+      "text": "Lerf",
+      "type": "PERSON"
+    },
+    {
+      "text": "3. Februar 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Markus",
+      "type": "PERSON"
+    },
+    {
+      "text": "M. Tarantino",
+      "type": "PERSON"
+    },
+    {
+      "text": "5.2.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Feichtinger",
+      "type": "PERSON"
+    },
+    {
+      "text": "Linz",
+      "type": "CITY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 13,
+        "end": 24,
+        "text": "Thomas Lerf",
+        "type": "PERSON"
+      },
+      {
+        "start": 25,
+        "end": 38,
+        "text": "Talstrasse 18",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 40,
+        "end": 44,
+        "text": "4900",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 45,
+        "end": 55,
+        "text": "Langenthal",
+        "type": "CITY"
+      },
+      {
+        "start": 70,
+        "end": 95,
+        "text": "Osteria Porta Romana GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 101,
+        "end": 118,
+        "text": "Massimo Tarantino",
+        "type": "PERSON"
+      },
+      {
+        "start": 119,
+        "end": 133,
+        "text": "Jurastrasse 30",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 134,
+        "end": 138,
+        "text": "4900",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 139,
+        "end": 149,
+        "text": "Langenthal",
+        "type": "CITY"
+      },
+      {
+        "start": 151,
+        "end": 161,
+        "text": "Langenthal",
+        "type": "CITY"
+      },
+      {
+        "start": 163,
+        "end": 178,
+        "text": "28. Januar 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 210,
+        "end": 228,
+        "text": "Markus Feichtinger",
+        "type": "PERSON"
+      },
+      {
+        "start": 249,
+        "end": 258,
+        "text": "Tarantino",
+        "type": "PERSON"
+      },
+      {
+        "start": 265,
+        "end": 283,
+        "text": "Markus Feichtinger",
+        "type": "PERSON"
+      },
+      {
+        "start": 285,
+        "end": 301,
+        "text": "österreichischer",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 329,
+        "end": 346,
+        "text": "31. Dezember 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 406,
+        "end": 422,
+        "text": "15. Februar 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 502,
+        "end": 515,
+        "text": "CHF 900'000.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 626,
+        "end": 641,
+        "text": "CHF 1'042'300.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 673,
+        "end": 685,
+        "text": "CHF 20'846.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 724,
+        "end": 740,
+        "text": "15. Februar 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 776,
+        "end": 784,
+        "text": "Th. Lerf",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 0,
+        "end": 17,
+        "text": "Massimo Tarantino",
+        "type": "PERSON"
+      },
+      {
+        "start": 24,
+        "end": 28,
+        "text": "Lerf",
+        "type": "PERSON"
+      },
+      {
+        "start": 41,
+        "end": 56,
+        "text": "3. Februar 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 131,
+        "end": 137,
+        "text": "Markus",
+        "type": "PERSON"
+      },
+      {
+        "start": 267,
+        "end": 279,
+        "text": "M. Tarantino",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 6,
+        "end": 10,
+        "text": "Lerf",
+        "type": "PERSON"
+      },
+      {
+        "start": 12,
+        "end": 20,
+        "text": "5.2.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 197,
+        "end": 208,
+        "text": "Feichtinger",
+        "type": "PERSON"
+      },
+      {
+        "start": 219,
+        "end": 223,
+        "text": "Linz",
+        "type": "CITY"
+      }
+    ]
+  ]
+}

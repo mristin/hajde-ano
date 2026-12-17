@@ -1,0 +1,182 @@
+{
+  "name": "train-l-099",
+  "description": "Nepalese cook in Grindelwald asks about extending his short-term permit for the summer season, migration, English and German. Written by hand, all data is fictional.",
+  "documents": [
+    "Hello Mr. Studer,\n\nthis is Bishnu Prasad Gurung, cook at Restaurant Bort near Grindelwald. My L permit (number L 3307 6612) ends on 30.04.2025. My boss Mrs. Bhend says she wants me again for summer from 1 June, but she says I must go back to Nepal in May and come again. Is this true? I cannot pay two flights, ticket is more than CHF 1'100.\n\nThank you, Bishnu\n+41 79 902 46 18",
+    "Antwort Beratungsstelle, 03.04.2025: Lieber Herr Gurung, eine Verlängerung oder neue L-Bewilligung beantragt Ihr Arbeitgeber beim Migrationsdienst des Kantons Bern. Ob Sie dazwischen ausreisen müssen, hängt von der Bewilligung ab. Wir rufen Frau Bhend an, wenn Sie einverstanden sind. Freundliche Grüsse, Res Studer"
+  ],
+  "expected": [
+    {
+      "text": "Studer",
+      "type": "PERSON"
+    },
+    {
+      "text": "Bishnu Prasad Gurung",
+      "type": "PERSON"
+    },
+    {
+      "text": "Restaurant Bort",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Grindelwald",
+      "type": "CITY"
+    },
+    {
+      "text": "L 3307 6612",
+      "type": "PERMIT_NUMBER"
+    },
+    {
+      "text": "30.04.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Bhend",
+      "type": "PERSON"
+    },
+    {
+      "text": "1 June",
+      "type": "DATE"
+    },
+    {
+      "text": "Nepal",
+      "type": "COUNTRY"
+    },
+    {
+      "text": "CHF 1'100",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Bishnu",
+      "type": "PERSON"
+    },
+    {
+      "text": "+41 79 902 46 18",
+      "type": "PHONE"
+    },
+    {
+      "text": "03.04.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Gurung",
+      "type": "PERSON"
+    },
+    {
+      "text": "Migrationsdienst des Kantons Bern",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "Res Studer",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 10,
+        "end": 16,
+        "text": "Studer",
+        "type": "PERSON"
+      },
+      {
+        "start": 27,
+        "end": 47,
+        "text": "Bishnu Prasad Gurung",
+        "type": "PERSON"
+      },
+      {
+        "start": 57,
+        "end": 72,
+        "text": "Restaurant Bort",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 78,
+        "end": 89,
+        "text": "Grindelwald",
+        "type": "CITY"
+      },
+      {
+        "start": 111,
+        "end": 122,
+        "text": "L 3307 6612",
+        "type": "PERMIT_NUMBER"
+      },
+      {
+        "start": 132,
+        "end": 142,
+        "text": "30.04.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 157,
+        "end": 162,
+        "text": "Bhend",
+        "type": "PERSON"
+      },
+      {
+        "start": 203,
+        "end": 209,
+        "text": "1 June",
+        "type": "DATE"
+      },
+      {
+        "start": 242,
+        "end": 247,
+        "text": "Nepal",
+        "type": "COUNTRY"
+      },
+      {
+        "start": 331,
+        "end": 340,
+        "text": "CHF 1'100",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 354,
+        "end": 360,
+        "text": "Bishnu",
+        "type": "PERSON"
+      },
+      {
+        "start": 361,
+        "end": 377,
+        "text": "+41 79 902 46 18",
+        "type": "PHONE"
+      }
+    ],
+    [
+      {
+        "start": 25,
+        "end": 35,
+        "text": "03.04.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 49,
+        "end": 55,
+        "text": "Gurung",
+        "type": "PERSON"
+      },
+      {
+        "start": 130,
+        "end": 163,
+        "text": "Migrationsdienst des Kantons Bern",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 246,
+        "end": 251,
+        "text": "Bhend",
+        "type": "PERSON"
+      },
+      {
+        "start": 305,
+        "end": 315,
+        "text": "Res Studer",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

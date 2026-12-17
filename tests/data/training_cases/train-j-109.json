@@ -1,0 +1,201 @@
+{
+  "name": "train-j-109",
+  "description": "WhatsApp of employer-landlady ordering a cleaner out of a room in her house, Mietschutz, Reinigung. Written by hand, all data is fictional.",
+  "documents": [
+    "Ausdruck WhatsApp, Beilage zum Beratungsgesuch an den Mieterverband Bern\nRosalina Dela Cruz Bautista, Jupiterstrasse 41, 3015 Bern\n\n[02.02.26, 20:14] Frau Studer: Liebe Rosalina, da du nicht mehr bei uns putzt, musst du das Zimmer bis Ende Monat räumen.\n[02.02.26, 20:31] Rosalina: Frau Studer ich zahle 700 Fr. Miete jeden Monat, ich habe Mietvertrag bis 30.06.2026 😢\n[02.02.26, 20:35] Frau Studer: Das Zimmer gehört zur Stelle. Mein Mann Ruedi holt am 28. Februar den Schlüssel.\n[02.02.26, 20:40] Rosalina: ich gehe zu Mieterverband\n[03.02.26, 07:02] Frau Studer: Mach was du willst."
+  ],
+  "expected": [
+    {
+      "text": "Mieterverband Bern",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Rosalina Dela Cruz Bautista",
+      "type": "PERSON"
+    },
+    {
+      "text": "Jupiterstrasse 41",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "3015",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Bern",
+      "type": "CITY"
+    },
+    {
+      "text": "02.02.26",
+      "type": "DATE"
+    },
+    {
+      "text": "Studer",
+      "type": "PERSON"
+    },
+    {
+      "text": "Rosalina",
+      "type": "PERSON"
+    },
+    {
+      "text": "700 Fr.",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "30.06.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Ruedi",
+      "type": "PERSON"
+    },
+    {
+      "text": "28. Februar",
+      "type": "DATE"
+    },
+    {
+      "text": "Mieterverband",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "03.02.26",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 54,
+        "end": 72,
+        "text": "Mieterverband Bern",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 73,
+        "end": 100,
+        "text": "Rosalina Dela Cruz Bautista",
+        "type": "PERSON"
+      },
+      {
+        "start": 102,
+        "end": 119,
+        "text": "Jupiterstrasse 41",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 121,
+        "end": 125,
+        "text": "3015",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 126,
+        "end": 130,
+        "text": "Bern",
+        "type": "CITY"
+      },
+      {
+        "start": 133,
+        "end": 141,
+        "text": "02.02.26",
+        "type": "DATE"
+      },
+      {
+        "start": 155,
+        "end": 161,
+        "text": "Studer",
+        "type": "PERSON"
+      },
+      {
+        "start": 169,
+        "end": 177,
+        "text": "Rosalina",
+        "type": "PERSON"
+      },
+      {
+        "start": 255,
+        "end": 263,
+        "text": "02.02.26",
+        "type": "DATE"
+      },
+      {
+        "start": 272,
+        "end": 280,
+        "text": "Rosalina",
+        "type": "PERSON"
+      },
+      {
+        "start": 287,
+        "end": 293,
+        "text": "Studer",
+        "type": "PERSON"
+      },
+      {
+        "start": 304,
+        "end": 311,
+        "text": "700 Fr.",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 356,
+        "end": 366,
+        "text": "30.06.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 370,
+        "end": 378,
+        "text": "02.02.26",
+        "type": "DATE"
+      },
+      {
+        "start": 392,
+        "end": 398,
+        "text": "Studer",
+        "type": "PERSON"
+      },
+      {
+        "start": 440,
+        "end": 445,
+        "text": "Ruedi",
+        "type": "PERSON"
+      },
+      {
+        "start": 454,
+        "end": 465,
+        "text": "28. Februar",
+        "type": "DATE"
+      },
+      {
+        "start": 482,
+        "end": 490,
+        "text": "02.02.26",
+        "type": "DATE"
+      },
+      {
+        "start": 499,
+        "end": 507,
+        "text": "Rosalina",
+        "type": "PERSON"
+      },
+      {
+        "start": 521,
+        "end": 534,
+        "text": "Mieterverband",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 536,
+        "end": 544,
+        "text": "03.02.26",
+        "type": "DATE"
+      },
+      {
+        "start": 558,
+        "end": 564,
+        "text": "Studer",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

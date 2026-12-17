@@ -1,0 +1,194 @@
+{
+  "name": "train-es-0661",
+  "description": "Payment default notice with threat of termination and counsellor note on social assistance, tenancy, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Traducción – carta certificada\n\nTöss Immobilien Treuhand AG\nUntere Briggerstrasse 3, 8406 Winterthur\n\nSra. Yokasta Mercedes Peralta\nRosenstrasse 22\n8400 Winterthur\n\nWinterthur, 7 de abril de 2025\n\nAviso de mora según el art. 257d CO\n\nSeñora Peralta:\nA la fecha tiene alquileres pendientes por un total de CHF 3'420.– (febrero, marzo y abril). Le fijamos un plazo de 30 días a partir de la recepción de esta carta para pagar el importe completo en la cuenta IBAN CH71 0070 0110 0045 9921 3. Si no paga en este plazo, rescindiremos el contrato con un preaviso de 30 días para fin de mes.\n\nAtentamente\nSeraina Hürlimann-Pfister, administración",
+    "Nota, 10.04.2025: la Sra. Peralta perdió horas en la limpieza de oficinas desde enero. Llamé al Sozialdienst der Stadt Winterthur, asistente Sr. Jovanović: pueden asumir la deuda de alquiler si ella pide ayuda esta semana. Cita allí el 14.04.2025. Avisar a la administración por escrito que se está tramitando el pago."
+  ],
+  "expected": [
+    {
+      "text": "Töss Immobilien Treuhand AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Untere Briggerstrasse 3",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "8406",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Winterthur",
+      "type": "CITY"
+    },
+    {
+      "text": "Yokasta Mercedes Peralta",
+      "type": "PERSON"
+    },
+    {
+      "text": "Rosenstrasse 22",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "8400",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "7 de abril de 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Peralta",
+      "type": "PERSON"
+    },
+    {
+      "text": "CHF 3'420.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CH71 0070 0110 0045 9921 3",
+      "type": "IBAN"
+    },
+    {
+      "text": "Seraina Hürlimann-Pfister",
+      "type": "PERSON"
+    },
+    {
+      "text": "10.04.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Sozialdienst der Stadt Winterthur",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "Jovanović",
+      "type": "PERSON"
+    },
+    {
+      "text": "14.04.2025",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 32,
+        "end": 59,
+        "text": "Töss Immobilien Treuhand AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 60,
+        "end": 83,
+        "text": "Untere Briggerstrasse 3",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 85,
+        "end": 89,
+        "text": "8406",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 90,
+        "end": 100,
+        "text": "Winterthur",
+        "type": "CITY"
+      },
+      {
+        "start": 107,
+        "end": 131,
+        "text": "Yokasta Mercedes Peralta",
+        "type": "PERSON"
+      },
+      {
+        "start": 132,
+        "end": 147,
+        "text": "Rosenstrasse 22",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 148,
+        "end": 152,
+        "text": "8400",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 153,
+        "end": 163,
+        "text": "Winterthur",
+        "type": "CITY"
+      },
+      {
+        "start": 165,
+        "end": 175,
+        "text": "Winterthur",
+        "type": "CITY"
+      },
+      {
+        "start": 177,
+        "end": 195,
+        "text": "7 de abril de 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 241,
+        "end": 248,
+        "text": "Peralta",
+        "type": "PERSON"
+      },
+      {
+        "start": 305,
+        "end": 316,
+        "text": "CHF 3'420.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 462,
+        "end": 488,
+        "text": "CH71 0070 0110 0045 9921 3",
+        "type": "IBAN"
+      },
+      {
+        "start": 599,
+        "end": 624,
+        "text": "Seraina Hürlimann-Pfister",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 6,
+        "end": 16,
+        "text": "10.04.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 26,
+        "end": 33,
+        "text": "Peralta",
+        "type": "PERSON"
+      },
+      {
+        "start": 96,
+        "end": 129,
+        "text": "Sozialdienst der Stadt Winterthur",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 145,
+        "end": 154,
+        "text": "Jovanović",
+        "type": "PERSON"
+      },
+      {
+        "start": 236,
+        "end": 246,
+        "text": "14.04.2025",
+        "type": "DATE"
+      }
+    ]
+  ]
+}

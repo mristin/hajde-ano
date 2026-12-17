@@ -1,0 +1,115 @@
+{
+  "name": "train-j-138",
+  "description": "SMS about deducting utility arrears for a caretaker flat from wages, Albanian words, Reinigung. Written by hand, all data is fictional.",
+  "documents": [
+    "SMS 14.01.2026, 17:22, Hr. Zogg (Zogg Hauswartungen AG)\nHallo Shpresa, ab Februar ziehe ich Fr. 300.– monatlich vom Lohn ab für die Nebenkosten-Nachzahlung der Wohnung Feldeggstrasse 8 in Rapperswil. Gruss M. Zogg\n\nAntwort 14.01.2026, 20:05\nHerr Zogg, ich verstehe nicht, nebenkosten ich habe schon bezahlt, akonto jeden monat. Ich will Abrechnung sehen. Ju lutem (bitte) nicht von Lohn nehmen, ich habe 2 Kinder. Shpresa Hoxhaj"
+  ],
+  "expected": [
+    {
+      "text": "14.01.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Zogg",
+      "type": "PERSON"
+    },
+    {
+      "text": "Zogg Hauswartungen AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Shpresa",
+      "type": "PERSON"
+    },
+    {
+      "text": "Fr. 300.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Feldeggstrasse 8",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "Rapperswil",
+      "type": "CITY"
+    },
+    {
+      "text": "M. Zogg",
+      "type": "PERSON"
+    },
+    {
+      "text": "Shpresa Hoxhaj",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 4,
+        "end": 14,
+        "text": "14.01.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 27,
+        "end": 31,
+        "text": "Zogg",
+        "type": "PERSON"
+      },
+      {
+        "start": 33,
+        "end": 54,
+        "text": "Zogg Hauswartungen AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 62,
+        "end": 69,
+        "text": "Shpresa",
+        "type": "PERSON"
+      },
+      {
+        "start": 92,
+        "end": 101,
+        "text": "Fr. 300.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 168,
+        "end": 184,
+        "text": "Feldeggstrasse 8",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 188,
+        "end": 198,
+        "text": "Rapperswil",
+        "type": "CITY"
+      },
+      {
+        "start": 206,
+        "end": 213,
+        "text": "M. Zogg",
+        "type": "PERSON"
+      },
+      {
+        "start": 223,
+        "end": 233,
+        "text": "14.01.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 246,
+        "end": 250,
+        "text": "Zogg",
+        "type": "PERSON"
+      },
+      {
+        "start": 414,
+        "end": 428,
+        "text": "Shpresa Hoxhaj",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

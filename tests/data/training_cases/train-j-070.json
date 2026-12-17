@@ -1,0 +1,113 @@
+{
+  "name": "train-j-070",
+  "description": "Short e-mail, employer asks union whether a B permit holder may be moved to another canton. Written by hand, all data is fictional.",
+  "documents": [
+    "Von: m.zuercher@seetal-logistik.ch\nBetreff: Versetzung Mitarbeiter\n\nGuten Tag\nWir möchten Herrn Kebede Alemu (Ausweis B, Nr. B 2287 6015) per 1.9.2025 von unserem Lager in Hochdorf nach Rotkreuz versetzen. Braucht er dafür eine neue Bewilligung vom Amt für Migration Zug? Er wohnt weiterhin in Luzern.\nBesten Dank\nMartina Zürcher, HR, Seetal Logistik AG"
+  ],
+  "expected": [
+    {
+      "text": "m.zuercher@seetal-logistik.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "Kebede Alemu",
+      "type": "PERSON"
+    },
+    {
+      "text": "B 2287 6015",
+      "type": "PERMIT_NUMBER"
+    },
+    {
+      "text": "1.9.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Hochdorf",
+      "type": "CITY"
+    },
+    {
+      "text": "Rotkreuz",
+      "type": "CITY"
+    },
+    {
+      "text": "Amt für Migration Zug",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "Luzern",
+      "type": "CITY"
+    },
+    {
+      "text": "Martina Zürcher",
+      "type": "PERSON"
+    },
+    {
+      "text": "Seetal Logistik AG",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 5,
+        "end": 34,
+        "text": "m.zuercher@seetal-logistik.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 96,
+        "end": 108,
+        "text": "Kebede Alemu",
+        "type": "PERSON"
+      },
+      {
+        "start": 125,
+        "end": 136,
+        "text": "B 2287 6015",
+        "type": "PERMIT_NUMBER"
+      },
+      {
+        "start": 142,
+        "end": 150,
+        "text": "1.9.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 172,
+        "end": 180,
+        "text": "Hochdorf",
+        "type": "CITY"
+      },
+      {
+        "start": 186,
+        "end": 194,
+        "text": "Rotkreuz",
+        "type": "CITY"
+      },
+      {
+        "start": 249,
+        "end": 270,
+        "text": "Amt für Migration Zug",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 294,
+        "end": 300,
+        "text": "Luzern",
+        "type": "CITY"
+      },
+      {
+        "start": 314,
+        "end": 329,
+        "text": "Martina Zürcher",
+        "type": "PERSON"
+      },
+      {
+        "start": 335,
+        "end": 353,
+        "text": "Seetal Logistik AG",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "name": "train-g-096-ch",
+  "description": "Very short e-mail from a worker to his supervisor at an airport fuel logistics firm requesting overtime statement, Logistik. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "Guten Tag Herr Bärtschi\n\nBitte senden Sie mir die Überstundenabrechnung 2025. Laut meiner Liste habe ich 94 Stunden. Danke.\n\nPatricio Mendes\nTankwagenfahrer, Jetfuel Supply AG, Personalnr. 1083"
+  ],
+  "expected": [
+    {
+      "text": "Bärtschi",
+      "type": "PERSON"
+    },
+    {
+      "text": "Patricio Mendes",
+      "type": "PERSON"
+    },
+    {
+      "text": "Jetfuel Supply AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "1083",
+      "type": "CUSTOMER_NUMBER"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 15,
+        "end": 23,
+        "text": "Bärtschi",
+        "type": "PERSON"
+      },
+      {
+        "start": 125,
+        "end": 140,
+        "text": "Patricio Mendes",
+        "type": "PERSON"
+      },
+      {
+        "start": 158,
+        "end": 175,
+        "text": "Jetfuel Supply AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 189,
+        "end": 193,
+        "text": "1083",
+        "type": "CUSTOMER_NUMBER"
+      }
+    ]
+  ]
+}

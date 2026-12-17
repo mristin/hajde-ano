@@ -1,0 +1,179 @@
+{
+  "name": "test-es-006",
+  "description": "Conciliation request for unpaid overtime and holidays of a bartender, Gastro, Spanish translation. Written by hand, all data is fictional.",
+  "documents": [
+    "Traducción – Solicitud de conciliación\n\nA la Schlichtungsbehörde Basel-Stadt\n\nDemandante: Sr. Gonzalo Iturriaga Peña, nacido el 03.09.1991, Feldbergstrasse 88, 4057 Basel, representado por Sindicato Unia Nordwestschweiz\n\nDemandada: Bar Rheinkiesel GmbH, Unterer Rheinweg 46, 4058 Basel\n\nPretensiones:\n1. Pago de CHF 6'212.40 brutos por 268 horas extra no compensadas en el período del 1.4.2023 al 31.3.2024.\n2. Pago de CHF 1'905.– por 11 días de vacaciones no disfrutadas.\n\nFundamentación: El demandante trabajó como barman, con turnos regulares hasta las 3 de la madrugada. La demandada no llevó un registro de horas. El demandante presenta su propio registro y capturas del grupo de WhatsApp del personal.\n\nBasilea, 14 de mayo de 2024"
+  ],
+  "expected": [
+    {
+      "text": "Schlichtungsbehörde Basel-Stadt",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "Gonzalo Iturriaga Peña",
+      "type": "PERSON"
+    },
+    {
+      "text": "03.09.1991",
+      "type": "DATE_OF_BIRTH"
+    },
+    {
+      "text": "Feldbergstrasse 88",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "4057",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Basel",
+      "type": "CITY"
+    },
+    {
+      "text": "Sindicato Unia Nordwestschweiz",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Bar Rheinkiesel GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Unterer Rheinweg 46",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "4058",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "CHF 6'212.40",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "1.4.2023",
+      "type": "DATE"
+    },
+    {
+      "text": "31.3.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 1'905.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Basilea",
+      "type": "CITY"
+    },
+    {
+      "text": "14 de mayo de 2024",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 45,
+        "end": 76,
+        "text": "Schlichtungsbehörde Basel-Stadt",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 94,
+        "end": 116,
+        "text": "Gonzalo Iturriaga Peña",
+        "type": "PERSON"
+      },
+      {
+        "start": 128,
+        "end": 138,
+        "text": "03.09.1991",
+        "type": "DATE_OF_BIRTH"
+      },
+      {
+        "start": 140,
+        "end": 158,
+        "text": "Feldbergstrasse 88",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 160,
+        "end": 164,
+        "text": "4057",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 165,
+        "end": 170,
+        "text": "Basel",
+        "type": "CITY"
+      },
+      {
+        "start": 189,
+        "end": 219,
+        "text": "Sindicato Unia Nordwestschweiz",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 232,
+        "end": 252,
+        "text": "Bar Rheinkiesel GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 254,
+        "end": 273,
+        "text": "Unterer Rheinweg 46",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 275,
+        "end": 279,
+        "text": "4058",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 280,
+        "end": 285,
+        "text": "Basel",
+        "type": "CITY"
+      },
+      {
+        "start": 312,
+        "end": 324,
+        "text": "CHF 6'212.40",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 385,
+        "end": 393,
+        "text": "1.4.2023",
+        "type": "DATE"
+      },
+      {
+        "start": 397,
+        "end": 406,
+        "text": "31.3.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 419,
+        "end": 430,
+        "text": "CHF 1'905.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 709,
+        "end": 716,
+        "text": "Basilea",
+        "type": "CITY"
+      },
+      {
+        "start": 718,
+        "end": 736,
+        "text": "14 de mayo de 2024",
+        "type": "DATE"
+      }
+    ]
+  ]
+}

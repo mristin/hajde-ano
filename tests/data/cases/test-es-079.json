@@ -1,0 +1,173 @@
+{
+  "name": "test-es-079",
+  "description": "Cleaner sent by temp agency to private households, agency fee and travel, Reinigung, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Ficha de consulta – Punto de Encuentro Latino Lucerna, servicio de asesoramiento\n\nFecha: 05.08.2024\nPersona: Sra. Johanna Guerrero Lima, argentina con pasaporte italiano, permiso L.\nN.º de permiso: L-LU-2024-55821\n\nLa Sra. Guerrero está contratada por la agencia de trabajo temporal Heimglanz Personal AG, que la envía a limpiar casas particulares en Horw, Ebikon y Meggen. Le pagan CHF 24.– la hora trabajada en cada casa, pero no los traslados ni el billete de bus (abono de CHF 87.– al mes). La agencia le cobró además CHF 250.– de «tasa de inscripción».\n\nInformación dada: la Ley sobre el servicio del empleo prohíbe cobrar tasas a la persona trabajadora. Escribir a la agencia y, si no responde, al Amt für Wirtschaft und Arbeit de Lucerna."
+  ],
+  "expected": [
+    {
+      "text": "Punto de Encuentro Latino Lucerna",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "05.08.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Johanna Guerrero Lima",
+      "type": "PERSON"
+    },
+    {
+      "text": "argentina",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "italiano",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "L-LU-2024-55821",
+      "type": "PERMIT_NUMBER"
+    },
+    {
+      "text": "Guerrero",
+      "type": "PERSON"
+    },
+    {
+      "text": "Heimglanz Personal AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Horw",
+      "type": "CITY"
+    },
+    {
+      "text": "Ebikon",
+      "type": "CITY"
+    },
+    {
+      "text": "Meggen",
+      "type": "CITY"
+    },
+    {
+      "text": "CHF 24.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 87.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 250.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Amt für Wirtschaft und Arbeit",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "Lucerna",
+      "type": "CITY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 20,
+        "end": 53,
+        "text": "Punto de Encuentro Latino Lucerna",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 89,
+        "end": 99,
+        "text": "05.08.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 114,
+        "end": 135,
+        "text": "Johanna Guerrero Lima",
+        "type": "PERSON"
+      },
+      {
+        "start": 137,
+        "end": 146,
+        "text": "argentina",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 161,
+        "end": 169,
+        "text": "italiano",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 198,
+        "end": 213,
+        "text": "L-LU-2024-55821",
+        "type": "PERMIT_NUMBER"
+      },
+      {
+        "start": 223,
+        "end": 231,
+        "text": "Guerrero",
+        "type": "PERSON"
+      },
+      {
+        "start": 283,
+        "end": 304,
+        "text": "Heimglanz Personal AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 351,
+        "end": 355,
+        "text": "Horw",
+        "type": "CITY"
+      },
+      {
+        "start": 357,
+        "end": 363,
+        "text": "Ebikon",
+        "type": "CITY"
+      },
+      {
+        "start": 366,
+        "end": 372,
+        "text": "Meggen",
+        "type": "CITY"
+      },
+      {
+        "start": 383,
+        "end": 391,
+        "text": "CHF 24.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 477,
+        "end": 485,
+        "text": "CHF 87.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 522,
+        "end": 531,
+        "text": "CHF 250.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 704,
+        "end": 733,
+        "text": "Amt für Wirtschaft und Arbeit",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 737,
+        "end": 744,
+        "text": "Lucerna",
+        "type": "CITY"
+      }
+    ]
+  ]
+}

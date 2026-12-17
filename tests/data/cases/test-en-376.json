@@ -1,0 +1,53 @@
+{
+  "name": "test-en-376",
+  "description": "Foreman's group message about early departure and helmet rule, very short, construction, English. Written by hand, all data is fictional.",
+  "documents": [
+    "Team: tomorrow 05:30 at the depot in Littau, bus leaves 05:45 to the site in Engelberg. Bring helmet. No helmet = no work, no pay. – Marco Zgraggen, Titlis Hochbau AG"
+  ],
+  "expected": [
+    {
+      "text": "Littau",
+      "type": "CITY"
+    },
+    {
+      "text": "Engelberg",
+      "type": "CITY"
+    },
+    {
+      "text": "Marco Zgraggen",
+      "type": "PERSON"
+    },
+    {
+      "text": "Titlis Hochbau AG",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 37,
+        "end": 43,
+        "text": "Littau",
+        "type": "CITY"
+      },
+      {
+        "start": 77,
+        "end": 86,
+        "text": "Engelberg",
+        "type": "CITY"
+      },
+      {
+        "start": 133,
+        "end": 147,
+        "text": "Marco Zgraggen",
+        "type": "PERSON"
+      },
+      {
+        "start": 149,
+        "end": 166,
+        "text": "Titlis Hochbau AG",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

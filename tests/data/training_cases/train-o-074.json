@@ -1,0 +1,93 @@
+{
+  "name": "train-o-074",
+  "description": "Italian-language SMS of a waiter in Ticino about rent deducted for a shared flat, Gastro, Italian. Written by hand, all data is fictional.",
+  "documents": [
+    "Buongiorno sig.ra Bernasconi, sono Matteo Quadranti, cameriere al Grotto del Pozzo a Morcote. Il padrone ci trattiene 750 fr. al mese per la camera in un appartamento con altri tre colleghi, più 90 fr. per luce e gas. Non abbiamo nessun contratto. Posso passare all'OCST di Lugano lunedì? Grazie"
+  ],
+  "expected": [
+    {
+      "text": "Bernasconi",
+      "type": "PERSON"
+    },
+    {
+      "text": "Matteo Quadranti",
+      "type": "PERSON"
+    },
+    {
+      "text": "Grotto del Pozzo",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Morcote",
+      "type": "CITY"
+    },
+    {
+      "text": "750 fr.",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "90 fr.",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "OCST",
+      "type": "ORG_ABBREVIATION"
+    },
+    {
+      "text": "Lugano",
+      "type": "CITY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 18,
+        "end": 28,
+        "text": "Bernasconi",
+        "type": "PERSON"
+      },
+      {
+        "start": 35,
+        "end": 51,
+        "text": "Matteo Quadranti",
+        "type": "PERSON"
+      },
+      {
+        "start": 66,
+        "end": 82,
+        "text": "Grotto del Pozzo",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 85,
+        "end": 92,
+        "text": "Morcote",
+        "type": "CITY"
+      },
+      {
+        "start": 118,
+        "end": 125,
+        "text": "750 fr.",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 195,
+        "end": 201,
+        "text": "90 fr.",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 266,
+        "end": 270,
+        "text": "OCST",
+        "type": "ORG_ABBREVIATION"
+      },
+      {
+        "start": 274,
+        "end": 280,
+        "text": "Lugano",
+        "type": "CITY"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,148 @@
+{
+  "name": "train-es-0018",
+  "description": "Two e-mails on a contested dismissal and overtime in a hotel bar, Gastro, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "De: m.ugarte@protonmail.com\nPara: hr@laketower-hotel.ch\nFecha: 10.06.2024\n\nEstimada Sra. Odermatt:\n\nRecibí ayer la carta de despido con efecto inmediato. No estoy de acuerdo: nunca recibí ningún aviso. Además, todavía me deben 74 horas extra de mayo y junio. Le ruego me envíe el cálculo del saldo final.\n\nMaite Ugarte Arrieta",
+    "De: hr@laketower-hotel.ch\nPara: m.ugarte@protonmail.com\nFecha: 12.06.2024\n\nSra. Ugarte, el despido inmediato se debe a que usted abandonó el bar durante el turno del 07.06.2024. Las horas extra se pagan con el saldo final del 25.06.2024, en total CHF 2'109.–.\n\nSaludos\nPriska Odermatt, Laketower Hotel Brunnen"
+  ],
+  "expected": [
+    {
+      "text": "m.ugarte@protonmail.com",
+      "type": "EMAIL"
+    },
+    {
+      "text": "hr@laketower-hotel.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "10.06.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Odermatt",
+      "type": "PERSON"
+    },
+    {
+      "text": "Maite Ugarte Arrieta",
+      "type": "PERSON"
+    },
+    {
+      "text": "12.06.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Ugarte",
+      "type": "PERSON"
+    },
+    {
+      "text": "07.06.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "25.06.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 2'109.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Priska Odermatt",
+      "type": "PERSON"
+    },
+    {
+      "text": "Laketower Hotel Brunnen",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 4,
+        "end": 27,
+        "text": "m.ugarte@protonmail.com",
+        "type": "EMAIL"
+      },
+      {
+        "start": 34,
+        "end": 55,
+        "text": "hr@laketower-hotel.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 63,
+        "end": 73,
+        "text": "10.06.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 89,
+        "end": 97,
+        "text": "Odermatt",
+        "type": "PERSON"
+      },
+      {
+        "start": 306,
+        "end": 326,
+        "text": "Maite Ugarte Arrieta",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 4,
+        "end": 25,
+        "text": "hr@laketower-hotel.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 32,
+        "end": 55,
+        "text": "m.ugarte@protonmail.com",
+        "type": "EMAIL"
+      },
+      {
+        "start": 63,
+        "end": 73,
+        "text": "12.06.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 80,
+        "end": 86,
+        "text": "Ugarte",
+        "type": "PERSON"
+      },
+      {
+        "start": 166,
+        "end": 176,
+        "text": "07.06.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 226,
+        "end": 236,
+        "text": "25.06.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 247,
+        "end": 258,
+        "text": "CHF 2'109.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 269,
+        "end": 284,
+        "text": "Priska Odermatt",
+        "type": "PERSON"
+      },
+      {
+        "start": 286,
+        "end": 309,
+        "text": "Laketower Hotel Brunnen",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

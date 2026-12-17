@@ -1,0 +1,113 @@
+{
+  "name": "test-es-346",
+  "description": "Household employer simplified procedure: carer asks for payslips and social insurance registration, domestic work, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Estimado Sr. Morales-Brunner:\n\nsoy Nidia Sotomayor, trabajo en su casa en Muttenz los lunes y jueves desde el 7 de octubre de 2024, limpieza y compañía para su madre. Hasta ahora me paga en efectivo, 28 francos la hora, sin recibo.\n\nNecesito recibos de salario para renovar mi permiso en el Amt für Migration und Bürgerrecht Basel-Landschaft. También me dijeron que usted me puede inscribir por el procedimiento simplificado en la SVA Basel-Landschaft, es muy fácil por internet en www.sva-bl.ch.\n\n¿Lo podríamos hacer este mes? Muchas gracias.\n\nNidia\n079 840 26 15"
+  ],
+  "expected": [
+    {
+      "text": "Morales-Brunner",
+      "type": "PERSON"
+    },
+    {
+      "text": "Nidia Sotomayor",
+      "type": "PERSON"
+    },
+    {
+      "text": "Muttenz",
+      "type": "CITY"
+    },
+    {
+      "text": "7 de octubre de 2024",
+      "type": "DATE"
+    },
+    {
+      "text": "28 francos",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Amt für Migration und Bürgerrecht Basel-Landschaft",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "SVA Basel-Landschaft",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "www.sva-bl.ch",
+      "type": "URL"
+    },
+    {
+      "text": "Nidia",
+      "type": "PERSON"
+    },
+    {
+      "text": "079 840 26 15",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 13,
+        "end": 28,
+        "text": "Morales-Brunner",
+        "type": "PERSON"
+      },
+      {
+        "start": 35,
+        "end": 50,
+        "text": "Nidia Sotomayor",
+        "type": "PERSON"
+      },
+      {
+        "start": 74,
+        "end": 81,
+        "text": "Muttenz",
+        "type": "CITY"
+      },
+      {
+        "start": 110,
+        "end": 130,
+        "text": "7 de octubre de 2024",
+        "type": "DATE"
+      },
+      {
+        "start": 200,
+        "end": 210,
+        "text": "28 francos",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 291,
+        "end": 341,
+        "text": "Amt für Migration und Bürgerrecht Basel-Landschaft",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 431,
+        "end": 451,
+        "text": "SVA Basel-Landschaft",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 482,
+        "end": 495,
+        "text": "www.sva-bl.ch",
+        "type": "URL"
+      },
+      {
+        "start": 545,
+        "end": 550,
+        "text": "Nidia",
+        "type": "PERSON"
+      },
+      {
+        "start": 551,
+        "end": 564,
+        "text": "079 840 26 15",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

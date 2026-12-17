@@ -1,0 +1,210 @@
+{
+  "name": "train-i-078",
+  "description": "Debt collection by a hotel for staff room rent arrears, with advice note, French, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "COMMANDEMENT DE PAYER – Poursuite no 25-118407\nOffice des poursuites du district de l'Ouest lausannois\n\nCréancier: Hôtel-Restaurant de l'Etoile Renens Sàrl, Rue de Lausanne 25, 1020 Renens\nDébiteur: M. Abdelkader Ouardi, Rue de Lausanne 25, chambre 7, 1020 Renens\n\nTitre de la créance: loyers chambre de personnel juin à septembre 2025\nMontant: CHF 2'160.– avec intérêts à 5 % dès le 1er octobre 2025\nFrais de commandement: CHF 73.30\n\nNotifié le 21.10.2025",
+    "Note CSP Renens 23.10.2025: M. Ouardi a fait opposition au guichet le 22.10. Selon lui, le loyer a été retenu sur son salaire chaque mois (fiches à apporter). L'hôtel lui doit au contraire son salaire de septembre, CHF 3'480.– brut. Contacter M. Fernand Gavillet (gérant)."
+  ],
+  "expected": [
+    {
+      "text": "25-118407",
+      "type": "DEBT_COLLECTION_REF"
+    },
+    {
+      "text": "Office des poursuites du district de l'Ouest lausannois",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "Hôtel-Restaurant de l'Etoile Renens Sàrl",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Rue de Lausanne 25",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "1020",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Renens",
+      "type": "CITY"
+    },
+    {
+      "text": "Abdelkader Ouardi",
+      "type": "PERSON"
+    },
+    {
+      "text": "CHF 2'160.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "1er octobre 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 73.30",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "21.10.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "CSP",
+      "type": "ORG_ABBREVIATION"
+    },
+    {
+      "text": "23.10.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Ouardi",
+      "type": "PERSON"
+    },
+    {
+      "text": "22.10.",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 3'480.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Fernand Gavillet",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 37,
+        "end": 46,
+        "text": "25-118407",
+        "type": "DEBT_COLLECTION_REF"
+      },
+      {
+        "start": 47,
+        "end": 102,
+        "text": "Office des poursuites du district de l'Ouest lausannois",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 115,
+        "end": 155,
+        "text": "Hôtel-Restaurant de l'Etoile Renens Sàrl",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 157,
+        "end": 175,
+        "text": "Rue de Lausanne 25",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 177,
+        "end": 181,
+        "text": "1020",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 182,
+        "end": 188,
+        "text": "Renens",
+        "type": "CITY"
+      },
+      {
+        "start": 202,
+        "end": 219,
+        "text": "Abdelkader Ouardi",
+        "type": "PERSON"
+      },
+      {
+        "start": 221,
+        "end": 239,
+        "text": "Rue de Lausanne 25",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 252,
+        "end": 256,
+        "text": "1020",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 257,
+        "end": 263,
+        "text": "Renens",
+        "type": "CITY"
+      },
+      {
+        "start": 345,
+        "end": 356,
+        "text": "CHF 2'160.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 384,
+        "end": 400,
+        "text": "1er octobre 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 424,
+        "end": 433,
+        "text": "CHF 73.30",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 446,
+        "end": 456,
+        "text": "21.10.2025",
+        "type": "DATE"
+      }
+    ],
+    [
+      {
+        "start": 5,
+        "end": 8,
+        "text": "CSP",
+        "type": "ORG_ABBREVIATION"
+      },
+      {
+        "start": 9,
+        "end": 15,
+        "text": "Renens",
+        "type": "CITY"
+      },
+      {
+        "start": 16,
+        "end": 26,
+        "text": "23.10.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 31,
+        "end": 37,
+        "text": "Ouardi",
+        "type": "PERSON"
+      },
+      {
+        "start": 70,
+        "end": 76,
+        "text": "22.10.",
+        "type": "DATE"
+      },
+      {
+        "start": 215,
+        "end": 226,
+        "text": "CHF 3'480.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 246,
+        "end": 262,
+        "text": "Fernand Gavillet",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

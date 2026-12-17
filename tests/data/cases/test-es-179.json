@@ -1,0 +1,103 @@
+{
+  "name": "test-es-179",
+  "description": "Letter of a cook complaining that his landlord and boss enters his room, Neuchâtel, Gastro, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Monsieur Jeanneret:\n\nLe escribo en español porque mi francés no alcanza para esto; mi hija se lo traduce si hace falta.\n\nDesde que alquilo la habitación en su casa, Chemin des Prés 5, 2206 Les Geneveys-sur-Coffrane, usted entra cuando yo no estoy. El 17 de mayo encontré mis cajones abiertos y el 21 de mayo usted estaba en la habitación cuando volví del turno. Pago CHF 500.– por mes y tengo derecho a que nadie entre sin avisar, salvo en una emergencia.\n\nLe pido que me devuelva la segunda llave o que me avise siempre 24 horas antes.\n\nEleuterio Arce Zambrana\ncocinero, Auberge de la Combe Sàrl"
+  ],
+  "expected": [
+    {
+      "text": "Jeanneret",
+      "type": "PERSON"
+    },
+    {
+      "text": "Chemin des Prés 5",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "2206",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Les Geneveys-sur-Coffrane",
+      "type": "CITY"
+    },
+    {
+      "text": "17 de mayo",
+      "type": "DATE"
+    },
+    {
+      "text": "21 de mayo",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 500.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Eleuterio Arce Zambrana",
+      "type": "PERSON"
+    },
+    {
+      "text": "Auberge de la Combe Sàrl",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 9,
+        "end": 18,
+        "text": "Jeanneret",
+        "type": "PERSON"
+      },
+      {
+        "start": 165,
+        "end": 182,
+        "text": "Chemin des Prés 5",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 184,
+        "end": 188,
+        "text": "2206",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 189,
+        "end": 214,
+        "text": "Les Geneveys-sur-Coffrane",
+        "type": "CITY"
+      },
+      {
+        "start": 251,
+        "end": 261,
+        "text": "17 de mayo",
+        "type": "DATE"
+      },
+      {
+        "start": 297,
+        "end": 307,
+        "text": "21 de mayo",
+        "type": "DATE"
+      },
+      {
+        "start": 367,
+        "end": 376,
+        "text": "CHF 500.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 538,
+        "end": 561,
+        "text": "Eleuterio Arce Zambrana",
+        "type": "PERSON"
+      },
+      {
+        "start": 572,
+        "end": 596,
+        "text": "Auberge de la Combe Sàrl",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

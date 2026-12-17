@@ -1,0 +1,79 @@
+{
+  "name": "train-es-0163",
+  "description": "Very short chat about a missing key deposit for a driver's room, Spanish, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "Nelson: buenas don Ruedi, ya entregue la llave del cuarto ayer, cuando me devuelven los 200 fr. de la llave?\nRuedi Gisler: hola nelson, primero hay q ver si falta algo. te aviso la semana q viene\nNelson: ok gracias, mi IBAN es CH71 0076 1016 0287 3349 0"
+  ],
+  "expected": [
+    {
+      "text": "Nelson",
+      "type": "PERSON"
+    },
+    {
+      "text": "nelson",
+      "type": "PERSON"
+    },
+    {
+      "text": "Ruedi",
+      "type": "PERSON"
+    },
+    {
+      "text": "Ruedi Gisler",
+      "type": "PERSON"
+    },
+    {
+      "text": "200 fr.",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CH71 0076 1016 0287 3349 0",
+      "type": "IBAN"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 6,
+        "text": "Nelson",
+        "type": "PERSON"
+      },
+      {
+        "start": 19,
+        "end": 24,
+        "text": "Ruedi",
+        "type": "PERSON"
+      },
+      {
+        "start": 88,
+        "end": 95,
+        "text": "200 fr.",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 109,
+        "end": 121,
+        "text": "Ruedi Gisler",
+        "type": "PERSON"
+      },
+      {
+        "start": 128,
+        "end": 134,
+        "text": "nelson",
+        "type": "PERSON"
+      },
+      {
+        "start": 196,
+        "end": 202,
+        "text": "Nelson",
+        "type": "PERSON"
+      },
+      {
+        "start": 227,
+        "end": 253,
+        "text": "CH71 0076 1016 0287 3349 0",
+        "type": "IBAN"
+      }
+    ]
+  ]
+}

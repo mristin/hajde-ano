@@ -1,0 +1,155 @@
+{
+  "name": "train-n-168-ch",
+  "description": "Three documents: tenant's complaint, landlord's refusal, union note on mould and rent reduction claim, Reinigung. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "Liebe Frau Achermann\nIch schreibe wegen dem Schimmel im Bad und Schlafzimmer, Wohnung Grabenstrasse 6 in Zug. Ich habe schon im September gesagt. Jetzt ist schlimmer. Bitte Fachmann schicken.\nGrüsse\nAylin Dogru",
+    "Frau Dogru\nDer Schimmel kommt von falschem Lüften. Sie trocknen Wäsche in der Wohnung. Wir zahlen keine Sanierung. Ihre Miete von CHF 1'290.– bleibt.\nBrigitte Achermann\nLiegenschaftsverwaltung PuraClean Zentralschweiz AG",
+    "Notiz Unia Zug, 14.01.2025, Sachbearbeiter Kaspar Fässler\nFrau Aylin Dogru (Reinigerin bei PuraClean, Wohnung vom Arbeitgeber gemietet). Kein Tumbler in der Liegenschaft, Waschküche abgeschlossen: Wäschetrocknen in der Wohnung ist zwangsläufig. Gutachten anfordern. Herabsetzung ab Meldung im September (Datum klären), Rückforderung zu viel bezahlter Miete. Telefon 079 820 33 51."
+  ],
+  "expected": [
+    {
+      "text": "Achermann",
+      "type": "PERSON"
+    },
+    {
+      "text": "Grabenstrasse 6",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "Zug",
+      "type": "CITY"
+    },
+    {
+      "text": "Aylin Dogru",
+      "type": "PERSON"
+    },
+    {
+      "text": "Dogru",
+      "type": "PERSON"
+    },
+    {
+      "text": "CHF 1'290.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Brigitte Achermann",
+      "type": "PERSON"
+    },
+    {
+      "text": "PuraClean Zentralschweiz AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Unia Zug",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "14.01.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Kaspar Fässler",
+      "type": "PERSON"
+    },
+    {
+      "text": "PuraClean",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "079 820 33 51",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 11,
+        "end": 20,
+        "text": "Achermann",
+        "type": "PERSON"
+      },
+      {
+        "start": 86,
+        "end": 101,
+        "text": "Grabenstrasse 6",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 105,
+        "end": 108,
+        "text": "Zug",
+        "type": "CITY"
+      },
+      {
+        "start": 199,
+        "end": 210,
+        "text": "Aylin Dogru",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 5,
+        "end": 10,
+        "text": "Dogru",
+        "type": "PERSON"
+      },
+      {
+        "start": 130,
+        "end": 141,
+        "text": "CHF 1'290.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 150,
+        "end": 168,
+        "text": "Brigitte Achermann",
+        "type": "PERSON"
+      },
+      {
+        "start": 193,
+        "end": 220,
+        "text": "PuraClean Zentralschweiz AG",
+        "type": "ORGANIZATION"
+      }
+    ],
+    [
+      {
+        "start": 6,
+        "end": 14,
+        "text": "Unia Zug",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 16,
+        "end": 26,
+        "text": "14.01.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 43,
+        "end": 57,
+        "text": "Kaspar Fässler",
+        "type": "PERSON"
+      },
+      {
+        "start": 63,
+        "end": 74,
+        "text": "Aylin Dogru",
+        "type": "PERSON"
+      },
+      {
+        "start": 91,
+        "end": 100,
+        "text": "PuraClean",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 366,
+        "end": 379,
+        "text": "079 820 33 51",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

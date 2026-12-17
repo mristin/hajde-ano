@@ -1,0 +1,185 @@
+{
+  "name": "train-a-006",
+  "description": "Deposit of staff flat not returned after job ended, cleaner, Reinigung. Written by hand, all data is fictional.",
+  "documents": [
+    "[WhatsApp, 03.02.25, 18:42] Valbona: Grüezi Frau Brunner, hier ist Valbona Krasniqi, Sie haben mir die Nummer bei der Mieterberatung gegeben\n[03.02.25, 18:43] Valbona: Ich habe bis Dezember bei Sauber & Co Frauenfeld gearbeitet und in der Wohnung von der Firma gewohnt, Zürcherstrasse 88\n[03.02.25, 18:45] Valbona: Ich habe 1500 Kaution bezahlt bar an Herr Egli. Jetzt sagt er die Wohnung war schmutzig und er gibt nix zurück\n[03.02.25, 19:10] Brunner: Guten Abend Frau Krasniqi. Haben Sie eine Quittung für die Kaution? Und gab es ein Abnahmeprotokoll beim Auszug?\n[03.02.25, 19:22] Valbona: quittung ja, foto schicke ich. protokoll nein, egli hat nur geschaut und gesagt ok tschüss\n[03.02.25, 19:23] Valbona: [Foto]\n[03.02.25, 19:30] Brunner: Danke. Die Kaution hätte auf ein Sperrkonto gehört. Kommen Sie am Donnerstag um 14 Uhr vorbei, wir schreiben zusammen an Sauber & Co."
+  ],
+  "expected": [
+    {
+      "text": "03.02.25",
+      "type": "DATE"
+    },
+    {
+      "text": "Valbona",
+      "type": "PERSON"
+    },
+    {
+      "text": "Brunner",
+      "type": "PERSON"
+    },
+    {
+      "text": "Valbona Krasniqi",
+      "type": "PERSON"
+    },
+    {
+      "text": "Sauber & Co Frauenfeld",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Zürcherstrasse 88",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "Egli",
+      "type": "PERSON"
+    },
+    {
+      "text": "Krasniqi",
+      "type": "PERSON"
+    },
+    {
+      "text": "egli",
+      "type": "PERSON"
+    },
+    {
+      "text": "Sauber & Co",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 11,
+        "end": 19,
+        "text": "03.02.25",
+        "type": "DATE"
+      },
+      {
+        "start": 28,
+        "end": 35,
+        "text": "Valbona",
+        "type": "PERSON"
+      },
+      {
+        "start": 49,
+        "end": 56,
+        "text": "Brunner",
+        "type": "PERSON"
+      },
+      {
+        "start": 67,
+        "end": 83,
+        "text": "Valbona Krasniqi",
+        "type": "PERSON"
+      },
+      {
+        "start": 142,
+        "end": 150,
+        "text": "03.02.25",
+        "type": "DATE"
+      },
+      {
+        "start": 159,
+        "end": 166,
+        "text": "Valbona",
+        "type": "PERSON"
+      },
+      {
+        "start": 194,
+        "end": 216,
+        "text": "Sauber & Co Frauenfeld",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 270,
+        "end": 287,
+        "text": "Zürcherstrasse 88",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 289,
+        "end": 297,
+        "text": "03.02.25",
+        "type": "DATE"
+      },
+      {
+        "start": 306,
+        "end": 313,
+        "text": "Valbona",
+        "type": "PERSON"
+      },
+      {
+        "start": 357,
+        "end": 361,
+        "text": "Egli",
+        "type": "PERSON"
+      },
+      {
+        "start": 427,
+        "end": 435,
+        "text": "03.02.25",
+        "type": "DATE"
+      },
+      {
+        "start": 444,
+        "end": 451,
+        "text": "Brunner",
+        "type": "PERSON"
+      },
+      {
+        "start": 470,
+        "end": 478,
+        "text": "Krasniqi",
+        "type": "PERSON"
+      },
+      {
+        "start": 567,
+        "end": 575,
+        "text": "03.02.25",
+        "type": "DATE"
+      },
+      {
+        "start": 584,
+        "end": 591,
+        "text": "Valbona",
+        "type": "PERSON"
+      },
+      {
+        "start": 640,
+        "end": 644,
+        "text": "egli",
+        "type": "PERSON"
+      },
+      {
+        "start": 685,
+        "end": 693,
+        "text": "03.02.25",
+        "type": "DATE"
+      },
+      {
+        "start": 702,
+        "end": 709,
+        "text": "Valbona",
+        "type": "PERSON"
+      },
+      {
+        "start": 719,
+        "end": 727,
+        "text": "03.02.25",
+        "type": "DATE"
+      },
+      {
+        "start": 736,
+        "end": 743,
+        "text": "Brunner",
+        "type": "PERSON"
+      },
+      {
+        "start": 866,
+        "end": 877,
+        "text": "Sauber & Co",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

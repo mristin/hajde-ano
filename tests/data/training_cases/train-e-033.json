@@ -1,0 +1,206 @@
+{
+  "name": "train-e-033",
+  "description": "Cleaning subcontractor pays far below the minimum wage on a facility management contract, short email exchange, Reinigung. Written by hand, all data is fictional.",
+  "documents": [
+    "Von: Hoàng Thị Lan <lan.hoang@example.net>\nAn: beratung@unia-zentralschweiz.example.ch\nBetreff: Lohn 17 Fr\n\nGuten Tag, ich arbeite seit Februar für Reinigungen Vuong GmbH, wir putzen Büros in Luzern Tribschen. Die Aufträge kommen von Pilatus Facility Management AG. Ich bekomme 17 Fr. in der Stunde, kein Ferienzuschlag. Herr Vuong sagt das ist normal für Anfänger. Stimmt das?\nLan",
+    "Von: Reto Schnyder <beratung@unia-zentralschweiz.example.ch>\nAn: Hoàng Thị Lan <lan.hoang@example.net>\n\nLiebe Frau Hoàng\nNein, das stimmt nicht. Auch für Einsteigerinnen gilt in der Unterhaltsreinigung ein deutlich höherer Mindestlohn, und der Ferienzuschlag kommt dazu. Bitte bringen Sie Ihre Abrechnungen ab Februar 2025 am Donnerstag, 9. Oktober, ins Büro an der Pilatusstrasse 18 mit. Wir werden auch abklären, ob die Pilatus Facility Management AG als Auftraggeberin haftet.\nFreundlich grüsst\nReto Schnyder"
+  ],
+  "expected": [
+    {
+      "text": "Hoàng Thị Lan",
+      "type": "PERSON"
+    },
+    {
+      "text": "lan.hoang@example.net",
+      "type": "EMAIL"
+    },
+    {
+      "text": "beratung@unia-zentralschweiz.example.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "Reinigungen Vuong GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Luzern",
+      "type": "CITY"
+    },
+    {
+      "text": "Tribschen",
+      "type": "CITY"
+    },
+    {
+      "text": "Pilatus Facility Management AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "17 Fr.",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "17 Fr",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Vuong",
+      "type": "PERSON"
+    },
+    {
+      "text": "Lan",
+      "type": "PERSON"
+    },
+    {
+      "text": "Reto Schnyder",
+      "type": "PERSON"
+    },
+    {
+      "text": "Hoàng",
+      "type": "PERSON"
+    },
+    {
+      "text": "Februar 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "9. Oktober",
+      "type": "DATE"
+    },
+    {
+      "text": "Pilatusstrasse 18",
+      "type": "ADDRESS"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 5,
+        "end": 18,
+        "text": "Hoàng Thị Lan",
+        "type": "PERSON"
+      },
+      {
+        "start": 20,
+        "end": 41,
+        "text": "lan.hoang@example.net",
+        "type": "EMAIL"
+      },
+      {
+        "start": 47,
+        "end": 86,
+        "text": "beratung@unia-zentralschweiz.example.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 101,
+        "end": 106,
+        "text": "17 Fr",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 148,
+        "end": 170,
+        "text": "Reinigungen Vuong GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 192,
+        "end": 198,
+        "text": "Luzern",
+        "type": "CITY"
+      },
+      {
+        "start": 199,
+        "end": 208,
+        "text": "Tribschen",
+        "type": "CITY"
+      },
+      {
+        "start": 234,
+        "end": 264,
+        "text": "Pilatus Facility Management AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 278,
+        "end": 284,
+        "text": "17 Fr.",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 326,
+        "end": 331,
+        "text": "Vuong",
+        "type": "PERSON"
+      },
+      {
+        "start": 378,
+        "end": 381,
+        "text": "Lan",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 5,
+        "end": 18,
+        "text": "Reto Schnyder",
+        "type": "PERSON"
+      },
+      {
+        "start": 20,
+        "end": 59,
+        "text": "beratung@unia-zentralschweiz.example.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 65,
+        "end": 78,
+        "text": "Hoàng Thị Lan",
+        "type": "PERSON"
+      },
+      {
+        "start": 80,
+        "end": 101,
+        "text": "lan.hoang@example.net",
+        "type": "EMAIL"
+      },
+      {
+        "start": 115,
+        "end": 120,
+        "text": "Hoàng",
+        "type": "PERSON"
+      },
+      {
+        "start": 310,
+        "end": 322,
+        "text": "Februar 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 338,
+        "end": 348,
+        "text": "9. Oktober",
+        "type": "DATE"
+      },
+      {
+        "start": 366,
+        "end": 383,
+        "text": "Pilatusstrasse 18",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 422,
+        "end": 452,
+        "text": "Pilatus Facility Management AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 498,
+        "end": 511,
+        "text": "Reto Schnyder",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

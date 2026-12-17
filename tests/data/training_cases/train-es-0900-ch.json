@@ -1,0 +1,154 @@
+{
+  "name": "train-es-0900-ch",
+  "description": "Two e-mails about a chairlift operator's contract ending mid-season and unemployment benefits, ski resort, Spanish. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "De: Nerea Ibarguren Solis <nerea.ibarguren@bluewin.ch>\nPara: asesoria@sit-syndicat.ch\nFecha: 3 de marzo de 2026\n\nHola, trabajo en el telesilla de Télé-Villars-Gryon SA. El contrato era hasta el 6 de abril de 2026 pero ayer me dijeron que como hay poca nieve terminamos el 8 de marzo. ¿Me tienen que pagar hasta abril? ¿Y puedo ir al paro? Gracias, Nerea",
+    "De: asesoria@sit-syndicat.ch\nFecha: 4 de marzo de 2026\n\nHola Nerea: un contrato de duración determinada no se puede terminar antes sin motivo grave; la falta de nieve es un riesgo del empleador. Tiene derecho al salario hasta el 6 de abril de 2026. Inscríbase igualmente en el Office régional de placement de Aigle y ofrezca su trabajo por escrito a la empresa. Le mando un modelo de carta. Saludos, Fabian Lucero, SIT"
+  ],
+  "expected": [
+    {
+      "text": "Nerea Ibarguren Solis",
+      "type": "PERSON"
+    },
+    {
+      "text": "nerea.ibarguren@bluewin.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "asesoria@sit-syndicat.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "3 de marzo de 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Télé-Villars-Gryon SA",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "6 de abril de 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "8 de marzo",
+      "type": "DATE"
+    },
+    {
+      "text": "Nerea",
+      "type": "PERSON"
+    },
+    {
+      "text": "4 de marzo de 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Office régional de placement de Aigle",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "Fabian Lucero",
+      "type": "PERSON"
+    },
+    {
+      "text": "SIT",
+      "type": "ORG_ABBREVIATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 4,
+        "end": 25,
+        "text": "Nerea Ibarguren Solis",
+        "type": "PERSON"
+      },
+      {
+        "start": 27,
+        "end": 53,
+        "text": "nerea.ibarguren@bluewin.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 61,
+        "end": 85,
+        "text": "asesoria@sit-syndicat.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 93,
+        "end": 111,
+        "text": "3 de marzo de 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 146,
+        "end": 167,
+        "text": "Télé-Villars-Gryon SA",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 194,
+        "end": 212,
+        "text": "6 de abril de 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 272,
+        "end": 282,
+        "text": "8 de marzo",
+        "type": "DATE"
+      },
+      {
+        "start": 348,
+        "end": 353,
+        "text": "Nerea",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 4,
+        "end": 28,
+        "text": "asesoria@sit-syndicat.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 36,
+        "end": 54,
+        "text": "4 de marzo de 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 61,
+        "end": 66,
+        "text": "Nerea",
+        "type": "PERSON"
+      },
+      {
+        "start": 229,
+        "end": 247,
+        "text": "6 de abril de 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 277,
+        "end": 314,
+        "text": "Office régional de placement de Aigle",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 400,
+        "end": 413,
+        "text": "Fabian Lucero",
+        "type": "PERSON"
+      },
+      {
+        "start": 415,
+        "end": 418,
+        "text": "SIT",
+        "type": "ORG_ABBREVIATION"
+      }
+    ]
+  ]
+}

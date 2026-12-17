@@ -1,0 +1,83 @@
+{
+  "name": "train-m-012",
+  "description": "App push message to a food delivery rider about shifts and rating, forwarded with a comment. Written by hand, all data is fictional.",
+  "documents": [
+    "Flitzer Eats – Info an Rider-ID FE-20931\nDeine Schicht morgen 11:00–14:00, Zone Oerlikon/Seebach. Abmelden weniger als 24 h vorher = Rating sinkt unter 4.2 und du verlierst die Priorität bei den Slots. Gruss Jasmin vom Flitzer-Team\n\n--- weitergeleitet ---\nan unia: das ist für mich keine selbständigkeit, oder? Sayed Javid Mohseni"
+  ],
+  "expected": [
+    {
+      "text": "Flitzer Eats",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "FE-20931",
+      "type": "CUSTOMER_NUMBER"
+    },
+    {
+      "text": "Oerlikon",
+      "type": "CITY"
+    },
+    {
+      "text": "Seebach",
+      "type": "CITY"
+    },
+    {
+      "text": "Jasmin",
+      "type": "PERSON"
+    },
+    {
+      "text": "Flitzer",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Sayed Javid Mohseni",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 12,
+        "text": "Flitzer Eats",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 32,
+        "end": 40,
+        "text": "FE-20931",
+        "type": "CUSTOMER_NUMBER"
+      },
+      {
+        "start": 80,
+        "end": 88,
+        "text": "Oerlikon",
+        "type": "CITY"
+      },
+      {
+        "start": 89,
+        "end": 96,
+        "text": "Seebach",
+        "type": "CITY"
+      },
+      {
+        "start": 208,
+        "end": 214,
+        "text": "Jasmin",
+        "type": "PERSON"
+      },
+      {
+        "start": 219,
+        "end": 226,
+        "text": "Flitzer",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 311,
+        "end": 330,
+        "text": "Sayed Javid Mohseni",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

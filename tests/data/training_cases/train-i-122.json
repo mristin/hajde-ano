@@ -1,0 +1,161 @@
+{
+  "name": "train-i-122",
+  "description": "Chat in mixed Portuguese and German between two cleaners about a doctor's certificate the boss refuses, Reinigung. Written by hand, all data is fictional.",
+  "documents": [
+    "Rosângela: Oi Cida, o chefe não aceita meu atestado 😡\nCida: porque??\nRosângela: diz que médico no Brasil não vale, tem que ser médico aqui. mas eu fiquei doente nas férias em Goiânia!\nCida: fala com a Unia, a moça lá fala português, se chama Beatriz\nRosângela: ok. ele disse \"ohne Schweizer Arztzeugnis kein Lohn\" e tirou 6 dias, 870 francos\nCida: absurdo. a Clean Point Zug também fez isso com a Joana ano passado\nRosângela: me manda o número da Beatriz?\nCida: 041 711 63 20, terça e quinta"
+  ],
+  "expected": [
+    {
+      "text": "Rosângela",
+      "type": "PERSON"
+    },
+    {
+      "text": "Cida",
+      "type": "PERSON"
+    },
+    {
+      "text": "Brasil",
+      "type": "COUNTRY"
+    },
+    {
+      "text": "Goiânia",
+      "type": "CITY"
+    },
+    {
+      "text": "Unia",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Beatriz",
+      "type": "PERSON"
+    },
+    {
+      "text": "870 francos",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Clean Point Zug",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Joana",
+      "type": "PERSON"
+    },
+    {
+      "text": "041 711 63 20",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 9,
+        "text": "Rosângela",
+        "type": "PERSON"
+      },
+      {
+        "start": 14,
+        "end": 18,
+        "text": "Cida",
+        "type": "PERSON"
+      },
+      {
+        "start": 54,
+        "end": 58,
+        "text": "Cida",
+        "type": "PERSON"
+      },
+      {
+        "start": 69,
+        "end": 78,
+        "text": "Rosângela",
+        "type": "PERSON"
+      },
+      {
+        "start": 98,
+        "end": 104,
+        "text": "Brasil",
+        "type": "COUNTRY"
+      },
+      {
+        "start": 175,
+        "end": 182,
+        "text": "Goiânia",
+        "type": "CITY"
+      },
+      {
+        "start": 184,
+        "end": 188,
+        "text": "Cida",
+        "type": "PERSON"
+      },
+      {
+        "start": 201,
+        "end": 205,
+        "text": "Unia",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 242,
+        "end": 249,
+        "text": "Beatriz",
+        "type": "PERSON"
+      },
+      {
+        "start": 250,
+        "end": 259,
+        "text": "Rosângela",
+        "type": "PERSON"
+      },
+      {
+        "start": 330,
+        "end": 341,
+        "text": "870 francos",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 342,
+        "end": 346,
+        "text": "Cida",
+        "type": "PERSON"
+      },
+      {
+        "start": 359,
+        "end": 374,
+        "text": "Clean Point Zug",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 397,
+        "end": 402,
+        "text": "Joana",
+        "type": "PERSON"
+      },
+      {
+        "start": 415,
+        "end": 424,
+        "text": "Rosângela",
+        "type": "PERSON"
+      },
+      {
+        "start": 447,
+        "end": 454,
+        "text": "Beatriz",
+        "type": "PERSON"
+      },
+      {
+        "start": 456,
+        "end": 460,
+        "text": "Cida",
+        "type": "PERSON"
+      },
+      {
+        "start": 462,
+        "end": 475,
+        "text": "041 711 63 20",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

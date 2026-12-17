@@ -1,0 +1,228 @@
+{
+  "name": "train-d-065",
+  "description": "Six hotel employees in a staff house with broken heating and bedbugs, lawyer's letter and hotel's reply, Gastro and tenancy, Montreux. Written by hand, all data is fictional.",
+  "documents": [
+    "Vevey, le 19 juin 2025\n\nRecommandé\nGrand Hôtel des Narcisses SA\nDirection\nRue du Théâtre 9\n1820 Montreux\n\nConcerne: maison du personnel, Chemin de Chailly 6, 1814 La Tour-de-Peilz – M. Ahmad Farid Noori et autres occupants\n\nMonsieur le Directeur,\n\nMon mandant, M. Ahmad Farid Noori, ressortissant afghan, commis de cuisine dans votre établissement, loge avec cinq autres employés dans la maison que vous mettez à disposition du personnel. Chaque occupant se voit retenir CHF 590.– par mois, soit CHF 3'540.– pour une maison de quatre chambres. Six personnes partagent une seule salle de bain; le chauffage est en panne depuis février 2025, et des punaises de lit ont été signalées le 2 mai 2025 à votre gouvernante générale, Mme Véronique Pasche.\n\nJe vous mets en demeure de remédier à ces défauts dans un délai de 20 jours et de réduire le loyer de 30% avec effet rétroactif. À défaut, mon mandant consignera le loyer et saisira l'autorité de conciliation.\n\nMe Sébastien Gillard, avocat",
+    "Montreux, le 25 juin 2025\n\nMaître,\n\nLa maison de Chailly est une facilité accordée au personnel saisonnier; il ne s'agit pas d'un bail. Les retenues couvrent les frais d'entretien et d'énergie. Nous allons néanmoins mandater une entreprise de désinsectisation.\n\nHubert Grandjean, directeur"
+  ],
+  "expected": [
+    {
+      "text": "Vevey",
+      "type": "CITY"
+    },
+    {
+      "text": "19 juin 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Grand Hôtel des Narcisses SA",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Rue du Théâtre 9",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "1820",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Montreux",
+      "type": "CITY"
+    },
+    {
+      "text": "Chemin de Chailly 6",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "1814",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "La Tour-de-Peilz",
+      "type": "CITY"
+    },
+    {
+      "text": "Ahmad Farid Noori",
+      "type": "PERSON"
+    },
+    {
+      "text": "afghan",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "CHF 590.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 3'540.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "février 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "2 mai 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Véronique Pasche",
+      "type": "PERSON"
+    },
+    {
+      "text": "Sébastien Gillard",
+      "type": "PERSON"
+    },
+    {
+      "text": "25 juin 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Hubert Grandjean",
+      "type": "PERSON"
+    },
+    {
+      "text": "Chailly",
+      "type": "CITY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 5,
+        "text": "Vevey",
+        "type": "CITY"
+      },
+      {
+        "start": 10,
+        "end": 22,
+        "text": "19 juin 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 35,
+        "end": 63,
+        "text": "Grand Hôtel des Narcisses SA",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 74,
+        "end": 90,
+        "text": "Rue du Théâtre 9",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 91,
+        "end": 95,
+        "text": "1820",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 96,
+        "end": 104,
+        "text": "Montreux",
+        "type": "CITY"
+      },
+      {
+        "start": 137,
+        "end": 156,
+        "text": "Chemin de Chailly 6",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 158,
+        "end": 162,
+        "text": "1814",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 163,
+        "end": 179,
+        "text": "La Tour-de-Peilz",
+        "type": "CITY"
+      },
+      {
+        "start": 185,
+        "end": 202,
+        "text": "Ahmad Farid Noori",
+        "type": "PERSON"
+      },
+      {
+        "start": 264,
+        "end": 281,
+        "text": "Ahmad Farid Noori",
+        "type": "PERSON"
+      },
+      {
+        "start": 297,
+        "end": 303,
+        "text": "afghan",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 471,
+        "end": 480,
+        "text": "CHF 590.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 496,
+        "end": 507,
+        "text": "CHF 3'540.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 626,
+        "end": 638,
+        "text": "février 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 684,
+        "end": 694,
+        "text": "2 mai 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 729,
+        "end": 745,
+        "text": "Véronique Pasche",
+        "type": "PERSON"
+      },
+      {
+        "start": 962,
+        "end": 979,
+        "text": "Sébastien Gillard",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 0,
+        "end": 8,
+        "text": "Montreux",
+        "type": "CITY"
+      },
+      {
+        "start": 13,
+        "end": 25,
+        "text": "25 juin 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 49,
+        "end": 56,
+        "text": "Chailly",
+        "type": "CITY"
+      },
+      {
+        "start": 262,
+        "end": 278,
+        "text": "Hubert Grandjean",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

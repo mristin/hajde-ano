@@ -1,0 +1,93 @@
+{
+  "name": "test-es-408",
+  "description": "Transcribed voice message from a Dominican cleaner about an accident and Suva, cleaning, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Mensaje de voz transcrito (WhatsApp, 1:12 min), recibido el 22.01.2025\n\n\"Sí, hola, es Altagracia, Altagracia Peguero. Mire, la semana pasada me resbalé en la escalera en el edificio que limpiamos en la Seefeldstrasse y me rompí la muñeca. El jefe, el señor Wüthrich de Sauberblitz Gebäudeunterhalt, dice que como trabajo solo doce horas por semana no estoy asegurada en la Suva para accidentes fuera del trabajo, pero esto fue en el trabajo, ¿no? Y ahora no me quiere pagar nada. El médico me dio incapacidad hasta el 28 de febrero. Llámeme por favor al 079 604 18 37. Gracias.\""
+  ],
+  "expected": [
+    {
+      "text": "22.01.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Altagracia",
+      "type": "PERSON"
+    },
+    {
+      "text": "Altagracia Peguero",
+      "type": "PERSON"
+    },
+    {
+      "text": "Wüthrich",
+      "type": "PERSON"
+    },
+    {
+      "text": "Sauberblitz Gebäudeunterhalt",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Suva",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "28 de febrero",
+      "type": "DATE"
+    },
+    {
+      "text": "079 604 18 37",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 60,
+        "end": 70,
+        "text": "22.01.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 86,
+        "end": 96,
+        "text": "Altagracia",
+        "type": "PERSON"
+      },
+      {
+        "start": 98,
+        "end": 116,
+        "text": "Altagracia Peguero",
+        "type": "PERSON"
+      },
+      {
+        "start": 257,
+        "end": 265,
+        "text": "Wüthrich",
+        "type": "PERSON"
+      },
+      {
+        "start": 269,
+        "end": 297,
+        "text": "Sauberblitz Gebäudeunterhalt",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 373,
+        "end": 377,
+        "text": "Suva",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 518,
+        "end": 531,
+        "text": "28 de febrero",
+        "type": "DATE"
+      },
+      {
+        "start": 554,
+        "end": 567,
+        "text": "079 604 18 37",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

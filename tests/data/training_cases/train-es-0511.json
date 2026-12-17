@@ -1,0 +1,122 @@
+{
+  "name": "train-es-0511",
+  "description": "Seasonal kitchen helper, holiday days not granted, mountain hotel, Gastro, Spanish e-mail exchange. Written by hand, all data is fictional.",
+  "documents": [
+    "Asunto: vacaciones temporada de invierno\n\nHola Sr. Pfammatter:\n\nSoy Aitana Garmendia Etxeberria, ayudante de cocina en el Berghotel Riffelalp-Sonne desde el 1 de diciembre. Llevo 70 días sin un solo día de vacaciones y me dijeron que las vacaciones \"se pagan al final\". ¿Es legal? Mi contrato termina el 19.04.2026.\n\nUn saludo,\nAitana",
+    "Hola Aitana:\n\nEn temporada se puede compensar las vacaciones en dinero solo si el contrato lo dice claramente y si en la nómina aparece el porcentaje (8,33 %) cada mes. Envíame tus nóminas a gastro.oberwallis@unia.ch y lo miramos. Además tienes derecho a dos días libres por semana según el CCNT.\n\nSaludos,\nElmar Pfammatter, Unia Oberwallis, Visp"
+  ],
+  "expected": [
+    {
+      "text": "Pfammatter",
+      "type": "PERSON"
+    },
+    {
+      "text": "Aitana Garmendia Etxeberria",
+      "type": "PERSON"
+    },
+    {
+      "text": "Berghotel Riffelalp-Sonne",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "1 de diciembre",
+      "type": "DATE"
+    },
+    {
+      "text": "19.04.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Aitana",
+      "type": "PERSON"
+    },
+    {
+      "text": "gastro.oberwallis@unia.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "Elmar Pfammatter",
+      "type": "PERSON"
+    },
+    {
+      "text": "Unia Oberwallis",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Visp",
+      "type": "CITY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 51,
+        "end": 61,
+        "text": "Pfammatter",
+        "type": "PERSON"
+      },
+      {
+        "start": 68,
+        "end": 95,
+        "text": "Aitana Garmendia Etxeberria",
+        "type": "PERSON"
+      },
+      {
+        "start": 122,
+        "end": 147,
+        "text": "Berghotel Riffelalp-Sonne",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 157,
+        "end": 171,
+        "text": "1 de diciembre",
+        "type": "DATE"
+      },
+      {
+        "start": 304,
+        "end": 314,
+        "text": "19.04.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 328,
+        "end": 334,
+        "text": "Aitana",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 5,
+        "end": 11,
+        "text": "Aitana",
+        "type": "PERSON"
+      },
+      {
+        "start": 191,
+        "end": 216,
+        "text": "gastro.oberwallis@unia.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 307,
+        "end": 323,
+        "text": "Elmar Pfammatter",
+        "type": "PERSON"
+      },
+      {
+        "start": 325,
+        "end": 340,
+        "text": "Unia Oberwallis",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 342,
+        "end": 346,
+        "text": "Visp",
+        "type": "CITY"
+      }
+    ]
+  ]
+}

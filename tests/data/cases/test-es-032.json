@@ -1,0 +1,142 @@
+{
+  "name": "test-es-032",
+  "description": "Hotel reply rejecting overtime claim, with union counter-letter, Gastro, Spanish translations. Written by hand, all data is fictional.",
+  "documents": [
+    "(Traducción) Hotel Bürgenstock Terrassen – Personalabteilung\n\nSr. Adrián Covarrubias\nUnia Zentralschweiz\n\nStans, 17.01.2025\n\nRe: Sr. Leandro Quishpe Guamán\n\nEl Sr. Quishpe tenía un contrato de cocinero con horario anual. Las horas trabajadas de más en verano se compensaron con los meses de poca actividad en noviembre. No existe ningún saldo a su favor.\n\nAtentamente,\nMonika Achermann, HR",
+    "(Traducción) Sra. Achermann: el horario anual solo es válido si se acordó por escrito y si se entrega al empleado un estado de horas. El Sr. Quishpe nunca recibió ese estado. Mantenemos la reclamación de CHF 5'115.–. – A. Covarrubias, 29.01.2025"
+  ],
+  "expected": [
+    {
+      "text": "Hotel Bürgenstock Terrassen",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Adrián Covarrubias",
+      "type": "PERSON"
+    },
+    {
+      "text": "Unia Zentralschweiz",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Stans",
+      "type": "CITY"
+    },
+    {
+      "text": "17.01.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Leandro Quishpe Guamán",
+      "type": "PERSON"
+    },
+    {
+      "text": "Quishpe",
+      "type": "PERSON"
+    },
+    {
+      "text": "Monika Achermann",
+      "type": "PERSON"
+    },
+    {
+      "text": "Achermann",
+      "type": "PERSON"
+    },
+    {
+      "text": "CHF 5'115.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "A. Covarrubias",
+      "type": "PERSON"
+    },
+    {
+      "text": "29.01.2025",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 13,
+        "end": 40,
+        "text": "Hotel Bürgenstock Terrassen",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 66,
+        "end": 84,
+        "text": "Adrián Covarrubias",
+        "type": "PERSON"
+      },
+      {
+        "start": 85,
+        "end": 104,
+        "text": "Unia Zentralschweiz",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 106,
+        "end": 111,
+        "text": "Stans",
+        "type": "CITY"
+      },
+      {
+        "start": 113,
+        "end": 123,
+        "text": "17.01.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 133,
+        "end": 155,
+        "text": "Leandro Quishpe Guamán",
+        "type": "PERSON"
+      },
+      {
+        "start": 164,
+        "end": 171,
+        "text": "Quishpe",
+        "type": "PERSON"
+      },
+      {
+        "start": 369,
+        "end": 385,
+        "text": "Monika Achermann",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 18,
+        "end": 27,
+        "text": "Achermann",
+        "type": "PERSON"
+      },
+      {
+        "start": 141,
+        "end": 148,
+        "text": "Quishpe",
+        "type": "PERSON"
+      },
+      {
+        "start": 204,
+        "end": 215,
+        "text": "CHF 5'115.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 219,
+        "end": 233,
+        "text": "A. Covarrubias",
+        "type": "PERSON"
+      },
+      {
+        "start": 235,
+        "end": 245,
+        "text": "29.01.2025",
+        "type": "DATE"
+      }
+    ]
+  ]
+}

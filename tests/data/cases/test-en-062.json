@@ -1,0 +1,73 @@
+{
+  "name": "test-en-062",
+  "description": "Short e-mail of a cleaner asking for a written contract with an agency, imperfect English, Reinigung. Written by hand, all data is fictional.",
+  "documents": [
+    "Subject: my contract\n\nDear Madam Sutter\n\nI work since 2 months for SauberPlus Temporär GmbH in the cleaning of offices in Zug, Baarerstrasse. Until now I have no paper contract, only whatsapp messages. Please send me the contract, because the Migrationsamt Zug ask for it for my permit renewal.\n\nThank you very much\nJoseph Kiplagat Rotich\nPersonnel no. SP-40917"
+  ],
+  "expected": [
+    {
+      "text": "Sutter",
+      "type": "PERSON"
+    },
+    {
+      "text": "SauberPlus Temporär GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Zug",
+      "type": "CITY"
+    },
+    {
+      "text": "Migrationsamt Zug",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "Joseph Kiplagat Rotich",
+      "type": "PERSON"
+    },
+    {
+      "text": "SP-40917",
+      "type": "CUSTOMER_NUMBER"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 33,
+        "end": 39,
+        "text": "Sutter",
+        "type": "PERSON"
+      },
+      {
+        "start": 67,
+        "end": 91,
+        "text": "SauberPlus Temporär GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 122,
+        "end": 125,
+        "text": "Zug",
+        "type": "CITY"
+      },
+      {
+        "start": 243,
+        "end": 260,
+        "text": "Migrationsamt Zug",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 316,
+        "end": 338,
+        "text": "Joseph Kiplagat Rotich",
+        "type": "PERSON"
+      },
+      {
+        "start": 353,
+        "end": 361,
+        "text": "SP-40917",
+        "type": "CUSTOMER_NUMBER"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,169 @@
+{
+  "name": "test-es-096",
+  "description": "Cleaner in luxury hotel spa via subcontractor, uniform and meal deductions, Reinigung, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Hoja de consulta – Unia Oberwallis, Visp, 02.02.2025\n\nPersona: Sr. Fernando Ezequiel Godoy, argentino, permiso L de temporada.\n\nLimpia el spa y las zonas comunes del Grand Hotel Matterhornblick en Zermatt, pero está empleado por Alpine Housekeeping Solutions AG, con sede en Sierre. Por cada día de trabajo le descuentan CHF 18.– de comida aunque no siempre puede comer en el comedor del personal, y además CHF 120.– de una vez por el uniforme. Duerme en una habitación compartida en la Hofmattstrasse 5, Zermatt, por CHF 590.– al mes.\n\nHoras: según su cuaderno, 58 horas por semana en diciembre y enero. Pagadas: 45.\n\nCompañera en la misma situación: Sra. Brenda Toledo, también argentina."
+  ],
+  "expected": [
+    {
+      "text": "Unia Oberwallis",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Visp",
+      "type": "CITY"
+    },
+    {
+      "text": "02.02.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Fernando Ezequiel Godoy",
+      "type": "PERSON"
+    },
+    {
+      "text": "argentino",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Grand Hotel Matterhornblick",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Zermatt",
+      "type": "CITY"
+    },
+    {
+      "text": "Alpine Housekeeping Solutions AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Sierre",
+      "type": "CITY"
+    },
+    {
+      "text": "CHF 18.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 120.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Hofmattstrasse 5",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "CHF 590.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Brenda Toledo",
+      "type": "PERSON"
+    },
+    {
+      "text": "argentina",
+      "type": "NATIONALITY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 19,
+        "end": 34,
+        "text": "Unia Oberwallis",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 36,
+        "end": 40,
+        "text": "Visp",
+        "type": "CITY"
+      },
+      {
+        "start": 42,
+        "end": 52,
+        "text": "02.02.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 67,
+        "end": 90,
+        "text": "Fernando Ezequiel Godoy",
+        "type": "PERSON"
+      },
+      {
+        "start": 92,
+        "end": 101,
+        "text": "argentino",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 166,
+        "end": 193,
+        "text": "Grand Hotel Matterhornblick",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 197,
+        "end": 204,
+        "text": "Zermatt",
+        "type": "CITY"
+      },
+      {
+        "start": 229,
+        "end": 261,
+        "text": "Alpine Housekeeping Solutions AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 275,
+        "end": 281,
+        "text": "Sierre",
+        "type": "CITY"
+      },
+      {
+        "start": 321,
+        "end": 329,
+        "text": "CHF 18.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 407,
+        "end": 416,
+        "text": "CHF 120.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 487,
+        "end": 503,
+        "text": "Hofmattstrasse 5",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 505,
+        "end": 512,
+        "text": "Zermatt",
+        "type": "CITY"
+      },
+      {
+        "start": 518,
+        "end": 527,
+        "text": "CHF 590.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 657,
+        "end": 670,
+        "text": "Brenda Toledo",
+        "type": "PERSON"
+      },
+      {
+        "start": 680,
+        "end": 689,
+        "text": "argentina",
+        "type": "NATIONALITY"
+      }
+    ]
+  ]
+}

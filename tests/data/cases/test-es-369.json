@@ -1,0 +1,73 @@
+{
+  "name": "test-es-369",
+  "description": "Asparagus harvest worker charged for transport, short complaint in Spanish, harvest. Written by hand, all data is fictional.",
+  "documents": [
+    "Queja escrita a mano, entregada en la oficina el 14/05/2024:\n\nYo, Marisol Tumbaco, trabajo en los espárragos del Gemüsebau Ackermann en Ried bei Kerzers. Cada semana nos quitan 40 francos por el bus de la granja a la casa, pero el bus es del patrón y son 2 km. Somos 11 personas. La señora Ackermann dice que es normal. Pido que revisen."
+  ],
+  "expected": [
+    {
+      "text": "14/05/2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Marisol Tumbaco",
+      "type": "PERSON"
+    },
+    {
+      "text": "Gemüsebau Ackermann",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Ried bei Kerzers",
+      "type": "CITY"
+    },
+    {
+      "text": "40 francos",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Ackermann",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 49,
+        "end": 59,
+        "text": "14/05/2024",
+        "type": "DATE"
+      },
+      {
+        "start": 66,
+        "end": 81,
+        "text": "Marisol Tumbaco",
+        "type": "PERSON"
+      },
+      {
+        "start": 113,
+        "end": 132,
+        "text": "Gemüsebau Ackermann",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 136,
+        "end": 152,
+        "text": "Ried bei Kerzers",
+        "type": "CITY"
+      },
+      {
+        "start": 177,
+        "end": 187,
+        "text": "40 francos",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 290,
+        "end": 299,
+        "text": "Ackermann",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

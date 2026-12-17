@@ -1,0 +1,202 @@
+{
+  "name": "test-es-003-ch",
+  "description": "Letter demanding wage arrears from a pizzeria, with employer reply, Gastro, Spanish translation. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "Traducción al español de la carta enviada\n\nPizzeria Da Gennarino\nGennarino Gastro GmbH\nA la atención del Sr. Ciro Mastrangelo-Vukovic\nLangstrasse 214\n8004 Zürich\n\nZúrich, 7 de enero de 2025\n\nReclamación de salarios atrasados – Sr. Fabian Echeverri Rondon\n\nEstimado Sr. Mastrangelo-Vukovic:\n\nRepresentamos al Sr. Fabian Echeverri Rondon, ayudante de cocina en su pizzería desde el 15.03.2024. Los salarios de octubre y noviembre de 2024 (en total CHF 7'340.–) no se han pagado. Le pedimos transferir el importe hasta el 21 de enero de 2025 a la cuenta IBAN CH71 0070 0110 0047 3921 6.\n\nAtentamente,\nNadia Brunold, Syna Zürich",
+    "Respuesta (traducida): Sr. Echeverri no vino tres días sin avisar. Pagaremos cuando devuelva las llaves de la habitación. S. Mastrangelo-Vukovic"
+  ],
+  "expected": [
+    {
+      "text": "Pizzeria Da Gennarino",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Gennarino Gastro GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Ciro Mastrangelo-Vukovic",
+      "type": "PERSON"
+    },
+    {
+      "text": "Langstrasse 214",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "8004",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Zürich",
+      "type": "CITY"
+    },
+    {
+      "text": "Zúrich",
+      "type": "CITY"
+    },
+    {
+      "text": "7 de enero de 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Fabian Echeverri Rondon",
+      "type": "PERSON"
+    },
+    {
+      "text": "Mastrangelo-Vukovic",
+      "type": "PERSON"
+    },
+    {
+      "text": "15.03.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 7'340.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "21 de enero de 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "CH71 0070 0110 0047 3921 6",
+      "type": "IBAN"
+    },
+    {
+      "text": "Nadia Brunold",
+      "type": "PERSON"
+    },
+    {
+      "text": "Syna Zürich",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Echeverri",
+      "type": "PERSON"
+    },
+    {
+      "text": "S. Mastrangelo-Vukovic",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 43,
+        "end": 64,
+        "text": "Pizzeria Da Gennarino",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 65,
+        "end": 86,
+        "text": "Gennarino Gastro GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 109,
+        "end": 133,
+        "text": "Ciro Mastrangelo-Vukovic",
+        "type": "PERSON"
+      },
+      {
+        "start": 134,
+        "end": 149,
+        "text": "Langstrasse 214",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 150,
+        "end": 154,
+        "text": "8004",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 155,
+        "end": 161,
+        "text": "Zürich",
+        "type": "CITY"
+      },
+      {
+        "start": 163,
+        "end": 169,
+        "text": "Zúrich",
+        "type": "CITY"
+      },
+      {
+        "start": 171,
+        "end": 189,
+        "text": "7 de enero de 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 231,
+        "end": 254,
+        "text": "Fabian Echeverri Rondon",
+        "type": "PERSON"
+      },
+      {
+        "start": 269,
+        "end": 288,
+        "text": "Mastrangelo-Vukovic",
+        "type": "PERSON"
+      },
+      {
+        "start": 312,
+        "end": 335,
+        "text": "Fabian Echeverri Rondon",
+        "type": "PERSON"
+      },
+      {
+        "start": 380,
+        "end": 390,
+        "text": "15.03.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 446,
+        "end": 457,
+        "text": "CHF 7'340.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 519,
+        "end": 538,
+        "text": "21 de enero de 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 556,
+        "end": 582,
+        "text": "CH71 0070 0110 0047 3921 6",
+        "type": "IBAN"
+      },
+      {
+        "start": 598,
+        "end": 611,
+        "text": "Nadia Brunold",
+        "type": "PERSON"
+      },
+      {
+        "start": 613,
+        "end": 624,
+        "text": "Syna Zürich",
+        "type": "ORGANIZATION"
+      }
+    ],
+    [
+      {
+        "start": 27,
+        "end": 36,
+        "text": "Echeverri",
+        "type": "PERSON"
+      },
+      {
+        "start": 122,
+        "end": 144,
+        "text": "S. Mastrangelo-Vukovic",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

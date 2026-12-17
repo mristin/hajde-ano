@@ -1,0 +1,193 @@
+{
+  "name": "train-k-085-ch",
+  "description": "Filled-in maternity allowance form the employer refused to sign, Reinigung. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "ANMELDUNG MUTTERSCHAFTSENTSCHÄDIGUNG – Kopie mit Notizen der Beraterin\n\n1. Angaben zur Mutter\nName, Vorname: Ramirez Pacheco, Luz Adriana\nGeburtsdatum: 22.04.1990\nAHV-Nummer: 756.9025.3317.44\nAdresse: Schaffhauserstrasse 301, 8050 Zürich\nStaatsangehörigkeit: Kolumbien\n\n2. Angaben zum Kind\nGeburtsdatum: 08.02.2026\n\n3. Angaben des Arbeitgebers\nFirma: Brillanta Gebäudereinigung GmbH, 8152 Glattbrugg\nAngestellt seit: 01.09.2024\nMonatslohn: CHF 3'720.–\nUnterschrift Arbeitgeber: –\n\nNotiz: Arbeitgeber (Herr Volkan Erdem) weigert sich zu unterschreiben, «weil sie sowieso nicht zurückkommt». Formular direkt an die SVA Zürich senden mit Lohnausweisen und Kontoauszügen (Lohn auf IBAN CH61 0483 5099 1726 4410 0). Termin 03.03.2026."
+  ],
+  "expected": [
+    {
+      "text": "Ramirez Pacheco",
+      "type": "PERSON"
+    },
+    {
+      "text": "Luz Adriana",
+      "type": "PERSON"
+    },
+    {
+      "text": "22.04.1990",
+      "type": "DATE_OF_BIRTH"
+    },
+    {
+      "text": "756.9025.3317.44",
+      "type": "SOCIAL_SECURITY_NUMBER"
+    },
+    {
+      "text": "Schaffhauserstrasse 301",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "8050",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Zürich",
+      "type": "CITY"
+    },
+    {
+      "text": "Kolumbien",
+      "type": "COUNTRY"
+    },
+    {
+      "text": "08.02.2026",
+      "type": "DATE_OF_BIRTH"
+    },
+    {
+      "text": "Brillanta Gebäudereinigung GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "8152",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Glattbrugg",
+      "type": "CITY"
+    },
+    {
+      "text": "01.09.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 3'720.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Volkan Erdem",
+      "type": "PERSON"
+    },
+    {
+      "text": "SVA Zürich",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "CH61 0483 5099 1726 4410 0",
+      "type": "IBAN"
+    },
+    {
+      "text": "03.03.2026",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 109,
+        "end": 124,
+        "text": "Ramirez Pacheco",
+        "type": "PERSON"
+      },
+      {
+        "start": 126,
+        "end": 137,
+        "text": "Luz Adriana",
+        "type": "PERSON"
+      },
+      {
+        "start": 152,
+        "end": 162,
+        "text": "22.04.1990",
+        "type": "DATE_OF_BIRTH"
+      },
+      {
+        "start": 175,
+        "end": 191,
+        "text": "756.9025.3317.44",
+        "type": "SOCIAL_SECURITY_NUMBER"
+      },
+      {
+        "start": 201,
+        "end": 224,
+        "text": "Schaffhauserstrasse 301",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 226,
+        "end": 230,
+        "text": "8050",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 231,
+        "end": 237,
+        "text": "Zürich",
+        "type": "CITY"
+      },
+      {
+        "start": 259,
+        "end": 268,
+        "text": "Kolumbien",
+        "type": "COUNTRY"
+      },
+      {
+        "start": 304,
+        "end": 314,
+        "text": "08.02.2026",
+        "type": "DATE_OF_BIRTH"
+      },
+      {
+        "start": 351,
+        "end": 382,
+        "text": "Brillanta Gebäudereinigung GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 384,
+        "end": 388,
+        "text": "8152",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 389,
+        "end": 399,
+        "text": "Glattbrugg",
+        "type": "CITY"
+      },
+      {
+        "start": 417,
+        "end": 427,
+        "text": "01.09.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 440,
+        "end": 451,
+        "text": "CHF 3'720.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 506,
+        "end": 518,
+        "text": "Volkan Erdem",
+        "type": "PERSON"
+      },
+      {
+        "start": 613,
+        "end": 623,
+        "text": "SVA Zürich",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 682,
+        "end": 708,
+        "text": "CH61 0483 5099 1726 4410 0",
+        "type": "IBAN"
+      },
+      {
+        "start": 718,
+        "end": 728,
+        "text": "03.03.2026",
+        "type": "DATE"
+      }
+    ]
+  ]
+}

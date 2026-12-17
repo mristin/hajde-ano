@@ -1,0 +1,33 @@
+{
+  "name": "train-h-122",
+  "description": "SMS of an Airbnb cleaner in Lausanne, French, lowercase. Written by hand, all data is fictional.",
+  "documents": [
+    "mme brodard bonjour, c'est Fatou. je suis à l'appartement Vidy mais le code de la boîte à clés ne marche pas. les clients partent à 11h et les nouveaux arrivent 14h. pouvez vous m'envoyer le nouveau code svp. et le paiement de octobre toujours pas reçu 😕"
+  ],
+  "expected": [
+    {
+      "text": "brodard",
+      "type": "PERSON"
+    },
+    {
+      "text": "Fatou",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 4,
+        "end": 11,
+        "text": "brodard",
+        "type": "PERSON"
+      },
+      {
+        "start": 27,
+        "end": 32,
+        "text": "Fatou",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

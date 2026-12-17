@@ -1,0 +1,222 @@
+{
+  "name": "train-e-124",
+  "description": "Restaurant demands a flat cleaning fee and keeps the deposit when a cook couple leaves the staff flat, email exchange, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "Von: Huy Đoàn <huy.doan@example.net>\nAn: Restaurant Länggass-Stübli <info@laenggass-stuebli.example.ch>\nDatum: 3. September 2025\nBetreff: Depot Wohnung Falkenweg\n\nGuten Tag Frau Moser-Liechti\nMeine Frau Ngô Thị Yến und ich haben am 31. August die Personalwohnung Falkenweg 9 geputzt und abgegeben. Sie haben bei der Abgabe nichts beanstandet. Bitte überweisen Sie das Depot von CHF 2'000.– auf mein Konto bei der PostFinance, IBAN CH44 0900 0000 8771 2034 6.\nFreundliche Grüsse\nĐoàn Văn Huy",
+    "Von: Länggass-Stübli GmbH\nAn: Huy Đoàn\nDatum: 5. September 2025\n\nHerr Đoàn, laut Ziffer 12 der Hausordnung wird beim Auszug eine pauschale Endreinigung von CHF 1'500.– verrechnet, egal ob geputzt wurde. Den Rest von CHF 500.– behalten wir für die neuen Vorhänge. Damit ist das Depot aufgebraucht.\nE. Moser-Liechti"
+  ],
+  "expected": [
+    {
+      "text": "Huy Đoàn",
+      "type": "PERSON"
+    },
+    {
+      "text": "huy.doan@example.net",
+      "type": "EMAIL"
+    },
+    {
+      "text": "Restaurant Länggass-Stübli",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "info@laenggass-stuebli.example.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "3. September 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Falkenweg",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "Moser-Liechti",
+      "type": "PERSON"
+    },
+    {
+      "text": "Ngô Thị Yến",
+      "type": "PERSON"
+    },
+    {
+      "text": "31. August",
+      "type": "DATE"
+    },
+    {
+      "text": "Falkenweg 9",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "CHF 2'000.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "PostFinance",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "CH44 0900 0000 8771 2034 6",
+      "type": "IBAN"
+    },
+    {
+      "text": "Đoàn Văn Huy",
+      "type": "PERSON"
+    },
+    {
+      "text": "Länggass-Stübli GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "5. September 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Đoàn",
+      "type": "PERSON"
+    },
+    {
+      "text": "CHF 1'500.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 500.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "E. Moser-Liechti",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 5,
+        "end": 13,
+        "text": "Huy Đoàn",
+        "type": "PERSON"
+      },
+      {
+        "start": 15,
+        "end": 35,
+        "text": "huy.doan@example.net",
+        "type": "EMAIL"
+      },
+      {
+        "start": 41,
+        "end": 67,
+        "text": "Restaurant Länggass-Stübli",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 69,
+        "end": 102,
+        "text": "info@laenggass-stuebli.example.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 111,
+        "end": 128,
+        "text": "3. September 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 152,
+        "end": 161,
+        "text": "Falkenweg",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 178,
+        "end": 191,
+        "text": "Moser-Liechti",
+        "type": "PERSON"
+      },
+      {
+        "start": 203,
+        "end": 214,
+        "text": "Ngô Thị Yến",
+        "type": "PERSON"
+      },
+      {
+        "start": 232,
+        "end": 242,
+        "text": "31. August",
+        "type": "DATE"
+      },
+      {
+        "start": 263,
+        "end": 274,
+        "text": "Falkenweg 9",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 378,
+        "end": 389,
+        "text": "CHF 2'000.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 413,
+        "end": 424,
+        "text": "PostFinance",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 431,
+        "end": 457,
+        "text": "CH44 0900 0000 8771 2034 6",
+        "type": "IBAN"
+      },
+      {
+        "start": 478,
+        "end": 490,
+        "text": "Đoàn Văn Huy",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 5,
+        "end": 25,
+        "text": "Länggass-Stübli GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 30,
+        "end": 38,
+        "text": "Huy Đoàn",
+        "type": "PERSON"
+      },
+      {
+        "start": 46,
+        "end": 63,
+        "text": "5. September 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 70,
+        "end": 74,
+        "text": "Đoàn",
+        "type": "PERSON"
+      },
+      {
+        "start": 156,
+        "end": 167,
+        "text": "CHF 1'500.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 216,
+        "end": 225,
+        "text": "CHF 500.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 297,
+        "end": 313,
+        "text": "E. Moser-Liechti",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

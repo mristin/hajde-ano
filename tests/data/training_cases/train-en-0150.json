@@ -1,0 +1,186 @@
+{
+  "name": "train-en-0150",
+  "description": "Parcel driver's e-mail about an unpaid final salary and withheld deposit for a key card, plus employer reply, Logistik, English. Written by hand, all data is fictional.",
+  "documents": [
+    "Subject: final salary\n\nDear Ms Jenni,\n\nmy last day at Blitzkurier Ostschweiz GmbH was 31 May 2025. Until today, 20 June 2025, I have not received my salary for May (CHF 4,120 net) and the CHF 100 deposit for the depot key card, which I returned to Mr Signer.\n\nPlease pay to CH93 8080 8002 4417 6630 5 (Raiffeisen St. Gallen).\n\nRegards,\nBlessing Chinwendu Oyelaran\nRorschacher Strasse 101, 9000 St. Gallen",
+    "Ms Oyelaran, the May salary will be paid with the next payroll on 25 June. The deposit is kept because the card was damaged. – Nadia Jenni, Blitzkurier"
+  ],
+  "expected": [
+    {
+      "text": "Jenni",
+      "type": "PERSON"
+    },
+    {
+      "text": "Blitzkurier Ostschweiz GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "31 May 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "20 June 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 4,120",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 100",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Signer",
+      "type": "PERSON"
+    },
+    {
+      "text": "CH93 8080 8002 4417 6630 5",
+      "type": "IBAN"
+    },
+    {
+      "text": "Raiffeisen St. Gallen",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Blessing Chinwendu Oyelaran",
+      "type": "PERSON"
+    },
+    {
+      "text": "Rorschacher Strasse 101",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "9000",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "St. Gallen",
+      "type": "CITY"
+    },
+    {
+      "text": "Oyelaran",
+      "type": "PERSON"
+    },
+    {
+      "text": "25 June",
+      "type": "DATE"
+    },
+    {
+      "text": "Nadia Jenni",
+      "type": "PERSON"
+    },
+    {
+      "text": "Blitzkurier",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 31,
+        "end": 36,
+        "text": "Jenni",
+        "type": "PERSON"
+      },
+      {
+        "start": 54,
+        "end": 81,
+        "text": "Blitzkurier Ostschweiz GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 86,
+        "end": 97,
+        "text": "31 May 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 112,
+        "end": 124,
+        "text": "20 June 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 165,
+        "end": 174,
+        "text": "CHF 4,120",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 188,
+        "end": 195,
+        "text": "CHF 100",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 251,
+        "end": 257,
+        "text": "Signer",
+        "type": "PERSON"
+      },
+      {
+        "start": 274,
+        "end": 300,
+        "text": "CH93 8080 8002 4417 6630 5",
+        "type": "IBAN"
+      },
+      {
+        "start": 302,
+        "end": 323,
+        "text": "Raiffeisen St. Gallen",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 336,
+        "end": 363,
+        "text": "Blessing Chinwendu Oyelaran",
+        "type": "PERSON"
+      },
+      {
+        "start": 364,
+        "end": 387,
+        "text": "Rorschacher Strasse 101",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 389,
+        "end": 393,
+        "text": "9000",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 394,
+        "end": 404,
+        "text": "St. Gallen",
+        "type": "CITY"
+      }
+    ],
+    [
+      {
+        "start": 3,
+        "end": 11,
+        "text": "Oyelaran",
+        "type": "PERSON"
+      },
+      {
+        "start": 66,
+        "end": 73,
+        "text": "25 June",
+        "type": "DATE"
+      },
+      {
+        "start": 127,
+        "end": 138,
+        "text": "Nadia Jenni",
+        "type": "PERSON"
+      },
+      {
+        "start": 140,
+        "end": 151,
+        "text": "Blitzkurier",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

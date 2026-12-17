@@ -1,0 +1,53 @@
+{
+  "name": "train-m-072",
+  "description": "Very short SMS reminder from a union secretary to a cleaner, Reinigung. Written by hand, all data is fictional.",
+  "documents": [
+    "Guten Tag Herr Mendonça, bitte bringen Sie morgen 10 Uhr alle Einsatzpläne vom Klinik Pfäffikersee mit. Gruss, Tobias Fankhauser, Unia Zürich Oberland"
+  ],
+  "expected": [
+    {
+      "text": "Mendonça",
+      "type": "PERSON"
+    },
+    {
+      "text": "Klinik Pfäffikersee",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Tobias Fankhauser",
+      "type": "PERSON"
+    },
+    {
+      "text": "Unia Zürich Oberland",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 15,
+        "end": 23,
+        "text": "Mendonça",
+        "type": "PERSON"
+      },
+      {
+        "start": 79,
+        "end": 98,
+        "text": "Klinik Pfäffikersee",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 111,
+        "end": 128,
+        "text": "Tobias Fankhauser",
+        "type": "PERSON"
+      },
+      {
+        "start": 130,
+        "end": 150,
+        "text": "Unia Zürich Oberland",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

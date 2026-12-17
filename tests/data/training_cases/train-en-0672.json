@@ -1,0 +1,83 @@
+{
+  "name": "train-en-0672",
+  "description": "Short e-mail: heating cost advance increased, cleaning worker asks if legal, English. Written by hand, all data is fictional.",
+  "documents": [
+    "Subject: new advance payment heating\n\nDear Sir or Madam, my landlord Pfister Wohnen AG increased the monthly advance for heating and hot water from CHF 140 to CHF 230 from 1 October 2024, by a simple letter. Is this allowed? I clean offices for Bürofee GmbH, my salary is small.\nKind regards, Rosa Amélia Tavares Pinto, Schaffhausen"
+  ],
+  "expected": [
+    {
+      "text": "Pfister Wohnen AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "CHF 140",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 230",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "1 October 2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Bürofee GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Rosa Amélia Tavares Pinto",
+      "type": "PERSON"
+    },
+    {
+      "text": "Schaffhausen",
+      "type": "CITY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 69,
+        "end": 86,
+        "text": "Pfister Wohnen AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 148,
+        "end": 155,
+        "text": "CHF 140",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 159,
+        "end": 166,
+        "text": "CHF 230",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 172,
+        "end": 186,
+        "text": "1 October 2024",
+        "type": "DATE"
+      },
+      {
+        "start": 245,
+        "end": 257,
+        "text": "Bürofee GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 293,
+        "end": 318,
+        "text": "Rosa Amélia Tavares Pinto",
+        "type": "PERSON"
+      },
+      {
+        "start": 320,
+        "end": 332,
+        "text": "Schaffhausen",
+        "type": "CITY"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "name": "train-es-0720",
+  "description": "E-mail about noise-induced hearing loss of a bottling hall worker, Suva audiometry, Logistik, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Hola Sra. Gallardo,\n\nle reenvío lo que me mandó ayer la Suva. En el control audiométrico del camión móvil del 22.05.2024 me encontraron una pérdida de audición en los dos oídos. Trabajo desde hace 11 años en la sala de embotellado y expedición de Getränke Hürlimann Logistik AG en Sihlbrugg, y los protectores que nos dan están rotos casi siempre.\n\nLa Suva dice que la empresa tiene que ponerme en un sitio con menos ruido, pero el jefe, Sr. Thomas Ehrensperger, dice que no hay otro puesto. ¿Me pueden despedir por esto?\n\nGracias,\nAníbal Carreño\nTel. 076 338 90 12"
+  ],
+  "expected": [
+    {
+      "text": "Gallardo",
+      "type": "PERSON"
+    },
+    {
+      "text": "Suva",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "22.05.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Getränke Hürlimann Logistik AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Sihlbrugg",
+      "type": "CITY"
+    },
+    {
+      "text": "Thomas Ehrensperger",
+      "type": "PERSON"
+    },
+    {
+      "text": "Aníbal Carreño",
+      "type": "PERSON"
+    },
+    {
+      "text": "076 338 90 12",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 10,
+        "end": 18,
+        "text": "Gallardo",
+        "type": "PERSON"
+      },
+      {
+        "start": 56,
+        "end": 60,
+        "text": "Suva",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 110,
+        "end": 120,
+        "text": "22.05.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 247,
+        "end": 277,
+        "text": "Getränke Hürlimann Logistik AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 281,
+        "end": 290,
+        "text": "Sihlbrugg",
+        "type": "CITY"
+      },
+      {
+        "start": 352,
+        "end": 356,
+        "text": "Suva",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 442,
+        "end": 461,
+        "text": "Thomas Ehrensperger",
+        "type": "PERSON"
+      },
+      {
+        "start": 532,
+        "end": 546,
+        "text": "Aníbal Carreño",
+        "type": "PERSON"
+      },
+      {
+        "start": 552,
+        "end": 565,
+        "text": "076 338 90 12",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

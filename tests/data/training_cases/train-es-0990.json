@@ -1,0 +1,173 @@
+{
+  "name": "train-es-0990",
+  "description": "Form for the insolvency compensation claim filled in by a counsellor, translated fields, logistics, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Solicitud de indemnización por insolvencia – campos rellenados (borrador para revisar con el cliente)\n\n1. Apellido(s), nombre: Villacís Murillo, Gonzalo Patricio\n2. Fecha de nacimiento: 30.11.1979\n3. N.º AVS: 756.9024.3318.07\n4. Dirección: Route de Cossonay 74, 1008 Prilly\n5. Teléfono: +41 78 925 13 40\n6. Empleador: Léman Fret & Stockage SA, Crissier\n7. Fecha de la quiebra: 14.07.2025 (Office des faillites de l'arrondissement de Lausanne)\n8. Último día de trabajo: 11.07.2025\n9. Salarios impagos: junio y julio 2025, CHF 10'470.– brutos\n10. Cuenta para el pago: CH71 0076 7000 S523 9814 2, Banque Alpes-Léman SA\n11. Caja de desempleo competente: Caisse cantonale de chômage, agence de Lausanne\n\nNota: el cliente aún debe firmar y traer la última nómina."
+  ],
+  "expected": [
+    {
+      "text": "Villacís Murillo, Gonzalo Patricio",
+      "type": "PERSON"
+    },
+    {
+      "text": "30.11.1979",
+      "type": "DATE_OF_BIRTH"
+    },
+    {
+      "text": "756.9024.3318.07",
+      "type": "SOCIAL_SECURITY_NUMBER"
+    },
+    {
+      "text": "Route de Cossonay 74",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "1008",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Prilly",
+      "type": "CITY"
+    },
+    {
+      "text": "+41 78 925 13 40",
+      "type": "PHONE"
+    },
+    {
+      "text": "Léman Fret & Stockage SA",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Crissier",
+      "type": "CITY"
+    },
+    {
+      "text": "14.07.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Office des faillites de l'arrondissement de Lausanne",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "11.07.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 10'470.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CH71 0076 7000 S523 9814 2",
+      "type": "IBAN"
+    },
+    {
+      "text": "Banque Alpes-Léman SA",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Caisse cantonale de chômage, agence de Lausanne",
+      "type": "GOVERNMENT_AGENCY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 127,
+        "end": 161,
+        "text": "Villacís Murillo, Gonzalo Patricio",
+        "type": "PERSON"
+      },
+      {
+        "start": 186,
+        "end": 196,
+        "text": "30.11.1979",
+        "type": "DATE_OF_BIRTH"
+      },
+      {
+        "start": 209,
+        "end": 225,
+        "text": "756.9024.3318.07",
+        "type": "SOCIAL_SECURITY_NUMBER"
+      },
+      {
+        "start": 240,
+        "end": 260,
+        "text": "Route de Cossonay 74",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 262,
+        "end": 266,
+        "text": "1008",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 267,
+        "end": 273,
+        "text": "Prilly",
+        "type": "CITY"
+      },
+      {
+        "start": 287,
+        "end": 303,
+        "text": "+41 78 925 13 40",
+        "type": "PHONE"
+      },
+      {
+        "start": 318,
+        "end": 342,
+        "text": "Léman Fret & Stockage SA",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 344,
+        "end": 352,
+        "text": "Crissier",
+        "type": "CITY"
+      },
+      {
+        "start": 377,
+        "end": 387,
+        "text": "14.07.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 389,
+        "end": 441,
+        "text": "Office des faillites de l'arrondissement de Lausanne",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 469,
+        "end": 479,
+        "text": "11.07.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 521,
+        "end": 533,
+        "text": "CHF 10'470.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 566,
+        "end": 592,
+        "text": "CH71 0076 7000 S523 9814 2",
+        "type": "IBAN"
+      },
+      {
+        "start": 594,
+        "end": 615,
+        "text": "Banque Alpes-Léman SA",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 650,
+        "end": 697,
+        "text": "Caisse cantonale de chômage, agence de Lausanne",
+        "type": "GOVERNMENT_AGENCY"
+      }
+    ]
+  ]
+}

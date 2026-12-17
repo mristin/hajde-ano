@@ -1,0 +1,230 @@
+{
+  "name": "test-es-273",
+  "description": "Couple running a kiosk-restaurant for a franchise dismissed, plus employer reply, Gastro, Spanish, family. Written by hand, all data is fictional.",
+  "documents": [
+    "Carta de los esposos Paredes al empleador (redactada con ayuda de la Misión Católica de Zug)\n\nSr. Reto Inderbitzin\nSeeufer Gastronomie AG\nChamerstrasse 172\n6300 Zug\n\nZug, 14 de octubre de 2024\n\nEstimado Sr. Inderbitzin:\n\nEl 30 de septiembre usted nos comunicó oralmente que el 31 de octubre terminaría nuestro trabajo en el quiosco del lido de Cham. Trabajamos allí desde mayo de 2020, cada temporada de abril a octubre, con contrato indefinido según el último contrato firmado. Por eso pedimos el despido por escrito, con el plazo correcto de tres meses, y el pago del salario hasta el 31 de diciembre de 2024.\n\nAtentamente,\nRigoberto y Nelly Paredes",
+    "Respuesta de Seeufer Gastronomie AG, 21.10.2024 (traducción):\n\nEstimados señores Paredes: Sus contratos son contratos de temporada que terminan automáticamente. No hay despido. Les pagaremos las vacaciones pendientes, CHF 2'310.– para cada uno. R. Inderbitzin"
+  ],
+  "expected": [
+    {
+      "text": "Paredes",
+      "type": "FAMILY"
+    },
+    {
+      "text": "Misión Católica de Zug",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Reto Inderbitzin",
+      "type": "PERSON"
+    },
+    {
+      "text": "Seeufer Gastronomie AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Chamerstrasse 172",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "6300",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Zug",
+      "type": "CITY"
+    },
+    {
+      "text": "14 de octubre de 2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Inderbitzin",
+      "type": "PERSON"
+    },
+    {
+      "text": "30 de septiembre",
+      "type": "DATE"
+    },
+    {
+      "text": "31 de octubre",
+      "type": "DATE"
+    },
+    {
+      "text": "Cham",
+      "type": "CITY"
+    },
+    {
+      "text": "mayo de 2020",
+      "type": "DATE"
+    },
+    {
+      "text": "31 de diciembre de 2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Rigoberto",
+      "type": "PERSON"
+    },
+    {
+      "text": "Nelly",
+      "type": "PERSON"
+    },
+    {
+      "text": "21.10.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 2'310.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "R. Inderbitzin",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 21,
+        "end": 28,
+        "text": "Paredes",
+        "type": "FAMILY"
+      },
+      {
+        "start": 69,
+        "end": 91,
+        "text": "Misión Católica de Zug",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 98,
+        "end": 114,
+        "text": "Reto Inderbitzin",
+        "type": "PERSON"
+      },
+      {
+        "start": 115,
+        "end": 137,
+        "text": "Seeufer Gastronomie AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 138,
+        "end": 155,
+        "text": "Chamerstrasse 172",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 156,
+        "end": 160,
+        "text": "6300",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 161,
+        "end": 164,
+        "text": "Zug",
+        "type": "CITY"
+      },
+      {
+        "start": 166,
+        "end": 169,
+        "text": "Zug",
+        "type": "CITY"
+      },
+      {
+        "start": 171,
+        "end": 192,
+        "text": "14 de octubre de 2024",
+        "type": "DATE"
+      },
+      {
+        "start": 207,
+        "end": 218,
+        "text": "Inderbitzin",
+        "type": "PERSON"
+      },
+      {
+        "start": 224,
+        "end": 240,
+        "text": "30 de septiembre",
+        "type": "DATE"
+      },
+      {
+        "start": 277,
+        "end": 290,
+        "text": "31 de octubre",
+        "type": "DATE"
+      },
+      {
+        "start": 344,
+        "end": 348,
+        "text": "Cham",
+        "type": "CITY"
+      },
+      {
+        "start": 372,
+        "end": 384,
+        "text": "mayo de 2020",
+        "type": "DATE"
+      },
+      {
+        "start": 587,
+        "end": 610,
+        "text": "31 de diciembre de 2024",
+        "type": "DATE"
+      },
+      {
+        "start": 626,
+        "end": 635,
+        "text": "Rigoberto",
+        "type": "PERSON"
+      },
+      {
+        "start": 638,
+        "end": 643,
+        "text": "Nelly",
+        "type": "PERSON"
+      },
+      {
+        "start": 644,
+        "end": 651,
+        "text": "Paredes",
+        "type": "FAMILY"
+      }
+    ],
+    [
+      {
+        "start": 13,
+        "end": 35,
+        "text": "Seeufer Gastronomie AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 37,
+        "end": 47,
+        "text": "21.10.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 81,
+        "end": 88,
+        "text": "Paredes",
+        "type": "FAMILY"
+      },
+      {
+        "start": 218,
+        "end": 229,
+        "text": "CHF 2'310.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 245,
+        "end": 259,
+        "text": "R. Inderbitzin",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

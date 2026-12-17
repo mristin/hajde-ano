@@ -1,0 +1,116 @@
+{
+  "name": "test-es-147",
+  "description": "E-mail of a driver about driving-time violations and the company reply, Spanish, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "Asunto: tiempos de conducción\n\nSr. Gubler:\n\nLe escribo porque en las últimas tres semanas me han programado rutas de 11 horas de volante entre Chiasso y Basilea, sin la pausa de 45 minutos. Si me para la policía, la multa es para mí. No voy a seguir así.\n\nAlexis Cárdenas Pinto, conductor n.º 2219, Camionaggio Gottardo SA",
+    "Sr. Cárdenas:\n\nLas rutas se ajustarán desde el 03.03.2025. Le recuerdo que usted también es responsable de respetar los tiempos. Le pido que no envíe copias de este tema a Unia sin hablar antes con la dirección.\n\nMarco Gubler, jefe de flota"
+  ],
+  "expected": [
+    {
+      "text": "Gubler",
+      "type": "PERSON"
+    },
+    {
+      "text": "Chiasso",
+      "type": "CITY"
+    },
+    {
+      "text": "Basilea",
+      "type": "CITY"
+    },
+    {
+      "text": "Alexis Cárdenas Pinto",
+      "type": "PERSON"
+    },
+    {
+      "text": "2219",
+      "type": "CUSTOMER_NUMBER"
+    },
+    {
+      "text": "Camionaggio Gottardo SA",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Cárdenas",
+      "type": "PERSON"
+    },
+    {
+      "text": "03.03.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Unia",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Marco Gubler",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 35,
+        "end": 41,
+        "text": "Gubler",
+        "type": "PERSON"
+      },
+      {
+        "start": 143,
+        "end": 150,
+        "text": "Chiasso",
+        "type": "CITY"
+      },
+      {
+        "start": 153,
+        "end": 160,
+        "text": "Basilea",
+        "type": "CITY"
+      },
+      {
+        "start": 256,
+        "end": 277,
+        "text": "Alexis Cárdenas Pinto",
+        "type": "PERSON"
+      },
+      {
+        "start": 293,
+        "end": 297,
+        "text": "2219",
+        "type": "CUSTOMER_NUMBER"
+      },
+      {
+        "start": 299,
+        "end": 322,
+        "text": "Camionaggio Gottardo SA",
+        "type": "ORGANIZATION"
+      }
+    ],
+    [
+      {
+        "start": 4,
+        "end": 12,
+        "text": "Cárdenas",
+        "type": "PERSON"
+      },
+      {
+        "start": 47,
+        "end": 57,
+        "text": "03.03.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 172,
+        "end": 176,
+        "text": "Unia",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 213,
+        "end": 225,
+        "text": "Marco Gubler",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,129 @@
+{
+  "name": "train-es-0429",
+  "description": "E-mail of a union to an agency about a couple placed on a farm without pay slips, family, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "De: santiago.rivadeneira@syna.ch\nPara: info@agrihelp-personal.ch\nFecha: 17.09.2024\nAsunto: Pareja Zambrano – recibos de salario\n\nEstimados señores:\n\nLos esposos Zambrano trabajan desde el 1 de julio de 2024 por medio de su agencia en la granja de la familia Gasser en Ins (cosecha de verduras). Hasta hoy no han recibido ningún recibo de salario, solo pagos en efectivo de unos CHF 2'900 por persona y mes, sin descuentos sociales visibles.\n\nLes pido enviarme en 10 días los recibos de julio y agosto y la confirmación del registro en la caja de compensación y en la aseguradora de accidentes.\n\nSaludos,\nSantiago Rivadeneira\nSyna Seeland\n032 328 51 06"
+  ],
+  "expected": [
+    {
+      "text": "santiago.rivadeneira@syna.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "info@agrihelp-personal.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "17.09.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Zambrano",
+      "type": "FAMILY"
+    },
+    {
+      "text": "1 de julio de 2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Gasser",
+      "type": "FAMILY"
+    },
+    {
+      "text": "Ins",
+      "type": "CITY"
+    },
+    {
+      "text": "CHF 2'900",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Santiago Rivadeneira",
+      "type": "PERSON"
+    },
+    {
+      "text": "Syna Seeland",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "032 328 51 06",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 4,
+        "end": 32,
+        "text": "santiago.rivadeneira@syna.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 39,
+        "end": 64,
+        "text": "info@agrihelp-personal.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 72,
+        "end": 82,
+        "text": "17.09.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 98,
+        "end": 106,
+        "text": "Zambrano",
+        "type": "FAMILY"
+      },
+      {
+        "start": 161,
+        "end": 169,
+        "text": "Zambrano",
+        "type": "FAMILY"
+      },
+      {
+        "start": 188,
+        "end": 206,
+        "text": "1 de julio de 2024",
+        "type": "DATE"
+      },
+      {
+        "start": 258,
+        "end": 264,
+        "text": "Gasser",
+        "type": "FAMILY"
+      },
+      {
+        "start": 268,
+        "end": 271,
+        "text": "Ins",
+        "type": "CITY"
+      },
+      {
+        "start": 378,
+        "end": 387,
+        "text": "CHF 2'900",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 604,
+        "end": 624,
+        "text": "Santiago Rivadeneira",
+        "type": "PERSON"
+      },
+      {
+        "start": 625,
+        "end": 637,
+        "text": "Syna Seeland",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 638,
+        "end": 651,
+        "text": "032 328 51 06",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,129 @@
+{
+  "name": "train-es-0270-ch",
+  "description": "Complaint to labour inspectorate about dismissal of a worker who reported safety issues, logistics, Spanish. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "Al Arbeitsinspektorat des Kantons St. Gallen\n\nMe llamo Nelson Huaman Tito, trabajé como carretillero en Bodensee Cargo Hub AG, Rorschacher Strasse 290, 9016 St. Gallen. El 10 de junio de 2025 avisé por escrito que la carretilla n.º 4 no tenía frenos buenos. El 13 de junio me despidieron, sin preaviso, diciendo que soy «conflictivo». Quiero que controlen las máquinas porque mis compañeros siguen en peligro. Mi teléfono 076 845 39 02, correo nelson.huaman@gmx.ch.\n\nSt. Gallen, 20.06.2025"
+  ],
+  "expected": [
+    {
+      "text": "Arbeitsinspektorat des Kantons St. Gallen",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "Nelson Huaman Tito",
+      "type": "PERSON"
+    },
+    {
+      "text": "Bodensee Cargo Hub AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Rorschacher Strasse 290",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "9016",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "St. Gallen",
+      "type": "CITY"
+    },
+    {
+      "text": "10 de junio de 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "13 de junio",
+      "type": "DATE"
+    },
+    {
+      "text": "076 845 39 02",
+      "type": "PHONE"
+    },
+    {
+      "text": "nelson.huaman@gmx.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "20.06.2025",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 3,
+        "end": 44,
+        "text": "Arbeitsinspektorat des Kantons St. Gallen",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 55,
+        "end": 73,
+        "text": "Nelson Huaman Tito",
+        "type": "PERSON"
+      },
+      {
+        "start": 104,
+        "end": 125,
+        "text": "Bodensee Cargo Hub AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 127,
+        "end": 150,
+        "text": "Rorschacher Strasse 290",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 152,
+        "end": 156,
+        "text": "9016",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 157,
+        "end": 167,
+        "text": "St. Gallen",
+        "type": "CITY"
+      },
+      {
+        "start": 172,
+        "end": 191,
+        "text": "10 de junio de 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 261,
+        "end": 272,
+        "text": "13 de junio",
+        "type": "DATE"
+      },
+      {
+        "start": 422,
+        "end": 435,
+        "text": "076 845 39 02",
+        "type": "PHONE"
+      },
+      {
+        "start": 444,
+        "end": 464,
+        "text": "nelson.huaman@gmx.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 467,
+        "end": 477,
+        "text": "St. Gallen",
+        "type": "CITY"
+      },
+      {
+        "start": 479,
+        "end": 489,
+        "text": "20.06.2025",
+        "type": "DATE"
+      }
+    ]
+  ]
+}

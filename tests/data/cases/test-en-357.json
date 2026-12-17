@@ -1,0 +1,149 @@
+{
+  "name": "test-en-357",
+  "description": "Polish apple picker on a Thurgau farm, room and board deductions and unpaid overtime, e-mail to counsellor, English. Written by hand, all data is fictional.",
+  "documents": [
+    "Dear Ms Wehrli,\n\nthank you for the meeting yesterday. As you asked, here the facts in writing.\n\nI am Bartosz Wieczorek, Polish, I work since 18 August 2025 in the apple harvest on the farm of the Oberholzer family, Seestrasse 140, 8595 Altnau. I sleep in a room in the barn with three other men. They take CHF 12 per day for the room and CHF 18 per day for food. In September I worked 61 hours in one week, the contract says 55 hours.\n\nMy last day will be 31 October 2025. I want the overtime paid before I go back to Poland.\n\nBest regards\nBartosz Wieczorek\n+48 601 337 912"
+  ],
+  "expected": [
+    {
+      "text": "Wehrli",
+      "type": "PERSON"
+    },
+    {
+      "text": "Bartosz Wieczorek",
+      "type": "PERSON"
+    },
+    {
+      "text": "Polish",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "18 August 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Oberholzer",
+      "type": "FAMILY"
+    },
+    {
+      "text": "Seestrasse 140",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "8595",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Altnau",
+      "type": "CITY"
+    },
+    {
+      "text": "CHF 12",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 18",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "31 October 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Poland",
+      "type": "COUNTRY"
+    },
+    {
+      "text": "+48 601 337 912",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 8,
+        "end": 14,
+        "text": "Wehrli",
+        "type": "PERSON"
+      },
+      {
+        "start": 101,
+        "end": 118,
+        "text": "Bartosz Wieczorek",
+        "type": "PERSON"
+      },
+      {
+        "start": 120,
+        "end": 126,
+        "text": "Polish",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 141,
+        "end": 155,
+        "text": "18 August 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 196,
+        "end": 206,
+        "text": "Oberholzer",
+        "type": "FAMILY"
+      },
+      {
+        "start": 215,
+        "end": 229,
+        "text": "Seestrasse 140",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 231,
+        "end": 235,
+        "text": "8595",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 236,
+        "end": 242,
+        "text": "Altnau",
+        "type": "CITY"
+      },
+      {
+        "start": 306,
+        "end": 312,
+        "text": "CHF 12",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 338,
+        "end": 344,
+        "text": "CHF 18",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 456,
+        "end": 471,
+        "text": "31 October 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 518,
+        "end": 524,
+        "text": "Poland",
+        "type": "COUNTRY"
+      },
+      {
+        "start": 540,
+        "end": 557,
+        "text": "Bartosz Wieczorek",
+        "type": "PERSON"
+      },
+      {
+        "start": 558,
+        "end": 573,
+        "text": "+48 601 337 912",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

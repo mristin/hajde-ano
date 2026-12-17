@@ -1,0 +1,172 @@
+{
+  "name": "test-c-034",
+  "description": "Room above the restaurant to be vacated within days after dismissal, Gastro, Bellinzona, Italian and German. Written by hand, all data is fictional.",
+  "documents": [
+    "Bellinzona, 20 gennaio 2026\n\nEgregio signor Quispe Huallpa,\ncon la presente le comunichiamo la disdetta del rapporto di lavoro per il 28 febbraio 2026. La camera al primo piano dell'Osteria Al Portico dovrà essere liberata entro il 31 gennaio 2026.\nDistinti saluti\nGianluca Pedretti, Al Portico Gastro Sagl",
+    "Notiz ASI, Sportello inquilini Bellinzona, 23.1.2026: Wilber Quispe Huallpa, peruanisch, Koch. Zimmer zu Fr. 400 monatlich, eigener mündlicher Mietvertrag neben dem Arbeitsvertrag. Kündigung des Zimmers ohne amtliches Formular und mit einer Frist von elf Tagen: nichtig. Antwort an Herrn Pedretti verfasst; falls er auf dem Auszug beharrt, Gesuch an das Ufficio di conciliazione in materia di locazione di Bellinzona."
+  ],
+  "expected": [
+    {
+      "text": "Bellinzona",
+      "type": "CITY"
+    },
+    {
+      "text": "20 gennaio 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Quispe Huallpa",
+      "type": "PERSON"
+    },
+    {
+      "text": "28 febbraio 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Osteria Al Portico",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "31 gennaio 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Gianluca Pedretti",
+      "type": "PERSON"
+    },
+    {
+      "text": "Al Portico Gastro Sagl",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "ASI",
+      "type": "ORG_ABBREVIATION"
+    },
+    {
+      "text": "23.1.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Wilber Quispe Huallpa",
+      "type": "PERSON"
+    },
+    {
+      "text": "peruanisch",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Fr. 400",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Pedretti",
+      "type": "PERSON"
+    },
+    {
+      "text": "Ufficio di conciliazione in materia di locazione di Bellinzona",
+      "type": "GOVERNMENT_AGENCY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 10,
+        "text": "Bellinzona",
+        "type": "CITY"
+      },
+      {
+        "start": 12,
+        "end": 27,
+        "text": "20 gennaio 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 44,
+        "end": 58,
+        "text": "Quispe Huallpa",
+        "type": "PERSON"
+      },
+      {
+        "start": 134,
+        "end": 150,
+        "text": "28 febbraio 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 182,
+        "end": 200,
+        "text": "Osteria Al Portico",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 232,
+        "end": 247,
+        "text": "31 gennaio 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 265,
+        "end": 282,
+        "text": "Gianluca Pedretti",
+        "type": "PERSON"
+      },
+      {
+        "start": 284,
+        "end": 306,
+        "text": "Al Portico Gastro Sagl",
+        "type": "ORGANIZATION"
+      }
+    ],
+    [
+      {
+        "start": 6,
+        "end": 9,
+        "text": "ASI",
+        "type": "ORG_ABBREVIATION"
+      },
+      {
+        "start": 31,
+        "end": 41,
+        "text": "Bellinzona",
+        "type": "CITY"
+      },
+      {
+        "start": 43,
+        "end": 52,
+        "text": "23.1.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 54,
+        "end": 75,
+        "text": "Wilber Quispe Huallpa",
+        "type": "PERSON"
+      },
+      {
+        "start": 77,
+        "end": 87,
+        "text": "peruanisch",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 105,
+        "end": 112,
+        "text": "Fr. 400",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 288,
+        "end": 296,
+        "text": "Pedretti",
+        "type": "PERSON"
+      },
+      {
+        "start": 354,
+        "end": 416,
+        "text": "Ufficio di conciliazione in materia di locazione di Bellinzona",
+        "type": "GOVERNMENT_AGENCY"
+      }
+    ]
+  ]
+}

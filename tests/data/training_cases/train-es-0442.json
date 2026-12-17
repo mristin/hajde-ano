@@ -1,0 +1,107 @@
+{
+  "name": "train-es-0442",
+  "description": "WhatsApp chat between two temp workers about an agency deducting work shoes and health insurance, Logistik, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Kendry: bro viste el recibo de Swissjob Partner? me quitaron 89 francos por los zapatos de seguridad\nYordan: a mi tambien jaja y otros 412 de «KVG»\nKendry: eso es el seguro medico?? yo ya tengo mi Visana propia\nYordan: preguntale a la doña del sindicato, la Sra. Wüthrich, ella sabe\nKendry: tienes su numero\nYordan: 031 385 22 74 martes y jueves"
+  ],
+  "expected": [
+    {
+      "text": "Kendry",
+      "type": "PERSON"
+    },
+    {
+      "text": "Swissjob Partner",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "89 francos",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Yordan",
+      "type": "PERSON"
+    },
+    {
+      "text": "Visana",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Wüthrich",
+      "type": "PERSON"
+    },
+    {
+      "text": "031 385 22 74",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 6,
+        "text": "Kendry",
+        "type": "PERSON"
+      },
+      {
+        "start": 31,
+        "end": 47,
+        "text": "Swissjob Partner",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 61,
+        "end": 71,
+        "text": "89 francos",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 101,
+        "end": 107,
+        "text": "Yordan",
+        "type": "PERSON"
+      },
+      {
+        "start": 148,
+        "end": 154,
+        "text": "Kendry",
+        "type": "PERSON"
+      },
+      {
+        "start": 197,
+        "end": 203,
+        "text": "Visana",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 211,
+        "end": 217,
+        "text": "Yordan",
+        "type": "PERSON"
+      },
+      {
+        "start": 263,
+        "end": 271,
+        "text": "Wüthrich",
+        "type": "PERSON"
+      },
+      {
+        "start": 283,
+        "end": 289,
+        "text": "Kendry",
+        "type": "PERSON"
+      },
+      {
+        "start": 308,
+        "end": 314,
+        "text": "Yordan",
+        "type": "PERSON"
+      },
+      {
+        "start": 316,
+        "end": 329,
+        "text": "031 385 22 74",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

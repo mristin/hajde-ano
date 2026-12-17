@@ -1,0 +1,163 @@
+{
+  "name": "test-en-094",
+  "description": "HR e-mail of a Ticino cleaning company explaining holiday hours and supplements on a payslip, English, Reinigung. Written by hand, all data is fictional.",
+  "documents": [
+    "From: hr@purezza-ticino.ch\nTo: rowena.bacani@gmail.com\nDate: 8 January 2025\nSubject: Your payslip December\n\nDear Ms Bacani,\n\nYou asked why your December payslip shows only 62 hours although you worked during the holidays. The hours of 25 December and 26 December were recorded as public holidays and paid at your normal rate of CHF 20.60. Work on 31 December after 20:00 is not a surcharge period under our internal rules.\n\nThe holiday supplement of 10.64% (CHF 135.90) is included in the line \"Ferienentschädigung\".\n\nIf you still think something is missing, please contact your area manager, Mr Ivo Cattaneo-Ruggia, on 091 922 73 40.\n\nBest regards\nHR team, Purezza Ticino SA, Via Cantonale 18, 6900 Lugano"
+  ],
+  "expected": [
+    {
+      "text": "hr@purezza-ticino.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "rowena.bacani@gmail.com",
+      "type": "EMAIL"
+    },
+    {
+      "text": "8 January 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Bacani",
+      "type": "PERSON"
+    },
+    {
+      "text": "25 December",
+      "type": "DATE"
+    },
+    {
+      "text": "26 December",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 20.60",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "31 December",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 135.90",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Ivo Cattaneo-Ruggia",
+      "type": "PERSON"
+    },
+    {
+      "text": "091 922 73 40",
+      "type": "PHONE"
+    },
+    {
+      "text": "Purezza Ticino SA",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Via Cantonale 18",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "6900",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Lugano",
+      "type": "CITY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 6,
+        "end": 26,
+        "text": "hr@purezza-ticino.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 31,
+        "end": 54,
+        "text": "rowena.bacani@gmail.com",
+        "type": "EMAIL"
+      },
+      {
+        "start": 61,
+        "end": 75,
+        "text": "8 January 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 116,
+        "end": 122,
+        "text": "Bacani",
+        "type": "PERSON"
+      },
+      {
+        "start": 235,
+        "end": 246,
+        "text": "25 December",
+        "type": "DATE"
+      },
+      {
+        "start": 251,
+        "end": 262,
+        "text": "26 December",
+        "type": "DATE"
+      },
+      {
+        "start": 328,
+        "end": 337,
+        "text": "CHF 20.60",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 347,
+        "end": 358,
+        "text": "31 December",
+        "type": "DATE"
+      },
+      {
+        "start": 458,
+        "end": 468,
+        "text": "CHF 135.90",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 596,
+        "end": 615,
+        "text": "Ivo Cattaneo-Ruggia",
+        "type": "PERSON"
+      },
+      {
+        "start": 620,
+        "end": 633,
+        "text": "091 922 73 40",
+        "type": "PHONE"
+      },
+      {
+        "start": 658,
+        "end": 675,
+        "text": "Purezza Ticino SA",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 677,
+        "end": 693,
+        "text": "Via Cantonale 18",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 695,
+        "end": 699,
+        "text": "6900",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 700,
+        "end": 706,
+        "text": "Lugano",
+        "type": "CITY"
+      }
+    ]
+  ]
+}

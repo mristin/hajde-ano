@@ -1,0 +1,121 @@
+{
+  "name": "test-en-420",
+  "description": "Chat between two counsellors about a temp worker's missing payslips, English. Written by hand, all data is fictional.",
+  "documents": [
+    "Liz: Saw your note on Ahmadzai. Did Swisspower Temp ever send the payslips?\nJonas: Nope. Third reminder went out on 03.06. Their Winterthur branch keeps saying the lady in payroll is on holiday.\nLiz: Classic. Shall we go to the AWA? Temp agencies need a licence, they'll care.\nJonas: Good idea. I'll draft it. Farid also says they deducted CHF 60 a week for the shuttle bus.\nLiz: Put that in too."
+  ],
+  "expected": [
+    {
+      "text": "Liz",
+      "type": "PERSON"
+    },
+    {
+      "text": "Ahmadzai",
+      "type": "PERSON"
+    },
+    {
+      "text": "Swisspower Temp",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Jonas",
+      "type": "PERSON"
+    },
+    {
+      "text": "03.06.",
+      "type": "DATE"
+    },
+    {
+      "text": "Winterthur",
+      "type": "CITY"
+    },
+    {
+      "text": "AWA",
+      "type": "ORG_ABBREVIATION"
+    },
+    {
+      "text": "Farid",
+      "type": "PERSON"
+    },
+    {
+      "text": "CHF 60",
+      "type": "AMOUNT"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 3,
+        "text": "Liz",
+        "type": "PERSON"
+      },
+      {
+        "start": 22,
+        "end": 30,
+        "text": "Ahmadzai",
+        "type": "PERSON"
+      },
+      {
+        "start": 36,
+        "end": 51,
+        "text": "Swisspower Temp",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 76,
+        "end": 81,
+        "text": "Jonas",
+        "type": "PERSON"
+      },
+      {
+        "start": 116,
+        "end": 122,
+        "text": "03.06.",
+        "type": "DATE"
+      },
+      {
+        "start": 129,
+        "end": 139,
+        "text": "Winterthur",
+        "type": "CITY"
+      },
+      {
+        "start": 195,
+        "end": 198,
+        "text": "Liz",
+        "type": "PERSON"
+      },
+      {
+        "start": 228,
+        "end": 231,
+        "text": "AWA",
+        "type": "ORG_ABBREVIATION"
+      },
+      {
+        "start": 277,
+        "end": 282,
+        "text": "Jonas",
+        "type": "PERSON"
+      },
+      {
+        "start": 310,
+        "end": 315,
+        "text": "Farid",
+        "type": "PERSON"
+      },
+      {
+        "start": 340,
+        "end": 346,
+        "text": "CHF 60",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 375,
+        "end": 378,
+        "text": "Liz",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

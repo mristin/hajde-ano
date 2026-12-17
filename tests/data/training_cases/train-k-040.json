@@ -1,0 +1,119 @@
+{
+  "name": "train-k-040",
+  "description": "Worker's own e-mail in imperfect German: boss pressures him to work during accident leave, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "Betreff: problem mit chef während unfall\n\nGuten Tag Herr Imfeld\n\nich bin Edson Brito Monteiro, ich arbeite bei Frachtwerk Seetal AG in Hochdorf. Seit mein Unfall am 7. Oktober (Knie, Hubwagen) bin ich krankgeschrieben. Mein Chef Kilian Rölli ruft jeden Tag an, er sagt ich muss mindestens für «Büroarbeit» kommen und die Suva hat ihm gesagt, ich kann. Aber Suva hat mir nichts gesagt und mein Arzt sagt 100% bis 15. November. Er sagt er kündigt mich. Darf er das?\n\nDanke vielmal\nEdson\n078 330 94 17"
+  ],
+  "expected": [
+    {
+      "text": "Imfeld",
+      "type": "PERSON"
+    },
+    {
+      "text": "Edson Brito Monteiro",
+      "type": "PERSON"
+    },
+    {
+      "text": "Frachtwerk Seetal AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Hochdorf",
+      "type": "CITY"
+    },
+    {
+      "text": "7. Oktober",
+      "type": "DATE"
+    },
+    {
+      "text": "Kilian Rölli",
+      "type": "PERSON"
+    },
+    {
+      "text": "Suva",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "15. November",
+      "type": "DATE"
+    },
+    {
+      "text": "Edson",
+      "type": "PERSON"
+    },
+    {
+      "text": "078 330 94 17",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 57,
+        "end": 63,
+        "text": "Imfeld",
+        "type": "PERSON"
+      },
+      {
+        "start": 73,
+        "end": 93,
+        "text": "Edson Brito Monteiro",
+        "type": "PERSON"
+      },
+      {
+        "start": 111,
+        "end": 131,
+        "text": "Frachtwerk Seetal AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 135,
+        "end": 143,
+        "text": "Hochdorf",
+        "type": "CITY"
+      },
+      {
+        "start": 165,
+        "end": 175,
+        "text": "7. Oktober",
+        "type": "DATE"
+      },
+      {
+        "start": 229,
+        "end": 241,
+        "text": "Kilian Rölli",
+        "type": "PERSON"
+      },
+      {
+        "start": 321,
+        "end": 325,
+        "text": "Suva",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 357,
+        "end": 361,
+        "text": "Suva",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 412,
+        "end": 424,
+        "text": "15. November",
+        "type": "DATE"
+      },
+      {
+        "start": 479,
+        "end": 484,
+        "text": "Edson",
+        "type": "PERSON"
+      },
+      {
+        "start": 485,
+        "end": 498,
+        "text": "078 330 94 17",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

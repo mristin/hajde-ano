@@ -1,0 +1,125 @@
+{
+  "name": "test-en-269",
+  "description": "Employee asks for written reasons for dismissal, short letter in English, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "Abebe Worku\nMurtenstrasse 7\n3008 Bern\n\nColisport Logistik Schönbühl AG\nHR department\n3322 Schönbühl\n\nBern, 21 October 2024\n\nRequest for reasons for my dismissal\n\nDear Sir or Madam,\n\nOn 15 October 2024 I received notice of termination to 31 December 2024. According to Art. 335 para. 2 CO I ask you to give me the reasons for this dismissal in writing.\n\nYours faithfully,\nAbebe Worku"
+  ],
+  "expected": [
+    {
+      "text": "Abebe Worku",
+      "type": "PERSON"
+    },
+    {
+      "text": "Murtenstrasse 7",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "3008",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Bern",
+      "type": "CITY"
+    },
+    {
+      "text": "Colisport Logistik Schönbühl AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "3322",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Schönbühl",
+      "type": "CITY"
+    },
+    {
+      "text": "21 October 2024",
+      "type": "DATE"
+    },
+    {
+      "text": "15 October 2024",
+      "type": "DATE"
+    },
+    {
+      "text": "31 December 2024",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 11,
+        "text": "Abebe Worku",
+        "type": "PERSON"
+      },
+      {
+        "start": 12,
+        "end": 27,
+        "text": "Murtenstrasse 7",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 28,
+        "end": 32,
+        "text": "3008",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 33,
+        "end": 37,
+        "text": "Bern",
+        "type": "CITY"
+      },
+      {
+        "start": 39,
+        "end": 70,
+        "text": "Colisport Logistik Schönbühl AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 85,
+        "end": 89,
+        "text": "3322",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 90,
+        "end": 99,
+        "text": "Schönbühl",
+        "type": "CITY"
+      },
+      {
+        "start": 101,
+        "end": 105,
+        "text": "Bern",
+        "type": "CITY"
+      },
+      {
+        "start": 107,
+        "end": 122,
+        "text": "21 October 2024",
+        "type": "DATE"
+      },
+      {
+        "start": 185,
+        "end": 200,
+        "text": "15 October 2024",
+        "type": "DATE"
+      },
+      {
+        "start": 237,
+        "end": 253,
+        "text": "31 December 2024",
+        "type": "DATE"
+      },
+      {
+        "start": 371,
+        "end": 382,
+        "text": "Abebe Worku",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

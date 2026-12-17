@@ -1,0 +1,200 @@
+{
+  "name": "train-g-180",
+  "description": "Debt collection against a former van driver for a training course cost, Nidwalden, with reply letter, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "Betreibungsamt Nidwalden\nEngelbergstrasse 34, 6371 Stans\n\nZahlungsbefehl Betreibung Nr. 251204\nGläubiger: Bürgenstock Transporte AG, Seestrasse 2, 6052 Hergiswil\nSchuldnerin: Fatma Yıldırım-Koç, Mühlebachstrasse 7, 6374 Buochs\nForderung: CHF 3'600.00 (Rückforderung Kosten Führerausweis Kat. C1, Austritt vor Ablauf von 2 Jahren)\nDatum: 10.04.2025",
+    "Buochs, 15. April 2025\n\nRechtsvorschlag\n\nIch erhebe Rechtsvorschlag gegen die Betreibung Nr. 251204. Eine Vereinbarung über die Rückzahlung habe ich nie unterschrieben. Die Bürgenstock Transporte AG hat mir gekündigt, nicht ich.\n\nFatma Yıldırım-Koç"
+  ],
+  "expected": [
+    {
+      "text": "Betreibungsamt Nidwalden",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "Engelbergstrasse 34",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "6371",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Stans",
+      "type": "CITY"
+    },
+    {
+      "text": "251204",
+      "type": "DEBT_COLLECTION_REF"
+    },
+    {
+      "text": "Bürgenstock Transporte AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Seestrasse 2",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "6052",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Hergiswil",
+      "type": "CITY"
+    },
+    {
+      "text": "Fatma Yıldırım-Koç",
+      "type": "PERSON"
+    },
+    {
+      "text": "Mühlebachstrasse 7",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "6374",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Buochs",
+      "type": "CITY"
+    },
+    {
+      "text": "CHF 3'600.00",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "10.04.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "15. April 2025",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 24,
+        "text": "Betreibungsamt Nidwalden",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 25,
+        "end": 44,
+        "text": "Engelbergstrasse 34",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 46,
+        "end": 50,
+        "text": "6371",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 51,
+        "end": 56,
+        "text": "Stans",
+        "type": "CITY"
+      },
+      {
+        "start": 88,
+        "end": 94,
+        "text": "251204",
+        "type": "DEBT_COLLECTION_REF"
+      },
+      {
+        "start": 106,
+        "end": 131,
+        "text": "Bürgenstock Transporte AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 133,
+        "end": 145,
+        "text": "Seestrasse 2",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 147,
+        "end": 151,
+        "text": "6052",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 152,
+        "end": 161,
+        "text": "Hergiswil",
+        "type": "CITY"
+      },
+      {
+        "start": 175,
+        "end": 193,
+        "text": "Fatma Yıldırım-Koç",
+        "type": "PERSON"
+      },
+      {
+        "start": 195,
+        "end": 213,
+        "text": "Mühlebachstrasse 7",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 215,
+        "end": 219,
+        "text": "6374",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 220,
+        "end": 226,
+        "text": "Buochs",
+        "type": "CITY"
+      },
+      {
+        "start": 238,
+        "end": 250,
+        "text": "CHF 3'600.00",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 337,
+        "end": 347,
+        "text": "10.04.2025",
+        "type": "DATE"
+      }
+    ],
+    [
+      {
+        "start": 0,
+        "end": 6,
+        "text": "Buochs",
+        "type": "CITY"
+      },
+      {
+        "start": 8,
+        "end": 22,
+        "text": "15. April 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 93,
+        "end": 99,
+        "text": "251204",
+        "type": "DEBT_COLLECTION_REF"
+      },
+      {
+        "start": 173,
+        "end": 198,
+        "text": "Bürgenstock Transporte AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 230,
+        "end": 248,
+        "text": "Fatma Yıldırım-Koç",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

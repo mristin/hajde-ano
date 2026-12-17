@@ -1,0 +1,43 @@
+{
+  "name": "test-es-042-ch",
+  "description": "SMS from a restaurant manager announcing late wages, Gastro, Spanish. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "Info para todo el personal del Tapas Bar El Faro Rapperswil: los sueldos de marzo llegan el 15/04 por problema con el banco. Disculpen. Inaki"
+  ],
+  "expected": [
+    {
+      "text": "Tapas Bar El Faro Rapperswil",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "15/04",
+      "type": "DATE"
+    },
+    {
+      "text": "Inaki",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 31,
+        "end": 59,
+        "text": "Tapas Bar El Faro Rapperswil",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 92,
+        "end": 97,
+        "text": "15/04",
+        "type": "DATE"
+      },
+      {
+        "start": 136,
+        "end": 141,
+        "text": "Inaki",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

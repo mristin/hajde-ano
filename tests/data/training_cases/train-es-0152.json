@@ -1,0 +1,143 @@
+{
+  "name": "train-es-0152",
+  "description": "WhatsApp chat of a couple about mould in the staff flat above a restaurant, Gastro, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "[08/01/25 21:14] Yesenia: amor ya volvio el moho en la pared del dormitorio, la nena tose toda la noche\n[08/01/25 21:16] Darwin: le dije al patron 3 veces, dice q es porque no ventilamos\n[08/01/25 21:16] Darwin: el piso es del restaurante, Trattoria Il Glicine, y nos quitan 1100 francos cada mes\n[08/01/25 21:20] Yesenia: la señora del sindicato dijo q podemos bajar el alquiler si hay defectos\n[08/01/25 21:21] Darwin: si pero tengo miedo q me echen del trabajo, Sr. Pedrazzini se enoja facil\n[08/01/25 21:23] Yesenia: mañana saco fotos y le escribo a Syna Lugano. los Pedrazzini viven abajo, que vengan a ver"
+  ],
+  "expected": [
+    {
+      "text": "08/01/25",
+      "type": "DATE"
+    },
+    {
+      "text": "Yesenia",
+      "type": "PERSON"
+    },
+    {
+      "text": "Darwin",
+      "type": "PERSON"
+    },
+    {
+      "text": "Trattoria Il Glicine",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "1100 francos",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Pedrazzini",
+      "type": "PERSON"
+    },
+    {
+      "text": "Syna Lugano",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 1,
+        "end": 9,
+        "text": "08/01/25",
+        "type": "DATE"
+      },
+      {
+        "start": 17,
+        "end": 24,
+        "text": "Yesenia",
+        "type": "PERSON"
+      },
+      {
+        "start": 105,
+        "end": 113,
+        "text": "08/01/25",
+        "type": "DATE"
+      },
+      {
+        "start": 121,
+        "end": 127,
+        "text": "Darwin",
+        "type": "PERSON"
+      },
+      {
+        "start": 188,
+        "end": 196,
+        "text": "08/01/25",
+        "type": "DATE"
+      },
+      {
+        "start": 204,
+        "end": 210,
+        "text": "Darwin",
+        "type": "PERSON"
+      },
+      {
+        "start": 240,
+        "end": 260,
+        "text": "Trattoria Il Glicine",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 275,
+        "end": 287,
+        "text": "1100 francos",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 298,
+        "end": 306,
+        "text": "08/01/25",
+        "type": "DATE"
+      },
+      {
+        "start": 314,
+        "end": 321,
+        "text": "Yesenia",
+        "type": "PERSON"
+      },
+      {
+        "start": 397,
+        "end": 405,
+        "text": "08/01/25",
+        "type": "DATE"
+      },
+      {
+        "start": 413,
+        "end": 419,
+        "text": "Darwin",
+        "type": "PERSON"
+      },
+      {
+        "start": 469,
+        "end": 479,
+        "text": "Pedrazzini",
+        "type": "PERSON"
+      },
+      {
+        "start": 496,
+        "end": 504,
+        "text": "08/01/25",
+        "type": "DATE"
+      },
+      {
+        "start": 512,
+        "end": 519,
+        "text": "Yesenia",
+        "type": "PERSON"
+      },
+      {
+        "start": 554,
+        "end": 565,
+        "text": "Syna Lugano",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 571,
+        "end": 581,
+        "text": "Pedrazzini",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

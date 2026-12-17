@@ -1,0 +1,135 @@
+{
+  "name": "test-es-137",
+  "description": "Letter to unemployment office contesting sanction after temp assignment ended, Spanish translation, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "Traducción al español del escrito presentado\n\nAl Office régional de placement de Fribourg\nRoute des Arsenaux 41\n1700 Friburgo\n\nFriburgo, 26 de agosto de 2025\n\nOposición a la decisión del 12.08.2025 – asegurada: Sra. Aitana Rebollo Cuesta, n.º AVS 756.5547.2210.03\n\nSeñoras y señores:\n\nLa decisión me sanciona con 8 días porque supuestamente no busqué trabajo durante mi misión temporal en el almacén de Sarine Entrepôts SA en Givisiez. Sin embargo, la misión era de duración indeterminada y terminó sin aviso el 30.06.2025. Presenté 10 solicitudes en julio (adjuntas).\n\nPido la anulación de la sanción.\n\nAitana Rebollo Cuesta"
+  ],
+  "expected": [
+    {
+      "text": "Office régional de placement de Fribourg",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "Route des Arsenaux 41",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "1700",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Friburgo",
+      "type": "CITY"
+    },
+    {
+      "text": "26 de agosto de 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "12.08.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Aitana Rebollo Cuesta",
+      "type": "PERSON"
+    },
+    {
+      "text": "756.5547.2210.03",
+      "type": "SOCIAL_SECURITY_NUMBER"
+    },
+    {
+      "text": "Sarine Entrepôts SA",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Givisiez",
+      "type": "CITY"
+    },
+    {
+      "text": "30.06.2025",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 49,
+        "end": 89,
+        "text": "Office régional de placement de Fribourg",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 90,
+        "end": 111,
+        "text": "Route des Arsenaux 41",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 112,
+        "end": 116,
+        "text": "1700",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 117,
+        "end": 125,
+        "text": "Friburgo",
+        "type": "CITY"
+      },
+      {
+        "start": 127,
+        "end": 135,
+        "text": "Friburgo",
+        "type": "CITY"
+      },
+      {
+        "start": 137,
+        "end": 157,
+        "text": "26 de agosto de 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 187,
+        "end": 197,
+        "text": "12.08.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 216,
+        "end": 237,
+        "text": "Aitana Rebollo Cuesta",
+        "type": "PERSON"
+      },
+      {
+        "start": 247,
+        "end": 263,
+        "text": "756.5547.2210.03",
+        "type": "SOCIAL_SECURITY_NUMBER"
+      },
+      {
+        "start": 403,
+        "end": 422,
+        "text": "Sarine Entrepôts SA",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 426,
+        "end": 434,
+        "text": "Givisiez",
+        "type": "CITY"
+      },
+      {
+        "start": 512,
+        "end": 522,
+        "text": "30.06.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 604,
+        "end": 625,
+        "text": "Aitana Rebollo Cuesta",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

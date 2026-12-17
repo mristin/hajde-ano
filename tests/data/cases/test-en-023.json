@@ -1,0 +1,151 @@
+{
+  "name": "test-en-023",
+  "description": "Payslip dispute of a hotel breakfast cook, employer reply and union counter-letter, Gastro, English, three documents. Written by hand, all data is fictional.",
+  "documents": [
+    "Dear Ms Ruckstuhl,\n\nI work as breakfast cook at Hotel Nauenblick Vitznau since May 2022. My shift starts 5:30 but my payslip always counts from 6:30. Over two years this is a lot. Can you help me? \nYesenia Ccori Huillca\nPhone 078 117 42 85",
+    "Dear Ms Ruckstuhl,\n\nThank you for your letter of 3 July 2024. Ms Ccori Huillca is free to arrive early, but her working time begins at 6:30 as per roster. We do not owe her anything.\n\nKind regards,\nAndreas Gisler, Director, Nauenblick Vitznau Hotel AG",
+    "Union note Ruckstuhl, 19.07.2024: Two colleagues confirm that the chef ordered breakfast staff to be ready at 5:30 for mise en place. Buffet opens at 6:30, so preparation must be before. Yesenia: claim about 500 hours, roughly CHF 13,000. Send formal demand, then Schlichtungsbehörde Luzern."
+  ],
+  "expected": [
+    {
+      "text": "Ruckstuhl",
+      "type": "PERSON"
+    },
+    {
+      "text": "Hotel Nauenblick Vitznau",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Yesenia Ccori Huillca",
+      "type": "PERSON"
+    },
+    {
+      "text": "078 117 42 85",
+      "type": "PHONE"
+    },
+    {
+      "text": "3 July 2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Ccori Huillca",
+      "type": "PERSON"
+    },
+    {
+      "text": "Andreas Gisler",
+      "type": "PERSON"
+    },
+    {
+      "text": "Nauenblick Vitznau Hotel AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "19.07.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Yesenia",
+      "type": "PERSON"
+    },
+    {
+      "text": "CHF 13,000",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Schlichtungsbehörde Luzern",
+      "type": "GOVERNMENT_AGENCY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 8,
+        "end": 17,
+        "text": "Ruckstuhl",
+        "type": "PERSON"
+      },
+      {
+        "start": 48,
+        "end": 72,
+        "text": "Hotel Nauenblick Vitznau",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 198,
+        "end": 219,
+        "text": "Yesenia Ccori Huillca",
+        "type": "PERSON"
+      },
+      {
+        "start": 226,
+        "end": 239,
+        "text": "078 117 42 85",
+        "type": "PHONE"
+      }
+    ],
+    [
+      {
+        "start": 8,
+        "end": 17,
+        "text": "Ruckstuhl",
+        "type": "PERSON"
+      },
+      {
+        "start": 49,
+        "end": 60,
+        "text": "3 July 2024",
+        "type": "DATE"
+      },
+      {
+        "start": 65,
+        "end": 78,
+        "text": "Ccori Huillca",
+        "type": "PERSON"
+      },
+      {
+        "start": 198,
+        "end": 212,
+        "text": "Andreas Gisler",
+        "type": "PERSON"
+      },
+      {
+        "start": 224,
+        "end": 251,
+        "text": "Nauenblick Vitznau Hotel AG",
+        "type": "ORGANIZATION"
+      }
+    ],
+    [
+      {
+        "start": 11,
+        "end": 20,
+        "text": "Ruckstuhl",
+        "type": "PERSON"
+      },
+      {
+        "start": 22,
+        "end": 32,
+        "text": "19.07.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 187,
+        "end": 194,
+        "text": "Yesenia",
+        "type": "PERSON"
+      },
+      {
+        "start": 227,
+        "end": 237,
+        "text": "CHF 13,000",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 264,
+        "end": 290,
+        "text": "Schlichtungsbehörde Luzern",
+        "type": "GOVERNMENT_AGENCY"
+      }
+    ]
+  ]
+}

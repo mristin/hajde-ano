@@ -1,0 +1,123 @@
+{
+  "name": "train-n-074",
+  "description": "E-mail in English from a hotel housekeeper asking about salary statement and deductions, Gastro, English. Written by hand, all data is fictional.",
+  "documents": [
+    "Subject: question about my salary statement\n\nDear Ms. Häfliger,\n\nmy name is Maricel Ocampo Villanueva, I work as room attendant at Seehotel Belvoir Rüschlikon since 1 March 2025. A colleague gave me your email.\n\nI did not get a written contract, only a paper with my hours. Every month there is a deduction of CHF 120 called \"Personalunterkunft\" and CHF 40 \"Kleidung\". I share the room with two other ladies. Also in August they took CHF 75 for a broken lamp, but I did not break it.\n\nI am from the Philippines and my permit is L. I am afraid to ask the manager, Mr. Lorenz Pfister. Can you help me? My phone is 079 744 20 58.\n\nThank you,\nMaricel"
+  ],
+  "expected": [
+    {
+      "text": "Häfliger",
+      "type": "PERSON"
+    },
+    {
+      "text": "Maricel Ocampo Villanueva",
+      "type": "PERSON"
+    },
+    {
+      "text": "Seehotel Belvoir Rüschlikon",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "1 March 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 120",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 40",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 75",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Philippines",
+      "type": "COUNTRY"
+    },
+    {
+      "text": "Lorenz Pfister",
+      "type": "PERSON"
+    },
+    {
+      "text": "079 744 20 58",
+      "type": "PHONE"
+    },
+    {
+      "text": "Maricel",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 54,
+        "end": 62,
+        "text": "Häfliger",
+        "type": "PERSON"
+      },
+      {
+        "start": 76,
+        "end": 101,
+        "text": "Maricel Ocampo Villanueva",
+        "type": "PERSON"
+      },
+      {
+        "start": 131,
+        "end": 158,
+        "text": "Seehotel Belvoir Rüschlikon",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 165,
+        "end": 177,
+        "text": "1 March 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 310,
+        "end": 317,
+        "text": "CHF 120",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 350,
+        "end": 356,
+        "text": "CHF 40",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 434,
+        "end": 440,
+        "text": "CHF 75",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 499,
+        "end": 510,
+        "text": "Philippines",
+        "type": "COUNTRY"
+      },
+      {
+        "start": 567,
+        "end": 581,
+        "text": "Lorenz Pfister",
+        "type": "PERSON"
+      },
+      {
+        "start": 612,
+        "end": 625,
+        "text": "079 744 20 58",
+        "type": "PHONE"
+      },
+      {
+        "start": 639,
+        "end": 646,
+        "text": "Maricel",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "name": "test-es-482",
+  "description": "Short e-mail confirming withdrawal of a tenancy conciliation request after agreement, Gastro, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Asunto: Retiro de la solicitud MZ 2025 0412\n\nEstimada Sra. Kägi:\n\nComo cliente de la Mietrechtsberatung Aarau, el Sr. Jairo Cuadrado retira su solicitud ante la Schlichtungsbehörde für Miete und Pacht Aarau. La Pizzeria Bella Aarburg le ha devuelto hoy la fianza de CHF 1'600.– por transferencia.\n\nSaludos,\nNoelia Verástegui\nnoelia.verastegui@mrb-aarau.ch"
+  ],
+  "expected": [
+    {
+      "text": "MZ 2025 0412",
+      "type": "CASE_NUMBER"
+    },
+    {
+      "text": "Kägi",
+      "type": "PERSON"
+    },
+    {
+      "text": "Mietrechtsberatung Aarau",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Jairo Cuadrado",
+      "type": "PERSON"
+    },
+    {
+      "text": "Schlichtungsbehörde für Miete und Pacht Aarau",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "Pizzeria Bella Aarburg",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "CHF 1'600.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Noelia Verástegui",
+      "type": "PERSON"
+    },
+    {
+      "text": "noelia.verastegui@mrb-aarau.ch",
+      "type": "EMAIL"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 31,
+        "end": 43,
+        "text": "MZ 2025 0412",
+        "type": "CASE_NUMBER"
+      },
+      {
+        "start": 59,
+        "end": 63,
+        "text": "Kägi",
+        "type": "PERSON"
+      },
+      {
+        "start": 85,
+        "end": 109,
+        "text": "Mietrechtsberatung Aarau",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 118,
+        "end": 132,
+        "text": "Jairo Cuadrado",
+        "type": "PERSON"
+      },
+      {
+        "start": 161,
+        "end": 206,
+        "text": "Schlichtungsbehörde für Miete und Pacht Aarau",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 211,
+        "end": 233,
+        "text": "Pizzeria Bella Aarburg",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 266,
+        "end": 277,
+        "text": "CHF 1'600.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 307,
+        "end": 324,
+        "text": "Noelia Verástegui",
+        "type": "PERSON"
+      },
+      {
+        "start": 325,
+        "end": 355,
+        "text": "noelia.verastegui@mrb-aarau.ch",
+        "type": "EMAIL"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "name": "train-e-093",
+  "description": "Driver given a deliberately negative work reference, two-sentence note, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "Damir Kurtović hat nach neun Jahren bei der Seetal Kies & Transport AG ein Zeugnis erhalten, in dem steht, er habe sich «stets bemüht». Er vermutet, dass Herr Paul Gut ihm damit die Stellensuche beim RAV Hochdorf erschweren will."
+  ],
+  "expected": [
+    {
+      "text": "Damir Kurtović",
+      "type": "PERSON"
+    },
+    {
+      "text": "Seetal Kies & Transport AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Paul Gut",
+      "type": "PERSON"
+    },
+    {
+      "text": "RAV Hochdorf",
+      "type": "GOVERNMENT_AGENCY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 14,
+        "text": "Damir Kurtović",
+        "type": "PERSON"
+      },
+      {
+        "start": 44,
+        "end": 70,
+        "text": "Seetal Kies & Transport AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 159,
+        "end": 167,
+        "text": "Paul Gut",
+        "type": "PERSON"
+      },
+      {
+        "start": 200,
+        "end": 212,
+        "text": "RAV Hochdorf",
+        "type": "GOVERNMENT_AGENCY"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,260 @@
+{
+  "name": "test-b-097",
+  "description": "Cook paid in cash with half the agreed wage, French SMS exchange with a sister, Gastro, La Neuveville. Written by hand, all data is fictional.",
+  "documents": [
+    "Abeba → Tsega, 17.10.2026, 22:05 : Tsega, le patron du Vieux-Port m'a encore donné l'enveloppe. 1800 francs. Il avait dit 3600 au téléphone en juin.\nTsega → Abeba, 22:09 : Tu as un contrat ?\nAbeba → Tsega, 22:11 : non, M. Bourquin dit que le contrat c'est pour plus tard, d'abord « période d'essai »\nTsega → Abeba, 22:14 : 4 mois de période d'essai sans fiche de salaire ?? Demain je t'emmène chez Unia à Bienne. Prends les enveloppes.\nAbeba → Tsega, 22:15 : ok merci ma sœur ❤️",
+    "Note d'entretien Unia Bienne-Seeland, 19.10.2026 : Mme Abeba Haileselassie, Érythréenne, cuisinière au Restaurant du Vieux-Port, La Neuveville (exploitant : Vieux-Port Gastro Sàrl, gérant Jean-Luc Bourquin), depuis le 1er juillet 2026. Salaire en espèces, CHF 1'800.– par mois pour un plein temps, sans fiche de salaire ni déclaration AVS. Sœur présente : Tsega Haileselassie (traduction tigrinya-français)."
+  ],
+  "expected": [
+    {
+      "text": "Abeba",
+      "type": "PERSON"
+    },
+    {
+      "text": "Tsega",
+      "type": "PERSON"
+    },
+    {
+      "text": "17.10.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Vieux-Port",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "1800 francs",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Bourquin",
+      "type": "PERSON"
+    },
+    {
+      "text": "Unia",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Bienne",
+      "type": "CITY"
+    },
+    {
+      "text": "Unia Bienne-Seeland",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "19.10.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Abeba Haileselassie",
+      "type": "PERSON"
+    },
+    {
+      "text": "Érythréenne",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Restaurant du Vieux-Port",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "La Neuveville",
+      "type": "CITY"
+    },
+    {
+      "text": "Vieux-Port Gastro Sàrl",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Jean-Luc Bourquin",
+      "type": "PERSON"
+    },
+    {
+      "text": "1er juillet 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 1'800.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Tsega Haileselassie",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 5,
+        "text": "Abeba",
+        "type": "PERSON"
+      },
+      {
+        "start": 8,
+        "end": 13,
+        "text": "Tsega",
+        "type": "PERSON"
+      },
+      {
+        "start": 15,
+        "end": 25,
+        "text": "17.10.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 35,
+        "end": 40,
+        "text": "Tsega",
+        "type": "PERSON"
+      },
+      {
+        "start": 55,
+        "end": 65,
+        "text": "Vieux-Port",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 96,
+        "end": 107,
+        "text": "1800 francs",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 149,
+        "end": 154,
+        "text": "Tsega",
+        "type": "PERSON"
+      },
+      {
+        "start": 157,
+        "end": 162,
+        "text": "Abeba",
+        "type": "PERSON"
+      },
+      {
+        "start": 191,
+        "end": 196,
+        "text": "Abeba",
+        "type": "PERSON"
+      },
+      {
+        "start": 199,
+        "end": 204,
+        "text": "Tsega",
+        "type": "PERSON"
+      },
+      {
+        "start": 222,
+        "end": 230,
+        "text": "Bourquin",
+        "type": "PERSON"
+      },
+      {
+        "start": 300,
+        "end": 305,
+        "text": "Tsega",
+        "type": "PERSON"
+      },
+      {
+        "start": 308,
+        "end": 313,
+        "text": "Abeba",
+        "type": "PERSON"
+      },
+      {
+        "start": 398,
+        "end": 402,
+        "text": "Unia",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 405,
+        "end": 411,
+        "text": "Bienne",
+        "type": "CITY"
+      },
+      {
+        "start": 436,
+        "end": 441,
+        "text": "Abeba",
+        "type": "PERSON"
+      },
+      {
+        "start": 444,
+        "end": 449,
+        "text": "Tsega",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 17,
+        "end": 36,
+        "text": "Unia Bienne-Seeland",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 38,
+        "end": 48,
+        "text": "19.10.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 55,
+        "end": 74,
+        "text": "Abeba Haileselassie",
+        "type": "PERSON"
+      },
+      {
+        "start": 76,
+        "end": 87,
+        "text": "Érythréenne",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 103,
+        "end": 127,
+        "text": "Restaurant du Vieux-Port",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 129,
+        "end": 142,
+        "text": "La Neuveville",
+        "type": "CITY"
+      },
+      {
+        "start": 157,
+        "end": 179,
+        "text": "Vieux-Port Gastro Sàrl",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 188,
+        "end": 205,
+        "text": "Jean-Luc Bourquin",
+        "type": "PERSON"
+      },
+      {
+        "start": 218,
+        "end": 234,
+        "text": "1er juillet 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 256,
+        "end": 267,
+        "text": "CHF 1'800.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 356,
+        "end": 375,
+        "text": "Tsega Haileselassie",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

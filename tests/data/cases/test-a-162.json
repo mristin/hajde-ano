@@ -1,0 +1,83 @@
+{
+  "name": "test-a-162",
+  "description": "Hospital cleaner working Sundays and holidays without supplements, Reinigung. Written by hand, all data is fictional.",
+  "documents": [
+    "Telefonnotiz 03.01.2026: Frau Slavica Ilievska reinigt für die Clinicare Services AG im Spital Uster auch an Sonn- und Feiertagen, zuletzt am 25.12. und 26.12.2025. Sonntags- und Feiertagszuschläge erscheinen auf keiner Lohnabrechnung. Rückruf bitte nach 14 Uhr: 076 455 81 37."
+  ],
+  "expected": [
+    {
+      "text": "03.01.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Slavica Ilievska",
+      "type": "PERSON"
+    },
+    {
+      "text": "Clinicare Services AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Spital Uster",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "25.12.",
+      "type": "DATE"
+    },
+    {
+      "text": "26.12.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "076 455 81 37",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 13,
+        "end": 23,
+        "text": "03.01.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 30,
+        "end": 46,
+        "text": "Slavica Ilievska",
+        "type": "PERSON"
+      },
+      {
+        "start": 63,
+        "end": 84,
+        "text": "Clinicare Services AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 88,
+        "end": 100,
+        "text": "Spital Uster",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 142,
+        "end": 148,
+        "text": "25.12.",
+        "type": "DATE"
+      },
+      {
+        "start": 153,
+        "end": 163,
+        "text": "26.12.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 263,
+        "end": 276,
+        "text": "076 455 81 37",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

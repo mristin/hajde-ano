@@ -1,0 +1,77 @@
+{
+  "name": "train-n-030",
+  "description": "French SMS exchange: cleaner dismissed for refusing to work during illness, French, Reinigung. Written by hand, all data is fictional.",
+  "documents": [
+    "Mme Rérat (patronne) 07:12 : Catarina tu viens aujourd'hui ? On a les bureaux de la Fiduciaire Gétaz à faire.\nCatarina 07:20 : bonjour madame je suis malade j'ai de la fièvre, je vous envoie le certificat\nMme Rérat 07:22 : Encore malade. Si tu viens pas, c'est fini, je trouve quelqu'un d'autre.\nCatarina 07:25 : je peux pas venir, le docteur a dit 5 jours\nMme Rérat 18:40 : Alors c'est fini. Ne reviens plus. Je passe ton salaire jusqu'à aujourd'hui. Nettoyages Rérat & Fils"
+  ],
+  "expected": [
+    {
+      "text": "Rérat",
+      "type": "PERSON"
+    },
+    {
+      "text": "Catarina",
+      "type": "PERSON"
+    },
+    {
+      "text": "Fiduciaire Gétaz",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Nettoyages Rérat & Fils",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 4,
+        "end": 9,
+        "text": "Rérat",
+        "type": "PERSON"
+      },
+      {
+        "start": 29,
+        "end": 37,
+        "text": "Catarina",
+        "type": "PERSON"
+      },
+      {
+        "start": 84,
+        "end": 100,
+        "text": "Fiduciaire Gétaz",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 110,
+        "end": 118,
+        "text": "Catarina",
+        "type": "PERSON"
+      },
+      {
+        "start": 209,
+        "end": 214,
+        "text": "Rérat",
+        "type": "PERSON"
+      },
+      {
+        "start": 296,
+        "end": 304,
+        "text": "Catarina",
+        "type": "PERSON"
+      },
+      {
+        "start": 361,
+        "end": 366,
+        "text": "Rérat",
+        "type": "PERSON"
+      },
+      {
+        "start": 452,
+        "end": 475,
+        "text": "Nettoyages Rérat & Fils",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

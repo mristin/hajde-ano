@@ -1,0 +1,83 @@
+{
+  "name": "train-h-128",
+  "description": "Short e-mail from a cleaning company to a departing team leader, Vaud, French. Written by hand, all data is fictional.",
+  "documents": [
+    "Bonjour Monsieur Lukić,\nJe confirme notre accord de ce matin: vous nous rendez les clés du dépôt et la carte carburant de la camionnette d'ici vendredi 13 mars 2026 à l'Avenue du Léman 14, Pully. En échange nous vous versons le salaire de février (CHF 4'105.30 net) le jour même.\nCordialement\nSandrine Gilliéron\nÉclat Lavaux Nettoyages SA"
+  ],
+  "expected": [
+    {
+      "text": "Lukić",
+      "type": "PERSON"
+    },
+    {
+      "text": "13 mars 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Avenue du Léman 14",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "Pully",
+      "type": "CITY"
+    },
+    {
+      "text": "CHF 4'105.30",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Sandrine Gilliéron",
+      "type": "PERSON"
+    },
+    {
+      "text": "Éclat Lavaux Nettoyages SA",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 17,
+        "end": 22,
+        "text": "Lukić",
+        "type": "PERSON"
+      },
+      {
+        "start": 152,
+        "end": 164,
+        "text": "13 mars 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 169,
+        "end": 187,
+        "text": "Avenue du Léman 14",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 189,
+        "end": 194,
+        "text": "Pully",
+        "type": "CITY"
+      },
+      {
+        "start": 248,
+        "end": 260,
+        "text": "CHF 4'105.30",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 293,
+        "end": 311,
+        "text": "Sandrine Gilliéron",
+        "type": "PERSON"
+      },
+      {
+        "start": 312,
+        "end": 338,
+        "text": "Éclat Lavaux Nettoyages SA",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

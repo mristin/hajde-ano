@@ -1,0 +1,113 @@
+{
+  "name": "train-j-150",
+  "description": "SMS of a seasonal worker asked to leave staff lodging with deposit and deduction disputed, French, Gastro and Mietschutz. Written by hand, all data is fictional.",
+  "documents": [
+    "SMS 15.04.2025 – Mme Fournier (Pension Les Arolles, Nendaz)\nBonjour Stoyan, la saison est finie, merci de quitter le logement d'ici vendredi. La caution de 1'000 francs sera remboursée après l'état des lieux.\n\nRéponse\nbonjour madame fournier, ok je pars vendredi. mais vous a gardé 300 francs sur dernier salaire pour «nettoyage chambre», moi j'ai nettoyé tout. et caution quand? je rentre en Bulgarie le 20. merci. Stoyan Dragomirov"
+  ],
+  "expected": [
+    {
+      "text": "15.04.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Fournier",
+      "type": "PERSON"
+    },
+    {
+      "text": "Pension Les Arolles",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Nendaz",
+      "type": "CITY"
+    },
+    {
+      "text": "Stoyan",
+      "type": "PERSON"
+    },
+    {
+      "text": "1'000 francs",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "fournier",
+      "type": "PERSON"
+    },
+    {
+      "text": "300 francs",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Bulgarie",
+      "type": "COUNTRY"
+    },
+    {
+      "text": "Stoyan Dragomirov",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 4,
+        "end": 14,
+        "text": "15.04.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 21,
+        "end": 29,
+        "text": "Fournier",
+        "type": "PERSON"
+      },
+      {
+        "start": 31,
+        "end": 50,
+        "text": "Pension Les Arolles",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 52,
+        "end": 58,
+        "text": "Nendaz",
+        "type": "CITY"
+      },
+      {
+        "start": 68,
+        "end": 74,
+        "text": "Stoyan",
+        "type": "PERSON"
+      },
+      {
+        "start": 156,
+        "end": 168,
+        "text": "1'000 francs",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 233,
+        "end": 241,
+        "text": "fournier",
+        "type": "PERSON"
+      },
+      {
+        "start": 282,
+        "end": 292,
+        "text": "300 francs",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 393,
+        "end": 401,
+        "text": "Bulgarie",
+        "type": "COUNTRY"
+      },
+      {
+        "start": 416,
+        "end": 433,
+        "text": "Stoyan Dragomirov",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

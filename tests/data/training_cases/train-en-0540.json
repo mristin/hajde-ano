@@ -1,0 +1,158 @@
+{
+  "name": "train-en-0540",
+  "description": "Catering company pays chefs per event without holiday pay, two documents: claim and reply, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "Basel, 8 July 2025\n\nDear Ms Chopard,\n\nI worked for your company Rhyschiff Catering AG as a freelance chef from September 2023 to June 2025, but in reality I was an employee: I had to follow your menus, wear your clothes, and you made my plan every week. I never got holiday pay. I ask for 8.33 % of all my pay, which is CHF 3'947.60.\n\nBest regards,\nSenait Tekle Ghebre",
+    "Rhyschiff Catering AG\nBasel, 22 July 2025\n\nDear Ms Ghebre,\n\nYou invoiced us as self-employed and were registered with the SVA Basel-Landschaft as such. We therefore owe no holiday pay. However, to avoid a dispute, we are willing to pay CHF 1'200 as a final settlement.\n\nBest regards,\nCaroline Chopard, CEO"
+  ],
+  "expected": [
+    {
+      "text": "Basel",
+      "type": "CITY"
+    },
+    {
+      "text": "8 July 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Chopard",
+      "type": "PERSON"
+    },
+    {
+      "text": "Rhyschiff Catering AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "September 2023",
+      "type": "DATE"
+    },
+    {
+      "text": "June 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 3'947.60",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Senait Tekle Ghebre",
+      "type": "PERSON"
+    },
+    {
+      "text": "22 July 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Ghebre",
+      "type": "PERSON"
+    },
+    {
+      "text": "SVA Basel-Landschaft",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "CHF 1'200",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Caroline Chopard",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 5,
+        "text": "Basel",
+        "type": "CITY"
+      },
+      {
+        "start": 7,
+        "end": 18,
+        "text": "8 July 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 28,
+        "end": 35,
+        "text": "Chopard",
+        "type": "PERSON"
+      },
+      {
+        "start": 64,
+        "end": 85,
+        "text": "Rhyschiff Catering AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 111,
+        "end": 125,
+        "text": "September 2023",
+        "type": "DATE"
+      },
+      {
+        "start": 129,
+        "end": 138,
+        "text": "June 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 320,
+        "end": 332,
+        "text": "CHF 3'947.60",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 349,
+        "end": 368,
+        "text": "Senait Tekle Ghebre",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 0,
+        "end": 21,
+        "text": "Rhyschiff Catering AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 22,
+        "end": 27,
+        "text": "Basel",
+        "type": "CITY"
+      },
+      {
+        "start": 29,
+        "end": 41,
+        "text": "22 July 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 51,
+        "end": 57,
+        "text": "Ghebre",
+        "type": "PERSON"
+      },
+      {
+        "start": 122,
+        "end": 142,
+        "text": "SVA Basel-Landschaft",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 236,
+        "end": 245,
+        "text": "CHF 1'200",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 284,
+        "end": 300,
+        "text": "Caroline Chopard",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

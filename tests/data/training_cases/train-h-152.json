@@ -1,0 +1,195 @@
+{
+  "name": "train-h-152",
+  "description": "WhatsApp chat of a care home cleaner whose hours were cut, worker's imperfect German, Reinigung. Written by hand, all data is fictional.",
+  "documents": [
+    "[08.09.25, 07:12] Tigist: guten morgen frau Inauen, ich bin tigist von altersheim sonnmatt herisau\n[08.09.25, 07:13] Tigist: chefin hat gesagt ab 1.10 nur noch 60% statt 80%. kein papier nix\n[08.09.25, 07:15] Tigist: ich habe 3 kinder ich brauche geld, miete ist fr 1650\n[08.09.25, 09:40] Ruth Inauen: Guten Morgen Tigist. Eine Pensumreduktion geht nicht einfach so, das ist eine Änderungskündigung. Hat Frau Bänziger das schriftlich gegeben?\n[08.09.25, 09:52] Tigist: nein nur gesagt in büro. ich schicke foto von vertrag\n[08.09.25, 09:53] Tigist: <Bild weggelassen>\n[08.09.25, 10:20] Ruth Inauen: Danke. Kommen Sie am Donnerstag ins Büro an der Kasernenstrasse 9, 14 Uhr. Bringen Sie die letzten drei Lohnabrechnungen mit."
+  ],
+  "expected": [
+    {
+      "text": "Tigist",
+      "type": "PERSON"
+    },
+    {
+      "text": "tigist",
+      "type": "PERSON"
+    },
+    {
+      "text": "Inauen",
+      "type": "PERSON"
+    },
+    {
+      "text": "altersheim sonnmatt",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "herisau",
+      "type": "CITY"
+    },
+    {
+      "text": "08.09.25",
+      "type": "DATE"
+    },
+    {
+      "text": "1.10",
+      "type": "DATE"
+    },
+    {
+      "text": "fr 1650",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Ruth Inauen",
+      "type": "PERSON"
+    },
+    {
+      "text": "Bänziger",
+      "type": "PERSON"
+    },
+    {
+      "text": "Kasernenstrasse 9",
+      "type": "ADDRESS"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 1,
+        "end": 9,
+        "text": "08.09.25",
+        "type": "DATE"
+      },
+      {
+        "start": 18,
+        "end": 24,
+        "text": "Tigist",
+        "type": "PERSON"
+      },
+      {
+        "start": 44,
+        "end": 50,
+        "text": "Inauen",
+        "type": "PERSON"
+      },
+      {
+        "start": 60,
+        "end": 66,
+        "text": "tigist",
+        "type": "PERSON"
+      },
+      {
+        "start": 71,
+        "end": 90,
+        "text": "altersheim sonnmatt",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 91,
+        "end": 98,
+        "text": "herisau",
+        "type": "CITY"
+      },
+      {
+        "start": 100,
+        "end": 108,
+        "text": "08.09.25",
+        "type": "DATE"
+      },
+      {
+        "start": 117,
+        "end": 123,
+        "text": "Tigist",
+        "type": "PERSON"
+      },
+      {
+        "start": 146,
+        "end": 150,
+        "text": "1.10",
+        "type": "DATE"
+      },
+      {
+        "start": 192,
+        "end": 200,
+        "text": "08.09.25",
+        "type": "DATE"
+      },
+      {
+        "start": 209,
+        "end": 215,
+        "text": "Tigist",
+        "type": "PERSON"
+      },
+      {
+        "start": 263,
+        "end": 270,
+        "text": "fr 1650",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 272,
+        "end": 280,
+        "text": "08.09.25",
+        "type": "DATE"
+      },
+      {
+        "start": 289,
+        "end": 300,
+        "text": "Ruth Inauen",
+        "type": "PERSON"
+      },
+      {
+        "start": 315,
+        "end": 321,
+        "text": "Tigist",
+        "type": "PERSON"
+      },
+      {
+        "start": 409,
+        "end": 417,
+        "text": "Bänziger",
+        "type": "PERSON"
+      },
+      {
+        "start": 444,
+        "end": 452,
+        "text": "08.09.25",
+        "type": "DATE"
+      },
+      {
+        "start": 461,
+        "end": 467,
+        "text": "Tigist",
+        "type": "PERSON"
+      },
+      {
+        "start": 524,
+        "end": 532,
+        "text": "08.09.25",
+        "type": "DATE"
+      },
+      {
+        "start": 541,
+        "end": 547,
+        "text": "Tigist",
+        "type": "PERSON"
+      },
+      {
+        "start": 569,
+        "end": 577,
+        "text": "08.09.25",
+        "type": "DATE"
+      },
+      {
+        "start": 586,
+        "end": 597,
+        "text": "Ruth Inauen",
+        "type": "PERSON"
+      },
+      {
+        "start": 647,
+        "end": 664,
+        "text": "Kasernenstrasse 9",
+        "type": "ADDRESS"
+      }
+    ]
+  ]
+}

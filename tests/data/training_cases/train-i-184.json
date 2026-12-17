@@ -1,0 +1,113 @@
+{
+  "name": "train-i-184",
+  "description": "SMS exchange: temp cleaner told to come in on short notice for an office building, then not paid minimum hours, Reinigung. Written by hand, all data is fictional.",
+  "documents": [
+    "Sa 06:10 – Zugerland Jobs (Mirjam): Sevgi, dringend: Bürohaus Baarermatte, Baarerstrasse 75, 7 Uhr, Grundreinigung, ca. 6 Std. Kannst du?\nSa 06:14 – Sevgi: ok komme\nSa 09:30 – Sevgi: Vorarbeiter von Purana Reinigungen sagt fertig, nur 2.5 std\nSa 09:41 – Zugerland Jobs (Mirjam): Okay, wir verrechnen dann 2.5 Std. Danke dir!\nSa 09:43 – Sevgi: aber ihr habt 6 std gesagt, ich habe babysitter bezahlt 60 fr"
+  ],
+  "expected": [
+    {
+      "text": "Zugerland Jobs",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Mirjam",
+      "type": "PERSON"
+    },
+    {
+      "text": "Sevgi",
+      "type": "PERSON"
+    },
+    {
+      "text": "Bürohaus Baarermatte",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Baarerstrasse 75",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "Purana Reinigungen",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "60 fr",
+      "type": "AMOUNT"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 11,
+        "end": 25,
+        "text": "Zugerland Jobs",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 27,
+        "end": 33,
+        "text": "Mirjam",
+        "type": "PERSON"
+      },
+      {
+        "start": 36,
+        "end": 41,
+        "text": "Sevgi",
+        "type": "PERSON"
+      },
+      {
+        "start": 53,
+        "end": 73,
+        "text": "Bürohaus Baarermatte",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 75,
+        "end": 91,
+        "text": "Baarerstrasse 75",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 149,
+        "end": 154,
+        "text": "Sevgi",
+        "type": "PERSON"
+      },
+      {
+        "start": 176,
+        "end": 181,
+        "text": "Sevgi",
+        "type": "PERSON"
+      },
+      {
+        "start": 199,
+        "end": 217,
+        "text": "Purana Reinigungen",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 254,
+        "end": 268,
+        "text": "Zugerland Jobs",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 270,
+        "end": 276,
+        "text": "Mirjam",
+        "type": "PERSON"
+      },
+      {
+        "start": 336,
+        "end": 341,
+        "text": "Sevgi",
+        "type": "PERSON"
+      },
+      {
+        "start": 399,
+        "end": 404,
+        "text": "60 fr",
+        "type": "AMOUNT"
+      }
+    ]
+  ]
+}

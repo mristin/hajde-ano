@@ -1,0 +1,96 @@
+{
+  "name": "test-c-184",
+  "description": "Cook dismissed after asking the employer to sign his permit renewal, Gastro, Ascona, Italian and German. Written by hand, all data is fictional.",
+  "documents": [
+    "Nota: Il signor Hugo Chuquimia Ramos, peruviano, cuoco al Ristorante Al Lido Verde di Ascona, ha chiesto al datore di lavoro, signor Bruno Zanetti, di firmare il modulo per il rinnovo del permesso B da consegnare alla Sezione della popolazione. Il 5 marzo 2026 ha ricevuto la disdetta.",
+    "Ergänzung auf Deutsch: Enger zeitlicher Zusammenhang zwischen der Bitte um Unterschrift (2.3.2026) und der Kündigung. Prüfen, ob Rachekündigung; Einsprache vor Ablauf der Kündigungsfrist."
+  ],
+  "expected": [
+    {
+      "text": "Hugo Chuquimia Ramos",
+      "type": "PERSON"
+    },
+    {
+      "text": "peruviano",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Ristorante Al Lido Verde",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Ascona",
+      "type": "CITY"
+    },
+    {
+      "text": "Bruno Zanetti",
+      "type": "PERSON"
+    },
+    {
+      "text": "Sezione della popolazione",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "5 marzo 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "2.3.2026",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 16,
+        "end": 36,
+        "text": "Hugo Chuquimia Ramos",
+        "type": "PERSON"
+      },
+      {
+        "start": 38,
+        "end": 47,
+        "text": "peruviano",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 58,
+        "end": 82,
+        "text": "Ristorante Al Lido Verde",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 86,
+        "end": 92,
+        "text": "Ascona",
+        "type": "CITY"
+      },
+      {
+        "start": 133,
+        "end": 146,
+        "text": "Bruno Zanetti",
+        "type": "PERSON"
+      },
+      {
+        "start": 218,
+        "end": 243,
+        "text": "Sezione della popolazione",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 248,
+        "end": 260,
+        "text": "5 marzo 2026",
+        "type": "DATE"
+      }
+    ],
+    [
+      {
+        "start": 89,
+        "end": 97,
+        "text": "2.3.2026",
+        "type": "DATE"
+      }
+    ]
+  ]
+}

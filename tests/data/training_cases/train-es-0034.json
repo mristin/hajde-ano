@@ -1,0 +1,119 @@
+{
+  "name": "train-es-0034",
+  "description": "Payslip complaint e-mail about wrong hourly rate and missing holiday surcharge, catering company, Gastro, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "De: lucia.arambarri@bluewin.ch\nPara: lohn@eventcatering-rigi.ch\nFecha: 22/05/2024\nAsunto: nómina abril – n.º de personal 40917\n\nBuenos días:\n\nEn mi nómina de abril (n.º de personal 40917) se me paga CHF 22.– por hora, pero en el contrato firmado el 10/01/2024 pone CHF 24.50. Además falta el suplemento del 10,64 % por vacaciones que se me pagaba hasta marzo. La diferencia para abril son unos CHF 410.–.\n\nLes agradecería que lo corrijan en la próxima nómina.\n\nLucía Arambarri Goñi\nCamarera de banquetes, Event Catering Rigi GmbH"
+  ],
+  "expected": [
+    {
+      "text": "lucia.arambarri@bluewin.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "lohn@eventcatering-rigi.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "22/05/2024",
+      "type": "DATE"
+    },
+    {
+      "text": "40917",
+      "type": "CUSTOMER_NUMBER"
+    },
+    {
+      "text": "CHF 22.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "10/01/2024",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 24.50",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 410.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Lucía Arambarri Goñi",
+      "type": "PERSON"
+    },
+    {
+      "text": "Event Catering Rigi GmbH",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 4,
+        "end": 30,
+        "text": "lucia.arambarri@bluewin.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 37,
+        "end": 63,
+        "text": "lohn@eventcatering-rigi.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 71,
+        "end": 81,
+        "text": "22/05/2024",
+        "type": "DATE"
+      },
+      {
+        "start": 121,
+        "end": 126,
+        "text": "40917",
+        "type": "CUSTOMER_NUMBER"
+      },
+      {
+        "start": 181,
+        "end": 186,
+        "text": "40917",
+        "type": "CUSTOMER_NUMBER"
+      },
+      {
+        "start": 199,
+        "end": 207,
+        "text": "CHF 22.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 249,
+        "end": 259,
+        "text": "10/01/2024",
+        "type": "DATE"
+      },
+      {
+        "start": 265,
+        "end": 274,
+        "text": "CHF 24.50",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 394,
+        "end": 403,
+        "text": "CHF 410.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 461,
+        "end": 481,
+        "text": "Lucía Arambarri Goñi",
+        "type": "PERSON"
+      },
+      {
+        "start": 505,
+        "end": 529,
+        "text": "Event Catering Rigi GmbH",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

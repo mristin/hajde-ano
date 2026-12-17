@@ -1,0 +1,63 @@
+{
+  "name": "test-en-250",
+  "description": "Short voice message transcript, kitchen helper back at work after hepatitis, colleagues and boss gossip about illness, Gastro, English. Written by hand, all data is fictional.",
+  "documents": [
+    "Voicemail transcript, 08/07/2025, 13:40\n\n\"Good afternoon, this is Nana Akua Boateng, I work in the kitchen at Gasthaus Rebstock Wädenswil. I was sick six weeks, I'm back since Monday, everything is okay, doctor confirmed. But Mrs Schelling, the owner, told all my colleagues what illness I had and now nobody wants to work next to me. Is this allowed? My number is 079 512 63 07."
+  ],
+  "expected": [
+    {
+      "text": "08/07/2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Nana Akua Boateng",
+      "type": "PERSON"
+    },
+    {
+      "text": "Gasthaus Rebstock Wädenswil",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Schelling",
+      "type": "PERSON"
+    },
+    {
+      "text": "079 512 63 07",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 22,
+        "end": 32,
+        "text": "08/07/2025",
+        "type": "DATE"
+      },
+      {
+        "start": 66,
+        "end": 83,
+        "text": "Nana Akua Boateng",
+        "type": "PERSON"
+      },
+      {
+        "start": 110,
+        "end": 137,
+        "text": "Gasthaus Rebstock Wädenswil",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 230,
+        "end": 239,
+        "text": "Schelling",
+        "type": "PERSON"
+      },
+      {
+        "start": 365,
+        "end": 378,
+        "text": "079 512 63 07",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

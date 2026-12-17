@@ -1,0 +1,109 @@
+{
+  "name": "train-es-0598",
+  "description": "Household cleaner claims unpaid June wages from an elderly couple, volunteer letter in Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Querida Sra. Huarachi:\n\nhe hablado por teléfono con la hija de los señores Imhof sobre las horas que usted trabajó en su casa de Muri bei Bern. Ella reconoce que usted limpió y planchó cada martes y jueves desde el 7 de enero hasta el 26 de junio de 2025, a 4 horas por día, pero dice que sus padres le pagaban en efectivo CHF 25.– por hora y que ya está todo pagado.\n\nUsted me dijo que en junio no recibió nada, son 36 horas, es decir CHF 900.–. Le propongo escribir una carta corta a los Imhof con esa cifra y pedir también que la declaren a la caja de compensación.\n\nUn abrazo,\nConsuelo Ribagorda\nVoluntaria, Punto de encuentro latino de Ostermundigen"
+  ],
+  "expected": [
+    {
+      "text": "Huarachi",
+      "type": "PERSON"
+    },
+    {
+      "text": "Imhof",
+      "type": "FAMILY"
+    },
+    {
+      "text": "Muri bei Bern",
+      "type": "CITY"
+    },
+    {
+      "text": "7 de enero",
+      "type": "DATE"
+    },
+    {
+      "text": "26 de junio de 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 25.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 900.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Consuelo Ribagorda",
+      "type": "PERSON"
+    },
+    {
+      "text": "Punto de encuentro latino de Ostermundigen",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 13,
+        "end": 21,
+        "text": "Huarachi",
+        "type": "PERSON"
+      },
+      {
+        "start": 75,
+        "end": 80,
+        "text": "Imhof",
+        "type": "FAMILY"
+      },
+      {
+        "start": 129,
+        "end": 142,
+        "text": "Muri bei Bern",
+        "type": "CITY"
+      },
+      {
+        "start": 215,
+        "end": 225,
+        "text": "7 de enero",
+        "type": "DATE"
+      },
+      {
+        "start": 235,
+        "end": 254,
+        "text": "26 de junio de 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 323,
+        "end": 331,
+        "text": "CHF 25.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 436,
+        "end": 445,
+        "text": "CHF 900.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 490,
+        "end": 495,
+        "text": "Imhof",
+        "type": "FAMILY"
+      },
+      {
+        "start": 581,
+        "end": 599,
+        "text": "Consuelo Ribagorda",
+        "type": "PERSON"
+      },
+      {
+        "start": 612,
+        "end": 654,
+        "text": "Punto de encuentro latino de Ostermundigen",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

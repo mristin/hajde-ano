@@ -1,0 +1,139 @@
+{
+  "name": "test-es-329",
+  "description": "Counsellor's letter to employer about holiday entitlement of a part-time nanny, domestic work, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Neuchâtel, le 18 mars 2025 – versión en español para la Sra. Rivas\n\nMadame Ophélie Jeanneret-Matthey\nRue des Parcs 61\n2000 Neuchâtel\n\nEstimada Sra. Jeanneret:\n\nla Sra. Sonia Elizabeth Rivas trabaja para usted como niñera desde el 01.09.2023. Según el contrato-tipo cantonal para el servicio doméstico, tiene derecho a cuatro semanas de vacaciones pagadas por año. En 2024 tomó dos semanas sin salario porque usted viajó con la familia.\n\nLe pedimos pagarle las dos semanas, es decir CHF 1'036.–, y en adelante pagar las vacaciones.\n\nCordialmente,\nNoémie Vuilleumier, Permanence Travail Domestique Neuchâtel"
+  ],
+  "expected": [
+    {
+      "text": "Neuchâtel",
+      "type": "CITY"
+    },
+    {
+      "text": "18 mars 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Rivas",
+      "type": "PERSON"
+    },
+    {
+      "text": "Ophélie Jeanneret-Matthey",
+      "type": "PERSON"
+    },
+    {
+      "text": "Rue des Parcs 61",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "2000",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Jeanneret",
+      "type": "PERSON"
+    },
+    {
+      "text": "Sonia Elizabeth Rivas",
+      "type": "PERSON"
+    },
+    {
+      "text": "01.09.2023",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 1'036.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Noémie Vuilleumier",
+      "type": "PERSON"
+    },
+    {
+      "text": "Permanence Travail Domestique Neuchâtel",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 9,
+        "text": "Neuchâtel",
+        "type": "CITY"
+      },
+      {
+        "start": 14,
+        "end": 26,
+        "text": "18 mars 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 61,
+        "end": 66,
+        "text": "Rivas",
+        "type": "PERSON"
+      },
+      {
+        "start": 75,
+        "end": 100,
+        "text": "Ophélie Jeanneret-Matthey",
+        "type": "PERSON"
+      },
+      {
+        "start": 101,
+        "end": 117,
+        "text": "Rue des Parcs 61",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 118,
+        "end": 122,
+        "text": "2000",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 123,
+        "end": 132,
+        "text": "Neuchâtel",
+        "type": "CITY"
+      },
+      {
+        "start": 148,
+        "end": 157,
+        "text": "Jeanneret",
+        "type": "PERSON"
+      },
+      {
+        "start": 168,
+        "end": 189,
+        "text": "Sonia Elizabeth Rivas",
+        "type": "PERSON"
+      },
+      {
+        "start": 230,
+        "end": 240,
+        "text": "01.09.2023",
+        "type": "DATE"
+      },
+      {
+        "start": 482,
+        "end": 493,
+        "text": "CHF 1'036.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 546,
+        "end": 564,
+        "text": "Noémie Vuilleumier",
+        "type": "PERSON"
+      },
+      {
+        "start": 566,
+        "end": 605,
+        "text": "Permanence Travail Domestique Neuchâtel",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

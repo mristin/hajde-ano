@@ -1,0 +1,141 @@
+{
+  "name": "train-es-0502",
+  "description": "WhatsApp chat about split shifts without break pay, cook, Gastro, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "[08/10/25 22:47] Wilmer: hola don Ezequiel, otra vez hoy turno partido de 9 a 14 y de 17 a 23\n[08/10/25 22:48] Wilmer: el jefe dice q la pausa de 3 horas no se paga pq es \"Zimmerstunde\"\n[08/10/25 22:51] Ezequiel Montaño (Misión Católica): Wilmer, anota cada día las horas exactas. En la Gasthaus Rössli Stans hay que ver tu contrato\n[08/10/25 22:53] Wilmer: no tengo contrato escrito, solo whatsapp con el señor Durrer\n[08/10/25 22:55] Ezequiel Montaño (Misión Católica): manda las capturas a misionstans@kath-mission.ch y ven el jueves 16.10. a las 18h"
+  ],
+  "expected": [
+    {
+      "text": "08/10/25",
+      "type": "DATE"
+    },
+    {
+      "text": "Wilmer",
+      "type": "PERSON"
+    },
+    {
+      "text": "Ezequiel",
+      "type": "PERSON"
+    },
+    {
+      "text": "Ezequiel Montaño",
+      "type": "PERSON"
+    },
+    {
+      "text": "Gasthaus Rössli Stans",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Durrer",
+      "type": "PERSON"
+    },
+    {
+      "text": "misionstans@kath-mission.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "16.10.",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 1,
+        "end": 9,
+        "text": "08/10/25",
+        "type": "DATE"
+      },
+      {
+        "start": 17,
+        "end": 23,
+        "text": "Wilmer",
+        "type": "PERSON"
+      },
+      {
+        "start": 34,
+        "end": 42,
+        "text": "Ezequiel",
+        "type": "PERSON"
+      },
+      {
+        "start": 95,
+        "end": 103,
+        "text": "08/10/25",
+        "type": "DATE"
+      },
+      {
+        "start": 111,
+        "end": 117,
+        "text": "Wilmer",
+        "type": "PERSON"
+      },
+      {
+        "start": 187,
+        "end": 195,
+        "text": "08/10/25",
+        "type": "DATE"
+      },
+      {
+        "start": 203,
+        "end": 219,
+        "text": "Ezequiel Montaño",
+        "type": "PERSON"
+      },
+      {
+        "start": 239,
+        "end": 245,
+        "text": "Wilmer",
+        "type": "PERSON"
+      },
+      {
+        "start": 287,
+        "end": 308,
+        "text": "Gasthaus Rössli Stans",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 334,
+        "end": 342,
+        "text": "08/10/25",
+        "type": "DATE"
+      },
+      {
+        "start": 350,
+        "end": 356,
+        "text": "Wilmer",
+        "type": "PERSON"
+      },
+      {
+        "start": 412,
+        "end": 418,
+        "text": "Durrer",
+        "type": "PERSON"
+      },
+      {
+        "start": 420,
+        "end": 428,
+        "text": "08/10/25",
+        "type": "DATE"
+      },
+      {
+        "start": 436,
+        "end": 452,
+        "text": "Ezequiel Montaño",
+        "type": "PERSON"
+      },
+      {
+        "start": 493,
+        "end": 520,
+        "text": "misionstans@kath-mission.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 537,
+        "end": 543,
+        "text": "16.10.",
+        "type": "DATE"
+      }
+    ]
+  ]
+}

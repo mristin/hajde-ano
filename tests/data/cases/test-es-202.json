@@ -1,0 +1,145 @@
+{
+  "name": "test-es-202",
+  "description": "WhatsApp chat about a cut hand in a restaurant kitchen and sick pay, Gastro, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "[08:12] Wilmer: hola Patricia buenos dias, ayer me corte la mano con la mandolina en la cocina, 6 puntos 😕\n[08:13] Wilmer: el chef Tobler dice que si no vengo el sabado me descuenta el dia\n[08:20] Patricia Sanabria (Mision Catolica): Hola Wilmer, lo siento mucho. Es un accidente laboral, no te pueden descontar nada. Tienes certificado del Notfall?\n[08:22] Wilmer: si, del Kantonsspital Baden, dice 10 dias\n[08:25] Patricia Sanabria (Mision Catolica): Perfecto. Mándale foto del certificado al restaurante Zum Goldenen Anker y pide que lo declaren a la Suva. Los primeros 2 días los paga el patrón al 80 %, después la Suva.\n[08:26] Wilmer: ok gracias, y si me echan?\n[08:30] Patricia Sanabria (Mision Catolica): Durante la baja hay protección contra el despido. Ven el jueves 13.03. a las 17h a la Misión, Bruggerstrasse 21."
+  ],
+  "expected": [
+    {
+      "text": "Wilmer",
+      "type": "PERSON"
+    },
+    {
+      "text": "Patricia",
+      "type": "PERSON"
+    },
+    {
+      "text": "Tobler",
+      "type": "PERSON"
+    },
+    {
+      "text": "Patricia Sanabria",
+      "type": "PERSON"
+    },
+    {
+      "text": "Kantonsspital Baden",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Zum Goldenen Anker",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Suva",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "13.03.",
+      "type": "DATE"
+    },
+    {
+      "text": "Bruggerstrasse 21",
+      "type": "ADDRESS"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 8,
+        "end": 14,
+        "text": "Wilmer",
+        "type": "PERSON"
+      },
+      {
+        "start": 21,
+        "end": 29,
+        "text": "Patricia",
+        "type": "PERSON"
+      },
+      {
+        "start": 115,
+        "end": 121,
+        "text": "Wilmer",
+        "type": "PERSON"
+      },
+      {
+        "start": 131,
+        "end": 137,
+        "text": "Tobler",
+        "type": "PERSON"
+      },
+      {
+        "start": 197,
+        "end": 214,
+        "text": "Patricia Sanabria",
+        "type": "PERSON"
+      },
+      {
+        "start": 239,
+        "end": 245,
+        "text": "Wilmer",
+        "type": "PERSON"
+      },
+      {
+        "start": 358,
+        "end": 364,
+        "text": "Wilmer",
+        "type": "PERSON"
+      },
+      {
+        "start": 374,
+        "end": 393,
+        "text": "Kantonsspital Baden",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 416,
+        "end": 433,
+        "text": "Patricia Sanabria",
+        "type": "PERSON"
+      },
+      {
+        "start": 507,
+        "end": 525,
+        "text": "Zum Goldenen Anker",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 554,
+        "end": 558,
+        "text": "Suva",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 619,
+        "end": 623,
+        "text": "Suva",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 633,
+        "end": 639,
+        "text": "Wilmer",
+        "type": "PERSON"
+      },
+      {
+        "start": 676,
+        "end": 693,
+        "text": "Patricia Sanabria",
+        "type": "PERSON"
+      },
+      {
+        "start": 777,
+        "end": 783,
+        "text": "13.03.",
+        "type": "DATE"
+      },
+      {
+        "start": 807,
+        "end": 824,
+        "text": "Bruggerstrasse 21",
+        "type": "ADDRESS"
+      }
+    ]
+  ]
+}

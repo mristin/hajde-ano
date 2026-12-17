@@ -1,0 +1,190 @@
+{
+  "name": "train-h-193",
+  "description": "Two documents: cleaner's complaint about harassment by supervisor in a retail store and company's reply, Reinigung. Written by hand, all data is fictional.",
+  "documents": [
+    "An die Geschäftsleitung der Firma Sauberland Rheintal AG\n\nHeerbrugg, 09.06.2025\n\nBeschwerde gegen Herrn Dominik Frei\n\nIch arbeite seit zwei Jahren in der Reinigung des Elektronikmarktes in Widnau. Seit Herr Frei im März Objektleiter wurde, macht er mir fast täglich Bemerkungen über meinen Körper und mein Kopftuch. Am 28. Mai hat er mich im Lager festgehalten. Meine Kollegin Frau Esra Çelik hat es gesehen.\n\nIch verlange, dass Sie das untersuchen und mich vor ihm schützen.\n\nZeynep Arslan Öztürk\nAugasse 7, 9443 Widnau",
+    "Sehr geehrte Frau Arslan Öztürk\n\nWir nehmen Ihre Beschwerde ernst. Herr Frei wird vorläufig nicht mehr im Objekt Widnau eingesetzt. Wir haben die externe Vertrauensstelle beauftragt, Gespräche mit Ihnen und Frau Çelik zu führen; Frau Regula Spirig wird sich bei Ihnen melden.\n\nFreundliche Grüsse\nPeter Sonderegger, Geschäftsleiter\nSauberland Rheintal AG"
+  ],
+  "expected": [
+    {
+      "text": "Sauberland Rheintal AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Heerbrugg",
+      "type": "CITY"
+    },
+    {
+      "text": "09.06.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Dominik Frei",
+      "type": "PERSON"
+    },
+    {
+      "text": "Widnau",
+      "type": "CITY"
+    },
+    {
+      "text": "Frei",
+      "type": "PERSON"
+    },
+    {
+      "text": "28. Mai",
+      "type": "DATE"
+    },
+    {
+      "text": "Esra Çelik",
+      "type": "PERSON"
+    },
+    {
+      "text": "Zeynep Arslan Öztürk",
+      "type": "PERSON"
+    },
+    {
+      "text": "Augasse 7",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "9443",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Arslan Öztürk",
+      "type": "PERSON"
+    },
+    {
+      "text": "Çelik",
+      "type": "PERSON"
+    },
+    {
+      "text": "Regula Spirig",
+      "type": "PERSON"
+    },
+    {
+      "text": "Peter Sonderegger",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 34,
+        "end": 56,
+        "text": "Sauberland Rheintal AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 58,
+        "end": 67,
+        "text": "Heerbrugg",
+        "type": "CITY"
+      },
+      {
+        "start": 69,
+        "end": 79,
+        "text": "09.06.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 104,
+        "end": 116,
+        "text": "Dominik Frei",
+        "type": "PERSON"
+      },
+      {
+        "start": 189,
+        "end": 195,
+        "text": "Widnau",
+        "type": "CITY"
+      },
+      {
+        "start": 207,
+        "end": 211,
+        "text": "Frei",
+        "type": "PERSON"
+      },
+      {
+        "start": 319,
+        "end": 326,
+        "text": "28. Mai",
+        "type": "DATE"
+      },
+      {
+        "start": 382,
+        "end": 392,
+        "text": "Esra Çelik",
+        "type": "PERSON"
+      },
+      {
+        "start": 477,
+        "end": 497,
+        "text": "Zeynep Arslan Öztürk",
+        "type": "PERSON"
+      },
+      {
+        "start": 498,
+        "end": 507,
+        "text": "Augasse 7",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 509,
+        "end": 513,
+        "text": "9443",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 514,
+        "end": 520,
+        "text": "Widnau",
+        "type": "CITY"
+      }
+    ],
+    [
+      {
+        "start": 18,
+        "end": 31,
+        "text": "Arslan Öztürk",
+        "type": "PERSON"
+      },
+      {
+        "start": 72,
+        "end": 76,
+        "text": "Frei",
+        "type": "PERSON"
+      },
+      {
+        "start": 113,
+        "end": 119,
+        "text": "Widnau",
+        "type": "CITY"
+      },
+      {
+        "start": 212,
+        "end": 217,
+        "text": "Çelik",
+        "type": "PERSON"
+      },
+      {
+        "start": 234,
+        "end": 247,
+        "text": "Regula Spirig",
+        "type": "PERSON"
+      },
+      {
+        "start": 296,
+        "end": 313,
+        "text": "Peter Sonderegger",
+        "type": "PERSON"
+      },
+      {
+        "start": 331,
+        "end": 353,
+        "text": "Sauberland Rheintal AG",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

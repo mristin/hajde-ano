@@ -1,0 +1,83 @@
+{
+  "name": "train-es-0844",
+  "description": "Undeclared domestic worker in Zurich asks whether she can be regularised, voice message transcript in Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Mensaje de voz (transcrito), 02.10.2024\n\n\"Hola, buenas, soy Nelly, Nelly Taboada. Me dio su número una amiga de la iglesia de Oerlikon. Yo hace siete años que estoy aquí sin papeles, trabajo limpiando en casas, ahora son cinco familias. Escuché que había algo, una operación para regularizar a las personas como yo, como en Ginebra. ¿Eso existe también en Zúrich? Me dicen que hay que tener trabajo y no tener deudas. Yo no tengo deudas. Mi número es el 076 133 58 09. Muchas gracias, que Dios la bendiga.\""
+  ],
+  "expected": [
+    {
+      "text": "02.10.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Nelly",
+      "type": "PERSON"
+    },
+    {
+      "text": "Nelly Taboada",
+      "type": "PERSON"
+    },
+    {
+      "text": "Oerlikon",
+      "type": "CITY"
+    },
+    {
+      "text": "Ginebra",
+      "type": "CITY"
+    },
+    {
+      "text": "Zúrich",
+      "type": "CITY"
+    },
+    {
+      "text": "076 133 58 09",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 29,
+        "end": 39,
+        "text": "02.10.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 60,
+        "end": 65,
+        "text": "Nelly",
+        "type": "PERSON"
+      },
+      {
+        "start": 67,
+        "end": 80,
+        "text": "Nelly Taboada",
+        "type": "PERSON"
+      },
+      {
+        "start": 126,
+        "end": 134,
+        "text": "Oerlikon",
+        "type": "CITY"
+      },
+      {
+        "start": 324,
+        "end": 331,
+        "text": "Ginebra",
+        "type": "CITY"
+      },
+      {
+        "start": 356,
+        "end": 362,
+        "text": "Zúrich",
+        "type": "CITY"
+      },
+      {
+        "start": 454,
+        "end": 467,
+        "text": "076 133 58 09",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

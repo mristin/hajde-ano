@@ -1,0 +1,83 @@
+{
+  "name": "train-en-0855",
+  "description": "Short SMS of a kitchen helper in a ski resort restaurant about missing wages, Gastro, English. Written by hand, all data is fictional.",
+  "documents": [
+    "Hi Mr Kurath, its Dinesh from the Berghaus Schwarzsee kitchen in Laax. still no salary for december, chef says maybe after new year. rent for staff room they take anyway CHF 650. what i can do? Dinesh Wijeratne 079 455 07 63"
+  ],
+  "expected": [
+    {
+      "text": "Kurath",
+      "type": "PERSON"
+    },
+    {
+      "text": "Dinesh",
+      "type": "PERSON"
+    },
+    {
+      "text": "Berghaus Schwarzsee",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Laax",
+      "type": "CITY"
+    },
+    {
+      "text": "CHF 650",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Dinesh Wijeratne",
+      "type": "PERSON"
+    },
+    {
+      "text": "079 455 07 63",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 6,
+        "end": 12,
+        "text": "Kurath",
+        "type": "PERSON"
+      },
+      {
+        "start": 18,
+        "end": 24,
+        "text": "Dinesh",
+        "type": "PERSON"
+      },
+      {
+        "start": 34,
+        "end": 53,
+        "text": "Berghaus Schwarzsee",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 65,
+        "end": 69,
+        "text": "Laax",
+        "type": "CITY"
+      },
+      {
+        "start": 170,
+        "end": 177,
+        "text": "CHF 650",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 194,
+        "end": 210,
+        "text": "Dinesh Wijeratne",
+        "type": "PERSON"
+      },
+      {
+        "start": 211,
+        "end": 224,
+        "text": "079 455 07 63",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

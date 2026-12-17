@@ -1,0 +1,221 @@
+{
+  "name": "train-b-106-ch",
+  "description": "Most of a staff flat deposit kept for a supposedly missing key, statement, tenant's reply and note, Reinigung, Mietschutz. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "Ostring Clean GmbH\nOstermundigen, 2. November 2026\n\nAbrechnung Personalwohnung Rütiweg 30, 3072 Ostermundigen – Frau Nurcan Yildirim\n\nDepot: CHF 1'500.–\nabzüglich Ersatz Schliessanlage (1 Schlüssel nicht zurückgegeben): CHF 1'280.–\nabzüglich Reinigung Backofen: CHF 120.–\nAuszahlung: CHF 100.–\n\nFreundliche Grüsse\nGabriela Thönen, Administration",
+    "Frau Thönen, ich habe beide Schlüssel am 31. Oktober 2026 Herrn Ramseier gegeben, er hat es auf dem Protokoll unterschrieben. Der zweite Schlüssel ist bei ihm. Der Backofen war sauber. Ich verlange die ganze Kaution. Nurcan Yildirim",
+    "Notiz MV Bern, 9.11.2026: Abgabeprotokoll vom 31.10.2026 bestätigt zwei Schlüssel, keine Bemerkung zum Backofen. Rückforderung CHF 1'400.– mit Frist bis 30.11.2026."
+  ],
+  "expected": [
+    {
+      "text": "Ostring Clean GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Ostermundigen",
+      "type": "CITY"
+    },
+    {
+      "text": "2. November 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Rütiweg 30",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "3072",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Nurcan Yildirim",
+      "type": "PERSON"
+    },
+    {
+      "text": "CHF 1'500.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 1'280.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 120.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 100.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Gabriela Thönen",
+      "type": "PERSON"
+    },
+    {
+      "text": "Thönen",
+      "type": "PERSON"
+    },
+    {
+      "text": "31. Oktober 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Ramseier",
+      "type": "PERSON"
+    },
+    {
+      "text": "MV Bern",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "9.11.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "31.10.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 1'400.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "30.11.2026",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 18,
+        "text": "Ostring Clean GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 19,
+        "end": 32,
+        "text": "Ostermundigen",
+        "type": "CITY"
+      },
+      {
+        "start": 34,
+        "end": 50,
+        "text": "2. November 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 79,
+        "end": 89,
+        "text": "Rütiweg 30",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 91,
+        "end": 95,
+        "text": "3072",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 96,
+        "end": 109,
+        "text": "Ostermundigen",
+        "type": "CITY"
+      },
+      {
+        "start": 117,
+        "end": 132,
+        "text": "Nurcan Yildirim",
+        "type": "PERSON"
+      },
+      {
+        "start": 141,
+        "end": 152,
+        "text": "CHF 1'500.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 220,
+        "end": 231,
+        "text": "CHF 1'280.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 262,
+        "end": 271,
+        "text": "CHF 120.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 284,
+        "end": 293,
+        "text": "CHF 100.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 314,
+        "end": 329,
+        "text": "Gabriela Thönen",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 5,
+        "end": 11,
+        "text": "Thönen",
+        "type": "PERSON"
+      },
+      {
+        "start": 41,
+        "end": 57,
+        "text": "31. Oktober 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 64,
+        "end": 72,
+        "text": "Ramseier",
+        "type": "PERSON"
+      },
+      {
+        "start": 217,
+        "end": 232,
+        "text": "Nurcan Yildirim",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 6,
+        "end": 13,
+        "text": "MV Bern",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 15,
+        "end": 24,
+        "text": "9.11.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 46,
+        "end": 56,
+        "text": "31.10.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 127,
+        "end": 138,
+        "text": "CHF 1'400.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 153,
+        "end": 163,
+        "text": "30.11.2026",
+        "type": "DATE"
+      }
+    ]
+  ]
+}

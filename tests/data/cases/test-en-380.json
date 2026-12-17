@@ -1,0 +1,143 @@
+{
+  "name": "test-en-380",
+  "description": "Sri Lankan dishwasher asks a mountain hotel for his work reference and salary certificate after the season, e-mail, Gastro, English. Written by hand, all data is fictional.",
+  "documents": [
+    "Dear Mr Lanz,\n\nI worked at Hotel Wengernalp Terrasse in Wengen from 18 December 2024 to 21 April 2025 as a dishwasher. For my new job application I need a work reference (Arbeitszeugnis) and the salary certificate for the tax office. I asked Ms Feuz at reception two times, on 2 May and on 16 May, but nothing came. Please send it to my new address: Sandrainstrasse 21, 3007 Bern.\n\nThank you very much,\nPirasanth Mahendrarajah\nPersonnel no. 40-1187"
+  ],
+  "expected": [
+    {
+      "text": "Lanz",
+      "type": "PERSON"
+    },
+    {
+      "text": "Hotel Wengernalp Terrasse",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Wengen",
+      "type": "CITY"
+    },
+    {
+      "text": "18 December 2024",
+      "type": "DATE"
+    },
+    {
+      "text": "21 April 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Feuz",
+      "type": "PERSON"
+    },
+    {
+      "text": "2 May",
+      "type": "DATE"
+    },
+    {
+      "text": "16 May",
+      "type": "DATE"
+    },
+    {
+      "text": "Sandrainstrasse 21",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "3007",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Bern",
+      "type": "CITY"
+    },
+    {
+      "text": "Pirasanth Mahendrarajah",
+      "type": "PERSON"
+    },
+    {
+      "text": "40-1187",
+      "type": "CUSTOMER_NUMBER"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 8,
+        "end": 12,
+        "text": "Lanz",
+        "type": "PERSON"
+      },
+      {
+        "start": 27,
+        "end": 52,
+        "text": "Hotel Wengernalp Terrasse",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 56,
+        "end": 62,
+        "text": "Wengen",
+        "type": "CITY"
+      },
+      {
+        "start": 68,
+        "end": 84,
+        "text": "18 December 2024",
+        "type": "DATE"
+      },
+      {
+        "start": 88,
+        "end": 101,
+        "text": "21 April 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 245,
+        "end": 249,
+        "text": "Feuz",
+        "type": "PERSON"
+      },
+      {
+        "start": 277,
+        "end": 282,
+        "text": "2 May",
+        "type": "DATE"
+      },
+      {
+        "start": 290,
+        "end": 296,
+        "text": "16 May",
+        "type": "DATE"
+      },
+      {
+        "start": 350,
+        "end": 368,
+        "text": "Sandrainstrasse 21",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 370,
+        "end": 374,
+        "text": "3007",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 375,
+        "end": 379,
+        "text": "Bern",
+        "type": "CITY"
+      },
+      {
+        "start": 403,
+        "end": 426,
+        "text": "Pirasanth Mahendrarajah",
+        "type": "PERSON"
+      },
+      {
+        "start": 441,
+        "end": 448,
+        "text": "40-1187",
+        "type": "CUSTOMER_NUMBER"
+      }
+    ]
+  ]
+}

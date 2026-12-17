@@ -1,0 +1,215 @@
+{
+  "name": "test-e-078",
+  "description": "Union demand letter for a cook paid in cash below the minimum wage, Gastro, in French. Written by hand, all data is fictional.",
+  "documents": [
+    "Syna Jura\nRue de la Molière 9\n2800 Delémont\n\nRecommandé\nAuberge du Doubs Sàrl\nM. et Mme Jean-Claude et Sylvie Froidevaux\nLe Moulin 2\n2882 Saint-Ursanne\n\nDelémont, le 19 août 2026\n\nM. Ángel Yépez Carrasquero, cuisinier\n\nMadame, Monsieur,\n\nNotre membre, M. Ángel Yépez Carrasquero, de nationalité vénézuélienne, travaille dans votre auberge depuis le 1er avril 2025. Il est titulaire d'un diplôme de cuisinier reconnu. Vous lui versez chaque mois CHF 3'200.– en espèces, sans décompte de salaire, pour 45 heures par semaine. Ce montant est inférieur au salaire minimum prévu par la CCNT pour un collaborateur avec apprentissage.\n\nNous vous demandons :\n1. de remettre à M. Yépez des décomptes de salaire pour toute la durée de l'emploi ;\n2. de lui verser la différence de salaire, estimée à CHF 8'470.– ;\n3. de nous confirmer que les cotisations AVS ont été annoncées à la caisse de compensation.\n\nDélai : 9 septembre 2026.\n\nNous restons à disposition pour un entretien.\n\nGabriel Choulat, secrétaire syndical"
+  ],
+  "expected": [
+    {
+      "text": "Syna Jura",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Rue de la Molière 9",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "2800",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Delémont",
+      "type": "CITY"
+    },
+    {
+      "text": "Auberge du Doubs Sàrl",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Le Moulin 2",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "2882",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Saint-Ursanne",
+      "type": "CITY"
+    },
+    {
+      "text": "19 août 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Ángel Yépez Carrasquero",
+      "type": "PERSON"
+    },
+    {
+      "text": "vénézuélienne",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "1er avril 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 3'200.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Yépez",
+      "type": "PERSON"
+    },
+    {
+      "text": "CHF 8'470.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "9 septembre 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Gabriel Choulat",
+      "type": "PERSON"
+    },
+    {
+      "text": "Jean-Claude",
+      "type": "PERSON"
+    },
+    {
+      "text": "Sylvie Froidevaux",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 9,
+        "text": "Syna Jura",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 10,
+        "end": 29,
+        "text": "Rue de la Molière 9",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 30,
+        "end": 34,
+        "text": "2800",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 35,
+        "end": 43,
+        "text": "Delémont",
+        "type": "CITY"
+      },
+      {
+        "start": 56,
+        "end": 77,
+        "text": "Auberge du Doubs Sàrl",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 88,
+        "end": 99,
+        "text": "Jean-Claude",
+        "type": "PERSON"
+      },
+      {
+        "start": 103,
+        "end": 120,
+        "text": "Sylvie Froidevaux",
+        "type": "PERSON"
+      },
+      {
+        "start": 121,
+        "end": 132,
+        "text": "Le Moulin 2",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 133,
+        "end": 137,
+        "text": "2882",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 138,
+        "end": 151,
+        "text": "Saint-Ursanne",
+        "type": "CITY"
+      },
+      {
+        "start": 153,
+        "end": 161,
+        "text": "Delémont",
+        "type": "CITY"
+      },
+      {
+        "start": 166,
+        "end": 178,
+        "text": "19 août 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 183,
+        "end": 206,
+        "text": "Ángel Yépez Carrasquero",
+        "type": "PERSON"
+      },
+      {
+        "start": 255,
+        "end": 278,
+        "text": "Ángel Yépez Carrasquero",
+        "type": "PERSON"
+      },
+      {
+        "start": 295,
+        "end": 308,
+        "text": "vénézuélienne",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 349,
+        "end": 363,
+        "text": "1er avril 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 445,
+        "end": 456,
+        "text": "CHF 3'200.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 670,
+        "end": 675,
+        "text": "Yépez",
+        "type": "PERSON"
+      },
+      {
+        "start": 788,
+        "end": 799,
+        "text": "CHF 8'470.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 903,
+        "end": 919,
+        "text": "9 septembre 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 969,
+        "end": 984,
+        "text": "Gabriel Choulat",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

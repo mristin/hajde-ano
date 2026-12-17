@@ -1,0 +1,103 @@
+{
+  "name": "train-en-0093",
+  "description": "Household cleaner dismissed by text after announcing pregnancy, e-mail to counsellor, Hauswirtschaft, English. Written by hand, all data is fictional.",
+  "documents": [
+    "Dear Ms Rosenast,\n\nas you asked, here is the message from my employer, Mrs Doris Kunz-Eggenberger, after I told her on 3 March that I am pregnant:\n\n\"Dear Luana, congratulations. But I think it is better that we stop now with the cleaning, the work is too heavy for you. You don't need to come from next week. Doris\"\n\nI cleaned her house in Wettingen every Tuesday and Friday for almost three years. She pays me CHF 28 per hour, always cash. I don't know if I can do anything. My phone is 078 266 19 52.\n\nThank you\nLuana Rezende Lopes"
+  ],
+  "expected": [
+    {
+      "text": "Rosenast",
+      "type": "PERSON"
+    },
+    {
+      "text": "Doris Kunz-Eggenberger",
+      "type": "PERSON"
+    },
+    {
+      "text": "3 March",
+      "type": "DATE"
+    },
+    {
+      "text": "Luana",
+      "type": "PERSON"
+    },
+    {
+      "text": "Doris",
+      "type": "PERSON"
+    },
+    {
+      "text": "Wettingen",
+      "type": "CITY"
+    },
+    {
+      "text": "CHF 28",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "078 266 19 52",
+      "type": "PHONE"
+    },
+    {
+      "text": "Luana Rezende Lopes",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 8,
+        "end": 16,
+        "text": "Rosenast",
+        "type": "PERSON"
+      },
+      {
+        "start": 75,
+        "end": 97,
+        "text": "Doris Kunz-Eggenberger",
+        "type": "PERSON"
+      },
+      {
+        "start": 119,
+        "end": 126,
+        "text": "3 March",
+        "type": "DATE"
+      },
+      {
+        "start": 154,
+        "end": 159,
+        "text": "Luana",
+        "type": "PERSON"
+      },
+      {
+        "start": 309,
+        "end": 314,
+        "text": "Doris",
+        "type": "PERSON"
+      },
+      {
+        "start": 340,
+        "end": 349,
+        "text": "Wettingen",
+        "type": "CITY"
+      },
+      {
+        "start": 411,
+        "end": 417,
+        "text": "CHF 28",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 488,
+        "end": 501,
+        "text": "078 266 19 52",
+        "type": "PHONE"
+      },
+      {
+        "start": 514,
+        "end": 533,
+        "text": "Luana Rezende Lopes",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

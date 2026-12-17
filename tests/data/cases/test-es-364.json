@@ -1,0 +1,123 @@
+{
+  "name": "test-es-364",
+  "description": "Short chat between colleagues on a building site about missing wages, Spanish with German words. Written by hand, all data is fictional.",
+  "documents": [
+    "mayra: oye kevin te pagaron ya?\nkevin: nada, el Lohn otra vez tarde\nmayra: el polaco Tadeusz dijo q Tiefbau Seeland GmbH esta en quiebra\nkevin: ojala q no, me deben 3200 francos\nmayra: voy mañana a la Unia en Biel, vienes?\nkevin: si a las 8 en la Bahnhof"
+  ],
+  "expected": [
+    {
+      "text": "mayra",
+      "type": "PERSON"
+    },
+    {
+      "text": "kevin",
+      "type": "PERSON"
+    },
+    {
+      "text": "polaco",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Tadeusz",
+      "type": "PERSON"
+    },
+    {
+      "text": "Tiefbau Seeland GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "3200 francos",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Unia",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Biel",
+      "type": "CITY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 5,
+        "text": "mayra",
+        "type": "PERSON"
+      },
+      {
+        "start": 11,
+        "end": 16,
+        "text": "kevin",
+        "type": "PERSON"
+      },
+      {
+        "start": 32,
+        "end": 37,
+        "text": "kevin",
+        "type": "PERSON"
+      },
+      {
+        "start": 68,
+        "end": 73,
+        "text": "mayra",
+        "type": "PERSON"
+      },
+      {
+        "start": 78,
+        "end": 84,
+        "text": "polaco",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 85,
+        "end": 92,
+        "text": "Tadeusz",
+        "type": "PERSON"
+      },
+      {
+        "start": 100,
+        "end": 120,
+        "text": "Tiefbau Seeland GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 137,
+        "end": 142,
+        "text": "kevin",
+        "type": "PERSON"
+      },
+      {
+        "start": 165,
+        "end": 177,
+        "text": "3200 francos",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 178,
+        "end": 183,
+        "text": "mayra",
+        "type": "PERSON"
+      },
+      {
+        "start": 201,
+        "end": 205,
+        "text": "Unia",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 209,
+        "end": 213,
+        "text": "Biel",
+        "type": "CITY"
+      },
+      {
+        "start": 223,
+        "end": 228,
+        "text": "kevin",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,165 @@
+{
+  "name": "test-c-071",
+  "description": "Hotel keeps a seasonal worker's luggage in his staff room over an alleged room damage, Gastro, Interlaken. Written by hand, all data is fictional.",
+  "documents": [
+    "Betreff: Hilfe für meinen Cousin Jhony\n\nGuten Tag\nIch schreibe für meinen Cousin Jhony Paucar Inga, er ist aus Peru und spricht wenig Deutsch. Er hat bis 15. Oktober 2025 als Abwascher und Hausbursche im Hotel Höhematte Suites in Interlaken gearbeitet (Firma Höhematte Suites AG) und im Personalzimmer gewohnt.\nAm letzten Tag hat der Personalchef, Herr Zimmermann, gesagt, Jhony schulde noch Fr. 1'200 für einen „Zimmerschaden“ (ein Fleck auf dem Teppich, der schon beim Einzug da war). Bis er bezahlt, bleiben sein Koffer, sein Laptop und seine Dokumente im abgeschlossenen Zimmer. Jhony schläft jetzt bei mir. Sein Flug ab Zürich ist am 2.11.2025.\nDarf das Hotel seine Sachen einfach behalten?\n\nMirtha Inga (Cousine), Thun\n078 655 30 12"
+  ],
+  "expected": [
+    {
+      "text": "Jhony",
+      "type": "PERSON"
+    },
+    {
+      "text": "Jhony Paucar Inga",
+      "type": "PERSON"
+    },
+    {
+      "text": "Peru",
+      "type": "COUNTRY"
+    },
+    {
+      "text": "15. Oktober 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Hotel Höhematte Suites",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Interlaken",
+      "type": "CITY"
+    },
+    {
+      "text": "Höhematte Suites AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Zimmermann",
+      "type": "PERSON"
+    },
+    {
+      "text": "Fr. 1'200",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Zürich",
+      "type": "CITY"
+    },
+    {
+      "text": "2.11.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Mirtha Inga",
+      "type": "PERSON"
+    },
+    {
+      "text": "Thun",
+      "type": "CITY"
+    },
+    {
+      "text": "078 655 30 12",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 33,
+        "end": 38,
+        "text": "Jhony",
+        "type": "PERSON"
+      },
+      {
+        "start": 81,
+        "end": 98,
+        "text": "Jhony Paucar Inga",
+        "type": "PERSON"
+      },
+      {
+        "start": 111,
+        "end": 115,
+        "text": "Peru",
+        "type": "COUNTRY"
+      },
+      {
+        "start": 154,
+        "end": 170,
+        "text": "15. Oktober 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 204,
+        "end": 226,
+        "text": "Hotel Höhematte Suites",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 230,
+        "end": 240,
+        "text": "Interlaken",
+        "type": "CITY"
+      },
+      {
+        "start": 259,
+        "end": 278,
+        "text": "Höhematte Suites AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 353,
+        "end": 363,
+        "text": "Zimmermann",
+        "type": "PERSON"
+      },
+      {
+        "start": 373,
+        "end": 378,
+        "text": "Jhony",
+        "type": "PERSON"
+      },
+      {
+        "start": 392,
+        "end": 401,
+        "text": "Fr. 1'200",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 583,
+        "end": 588,
+        "text": "Jhony",
+        "type": "PERSON"
+      },
+      {
+        "start": 625,
+        "end": 631,
+        "text": "Zürich",
+        "type": "CITY"
+      },
+      {
+        "start": 639,
+        "end": 648,
+        "text": "2.11.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 697,
+        "end": 708,
+        "text": "Mirtha Inga",
+        "type": "PERSON"
+      },
+      {
+        "start": 720,
+        "end": 724,
+        "text": "Thun",
+        "type": "CITY"
+      },
+      {
+        "start": 725,
+        "end": 738,
+        "text": "078 655 30 12",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

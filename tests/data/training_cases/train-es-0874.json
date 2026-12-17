@@ -1,0 +1,83 @@
+{
+  "name": "train-es-0874",
+  "description": "Voice message of a cook in a mountain hut reachable only by cable car, unpaid wages and isolation, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Transcripción de audio, 11/08/2025\n\n\"Hola Marisol, soy Ezequiel, el cocinero de la cabaña arriba del Titlis, bueno, de la Berghütte Laubersgrat. Mira, la señora Durrer me sigue sin pagar julio, son como 4.100 francos. Y yo aquí arriba no puedo ni bajar, porque el teleférico del personal sólo funciona dos veces al día y ella dice que si bajo pierdo el puesto. ¿Me puedes mandar el número de la abogada que me dijiste? El mío es el mismo, 076 504 88 19. Chao.\""
+  ],
+  "expected": [
+    {
+      "text": "11/08/2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Marisol",
+      "type": "PERSON"
+    },
+    {
+      "text": "Ezequiel",
+      "type": "PERSON"
+    },
+    {
+      "text": "Berghütte Laubersgrat",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Durrer",
+      "type": "PERSON"
+    },
+    {
+      "text": "4.100 francos",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "076 504 88 19",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 24,
+        "end": 34,
+        "text": "11/08/2025",
+        "type": "DATE"
+      },
+      {
+        "start": 42,
+        "end": 49,
+        "text": "Marisol",
+        "type": "PERSON"
+      },
+      {
+        "start": 55,
+        "end": 63,
+        "text": "Ezequiel",
+        "type": "PERSON"
+      },
+      {
+        "start": 122,
+        "end": 143,
+        "text": "Berghütte Laubersgrat",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 161,
+        "end": 167,
+        "text": "Durrer",
+        "type": "PERSON"
+      },
+      {
+        "start": 203,
+        "end": 216,
+        "text": "4.100 francos",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 439,
+        "end": 452,
+        "text": "076 504 88 19",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

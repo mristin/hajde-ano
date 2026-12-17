@@ -1,0 +1,73 @@
+{
+  "name": "test-en-432",
+  "description": "Short SMS from Brazilian worker, permit card lost, migration office fee, English. Written by hand, all data is fictional.",
+  "documents": [
+    "Hi Sandra, Thiago here. I lost my permit card (B 2219 4470) on the bus. The Migrationsamt in Schwyz say new card costs CHF 65 and takes 3 weeks. Meanwhile my boss at Seeparkett Brunnen wants to see it. Can you write him that I am allowed to work? Thanks!!"
+  ],
+  "expected": [
+    {
+      "text": "Sandra",
+      "type": "PERSON"
+    },
+    {
+      "text": "Thiago",
+      "type": "PERSON"
+    },
+    {
+      "text": "B 2219 4470",
+      "type": "PERMIT_NUMBER"
+    },
+    {
+      "text": "Schwyz",
+      "type": "CITY"
+    },
+    {
+      "text": "CHF 65",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Seeparkett Brunnen",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 3,
+        "end": 9,
+        "text": "Sandra",
+        "type": "PERSON"
+      },
+      {
+        "start": 11,
+        "end": 17,
+        "text": "Thiago",
+        "type": "PERSON"
+      },
+      {
+        "start": 47,
+        "end": 58,
+        "text": "B 2219 4470",
+        "type": "PERMIT_NUMBER"
+      },
+      {
+        "start": 93,
+        "end": 99,
+        "text": "Schwyz",
+        "type": "CITY"
+      },
+      {
+        "start": 119,
+        "end": 125,
+        "text": "CHF 65",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 166,
+        "end": 184,
+        "text": "Seeparkett Brunnen",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

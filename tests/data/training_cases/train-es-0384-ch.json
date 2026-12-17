@@ -1,0 +1,53 @@
+{
+  "name": "train-es-0384-ch",
+  "description": "Very short WhatsApp of a bricklayer about a wage cheque that bounced, Spanish, construction. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "Jairo: Don Efrain el cheque de Murerei Toggenburg no tiene fondos!! el banco me cobró 25 francos encima. Que hago con eso"
+  ],
+  "expected": [
+    {
+      "text": "Jairo",
+      "type": "PERSON"
+    },
+    {
+      "text": "Efrain",
+      "type": "PERSON"
+    },
+    {
+      "text": "Murerei Toggenburg",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "25 francos",
+      "type": "AMOUNT"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 5,
+        "text": "Jairo",
+        "type": "PERSON"
+      },
+      {
+        "start": 11,
+        "end": 17,
+        "text": "Efrain",
+        "type": "PERSON"
+      },
+      {
+        "start": 31,
+        "end": 49,
+        "text": "Murerei Toggenburg",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 86,
+        "end": 96,
+        "text": "25 francos",
+        "type": "AMOUNT"
+      }
+    ]
+  ]
+}

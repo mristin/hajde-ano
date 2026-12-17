@@ -1,0 +1,83 @@
+{
+  "name": "test-d-193",
+  "description": "Untaken holidays not paid out on leaving, Reinigung, Yverdon. Written by hand, all data is fictional.",
+  "documents": [
+    "Mme Aïda Mbengue, Sénégalaise, nettoyeuse chez Cristal Nord Sàrl à Yverdon-les-Bains, n'a pas reçu le paiement de ses vacances lors de son départ le 31 octobre 2026 (17 jours, environ CHF 1'650.–). Le patron, M. Steve Jaccard, lui répond qu'elle « aurait dû les prendre avant »."
+  ],
+  "expected": [
+    {
+      "text": "Aïda Mbengue",
+      "type": "PERSON"
+    },
+    {
+      "text": "Sénégalaise",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Cristal Nord Sàrl",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Yverdon-les-Bains",
+      "type": "CITY"
+    },
+    {
+      "text": "31 octobre 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 1'650.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Steve Jaccard",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 4,
+        "end": 16,
+        "text": "Aïda Mbengue",
+        "type": "PERSON"
+      },
+      {
+        "start": 18,
+        "end": 29,
+        "text": "Sénégalaise",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 47,
+        "end": 64,
+        "text": "Cristal Nord Sàrl",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 67,
+        "end": 84,
+        "text": "Yverdon-les-Bains",
+        "type": "CITY"
+      },
+      {
+        "start": 149,
+        "end": 164,
+        "text": "31 octobre 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 184,
+        "end": 195,
+        "text": "CHF 1'650.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 212,
+        "end": 225,
+        "text": "Steve Jaccard",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

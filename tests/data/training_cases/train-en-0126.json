@@ -1,0 +1,81 @@
+{
+  "name": "train-en-0126",
+  "description": "Short chat of a temp worker with an agency recruiter about cancelled shifts, Logistik, temporary work, English. Written by hand, all data is fictional.",
+  "documents": [
+    "Recruiter (Laura, Staffhouse Zug): Hi Emmanuel, tomorrow's shift at the warehouse in Rotkreuz is cancelled, sorry!\nEmmanuel: again? this is 4th time this month. i come from Lucerne by train, who pays?\nLaura: Shifts can be cancelled up to 24h before, it's in your framework contract.\nEmmanuel: you write me at 22:30. that is not 24h"
+  ],
+  "expected": [
+    {
+      "text": "Laura",
+      "type": "PERSON"
+    },
+    {
+      "text": "Staffhouse Zug",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Emmanuel",
+      "type": "PERSON"
+    },
+    {
+      "text": "Rotkreuz",
+      "type": "CITY"
+    },
+    {
+      "text": "Lucerne",
+      "type": "CITY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 11,
+        "end": 16,
+        "text": "Laura",
+        "type": "PERSON"
+      },
+      {
+        "start": 18,
+        "end": 32,
+        "text": "Staffhouse Zug",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 38,
+        "end": 46,
+        "text": "Emmanuel",
+        "type": "PERSON"
+      },
+      {
+        "start": 85,
+        "end": 93,
+        "text": "Rotkreuz",
+        "type": "CITY"
+      },
+      {
+        "start": 115,
+        "end": 123,
+        "text": "Emmanuel",
+        "type": "PERSON"
+      },
+      {
+        "start": 173,
+        "end": 180,
+        "text": "Lucerne",
+        "type": "CITY"
+      },
+      {
+        "start": 201,
+        "end": 206,
+        "text": "Laura",
+        "type": "PERSON"
+      },
+      {
+        "start": 283,
+        "end": 291,
+        "text": "Emmanuel",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

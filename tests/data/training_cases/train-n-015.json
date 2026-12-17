@@ -1,0 +1,53 @@
+{
+  "name": "train-n-015",
+  "description": "Very short text from a dismissed forklift driver, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "Hoi Reto, Kündigung bekommen heute, per 31.1. Grund keiner. Bin 58 und 22 Jahre bei Rüegg Lagertechnik. Ist das nicht missbräuchlich? Gruss Wale"
+  ],
+  "expected": [
+    {
+      "text": "Reto",
+      "type": "PERSON"
+    },
+    {
+      "text": "31.1.",
+      "type": "DATE"
+    },
+    {
+      "text": "Rüegg Lagertechnik",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Wale",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 4,
+        "end": 8,
+        "text": "Reto",
+        "type": "PERSON"
+      },
+      {
+        "start": 40,
+        "end": 45,
+        "text": "31.1.",
+        "type": "DATE"
+      },
+      {
+        "start": 84,
+        "end": 102,
+        "text": "Rüegg Lagertechnik",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 140,
+        "end": 144,
+        "text": "Wale",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

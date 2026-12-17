@@ -1,0 +1,181 @@
+{
+  "name": "test-es-161",
+  "description": "Union e-mail contesting retroactive service charges deducted for a company flat, warehouse, Logistik, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "De: p.dubach@unia.ch\nPara: Mittelland Distribution Hub AG, hr@mittelland-hub.ch\nFecha: 07.05.2024\nAsunto: Sr. Brayan Steven Mosquera Valencia – liquidación de gastos accesorios\n\n(Original enviado en alemán; copia en español para el afiliado)\n\nSeñoras y señores:\n\nEl Sr. Mosquera trabajó en su centro de distribución de Härkingen hasta el 31.03.2024 y vivió en uno de sus apartamentos para empleados en Hauptgasse 12, 4624 Härkingen. Con la última nómina ustedes descontaron CHF 1'440.– como «Nebenkosten 2022–2023», sin presentar ninguna liquidación detallada.\n\nSegún el contrato, los gastos accesorios se pagaban a cuenta con CHF 120.– mensuales. Sin una liquidación con justificantes no puede exigirse ningún pago adicional, y menos descontarlo del salario sin acuerdo escrito.\n\nLes pedimos devolver CHF 1'440.– al Sr. Mosquera hasta el 24.05.2024 o enviarnos la liquidación con los recibos.\n\nAtentamente\nPascale Dubach\nUnia Solothurn"
+  ],
+  "expected": [
+    {
+      "text": "p.dubach@unia.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "Mittelland Distribution Hub AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "hr@mittelland-hub.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "07.05.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Brayan Steven Mosquera Valencia",
+      "type": "PERSON"
+    },
+    {
+      "text": "Mosquera",
+      "type": "PERSON"
+    },
+    {
+      "text": "Härkingen",
+      "type": "CITY"
+    },
+    {
+      "text": "31.03.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Hauptgasse 12",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "4624",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "CHF 1'440.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 120.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "24.05.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Pascale Dubach",
+      "type": "PERSON"
+    },
+    {
+      "text": "Unia Solothurn",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 4,
+        "end": 20,
+        "text": "p.dubach@unia.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 27,
+        "end": 57,
+        "text": "Mittelland Distribution Hub AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 59,
+        "end": 79,
+        "text": "hr@mittelland-hub.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 87,
+        "end": 97,
+        "text": "07.05.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 110,
+        "end": 141,
+        "text": "Brayan Steven Mosquera Valencia",
+        "type": "PERSON"
+      },
+      {
+        "start": 270,
+        "end": 278,
+        "text": "Mosquera",
+        "type": "PERSON"
+      },
+      {
+        "start": 319,
+        "end": 328,
+        "text": "Härkingen",
+        "type": "CITY"
+      },
+      {
+        "start": 338,
+        "end": 348,
+        "text": "31.03.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 402,
+        "end": 415,
+        "text": "Hauptgasse 12",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 417,
+        "end": 421,
+        "text": "4624",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 422,
+        "end": 431,
+        "text": "Härkingen",
+        "type": "CITY"
+      },
+      {
+        "start": 474,
+        "end": 485,
+        "text": "CHF 1'440.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 627,
+        "end": 636,
+        "text": "CHF 120.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 802,
+        "end": 813,
+        "text": "CHF 1'440.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 821,
+        "end": 829,
+        "text": "Mosquera",
+        "type": "PERSON"
+      },
+      {
+        "start": 839,
+        "end": 849,
+        "text": "24.05.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 907,
+        "end": 921,
+        "text": "Pascale Dubach",
+        "type": "PERSON"
+      },
+      {
+        "start": 922,
+        "end": 936,
+        "text": "Unia Solothurn",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

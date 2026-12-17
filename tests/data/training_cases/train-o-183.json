@@ -1,0 +1,152 @@
+{
+  "name": "train-o-183",
+  "description": "Italian e-mail from a Ticinese employer replying to a union about a dismissed chambermaid, plus union note, Gastro, FAMILY. Written by hand, all data is fictional.",
+  "documents": [
+    "Da: direzione@hotel-verbano-ascona.example.ch\nA: OCST Locarno\nData: 4 dicembre 2025\nOggetto: Sig.ra Dimitrova\n\nEgregi signori,\n\nla signora Kalina Dimitrova è stata licenziata il 20 novembre 2025 nel rispetto del termine contrattuale. La camera del personale deve essere liberata entro il 31 dicembre 2025. Non intendiamo pagare il conguaglio delle ore supplementari, che non sono mai state autorizzate.\n\nCordiali saluti\nper i coniugi Zanetti, Hotel Verbano Ascona\nPaola",
+    "Annotazione OCST, 5.12.2025: la sig.ra Dimitrova ha il registro delle ore firmato dal capo ricevimento. 63 ore = ca. CHF 1'600.–. Inviare diffida; per la camera verificare se esiste un contratto di locazione separato."
+  ],
+  "expected": [
+    {
+      "text": "direzione@hotel-verbano-ascona.example.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "OCST Locarno",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "4 dicembre 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Dimitrova",
+      "type": "PERSON"
+    },
+    {
+      "text": "Kalina Dimitrova",
+      "type": "PERSON"
+    },
+    {
+      "text": "20 novembre 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "31 dicembre 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Hotel Verbano Ascona",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Paola",
+      "type": "PERSON"
+    },
+    {
+      "text": "Zanetti",
+      "type": "FAMILY"
+    },
+    {
+      "text": "OCST",
+      "type": "ORG_ABBREVIATION"
+    },
+    {
+      "text": "5.12.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 1'600.–",
+      "type": "AMOUNT"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 4,
+        "end": 45,
+        "text": "direzione@hotel-verbano-ascona.example.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 49,
+        "end": 61,
+        "text": "OCST Locarno",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 68,
+        "end": 83,
+        "text": "4 dicembre 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 100,
+        "end": 109,
+        "text": "Dimitrova",
+        "type": "PERSON"
+      },
+      {
+        "start": 139,
+        "end": 155,
+        "text": "Kalina Dimitrova",
+        "type": "PERSON"
+      },
+      {
+        "start": 178,
+        "end": 194,
+        "text": "20 novembre 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 288,
+        "end": 304,
+        "text": "31 dicembre 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 434,
+        "end": 441,
+        "text": "Zanetti",
+        "type": "FAMILY"
+      },
+      {
+        "start": 443,
+        "end": 463,
+        "text": "Hotel Verbano Ascona",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 464,
+        "end": 469,
+        "text": "Paola",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 12,
+        "end": 16,
+        "text": "OCST",
+        "type": "ORG_ABBREVIATION"
+      },
+      {
+        "start": 18,
+        "end": 27,
+        "text": "5.12.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 39,
+        "end": 48,
+        "text": "Dimitrova",
+        "type": "PERSON"
+      },
+      {
+        "start": 117,
+        "end": 128,
+        "text": "CHF 1'600.–",
+        "type": "AMOUNT"
+      }
+    ]
+  ]
+}

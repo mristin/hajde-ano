@@ -1,0 +1,73 @@
+{
+  "name": "test-es-427",
+  "description": "Cuban kitchen helper with permit C asks about naturalization and social assistance, Spanish short note. Written by hand, all data is fictional.",
+  "documents": [
+    "Consulta en el mostrador, 15.04.2025\nYasmani Cabrera Lugones, cubano, permiso C desde 2019, ayudante de cocina en Trattoria Lanterna d'Oro en Thun. Teme que la Einwohnergemeinde Thun le quite el permiso C porque en 2023 recibió ayuda social durante cuatro meses. Se le explica que la revocación solo es posible con dependencia grave y duradera. Volver con la carta si llega algo."
+  ],
+  "expected": [
+    {
+      "text": "15.04.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Yasmani Cabrera Lugones",
+      "type": "PERSON"
+    },
+    {
+      "text": "cubano",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Trattoria Lanterna d'Oro",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Thun",
+      "type": "CITY"
+    },
+    {
+      "text": "Einwohnergemeinde Thun",
+      "type": "GOVERNMENT_AGENCY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 26,
+        "end": 36,
+        "text": "15.04.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 37,
+        "end": 60,
+        "text": "Yasmani Cabrera Lugones",
+        "type": "PERSON"
+      },
+      {
+        "start": 62,
+        "end": 68,
+        "text": "cubano",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 114,
+        "end": 138,
+        "text": "Trattoria Lanterna d'Oro",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 142,
+        "end": 146,
+        "text": "Thun",
+        "type": "CITY"
+      },
+      {
+        "start": 160,
+        "end": 182,
+        "text": "Einwohnergemeinde Thun",
+        "type": "GOVERNMENT_AGENCY"
+      }
+    ]
+  ]
+}

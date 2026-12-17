@@ -1,0 +1,53 @@
+{
+  "name": "train-l-186",
+  "description": "Very short SMS of au pair to counsellor about missing day off. Written by hand, all data is fictional.",
+  "documents": [
+    "hallo frau imboden, hier ist Sigrid aus Norwegen (au pair in Wollerau). seit 3 wochen kein freier tag. gastmutter sagt wegen umzug. ist das ok?? lg"
+  ],
+  "expected": [
+    {
+      "text": "imboden",
+      "type": "PERSON"
+    },
+    {
+      "text": "Sigrid",
+      "type": "PERSON"
+    },
+    {
+      "text": "Norwegen",
+      "type": "COUNTRY"
+    },
+    {
+      "text": "Wollerau",
+      "type": "CITY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 11,
+        "end": 18,
+        "text": "imboden",
+        "type": "PERSON"
+      },
+      {
+        "start": 29,
+        "end": 35,
+        "text": "Sigrid",
+        "type": "PERSON"
+      },
+      {
+        "start": 40,
+        "end": 48,
+        "text": "Norwegen",
+        "type": "COUNTRY"
+      },
+      {
+        "start": 61,
+        "end": 69,
+        "text": "Wollerau",
+        "type": "CITY"
+      }
+    ]
+  ]
+}

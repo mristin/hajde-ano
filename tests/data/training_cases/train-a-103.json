@@ -1,0 +1,247 @@
+{
+  "name": "train-a-103",
+  "description": "Restaurant reports waiter's illness late, sickness insurer cuts benefits, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "Zusammenfassung Fall Davide Ferrari (Stand: 10. Juli 2025)\n\nDavide Ferrari, Secondo, aufgewachsen in Zürich-Wiedikon, Kellner im Ristorante Bellavista an der Birmensdorferstrasse (Bellavista Gastro AG) seit 2016.\n\nApril 2025: Bandscheibenoperation, arbeitsunfähig ab 7.4.2025. Zeugnis am gleichen Tag an die Geschäftsführerin, Frau Simona Caflisch, gemailt.\n\nMai 2025: Lohn wird ab dem 31. Tag nicht mehr bezahlt, «jetzt zahlt die Versicherung». Die Firma meldet den Fall aber erst am 12. Juni der Krankentaggeldversicherung (Helvetia, Police 7.442.981).\n\nJuni 2025: Helvetia kürzt wegen verspäteter Meldung und zahlt erst ab Meldedatum. Lücke: 7. Mai bis 11. Juni, rund CHF 4'100.– Taggeld.\n\nUnsere Position: Die verspätete Meldung ist ein Versäumnis der Arbeitgeberin, sie haftet für den Ausfall. Schreiben an die Bellavista Gastro AG mit Forderung von CHF 4'100.–, Frist 31.07.2025.\n\nDavide erreichbar unter davide.ferrari@example.it oder 079 506 33 81."
+  ],
+  "expected": [
+    {
+      "text": "Davide Ferrari",
+      "type": "PERSON"
+    },
+    {
+      "text": "10. Juli 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Zürich-Wiedikon",
+      "type": "CITY"
+    },
+    {
+      "text": "Ristorante Bellavista",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Birmensdorferstrasse",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "Bellavista Gastro AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "April 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "7.4.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Simona Caflisch",
+      "type": "PERSON"
+    },
+    {
+      "text": "Mai 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "12. Juni",
+      "type": "DATE"
+    },
+    {
+      "text": "Helvetia",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "7.442.981",
+      "type": "CUSTOMER_NUMBER"
+    },
+    {
+      "text": "Juni 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "7. Mai",
+      "type": "DATE"
+    },
+    {
+      "text": "11. Juni",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 4'100.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "31.07.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Davide",
+      "type": "PERSON"
+    },
+    {
+      "text": "davide.ferrari@example.it",
+      "type": "EMAIL"
+    },
+    {
+      "text": "079 506 33 81",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 21,
+        "end": 35,
+        "text": "Davide Ferrari",
+        "type": "PERSON"
+      },
+      {
+        "start": 44,
+        "end": 57,
+        "text": "10. Juli 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 60,
+        "end": 74,
+        "text": "Davide Ferrari",
+        "type": "PERSON"
+      },
+      {
+        "start": 101,
+        "end": 116,
+        "text": "Zürich-Wiedikon",
+        "type": "CITY"
+      },
+      {
+        "start": 129,
+        "end": 150,
+        "text": "Ristorante Bellavista",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 158,
+        "end": 178,
+        "text": "Birmensdorferstrasse",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 180,
+        "end": 200,
+        "text": "Bellavista Gastro AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 214,
+        "end": 224,
+        "text": "April 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 267,
+        "end": 275,
+        "text": "7.4.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 332,
+        "end": 347,
+        "text": "Simona Caflisch",
+        "type": "PERSON"
+      },
+      {
+        "start": 359,
+        "end": 367,
+        "text": "Mai 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 485,
+        "end": 493,
+        "text": "12. Juni",
+        "type": "DATE"
+      },
+      {
+        "start": 526,
+        "end": 534,
+        "text": "Helvetia",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 543,
+        "end": 552,
+        "text": "7.442.981",
+        "type": "CUSTOMER_NUMBER"
+      },
+      {
+        "start": 556,
+        "end": 565,
+        "text": "Juni 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 567,
+        "end": 575,
+        "text": "Helvetia",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 645,
+        "end": 651,
+        "text": "7. Mai",
+        "type": "DATE"
+      },
+      {
+        "start": 656,
+        "end": 664,
+        "text": "11. Juni",
+        "type": "DATE"
+      },
+      {
+        "start": 671,
+        "end": 682,
+        "text": "CHF 4'100.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 816,
+        "end": 836,
+        "text": "Bellavista Gastro AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 855,
+        "end": 866,
+        "text": "CHF 4'100.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 874,
+        "end": 884,
+        "text": "31.07.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 887,
+        "end": 893,
+        "text": "Davide",
+        "type": "PERSON"
+      },
+      {
+        "start": 911,
+        "end": 936,
+        "text": "davide.ferrari@example.it",
+        "type": "EMAIL"
+      },
+      {
+        "start": 942,
+        "end": 955,
+        "text": "079 506 33 81",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

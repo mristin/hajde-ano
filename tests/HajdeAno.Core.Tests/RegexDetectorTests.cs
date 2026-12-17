@@ -70,6 +70,27 @@ public class RegexDetectorTests
     public void Validates_iban(string iban, bool valid) =>
         Assert.Equal(valid, RegexDetector.IsValidIban(iban));
 
+    [Theory]
+    [InlineData("Matthias Schärer\nPostfach\n5430 Wettingen")]
+    [InlineData("Restaurant Krienbachhof\n6010 Kriens")]
+    [InlineData("Schadennummer 25.70533.8.\n15.09.2025 – Meldung")]
+    [InlineData("Telefon 044 311 22 70.\n15.07.2026 – Konkurs")]
+    [InlineData("AHV 756.1234\n5678.97")]
+    [InlineData("Seestrasse\n12 Wohnungen")]
+    public void Detections_do_not_cross_line_breaks(string text)
+    {
+        var found = Detect(text);
+        Assert.DoesNotContain(found, d => d.Text.Contains('\n', StringComparison.Ordinal));
+    }
+
+    [Theory]
+    [InlineData("Schadennummer 25.70533.8.\n15.09.2025 – Meldung", "15.09.2025")]
+    [InlineData("Telefon 044 311 22 70.\n15.07.2026 – Konkurs", "15.07.2026")]
+    public void Date_on_the_next_line_is_found_whole(string text, string date)
+    {
+        Assert.Contains((date, Category.Date), Detect(text));
+    }
+
     [Fact]
     public void Does_not_flag_ordinary_prose()
     {

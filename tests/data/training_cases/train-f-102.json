@@ -1,0 +1,63 @@
+{
+  "name": "train-f-102",
+  "description": "SMS from a kitchen helper in Montreux about a missing salary, French with mistakes, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "salut madame Rochat c Thusitha du Grand Café des Bains-Vieux. toujours pas recu le salaire de octobre, le chef dit la banque elle a probleme. je dois payer loyer 1250 francs le 5. vous pouvez aider svp? mon numero 078 614 22 93"
+  ],
+  "expected": [
+    {
+      "text": "Rochat",
+      "type": "PERSON"
+    },
+    {
+      "text": "Thusitha",
+      "type": "PERSON"
+    },
+    {
+      "text": "Grand Café des Bains-Vieux",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "1250 francs",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "078 614 22 93",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 13,
+        "end": 19,
+        "text": "Rochat",
+        "type": "PERSON"
+      },
+      {
+        "start": 22,
+        "end": 30,
+        "text": "Thusitha",
+        "type": "PERSON"
+      },
+      {
+        "start": 34,
+        "end": 60,
+        "text": "Grand Café des Bains-Vieux",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 162,
+        "end": 173,
+        "text": "1250 francs",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 214,
+        "end": 227,
+        "text": "078 614 22 93",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

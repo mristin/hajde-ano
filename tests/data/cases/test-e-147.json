@@ -1,0 +1,73 @@
+{
+  "name": "test-e-147",
+  "description": "Two-sentence note on a dismissal sent by WhatsApp, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "Herr Chaiwat Somboon, Koch im Restaurant Bangkok Street in Aarau, wurde am 6.10.2026 per WhatsApp-Sprachnachricht vom Inhaber Herrn Kevin Huber-Sirikul fristlos entlassen, ohne Begründung. Er verlangt den Lohn bis Ende der ordentlichen Kündigungsfrist, also bis 30.11.2026."
+  ],
+  "expected": [
+    {
+      "text": "Chaiwat Somboon",
+      "type": "PERSON"
+    },
+    {
+      "text": "Restaurant Bangkok Street",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Aarau",
+      "type": "CITY"
+    },
+    {
+      "text": "6.10.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Kevin Huber-Sirikul",
+      "type": "PERSON"
+    },
+    {
+      "text": "30.11.2026",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 5,
+        "end": 20,
+        "text": "Chaiwat Somboon",
+        "type": "PERSON"
+      },
+      {
+        "start": 30,
+        "end": 55,
+        "text": "Restaurant Bangkok Street",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 59,
+        "end": 64,
+        "text": "Aarau",
+        "type": "CITY"
+      },
+      {
+        "start": 75,
+        "end": 84,
+        "text": "6.10.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 132,
+        "end": 151,
+        "text": "Kevin Huber-Sirikul",
+        "type": "PERSON"
+      },
+      {
+        "start": 262,
+        "end": 272,
+        "text": "30.11.2026",
+        "type": "DATE"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "name": "train-i-145",
+  "description": "Brief e-mail from a hotel HR to a union confirming Suva claim number and wage continuation, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "Sehr geehrte Frau Ademi\n\nWir bestätigen, dass der Unfall von Herrn Sujeevan Ratnasingam vom 30.09.2025 am 01.10.2025 bei der Suva gemeldet wurde (Schaden-Nr. 25.66871.40.2). Die Taggelder werden mit dem Oktoberlohn verrechnet; die Karenztage übernehmen wir zu 80 %.\n\nFreundliche Grüsse\nPetra Aebischer\nHR, Hotel Gurten Panorama AG"
+  ],
+  "expected": [
+    {
+      "text": "Ademi",
+      "type": "PERSON"
+    },
+    {
+      "text": "Sujeevan Ratnasingam",
+      "type": "PERSON"
+    },
+    {
+      "text": "30.09.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "01.10.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Suva",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "25.66871.40.2",
+      "type": "CASE_NUMBER"
+    },
+    {
+      "text": "Petra Aebischer",
+      "type": "PERSON"
+    },
+    {
+      "text": "Hotel Gurten Panorama AG",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 18,
+        "end": 23,
+        "text": "Ademi",
+        "type": "PERSON"
+      },
+      {
+        "start": 67,
+        "end": 87,
+        "text": "Sujeevan Ratnasingam",
+        "type": "PERSON"
+      },
+      {
+        "start": 92,
+        "end": 102,
+        "text": "30.09.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 106,
+        "end": 116,
+        "text": "01.10.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 125,
+        "end": 129,
+        "text": "Suva",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 158,
+        "end": 171,
+        "text": "25.66871.40.2",
+        "type": "CASE_NUMBER"
+      },
+      {
+        "start": 286,
+        "end": 301,
+        "text": "Petra Aebischer",
+        "type": "PERSON"
+      },
+      {
+        "start": 306,
+        "end": 330,
+        "text": "Hotel Gurten Panorama AG",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

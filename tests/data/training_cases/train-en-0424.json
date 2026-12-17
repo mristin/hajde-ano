@@ -1,0 +1,109 @@
+{
+  "name": "train-en-0424",
+  "description": "WhatsApp messages from a worker whose host family housing ends with the job, domestic cleaning, English. Written by hand, all data is fictional.",
+  "documents": [
+    "Analyn: good evening maam. the Vonlanthen family told me today i must leave the room by end of month because they dont need cleaning anymore\nAnalyn: i live with them since 2 years, they pay me 2200 francs plus room\nAnalyn: my permit is linked to this job. if i leave, migration will cancel?\nCounsellor (Chantal): Hi Analyn, don't panic. Your B permit is not cancelled automatically. Do you have a written contract with the Vonlanthen family?\nAnalyn: only one page, they wrote it themselves\nChantal: Please bring it Thursday to our office in Fribourg, Rue de Romont 12. We'll look at the notice period and the room together."
+  ],
+  "expected": [
+    {
+      "text": "Analyn",
+      "type": "PERSON"
+    },
+    {
+      "text": "Vonlanthen",
+      "type": "FAMILY"
+    },
+    {
+      "text": "2200 francs",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Chantal",
+      "type": "PERSON"
+    },
+    {
+      "text": "Fribourg",
+      "type": "CITY"
+    },
+    {
+      "text": "Rue de Romont 12",
+      "type": "ADDRESS"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 6,
+        "text": "Analyn",
+        "type": "PERSON"
+      },
+      {
+        "start": 31,
+        "end": 41,
+        "text": "Vonlanthen",
+        "type": "FAMILY"
+      },
+      {
+        "start": 141,
+        "end": 147,
+        "text": "Analyn",
+        "type": "PERSON"
+      },
+      {
+        "start": 193,
+        "end": 204,
+        "text": "2200 francs",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 215,
+        "end": 221,
+        "text": "Analyn",
+        "type": "PERSON"
+      },
+      {
+        "start": 303,
+        "end": 310,
+        "text": "Chantal",
+        "type": "PERSON"
+      },
+      {
+        "start": 316,
+        "end": 322,
+        "text": "Analyn",
+        "type": "PERSON"
+      },
+      {
+        "start": 423,
+        "end": 433,
+        "text": "Vonlanthen",
+        "type": "FAMILY"
+      },
+      {
+        "start": 442,
+        "end": 448,
+        "text": "Analyn",
+        "type": "PERSON"
+      },
+      {
+        "start": 490,
+        "end": 497,
+        "text": "Chantal",
+        "type": "PERSON"
+      },
+      {
+        "start": 541,
+        "end": 549,
+        "text": "Fribourg",
+        "type": "CITY"
+      },
+      {
+        "start": 551,
+        "end": 567,
+        "text": "Rue de Romont 12",
+        "type": "ADDRESS"
+      }
+    ]
+  ]
+}

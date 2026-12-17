@@ -1,0 +1,197 @@
+{
+  "name": "train-o-066",
+  "description": "Three documents: tenant's complaint to landlord about an unauthorised employer sublet, landlord's reply and a counsellor's note, Reinigung. Written by hand, all data is fictional.",
+  "documents": [
+    "Sehr geehrte Damen und Herren\n\nIch wohne in der Wohnung 3. Stock links an der Seefeldstrasse 212 in Zürich. Mein Arbeitgeber, die Firma Cleanwave Zürich GmbH, hat mir das Zimmer vermittelt und verlangt Fr. 950.– im Monat. Jetzt wohnen wir zu viert hier. Ich möchte wissen, wer eigentlich der Mieter ist und wie viel die Wohnung kostet.\n\nFreundliche Grüsse\nRosalía Choque Huanca",
+    "Sehr geehrte Frau Choque Huanca\n\nDie Wohnung ist an Herrn Raphael Odermatt vermietet, Mietzins netto CHF 2'340.– plus CHF 260.– Nebenkosten. Eine Untervermietung an Dritte wurde uns nie gemeldet und ist nicht bewilligt. Wir werden Herrn Odermatt kontaktieren.\n\nFreundliche Grüsse\nImmobilien Limmatblick AG, Bewirtschaftung\nNadja Föhn",
+    "Notiz Beratung, 18.10.2024: Odermatt ist Inhaber der Cleanwave Zürich GmbH. Vier Personen à Fr. 950.– = Fr. 3'800.– für eine Wohnung zu CHF 2'600.– brutto. Missbräuchlicher Untermietzins, Rückforderung möglich. Frau Choque hat Angst vor Kündigung der Stelle, wir warten ihre Entscheidung ab."
+  ],
+  "expected": [
+    {
+      "text": "Seefeldstrasse 212",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "Zürich",
+      "type": "CITY"
+    },
+    {
+      "text": "Cleanwave Zürich GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Fr. 950.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Rosalía Choque Huanca",
+      "type": "PERSON"
+    },
+    {
+      "text": "Choque Huanca",
+      "type": "PERSON"
+    },
+    {
+      "text": "Raphael Odermatt",
+      "type": "PERSON"
+    },
+    {
+      "text": "CHF 2'340.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 260.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Odermatt",
+      "type": "PERSON"
+    },
+    {
+      "text": "Immobilien Limmatblick AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Nadja Föhn",
+      "type": "PERSON"
+    },
+    {
+      "text": "18.10.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Fr. 3'800.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 2'600.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Choque",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 78,
+        "end": 96,
+        "text": "Seefeldstrasse 212",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 100,
+        "end": 106,
+        "text": "Zürich",
+        "type": "CITY"
+      },
+      {
+        "start": 136,
+        "end": 157,
+        "text": "Cleanwave Zürich GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 202,
+        "end": 211,
+        "text": "Fr. 950.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 356,
+        "end": 377,
+        "text": "Rosalía Choque Huanca",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 18,
+        "end": 31,
+        "text": "Choque Huanca",
+        "type": "PERSON"
+      },
+      {
+        "start": 58,
+        "end": 74,
+        "text": "Raphael Odermatt",
+        "type": "PERSON"
+      },
+      {
+        "start": 101,
+        "end": 112,
+        "text": "CHF 2'340.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 118,
+        "end": 127,
+        "text": "CHF 260.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 237,
+        "end": 245,
+        "text": "Odermatt",
+        "type": "PERSON"
+      },
+      {
+        "start": 280,
+        "end": 305,
+        "text": "Immobilien Limmatblick AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 323,
+        "end": 333,
+        "text": "Nadja Föhn",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 16,
+        "end": 26,
+        "text": "18.10.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 28,
+        "end": 36,
+        "text": "Odermatt",
+        "type": "PERSON"
+      },
+      {
+        "start": 53,
+        "end": 74,
+        "text": "Cleanwave Zürich GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 92,
+        "end": 101,
+        "text": "Fr. 950.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 104,
+        "end": 115,
+        "text": "Fr. 3'800.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 136,
+        "end": 147,
+        "text": "CHF 2'600.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 216,
+        "end": 222,
+        "text": "Choque",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

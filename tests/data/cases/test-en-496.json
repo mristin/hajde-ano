@@ -1,0 +1,111 @@
+{
+  "name": "test-en-496",
+  "description": "Chat between a counsellor and a client couple about a court deadline, cleaning and tenancy, English. Written by hand, all data is fictional.",
+  "documents": [
+    "Counsellor (Esther): Good morning Mr Osei, the Mietgericht Zürich sent the date: 3 March 2026, 10:00, Wengistrasse 30. Please both come, you and your wife.\nDaniel Osei: Good morning. We both work at that time for Klarblick Unterhalt AG. Need a paper for the boss?\nCounsellor (Esther): Yes, I will send you the summons as PDF today. The employer must give you the time off for a court date.\nDaniel Osei: thank you Esther 🙏 Abena says thank you too"
+  ],
+  "expected": [
+    {
+      "text": "Esther",
+      "type": "PERSON"
+    },
+    {
+      "text": "Osei",
+      "type": "PERSON"
+    },
+    {
+      "text": "Mietgericht Zürich",
+      "type": "COURT"
+    },
+    {
+      "text": "3 March 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Wengistrasse 30",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "Daniel Osei",
+      "type": "PERSON"
+    },
+    {
+      "text": "Klarblick Unterhalt AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Abena",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 12,
+        "end": 18,
+        "text": "Esther",
+        "type": "PERSON"
+      },
+      {
+        "start": 37,
+        "end": 41,
+        "text": "Osei",
+        "type": "PERSON"
+      },
+      {
+        "start": 47,
+        "end": 65,
+        "text": "Mietgericht Zürich",
+        "type": "COURT"
+      },
+      {
+        "start": 81,
+        "end": 93,
+        "text": "3 March 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 102,
+        "end": 117,
+        "text": "Wengistrasse 30",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 156,
+        "end": 167,
+        "text": "Daniel Osei",
+        "type": "PERSON"
+      },
+      {
+        "start": 213,
+        "end": 235,
+        "text": "Klarblick Unterhalt AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 276,
+        "end": 282,
+        "text": "Esther",
+        "type": "PERSON"
+      },
+      {
+        "start": 390,
+        "end": 401,
+        "text": "Daniel Osei",
+        "type": "PERSON"
+      },
+      {
+        "start": 413,
+        "end": 419,
+        "text": "Esther",
+        "type": "PERSON"
+      },
+      {
+        "start": 422,
+        "end": 427,
+        "text": "Abena",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

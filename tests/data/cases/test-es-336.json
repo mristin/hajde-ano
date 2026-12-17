@@ -1,0 +1,118 @@
+{
+  "name": "test-es-336",
+  "description": "Employer's reply rejecting nullity of dismissal of pregnant nanny, follow-up, domestic work, Spanish translation. Written by hand, all data is fictional.",
+  "documents": [
+    "Traducción del correo del Sr. Adrian Tschannen, 12.05.2025, a la Sra. Carolina Iturbe:\n\n«Estimada Sra. Iturbe, no sabíamos del embarazo cuando decidimos el despido; la decisión la tomamos ya en marzo, solo que no se lo dijimos a Leidy. Como gesto le ofrecemos pagar junio completo (CHF 4.600) si firma un acuerdo de terminación. Atentamente, A. Tschannen»",
+    "Nota de Carolina Iturbe, 13.05.2025: la carta de despido es del 25.04.2025, después del aviso del embarazo. El acuerdo de terminación sería desfavorable (pierde la protección hasta 16 semanas después del parto). Recomendar a Leidy no firmar."
+  ],
+  "expected": [
+    {
+      "text": "Adrian Tschannen",
+      "type": "PERSON"
+    },
+    {
+      "text": "12.05.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Carolina Iturbe",
+      "type": "PERSON"
+    },
+    {
+      "text": "Iturbe",
+      "type": "PERSON"
+    },
+    {
+      "text": "Leidy",
+      "type": "PERSON"
+    },
+    {
+      "text": "CHF 4.600",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "A. Tschannen",
+      "type": "PERSON"
+    },
+    {
+      "text": "13.05.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "25.04.2025",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 30,
+        "end": 46,
+        "text": "Adrian Tschannen",
+        "type": "PERSON"
+      },
+      {
+        "start": 48,
+        "end": 58,
+        "text": "12.05.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 70,
+        "end": 85,
+        "text": "Carolina Iturbe",
+        "type": "PERSON"
+      },
+      {
+        "start": 103,
+        "end": 109,
+        "text": "Iturbe",
+        "type": "PERSON"
+      },
+      {
+        "start": 229,
+        "end": 234,
+        "text": "Leidy",
+        "type": "PERSON"
+      },
+      {
+        "start": 282,
+        "end": 291,
+        "text": "CHF 4.600",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 342,
+        "end": 354,
+        "text": "A. Tschannen",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 8,
+        "end": 23,
+        "text": "Carolina Iturbe",
+        "type": "PERSON"
+      },
+      {
+        "start": 25,
+        "end": 35,
+        "text": "13.05.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 64,
+        "end": 74,
+        "text": "25.04.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 225,
+        "end": 230,
+        "text": "Leidy",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

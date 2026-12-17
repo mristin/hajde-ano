@@ -1,0 +1,226 @@
+{
+  "name": "train-j-180",
+  "description": "Employer termination letter for cleaner with sick leave, and lawyer's short response, Reinigung. Written by hand, all data is fictional.",
+  "documents": [
+    "Brillant Hausdienste AG\nGewerbestrasse 12 · 6330 Cham\n\nFrau Nermina Hodžić\nBahnhofstrasse 88\n6340 Baar\n\nCham, 16. Oktober 2025\n\nKündigung\n\nSehr geehrte Frau Hodžić\n\nWir kündigen das Arbeitsverhältnis per 31. Dezember 2025. Grund ist Ihre lange Abwesenheit seit dem 4. August 2025.\n\nFreundliche Grüsse\nRolf Iten, Geschäftsleitung",
+    "Zug, 23. Oktober 2025\n\nSehr geehrter Herr Iten\n\nFrau Hodžić ist seit 4. August 2025 krankgeschrieben und befindet sich im dritten Dienstjahr. Die Sperrfrist beträgt 90 Tage und lief am 1. November 2025 ab. Die Kündigung vom 16. Oktober 2025 ist daher nichtig. Ich bitte um Bestätigung.\n\nlic. iur. Andrea Bucher-Gwerder, Rechtsanwältin, Zug"
+  ],
+  "expected": [
+    {
+      "text": "Brillant Hausdienste AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Gewerbestrasse 12",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "6330",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Cham",
+      "type": "CITY"
+    },
+    {
+      "text": "Nermina Hodžić",
+      "type": "PERSON"
+    },
+    {
+      "text": "Bahnhofstrasse 88",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "6340",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Baar",
+      "type": "CITY"
+    },
+    {
+      "text": "16. Oktober 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Hodžić",
+      "type": "PERSON"
+    },
+    {
+      "text": "31. Dezember 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "4. August 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Rolf Iten",
+      "type": "PERSON"
+    },
+    {
+      "text": "Zug",
+      "type": "CITY"
+    },
+    {
+      "text": "23. Oktober 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Iten",
+      "type": "PERSON"
+    },
+    {
+      "text": "1. November 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Andrea Bucher-Gwerder",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 23,
+        "text": "Brillant Hausdienste AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 24,
+        "end": 41,
+        "text": "Gewerbestrasse 12",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 44,
+        "end": 48,
+        "text": "6330",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 49,
+        "end": 53,
+        "text": "Cham",
+        "type": "CITY"
+      },
+      {
+        "start": 60,
+        "end": 74,
+        "text": "Nermina Hodžić",
+        "type": "PERSON"
+      },
+      {
+        "start": 75,
+        "end": 92,
+        "text": "Bahnhofstrasse 88",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 93,
+        "end": 97,
+        "text": "6340",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 98,
+        "end": 102,
+        "text": "Baar",
+        "type": "CITY"
+      },
+      {
+        "start": 104,
+        "end": 108,
+        "text": "Cham",
+        "type": "CITY"
+      },
+      {
+        "start": 110,
+        "end": 126,
+        "text": "16. Oktober 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 157,
+        "end": 163,
+        "text": "Hodžić",
+        "type": "PERSON"
+      },
+      {
+        "start": 204,
+        "end": 221,
+        "text": "31. Dezember 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 265,
+        "end": 279,
+        "text": "4. August 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 301,
+        "end": 310,
+        "text": "Rolf Iten",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 0,
+        "end": 3,
+        "text": "Zug",
+        "type": "CITY"
+      },
+      {
+        "start": 5,
+        "end": 21,
+        "text": "23. Oktober 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 42,
+        "end": 46,
+        "text": "Iten",
+        "type": "PERSON"
+      },
+      {
+        "start": 53,
+        "end": 59,
+        "text": "Hodžić",
+        "type": "PERSON"
+      },
+      {
+        "start": 69,
+        "end": 83,
+        "text": "4. August 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 185,
+        "end": 201,
+        "text": "1. November 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 224,
+        "end": 240,
+        "text": "16. Oktober 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 297,
+        "end": 318,
+        "text": "Andrea Bucher-Gwerder",
+        "type": "PERSON"
+      },
+      {
+        "start": 336,
+        "end": 339,
+        "text": "Zug",
+        "type": "CITY"
+      }
+    ]
+  ]
+}

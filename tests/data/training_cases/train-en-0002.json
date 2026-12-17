@@ -1,0 +1,123 @@
+{
+  "name": "train-en-0002",
+  "description": "WhatsApp messages of a waitress about missing December salary, Gastro, English. Written by hand, all data is fictional.",
+  "documents": [
+    "[08.01.25, 21:14] Rhea Colaço-Pinto: hi Mr Kunz its Rhea from the Pizzeria Bella Riva. my december salary is still not on my account, rent is due on 10th\n[08.01.25, 21:40] Kurt Kunz: Rhea we have problem with the bank, next week sure\n[15.01.25, 09:02] Rhea Colaço-Pinto: still nothing. its 3'180 francs. pls send the payslip at least\n[15.01.25, 18:55] Kurt Kunz: dont stress me. you get it end of month with january"
+  ],
+  "expected": [
+    {
+      "text": "08.01.25",
+      "type": "DATE"
+    },
+    {
+      "text": "Rhea Colaço-Pinto",
+      "type": "PERSON"
+    },
+    {
+      "text": "Kunz",
+      "type": "PERSON"
+    },
+    {
+      "text": "Rhea",
+      "type": "PERSON"
+    },
+    {
+      "text": "Pizzeria Bella Riva",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Kurt Kunz",
+      "type": "PERSON"
+    },
+    {
+      "text": "15.01.25",
+      "type": "DATE"
+    },
+    {
+      "text": "3'180 francs",
+      "type": "AMOUNT"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 1,
+        "end": 9,
+        "text": "08.01.25",
+        "type": "DATE"
+      },
+      {
+        "start": 18,
+        "end": 35,
+        "text": "Rhea Colaço-Pinto",
+        "type": "PERSON"
+      },
+      {
+        "start": 43,
+        "end": 47,
+        "text": "Kunz",
+        "type": "PERSON"
+      },
+      {
+        "start": 52,
+        "end": 56,
+        "text": "Rhea",
+        "type": "PERSON"
+      },
+      {
+        "start": 66,
+        "end": 85,
+        "text": "Pizzeria Bella Riva",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 155,
+        "end": 163,
+        "text": "08.01.25",
+        "type": "DATE"
+      },
+      {
+        "start": 172,
+        "end": 181,
+        "text": "Kurt Kunz",
+        "type": "PERSON"
+      },
+      {
+        "start": 183,
+        "end": 187,
+        "text": "Rhea",
+        "type": "PERSON"
+      },
+      {
+        "start": 235,
+        "end": 243,
+        "text": "15.01.25",
+        "type": "DATE"
+      },
+      {
+        "start": 252,
+        "end": 269,
+        "text": "Rhea Colaço-Pinto",
+        "type": "PERSON"
+      },
+      {
+        "start": 290,
+        "end": 302,
+        "text": "3'180 francs",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 335,
+        "end": 343,
+        "text": "15.01.25",
+        "type": "DATE"
+      },
+      {
+        "start": 352,
+        "end": 361,
+        "text": "Kurt Kunz",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

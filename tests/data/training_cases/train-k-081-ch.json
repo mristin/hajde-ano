@@ -1,0 +1,129 @@
+{
+  "name": "train-k-081-ch",
+  "description": "Temp agency ends a cleaner's assignment after she reports her pregnancy, agency e-mail, Reinigung. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "Von: disposition@flexstaff-temporaer.ch\nAn: Agnieszka Szczepaniak-Bak\nDatum: Mittwoch, 07.01.2026\nBetreff: Ihr Einsatz bei Klinik Seegarten\n\nGuten Tag Frau Szczepaniak-Bak\n\nDer Einsatzbetrieb hat uns mitgeteilt, dass Sie aus gesundheitlichen Gründen nicht mehr alle Reinigungsarbeiten im OP-Bereich ausführen können. Die Klinik Seegarten wünscht deshalb einen Ersatz ab 12.01.2026. Ihr Einsatz endet damit per 09.01.2026. Leider haben wir zurzeit keinen anderen Einsatz für Sie. Ihr Arbeitsvertrag mit der FlexStaff Temporär AG endet mit dem Einsatz.\n\nWir wünschen Ihnen alles Gute für die kommende Zeit.\n\nFreundliche Grüsse\nMelanie Odermatt\nPersonalberaterin, Filiale Kreuzlingen\nTel. 071 678 20 44"
+  ],
+  "expected": [
+    {
+      "text": "disposition@flexstaff-temporaer.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "Agnieszka Szczepaniak-Bak",
+      "type": "PERSON"
+    },
+    {
+      "text": "07.01.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Klinik Seegarten",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Szczepaniak-Bak",
+      "type": "PERSON"
+    },
+    {
+      "text": "12.01.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "09.01.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "FlexStaff Temporär AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Melanie Odermatt",
+      "type": "PERSON"
+    },
+    {
+      "text": "Kreuzlingen",
+      "type": "CITY"
+    },
+    {
+      "text": "071 678 20 44",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 5,
+        "end": 39,
+        "text": "disposition@flexstaff-temporaer.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 44,
+        "end": 69,
+        "text": "Agnieszka Szczepaniak-Bak",
+        "type": "PERSON"
+      },
+      {
+        "start": 87,
+        "end": 97,
+        "text": "07.01.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 123,
+        "end": 139,
+        "text": "Klinik Seegarten",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 156,
+        "end": 171,
+        "text": "Szczepaniak-Bak",
+        "type": "PERSON"
+      },
+      {
+        "start": 321,
+        "end": 337,
+        "text": "Klinik Seegarten",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 370,
+        "end": 380,
+        "text": "12.01.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 410,
+        "end": 420,
+        "text": "09.01.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 506,
+        "end": 527,
+        "text": "FlexStaff Temporär AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 625,
+        "end": 641,
+        "text": "Melanie Odermatt",
+        "type": "PERSON"
+      },
+      {
+        "start": 669,
+        "end": 680,
+        "text": "Kreuzlingen",
+        "type": "CITY"
+      },
+      {
+        "start": 686,
+        "end": 699,
+        "text": "071 678 20 44",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

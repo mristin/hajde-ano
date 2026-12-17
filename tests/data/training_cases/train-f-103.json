@@ -1,0 +1,210 @@
+{
+  "name": "train-f-103",
+  "description": "Termination of a staff room tied to a hotel job in Lausanne, letter to ASLOCA and employer reply, French, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "ASLOCA Lausanne\nRue Jean-Jacques-Cart 8\n1006 Lausanne\n\nLausanne, le 12 janvier 2026\n\nConcerne: chambre du personnel – M. Wanderson Alves Ribeiro\n\nMadame, Monsieur,\n\nJe travaille comme casserolier à l'Hôtel Belle-Grève Ouchy (Belle-Grève Hospitalité SA) depuis le 15 mai 2023. Je loue une chambre dans la maison du personnel au Chemin du Muguet 3, 1007 Lausanne, pour CHF 590.– par mois retenus sur le salaire.\n\nLe 8 janvier 2026, on m'a remis un licenciement pour fin février et on me demande de quitter la chambre le même jour. Je n'ai pas d'autre logement et mon fils de 9 ans est scolarisé ici. Est-ce que le délai est correct pour la chambre?\n\nMerci de votre aide.\nWanderson Alves Ribeiro\n076 309 81 40",
+    "Belle-Grève Hospitalité SA – Ressources humaines\n\nMonsieur Alves Ribeiro,\n\nLa chambre est mise à disposition exclusivement en lien avec votre contrat de travail. La fin des rapports de travail entraîne la fin de l'usage. Nous vous prions de libérer et restituer les clés au plus tard le 28 février 2026 à la réception.\n\nMeilleures salutations\nDelphine Margot-Sandoz"
+  ],
+  "expected": [
+    {
+      "text": "ASLOCA Lausanne",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Rue Jean-Jacques-Cart 8",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "1006",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Lausanne",
+      "type": "CITY"
+    },
+    {
+      "text": "12 janvier 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Wanderson Alves Ribeiro",
+      "type": "PERSON"
+    },
+    {
+      "text": "15 mai 2023",
+      "type": "DATE"
+    },
+    {
+      "text": "Hôtel Belle-Grève Ouchy",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Belle-Grève Hospitalité SA",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Chemin du Muguet 3",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "1007",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "CHF 590.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "8 janvier 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "076 309 81 40",
+      "type": "PHONE"
+    },
+    {
+      "text": "Alves Ribeiro",
+      "type": "PERSON"
+    },
+    {
+      "text": "28 février 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Delphine Margot-Sandoz",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 15,
+        "text": "ASLOCA Lausanne",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 16,
+        "end": 39,
+        "text": "Rue Jean-Jacques-Cart 8",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 40,
+        "end": 44,
+        "text": "1006",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 45,
+        "end": 53,
+        "text": "Lausanne",
+        "type": "CITY"
+      },
+      {
+        "start": 55,
+        "end": 63,
+        "text": "Lausanne",
+        "type": "CITY"
+      },
+      {
+        "start": 68,
+        "end": 83,
+        "text": "12 janvier 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 121,
+        "end": 144,
+        "text": "Wanderson Alves Ribeiro",
+        "type": "PERSON"
+      },
+      {
+        "start": 200,
+        "end": 223,
+        "text": "Hôtel Belle-Grève Ouchy",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 225,
+        "end": 251,
+        "text": "Belle-Grève Hospitalité SA",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 263,
+        "end": 274,
+        "text": "15 mai 2023",
+        "type": "DATE"
+      },
+      {
+        "start": 327,
+        "end": 345,
+        "text": "Chemin du Muguet 3",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 347,
+        "end": 351,
+        "text": "1007",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 352,
+        "end": 360,
+        "text": "Lausanne",
+        "type": "CITY"
+      },
+      {
+        "start": 367,
+        "end": 376,
+        "text": "CHF 590.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 414,
+        "end": 428,
+        "text": "8 janvier 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 669,
+        "end": 692,
+        "text": "Wanderson Alves Ribeiro",
+        "type": "PERSON"
+      },
+      {
+        "start": 693,
+        "end": 706,
+        "text": "076 309 81 40",
+        "type": "PHONE"
+      }
+    ],
+    [
+      {
+        "start": 0,
+        "end": 26,
+        "text": "Belle-Grève Hospitalité SA",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 59,
+        "end": 72,
+        "text": "Alves Ribeiro",
+        "type": "PERSON"
+      },
+      {
+        "start": 287,
+        "end": 302,
+        "text": "28 février 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 343,
+        "end": 365,
+        "text": "Delphine Margot-Sandoz",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

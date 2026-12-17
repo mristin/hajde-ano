@@ -1,0 +1,164 @@
+{
+  "name": "test-c-082",
+  "description": "Unpaid on-call night jobs and no rest day for twelve days, carpet cleaning, Reinigung, Engelberg. Written by hand, all data is fictional.",
+  "documents": [
+    "[14.01.26 22:41] Chef Roman: Edgar, morgen 5 Uhr Notfall Teppich im Hotel, Wasserschaden. Sei pünktlich.\n[14.01.26 22:43] Edgar: ok. aber diese woche schon 3 mal in der nacht, wird bezahlt?\n[14.01.26 22:50] Chef Roman: Pikett ist im Monatslohn drin, haben wir besprochen.\n[14.01.26 22:52] Edgar: nein, wir haben nicht besprochen. ich habe kein frei seit 12 tagen\n[14.01.26 23:05] Chef Roman: Dann such dir was anderes. Ich habe genug Bewerbungen.",
+    "Notiz, 16.1.2026: Edgar Quispe Ttito, Peruaner, Teppich- und Polsterreinigung bei der Surenen Clean GmbH in Engelberg, Chef Roman Hurschler. Monatslohn CHF 4'100.– brutto. Pikett muss entschädigt werden, Einsätze während des Piketts sind Arbeitszeit. Zwölf Tage ohne Ruhetag sind nicht zulässig."
+  ],
+  "expected": [
+    {
+      "text": "14.01.26",
+      "type": "DATE"
+    },
+    {
+      "text": "Roman",
+      "type": "PERSON"
+    },
+    {
+      "text": "Edgar",
+      "type": "PERSON"
+    },
+    {
+      "text": "16.1.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Edgar Quispe Ttito",
+      "type": "PERSON"
+    },
+    {
+      "text": "Peruaner",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Surenen Clean GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Engelberg",
+      "type": "CITY"
+    },
+    {
+      "text": "Roman Hurschler",
+      "type": "PERSON"
+    },
+    {
+      "text": "CHF 4'100.–",
+      "type": "AMOUNT"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 1,
+        "end": 9,
+        "text": "14.01.26",
+        "type": "DATE"
+      },
+      {
+        "start": 22,
+        "end": 27,
+        "text": "Roman",
+        "type": "PERSON"
+      },
+      {
+        "start": 29,
+        "end": 34,
+        "text": "Edgar",
+        "type": "PERSON"
+      },
+      {
+        "start": 106,
+        "end": 114,
+        "text": "14.01.26",
+        "type": "DATE"
+      },
+      {
+        "start": 122,
+        "end": 127,
+        "text": "Edgar",
+        "type": "PERSON"
+      },
+      {
+        "start": 191,
+        "end": 199,
+        "text": "14.01.26",
+        "type": "DATE"
+      },
+      {
+        "start": 212,
+        "end": 217,
+        "text": "Roman",
+        "type": "PERSON"
+      },
+      {
+        "start": 273,
+        "end": 281,
+        "text": "14.01.26",
+        "type": "DATE"
+      },
+      {
+        "start": 289,
+        "end": 294,
+        "text": "Edgar",
+        "type": "PERSON"
+      },
+      {
+        "start": 364,
+        "end": 372,
+        "text": "14.01.26",
+        "type": "DATE"
+      },
+      {
+        "start": 385,
+        "end": 390,
+        "text": "Roman",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 7,
+        "end": 16,
+        "text": "16.1.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 18,
+        "end": 36,
+        "text": "Edgar Quispe Ttito",
+        "type": "PERSON"
+      },
+      {
+        "start": 38,
+        "end": 46,
+        "text": "Peruaner",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 86,
+        "end": 104,
+        "text": "Surenen Clean GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 108,
+        "end": 117,
+        "text": "Engelberg",
+        "type": "CITY"
+      },
+      {
+        "start": 124,
+        "end": 139,
+        "text": "Roman Hurschler",
+        "type": "PERSON"
+      },
+      {
+        "start": 152,
+        "end": 163,
+        "text": "CHF 4'100.–",
+        "type": "AMOUNT"
+      }
+    ]
+  ]
+}

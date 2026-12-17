@@ -1,0 +1,83 @@
+{
+  "name": "test-en-185",
+  "description": "Short form for a counselling appointment about a staff room, English, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "Appointment request form\nName: Aisha Bello\nPhone: 076 208 44 19\nEmployer: Café Munotblick, Schaffhausen\nTopic: room in the employer's flat, notice received 02.03.2026, must leave 31.03.2026\nPreferred language: English\nPreferred date: 09.03.2026"
+  ],
+  "expected": [
+    {
+      "text": "Aisha Bello",
+      "type": "PERSON"
+    },
+    {
+      "text": "076 208 44 19",
+      "type": "PHONE"
+    },
+    {
+      "text": "Café Munotblick",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Schaffhausen",
+      "type": "CITY"
+    },
+    {
+      "text": "02.03.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "31.03.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "09.03.2026",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 31,
+        "end": 42,
+        "text": "Aisha Bello",
+        "type": "PERSON"
+      },
+      {
+        "start": 50,
+        "end": 63,
+        "text": "076 208 44 19",
+        "type": "PHONE"
+      },
+      {
+        "start": 74,
+        "end": 89,
+        "text": "Café Munotblick",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 91,
+        "end": 103,
+        "text": "Schaffhausen",
+        "type": "CITY"
+      },
+      {
+        "start": 156,
+        "end": 166,
+        "text": "02.03.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 179,
+        "end": 189,
+        "text": "31.03.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 234,
+        "end": 244,
+        "text": "09.03.2026",
+        "type": "DATE"
+      }
+    ]
+  ]
+}

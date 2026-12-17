@@ -1,0 +1,53 @@
+{
+  "name": "train-en-0676",
+  "description": "WhatsApp from tenant to caretaker about water leak, short, imperfect English. Written by hand, all data is fictional.",
+  "documents": [
+    "hello mr pfammatter, water coming from ceiling in kitchen again!! neighbour upstairs not home. please come now. Gleiciane, Terbinerstrasse 11 Visp, 2nd floor"
+  ],
+  "expected": [
+    {
+      "text": "pfammatter",
+      "type": "PERSON"
+    },
+    {
+      "text": "Gleiciane",
+      "type": "PERSON"
+    },
+    {
+      "text": "Terbinerstrasse 11",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "Visp",
+      "type": "CITY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 9,
+        "end": 19,
+        "text": "pfammatter",
+        "type": "PERSON"
+      },
+      {
+        "start": 112,
+        "end": 121,
+        "text": "Gleiciane",
+        "type": "PERSON"
+      },
+      {
+        "start": 123,
+        "end": 141,
+        "text": "Terbinerstrasse 11",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 142,
+        "end": 146,
+        "text": "Visp",
+        "type": "CITY"
+      }
+    ]
+  ]
+}

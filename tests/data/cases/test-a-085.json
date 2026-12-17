@@ -1,0 +1,286 @@
+{
+  "name": "test-a-085",
+  "description": "Two cleaners chat about half-paid and unpaid wages and a cousin's debt collection, Reinigung. Written by hand, all data is fictional.",
+  "documents": [
+    "[03.10.25, 17:20] meron: hallo, hat lüscher bei dir september bezahlt?\n[03.10.25, 17:31] Hiwet: nur halb!! 900. er sagt rest nächste woche\n[03.10.25, 17:32] meron: bei mir 0. ich gehe montag zu heks\n[03.10.25, 17:40] Hiwet: frag wegen betreibung. mein cousin yohannes hat das gemacht bei luescher letztes jahr und hat geld bekommen\n[03.10.25, 17:41] meron: ok. schickst du mir nummer von yohannes?\n[03.10.25, 17:45] Hiwet: 076 412 30 99",
+    "Notiz HEKS, 06.10.2025: Meron Tesfaye und Hiwet Gebru (beide Eritreerinnen, Ausweis B) reinigen Ferienwohnungen für die FitClean Bodensee GmbH in Kreuzlingen, Inhaber Thomas Lüscher. Lohn September: bei Frau Gebru nur CHF 900 von ca. CHF 1'850, bei Frau Tesfaye nichts. Nächster Schritt: Mahnung mit Frist bis 15.10.2025, danach Betreibung."
+  ],
+  "expected": [
+    {
+      "text": "03.10.25",
+      "type": "DATE"
+    },
+    {
+      "text": "meron",
+      "type": "PERSON"
+    },
+    {
+      "text": "lüscher",
+      "type": "PERSON"
+    },
+    {
+      "text": "Hiwet",
+      "type": "PERSON"
+    },
+    {
+      "text": "heks",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "yohannes",
+      "type": "PERSON"
+    },
+    {
+      "text": "luescher",
+      "type": "PERSON"
+    },
+    {
+      "text": "076 412 30 99",
+      "type": "PHONE"
+    },
+    {
+      "text": "HEKS",
+      "type": "ORG_ABBREVIATION"
+    },
+    {
+      "text": "06.10.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Meron Tesfaye",
+      "type": "PERSON"
+    },
+    {
+      "text": "Hiwet Gebru",
+      "type": "PERSON"
+    },
+    {
+      "text": "Eritreerinnen",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "FitClean Bodensee GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Kreuzlingen",
+      "type": "CITY"
+    },
+    {
+      "text": "Thomas Lüscher",
+      "type": "PERSON"
+    },
+    {
+      "text": "Gebru",
+      "type": "PERSON"
+    },
+    {
+      "text": "CHF 900",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 1'850",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Tesfaye",
+      "type": "PERSON"
+    },
+    {
+      "text": "15.10.2025",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 1,
+        "end": 9,
+        "text": "03.10.25",
+        "type": "DATE"
+      },
+      {
+        "start": 18,
+        "end": 23,
+        "text": "meron",
+        "type": "PERSON"
+      },
+      {
+        "start": 36,
+        "end": 43,
+        "text": "lüscher",
+        "type": "PERSON"
+      },
+      {
+        "start": 72,
+        "end": 80,
+        "text": "03.10.25",
+        "type": "DATE"
+      },
+      {
+        "start": 89,
+        "end": 94,
+        "text": "Hiwet",
+        "type": "PERSON"
+      },
+      {
+        "start": 140,
+        "end": 148,
+        "text": "03.10.25",
+        "type": "DATE"
+      },
+      {
+        "start": 157,
+        "end": 162,
+        "text": "meron",
+        "type": "PERSON"
+      },
+      {
+        "start": 194,
+        "end": 198,
+        "text": "heks",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 200,
+        "end": 208,
+        "text": "03.10.25",
+        "type": "DATE"
+      },
+      {
+        "start": 217,
+        "end": 222,
+        "text": "Hiwet",
+        "type": "PERSON"
+      },
+      {
+        "start": 259,
+        "end": 267,
+        "text": "yohannes",
+        "type": "PERSON"
+      },
+      {
+        "start": 288,
+        "end": 296,
+        "text": "luescher",
+        "type": "PERSON"
+      },
+      {
+        "start": 333,
+        "end": 341,
+        "text": "03.10.25",
+        "type": "DATE"
+      },
+      {
+        "start": 350,
+        "end": 355,
+        "text": "meron",
+        "type": "PERSON"
+      },
+      {
+        "start": 388,
+        "end": 396,
+        "text": "yohannes",
+        "type": "PERSON"
+      },
+      {
+        "start": 399,
+        "end": 407,
+        "text": "03.10.25",
+        "type": "DATE"
+      },
+      {
+        "start": 416,
+        "end": 421,
+        "text": "Hiwet",
+        "type": "PERSON"
+      },
+      {
+        "start": 423,
+        "end": 436,
+        "text": "076 412 30 99",
+        "type": "PHONE"
+      }
+    ],
+    [
+      {
+        "start": 6,
+        "end": 10,
+        "text": "HEKS",
+        "type": "ORG_ABBREVIATION"
+      },
+      {
+        "start": 12,
+        "end": 22,
+        "text": "06.10.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 24,
+        "end": 37,
+        "text": "Meron Tesfaye",
+        "type": "PERSON"
+      },
+      {
+        "start": 42,
+        "end": 53,
+        "text": "Hiwet Gebru",
+        "type": "PERSON"
+      },
+      {
+        "start": 61,
+        "end": 74,
+        "text": "Eritreerinnen",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 120,
+        "end": 142,
+        "text": "FitClean Bodensee GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 146,
+        "end": 157,
+        "text": "Kreuzlingen",
+        "type": "CITY"
+      },
+      {
+        "start": 167,
+        "end": 181,
+        "text": "Thomas Lüscher",
+        "type": "PERSON"
+      },
+      {
+        "start": 208,
+        "end": 213,
+        "text": "Gebru",
+        "type": "PERSON"
+      },
+      {
+        "start": 218,
+        "end": 225,
+        "text": "CHF 900",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 234,
+        "end": 243,
+        "text": "CHF 1'850",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 254,
+        "end": 261,
+        "text": "Tesfaye",
+        "type": "PERSON"
+      },
+      {
+        "start": 310,
+        "end": 320,
+        "text": "15.10.2025",
+        "type": "DATE"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,173 @@
+{
+  "name": "test-es-366",
+  "description": "Hotel chambermaid summer season in Engadin, contract cut short, Spanish letter to employer, mountain hotel. Written by hand, all data is fictional.",
+  "documents": [
+    "Samedan, 22 de julio de 2024\n\nHotel Piz Mezdi\nSra. Seraina Caviezel, directora\nVia Maistra 33\n7505 Celerina\n\nEstimada Sra. Caviezel:\n\nEl 18 de julio usted me comunicó verbalmente que mi trabajo terminaba el 31 de julio porque hay pocas reservas. Mi contrato de temporada va del 1 de junio al 30 de septiembre de 2024 y no prevé una terminación anticipada.\n\nLe pido que me confirme por escrito que me pagará el salario hasta el 30 de septiembre, es decir CHF 4'280.– brutos por mes, y que podré quedarme en la habitación del personal.\n\nAtentamente,\nMilagros Chuquimarca\nCamarera de pisos\nTel. 076 702 44 18"
+  ],
+  "expected": [
+    {
+      "text": "Samedan",
+      "type": "CITY"
+    },
+    {
+      "text": "22 de julio de 2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Hotel Piz Mezdi",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Seraina Caviezel",
+      "type": "PERSON"
+    },
+    {
+      "text": "Via Maistra 33",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "7505",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Celerina",
+      "type": "CITY"
+    },
+    {
+      "text": "Caviezel",
+      "type": "PERSON"
+    },
+    {
+      "text": "18 de julio",
+      "type": "DATE"
+    },
+    {
+      "text": "31 de julio",
+      "type": "DATE"
+    },
+    {
+      "text": "1 de junio",
+      "type": "DATE"
+    },
+    {
+      "text": "30 de septiembre de 2024",
+      "type": "DATE"
+    },
+    {
+      "text": "30 de septiembre",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 4'280.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Milagros Chuquimarca",
+      "type": "PERSON"
+    },
+    {
+      "text": "076 702 44 18",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 7,
+        "text": "Samedan",
+        "type": "CITY"
+      },
+      {
+        "start": 9,
+        "end": 28,
+        "text": "22 de julio de 2024",
+        "type": "DATE"
+      },
+      {
+        "start": 30,
+        "end": 45,
+        "text": "Hotel Piz Mezdi",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 51,
+        "end": 67,
+        "text": "Seraina Caviezel",
+        "type": "PERSON"
+      },
+      {
+        "start": 79,
+        "end": 93,
+        "text": "Via Maistra 33",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 94,
+        "end": 98,
+        "text": "7505",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 99,
+        "end": 107,
+        "text": "Celerina",
+        "type": "CITY"
+      },
+      {
+        "start": 123,
+        "end": 131,
+        "text": "Caviezel",
+        "type": "PERSON"
+      },
+      {
+        "start": 137,
+        "end": 148,
+        "text": "18 de julio",
+        "type": "DATE"
+      },
+      {
+        "start": 207,
+        "end": 218,
+        "text": "31 de julio",
+        "type": "DATE"
+      },
+      {
+        "start": 278,
+        "end": 288,
+        "text": "1 de junio",
+        "type": "DATE"
+      },
+      {
+        "start": 292,
+        "end": 316,
+        "text": "30 de septiembre de 2024",
+        "type": "DATE"
+      },
+      {
+        "start": 427,
+        "end": 443,
+        "text": "30 de septiembre",
+        "type": "DATE"
+      },
+      {
+        "start": 454,
+        "end": 465,
+        "text": "CHF 4'280.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 548,
+        "end": 568,
+        "text": "Milagros Chuquimarca",
+        "type": "PERSON"
+      },
+      {
+        "start": 592,
+        "end": 605,
+        "text": "076 702 44 18",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "name": "train-m-027",
+  "description": "Weekly credit note of a parcel subcontractor with deductions for scanner, van and damage, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "Von: abrechnung@swiftcargo-partner.ch\nAn: Marius Gherghel-Popa\nBetreff: Abrechnung KW 41\n\nHallo Marius\n\nDeine Gutschrift KW 41: 6 Touren à CHF 210.– = CHF 1'260.–\nAbzüge: Scannermiete CHF 35.–, Fahrzeugmiete CHF 475.–, Schadenfall Kunde Thalwil CHF 150.–, Plattformgebühr 8 %.\nAuszahlung bis 24.10.2025 auf dein Konto.\n\nGruss\nAbrechnungsteam SwiftCargo Partner GmbH"
+  ],
+  "expected": [
+    {
+      "text": "abrechnung@swiftcargo-partner.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "Marius Gherghel-Popa",
+      "type": "PERSON"
+    },
+    {
+      "text": "Marius",
+      "type": "PERSON"
+    },
+    {
+      "text": "CHF 210.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 1'260.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 35.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 475.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Thalwil",
+      "type": "CITY"
+    },
+    {
+      "text": "CHF 150.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "24.10.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "SwiftCargo Partner GmbH",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 5,
+        "end": 37,
+        "text": "abrechnung@swiftcargo-partner.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 42,
+        "end": 62,
+        "text": "Marius Gherghel-Popa",
+        "type": "PERSON"
+      },
+      {
+        "start": 96,
+        "end": 102,
+        "text": "Marius",
+        "type": "PERSON"
+      },
+      {
+        "start": 139,
+        "end": 148,
+        "text": "CHF 210.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 151,
+        "end": 162,
+        "text": "CHF 1'260.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 184,
+        "end": 192,
+        "text": "CHF 35.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 208,
+        "end": 217,
+        "text": "CHF 475.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 237,
+        "end": 244,
+        "text": "Thalwil",
+        "type": "CITY"
+      },
+      {
+        "start": 245,
+        "end": 254,
+        "text": "CHF 150.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 292,
+        "end": 302,
+        "text": "24.10.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 342,
+        "end": 365,
+        "text": "SwiftCargo Partner GmbH",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "name": "test-en-476",
+  "description": "Brief e-mail from a worker asking about a debt collection register extract, Logistik, imperfect English. Written by hand, all data is fictional.",
+  "documents": [
+    "From: nkem.ude77@yahoo.com\nDate: 3 March 2025\n\nhello,\nI want to rent new flat but agency ask for Betreibungsauszug. There is entry from Transflex Personal AG of CHF 2'600 but I paid them already in December!! How can I make them delete it? My AHV 756.4410.2873.15.\nThanks\nNkem Udeh"
+  ],
+  "expected": [
+    {
+      "text": "nkem.ude77@yahoo.com",
+      "type": "EMAIL"
+    },
+    {
+      "text": "3 March 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Transflex Personal AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "CHF 2'600",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "756.4410.2873.15",
+      "type": "SOCIAL_SECURITY_NUMBER"
+    },
+    {
+      "text": "Nkem Udeh",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 6,
+        "end": 26,
+        "text": "nkem.ude77@yahoo.com",
+        "type": "EMAIL"
+      },
+      {
+        "start": 33,
+        "end": 45,
+        "text": "3 March 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 136,
+        "end": 157,
+        "text": "Transflex Personal AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 161,
+        "end": 170,
+        "text": "CHF 2'600",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 247,
+        "end": 263,
+        "text": "756.4410.2873.15",
+        "type": "SOCIAL_SECURITY_NUMBER"
+      },
+      {
+        "start": 272,
+        "end": 281,
+        "text": "Nkem Udeh",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,188 @@
+{
+  "name": "train-en-0998",
+  "description": "Employer's reply refusing to stop a wage seizure deduction after the debt was paid, with debt office confirmation, logistics, English. Written by hand, all data is fictional.",
+  "documents": [
+    "From: payroll@rheinport-cargo.ch\nTo: dimitar.kostadinov.bg@gmx.ch\nDate: 04.02.2026\n\nDear Mr Kostadinov,\n\nwe have received your request to stop the deduction of CHF 640 per month. As long as we have no written notice from the Betreibungsamt Rheinfelden we are obliged to continue. Otherwise we risk paying twice. Please understand.\n\nKind regards\nNadine Gysin, HR & Payroll\nRheinport Cargo AG, Kaiseraugst",
+    "Betreibungsamt Rheinfelden\n\nTo: Rheinport Cargo AG, Personnel department\n\nRevocation of wage seizure\nDebtor: Dimitar Kostadinov, born 23.05.1990\nSeries no.: 2025/1147\n\nThe claims of the creditors have been paid in full. The wage seizure of 15.09.2025 is revoked with immediate effect. Amounts deducted after 31.01.2026 must be paid back to the employee.\n\nRheinfelden, 06.02.2026"
+  ],
+  "expected": [
+    {
+      "text": "payroll@rheinport-cargo.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "dimitar.kostadinov.bg@gmx.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "04.02.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Kostadinov",
+      "type": "PERSON"
+    },
+    {
+      "text": "CHF 640",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Betreibungsamt Rheinfelden",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "Nadine Gysin",
+      "type": "PERSON"
+    },
+    {
+      "text": "Rheinport Cargo AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Kaiseraugst",
+      "type": "CITY"
+    },
+    {
+      "text": "Dimitar Kostadinov",
+      "type": "PERSON"
+    },
+    {
+      "text": "23.05.1990",
+      "type": "DATE_OF_BIRTH"
+    },
+    {
+      "text": "2025/1147",
+      "type": "DEBT_COLLECTION_REF"
+    },
+    {
+      "text": "15.09.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "31.01.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Rheinfelden",
+      "type": "CITY"
+    },
+    {
+      "text": "06.02.2026",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 6,
+        "end": 32,
+        "text": "payroll@rheinport-cargo.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 37,
+        "end": 65,
+        "text": "dimitar.kostadinov.bg@gmx.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 72,
+        "end": 82,
+        "text": "04.02.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 92,
+        "end": 102,
+        "text": "Kostadinov",
+        "type": "PERSON"
+      },
+      {
+        "start": 160,
+        "end": 167,
+        "text": "CHF 640",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 225,
+        "end": 251,
+        "text": "Betreibungsamt Rheinfelden",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 345,
+        "end": 357,
+        "text": "Nadine Gysin",
+        "type": "PERSON"
+      },
+      {
+        "start": 372,
+        "end": 390,
+        "text": "Rheinport Cargo AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 392,
+        "end": 403,
+        "text": "Kaiseraugst",
+        "type": "CITY"
+      }
+    ],
+    [
+      {
+        "start": 0,
+        "end": 26,
+        "text": "Betreibungsamt Rheinfelden",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 32,
+        "end": 50,
+        "text": "Rheinport Cargo AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 109,
+        "end": 127,
+        "text": "Dimitar Kostadinov",
+        "type": "PERSON"
+      },
+      {
+        "start": 134,
+        "end": 144,
+        "text": "23.05.1990",
+        "type": "DATE_OF_BIRTH"
+      },
+      {
+        "start": 157,
+        "end": 166,
+        "text": "2025/1147",
+        "type": "DEBT_COLLECTION_REF"
+      },
+      {
+        "start": 240,
+        "end": 250,
+        "text": "15.09.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 308,
+        "end": 318,
+        "text": "31.01.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 355,
+        "end": 366,
+        "text": "Rheinfelden",
+        "type": "CITY"
+      },
+      {
+        "start": 368,
+        "end": 378,
+        "text": "06.02.2026",
+        "type": "DATE"
+      }
+    ]
+  ]
+}

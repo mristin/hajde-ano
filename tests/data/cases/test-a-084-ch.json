@@ -1,0 +1,149 @@
+{
+  "name": "test-a-084-ch",
+  "description": "New mother left without maternity allowance because her employer never filed it, Gastro. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "Von: Thais Monteiro Vasconcelos <thais.mv@example.com>\nAn: beratung@frauenzentrale-example.ch\nDatum: 11.05.2026\nBetreff: Mutterschaft – kein Geld\n\nGuten Tag\n\nIch habe am 2. März 2026 meine Tochter bekommen. Ich arbeite 60 % im Café Bohnenbar in Frauenfeld, Besitzer ist Herr Florian Gamper (Gamper Kaffee GmbH). Herr Gamper hat gesagt, er meldet die Mutterschaft bei der Ausgleichskasse. Aber bis heute habe ich nichts bekommen, das sind schon zehn Wochen.\n\nIch habe beim Sozialversicherungszentrum Thurgau angerufen, sie sagen, es ist keine Anmeldung da. Jetzt sagt Herr Gamper, ich muss es selbst machen, und mein Platz ist nach dem Urlaub «vielleicht nicht mehr da».\n\nMeine AHV-Nummer ist 756.9120.3348.71.\n\nDanke für Ihre Hilfe\nThais"
+  ],
+  "expected": [
+    {
+      "text": "Thais Monteiro Vasconcelos",
+      "type": "PERSON"
+    },
+    {
+      "text": "thais.mv@example.com",
+      "type": "EMAIL"
+    },
+    {
+      "text": "beratung@frauenzentrale-example.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "11.05.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "2. März 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Café Bohnenbar",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Frauenfeld",
+      "type": "CITY"
+    },
+    {
+      "text": "Florian Gamper",
+      "type": "PERSON"
+    },
+    {
+      "text": "Gamper Kaffee GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Gamper",
+      "type": "PERSON"
+    },
+    {
+      "text": "Sozialversicherungszentrum Thurgau",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "756.9120.3348.71",
+      "type": "SOCIAL_SECURITY_NUMBER"
+    },
+    {
+      "text": "Thais",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 5,
+        "end": 31,
+        "text": "Thais Monteiro Vasconcelos",
+        "type": "PERSON"
+      },
+      {
+        "start": 33,
+        "end": 53,
+        "text": "thais.mv@example.com",
+        "type": "EMAIL"
+      },
+      {
+        "start": 59,
+        "end": 93,
+        "text": "beratung@frauenzentrale-example.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 101,
+        "end": 111,
+        "text": "11.05.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 170,
+        "end": 182,
+        "text": "2. März 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 227,
+        "end": 241,
+        "text": "Café Bohnenbar",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 245,
+        "end": 255,
+        "text": "Frauenfeld",
+        "type": "CITY"
+      },
+      {
+        "start": 275,
+        "end": 289,
+        "text": "Florian Gamper",
+        "type": "PERSON"
+      },
+      {
+        "start": 291,
+        "end": 309,
+        "text": "Gamper Kaffee GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 317,
+        "end": 323,
+        "text": "Gamper",
+        "type": "PERSON"
+      },
+      {
+        "start": 472,
+        "end": 506,
+        "text": "Sozialversicherungszentrum Thurgau",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 572,
+        "end": 578,
+        "text": "Gamper",
+        "type": "PERSON"
+      },
+      {
+        "start": 692,
+        "end": 708,
+        "text": "756.9120.3348.71",
+        "type": "SOCIAL_SECURITY_NUMBER"
+      },
+      {
+        "start": 732,
+        "end": 737,
+        "text": "Thais",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

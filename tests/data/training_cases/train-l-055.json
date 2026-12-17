@@ -1,0 +1,53 @@
+{
+  "name": "train-l-055",
+  "description": "Short SMS from a ski-resort dishwasher about being locked out of staff housing, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "Hallo Herr Tscherrig, hier Driton Lumezi. Schlüssel vom Personalhaus Saas-Fee geht nicht mehr, Hausmeister sagt Chef hat Schloss gewechselt. Meine Sachen sind noch drin. Was soll ich machen? 078 914 62 07"
+  ],
+  "expected": [
+    {
+      "text": "Tscherrig",
+      "type": "PERSON"
+    },
+    {
+      "text": "Driton Lumezi",
+      "type": "PERSON"
+    },
+    {
+      "text": "Saas-Fee",
+      "type": "CITY"
+    },
+    {
+      "text": "078 914 62 07",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 11,
+        "end": 20,
+        "text": "Tscherrig",
+        "type": "PERSON"
+      },
+      {
+        "start": 27,
+        "end": 40,
+        "text": "Driton Lumezi",
+        "type": "PERSON"
+      },
+      {
+        "start": 69,
+        "end": 77,
+        "text": "Saas-Fee",
+        "type": "CITY"
+      },
+      {
+        "start": 191,
+        "end": 204,
+        "text": "078 914 62 07",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,149 @@
+{
+  "name": "test-es-019",
+  "description": "Advice note on deductions for meals and broken glasses in a ski resort restaurant, Gastro, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Nota de asesoría, Unia Oberwallis, Visp – 21.02.2025\n\nLa Sra. Thalía Mendoza Ayala (venezolana, permiso L) trabaja en temporada de invierno en el Bergrestaurant Hohsaas Stübli, Saas-Grund, gestionado por la Alpinkulinarik Saastal GmbH.\n\nDe su nómina de enero se descontaron: comidas CHF 540.– (aunque muchos días no comió en el restaurante), \"Glasbruch\" CHF 85.– y \"Uniform\" CHF 120.–. Además, el bono de fin de temporada prometido verbalmente por el Sr. Andrin Supersaxo no figura en el contrato.\n\nLa Sra. Mendoza vive en un dormitorio compartido del personal en Saas-Grund y teme perderlo si reclama.\n\nTarea: verificar descuentos según L-GAV; pedir lista de comidas."
+  ],
+  "expected": [
+    {
+      "text": "Unia Oberwallis",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Visp",
+      "type": "CITY"
+    },
+    {
+      "text": "21.02.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Thalía Mendoza Ayala",
+      "type": "PERSON"
+    },
+    {
+      "text": "venezolana",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Bergrestaurant Hohsaas Stübli",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Saas-Grund",
+      "type": "CITY"
+    },
+    {
+      "text": "Alpinkulinarik Saastal GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "CHF 540.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 85.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 120.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Andrin Supersaxo",
+      "type": "PERSON"
+    },
+    {
+      "text": "Mendoza",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 18,
+        "end": 33,
+        "text": "Unia Oberwallis",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 35,
+        "end": 39,
+        "text": "Visp",
+        "type": "CITY"
+      },
+      {
+        "start": 42,
+        "end": 52,
+        "text": "21.02.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 62,
+        "end": 82,
+        "text": "Thalía Mendoza Ayala",
+        "type": "PERSON"
+      },
+      {
+        "start": 84,
+        "end": 94,
+        "text": "venezolana",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 146,
+        "end": 175,
+        "text": "Bergrestaurant Hohsaas Stübli",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 177,
+        "end": 187,
+        "text": "Saas-Grund",
+        "type": "CITY"
+      },
+      {
+        "start": 207,
+        "end": 234,
+        "text": "Alpinkulinarik Saastal GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 283,
+        "end": 292,
+        "text": "CHF 540.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 354,
+        "end": 362,
+        "text": "CHF 85.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 375,
+        "end": 384,
+        "text": "CHF 120.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 455,
+        "end": 471,
+        "text": "Andrin Supersaxo",
+        "type": "PERSON"
+      },
+      {
+        "start": 507,
+        "end": 514,
+        "text": "Mendoza",
+        "type": "PERSON"
+      },
+      {
+        "start": 564,
+        "end": 574,
+        "text": "Saas-Grund",
+        "type": "CITY"
+      }
+    ]
+  ]
+}

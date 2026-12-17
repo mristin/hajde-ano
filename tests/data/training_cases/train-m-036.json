@@ -1,0 +1,162 @@
+{
+  "name": "train-m-036",
+  "description": "E-scooter courier's partner account deactivated for a low rating, platform e-mail and union note, French. Written by hand, all data is fictional.",
+  "documents": [
+    "De: partenaires@trottilivraison.ch\nÀ: Lamine Gueye-Badji\nDate: 18 août 2025\nObjet: Désactivation de votre compte partenaire n° TL-77105\n\nBonjour Lamine,\n\nSuite à une baisse de votre note client en dessous de 4,6, votre compte partenaire TL-77105 est désactivé avec effet immédiat. Le solde de CHF 287.50 vous sera versé après restitution du sac isotherme et de la veste (caution CHF 120.–).\n\nL'équipe Trotti Livraison Sàrl",
+    "Note Unia Genève, 20 août 2025: M. Gueye-Badji travaillait cinq soirs par semaine depuis novembre 2024, avec une trottinette électrique achetée 790 francs. Licenciement par algorithme sans préavis. Vérifier le salaire minimum cantonal et le délai de congé. Tél. 079 803 66 21."
+  ],
+  "expected": [
+    {
+      "text": "partenaires@trottilivraison.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "Lamine Gueye-Badji",
+      "type": "PERSON"
+    },
+    {
+      "text": "18 août 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "TL-77105",
+      "type": "CUSTOMER_NUMBER"
+    },
+    {
+      "text": "Lamine",
+      "type": "PERSON"
+    },
+    {
+      "text": "CHF 287.50",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 120.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Trotti Livraison Sàrl",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Unia Genève",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "20 août 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Gueye-Badji",
+      "type": "PERSON"
+    },
+    {
+      "text": "novembre 2024",
+      "type": "DATE"
+    },
+    {
+      "text": "790 francs",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "079 803 66 21",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 4,
+        "end": 34,
+        "text": "partenaires@trottilivraison.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 38,
+        "end": 56,
+        "text": "Lamine Gueye-Badji",
+        "type": "PERSON"
+      },
+      {
+        "start": 63,
+        "end": 75,
+        "text": "18 août 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 127,
+        "end": 135,
+        "text": "TL-77105",
+        "type": "CUSTOMER_NUMBER"
+      },
+      {
+        "start": 145,
+        "end": 151,
+        "text": "Lamine",
+        "type": "PERSON"
+      },
+      {
+        "start": 237,
+        "end": 245,
+        "text": "TL-77105",
+        "type": "CUSTOMER_NUMBER"
+      },
+      {
+        "start": 293,
+        "end": 303,
+        "text": "CHF 287.50",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 379,
+        "end": 388,
+        "text": "CHF 120.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 401,
+        "end": 422,
+        "text": "Trotti Livraison Sàrl",
+        "type": "ORGANIZATION"
+      }
+    ],
+    [
+      {
+        "start": 5,
+        "end": 16,
+        "text": "Unia Genève",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 18,
+        "end": 30,
+        "text": "20 août 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 35,
+        "end": 46,
+        "text": "Gueye-Badji",
+        "type": "PERSON"
+      },
+      {
+        "start": 89,
+        "end": 102,
+        "text": "novembre 2024",
+        "type": "DATE"
+      },
+      {
+        "start": 144,
+        "end": 154,
+        "text": "790 francs",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 262,
+        "end": 275,
+        "text": "079 803 66 21",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

@@ -9,7 +9,7 @@ internal static class Program
     {
         if (args.Length > 0 && args[0] == "--self-test")
         {
-            return SelfTest.RunAsync(args[1..]).GetAwaiter().GetResult();
+            return SelfTest.RunAsync().GetAwaiter().GetResult();
         }
 
         InstallCrashHandlers();

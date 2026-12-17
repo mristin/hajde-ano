@@ -1,0 +1,73 @@
+{
+  "name": "test-en-104",
+  "description": "SMS of a temp worker whose parcel hub assignment was stopped, Logistik, English. Written by hand, all data is fictional.",
+  "documents": [
+    "Hi Ms. Gwerder, this is Marivic Panganiban-Ocampo from the night shift at the parcel hub of Transmondo AG in Härkingen. Agency Flexstaff Temporär AG told me yesterday I'm not needed from Monday, no reason. I've been there since 14.08.2024. Can I still come Thursday 5pm to your office? Thank you po."
+  ],
+  "expected": [
+    {
+      "text": "Gwerder",
+      "type": "PERSON"
+    },
+    {
+      "text": "Marivic Panganiban-Ocampo",
+      "type": "PERSON"
+    },
+    {
+      "text": "Transmondo AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Härkingen",
+      "type": "CITY"
+    },
+    {
+      "text": "Flexstaff Temporär AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "14.08.2024",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 7,
+        "end": 14,
+        "text": "Gwerder",
+        "type": "PERSON"
+      },
+      {
+        "start": 24,
+        "end": 49,
+        "text": "Marivic Panganiban-Ocampo",
+        "type": "PERSON"
+      },
+      {
+        "start": 92,
+        "end": 105,
+        "text": "Transmondo AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 109,
+        "end": 118,
+        "text": "Härkingen",
+        "type": "CITY"
+      },
+      {
+        "start": 127,
+        "end": 148,
+        "text": "Flexstaff Temporär AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 228,
+        "end": 238,
+        "text": "14.08.2024",
+        "type": "DATE"
+      }
+    ]
+  ]
+}

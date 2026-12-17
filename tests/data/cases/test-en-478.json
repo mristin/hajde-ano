@@ -1,0 +1,180 @@
+{
+  "name": "test-en-478",
+  "description": "Debt collection: objection letter written for a client, and the creditor's answer, Gastro, English. Written by hand, all data is fictional.",
+  "documents": [
+    "To the Betreibungsamt Luzern\nObergrundstrasse 51, 6003 Luzern\n\nLuzern, 10 October 2025\n\nObjection – enforcement no. 2588412\n\nI, Ms Keisha Brathwaite, Bruchstrasse 26, 6003 Luzern, object to the entire claim of CHF 1,730.50 by Bistro Kapellplatz GmbH. I do not owe this money.\n\nSignature: K. Brathwaite",
+    "Bistro Kapellplatz GmbH, 21.10.2025\n\nMs Brathwaite,\nYou broke the coffee machine. We will now go to court to lift the objection.\nR. Arnold, owner"
+  ],
+  "expected": [
+    {
+      "text": "Betreibungsamt Luzern",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "Obergrundstrasse 51",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "6003",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Luzern",
+      "type": "CITY"
+    },
+    {
+      "text": "10 October 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "2588412",
+      "type": "DEBT_COLLECTION_REF"
+    },
+    {
+      "text": "Keisha Brathwaite",
+      "type": "PERSON"
+    },
+    {
+      "text": "Bruchstrasse 26",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "CHF 1,730.50",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Bistro Kapellplatz GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "K. Brathwaite",
+      "type": "PERSON"
+    },
+    {
+      "text": "21.10.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Brathwaite",
+      "type": "PERSON"
+    },
+    {
+      "text": "R. Arnold",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 7,
+        "end": 28,
+        "text": "Betreibungsamt Luzern",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 29,
+        "end": 48,
+        "text": "Obergrundstrasse 51",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 50,
+        "end": 54,
+        "text": "6003",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 55,
+        "end": 61,
+        "text": "Luzern",
+        "type": "CITY"
+      },
+      {
+        "start": 63,
+        "end": 69,
+        "text": "Luzern",
+        "type": "CITY"
+      },
+      {
+        "start": 71,
+        "end": 86,
+        "text": "10 October 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 116,
+        "end": 123,
+        "text": "2588412",
+        "type": "DEBT_COLLECTION_REF"
+      },
+      {
+        "start": 131,
+        "end": 148,
+        "text": "Keisha Brathwaite",
+        "type": "PERSON"
+      },
+      {
+        "start": 150,
+        "end": 165,
+        "text": "Bruchstrasse 26",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 167,
+        "end": 171,
+        "text": "6003",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 172,
+        "end": 178,
+        "text": "Luzern",
+        "type": "CITY"
+      },
+      {
+        "start": 210,
+        "end": 222,
+        "text": "CHF 1,730.50",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 226,
+        "end": 249,
+        "text": "Bistro Kapellplatz GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 288,
+        "end": 301,
+        "text": "K. Brathwaite",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 0,
+        "end": 23,
+        "text": "Bistro Kapellplatz GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 25,
+        "end": 35,
+        "text": "21.10.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 40,
+        "end": 50,
+        "text": "Brathwaite",
+        "type": "PERSON"
+      },
+      {
+        "start": 129,
+        "end": 138,
+        "text": "R. Arnold",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

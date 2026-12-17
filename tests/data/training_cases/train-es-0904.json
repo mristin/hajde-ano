@@ -1,0 +1,63 @@
+{
+  "name": "train-es-0904",
+  "description": "Short SMS from social services about missing documents, family mentioned by surname, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Servicios Sociales de Vernier: Recordatorio para la familia Chuquimia. Faltan los extractos bancarios de octubre y la decisión de la caja de paro. Plazo: 22.01.2025. Sin estos documentos no podemos calcular la ayuda de febrero. Consultas: 022 306 18 40, dossier ASV-2025-0193."
+  ],
+  "expected": [
+    {
+      "text": "Servicios Sociales de Vernier",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "Chuquimia",
+      "type": "FAMILY"
+    },
+    {
+      "text": "22.01.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "022 306 18 40",
+      "type": "PHONE"
+    },
+    {
+      "text": "ASV-2025-0193",
+      "type": "CASE_NUMBER"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 29,
+        "text": "Servicios Sociales de Vernier",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 60,
+        "end": 69,
+        "text": "Chuquimia",
+        "type": "FAMILY"
+      },
+      {
+        "start": 154,
+        "end": 164,
+        "text": "22.01.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 239,
+        "end": 252,
+        "text": "022 306 18 40",
+        "type": "PHONE"
+      },
+      {
+        "start": 262,
+        "end": 275,
+        "text": "ASV-2025-0193",
+        "type": "CASE_NUMBER"
+      }
+    ]
+  ]
+}

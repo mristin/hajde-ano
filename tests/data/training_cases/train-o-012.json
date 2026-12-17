@@ -1,0 +1,99 @@
+{
+  "name": "train-o-012",
+  "description": "French complaint letter by worker herself about being thrown out of employer's house, imperfect French, Reinigung. Written by hand, all data is fictional.",
+  "documents": [
+    "Madame, Monsieur,\n\nJe m'apelle Maria do Céu Fernandes, je travail comme femme de ménage chez la famille Delacrétaz à Pully depuis 3 ans, je dormais dans une chambre en bas de la maison. Le 2 septembre 2024 Madame m'a dit que je suis plus nécessaire et que je dois partir demain. J'ai dormi chez ma cousine à Renens. Ils ont pas payé les vacances et le salaire d'août, 2'300 francs.\n\nMes affaires sont encore dans la chambre et Madame dit que je dois payer 400 francs pour le «nettoyage». Est-ce normal? Je peux venir au bureau le mardi.\n\nMerci beaucoup\nMaria do Céu Fernandes\nTél. 078 744 61 09"
+  ],
+  "expected": [
+    {
+      "text": "Maria do Céu Fernandes",
+      "type": "PERSON"
+    },
+    {
+      "text": "Delacrétaz",
+      "type": "FAMILY"
+    },
+    {
+      "text": "Pully",
+      "type": "CITY"
+    },
+    {
+      "text": "2 septembre 2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Renens",
+      "type": "CITY"
+    },
+    {
+      "text": "2'300 francs",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "400 francs",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "078 744 61 09",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 31,
+        "end": 53,
+        "text": "Maria do Céu Fernandes",
+        "type": "PERSON"
+      },
+      {
+        "start": 104,
+        "end": 114,
+        "text": "Delacrétaz",
+        "type": "FAMILY"
+      },
+      {
+        "start": 117,
+        "end": 122,
+        "text": "Pully",
+        "type": "CITY"
+      },
+      {
+        "start": 189,
+        "end": 205,
+        "text": "2 septembre 2024",
+        "type": "DATE"
+      },
+      {
+        "start": 308,
+        "end": 314,
+        "text": "Renens",
+        "type": "CITY"
+      },
+      {
+        "start": 368,
+        "end": 380,
+        "text": "2'300 francs",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 456,
+        "end": 466,
+        "text": "400 francs",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 553,
+        "end": 575,
+        "text": "Maria do Céu Fernandes",
+        "type": "PERSON"
+      },
+      {
+        "start": 581,
+        "end": 594,
+        "text": "078 744 61 09",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

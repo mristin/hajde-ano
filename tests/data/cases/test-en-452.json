@@ -1,0 +1,117 @@
+{
+  "name": "test-en-452",
+  "description": "WhatsApp chat about a conciliation hearing date, cleaning, English. Written by hand, all data is fictional.",
+  "documents": [
+    "[14:02] Rosalind: hi Mr Bühlmann, i got a letter from the Schlichtungsbehörde Arbeitsrecht Basel-Stadt. hearing is on 19.02.2025 at 9:30. do i have to bring the payslips??\n[14:10] Thierry Bühlmann: Hi Rosalind, yes please bring all payslips from Glanzwerk Facility AG and the termination letter. I will come with you.\n[14:11] Rosalind: ok thank u. my boss Mrs Oberholzer will be there too?\n[14:15] Thierry Bühlmann: Probably, or someone from their HR. Don't worry, we prepared well. Meet at Clarastrasse 38 at 9:00.\n[14:16] Rosalind: 👍"
+  ],
+  "expected": [
+    {
+      "text": "Rosalind",
+      "type": "PERSON"
+    },
+    {
+      "text": "Bühlmann",
+      "type": "PERSON"
+    },
+    {
+      "text": "Schlichtungsbehörde Arbeitsrecht Basel-Stadt",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "19.02.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Thierry Bühlmann",
+      "type": "PERSON"
+    },
+    {
+      "text": "Glanzwerk Facility AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Oberholzer",
+      "type": "PERSON"
+    },
+    {
+      "text": "Clarastrasse 38",
+      "type": "ADDRESS"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 8,
+        "end": 16,
+        "text": "Rosalind",
+        "type": "PERSON"
+      },
+      {
+        "start": 24,
+        "end": 32,
+        "text": "Bühlmann",
+        "type": "PERSON"
+      },
+      {
+        "start": 58,
+        "end": 102,
+        "text": "Schlichtungsbehörde Arbeitsrecht Basel-Stadt",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 118,
+        "end": 128,
+        "text": "19.02.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 180,
+        "end": 196,
+        "text": "Thierry Bühlmann",
+        "type": "PERSON"
+      },
+      {
+        "start": 201,
+        "end": 209,
+        "text": "Rosalind",
+        "type": "PERSON"
+      },
+      {
+        "start": 246,
+        "end": 267,
+        "text": "Glanzwerk Facility AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 326,
+        "end": 334,
+        "text": "Rosalind",
+        "type": "PERSON"
+      },
+      {
+        "start": 360,
+        "end": 370,
+        "text": "Oberholzer",
+        "type": "PERSON"
+      },
+      {
+        "start": 398,
+        "end": 414,
+        "text": "Thierry Bühlmann",
+        "type": "PERSON"
+      },
+      {
+        "start": 491,
+        "end": 506,
+        "text": "Clarastrasse 38",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 524,
+        "end": 532,
+        "text": "Rosalind",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

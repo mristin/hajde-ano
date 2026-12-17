@@ -1,0 +1,173 @@
+{
+  "name": "train-g-143",
+  "description": "Three documents: termination of a mover's room in the boss's house, his message in Albanian and French, and an ASLOCA note, French, Logistik, Mietschutz. Written by hand, all data is fictional.",
+  "documents": [
+    "Yvonand, le 3 février 2025\n\nArbër,\n\nComme tu ne travailles plus chez nous depuis fin janvier, tu dois quitter la chambre de la maison d'ici au 28 février. Je ne veux plus de problèmes.\n\nMarc-Henri Chevalley\nChevalley Déménagements, Yvonand",
+    "Përshëndetje, jam Arbër Krasniqi Dobra. Le patron Chevalley me met dehors de la chambre, je paye 550 francs chaque mois, toujours cash. Kam vetëm 3 javë. Où je vais aller? Tel 078 377 41 09",
+    "ASLOCA Yverdon, note du 07.02.2025: M. Arbër Krasniqi Dobra loue une chambre chez son ancien employeur, M. Marc-Henri Chevalley, Yvonand. Bail oral; résiliation sans formule officielle = nulle. Lettre au bailleur et requête en prolongation si nécessaire."
+  ],
+  "expected": [
+    {
+      "text": "Yvonand",
+      "type": "CITY"
+    },
+    {
+      "text": "3 février 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Arbër",
+      "type": "PERSON"
+    },
+    {
+      "text": "28 février",
+      "type": "DATE"
+    },
+    {
+      "text": "Marc-Henri Chevalley",
+      "type": "PERSON"
+    },
+    {
+      "text": "Chevalley Déménagements",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Arbër Krasniqi Dobra",
+      "type": "PERSON"
+    },
+    {
+      "text": "Chevalley",
+      "type": "PERSON"
+    },
+    {
+      "text": "550 francs",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "078 377 41 09",
+      "type": "PHONE"
+    },
+    {
+      "text": "ASLOCA",
+      "type": "ORG_ABBREVIATION"
+    },
+    {
+      "text": "Yverdon",
+      "type": "CITY"
+    },
+    {
+      "text": "07.02.2025",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 7,
+        "text": "Yvonand",
+        "type": "CITY"
+      },
+      {
+        "start": 12,
+        "end": 26,
+        "text": "3 février 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 28,
+        "end": 33,
+        "text": "Arbër",
+        "type": "PERSON"
+      },
+      {
+        "start": 143,
+        "end": 153,
+        "text": "28 février",
+        "type": "DATE"
+      },
+      {
+        "start": 186,
+        "end": 206,
+        "text": "Marc-Henri Chevalley",
+        "type": "PERSON"
+      },
+      {
+        "start": 207,
+        "end": 230,
+        "text": "Chevalley Déménagements",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 232,
+        "end": 239,
+        "text": "Yvonand",
+        "type": "CITY"
+      }
+    ],
+    [
+      {
+        "start": 18,
+        "end": 38,
+        "text": "Arbër Krasniqi Dobra",
+        "type": "PERSON"
+      },
+      {
+        "start": 50,
+        "end": 59,
+        "text": "Chevalley",
+        "type": "PERSON"
+      },
+      {
+        "start": 97,
+        "end": 107,
+        "text": "550 francs",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 176,
+        "end": 189,
+        "text": "078 377 41 09",
+        "type": "PHONE"
+      }
+    ],
+    [
+      {
+        "start": 0,
+        "end": 6,
+        "text": "ASLOCA",
+        "type": "ORG_ABBREVIATION"
+      },
+      {
+        "start": 7,
+        "end": 14,
+        "text": "Yverdon",
+        "type": "CITY"
+      },
+      {
+        "start": 24,
+        "end": 34,
+        "text": "07.02.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 39,
+        "end": 59,
+        "text": "Arbër Krasniqi Dobra",
+        "type": "PERSON"
+      },
+      {
+        "start": 107,
+        "end": 127,
+        "text": "Marc-Henri Chevalley",
+        "type": "PERSON"
+      },
+      {
+        "start": 129,
+        "end": 136,
+        "text": "Yvonand",
+        "type": "CITY"
+      }
+    ]
+  ]
+}

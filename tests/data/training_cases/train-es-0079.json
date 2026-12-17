@@ -1,0 +1,172 @@
+{
+  "name": "train-es-0079",
+  "description": "Accident report form excerpt and counsellor note for a cleaner injured with chemicals, Reinigung, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Formulario de declaración de accidente (copia traducida)\n\nAsegurado: Sr. Cristian Felipe Ortiz Gaona\nFecha de nacimiento: 21.03.1995\nN.º AVS: 756.9812.4407.31\nEmpleador: Spiegelrein AG, Grubenstrasse 9, 8045 Zúrich\nFecha del accidente: 14.01.2025\nDescripción: al limpiar los baños de un gimnasio en Wallisellen mezcló dos productos y tuvo quemaduras en los ojos.\nAseguradora: Suva, siniestro 25.03417.88.6",
+    "Nota Unia, 27.01.2025: Cristian dice que nadie le explicó los productos y que no había gafas de protección. Spiegelrein quiere descontarle los días de baja como vacaciones. Escribir a la empresa y a la Suva."
+  ],
+  "expected": [
+    {
+      "text": "Cristian Felipe Ortiz Gaona",
+      "type": "PERSON"
+    },
+    {
+      "text": "21.03.1995",
+      "type": "DATE_OF_BIRTH"
+    },
+    {
+      "text": "756.9812.4407.31",
+      "type": "SOCIAL_SECURITY_NUMBER"
+    },
+    {
+      "text": "Spiegelrein AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Grubenstrasse 9",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "8045",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Zúrich",
+      "type": "CITY"
+    },
+    {
+      "text": "14.01.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Wallisellen",
+      "type": "CITY"
+    },
+    {
+      "text": "Suva",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "25.03417.88.6",
+      "type": "CASE_NUMBER"
+    },
+    {
+      "text": "Unia",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "27.01.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Cristian",
+      "type": "PERSON"
+    },
+    {
+      "text": "Spiegelrein",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 73,
+        "end": 100,
+        "text": "Cristian Felipe Ortiz Gaona",
+        "type": "PERSON"
+      },
+      {
+        "start": 122,
+        "end": 132,
+        "text": "21.03.1995",
+        "type": "DATE_OF_BIRTH"
+      },
+      {
+        "start": 142,
+        "end": 158,
+        "text": "756.9812.4407.31",
+        "type": "SOCIAL_SECURITY_NUMBER"
+      },
+      {
+        "start": 170,
+        "end": 184,
+        "text": "Spiegelrein AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 186,
+        "end": 201,
+        "text": "Grubenstrasse 9",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 203,
+        "end": 207,
+        "text": "8045",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 208,
+        "end": 214,
+        "text": "Zúrich",
+        "type": "CITY"
+      },
+      {
+        "start": 236,
+        "end": 246,
+        "text": "14.01.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 299,
+        "end": 310,
+        "text": "Wallisellen",
+        "type": "CITY"
+      },
+      {
+        "start": 376,
+        "end": 380,
+        "text": "Suva",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 392,
+        "end": 405,
+        "text": "25.03417.88.6",
+        "type": "CASE_NUMBER"
+      }
+    ],
+    [
+      {
+        "start": 5,
+        "end": 9,
+        "text": "Unia",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 11,
+        "end": 21,
+        "text": "27.01.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 23,
+        "end": 31,
+        "text": "Cristian",
+        "type": "PERSON"
+      },
+      {
+        "start": 108,
+        "end": 119,
+        "text": "Spiegelrein",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 202,
+        "end": 206,
+        "text": "Suva",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

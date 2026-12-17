@@ -1,0 +1,125 @@
+{
+  "name": "train-es-0044",
+  "description": "Chat between counsellor and pastry chef about overtime in a confectionery café, Gastro, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Ignacio Pastene: Hola Sra. Kälin, ya tengo la hoja de horas de noviembre\nSra. Kälin (Unia Schwyz): Perfecto Ignacio. ¿Cuántas horas en total?\nIgnacio Pastene: 241, el contrato son 180\nSra. Kälin (Unia Schwyz): ¿Firmó alguien de la Confiserie Mythen la hoja?\nIgnacio Pastene: si la Sra. Fässler la firmo el 02.12.2024\nSra. Kälin (Unia Schwyz): Muy bien, eso nos ayuda mucho. Tráigala el jueves."
+  ],
+  "expected": [
+    {
+      "text": "Ignacio Pastene",
+      "type": "PERSON"
+    },
+    {
+      "text": "Kälin",
+      "type": "PERSON"
+    },
+    {
+      "text": "Unia Schwyz",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Ignacio",
+      "type": "PERSON"
+    },
+    {
+      "text": "Confiserie Mythen",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Fässler",
+      "type": "PERSON"
+    },
+    {
+      "text": "02.12.2024",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 15,
+        "text": "Ignacio Pastene",
+        "type": "PERSON"
+      },
+      {
+        "start": 27,
+        "end": 32,
+        "text": "Kälin",
+        "type": "PERSON"
+      },
+      {
+        "start": 78,
+        "end": 83,
+        "text": "Kälin",
+        "type": "PERSON"
+      },
+      {
+        "start": 85,
+        "end": 96,
+        "text": "Unia Schwyz",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 108,
+        "end": 115,
+        "text": "Ignacio",
+        "type": "PERSON"
+      },
+      {
+        "start": 142,
+        "end": 157,
+        "text": "Ignacio Pastene",
+        "type": "PERSON"
+      },
+      {
+        "start": 189,
+        "end": 194,
+        "text": "Kälin",
+        "type": "PERSON"
+      },
+      {
+        "start": 196,
+        "end": 207,
+        "text": "Unia Schwyz",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 231,
+        "end": 248,
+        "text": "Confiserie Mythen",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 258,
+        "end": 273,
+        "text": "Ignacio Pastene",
+        "type": "PERSON"
+      },
+      {
+        "start": 286,
+        "end": 293,
+        "text": "Fässler",
+        "type": "PERSON"
+      },
+      {
+        "start": 306,
+        "end": 316,
+        "text": "02.12.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 322,
+        "end": 327,
+        "text": "Kälin",
+        "type": "PERSON"
+      },
+      {
+        "start": 329,
+        "end": 340,
+        "text": "Unia Schwyz",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

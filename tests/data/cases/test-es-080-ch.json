@@ -1,0 +1,83 @@
+{
+  "name": "test-es-080-ch",
+  "description": "Cleaner's message about colleague family employed off the books by subcontractor, Reinigung, Spanish. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "Mensaje de voz transcrito, 22/04/2025, de Edgar (apellido no dado):\n\n«Buenas, llamo por lo de la limpieza en el centro logístico de Härkingen. Ahí trabajamos para una empresa que se llama Gäu Reinigungsteam, pero el que nos paga es otro, un tal Petrit, que tiene su propia firma. A los Huamani, la familia que vive en mi edificio, el padre, la madre y el hijo mayor, los tiene a los tres sin papeles y les paga 15 francos la hora. Yo tengo permiso C, a mí me paga 22. Las horas de la noche nadie las paga extra. Yo quiero denunciar, pero que no salga mi nombre, por favor.»"
+  ],
+  "expected": [
+    {
+      "text": "22/04/2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Edgar",
+      "type": "PERSON"
+    },
+    {
+      "text": "Härkingen",
+      "type": "CITY"
+    },
+    {
+      "text": "Gäu Reinigungsteam",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Petrit",
+      "type": "PERSON"
+    },
+    {
+      "text": "Huamani",
+      "type": "FAMILY"
+    },
+    {
+      "text": "15 francos",
+      "type": "AMOUNT"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 27,
+        "end": 37,
+        "text": "22/04/2025",
+        "type": "DATE"
+      },
+      {
+        "start": 42,
+        "end": 47,
+        "text": "Edgar",
+        "type": "PERSON"
+      },
+      {
+        "start": 132,
+        "end": 141,
+        "text": "Härkingen",
+        "type": "CITY"
+      },
+      {
+        "start": 188,
+        "end": 206,
+        "text": "Gäu Reinigungsteam",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 245,
+        "end": 251,
+        "text": "Petrit",
+        "type": "PERSON"
+      },
+      {
+        "start": 286,
+        "end": 293,
+        "text": "Huamani",
+        "type": "FAMILY"
+      },
+      {
+        "start": 411,
+        "end": 421,
+        "text": "15 francos",
+        "type": "AMOUNT"
+      }
+    ]
+  ]
+}

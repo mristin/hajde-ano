@@ -1,0 +1,137 @@
+{
+  "name": "train-i-093",
+  "description": "Chat in Romanian and French between two cleaners about mould in their company flat in Carouge, Reinigung. Written by hand, all data is fictional.",
+  "documents": [
+    "Corina: Ai văzut? mucegaiul a ajuns și pe dulap 😩\nAlina S.: da. am făcut poze. madame Perrin de chez Swissbrill a dit \"aérez plus\" lol\nCorina: noi plătim 750 fr fiecare pt camera asta. la ASLOCA mi-au zis să trimitem scrisoare recomandată\nAlina S.: ok fac eu mâine, rue Ancienne 19 c'est bien l'adresse pour le bail?\nCorina: da, și pune data de când am anunțat prima dată, 3 noiembrie\nAlina S.: ok. Alina Stoica și Corina Munteanu, amândouă semnăm"
+  ],
+  "expected": [
+    {
+      "text": "Corina",
+      "type": "PERSON"
+    },
+    {
+      "text": "Alina S.",
+      "type": "PERSON"
+    },
+    {
+      "text": "Perrin",
+      "type": "PERSON"
+    },
+    {
+      "text": "Swissbrill",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "750 fr",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "ASLOCA",
+      "type": "ORG_ABBREVIATION"
+    },
+    {
+      "text": "rue Ancienne 19",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "3 noiembrie",
+      "type": "DATE"
+    },
+    {
+      "text": "Alina Stoica",
+      "type": "PERSON"
+    },
+    {
+      "text": "Corina Munteanu",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 6,
+        "text": "Corina",
+        "type": "PERSON"
+      },
+      {
+        "start": 50,
+        "end": 58,
+        "text": "Alina S.",
+        "type": "PERSON"
+      },
+      {
+        "start": 86,
+        "end": 92,
+        "text": "Perrin",
+        "type": "PERSON"
+      },
+      {
+        "start": 101,
+        "end": 111,
+        "text": "Swissbrill",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 135,
+        "end": 141,
+        "text": "Corina",
+        "type": "PERSON"
+      },
+      {
+        "start": 154,
+        "end": 160,
+        "text": "750 fr",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 188,
+        "end": 194,
+        "text": "ASLOCA",
+        "type": "ORG_ABBREVIATION"
+      },
+      {
+        "start": 239,
+        "end": 247,
+        "text": "Alina S.",
+        "type": "PERSON"
+      },
+      {
+        "start": 266,
+        "end": 281,
+        "text": "rue Ancienne 19",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 317,
+        "end": 323,
+        "text": "Corina",
+        "type": "PERSON"
+      },
+      {
+        "start": 373,
+        "end": 384,
+        "text": "3 noiembrie",
+        "type": "DATE"
+      },
+      {
+        "start": 385,
+        "end": 393,
+        "text": "Alina S.",
+        "type": "PERSON"
+      },
+      {
+        "start": 399,
+        "end": 411,
+        "text": "Alina Stoica",
+        "type": "PERSON"
+      },
+      {
+        "start": 415,
+        "end": 430,
+        "text": "Corina Munteanu",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}
