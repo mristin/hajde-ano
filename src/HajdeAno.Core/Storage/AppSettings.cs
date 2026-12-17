@@ -80,9 +80,10 @@ public sealed class AppSettings
     public void Save(string directory)
     {
         Directory.CreateDirectory(directory);
-        File.WriteAllText(
+        AtomicFile.Write(
             Path.Combine(directory, FileName),
-            JsonSerializer.Serialize(this, JsonOptions)
+            JsonSerializer.SerializeToUtf8Bytes(this, JsonOptions),
+            ownerOnly: true
         );
     }
 }

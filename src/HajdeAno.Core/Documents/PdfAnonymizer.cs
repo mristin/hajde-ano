@@ -106,6 +106,7 @@ public static class PdfAnonymizer
     /// <param name="Width">Width of the removed value along the line.</param>
     /// <param name="Scale">Horizontal scale in percent (Tz), set by <see cref="Layout"/>.</param>
     /// <param name="FontSize">Font size to write, set by <see cref="Layout"/>.</param>
+    /// <param name="Limit"></param>
     private sealed record PlaceholderPlan(
         string Text,
         double X,
@@ -114,7 +115,8 @@ public static class PdfAnonymizer
         double Size,
         double Width,
         double Scale = 100,
-        double FontSize = 0
+        double FontSize = 0,
+        double Limit = double.PositiveInfinity
     )
     {
         /// <summary>The placeholder as written: ASCII only, never anything raw.</summary>
@@ -228,7 +230,27 @@ public static class PdfAnonymizer
                     plan.Removed.Add(i);
                 }
 
-                if (first)
+                if (
+                    first
+                    && VerticalColumn(
+                        page,
+                        letters,
+                        r.Placeholder,
+                        angle,
+                        x0,
+                        x1,
+                        y,
+                        size,
+                        bottom,
+                        top
+                    )
+                        is { } vertical
+                )
+                {
+                    plan.Placeholders.Add(vertical);
+                    first = false;
+                }
+                else if (first)
                 {
                     var (px, py) = frame.ToPage(x0, y);
                     plan.Placeholders.Add(
@@ -472,6 +494,9 @@ public static class PdfAnonymizer
                 Math.Min(end, last.Barrier - columnMargin),
                 Math.Min(valueEnd, next - (0.02 * size))
             );
+            // Never beyond the limit of the placeholder (vertical text: the next text in its
+            // column, or the edge of the page).
+            end = Math.Min(end, Math.Max(last.Ph.Limit, valueEnd));
 
             // Natural layout: each at its value (or after the previous one), stretched over
             // its value if shorter.
@@ -578,6 +603,91 @@ public static class PdfAnonymizer
     {
         var (_, baseline) = area.ToFrame(l.StartBaseLine.X, l.StartBaseLine.Y);
         return baseline >= area.Y0 && baseline <= (area.Y0 + area.Y1) / 2;
+    }
+
+    /// <summary>
+    /// A placeholder running upwards, for a value that is a piece of vertical text which
+    /// the OCR read as a column of short horizontal pieces (e.g. a code printed along the
+    /// edge of the page): the value is narrow, other short pieces are stacked right above
+    /// or below it, and a horizontal placeholder would not fit before the edge of the page.
+    /// Null if the value is not such a piece.
+    /// </summary>
+    private static PlaceholderPlan? VerticalColumn(
+        Page page,
+        List<Letter> value,
+        string placeholder,
+        double angle,
+        double x0,
+        double x1,
+        double y,
+        double size,
+        double bottom,
+        double top
+    )
+    {
+        var width = x1 - x0;
+        var natural = HelveticaWidth(placeholder) / 1000 * size;
+        if (
+            Math.Abs(Math.IEEERemainder(angle, 2 * Math.PI)) > 10 * Math.PI / 180
+            || width <= 0
+            || width > 3 * size
+            || page.Width - x0 >= 0.6 * natural
+        )
+        {
+            return null;
+        }
+
+        // The pieces of the column: short horizontal text overlapping the value
+        // horizontally, on other lines close above or below.
+        var values = value.ToHashSet();
+        var stack = page
+            .Letters.Where(l =>
+                !values.Contains(l)
+                && !string.IsNullOrWhiteSpace(l.Value)
+                && Math.Abs(Math.IEEERemainder(PdfTextReader.AngleOf(l), 2 * Math.PI))
+                    < 10 * Math.PI / 180
+            )
+            .Where(l =>
+            {
+                var lx0 = Math.Min(l.StartBaseLine.X, l.EndBaseLine.X);
+                var lx1 = Math.Max(l.StartBaseLine.X, l.EndBaseLine.X);
+                var overlap = Math.Min(x1, lx1) - Math.Max(x0, lx0);
+                var dy = Math.Abs(l.StartBaseLine.Y - y);
+                return overlap > 0.5 * Math.Min(width, Math.Max(lx1 - lx0, 0.1 * size))
+                    && dy > 0.6 * size
+                    && dy < 2.5 * size;
+            })
+            .ToList();
+        if (stack.Count == 0)
+        {
+            return null;
+        }
+
+        // Upright in the column, as wide as the column allows; from the bottom of the value
+        // upwards, at most up to the next text in the column or the top of the column.
+        var fontSize = Math.Min(size, width / 0.72);
+        var center = (x0 + x1) / 2;
+        var limit = page
+            .Letters.Where(l =>
+                !values.Contains(l)
+                && !string.IsNullOrWhiteSpace(l.Value)
+                && l.BoundingBox.Bottom >= top - (0.05 * size)
+                && Math.Min(x1, l.BoundingBox.Right) - Math.Max(x0, l.BoundingBox.Left) > 0
+            )
+            .Select(l => l.BoundingBox.Bottom - (0.1 * fontSize))
+            .DefaultIfEmpty(page.Height)
+            .Min();
+        // Not beyond the column either: the OCR may have missed printed text above it.
+        limit = Math.Min(limit, Math.Max(top, stack.Max(l => l.BoundingBox.Top)));
+        return new PlaceholderPlan(
+            placeholder,
+            center + (0.36 * fontSize),
+            bottom,
+            Math.PI / 2,
+            fontSize,
+            top - bottom,
+            Limit: Math.Max(limit, top)
+        );
     }
 
     /// <summary>

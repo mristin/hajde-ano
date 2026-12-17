@@ -56,6 +56,97 @@ public sealed class CaseFile
     public List<CaseDocument> Documents { get; set; } = [];
 
     public CaseDictionary Dictionary { get; set; } = new();
+
+    /// <summary>
+    /// The review in progress (saved automatically), so that it survives closing the
+    /// program; null if there is none. Holds the same kind of data as the dictionary.
+    /// </summary>
+    public SavedReview? Review { get; set; }
+}
+
+/// <summary>A review in progress: the detections and decisions of each document.</summary>
+public sealed class SavedReview
+{
+    /// <summary>The dictionary of the review (the case dictionary plus what it found).</summary>
+    public CaseDictionary Dictionary { get; set; } = new();
+
+    /// <summary>Ids of the entities that were in the case dictionary before the review.</summary>
+    public List<string> Preexisting { get; set; } = [];
+
+    /// <summary>Whether the review was exported at least once (counted in the case).</summary>
+    public bool Exported { get; set; }
+
+    /// <summary>Whether there are decisions that were not exported yet.</summary>
+    public bool HasUnexportedDecisions { get; set; }
+
+    public List<SavedReviewDocument> Documents { get; set; } = [];
+}
+
+/// <summary>The detections of one document of a review.</summary>
+public sealed class SavedReviewDocument
+{
+    public string DocumentId { get; set; } = "";
+
+    /// <summary>
+    /// SHA-256 of the text the detections refer to: if the document changed since, the
+    /// review no longer fits it and is not restored.
+    /// </summary>
+    public string TextHash { get; set; } = "";
+
+    public List<SavedDetection> Detections { get; set; } = [];
+
+    /// <summary>Warnings of the detection (without private content).</summary>
+    public List<string> Warnings { get; set; } = [];
+
+    /// <summary>The hash of a text as stored in <see cref="TextHash"/>.</summary>
+    public static string HashOf(string text) =>
+        Convert.ToHexString(SHA256.HashData(Encoding.UTF8.GetBytes(text)));
+}
+
+/// <summary>A stored <see cref="Detection"/>.</summary>
+public sealed class SavedDetection
+{
+    public int Start { get; set; }
+
+    public string Text { get; set; } = "";
+
+    public Category Category { get; set; }
+
+    public DetectionSource Source { get; set; }
+
+    public bool NeedsReview { get; set; }
+
+    public string? Note { get; set; }
+
+    public string? Placeholder { get; set; }
+
+    public string? EntityId { get; set; }
+
+    public ReviewStatus Status { get; set; }
+
+    public static SavedDetection From(Detection d) =>
+        new()
+        {
+            Start = d.Start,
+            Text = d.Text,
+            Category = d.Category,
+            Source = d.Source,
+            NeedsReview = d.NeedsReview,
+            Note = d.Note,
+            Placeholder = d.Placeholder,
+            EntityId = d.EntityId,
+            Status = d.Status,
+        };
+
+    public Detection ToDetection() =>
+        new(Start, Text, Category, Source)
+        {
+            NeedsReview = NeedsReview,
+            Note = Note,
+            Placeholder = Placeholder,
+            EntityId = EntityId,
+            Status = Status,
+        };
 }
 
 /// <summary>The folder is not a Hajde Ano session or the session file is damaged.</summary>
@@ -587,8 +678,14 @@ public sealed class Session : IDisposable
     {
         foreach (
             var path in System
-                .IO.Directory.EnumerateFiles(CasesDir, "*.tmp", SearchOption.AllDirectories)
-                .Concat(System.IO.Directory.EnumerateFiles(Directory, "*.tmp"))
+                .IO.Directory.EnumerateFiles(
+                    CasesDir,
+                    "*" + AtomicFile.TemporarySuffix,
+                    SearchOption.AllDirectories
+                )
+                .Concat(
+                    System.IO.Directory.EnumerateFiles(Directory, "*" + AtomicFile.TemporarySuffix)
+                )
         )
         {
             File.Delete(path);
@@ -611,32 +708,11 @@ public sealed class Session : IDisposable
     }
 
     /// <summary>
-    /// Write via a temporary file in the same directory, flush it to the disk and rename it
-    /// over the target, so that a crash leaves either the old or the new file, never a mix.
-    /// Files are readable by the user only (on Linux and macOS).
+    /// Write atomically (see <see cref="AtomicFile"/>), readable by the user only (on Linux
+    /// and macOS).
     /// </summary>
-    private static void AtomicWrite(string path, byte[] data)
-    {
-        var tmp = path + ".tmp";
-        var options = new FileStreamOptions
-        {
-            Mode = FileMode.Create,
-            Access = FileAccess.Write,
-            Share = FileShare.None,
-        };
-        if (!OperatingSystem.IsWindows())
-        {
-            options.UnixCreateMode = UnixFileMode.UserRead | UnixFileMode.UserWrite;
-        }
-
-        using (var fs = new FileStream(tmp, options))
-        {
-            fs.Write(data);
-            fs.Flush(true);
-        }
-
-        File.Move(tmp, path, overwrite: true);
-    }
+    private static void AtomicWrite(string path, byte[] data) =>
+        AtomicFile.Write(path, data, ownerOnly: true);
 
     /// <summary>Forget the key (zeroed in memory).</summary>
     public void Dispose()

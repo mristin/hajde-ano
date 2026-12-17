@@ -64,12 +64,15 @@ public sealed class ConcurrencyTests : IDisposable
             Hold = true;
         }
 
+        public int Calls { get; private set; }
+
         public async Task<string> ExtractRawAsync(
             string text,
             IProgress<InferenceProgress>? progress,
             CancellationToken cancellationToken
         )
         {
+            Calls++;
             Started.TrySetResult();
             if (Hold)
             {
@@ -439,6 +442,76 @@ public sealed class ConcurrencyTests : IDisposable
                 await input.DetectCommand.ExecuteAsync(null);
                 Assert.DoesNotContain("lost", input.ConfirmQuestion, StringComparison.Ordinal);
                 input.CancelConfirmCommand.Execute(null);
+                return true;
+            },
+            CancellationToken.None
+        );
+    }
+
+    [Fact]
+    public async Task The_review_is_saved_automatically_and_restored_without_detecting_again()
+    {
+        using var session = HeadlessUnitTestSession.StartNew(typeof(TestAppBuilder));
+        await session.Dispatch(
+            async () =>
+            {
+                using var f = await CaseAsync();
+                f.Extractor.Release();
+                await f.Input.DetectCommand.ExecuteAsync(null);
+                var review = f.Review;
+                var sessionDir = Path.Combine(_root, "session");
+
+                // Decide: keep one name, remove one occurrence of another.
+                review.Groups.Single(g => g.Text == Names[1]).IsKept = true;
+                var zora = review.Groups.Single(g => g.Text == Names[0]);
+                review.RemoveOccurrence(zora.Detections[^1]);
+
+                // Saved by the timer, without closing anything (as before a crash).
+                await Until(f.Window, () =>
+                {
+                    using var other = Session.Open(sessionDir);
+                    var saved = Assert.Single(other.LoadAll().Cases).Review;
+                    return saved is not null
+                        && saved.HasUnexportedDecisions
+                        && saved
+                            .Documents.SelectMany(d => d.Detections)
+                            .Count(d => d.Text == Names[0]) == 1;
+                });
+
+                // Close the session and open it again: the review is back, not detected again.
+                var calls = f.Extractor.Calls;
+                f.Workspace.CloseSessionCommand.Execute(null);
+                var main = (MainWindowViewModel)f.Window.DataContext!;
+                var workspace = await TestSession.OpenAsync(main, sessionDir);
+                var restored = workspace.Review;
+                Assert.Equal(calls, f.Extractor.Calls);
+                Assert.Equal("The review of the case was restored.", workspace.Status);
+                Assert.Equal(2, restored.Documents.Count);
+                Assert.True(restored.Groups.Single(g => g.Text == Names[1]).IsKept);
+                Assert.Equal(1, restored.Groups.Single(g => g.Text == Names[0]).Count);
+                Assert.True(restored.HasUnexportedDecisions);
+                Assert.Contains(
+                    Names[1],
+                    restored
+                        .Documents.Select(d => d.AnonymizedText)
+                        .First(t => t.Contains(Names[1], StringComparison.Ordinal)),
+                    StringComparison.Ordinal
+                );
+
+                // A changed document does not fit the saved review: it is not restored.
+                workspace.Input.SelectedDocument = workspace.Input.Documents.First(d => !d.IsPdf);
+                workspace.Input.Text += " Nachtrag.";
+                workspace.CloseSessionCommand.Execute(null);
+                workspace = await TestSession.OpenAsync(main, sessionDir);
+                Assert.Empty(workspace.Review.Documents);
+                Assert.Contains(
+                    "detect the private information again",
+                    workspace.Status,
+                    StringComparison.Ordinal
+                );
+                Assert.Empty(
+                    Directory.EnumerateFiles(sessionDir, "*.tmp", SearchOption.AllDirectories)
+                );
                 return true;
             },
             CancellationToken.None

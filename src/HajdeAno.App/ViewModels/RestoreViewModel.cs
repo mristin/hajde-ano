@@ -4,6 +4,7 @@ using CommunityToolkit.Mvvm.Input;
 using HajdeAno.App.Controls;
 using HajdeAno.Core;
 using HajdeAno.Core.Documents;
+using HajdeAno.Core.Storage;
 
 namespace HajdeAno.App.ViewModels;
 
@@ -135,7 +136,7 @@ public sealed partial class RestoreViewModel(WorkspaceViewModel workspace) : Vie
         {
             using var output = new MemoryStream();
             WordRestorer.Restore(new MemoryStream(_word), output, current.Dictionary);
-            await File.WriteAllBytesAsync(path, output.ToArray());
+            await AtomicFile.WriteAsync(path, output.ToArray(), ownerOnly: false);
             Message =
                 Issues.Count > 0
                     ? "Restored Word document saved. Note: some placeholders could not be restored."

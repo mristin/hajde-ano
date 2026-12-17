@@ -158,13 +158,8 @@
             <DockPanel Grid.Column="2">
                 <DockPanel DockPanel.Dock="Top" Margin="0,0,0,4" IsVisible="{Binding IsReadOnly}">
                     <StackPanel DockPanel.Dock="Right" Orientation="Horizontal" Spacing="4">
+                        <RadioButton Content="Pages" IsChecked="{Binding ShowPages}" />
                         <RadioButton
-                            GroupName="InputView"
-                            Content="Pages"
-                            IsChecked="{Binding ShowPages}"
-                        />
-                        <RadioButton
-                            GroupName="InputView"
                             Content="Text"
                             IsChecked="{Binding ShowAsText}"
                             ToolTip.Tip="Show the text read from the PDF: this is what is checked for private information."

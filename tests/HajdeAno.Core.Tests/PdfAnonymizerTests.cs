@@ -859,6 +859,55 @@ public sealed class PdfAnonymizerTests
     }
 
     [Fact]
+    public void Vertical_text_read_by_ocr_as_a_column_of_pieces_gets_upright_placeholders()
+    {
+        // A code printed upwards along the right edge; the OCR made short horizontal
+        // pieces of it, stacked from top to bottom.
+        var pdf = Document(
+            Secret,
+            "BT /F1 10 Tf 72 700 Td (Ein Brief.) Tj ET\n"
+                + "BT /F1 6 Tf 582 140 Td (QG) Tj ET\n"
+                + "BT /F1 6 Tf 582 130 Td (16) Tj ET\n"
+                + "BT /F1 6 Tf 582 120 Td (30) Tj ET\n"
+                + "BT /F1 6 Tf 582 110 Td (9S) Tj ET"
+        );
+
+        var (output, _) = Anonymize(pdf, ("16", "[PHONE_1]"), ("30", "[PHONE_2]"));
+
+        var text = PdfTextReader.Read(output).Text;
+        Assert.Contains("[PHONE_1]", text, StringComparison.Ordinal);
+        Assert.Contains("[PHONE_2]", text, StringComparison.Ordinal);
+        var margin = Letters(output).Where(l => l.StartBaseLine.X > 500).ToList();
+        var placed = margin.Where(l => PdfTextReader.AngleOf(l) > 1).ToList();
+        Assert.Equal("QG9S", string.Concat(margin.Except(placed).Select(l => l.Value)));
+        Assert.Equal(18, placed.Count);
+        Assert.All(placed, l =>
+        {
+            // Upright (running upwards), in the column, on the page.
+            Assert.Equal(Math.PI / 2, PdfTextReader.AngleOf(l), 0.05);
+            Assert.InRange(l.StartBaseLine.X, 582, 595);
+            Assert.InRange(l.BoundingBox.Left, 580, 595);
+        });
+        // Each between its value and the next piece above: under "QG" (y = 140).
+        Assert.All(placed, l => Assert.InRange(l.EndBaseLine.Y, 118, 140));
+        Assert.Contains("QG", text, StringComparison.Ordinal);
+        Assert.Contains("9S", text, StringComparison.Ordinal);
+    }
+
+    [Fact]
+    public void A_short_value_near_the_edge_without_a_column_stays_horizontal()
+    {
+        var pdf = Document(Secret, "BT /F1 6 Tf 72 130 Td (Telefon) Tj 510 0 Td (16) Tj ET");
+
+        var (output, _) = Anonymize(pdf, ("16", "[PHONE_1]"));
+
+        Assert.Equal("Telefon [PHONE_1]", PdfTextReader.Read(output).Text);
+        Assert.All(Letters(output).Where(l => l.Value == "["), l =>
+            Assert.Equal(0, PdfTextReader.AngleOf(l), 0.01)
+        );
+    }
+
+    [Fact]
     public void Placeholders_fit_into_tight_table_cells()
     {
         // Cells 40 points apart: "Mia" in the first one, a kept value in the next.

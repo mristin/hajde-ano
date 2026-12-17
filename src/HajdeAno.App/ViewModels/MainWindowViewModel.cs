@@ -34,6 +34,7 @@ public sealed partial class MainWindowViewModel : ViewModelBase
         if (Current is WorkspaceViewModel workspace)
         {
             workspace.Input.FlushDraft();
+            workspace.Review.FlushReview();
         }
     }
 

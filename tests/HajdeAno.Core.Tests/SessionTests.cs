@@ -363,4 +363,135 @@ public sealed class SessionTests : IDisposable
         Assert.Throws<ArgumentException>(() => session.SaveDocumentData("case1", "../x", [1]));
         Assert.Throws<ArgumentException>(() => session.LoadDocumentData("../x", "doc"));
     }
+
+    [Theory]
+    [InlineData(false)]
+    [InlineData(true)]
+    public void A_saved_review_round_trips(bool encrypted)
+    {
+        var session = encrypted ? Session.Create(_dir, Password, Iterations) : Session.Create(_dir);
+        var c = SampleCase();
+        var text = c.Documents[0].Text!;
+        var detection = new Detection(10, "Zora Blumenthal", Category.Person, DetectionSource.Llm)
+        {
+            Placeholder = "[PERSON_2]",
+            EntityId = "PERSON_2",
+            Status = ReviewStatus.Rejected,
+            NeedsReview = true,
+            Note = "similar",
+        };
+        c.Review = new SavedReview
+        {
+            Dictionary = c.Dictionary.Clone(),
+            Preexisting = ["PERSON_1"],
+            Exported = true,
+            HasUnexportedDecisions = true,
+            Documents =
+            [
+                new SavedReviewDocument
+                {
+                    DocumentId = c.Documents[0].Id,
+                    TextHash = SavedReviewDocument.HashOf(text),
+                    Detections = [SavedDetection.From(detection)],
+                    Warnings = ["a warning"],
+                },
+            ],
+        };
+        session.Save(c);
+
+        var reopened = encrypted ? Session.Open(_dir, Password) : Session.Open(_dir);
+        var review = Assert.Single(reopened.LoadAll().Cases).Review!;
+        Assert.True(review.Exported);
+        Assert.True(review.HasUnexportedDecisions);
+        Assert.Equal(["PERSON_1"], review.Preexisting);
+        Assert.Equal("Anna", review.Dictionary.Resolve("PERSON_1_FIRST"));
+        var document = Assert.Single(review.Documents);
+        Assert.Equal(SavedReviewDocument.HashOf(text), document.TextHash);
+        Assert.Equal(["a warning"], document.Warnings);
+        var d = Assert.Single(document.Detections).ToDetection();
+        Assert.Equal(
+            (
+                10,
+                "Zora Blumenthal",
+                Category.Person,
+                DetectionSource.Llm,
+                "[PERSON_2]",
+                "PERSON_2",
+                ReviewStatus.Rejected,
+                true,
+                "similar"
+            ),
+            (
+                d.Start,
+                d.Text,
+                d.Category,
+                d.Source,
+                d.Placeholder,
+                d.EntityId,
+                d.Status,
+                d.NeedsReview,
+                d.Note
+            )
+        );
+        if (encrypted)
+        {
+            var bytes = File.ReadAllBytes(
+                Assert.Single(Directory.GetFiles(Path.Combine(_dir, "cases")))
+            );
+            Assert.DoesNotContain(
+                "Blumenthal",
+                Encoding.UTF8.GetString(bytes),
+                StringComparison.Ordinal
+            );
+        }
+    }
+
+    [Fact]
+    public void An_atomic_write_replaces_the_whole_file_or_nothing()
+    {
+        Directory.CreateDirectory(_dir);
+        var path = Path.Combine(_dir, "file.json");
+        AtomicFile.Write(path, "old"u8.ToArray(), ownerOnly: true);
+        AtomicFile.Write(path, "new"u8.ToArray(), ownerOnly: true);
+        Assert.Equal("new", File.ReadAllText(path));
+
+        // Not allowed to overwrite: fails and leaves the file as it was.
+        Assert.Throws<IOException>(() =>
+            AtomicFile.Write(path, "other"u8.ToArray(), ownerOnly: false, overwrite: false)
+        );
+        Assert.Equal("new", File.ReadAllText(path));
+
+        // The target cannot be replaced (it is a folder): fails, nothing is left over.
+        var folder = Path.Combine(_dir, "folder");
+        Directory.CreateDirectory(folder);
+        Assert.ThrowsAny<IOException>(() =>
+            AtomicFile.Write(folder, "x"u8.ToArray(), ownerOnly: true)
+        );
+        Assert.Equal(["file.json"], Directory.GetFiles(_dir).Select(Path.GetFileName));
+        if (!OperatingSystem.IsWindows())
+        {
+            Assert.Equal(
+                UnixFileMode.UserRead | UnixFileMode.UserWrite,
+                File.GetUnixFileMode(path)
+            );
+        }
+    }
+
+    [Fact]
+    public void Temporary_files_of_an_interrupted_save_are_removed_and_the_case_is_intact()
+    {
+        var session = Session.Create(_dir);
+        var c = SampleCase();
+        session.Save(c);
+
+        // A save interrupted before the rename leaves a (partial) temporary file only.
+        var casePath = Assert.Single(Directory.GetFiles(Path.Combine(_dir, "cases")));
+        File.WriteAllText($"{casePath}.0123456789abcdef0123456789abcdef.tmp", "{ \"name\": \"half");
+
+        var reopened = Session.Open(_dir);
+        var (cases, unreadable) = reopened.LoadAll();
+        Assert.Equal(0, unreadable);
+        Assert.Equal("Fall Muster-Testperson", Assert.Single(cases).Name);
+        Assert.Equal([casePath], Directory.GetFiles(Path.Combine(_dir, "cases")));
+    }
 }

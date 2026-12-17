@@ -43,6 +43,7 @@ No private text, name or mapping ever leaves your computer.
    A PDF is shown as pages: the detected names are marked on the original, and next to it you see the anonymized PDF exactly as it will be saved, with the placeholders marked (switch to *Text* to select something by hand).
    Double-click an entity in the list to jump to its first occurrence, and use ‹ › to go to the previous or next one; *‹ Previous* and *Next ›* above the list go through the entities that still need a decision.
    Right-click a mark on a PDF page to *Copy* its text or *Remove* that one occurrence (it then stays as it is there, while the entity's other occurrences keep their decision).
+   The review is saved with the case as you go: when you open the case again (even after a crash), it is back without detecting again.
    To anonymize something that was not found, select it in the text or drag over it on the PDF page (the selection snaps to whole words), choose the category and click *Anonymize selection*.
    Detecting again replaces the review; the app asks first, because decisions reach the case only when you copy or save the anonymized text.
    The colours are the same in the text, on the PDF pages and on the entity cards: green will be anonymized, orange is uncertain and must be decided (choose *Anonymize* or *Keep in clear*, or change the category), and what is kept in clear has no fill.

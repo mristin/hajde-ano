@@ -77,7 +77,7 @@ flowchart LR
 
 | Data | Location | Protection |
 |---|---|---|
-| Case name, entity dictionary (original values ↔ placeholders), terms marked as not sensitive, the list of documents with the texts of the text documents | Encrypted session: `<session folder>/cases/<case id>.case` | AES-256-GCM with a key derived from the password. The case id is authenticated as associated data, so case files can't be swapped. The file name is the random case id and reveals nothing |
+| Case name, entity dictionary (original values ↔ placeholders), terms marked as not sensitive, the list of documents with the texts of the text documents, the review in progress (the detected values and the decisions) | Encrypted session: `<session folder>/cases/<case id>.case` | AES-256-GCM with a key derived from the password. The case id is authenticated as associated data, so case files can't be swapped. The file name is the random case id and reveals nothing |
 | The same | Unencrypted session: `<session folder>/cases/<case id>.json` | **None** (plain JSON) |
 | The original PDFs of a case | Encrypted session: `<session folder>/cases/<case id>/<document id>.pdf.enc` | AES-256-GCM with the same key; case id and document id are authenticated as associated data. The file names are random ids |
 | The same | Unencrypted session: `<session folder>/cases/<case id>/<document id>.pdf` | **None** |

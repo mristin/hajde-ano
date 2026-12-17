@@ -754,6 +754,14 @@ Known limitations, stated in the README: text drawn as vector outlines (no glyph
 text in images that the OCR layer does not cover are not detected; vertical writing is
 not supported; JBIG2 and JPEG 2000 images under a removed area are refused.
 
+**Vertical text in OCR layers.** OCR often fails on text printed upwards (e.g. a code
+along the edge of the page) and stores it as a column of short horizontal pieces. A
+replaced value that is such a piece (narrow, other short pieces stacked right above or
+below, no room for a horizontal placeholder before the edge of the page) gets an upright
+placeholder running upwards, as wide as the column, limited to the column and to the next
+text in it. Printed text that the OCR did not see at all is not in the text layer and
+cannot be found.
+
 ## Storage
 
 The documents of a case are stored in the session folder, next to the case file:
@@ -766,6 +774,21 @@ The documents of a case are stored in the session folder, next to the case file:
   document or the case deletes its files.
 
 The extracted text of a PDF is not stored; it is recomputed from the PDF.
+
+The **review in progress** is saved in the case file as well (`review`): the review's
+dictionary, the ids of the entities that existed before it, whether it was exported,
+and per document its id, the SHA-256 of the text the detections refer to, the
+detections with their decisions, and the warnings. It is saved about a second after each
+change, right after a detection, when the case is switched, and when the session or the
+program is closed. Opening a case restores it, so that nothing has to be detected again;
+if a document changed since (another hash, another list of documents), the review does
+not fit any more and the user is asked to detect again.
+
+Every file is written **atomically** (`AtomicFile`): into a temporary file with a unique
+name next to the target, flushed to the disk, then renamed over the target. A crash, a
+full disk or a second window leaves the old or the new file, never a mix. Left-over
+temporary files are removed when the session is opened. The same goes for the settings
+and the exports (an export into a folder never overwrites a file).
 
 ## GUI
 

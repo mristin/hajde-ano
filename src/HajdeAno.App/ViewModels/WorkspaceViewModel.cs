@@ -118,6 +118,10 @@ public sealed partial class WorkspaceViewModel : ViewModelBase
         Review.Clear();
         Restore.Clear();
         Entities.Reload();
+        if (Input.RestoreReview() is { } restored)
+        {
+            Status = restored;
+        }
     }
 
     public void ReloadCases(string? selectId = null)
@@ -130,6 +134,7 @@ public sealed partial class WorkspaceViewModel : ViewModelBase
 
         // The case objects are re-read from disk below; persist the draft first.
         Input.FlushDraft();
+        Review.FlushReview();
 
         var loaded = session.LoadAll();
         var cases = loaded.Cases;
@@ -196,6 +201,7 @@ public sealed partial class WorkspaceViewModel : ViewModelBase
         }
 
         Input.ForgetDraft();
+        Review.ForgetSaved();
         Services.Session!.Delete(SelectedCase!.File.Id);
         IsConfirmingDelete = false;
         ReloadCases();

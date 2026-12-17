@@ -5,6 +5,7 @@ using System.Text.Json;
 using HajdeAno.Core;
 using HajdeAno.Core.Documents;
 using HajdeAno.Core.Llm;
+using HajdeAno.Core.Storage;
 using HajdeAno.Ner;
 
 namespace HajdeAno.Cli;
@@ -326,12 +327,16 @@ internal static class Program
             );
             if (document.Pdf is null)
             {
-                await File.WriteAllTextAsync(name, result.AnonymizedText);
+                AtomicFile.Write(
+                    name,
+                    Encoding.UTF8.GetBytes(result.AnonymizedText),
+                    ownerOnly: false
+                );
             }
             else
             {
                 var pdf = PdfAnonymizer.Anonymize(document.Pdf, result.Detections);
-                await File.WriteAllBytesAsync(name, pdf.Pdf);
+                AtomicFile.Write(name, pdf.Pdf, ownerOnly: false);
             }
 
             Console.Error.WriteLine($"{document.Path} -> {name}");
@@ -365,9 +370,7 @@ internal static class Program
 
     private static void WriteDictionary(string path, CaseDictionary dictionary)
     {
-        var tmp = path + ".tmp";
-        File.WriteAllText(tmp, dictionary.ToJson());
-        File.Move(tmp, path, overwrite: true);
+        AtomicFile.Write(path, Encoding.UTF8.GetBytes(dictionary.ToJson()), ownerOnly: true);
     }
 
     private static async Task<int> EvaluateAsync(Options o)
@@ -394,7 +397,7 @@ internal static class Program
         Console.WriteLine(report);
         if (o.Get("--report") is { } reportPath)
         {
-            await File.WriteAllTextAsync(reportPath, report);
+            AtomicFile.Write(reportPath, Encoding.UTF8.GetBytes(report), ownerOnly: false);
         }
 
         return 0;

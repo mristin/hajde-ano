@@ -734,7 +734,11 @@ public sealed partial class InputViewModel : ViewModelBase, IDisposable
 
         try
         {
-            await File.WriteAllTextAsync(path, Text);
+            await AtomicFile.WriteAsync(
+                path,
+                System.Text.Encoding.UTF8.GetBytes(Text),
+                ownerOnly: false
+            );
             Error = null;
             DraftStatus = "Exported to the file.";
         }
@@ -766,23 +770,19 @@ public sealed partial class InputViewModel : ViewModelBase, IDisposable
         }
 
         ConfirmQuestion = review.HasUnexportedDecisions
-            ? "Detect again? The current review is replaced, and the decisions you made since the last export are lost (they are saved to the case only when you copy or save the anonymized text)."
-            : "Detect again? The current review is replaced by a new one (what you exported is saved in the case).";
+            ? "Detect again? The current review is replaced, and the decisions you made since the last export are lost (they go into the case dictionary only when you copy or save the anonymized text)."
+            : "Detect again? The current review is replaced by a new one (what you exported is in the case dictionary).";
         _confirmedAction = RunDetectionAsync;
         return Task.CompletedTask;
     }
 
-    private async Task RunDetectionAsync()
+    /// <summary>
+    /// The documents to review: those with text, PDFs read. Null (with the reason) if
+    /// there are none or a PDF cannot be read.
+    /// </summary>
+    private List<ReviewDocumentViewModel>? ReviewDocuments(out string? error)
     {
-        var caseFile = _workspace.CurrentCase;
-        if (caseFile is null)
-        {
-            Error = "Create or select a case first.";
-            return;
-        }
-
-        FlushDraft();
-        Error = null;
+        error = null;
         var documents = new List<ReviewDocumentViewModel>();
         foreach (var item in Documents)
         {
@@ -791,8 +791,8 @@ public sealed partial class InputViewModel : ViewModelBase, IDisposable
                 EnsurePdfLoaded(item);
                 if (item.LoadError is not null)
                 {
-                    Error = $"\"{item.Name}\": {item.LoadError}";
-                    return;
+                    error = $"\"{item.Name}\": {item.LoadError}";
+                    return null;
                 }
             }
 
@@ -806,8 +806,52 @@ public sealed partial class InputViewModel : ViewModelBase, IDisposable
 
         if (documents.Count == 0)
         {
-            Error =
+            error =
                 "There is no text to check: the documents are empty (a scanned PDF needs OCR first).";
+            return null;
+        }
+
+        return documents;
+    }
+
+    /// <summary>
+    /// Restore the saved review of the case (no new detection needed), if it still fits
+    /// the documents. Returns a message for the user, or null if there was no review.
+    /// </summary>
+    public string? RestoreReview()
+    {
+        if (_draftCase?.Review is null)
+        {
+            return null;
+        }
+
+        var documents = ReviewDocuments(out _);
+        return
+            documents is not null
+            && _workspace.Review.Restore(
+                _draftCase,
+                documents,
+                _workspace.Services.Settings.ToOptions()
+            )
+            ? "The review of the case was restored."
+            : "The documents changed since the last review: detect the private information again.";
+    }
+
+    private async Task RunDetectionAsync()
+    {
+        var caseFile = _workspace.CurrentCase;
+        if (caseFile is null)
+        {
+            Error = "Create or select a case first.";
+            return;
+        }
+
+        FlushDraft();
+        Error = null;
+        var documents = ReviewDocuments(out var error);
+        if (documents is null)
+        {
+            Error = error;
             return;
         }
 
@@ -858,7 +902,8 @@ public sealed partial class InputViewModel : ViewModelBase, IDisposable
                     Dispatcher.UIThread.Post(() =>
                     {
                         Interlocked.Exchange(ref pending, 0);
-                        if (latest is { } l)
+                        // Not after the end: a late report must not replace "Cancelled.".
+                        if (latest is { } l && _cts is { IsCancellationRequested: false })
                         {
                             SetProgress(l.Message, l.Fraction);
                         }
@@ -893,6 +938,9 @@ public sealed partial class InputViewModel : ViewModelBase, IDisposable
                 preexisting,
                 anonymizer.Options
             );
+
+            // A detection takes long: keep its result right away.
+            _workspace.Review.FlushReview();
             _workspace.SelectedTab = WorkspaceViewModel.ReviewTab;
             var total = _stopwatch.Elapsed;
             _workspace.Status =

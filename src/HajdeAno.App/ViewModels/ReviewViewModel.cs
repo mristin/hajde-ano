@@ -788,6 +788,8 @@ public sealed partial class ReviewViewModel(WorkspaceViewModel workspace) : View
 
     public void Clear()
     {
+        FlushReview();
+        _caseFile = null;
         _caseId = null;
         _working = null;
         SelectedDocument = null;
@@ -808,6 +810,155 @@ public sealed partial class ReviewViewModel(WorkspaceViewModel workspace) : View
 
     /// <summary>Case the reviewed detections belong to.</summary>
     private string? _caseId;
+
+    /// <summary>The case file the review is saved into (see <see cref="FlushReview"/>).</summary>
+    private CaseFile? _caseFile;
+
+    /// <summary>The review changed since it was last saved.</summary>
+    private bool _unsaved;
+
+    /// <summary>Set while a review is loaded: nothing to save yet.</summary>
+    private bool _loading;
+
+    /// <summary>How long after a change the review is saved (changes come in bursts).</summary>
+    public static readonly TimeSpan AutosaveDelay = TimeSpan.FromSeconds(1);
+
+    private DispatcherTimer? _autosave;
+
+    /// <summary>Save the review soon (after <see cref="AutosaveDelay"/>).</summary>
+    private void ScheduleSave()
+    {
+        if (_loading || _caseFile is null || _working is null)
+        {
+            return;
+        }
+
+        _unsaved = true;
+        if (_autosave is null)
+        {
+            _autosave = new DispatcherTimer { Interval = AutosaveDelay };
+            _autosave.Tick += (_, _) => FlushReview();
+        }
+
+        _autosave.Stop();
+        _autosave.Start();
+    }
+
+    /// <summary>
+    /// Save the review into its case file now, if it changed. The case file is replaced
+    /// atomically, so a crash leaves the previous or the new review, never a damaged file.
+    /// Errors are reported, never thrown (this also runs when the window closes).
+    /// </summary>
+    public void FlushReview()
+    {
+        _autosave?.Stop();
+        var session = workspace.Services.Session;
+        if (!_unsaved || _caseFile is not { } caseFile || _working is null || session is null)
+        {
+            return;
+        }
+
+        // Never write a deleted case back.
+        if (!session.Contains(caseFile.Id))
+        {
+            _unsaved = false;
+            return;
+        }
+
+        var previous = caseFile.Review;
+        caseFile.Review = ToSaved();
+        try
+        {
+            session.Save(caseFile);
+            _unsaved = false;
+        }
+        catch (Exception e) when (e is IOException or UnauthorizedAccessException)
+        {
+            caseFile.Review = previous;
+            Message =
+                $"Could not save the review ({e.GetType().Name}); retrying on the next change.";
+        }
+    }
+
+    /// <summary>Forget the review without saving it (before its case is deleted).</summary>
+    public void ForgetSaved()
+    {
+        _autosave?.Stop();
+        _unsaved = false;
+        _caseFile = null;
+    }
+
+    private SavedReview ToSaved() =>
+        new()
+        {
+            Dictionary = _working!.Clone(),
+            Preexisting = [.. _preexisting],
+            Exported = _committed,
+            HasUnexportedDecisions = HasUnexportedDecisions,
+            Documents =
+            [
+                .. Documents.Select(d => new SavedReviewDocument
+                {
+                    DocumentId = d.Document.Id,
+                    TextHash = SavedReviewDocument.HashOf(d.Text),
+                    Detections = [.. d.Detections.Select(SavedDetection.From)],
+                    Warnings = [.. d.Warnings],
+                }),
+            ],
+        };
+
+    /// <summary>
+    /// Restore the saved review of a case for its documents. Returns false (and restores
+    /// nothing) if the documents changed since: the detections would not fit them.
+    /// </summary>
+    public bool Restore(
+        CaseFile caseFile,
+        IReadOnlyList<ReviewDocumentViewModel> documents,
+        AnonymizationOptions options
+    )
+    {
+        if (
+            caseFile.Review is not { } saved
+            || saved.Documents.Count != documents.Count
+            || saved
+                .Documents.Zip(documents)
+                .Any(x =>
+                    x.First.DocumentId != x.Second.Document.Id
+                    || x.First.TextHash != SavedReviewDocument.HashOf(x.Second.Text)
+                    || x.First.Detections.Any(d =>
+                        d.Start < 0
+                        || d.Text.Length == 0
+                        || d.Start + d.Text.Length > x.Second.Text.Length
+                        || string.CompareOrdinal(x.Second.Text, d.Start, d.Text, 0, d.Text.Length)
+                            != 0
+                    )
+                )
+        )
+        {
+            return false;
+        }
+
+        foreach (var (document, savedDocument) in documents.Zip(saved.Documents))
+        {
+            document.Detections = [.. savedDocument.Detections.Select(d => d.ToDetection())];
+            document.Warnings.Clear();
+            document.Warnings.AddRange(savedDocument.Warnings);
+        }
+
+        _loading = true;
+        try
+        {
+            Load(caseFile.Id, documents, saved.Dictionary.Clone(), [.. saved.Preexisting], options);
+            _committed = saved.Exported;
+            HasUnexportedDecisions = saved.HasUnexportedDecisions;
+        }
+        finally
+        {
+            _loading = false;
+        }
+
+        return true;
+    }
 
     /// <summary>Review a single text (a case with one text document).</summary>
     public void Load(
@@ -837,7 +988,9 @@ public sealed partial class ReviewViewModel(WorkspaceViewModel workspace) : View
         AnonymizationOptions options
     )
     {
+        FlushReview();
         _caseId = caseId;
+        _caseFile = workspace.CurrentCase?.Id == caseId ? workspace.CurrentCase : null;
         _working = working;
         _preexisting = preexisting;
         _options = options;
@@ -889,6 +1042,7 @@ public sealed partial class ReviewViewModel(WorkspaceViewModel workspace) : View
 
     private void Refresh()
     {
+        ScheduleSave();
         PendingCount = Groups.Count(g => g.IsPendingReview);
         OnPropertyChanged(nameof(ReviewSummary));
         UpdateCopyHint();
@@ -1221,6 +1375,10 @@ public sealed partial class ReviewViewModel(WorkspaceViewModel workspace) : View
 
         HasUnexportedDecisions = false;
 
+        // The review is saved with the case (it then fits the new dictionary).
+        _autosave?.Stop();
+        _unsaved = false;
+        current.Review = ToSaved();
         workspace.SaveCurrentCase();
         workspace.Entities.Reload();
         _preexisting = _working.Entities.Select(e => e.Id).ToHashSet();
@@ -1270,7 +1428,7 @@ public sealed partial class ReviewViewModel(WorkspaceViewModel workspace) : View
             var pdf = await Task.Run(() =>
                 PdfAnonymizer.Anonymize(document.Pdf, document.Detections)
             );
-            await File.WriteAllBytesAsync(path, pdf.Pdf);
+            await AtomicFile.WriteAsync(path, pdf.Pdf, ownerOnly: false);
             Message = "Anonymized PDF saved. The mappings were saved to the case.";
         }
         catch (Exception e) when (e is IOException or UnauthorizedAccessException)
@@ -1340,12 +1498,13 @@ public sealed partial class ReviewViewModel(WorkspaceViewModel workspace) : View
 
             foreach (var (name, data) in outputs)
             {
-                await using var stream = new FileStream(
+                // Never overwrites a file; each one appears whole or not at all.
+                await AtomicFile.WriteAsync(
                     Path.Combine(folder, name),
-                    FileMode.CreateNew,
-                    FileAccess.Write
+                    data,
+                    ownerOnly: false,
+                    overwrite: false
                 );
-                await stream.WriteAsync(data);
             }
 
             Message =

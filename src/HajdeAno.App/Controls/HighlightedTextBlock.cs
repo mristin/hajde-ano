@@ -65,7 +65,15 @@ public sealed class HighlightedTextBlock : SelectableTextBlock
                     break;
                 case SegmentKind.Rejected:
                     // Kept in clear: no fill, only underlined so that it can be found.
-                    run.TextDecorations = Avalonia.Media.TextDecorations.Underline;
+                    // A new one each time: the shared static one belongs to the first UI
+                    // thread that used it (a problem with several UI threads, as in tests).
+                    run.TextDecorations =
+                    [
+                        new Avalonia.Media.TextDecoration
+                        {
+                            Location = Avalonia.Media.TextDecorationLocation.Underline,
+                        },
+                    ];
                     break;
                 case SegmentKind.Placeholder:
                     run.Background = HighlightBrushes.Placeholder;

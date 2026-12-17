@@ -114,13 +114,8 @@
                             MinWidth="100"
                             ToolTip.Tip="Zoom of the pages (both sides)"
                         />
+                        <RadioButton Content="Pages" IsChecked="{Binding ShowPages}" />
                         <RadioButton
-                            GroupName="ReviewView"
-                            Content="Pages"
-                            IsChecked="{Binding ShowPages}"
-                        />
-                        <RadioButton
-                            GroupName="ReviewView"
                             Content="Text"
                             IsChecked="{Binding ShowAsText}"
                             ToolTip.Tip="Show the text read from the PDF, e.g. to select something by hand."
