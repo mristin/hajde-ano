@@ -24,6 +24,10 @@ public sealed class PdfPageGeometry
 
     /// <summary>Map PDF user space (points, y up) of the page to pixels (y down).</summary>
     public (double X, double Y) ToPixel(double x, double y) => _toPixel.Apply(x, y);
+
+    /// <summary>The point of the page (user space) at a pixel.</summary>
+    public (double X, double Y) ToPage(double x, double y) =>
+        (_toPixel.Invert() ?? PdfMatrix.Identity).Apply(x, y);
 }
 
 /// <summary>A page of a PDF drawn into pixels (BGRA, premultiplied, rows top to bottom).</summary>
@@ -139,8 +143,11 @@ public sealed partial class PdfPageRenderer : IDisposable
         return new PdfPageGeometry(page, width, height, ToPixel(handle, width, height));
     }
 
-    /// <summary>Draw the page (1-based) at <paramref name="scale"/> pixels per point.</summary>
-    public PdfPageImage Render(int page, double scale)
+    /// <summary>
+    /// Draw the page (1-based) at <paramref name="scale"/> pixels per point; with
+    /// <paramref name="annotations"/>, also its annotations (notes, stamps, form fields).
+    /// </summary>
+    public PdfPageImage Render(int page, double scale, bool annotations = true)
     {
         lock (Gate)
         {
@@ -177,7 +184,7 @@ public sealed partial class PdfPageRenderer : IDisposable
                             width,
                             height,
                             0,
-                            RenderAnnotations
+                            annotations ? RenderAnnotations : 0
                         );
                     }
                     finally

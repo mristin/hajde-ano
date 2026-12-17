@@ -195,6 +195,9 @@ public sealed class ReviewDocumentViewModel(
 
     public List<Detection> Detections { get; set; } = [];
 
+    /// <summary>The codes (QR codes, barcodes) of a PDF that are erased in the anonymized PDF.</summary>
+    public List<PdfCode> Codes { get; set; } = [];
+
     public List<string> Warnings { get; } = [];
 
     public void SetResult(AnalysisResult result)
@@ -405,7 +408,17 @@ public sealed partial class ReviewViewModel(WorkspaceViewModel workspace) : View
             {
                 document.Pages = PdfPagesViewModel.Open(pdf);
                 document.Pages.MarkClicked = mark => ShowDetection(mark.Detection);
-                document.Pages.MarkRemoveRequested = mark => RemoveOccurrence(mark.Detection);
+                document.Pages.MarkRemoveRequested = mark =>
+                {
+                    if (mark.Code is { } code)
+                    {
+                        RemoveCode(code);
+                    }
+                    else
+                    {
+                        RemoveOccurrence(mark.Detection);
+                    }
+                };
                 // Copying text of the original stays on this computer (the clipboard).
                 document.Pages.CopyRequested = text => _ = workspace.Ui.SetClipboardTextAsync(text);
                 if (document.PdfText is { } pdfText && pdfText.Text == document.Text)
@@ -442,6 +455,10 @@ public sealed partial class ReviewViewModel(WorkspaceViewModel workspace) : View
             .Select(d => new PdfReplacement(d.Start, d.Length, d.Placeholder!))
             .ToList();
 
+    /// <summary>What the anonymized PDF is made of: replacements and erased codes.</summary>
+    private string PdfKey() =>
+        string.Join("|", Replacements()) + "#" + string.Join("|", SelectedDocument?.Codes ?? []);
+
     /// <summary>Make the anonymized PDF again (soon) if the replacements changed.</summary>
     private void ScheduleAnonymizedPdf()
     {
@@ -450,7 +467,7 @@ public sealed partial class ReviewViewModel(WorkspaceViewModel workspace) : View
             return;
         }
 
-        var key = string.Join("|", Replacements());
+        var key = PdfKey();
         if (key == _pdfKey)
         {
             return;
@@ -483,13 +500,14 @@ public sealed partial class ReviewViewModel(WorkspaceViewModel workspace) : View
 
         var version = ++_pdfVersion;
         var replacements = Replacements();
-        _pdfKey = string.Join("|", replacements);
+        var codes = document.Codes.ToList();
+        _pdfKey = PdfKey();
         AnonymizedPdfStatus = "Updating the anonymized PDF…";
         try
         {
             var (pages, text) = await Task.Run(() =>
             {
-                var output = PdfAnonymizer.Anonymize(pdf, replacements).Pdf;
+                var output = PdfAnonymizer.Anonymize(pdf, replacements, codes).Pdf;
                 return (PdfPagesViewModel.Open(output), PdfTextReader.Read(output));
             });
             if (version != _pdfVersion || SelectedDocument != document)
@@ -545,7 +563,8 @@ public sealed partial class ReviewViewModel(WorkspaceViewModel workspace) : View
         OriginalPages?.SetMarks(
             ShownDetections.Select(d =>
                 (text, d.Start, d.Length, KindOf(d), d == _current, (Detection?)d)
-            )
+            ),
+            SelectedDocument.Codes
         );
 
         if (AnonymizedPages is null || _anonymizedPdfText is not { } anonymized)
@@ -589,6 +608,21 @@ public sealed partial class ReviewViewModel(WorkspaceViewModel workspace) : View
     /// marked. Unlike "Keep in clear", this is only this span: the decision about the
     /// entity stays for its other occurrences (e.g. a word that is a name only here).
     /// </summary>
+    /// <summary>Leave a code (QR code, barcode) in the PDF: it is no longer erased.</summary>
+    public void RemoveCode(PdfCode code)
+    {
+        var document = Documents.FirstOrDefault(d => d.Codes.Contains(code));
+        if (document is null)
+        {
+            return;
+        }
+
+        HasUnexportedDecisions = true;
+        document.Codes = document.Codes.Where(c => c != code).ToList();
+        Message = "The code stays in the anonymized PDF as it is.";
+        Refresh();
+    }
+
     public void RemoveOccurrence(Detection? detection)
     {
         var document = Documents.FirstOrDefault(d =>
@@ -902,6 +936,7 @@ public sealed partial class ReviewViewModel(WorkspaceViewModel workspace) : View
                     DocumentId = d.Document.Id,
                     TextHash = SavedReviewDocument.HashOf(d.Text),
                     Detections = [.. d.Detections.Select(SavedDetection.From)],
+                    Codes = [.. d.Codes],
                     Warnings = [.. d.Warnings],
                 }),
             ],
@@ -941,6 +976,7 @@ public sealed partial class ReviewViewModel(WorkspaceViewModel workspace) : View
         foreach (var (document, savedDocument) in documents.Zip(saved.Documents))
         {
             document.Detections = [.. savedDocument.Detections.Select(d => d.ToDetection())];
+            document.Codes = [.. savedDocument.Codes];
             document.Warnings.Clear();
             document.Warnings.AddRange(savedDocument.Warnings);
         }
@@ -1426,7 +1462,7 @@ public sealed partial class ReviewViewModel(WorkspaceViewModel workspace) : View
         try
         {
             var pdf = await Task.Run(() =>
-                PdfAnonymizer.Anonymize(document.Pdf, document.Detections)
+                PdfAnonymizer.Anonymize(document.Pdf, document.Detections, document.Codes)
             );
             await AtomicFile.WriteAsync(path, pdf.Pdf, ownerOnly: false);
             Message = "Anonymized PDF saved. The mappings were saved to the case.";
@@ -1491,7 +1527,11 @@ public sealed partial class ReviewViewModel(WorkspaceViewModel workspace) : View
             foreach (var document in Documents)
             {
                 var data = document.Pdf is { } pdf
-                    ? (await Task.Run(() => PdfAnonymizer.Anonymize(pdf, document.Detections))).Pdf
+                    ? (
+                        await Task.Run(() =>
+                            PdfAnonymizer.Anonymize(pdf, document.Detections, document.Codes)
+                        )
+                    ).Pdf
                     : System.Text.Encoding.UTF8.GetBytes(document.AnonymizedText);
                 outputs.Add((ExportName(document), data));
             }

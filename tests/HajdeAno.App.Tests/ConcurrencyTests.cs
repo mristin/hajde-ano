@@ -128,15 +128,16 @@ public sealed class ConcurrencyTests : IDisposable
     }
 
     /// <summary>A case with a typed text and a two-page PDF, all with synthetic names.</summary>
-    private async Task<Fixture> CaseAsync()
+    private async Task<Fixture> CaseAsync(byte[]? pdf = null)
     {
         var pdfPath = Path.Combine(_root, "akte.pdf");
         File.WriteAllBytes(
             pdfPath,
-            TestPdfs.Pages(
-                [$"Frau {Names[0]} ist Klaegerin.", $"{Names[1]} ist Zeuge."],
-                ["Ohne Namen.", $"Gruss, {Names[0]}"]
-            )
+            pdf
+                ?? TestPdfs.Pages(
+                    [$"Frau {Names[0]} ist Klaegerin.", $"{Names[1]} ist Zeuge."],
+                    ["Ohne Namen.", $"Gruss, {Names[0]}"]
+                )
         );
 
         var extractor = new GatedExtractor();
@@ -511,6 +512,95 @@ public sealed class ConcurrencyTests : IDisposable
                 );
                 Assert.Empty(
                     Directory.EnumerateFiles(sessionDir, "*.tmp", SearchOption.AllDirectories)
+                );
+                return true;
+            },
+            CancellationToken.None
+        );
+    }
+
+    [Fact]
+    public async Task A_qr_code_is_erased_and_can_be_copied_or_left_in_the_pdf()
+    {
+        const string Content = "Zora Blumenthal, Rosenweg 7, 4600 Olten";
+        using var session = HeadlessUnitTestSession.StartNew(typeof(TestAppBuilder));
+        await session.Dispatch(
+            async () =>
+            {
+                using var f = await CaseAsync(
+                    TestPdfs.ScanWithQrCode(Content, $"Frau {Names[0]} ist Klaegerin.")
+                );
+                f.Extractor.Release();
+                await f.Input.DetectCommand.ExecuteAsync(null);
+                var review = f.Review;
+                var document = review.Documents.Single(d => d.IsPdf);
+                var code = Assert.Single(document.Codes);
+                Assert.Equal(Content, code.Text);
+                Assert.Contains(review.Warnings, w =>
+                    w.Contains("QR code", StringComparison.Ordinal)
+                );
+
+                // Erased in the anonymized PDF, marked green on the original page.
+                review.SelectedDocument = document;
+                Settle(f.Window);
+                await review.UpdateAnonymizedPdfAsync();
+                var output = PdfAnonymizer
+                    .Anonymize(document.Pdf!, document.Detections, document.Codes)
+                    .Pdf;
+                Assert.Empty(PdfCodes.Find(output));
+                var pages = review.OriginalPages!;
+                var mark = Assert.Single(pages.Pages[0].Marks, m => m.Code is not null);
+                Assert.Equal(HajdeAno.App.Controls.SegmentKind.Replaced, mark.Kind);
+
+                // Right-click it: Copy copies the content, Remove leaves it in the PDF.
+                pages.Pages[0].Acquire();
+                review.PageZoom = ReviewViewModel.ZoomOptions[0];
+                await Until(f.Window, () =>
+                    f
+                        .Window.GetVisualDescendants()
+                        .OfType<HajdeAno.App.Controls.PdfPageView>()
+                        .Any(v => v.DataContext == pages.Pages[0] && v.IsEffectivelyVisible)
+                );
+                var view = f
+                    .Window.GetVisualDescendants()
+                    .OfType<HajdeAno.App.Controls.PdfPageView>()
+                    .First(v => v.DataContext == pages.Pages[0] && v.IsEffectivelyVisible);
+                var zoom = view.Bounds.Width / pages.Pages[0].Geometry.Width;
+                var center = new Avalonia.Point(
+                    mark.Points.Average(p => p.X) * zoom,
+                    mark.Points.Average(p => p.Y) * zoom
+                );
+                view.BringIntoView(new Avalonia.Rect(center, new Avalonia.Size(1, 1)));
+                Settle(f.Window);
+                var at = view.TranslatePoint(center, f.Window)!.Value;
+                f.Window.MouseMove(at);
+                f.Window.MouseDown(at, Avalonia.Input.MouseButton.Right);
+                f.Window.MouseUp(at, Avalonia.Input.MouseButton.Right);
+                Settle(f.Window);
+                var menu = Assert.IsType<ContextMenu>(view.ContextMenu);
+                var items = menu.ItemsSource!.Cast<MenuItem>().ToList();
+                Assert.All(items, i => Assert.True(i.IsEnabled));
+                items[0]
+                    .RaiseEvent(new Avalonia.Interactivity.RoutedEventArgs(MenuItem.ClickEvent));
+                Assert.Equal(Content, f.Ui.Clipboard);
+                items[1]
+                    .RaiseEvent(new Avalonia.Interactivity.RoutedEventArgs(MenuItem.ClickEvent));
+                menu.Close();
+                Settle(f.Window);
+
+                Assert.Empty(document.Codes);
+                Assert.DoesNotContain(pages.Pages[0].Marks, m => m.Code is not null);
+                output = PdfAnonymizer
+                    .Anonymize(document.Pdf!, document.Detections, document.Codes)
+                    .Pdf;
+                Assert.Single(PdfCodes.Find(output));
+
+                // The decision is saved with the review.
+                review.FlushReview();
+                Assert.Empty(
+                    f.Workspace.CurrentCase!.Review!.Documents.Single(d =>
+                        d.DocumentId == document.Document.Id
+                    ).Codes
                 );
                 return true;
             },

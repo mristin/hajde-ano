@@ -164,7 +164,7 @@ public sealed class PdfPageView : Control
 
         var zoom = Zoom;
         return page
-            .Marks.Where(m => m.Detection is not null)
+            .Marks.Where(m => m.Detection is not null || m.Code is not null)
             .LastOrDefault(m => Polygon(m.Points, zoom).FillContains(point));
     }
 
@@ -257,16 +257,26 @@ public sealed class PdfPageView : Control
     private bool ShowMenu(PdfPageViewModel page, PageMark? mark)
     {
         var text = page.TextToCopy(mark);
-        var canRemove = mark?.Detection is not null && page.CanRemoveMarks;
+        var canRemove =
+            (mark?.Detection is not null || mark?.Code is not null) && page.CanRemoveMarks;
         if (text is null && !canRemove)
         {
             return false;
         }
 
         var copy = new MenuItem { Header = "Copy", IsEnabled = text is not null };
+        if (mark?.Code is { Text: null })
+        {
+            ToolTip.SetTip(copy, "The code cannot be read; it is erased all the same");
+        }
         copy.Click += (_, _) => page.Copy(text!);
         var remove = new MenuItem { Header = "Remove", IsEnabled = canRemove };
-        ToolTip.SetTip(remove, "Remove this occurrence only: it stays as it is here");
+        ToolTip.SetTip(
+            remove,
+            mark?.Code is not null
+                ? "Leave this code in the PDF: it is not erased"
+                : "Remove this occurrence only: it stays as it is here"
+        );
         remove.Click += (_, _) => page.Remove(mark!);
 
         // Set while it is open only: a right-click elsewhere must not offer it.

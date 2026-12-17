@@ -16,12 +16,14 @@ namespace HajdeAno.App.ViewModels;
 /// <param name="Points">The corners of the area.</param>
 /// <param name="Kind">The colour, as in the text.</param>
 /// <param name="IsCurrent">Whether this is the occurrence that was jumped to (outlined).</param>
+/// <param name="Code">The code (QR code, barcode) it marks, if any: erased in the anonymized PDF.</param>
 /// <param name="Detection">The detection it marks, if any (clicking it shows the entity).</param>
 public sealed record PageMark(
     IReadOnlyList<Point> Points,
     SegmentKind Kind,
     bool IsCurrent,
-    Detection? Detection
+    Detection? Detection,
+    PdfCode? Code = null
 );
 
 /// <summary>
@@ -88,7 +90,8 @@ public sealed partial class PdfPageViewModel : ViewModelBase
     /// What "Copy" (right-click) copies: the text of the mark, else the selected text;
     /// null if there is nothing.
     /// </summary>
-    public string? TextToCopy(PageMark? mark) => mark?.Detection?.Text ?? _owner.SelectedText;
+    public string? TextToCopy(PageMark? mark) =>
+        mark?.Code is { } code ? code.Text : mark?.Detection?.Text ?? _owner.SelectedText;
 
     /// <summary>Copy a text (to the clipboard, by the owner).</summary>
     public void Copy(string text) => _owner.CopyRequested?.Invoke(text);
@@ -307,7 +310,8 @@ public sealed class PdfPagesViewModel : IDisposable
             SegmentKind Kind,
             bool IsCurrent,
             Detection? Detection
-        )> ranges
+        )> ranges,
+        IEnumerable<PdfCode>? codes = null
     )
     {
         var pages = Pages.ToDictionary(p => p.Number);
@@ -324,6 +328,26 @@ public sealed class PdfPagesViewModel : IDisposable
                         .ToList();
                     byPage[quad.Page].Add(new PageMark(points, kind, isCurrent, detection));
                 }
+            }
+        }
+
+        // Codes are erased: marked like replaced text, over their whole area.
+        foreach (var code in codes ?? [])
+        {
+            if (pages.TryGetValue(code.Page, out var page))
+            {
+                var points = new[]
+                {
+                    (code.X0, code.Y0),
+                    (code.X1, code.Y0),
+                    (code.X1, code.Y1),
+                    (code.X0, code.Y1),
+                }
+                    .Select(c => page.Geometry.ToPixel(c.Item1, c.Item2))
+                    .Select(c => new Point(c.X, c.Y))
+                    .ToList();
+                byPage[code.Page]
+                    .Add(new PageMark(points, SegmentKind.Replaced, false, null, code));
             }
         }
 

@@ -80,6 +80,11 @@ Avalonia:
 
 https://docs.avaloniaui.net/
 
+ZXing.Net (Apache-2.0), to read QR codes and barcodes found on PDF pages (managed code,
+no native parts, no network):
+
+https://github.com/micjahn/ZXing.Net
+
 Use LLamaSharp 0.30.0 as the initial candidate version, or a newer compatible stable release. Verify the API and native backend availability before implementation.
 
 ## Local LLM Configuration
@@ -761,6 +766,19 @@ below, no room for a horizontal placeholder before the edge of the page) gets an
 placeholder running upwards, as wide as the column, limited to the column and to the next
 text in it. Printed text that the OCR did not see at all is not in the text layer and
 cannot be found.
+
+**QR codes and barcodes.** Codes on a page often hold the address or a customer number,
+and on a scan they are pixels, not text. The pages are drawn (PDFium, 150 dpi, without
+annotations) and searched without decoding (`CodeFinder`): a 2D code is a compact block of
+dense black-and-white texture without a blank row or column (text has blank rows between
+its lines) and with enough changes per row (a solid box has hardly any); a barcode is a
+block of parallel bars. The search runs with cells of 1.4 mm and, for codes with large
+modules, 2.8 mm; a find with the large cells only counts if it can be decoded (logos are
+dense too). Each code is then decoded from a 300 dpi crop (ZXing.Net) for *Copy*; codes on
+scans are often too damaged, and are erased all the same. The codes are erased like the
+pixels under replaced text, and the anonymized PDF is searched again: a code that is
+still there (drawn as vector graphics, not an image) is refused, and the user can leave
+it in the PDF (*Remove*).
 
 ## Storage
 

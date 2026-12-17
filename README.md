@@ -43,6 +43,7 @@ No private text, name or mapping ever leaves your computer.
    A PDF is shown as pages: the detected names are marked on the original, and next to it you see the anonymized PDF exactly as it will be saved, with the placeholders marked (switch to *Text* to select something by hand).
    Double-click an entity in the list to jump to its first occurrence, and use ‹ › to go to the previous or next one; *‹ Previous* and *Next ›* above the list go through the entities that still need a decision.
    Right-click a mark on a PDF page to *Copy* its text or *Remove* that one occurrence (it then stays as it is there, while the entity's other occurrences keep their decision).
+   QR codes, Data Matrix codes and barcodes on the pages are found too (they often hold the address or a customer number) and are erased in the anonymized PDF; they are marked green. Right-click one to *Copy* its content (if it can be read) or *Remove* it to leave it in the PDF.
    The review is saved with the case as you go: when you open the case again (even after a crash), it is back without detecting again.
    To anonymize something that was not found, select it in the text or drag over it on the PDF page (the selection snaps to whole words), choose the category and click *Anonymize selection*.
    Detecting again replaces the review; the app asks first, because decisions reach the case only when you copy or save the anonymized text.
@@ -154,4 +155,5 @@ MIT, see [LICENSE](LICENSE).
 The built-in model is fine-tuned from Multilingual MiniLMv2 (Microsoft) and uses the XLM-RoBERTa tokenizer (Facebook), both MIT-licensed; see [src/HajdeAno.Ner/Model/NOTICE.txt](src/HajdeAno.Ner/Model/NOTICE.txt).
 [ONNX Runtime](https://onnxruntime.ai/), [Microsoft.ML.Tokenizers](https://github.com/dotnet/machinelearning), [Avalonia](https://avaloniaui.net/) and [SkiaSharp](https://github.com/mono/SkiaSharp) are MIT-licensed.
 [PdfPig](https://github.com/UglyToad/PdfPig), used to read and write PDFs, is licensed under the Apache License 2.0.
+[ZXing.Net](https://github.com/micjahn/ZXing.Net), used to read QR codes and barcodes, is licensed under the Apache License 2.0.
 [PDFium](https://pdfium.googlesource.com/pdfium/), which draws the PDF pages in the previews, is BSD-3-Clause-licensed; the binaries come from [pdfium-binaries](https://github.com/bblanchon/pdfium-binaries) (Apache License 2.0), in the build without JavaScript.

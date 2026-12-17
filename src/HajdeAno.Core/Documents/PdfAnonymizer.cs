@@ -50,26 +50,33 @@ public static class PdfAnonymizer
     /// <summary>Resource name prefix of everything this class adds to a page.</summary>
     private const string Prefix = "HAno";
 
-    /// <summary>Anonymize with the replaced detections of a review.</summary>
+    /// <summary>
+    /// Anonymize with the replaced detections of a review, and erase the given codes
+    /// (QR codes, barcodes; see <see cref="PdfCodes"/>).
+    /// </summary>
     public static PdfAnonymizationResult Anonymize(
         ReadOnlyMemory<byte> pdf,
-        IEnumerable<Detection> detections
+        IEnumerable<Detection> detections,
+        IReadOnlyList<PdfCode>? codes = null
     ) =>
         Anonymize(
             pdf,
             detections
                 .Where(d => d.IsReplaced && d.Placeholder is not null)
                 .Select(d => new PdfReplacement(d.Start, d.Length, d.Placeholder!))
-                .ToList()
+                .ToList(),
+            codes
         );
 
     /// <exception cref="PdfAnonymizationException">The PDF cannot be anonymized safely.</exception>
     /// <exception cref="InvalidDataException">The data is not a readable PDF.</exception>
     public static PdfAnonymizationResult Anonymize(
         ReadOnlyMemory<byte> pdf,
-        IReadOnlyList<PdfReplacement> replacements
+        IReadOnlyList<PdfReplacement> replacements,
+        IReadOnlyList<PdfCode>? codes = null
     )
     {
+        codes ??= [];
         using var document = PdfTextReader.Open(pdf);
         var text = PdfTextReader.Read(document);
         if (text.PagesWithoutText.Count > 0)
@@ -87,9 +94,10 @@ public static class PdfAnonymizer
             }
         }
 
-        var plans = Plan(document, text, replacements);
+        var plans = Plan(document, text, replacements, codes);
         var output = Write(document, plans, out var fontNumber);
         Verify(output, text, replacements, plans, fontNumber);
+        VerifyCodes(output, codes);
         return new PdfAnonymizationResult(output, replacements.Count);
     }
 
@@ -106,7 +114,7 @@ public static class PdfAnonymizer
     /// <param name="Width">Width of the removed value along the line.</param>
     /// <param name="Scale">Horizontal scale in percent (Tz), set by <see cref="Layout"/>.</param>
     /// <param name="FontSize">Font size to write, set by <see cref="Layout"/>.</param>
-    /// <param name="Limit"></param>
+    /// <param name="Limit">The placeholder ends here at the latest (along its line).</param>
     private sealed record PlaceholderPlan(
         string Text,
         double X,
@@ -147,12 +155,45 @@ public static class PdfAnonymizer
     private static Dictionary<int, PagePlan> Plan(
         PdfDocument document,
         PdfText text,
-        IReadOnlyList<PdfReplacement> replacements
+        IReadOnlyList<PdfReplacement> replacements,
+        IReadOnlyList<PdfCode> codes
     )
     {
         var plans = new Dictionary<int, PagePlan>();
         var pages = new Dictionary<int, Page>();
         Page GetPage(int n) => pages.TryGetValue(n, out var p) ? p : pages[n] = document.GetPage(n);
+
+        // Codes: their pixels are erased (they are given in user space).
+        foreach (var code in codes)
+        {
+            if (code.Page < 1 || code.Page > document.NumberOfPages)
+            {
+                throw new ArgumentException("A code lies outside of the pages of the PDF.");
+            }
+
+            var page = GetPage(code.Page);
+            var plan = plans.TryGetValue(code.Page, out var existing)
+                ? existing
+                : plans[code.Page] = new PagePlan { DisplayToUser = PdfMatrix.DisplayToUser(page) };
+            var toDisplay = plan.DisplayToUser.Invert() ?? PdfMatrix.Identity;
+            var corners = new[]
+            {
+                toDisplay.Apply(code.X0, code.Y0),
+                toDisplay.Apply(code.X1, code.Y0),
+                toDisplay.Apply(code.X1, code.Y1),
+                toDisplay.Apply(code.X0, code.Y1),
+            };
+            plan.EraseAreas.Add(
+                new PdfArea(
+                    code.Page,
+                    0,
+                    corners.Min(c => c.X),
+                    corners.Max(c => c.X),
+                    corners.Min(c => c.Y),
+                    corners.Max(c => c.Y)
+                )
+            );
+        }
 
         foreach (var r in replacements)
         {
@@ -1542,6 +1583,33 @@ public static class PdfAnonymizer
     // ---------------------------------------------------------------------------------
     // Verification.
     // ---------------------------------------------------------------------------------
+
+    /// <summary>
+    /// The erased codes must be gone: the pages are drawn again and searched. A code that
+    /// is not part of an image (drawn as vector graphics) cannot be erased, and is refused.
+    /// </summary>
+    private static void VerifyCodes(byte[] output, IReadOnlyList<PdfCode> codes)
+    {
+        if (codes.Count == 0)
+        {
+            return;
+        }
+
+        using var renderer = PdfPageRenderer.Open(output);
+        foreach (var page in codes.Select(c => c.Page).Distinct())
+        {
+            var image = renderer.Render(page, PdfCodes.FindDpi / 72);
+            foreach (var (x0, y0, x1, y1) in PdfCodes.FindOnImage(image))
+            {
+                if (codes.Any(c => c.Overlaps(page, x0, y0, x1, y1)))
+                {
+                    throw new PdfAnonymizationException(
+                        $"A code (QR code or barcode) on page {page} could not be erased: it is not part of an image. Right-click it and choose \"Remove\" to leave it in the PDF."
+                    );
+                }
+            }
+        }
+    }
 
     private static void Verify(
         byte[] output,

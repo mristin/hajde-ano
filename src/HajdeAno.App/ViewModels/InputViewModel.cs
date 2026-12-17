@@ -931,6 +931,22 @@ public sealed partial class InputViewModel : ViewModelBase, IDisposable
                 documents[i].SetResult(results[i]);
             }
 
+            // Codes on the pages (QR codes, barcodes) may hold names and addresses too.
+            SetProgress("Looking for QR codes and barcodes…", null);
+            foreach (var document in documents)
+            {
+                if (document.Pdf is { } pdf)
+                {
+                    document.Codes = await Task.Run(() => PdfCodes.Find(pdf, token), token);
+                    if (document.Codes.Count > 0)
+                    {
+                        document.Warnings.Add(
+                            $"{document.Codes.Count} QR code(s) or barcode(s) found: they are erased in the anonymized PDF (marked green; right-click one to copy its content or to leave it)."
+                        );
+                    }
+                }
+            }
+
             _workspace.Review.Load(
                 caseFile.Id,
                 documents,

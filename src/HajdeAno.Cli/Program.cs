@@ -25,11 +25,12 @@ internal static class Program
                     Run the model on FILE and print the validated entities as JSON.
           anonymize [--patterns-only] [--dictionary IN.dict]
                     [--save-dictionary OUT.dict] [--lenient] [--no-second-pass]
-                    [--output-dir DIR] FILE...
+                    [--keep-codes] [--output-dir DIR] FILE...
                     Anonymize the files (text or PDF) together, as one case. Without
                     --output-dir, print the anonymized text of every file; with it,
                     write document-N.txt for texts and document-N.pdf (anonymized
-                    PDF) for PDFs into DIR.
+                    PDF) for PDFs into DIR. QR codes and barcodes in the PDFs are
+                    erased, unless --keep-codes is given.
           pdf-text  FILE.pdf
                     Print the text of a PDF as it is read for detection.
           restore   --dictionary DICT.dict FILE
@@ -109,6 +110,7 @@ internal static class Program
             "--raw",
             "--lenient",
             "--no-second-pass",
+            "--keep-codes",
             "--patterns-only",
         ];
 
@@ -335,7 +337,11 @@ internal static class Program
             }
             else
             {
-                var pdf = PdfAnonymizer.Anonymize(document.Pdf, result.Detections);
+                var codes = o.Flags.Contains("--keep-codes") ? [] : PdfCodes.Find(document.Pdf);
+                Console.Error.WriteLine(
+                    $"{document.Path}: {codes.Count} code(s) erased ({codes.Count(c => c.Text is not null)} readable)."
+                );
+                var pdf = PdfAnonymizer.Anonymize(document.Pdf, result.Detections, codes);
                 AtomicFile.Write(name, pdf.Pdf, ownerOnly: false);
             }
 

@@ -95,6 +95,9 @@ public sealed class SavedReviewDocument
 
     public List<SavedDetection> Detections { get; set; } = [];
 
+    /// <summary>The codes (QR codes, barcodes) of a PDF that are erased.</summary>
+    public List<HajdeAno.Core.Documents.PdfCode> Codes { get; set; } = [];
+
     /// <summary>Warnings of the detection (without private content).</summary>
     public List<string> Warnings { get; set; } = [];
 
