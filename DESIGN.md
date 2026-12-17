@@ -1,6 +1,6 @@
 # Hajde Ano — Implementation Brief
 
-> This is the original brief. The application no longer uses Qwen3 or LLamaSharp: it detects private information with a small model trained for this task and bundled with the application (see [README.md](README.md) and [docs/benchmarks.md](docs/benchmarks.md)).
+> This is the original brief. Document collections and PDF input are designed in the section "Extension: Document Collections and PDF" at the end. The application no longer uses Qwen3 or LLamaSharp: it detects private information with a small model trained for this task and bundled with the application (see [README.md](README.md) and [docs/benchmarks.md](docs/benchmarks.md)).
 
 ## Goal
 
@@ -542,3 +542,259 @@ Add GLiNER only if necessary.
 Start with Phase 1. Create the project, download the official Qwen3 8B GGUF model, implement local inference through LLamaSharp, and demonstrate structured extraction of private entities from a fictional German case description.
 
 Make sure the implementation actually compiles and runs. Do not proceed to the GUI until the local inference and entity extraction work correctly.
+
+---
+
+# Extension: Document Collections and PDF
+
+> Status: design, agreed before implementation. This section supersedes the brief above
+> where they differ (single text input, TXT/Markdown only).
+
+## Goal
+
+This is a major change of the workflow:
+
+```
+collection of texts and PDFs ─► mapping (placeholder ↔ original value, per case)
+                             ─► anonymized texts and anonymized PDFs  (sent to ChatGPT)
+answer from ChatGPT (any text, or .docx) ─► mapping applied ─► restored text / .docx
+```
+
+The input is no longer a single text but a collection; the output of anonymization is
+one anonymized document per input document; restoration applies the same mapping to
+other documents, namely what ChatGPT generated.
+
+A case usually consists of several documents: some texts (pasted or `.txt`/`.md`) and
+some PDFs (born-digital or scanned and OCRed). The user wants to send **all of them**
+anonymized to ChatGPT and to restore the answer afterwards:
+
+1. The user adds the documents of a case: texts and PDFs, any number of each.
+2. Private information is detected on the **whole collection** at once, so the same
+   entity gets the same placeholder in every document, and an entity found in one
+   document is also replaced in all the others.
+3. Every document is anonymized in its own format:
+   * a text becomes the anonymized text with placeholders (as today);
+   * a PDF becomes an **anonymized PDF**, in which the original text is **really
+     removed** and the placeholder is written in its place. Blacking out, covering the
+     text with a box, or writing the placeholder over the original is not acceptable:
+     the original glyphs must be gone from the file, and in scans the original pixels
+     must be gone from the image.
+   In addition, the text of a PDF can be copied as an anonymized text.
+4. The mapping placeholder → original value is stored in the case dictionary, as today.
+   It is applied to whatever ChatGPT generates: a text or a Word document (`.docx`).
+   Restoring into a PDF is not needed.
+
+## Decoupling input, anonymization and output
+
+The pipeline is split into three independent stages, connected only by plain text and
+character offsets:
+
+```
+input readers            anonymization (unchanged core)       output writers
+─────────────            ──────────────────────────────       ──────────────
+text  ─┐                                                   ┌─ anonymized text   (any document)
+       ├─► DocumentText ─► detections on the text ──────────┼─ anonymized PDF    (PDF documents)
+PDF   ─┘   (text + map      placeholders from the           └─ (later: others)
+            back to source)  case dictionary
+                                                restore:   text / .docx answer ─► original values
+```
+
+* **Input reader**: turns a source document into a `DocumentText`: the plain text
+  that detection works on, plus a map from every character of that text back to where
+  it came from in the source (for a PDF: page and glyph, or "synthetic" for spaces and
+  line breaks that the reader inserted). The text reader is the identity.
+* **Anonymization** (`Anonymizer`, `CaseDictionary`, detectors) works only on text
+  and knows nothing about formats. Its result per document is a list of detections
+  (start, length, placeholder) on that document's text.
+* **Output writer**: takes the source document, its `DocumentText` and the reviewed
+  detections, and produces the anonymized document in its format. The writers do not
+  detect anything; they only carry out the replacements decided on the text. A
+  writer that cannot replace a span safely fails the whole document; it never writes a
+  partially anonymized file.
+* **Restore** is unchanged: it applies the case dictionary to an answer (text or
+  `.docx`). It does not depend on how the documents were read.
+
+Adding another input format (e.g. `.docx` as input) or another output (e.g. PDF with
+redaction boxes) later means adding a reader or a writer; the core stays unchanged.
+
+## Collection analysis
+
+`Anonymizer.AnalyzeCollectionAsync(documents, dictionary, …)` runs on all documents of
+the case with **one** working copy of the case dictionary:
+
+1. For every document: patterns, the model (first pass), the case dictionary and fuzzy
+   matching, as for a single text today. Candidates are resolved and placeholders are
+   assigned in the shared working dictionary, document by document in the order the
+   user added them (so numbering follows the order of the documents and, within a
+   document, reading order).
+2. **Propagation**: once all documents are analyzed, the dictionary (now containing the
+   entities of all documents) is matched against every document again. A name the
+   model found only in the second document is therefore replaced in the first one, too.
+3. Second model pass over every anonymized text, as today.
+4. The result holds one `AnalysisResult` per document plus the shared working
+   dictionary.
+
+Review decisions apply to the collection: approving, keeping or recategorizing an
+entity changes it in every document. The entity list in the review shows the
+occurrences per document. The confirmation ("I have reviewed the anonymized text")
+covers all documents; exporting is allowed only when nothing is pending in any
+document. On export the mappings are committed to the case dictionary once.
+
+## PDF input: reading the text
+
+Library: **PdfPig** (Apache-2.0, pure managed code) parses the PDF and gives every glyph
+with its Unicode value, font, size, position (baseline start and end, bounding box),
+rendering mode (including invisible OCR text, mode 3) and the sequence number of the
+content-stream operation that drew it.
+
+Text extraction does not rely on the order of the glyphs in the file. OCR engines
+(Tesseract/OCRmyPDF, ABBYY, scanner software) write the text layer word by word, often
+without spaces, with each word positioned on its own, and sometimes in an arbitrary
+order. The reader therefore reconstructs the text from the geometry:
+
+1. **Orientation.** Glyphs are grouped by the direction of their baseline (0°, 90°,
+   180°, 270° and arbitrary angles of skewed scans). Each group is rotated into an
+   upright frame, so rotated pages and rotated text are handled the same way.
+2. **Lines.** Glyphs whose vertical extents (in the upright frame) overlap
+   substantially, relative to the smaller glyph height, belong to the same line
+   candidate. A line candidate is split where there is a horizontal gap much wider
+   than the typical character width (separate columns, or label/value pairs in
+   forms), so text from two columns is never merged into one line. Superscripts and
+   small slanted baselines of scans are tolerated.
+3. **Words.** Within a line, glyphs are sorted by their position along the baseline;
+   a space is inserted where the gap between two glyphs exceeds a fraction of the
+   font size (or where the PDF has an explicit space glyph). Duplicate glyphs (some
+   generators draw bold text twice, slightly offset) are dropped.
+4. **Blocks and reading order.** Lines are grouped into blocks (columns, paragraphs)
+   by proximity and alignment; blocks are ordered top-to-bottom, left-to-right, with
+   columns read one after another.
+5. **Text.** Lines are joined with `\n`, blocks with a blank line, pages with a
+   blank line as well (`\n\n`). Every character of the text keeps a reference to
+   its glyph; inserted spaces and line breaks are marked as synthetic.
+
+Hyphenated line breaks (`Mül-` / `ler`) are kept as they are in the text; the dictionary
+and fuzzy matching still find the parts, and the user can mark them manually.
+
+A page that contains images but no text at all is a **scan without OCR**: its content
+cannot be checked. The reader reports it, and the anonymized PDF is refused for that
+document until the user runs OCR (Hajde Ano does not do OCR itself). Text that exists only
+in images next to an OCR layer (stamps, signatures, handwriting, logos) cannot be found
+either; the review shows a permanent warning for PDFs that contain images.
+
+## PDF output: the anonymized PDF
+
+Library: **PDFsharp** (MIT, pure managed code) to rewrite the document; PdfPig to read
+glyphs and images; **SkiaSharp** (MIT, already shipped with the application through
+Avalonia) to decode and encode JPEG images. All processing happens in memory; only the
+final file is written, to the path the user chose.
+
+For every replaced detection of a PDF document, the writer collects the glyphs of the
+span (from the character map) and, per line, the area they occupy. Then, per page:
+
+1. **Remove the glyphs from the content streams.** The content stream of the page (and
+   of every form XObject it uses) is parsed into operations. Every text-showing
+   operation (`Tj`, `TJ`, `'`, `"`) is matched with the glyphs PdfPig reports for it
+   (by sequence number), and its string is split into character codes using the
+   font's own code lengths (one or two bytes, or per the CMap of composite fonts).
+   The codes of removed glyphs are deleted and replaced by an equivalent positioning
+   number in a `TJ` array, so that every remaining glyph stays exactly where it was.
+   A form XObject that needs changes is copied for that page, so other pages that use
+   it are not affected. If the codes and glyphs do not match one to one, the document
+   is refused (never left partially anonymized).
+2. **Erase the pixels in images.** For every image drawn on the page (image XObjects and
+   inline images) the writer computes where the image lies on the page (from the
+   transformation matrix at the time it is drawn) and erases each removed area, padded
+   slightly, in the image's own pixels: white for gray, RGB and CMYK images, "not
+   painted" for stencil masks, the entry closest to white for indexed images; the
+   corresponding area of a soft mask is cleared, too. The image is then re-encoded
+   (Flate for lossless images, JPEG for JPEG images). Supported encodings: uncompressed,
+   Flate, LZW, RunLength, ASCII hex/85, CCITT fax and JPEG (DCT). An image in another
+   encoding (JBIG2, JPEG 2000) that overlaps a removed area makes the document fail
+   with a clear message; it is never left as it is.
+3. **Write the placeholder.** For each removed span, the placeholder is drawn as normal,
+   visible black text where the span started on its line: Helvetica (a standard PDF font,
+   no embedding needed; placeholders are ASCII), the font size of the removed text,
+   horizontally compressed so that it does not extend much beyond the removed area. A
+   span that continues on another line gets its placeholder on the first line; the
+   rest is removed. The placeholder is visible even when the original was invisible
+   OCR text, because the original pixels underneath are gone and ChatGPT must be able to
+   read it, either as text or from the image.
+4. **Remove other places where private information hides.** The document information
+   dictionary and the XMP metadata, all annotations (comments, links, form fields) and
+   the interactive form, outlines (bookmarks), named destinations, embedded files,
+   JavaScript and actions, the structure tree (tagged PDF, which may repeat the text as
+   `/ActualText` or `/Alt`), `/ActualText`, `/Alt` and `/E` in marked content,
+   page thumbnails, page piece info and page labels. The document is written completely
+   anew: previous revisions (incremental updates) and objects no longer used are not
+   copied. The output is not encrypted.
+5. **Verify.** Before the file is written, the result is checked with an independent
+   reader pass: the output is opened again with PdfPig and
+   * no original value of a replaced detection occurs in the extracted text, nor
+     (case- and whitespace-insensitive) in any decompressed stream or string of the file;
+   * every expected placeholder occurs in the extracted text, at its position;
+   * no glyph remains in a removed area.
+   If any check fails, nothing is written and the user gets an error.
+
+Known limitations, stated in the README: text drawn as vector outlines (no glyphs) and
+text in images that the OCR layer does not cover are not detected; vertical writing is
+not supported; JBIG2 and JPEG 2000 images under a removed area are refused.
+
+## Storage
+
+The documents of a case are stored in the session folder, next to the case file:
+
+* `cases/<id>.json` / `.case`: the case as today; `Draft` is replaced by a list of
+  documents (id, display name, kind, order; for a text document its text). Old case
+  files with a `draft` are migrated to a single text document.
+* `cases/<id>/<document-id>.pdf` (unencrypted session) or `.pdf.enc` (encrypted session,
+  AES-256-GCM with the case key, like the case file): the original PDF. Deleting a
+  document or the case deletes its files.
+
+The extracted text of a PDF is not stored; it is recomputed from the PDF.
+
+## GUI
+
+* **Input** becomes the list of documents of the case: *Add text* (paste or type),
+  *Open files…* (several at once: `.txt`, `.md`, `.pdf`), remove, reorder. Selecting a
+  text document shows its editable text; selecting a PDF shows its extracted text,
+  read-only, with the number of pages and warnings (pages without text, images). The
+  button *Detect private information* runs on all documents.
+* **Review** shows a document selector above the side-by-side view and one shared
+  entity list. Export after the confirmation: *Copy anonymized text* (the selected
+  document), *Save anonymized PDF…* (the selected PDF document) and *Save all
+  anonymized…* (a folder: every text as `.txt`, every PDF as `.pdf`; existing files
+  are not overwritten without asking).
+* **Restore** is unchanged (text and `.docx`).
+
+## CLI
+
+* `pdf-text FILE.pdf`: print the reconstructed text with line structure (for checking
+  the reader on synthetic PDFs).
+* `anonymize … FILE…`: accepts several files (text and PDF) as one collection;
+  `--output-dir DIR` writes every anonymized document there (texts as `.txt`, PDFs as
+  `.pdf`).
+
+## Testing
+
+Synthetic PDFs are generated by the tests (no real documents), covering: born-digital
+text with simple and composite (two-byte) fonts, kerning in `TJ` arrays, character and
+word spacing, horizontal scaling, rotated pages and text, two columns, form XObjects
+used on several pages, and OCR-like documents (a scanned image with an invisible text
+layer positioned word by word, without spaces and in shuffled order; gray, RGB, bitonal
+CCITT and JPEG images).
+
+Every anonymized-PDF test checks that the **original text is really gone and the
+placeholder is really there**, not merely painted over:
+
+* the original values occur nowhere in the output: not in the extracted text, not in
+  any decompressed stream, string or metadata of the file;
+* the extracted text contains the placeholders where the values were;
+* the glyphs that were not replaced are still at their original positions;
+* in scans, the pixels of the removed areas are white in the decoded output image, and
+  pixels outside them are unchanged;
+* metadata, annotations, outlines, attachments and the structure tree are gone.
+
+Reader tests check the line reconstruction: shuffled word order, missing spaces,
+columns, rotations, skewed baselines and duplicated glyphs. Collection tests check that
+an entity found in one document gets the same placeholder in all of them and is
+replaced in a document where the model alone missed it.
