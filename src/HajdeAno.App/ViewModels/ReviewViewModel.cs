@@ -42,7 +42,33 @@ public sealed partial class DetectionGroupViewModel : ViewModelBase
     public string CountText =>
         _owner.Documents.Count > 1 ? $"{Count}× in {DocumentCount} doc." : $"{Count}×";
 
-    public string Sources => string.Join(", ", Detections.Select(d => d.Source).Distinct());
+    /// <summary>How the entity was found, in words for the user.</summary>
+    public string Sources =>
+        string.Join(", ", Detections.Select(d => SourceLabel(d.Source)).Distinct());
+
+    public static string SourceLabel(DetectionSource source) =>
+        source switch
+        {
+            DetectionSource.Manual => "selected by you",
+            DetectionSource.Dictionary => "case dictionary",
+            DetectionSource.Fuzzy => "similar to the case dictionary",
+            DetectionSource.Llm => "model",
+            DetectionSource.Regex => "pattern",
+            DetectionSource.SecondPass => "model, second pass",
+            _ => source.ToString(),
+        };
+
+    /// <summary>Show the first occurrence (double-click on the entity).</summary>
+    [RelayCommand]
+    private void ShowFirst() => _owner.ShowOccurrence(this, first: true, step: 0);
+
+    /// <summary>Show the next occurrence after the cursor in the case (wraps around).</summary>
+    [RelayCommand]
+    private void ShowNext() => _owner.ShowOccurrence(this, first: false, step: 1);
+
+    /// <summary>Show the previous occurrence before the cursor in the case (wraps around).</summary>
+    [RelayCommand]
+    private void ShowPrevious() => _owner.ShowOccurrence(this, first: false, step: -1);
 
     public bool NeedsReview => Detections.Any(d => d.NeedsReview);
 
@@ -92,6 +118,19 @@ public sealed partial class DetectionGroupViewModel : ViewModelBase
         _suppress = false;
         OnPropertyChanged(string.Empty);
     }
+}
+
+/// <summary>Ranges of an occurrence in the original and in the anonymized text.</summary>
+public sealed class OccurrenceEventArgs(int start, int end, int anonymizedStart, int anonymizedEnd)
+    : EventArgs
+{
+    public int Start { get; } = start;
+
+    public int End { get; } = end;
+
+    public int AnonymizedStart { get; } = anonymizedStart;
+
+    public int AnonymizedEnd { get; } = anonymizedEnd;
 }
 
 /// <summary>A document under review: its text, its detections and, for a PDF, the PDF.</summary>
@@ -455,6 +494,95 @@ public sealed partial class ReviewViewModel(WorkspaceViewModel workspace) : View
         }
 
         return segments;
+    }
+
+    /// <summary>
+    /// Raised when an occurrence should be brought into view: the range in the original
+    /// text and in the anonymized text of the shown document.
+    /// </summary>
+    public event EventHandler<OccurrenceEventArgs>? OccurrenceShown;
+
+    /// <summary>
+    /// Select an occurrence of the entity in the original text, switching to its document
+    /// if needed. The occurrences of the case are ordered by document, then by position.
+    /// <paramref name="first"/> selects the first one; otherwise the next
+    /// (<paramref name="step"/> &gt; 0) or previous one from the cursor (the start of the
+    /// selection in the shown document), wrapping around at the ends.
+    /// </summary>
+    internal void ShowOccurrence(DetectionGroupViewModel group, bool first, int step)
+    {
+        var ordered = group
+            .Occurrences.Select(o =>
+                (o.Document, o.Detection, Index: Documents.IndexOf(o.Document))
+            )
+            .OrderBy(o => o.Index)
+            .ThenBy(o => o.Detection.Start)
+            .ToList();
+        if (ordered.Count == 0)
+        {
+            return;
+        }
+
+        var shown = SelectedDocument is null ? 0 : Documents.IndexOf(SelectedDocument);
+        var cursor = Math.Min(SelectionStart, SelectionEnd);
+        int index;
+        if (first)
+        {
+            index = 0;
+        }
+        else if (step > 0)
+        {
+            index = ordered.FindIndex(o =>
+                o.Index > shown || (o.Index == shown && o.Detection.Start > cursor)
+            );
+            index = index < 0 ? 0 : index;
+        }
+        else
+        {
+            index = ordered.FindLastIndex(o =>
+                o.Index < shown || (o.Index == shown && o.Detection.Start < cursor)
+            );
+            index = index < 0 ? ordered.Count - 1 : index;
+        }
+
+        var (document, detection, _) = ordered[index];
+        if (SelectedDocument != document)
+        {
+            SelectedDocument = document;
+        }
+
+        SelectionStart = detection.Start;
+        SelectionEnd = detection.End;
+        var (anonymizedStart, anonymizedEnd) = AnonymizedRange(detection);
+        Message =
+            ordered.Count == 1
+                ? null
+                : $"\"{group.Text}\": occurrence {index + 1} of {ordered.Count}.";
+        OccurrenceShown?.Invoke(
+            this,
+            new OccurrenceEventArgs(detection.Start, detection.End, anonymizedStart, anonymizedEnd)
+        );
+    }
+
+    /// <summary>Where a detection of the shown document is in the anonymized text.</summary>
+    private (int Start, int End) AnonymizedRange(Detection target)
+    {
+        var shift = 0;
+        foreach (var d in ShownDetections.Where(d => d.IsReplaced).OrderBy(d => d.Start))
+        {
+            if (d == target)
+            {
+                return (d.Start + shift, d.Start + shift + d.Placeholder!.Length);
+            }
+
+            if (d.End <= target.Start)
+            {
+                shift += d.Placeholder!.Length - d.Length;
+            }
+        }
+
+        // Kept in clear: the original text stays where it is, shifted by the replacements.
+        return (target.Start + shift, target.End + shift);
     }
 
     internal void SetStatus(DetectionGroupViewModel group, ReviewStatus status)

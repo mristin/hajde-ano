@@ -762,7 +762,7 @@ The extracted text of a PDF is not stored; it is recomputed from the PDF.
 ## GUI
 
 * **Input** becomes the list of documents of the case: *Add text* (paste or type),
-  *Open files…* (several at once: `.txt`, `.md`, `.pdf`), remove, reorder. Selecting a
+  *Add files…* (several at once: `.txt`, `.md`, `.pdf`), remove, reorder. Selecting a
   text document shows its editable text; selecting a PDF shows its extracted text,
   read-only, with the number of pages and warnings (pages without text, images). The
   button *Detect private information* runs on all documents.

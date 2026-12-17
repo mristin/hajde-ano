@@ -78,23 +78,50 @@
                 Text="{Binding CaseTitle}"
                 Margin="4,0,0,4"
             />
-            <TabControl SelectedIndex="{Binding SelectedTab}">
-                <TabItem Header="Input">
-                    <views:InputView DataContext="{Binding Input}" />
-                </TabItem>
-                <TabItem Header="Review">
-                    <views:ReviewView DataContext="{Binding Review}" />
-                </TabItem>
-                <TabItem Header="Restore">
-                    <views:RestoreView DataContext="{Binding Restore}" />
-                </TabItem>
-                <TabItem Header="Entities">
-                    <views:EntitiesView DataContext="{Binding Entities}" />
-                </TabItem>
-                <TabItem Header="Settings">
-                    <views:SettingsView DataContext="{Binding Settings}" />
-                </TabItem>
-            </TabControl>
+            <Grid>
+                <!-- Everything here belongs to a case: nothing can be done before there is one. -->
+                <TabControl SelectedIndex="{Binding SelectedTab}" IsEnabled="{Binding HasCase}">
+                    <TabItem Header="Input">
+                        <views:InputView DataContext="{Binding Input}" />
+                    </TabItem>
+                    <TabItem Header="Review">
+                        <views:ReviewView DataContext="{Binding Review}" />
+                    </TabItem>
+                    <TabItem Header="Restore">
+                        <views:RestoreView DataContext="{Binding Restore}" />
+                    </TabItem>
+                    <TabItem Header="Entities">
+                        <views:EntitiesView DataContext="{Binding Entities}" />
+                    </TabItem>
+                    <TabItem Header="Settings">
+                        <views:SettingsView DataContext="{Binding Settings}" />
+                    </TabItem>
+                </TabControl>
+                <Border
+                    IsVisible="{Binding !HasCase}"
+                    Classes="card"
+                    Background="#F5A623"
+                    BorderBrush="#B76E00"
+                    HorizontalAlignment="Center"
+                    VerticalAlignment="Center"
+                    Padding="24,16"
+                    MaxWidth="480"
+                >
+                    <StackPanel Spacing="6">
+                        <TextBlock
+                            Text="Create a case first"
+                            FontWeight="SemiBold"
+                            FontSize="18"
+                            Foreground="Black"
+                        />
+                        <TextBlock
+                            TextWrapping="Wrap"
+                            Foreground="Black"
+                            Text="Enter a name for the case on the left (for example the client) and click Create case, or select an existing case. The documents, the review and the mappings of names to placeholders all belong to a case."
+                        />
+                    </StackPanel>
+                </Border>
+            </Grid>
         </DockPanel>
 
         <Border Grid.Column="1" Grid.Row="1" Padding="16,6">

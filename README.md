@@ -25,7 +25,7 @@ No private text, name or mapping ever leaves your computer.
 
 2. **Cases.** Create a case, for example one per client.
    Each case has its own dictionary of entities, so the same person gets the same placeholder in every document of that case.
-3. **Input.** A case holds one or more documents: paste or type a text (*Add text*), or open `.pdf`, `.txt` and `.md` files (*Open files…*, several at once).
+3. **Input.** A case holds one or more documents: paste or type a text (*Add text*), or open `.pdf`, `.txt` and `.md` files (*Add files…*, several at once).
    Then click *Detect private information*: all documents of the case are checked together, so a name found in one document is anonymized in all of them, with the same placeholder.
    For a PDF, the text is read from the PDF itself (born-digital PDFs and scans with an OCR text layer); scanned pages without a text layer are reported, since they cannot be checked.
 

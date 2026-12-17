@@ -6,6 +6,22 @@
     x:Class="HajdeAno.App.Views.ReviewView"
     x:DataType="vm:ReviewViewModel"
 >
+    <UserControl.Styles>
+        <Style Selector="Border.entity">
+            <Setter Property="Padding" Value="8,6" />
+            <Setter Property="CornerRadius" Value="4" />
+            <Setter Property="Background" Value="Transparent" />
+        </Style>
+        <Style Selector="Border.entity.review">
+            <Setter Property="Background" Value="#88F5A623" />
+        </Style>
+        <Style Selector="Border.entity.approved">
+            <Setter Property="Background" Value="#553B82F6" />
+        </Style>
+        <Style Selector="Border.entity.rejected">
+            <Setter Property="Background" Value="#33808080" />
+        </Style>
+    </UserControl.Styles>
     <Grid RowDefinitions="Auto,*,Auto" Margin="4,8">
         <StackPanel Grid.Row="0" Spacing="4" Margin="0,0,0,8">
             <TextBlock
@@ -61,6 +77,7 @@
                 <Border Classes="card">
                     <ScrollViewer>
                         <c:HighlightedTextBlock
+                            x:Name="OriginalText"
                             Segments="{Binding OriginalSegments}"
                             TextWrapping="Wrap"
                             FontSize="14"
@@ -75,6 +92,7 @@
                 <Border Classes="card">
                     <ScrollViewer>
                         <c:HighlightedTextBlock
+                            x:Name="AnonymizedText"
                             Segments="{Binding AnonymizedSegments}"
                             TextWrapping="Wrap"
                             FontSize="14"
@@ -92,78 +110,115 @@
                     />
                     <TextBlock Classes="h2" Text="Detected entities" VerticalAlignment="Center" />
                 </DockPanel>
-                <ListBox ItemsSource="{Binding Groups}">
+                <ListBox
+                    ItemsSource="{Binding Groups}"
+                    DoubleTapped="OnEntityDoubleTapped"
+                    ToolTip.Tip="Double-click an entity to show its first occurrence in the text; ‹ and › go to the previous and next one from the cursor."
+                >
                     <ListBox.ItemTemplate>
                         <DataTemplate x:DataType="vm:DetectionGroupViewModel">
-                            <Grid ColumnDefinitions="*,Auto" RowDefinitions="Auto,Auto,Auto,Auto">
-                                <TextBlock
-                                    Grid.Row="0"
-                                    Text="{Binding Text}"
-                                    FontWeight="SemiBold"
-                                    TextWrapping="Wrap"
-                                />
-                                <TextBlock
-                                    Grid.Row="0"
-                                    Grid.Column="1"
-                                    Text="{Binding CountText}"
-                                    Opacity="0.7"
-                                    Margin="6,0,0,0"
-                                />
-                                <StackPanel
-                                    Grid.Row="1"
-                                    Grid.ColumnSpan="2"
-                                    Orientation="Horizontal"
-                                    Spacing="6"
+                            <!-- Same colours as in the text: orange = needs a decision,
+                                 blue = will be anonymized, gray = kept in clear. -->
+                            <Border
+                                Classes="entity"
+                                Classes.review="{Binding IsPendingReview}"
+                                Classes.approved="{Binding IsApproved}"
+                                Classes.rejected="{Binding IsRejected}"
+                            >
+                                <Grid
+                                    ColumnDefinitions="*,Auto"
+                                    RowDefinitions="Auto,Auto,Auto,Auto"
                                 >
                                     <TextBlock
-                                        Text="{Binding Placeholder}"
-                                        Foreground="#2563EB"
-                                        FontFamily="monospace"
+                                        Grid.Row="0"
+                                        Text="{Binding Text}"
+                                        FontWeight="SemiBold"
+                                        TextWrapping="Wrap"
                                     />
-                                    <TextBlock Text="{Binding StatusText}" Opacity="0.7" />
+                                    <StackPanel
+                                        Grid.Row="0"
+                                        Grid.Column="1"
+                                        Orientation="Horizontal"
+                                        Spacing="2"
+                                        VerticalAlignment="Top"
+                                    >
+                                        <TextBlock
+                                            Text="{Binding CountText}"
+                                            Opacity="0.7"
+                                            Margin="6,0,4,0"
+                                            VerticalAlignment="Center"
+                                        />
+                                        <Button
+                                            Content="‹"
+                                            Command="{Binding ShowPreviousCommand}"
+                                            ToolTip.Tip="Previous occurrence before the cursor"
+                                            FontSize="12"
+                                            Padding="6,0"
+                                        />
+                                        <Button
+                                            Content="›"
+                                            Command="{Binding ShowNextCommand}"
+                                            ToolTip.Tip="Next occurrence after the cursor"
+                                            FontSize="12"
+                                            Padding="6,0"
+                                        />
+                                    </StackPanel>
+                                    <StackPanel
+                                        Grid.Row="1"
+                                        Grid.ColumnSpan="2"
+                                        Orientation="Horizontal"
+                                        Spacing="6"
+                                    >
+                                        <TextBlock
+                                            Text="{Binding Placeholder}"
+                                            Foreground="#2563EB"
+                                            FontFamily="monospace"
+                                        />
+                                        <TextBlock Text="{Binding StatusText}" Opacity="0.7" />
+                                        <TextBlock
+                                            Text="{Binding Sources}"
+                                            Opacity="0.5"
+                                            FontSize="11"
+                                            VerticalAlignment="Center"
+                                        />
+                                    </StackPanel>
                                     <TextBlock
-                                        Text="{Binding Sources}"
-                                        Opacity="0.5"
+                                        Grid.Row="2"
+                                        Grid.ColumnSpan="2"
+                                        Text="{Binding Note}"
                                         FontSize="11"
-                                        VerticalAlignment="Center"
+                                        Foreground="#B76E00"
+                                        TextWrapping="Wrap"
+                                        IsVisible="{Binding Note, Converter={x:Static ObjectConverters.IsNotNull}}"
                                     />
-                                </StackPanel>
-                                <TextBlock
-                                    Grid.Row="2"
-                                    Grid.ColumnSpan="2"
-                                    Text="{Binding Note}"
-                                    FontSize="11"
-                                    Foreground="#B76E00"
-                                    TextWrapping="Wrap"
-                                    IsVisible="{Binding Note, Converter={x:Static ObjectConverters.IsNotNull}}"
-                                />
-                                <StackPanel
-                                    Grid.Row="3"
-                                    Grid.ColumnSpan="2"
-                                    Orientation="Horizontal"
-                                    Spacing="6"
-                                    Margin="0,4,0,0"
-                                >
-                                    <ComboBox
-                                        ItemsSource="{Binding AllCategories}"
-                                        SelectedItem="{Binding Category}"
-                                        MinWidth="150"
-                                        FontSize="12"
-                                    />
-                                    <Button
-                                        Content="✓ Anonymize"
-                                        Command="{Binding ApproveCommand}"
-                                        FontSize="12"
-                                        Padding="6,2"
-                                    />
-                                    <Button
-                                        Content="✗ Keep"
-                                        Command="{Binding RejectCommand}"
-                                        FontSize="12"
-                                        Padding="6,2"
-                                    />
-                                </StackPanel>
-                            </Grid>
+                                    <StackPanel
+                                        Grid.Row="3"
+                                        Grid.ColumnSpan="2"
+                                        Orientation="Horizontal"
+                                        Spacing="6"
+                                        Margin="0,4,0,0"
+                                    >
+                                        <ComboBox
+                                            ItemsSource="{Binding AllCategories}"
+                                            SelectedItem="{Binding Category}"
+                                            MinWidth="150"
+                                            FontSize="12"
+                                        />
+                                        <Button
+                                            Content="✓ Anonymize"
+                                            Command="{Binding ApproveCommand}"
+                                            FontSize="12"
+                                            Padding="6,2"
+                                        />
+                                        <Button
+                                            Content="✗ Keep"
+                                            Command="{Binding RejectCommand}"
+                                            FontSize="12"
+                                            Padding="6,2"
+                                        />
+                                    </StackPanel>
+                                </Grid>
+                            </Border>
                         </DataTemplate>
                     </ListBox.ItemTemplate>
                 </ListBox>

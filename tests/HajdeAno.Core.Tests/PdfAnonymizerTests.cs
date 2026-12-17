@@ -554,6 +554,87 @@ public sealed class PdfAnonymizerTests
         Assert.Contains("inline image", e.Message, StringComparison.Ordinal);
     }
 
+    /// <summary>
+    /// A page with visible text over a gray image which has the name in its pixels too
+    /// (e.g. a letterhead or a printed-and-scanned form under a born-digital text layer).
+    /// </summary>
+    private static byte[] TextOverImage(string patternObjects, string fill)
+    {
+        const int W = 300;
+        const int H = 100;
+        var gray = new byte[W * H];
+        var b = new PdfBuilder();
+        var catalog = b.Reserve();
+        var pagesObj = b.Reserve();
+        var font = b.Helvetica();
+        var image = b.Stream(
+            $"/Type /XObject /Subtype /Image /Width {W} /Height {H} /ColorSpace /DeviceGray /BitsPerComponent 8",
+            gray,
+            flate: true
+        );
+        var patterns =
+            patternObjects.Length == 0
+                ? ""
+                : $"/Pattern << /P1 {b.Stream(patternObjects.Replace("IMAGE", $"{image} 0 R", StringComparison.Ordinal), "q 10 0 0 10 0 0 cm /Im1 Do Q 0 0 5 5 re f")} 0 R >>";
+        var contents = b.Stream(
+            "",
+            fill
+                + "q 300 0 0 100 50 650 cm /Im1 Do Q BT /F1 12 Tf 72 700 Td (Frau Zora Blumenthal) Tj ET",
+            flate: true
+        );
+        var page = b.Object(
+            $"<< /Type /Page /Parent {pagesObj} 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 {font} 0 R >> /XObject << /Im1 {image} 0 R >> {patterns} >> /Contents {contents} 0 R >>"
+        );
+        b.Set(pagesObj, $"<< /Type /Pages /Kids [{page} 0 R] /Count 1 >>");
+        b.Set(catalog, $"<< /Type /Catalog /Pages {pagesObj} 0 R >>");
+        return b.Build(catalog);
+    }
+
+    [Fact]
+    public void Erases_the_pixels_under_visible_text()
+    {
+        var pdf = TextOverImage("", "");
+
+        var (output, _) = Anonymize(pdf, (Secret, "[PERSON_1]"));
+
+        AssertGone(output, Secret);
+        AssertPlaceholder(output, "[PERSON_1]");
+
+        // The image covers x 50..350 and y 650..750 at one pixel per point (row 0 on top);
+        // the text is on the baseline y = 700, "Zora Blumenthal" from x ≈ 101 to 190.
+        var (pixels, w, _) = Image(output);
+        int Pixel(double x, double y) => pixels[((int)(750 - y) * w) + (int)(x - 50)];
+        foreach (var x in new[] { 105.0, 140, 185 })
+        {
+            foreach (var y in new[] { 698.0, 703, 708 })
+            {
+                Assert.Equal(255, Pixel(x, y));
+            }
+        }
+
+        // Kept text, and the image away from the name, are left as they were.
+        Assert.Equal(0, Pixel(80, 703));
+        Assert.Equal(0, Pixel(140, 740));
+        Assert.Equal(0, Pixel(140, 660));
+        Assert.Equal(0, Pixel(300, 703));
+    }
+
+    [Fact]
+    public void Refuses_a_fill_pattern_with_an_image_on_a_page_with_removed_text()
+    {
+        // A tiling pattern is copied as it is; if it holds an image, the removed name
+        // could stay visible in it.
+        var pdf = TextOverImage(
+            "/PatternType 1 /PaintType 1 /TilingType 1 /BBox [0 0 10 10] /XStep 10 /YStep 10 /Resources << /XObject << /Im1 IMAGE >> >>",
+            "/Pattern cs /P1 scn 0 0 595 842 re f "
+        );
+
+        var e = Assert.Throws<PdfAnonymizationException>(() =>
+            Anonymize(pdf, (Secret, "[PERSON_1]"))
+        );
+        Assert.Contains("fill pattern", e.Message, StringComparison.Ordinal);
+    }
+
     [Fact]
     public void Erases_rgb_scans_with_a_soft_mask()
     {

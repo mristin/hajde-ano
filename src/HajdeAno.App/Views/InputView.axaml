@@ -14,7 +14,7 @@
                     ToolTip.Tip="Adds an empty text document to the case, to paste or type into."
                 />
                 <Button
-                    Content="Open files…"
+                    Content="Add files…"
                     Command="{Binding OpenFileCommand}"
                     ToolTip.Tip="Adds PDF, text or Markdown files to the case. Several files can be chosen at once."
                 />
@@ -169,7 +169,7 @@
                     IsReadOnly="{Binding IsReadOnly}"
                     AcceptsReturn="True"
                     TextWrapping="Wrap"
-                    PlaceholderText="Paste the original case description here, or open PDF and text files…"
+                    PlaceholderText="Paste the original case description here, or add PDF and text files…"
                     FontSize="14"
                 />
             </DockPanel>

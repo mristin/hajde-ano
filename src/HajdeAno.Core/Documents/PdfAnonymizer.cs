@@ -587,6 +587,14 @@ public static class PdfAnonymizer
                         CheckInlineImage(state);
                         output.Add(op);
                         break;
+                    case SetNonStrokeColorAdvanced { PatternName: { } pattern }:
+                        CheckPattern(pattern, resources);
+                        output.Add(op);
+                        break;
+                    case SetStrokeColorAdvanced { PatternName: { } pattern }:
+                        CheckPattern(pattern, resources);
+                        output.Add(op);
+                        break;
                     case BeginMarkedContentWithProperties bdc
                         when HasReplacementText(bdc.Properties):
                         output.Add(new BeginMarkedContent(bdc.Name));
@@ -933,6 +941,72 @@ public static class PdfAnonymizer
             }
 
             return result;
+        }
+
+        /// <summary>
+        /// A tiling pattern is a small content stream repeated as a fill; it may contain
+        /// images or text, which are copied unchanged. On a page with removed text, such a
+        /// pattern could keep the removed information visible under it, so it is refused.
+        /// (Patterns made only of vector graphics, and shadings, carry no text or pixels.)
+        /// </summary>
+        private void CheckPattern(NameToken name, DictionaryToken resources)
+        {
+            if (plan.EraseAreas.Count == 0)
+            {
+                return;
+            }
+
+            var patterns = PdfObjectWriter.Resolve<DictionaryToken>(
+                resources.Data.GetValueOrDefault(NameToken.Pattern.Data),
+                scanner
+            );
+            if (
+                patterns is null
+                || !patterns.TryGet(name, out var token)
+                || PdfObjectWriter.Resolve(token, scanner) is not StreamToken tiling
+            )
+            {
+                // Missing, or a shading pattern (a dictionary): nothing to erase.
+                return;
+            }
+
+            IReadOnlyList<IGraphicsStateOperation> operations;
+            try
+            {
+                operations = new PageContentParser(
+                    ReflectionGraphicsStateOperationFactory.Instance,
+                    new StackDepthGuard(256),
+                    true
+                ).Parse(
+                    page.Number,
+                    new MemoryInputBytes(PdfObjectWriter.Decode(tiling, scanner)),
+                    PdfObjectWriter.SilentLog.Instance
+                );
+            }
+            catch (Exception e) when (e is not (OutOfMemoryException or PdfAnonymizationException))
+            {
+                throw new PdfAnonymizationException(
+                    $"A fill pattern on page {page.Number} cannot be read ({e.GetType().Name}).",
+                    e
+                );
+            }
+
+            if (
+                operations.Any(o =>
+                    o
+                        is InvokeNamedXObject
+                            or EndInlineImage
+                            or ShowText
+                            or ShowTextsWithPositioning
+                            or MoveToNextLineShowText
+                            or MoveToNextLineShowTextWithSpacing
+                )
+            )
+            {
+                throw new PdfAnonymizationException(
+                    $"Page {page.Number} is painted with a fill pattern that contains images or text, which cannot be erased safely."
+                );
+            }
         }
 
         private void CheckInlineImage(TextGraphicsState state)
