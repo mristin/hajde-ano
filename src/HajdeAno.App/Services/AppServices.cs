@@ -32,10 +32,14 @@ public interface IUiServices
 {
     Task SetClipboardTextAsync(string text);
 
-    Task<string?> PickTextFileAsync();
+    /// <summary>Ask for documents to add to a case (text, Markdown, PDF); empty if cancelled.</summary>
+    Task<IReadOnlyList<string>> PickInputFilesAsync();
 
     /// <summary>Ask where to save a text file; returns null if cancelled.</summary>
     Task<string?> PickSaveTextFileAsync(string suggestedName);
+
+    /// <summary>Ask where to save an anonymized PDF; returns null if cancelled.</summary>
+    Task<string?> PickSavePdfFileAsync(string suggestedName);
 
     /// <summary>Ask for an answer to restore (Word, text or Markdown).</summary>
     Task<string?> PickAnswerFileAsync();

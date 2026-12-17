@@ -1,15 +1,48 @@
+using System.Collections.ObjectModel;
 using System.Diagnostics;
 using Avalonia.Threading;
 using CommunityToolkit.Mvvm.ComponentModel;
 using CommunityToolkit.Mvvm.Input;
 using HajdeAno.App.Services;
 using HajdeAno.Core;
+using HajdeAno.Core.Documents;
 using HajdeAno.Core.Llm;
 using HajdeAno.Core.Storage;
 
 namespace HajdeAno.App.ViewModels;
 
-/// <summary>Screen 2: paste or open the original text and run detection.</summary>
+/// <summary>A document of the case in the list on the Input screen.</summary>
+public sealed partial class DocumentItemViewModel(CaseDocument document) : ViewModelBase
+{
+    public CaseDocument Document { get; } = document;
+
+    public string Name => Document.Name;
+
+    public bool IsPdf => Document.Kind == DocumentKind.Pdf;
+
+    public string KindLabel => IsPdf ? "PDF" : "Text";
+
+    /// <summary>The bytes of a PDF, loaded from the session when needed.</summary>
+    public byte[]? Pdf { get; set; }
+
+    /// <summary>The text of a PDF as read for detection.</summary>
+    public PdfText? PdfText { get; set; }
+
+    /// <summary>Why a PDF could not be read (no private content).</summary>
+    public string? LoadError { get; set; }
+
+    /// <summary>Pages, warnings, … (no private content).</summary>
+    [ObservableProperty]
+    private string _details = "";
+
+    /// <summary>The text that detection works on.</summary>
+    public string Text => IsPdf ? PdfText?.Text ?? "" : Document.Text ?? "";
+}
+
+/// <summary>
+/// Screen 2: the documents of the case (texts and PDFs). Text documents are edited here;
+/// PDFs show the text that is read from them. Detection runs on all documents together.
+/// </summary>
 public sealed partial class InputViewModel : ViewModelBase, IDisposable
 {
     private readonly WorkspaceViewModel _workspace;
@@ -47,6 +80,23 @@ public sealed partial class InputViewModel : ViewModelBase, IDisposable
 
     public WorkspaceViewModel Workspace => _workspace;
 
+    public ObservableCollection<DocumentItemViewModel> Documents { get; } = [];
+
+    [ObservableProperty]
+    [NotifyPropertyChangedFor(nameof(IsReadOnly), nameof(HasDocument))]
+    [NotifyCanExecuteChangedFor(
+        nameof(RemoveDocumentCommand),
+        nameof(MoveUpCommand),
+        nameof(MoveDownCommand)
+    )]
+    private DocumentItemViewModel? _selectedDocument;
+
+    /// <summary>The text of a PDF cannot be edited: it must match the PDF.</summary>
+    public bool IsReadOnly => SelectedDocument?.IsPdf == true;
+
+    public bool HasDocument => SelectedDocument is not null;
+
+    /// <summary>The text of the selected document.</summary>
     [ObservableProperty]
     [NotifyCanExecuteChangedFor(nameof(DetectCommand))]
     private string _text = "";
@@ -55,13 +105,78 @@ public sealed partial class InputViewModel : ViewModelBase, IDisposable
     [NotifyCanExecuteChangedFor(nameof(DetectCommand), nameof(CancelCommand))]
     private bool _isBusy;
 
-    /// <summary>Whether the draft has been saved (shown next to the text box).</summary>
+    /// <summary>Whether the text has been saved (shown next to the text box).</summary>
     [ObservableProperty]
     private string? _draftStatus;
+
+    partial void OnSelectedDocumentChanged(
+        DocumentItemViewModel? oldValue,
+        DocumentItemViewModel? newValue
+    )
+    {
+        if (_loadingDraft)
+        {
+            return;
+        }
+
+        // Save the text of the document that is left before showing the next one.
+        if (oldValue is not null && _dirty)
+        {
+            SaveText(oldValue);
+        }
+
+        ShowSelected();
+    }
+
+    /// <summary>Show the text of the selected document (without marking it as changed).</summary>
+    private void ShowSelected()
+    {
+        var item = SelectedDocument;
+        if (item is { IsPdf: true })
+        {
+            EnsurePdfLoaded(item);
+        }
+
+        _loadingDraft = true;
+        try
+        {
+            Text = item?.Text ?? "";
+        }
+        finally
+        {
+            _loadingDraft = false;
+        }
+
+        Error = item?.LoadError;
+        DetectCommand.NotifyCanExecuteChanged();
+    }
 
     partial void OnTextChanged(string value)
     {
         if (_loadingDraft || _draftCase is null)
+        {
+            return;
+        }
+
+        // Typing into an empty case creates a text document.
+        if (SelectedDocument is null)
+        {
+            var document = NewTextDocument();
+            _draftCase.Documents.Add(document);
+            var item = new DocumentItemViewModel(document);
+            Documents.Add(item);
+            _loadingDraft = true;
+            try
+            {
+                SelectedDocument = item;
+            }
+            finally
+            {
+                _loadingDraft = false;
+            }
+        }
+
+        if (SelectedDocument.IsPdf)
         {
             return;
         }
@@ -83,7 +198,19 @@ public sealed partial class InputViewModel : ViewModelBase, IDisposable
         _autosave.Start();
     }
 
-    /// <summary>Switch to the draft of another case, saving the current one first.</summary>
+    private CaseDocument NewTextDocument()
+    {
+        var used = Documents.Select(d => d.Name).ToHashSet(StringComparer.Ordinal);
+        var n = 1;
+        while (used.Contains($"Text {n}"))
+        {
+            n++;
+        }
+
+        return new CaseDocument { Name = $"Text {n}", Kind = DocumentKind.Text };
+    }
+
+    /// <summary>Switch to the documents of another case, saving the current one first.</summary>
     public void LoadDraft(CaseFile? caseFile)
     {
         FlushDraft();
@@ -92,56 +219,95 @@ public sealed partial class InputViewModel : ViewModelBase, IDisposable
         _loadingDraft = true;
         try
         {
-            Text = caseFile?.Draft ?? "";
+            Documents.Clear();
+            foreach (var d in caseFile?.Documents ?? [])
+            {
+                Documents.Add(new DocumentItemViewModel(d));
+            }
+
+            SelectedDocument = Documents.FirstOrDefault();
         }
         finally
         {
             _loadingDraft = false;
         }
 
-        DraftStatus = string.IsNullOrEmpty(Text) ? null : "Restored from the case.";
+        ShowSelected();
+        DraftStatus = Documents.Count == 0 ? null : "Restored from the case.";
     }
 
     /// <summary>
-    /// Save pending changes of the draft into the case file. Nothing is written if
-    /// the text did not actually change. Errors are reported, never thrown, since this also
-    /// runs from a timer and when the window closes.
+    /// Save pending changes of the selected text document into the case file. Nothing is
+    /// written if the text did not actually change. Errors are reported, never thrown,
+    /// since this also runs from a timer and when the window closes.
     /// </summary>
     public void FlushDraft()
     {
         _autosave.Stop();
-        var session = _workspace.Services.Session;
-        if (!_dirty || _draftCase is null || session is null)
+        if (!_dirty || SelectedDocument is null)
         {
             return;
         }
 
-        var draft = Text.Length == 0 ? null : Text;
-        if (draft == _draftCase.Draft)
+        SaveText(SelectedDocument);
+    }
+
+    private void SaveText(DocumentItemViewModel item)
+    {
+        _autosave.Stop();
+        var session = _workspace.Services.Session;
+        if (_draftCase is null || session is null || item.IsPdf)
         {
             _dirty = false;
-            DraftStatus = draft is null ? null : "Saved in the case.";
             return;
         }
 
-        var previous = _draftCase.Draft;
-        _draftCase.Draft = draft;
+        var text = Text;
+        if (text == (item.Document.Text ?? ""))
+        {
+            _dirty = false;
+            DraftStatus = "Saved in the case.";
+            return;
+        }
+
+        var previous = item.Document.Text;
+        item.Document.Text = text;
         try
         {
             session.Save(_draftCase);
             _dirty = false;
-            DraftStatus = draft is null ? null : "Saved in the case.";
+            DraftStatus = "Saved in the case.";
         }
         catch (Exception e) when (e is IOException or UnauthorizedAccessException)
         {
             // Keep the changes pending; the next change or flush tries again.
-            _draftCase.Draft = previous;
+            item.Document.Text = previous;
             DraftStatus =
                 $"Could not save the text ({e.GetType().Name}). Retrying on the next change.";
         }
     }
 
-    /// <summary>Drop the draft without saving (used before deleting its case).</summary>
+    /// <summary>Save the list of documents of the case.</summary>
+    private void SaveCase()
+    {
+        var session = _workspace.Services.Session;
+        if (_draftCase is null || session is null)
+        {
+            return;
+        }
+
+        try
+        {
+            session.Save(_draftCase);
+            DraftStatus = "Saved in the case.";
+        }
+        catch (Exception e) when (e is IOException or UnauthorizedAccessException)
+        {
+            Error = $"Could not save the case ({e.GetType().Name}).";
+        }
+    }
+
+    /// <summary>Drop the documents without saving (used before deleting their case).</summary>
     public void ForgetDraft()
     {
         _autosave.Stop();
@@ -151,6 +317,8 @@ public sealed partial class InputViewModel : ViewModelBase, IDisposable
         _loadingDraft = true;
         try
         {
+            Documents.Clear();
+            SelectedDocument = null;
             Text = "";
         }
         finally
@@ -159,6 +327,47 @@ public sealed partial class InputViewModel : ViewModelBase, IDisposable
         }
 
         DraftStatus = null;
+    }
+
+    /// <summary>Load the bytes and the text of a PDF document from the session.</summary>
+    private void EnsurePdfLoaded(DocumentItemViewModel item)
+    {
+        if (item.PdfText is not null || item.LoadError is not null)
+        {
+            return;
+        }
+
+        var session = _workspace.Services.Session;
+        if (session is null || _draftCase is null)
+        {
+            return;
+        }
+
+        try
+        {
+            item.Pdf ??= session.LoadDocumentData(_draftCase.Id, item.Document.Id);
+            SetPdf(item, item.Pdf, PdfTextReader.Read(item.Pdf));
+        }
+        catch (Exception e) when (e is IOException or UnauthorizedAccessException)
+        {
+            // The message of the reader never contains content of the PDF.
+            item.LoadError = $"The PDF cannot be read: {e.Message}";
+            item.Details = "PDF · cannot be read";
+        }
+    }
+
+    private static void SetPdf(DocumentItemViewModel item, byte[] pdf, PdfText text)
+    {
+        item.Pdf = pdf;
+        item.PdfText = text;
+        var details = $"PDF · {text.PageCount} page(s)";
+        if (text.PagesWithoutText.Count > 0)
+        {
+            details +=
+                $" · no text on page(s) {string.Join(", ", text.PagesWithoutText)} (scan without OCR)";
+        }
+
+        item.Details = details;
     }
 
     [ObservableProperty]
@@ -208,19 +417,6 @@ public sealed partial class InputViewModel : ViewModelBase, IDisposable
 
     private Func<Task>? _confirmedAction;
 
-    /// <summary>Run the action, but ask first if it would discard existing text.</summary>
-    private Task RunReplacingTextAsync(string question, Func<Task> action)
-    {
-        if (string.IsNullOrEmpty(Text))
-        {
-            return action();
-        }
-
-        ConfirmQuestion = question;
-        _confirmedAction = action;
-        return Task.CompletedTask;
-    }
-
     [RelayCommand]
     private async Task ConfirmAsync()
     {
@@ -240,44 +436,197 @@ public sealed partial class InputViewModel : ViewModelBase, IDisposable
         _confirmedAction = null;
     }
 
+    /// <summary>Add an empty text document to the case.</summary>
     [RelayCommand]
-    private Task NewAsync() =>
-        RunReplacingTextAsync(
-            "Start a new text? The current text of this case will be deleted.",
-            () =>
-            {
-                SetText("");
-                return Task.CompletedTask;
-            }
-        );
+    private Task NewAsync()
+    {
+        if (_draftCase is null)
+        {
+            Error = "Create or select a case first.";
+            return Task.CompletedTask;
+        }
 
+        FlushDraft();
+        var document = NewTextDocument();
+        _draftCase.Documents.Add(document);
+        SaveCase();
+        var item = new DocumentItemViewModel(document);
+        Documents.Add(item);
+        SelectedDocument = item;
+        return Task.CompletedTask;
+    }
+
+    /// <summary>Add files (text, Markdown or PDF) to the case as documents.</summary>
     [RelayCommand]
-    private Task OpenFileAsync() =>
-        RunReplacingTextAsync(
-            "Open another file? The current text of this case will be replaced.",
-            async () =>
+    private async Task OpenFileAsync()
+    {
+        if (_draftCase is null)
+        {
+            Error = "Create or select a case first.";
+            return;
+        }
+
+        var paths = await _workspace.Ui.PickInputFilesAsync();
+        if (paths.Count == 0)
+        {
+            return;
+        }
+
+        FlushDraft();
+        var session = _workspace.Services.Session;
+        DocumentItemViewModel? last = null;
+        var failed = 0;
+        foreach (var path in paths)
+        {
+            try
             {
-                var path = await _workspace.Ui.PickTextFileAsync();
-                if (path is null)
+                var bytes = await File.ReadAllBytesAsync(path);
+                var name = Path.GetFileName(path);
+                if (IsPdf(path, bytes))
                 {
-                    return;
+                    var text = await Task.Run(() => PdfTextReader.Read(bytes));
+                    var document = new CaseDocument { Name = name, Kind = DocumentKind.Pdf };
+                    session?.SaveDocumentData(_draftCase.Id, document.Id, bytes);
+                    _draftCase.Documents.Add(document);
+                    last = new DocumentItemViewModel(document);
+                    SetPdf(last, bytes, text);
+                }
+                else
+                {
+                    var document = new CaseDocument
+                    {
+                        Name = name,
+                        Kind = DocumentKind.Text,
+                        Text = await File.ReadAllTextAsync(path),
+                    };
+                    _draftCase.Documents.Add(document);
+                    last = new DocumentItemViewModel(document);
                 }
 
+                Documents.Add(last);
+            }
+            catch (Exception e) when (e is IOException or UnauthorizedAccessException)
+            {
+                failed++;
+            }
+        }
+
+        SaveCase();
+        if (last is not null)
+        {
+            SelectedDocument = last;
+        }
+
+        // The message may contain the path, which may contain names: never show it.
+        Error = failed == 0 ? null : $"{failed} file(s) could not be read.";
+    }
+
+    private static bool IsPdf(string path, byte[] bytes) =>
+        path.EndsWith(".pdf", StringComparison.OrdinalIgnoreCase)
+        || bytes.AsSpan().StartsWith("%PDF"u8);
+
+    private bool CanRemoveDocument() => SelectedDocument is not null;
+
+    /// <summary>Remove the selected document from the case (asks first).</summary>
+    [RelayCommand(CanExecute = nameof(CanRemoveDocument))]
+    private void RemoveDocument()
+    {
+        var item = SelectedDocument;
+        if (item is null || _draftCase is null)
+        {
+            return;
+        }
+
+        ConfirmQuestion =
+            $"Remove the document \"{item.Name}\" from the case? Its text{(item.IsPdf ? " and the stored PDF" : "")} will be deleted.";
+        _confirmedAction = () =>
+        {
+            _autosave.Stop();
+            _dirty = false;
+            _draftCase.Documents.Remove(item.Document);
+            if (item.IsPdf)
+            {
                 try
                 {
-                    SetText(await File.ReadAllTextAsync(path));
+                    _workspace.Services.Session?.DeleteDocumentData(
+                        _draftCase.Id,
+                        item.Document.Id
+                    );
                 }
-                catch (Exception e) when (e is IOException or UnauthorizedAccessException)
+                catch (IOException e)
                 {
-                    // The message may contain the path, which may contain names.
-                    Error = $"Could not read the file ({e.GetType().Name}).";
+                    Error = $"Could not delete the stored PDF ({e.GetType().Name}).";
                 }
             }
-        );
+
+            SaveCase();
+            var index = Documents.IndexOf(item);
+            _loadingDraft = true;
+            try
+            {
+                Documents.Remove(item);
+                SelectedDocument =
+                    Documents.Count == 0 ? null : Documents[Math.Min(index, Documents.Count - 1)];
+            }
+            finally
+            {
+                _loadingDraft = false;
+            }
+
+            ShowSelected();
+            return Task.CompletedTask;
+        };
+    }
+
+    private bool CanMoveUp() => SelectedDocument is { } d && Documents.IndexOf(d) > 0;
+
+    private bool CanMoveDown() =>
+        SelectedDocument is { } d && Documents.IndexOf(d) < Documents.Count - 1;
+
+    /// <summary>Move the selected document up (the order numbers the placeholders).</summary>
+    [RelayCommand(CanExecute = nameof(CanMoveUp))]
+    private void MoveUp() => Move(-1);
+
+    [RelayCommand(CanExecute = nameof(CanMoveDown))]
+    private void MoveDown() => Move(1);
+
+    private void Move(int delta)
+    {
+        var item = SelectedDocument;
+        if (item is null || _draftCase is null)
+        {
+            return;
+        }
+
+        FlushDraft();
+        var index = Documents.IndexOf(item);
+        var target = index + delta;
+        if (target < 0 || target >= Documents.Count)
+        {
+            return;
+        }
+
+        _loadingDraft = true;
+        try
+        {
+            Documents.Move(index, target);
+            _draftCase.Documents.Remove(item.Document);
+            _draftCase.Documents.Insert(target, item.Document);
+            SelectedDocument = item;
+        }
+        finally
+        {
+            _loadingDraft = false;
+        }
+
+        SaveCase();
+        MoveUpCommand.NotifyCanExecuteChanged();
+        MoveDownCommand.NotifyCanExecuteChanged();
+    }
 
     /// <summary>
-    /// Export the original text to a file outside the session. The text of the case itself
-    /// is always saved automatically in the session.
+    /// Export the original text of the selected document to a file outside the session.
+    /// The documents of the case are always saved automatically in the session.
     /// </summary>
     [RelayCommand]
     private async Task SaveAsAsync()
@@ -301,15 +650,12 @@ public sealed partial class InputViewModel : ViewModelBase, IDisposable
         }
     }
 
-    /// <summary>Replace the text; it is saved to the case right away.</summary>
-    private void SetText(string text)
-    {
-        Text = text;
-        Error = null;
-        FlushDraft();
-    }
-
-    private bool CanDetect() => !IsBusy && !string.IsNullOrWhiteSpace(Text);
+    private bool CanDetect() =>
+        !IsBusy
+        && (
+            !string.IsNullOrWhiteSpace(Text)
+            || Documents.Any(d => d.IsPdf || !string.IsNullOrWhiteSpace(d.Document.Text))
+        );
 
     [RelayCommand(CanExecute = nameof(CanDetect))]
     private async Task DetectAsync()
@@ -321,7 +667,36 @@ public sealed partial class InputViewModel : ViewModelBase, IDisposable
             return;
         }
 
+        FlushDraft();
         Error = null;
+        var documents = new List<ReviewDocumentViewModel>();
+        foreach (var item in Documents)
+        {
+            if (item.IsPdf)
+            {
+                EnsurePdfLoaded(item);
+                if (item.LoadError is not null)
+                {
+                    Error = $"\"{item.Name}\": {item.LoadError}";
+                    return;
+                }
+            }
+
+            if (!string.IsNullOrWhiteSpace(item.Text))
+            {
+                documents.Add(
+                    new ReviewDocumentViewModel(item.Document, item.Text, item.Pdf, item.PdfText)
+                );
+            }
+        }
+
+        if (documents.Count == 0)
+        {
+            Error =
+                "There is no text to check: the documents are empty (a scanned PDF needs OCR first).";
+            return;
+        }
+
         IsBusy = true;
         _workspace.IsDetecting = true;
         RefreshModelInfo();
@@ -353,7 +728,7 @@ public sealed partial class InputViewModel : ViewModelBase, IDisposable
                 }
             }
 
-            var text = Text;
+            var texts = documents.Select(d => d.Text).ToList();
             var working = caseFile.Dictionary.Clone();
             var preexisting = working.Entities.Select(e => e.Id).ToHashSet();
             var anonymizer = new Anonymizer(extractor, settings.ToOptions());
@@ -378,8 +753,8 @@ public sealed partial class InputViewModel : ViewModelBase, IDisposable
             });
 
             var token = _cts.Token;
-            var result = await Task.Run(
-                () => anonymizer.AnalyzeAsync(text, working, progress, token),
+            var results = await Task.Run(
+                () => anonymizer.AnalyzeCollectionAsync(texts, working, progress, token),
                 token
             );
             if (
@@ -392,7 +767,18 @@ public sealed partial class InputViewModel : ViewModelBase, IDisposable
                 return;
             }
 
-            _workspace.Review.Load(caseFile.Id, result, working, preexisting, anonymizer.Options);
+            for (var i = 0; i < documents.Count; i++)
+            {
+                documents[i].SetResult(results[i]);
+            }
+
+            _workspace.Review.Load(
+                caseFile.Id,
+                documents,
+                working,
+                preexisting,
+                anonymizer.Options
+            );
             _workspace.SelectedTab = WorkspaceViewModel.ReviewTab;
             var total = _stopwatch.Elapsed;
             _workspace.Status =

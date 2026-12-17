@@ -1,9 +1,11 @@
+using System.Globalization;
 using System.Text;
 using Avalonia;
 using Avalonia.Headless;
 using HajdeAno.App.Services;
 using HajdeAno.App.ViewModels;
 using HajdeAno.App.Views;
+using HajdeAno.Core.Documents;
 using HajdeAno.Core.Llm;
 
 // Avalonia's platform is global per process: run the headless sessions one at a time.
@@ -61,14 +63,30 @@ internal static class TestSession
 /// <summary>File dialog that "opens" a fixed file; clipboard is ignored.</summary>
 internal sealed class FakeUi(string fileToOpen) : IUiServices
 {
+    /// <summary>What the next "open files" dialog returns (default: the fixed file).</summary>
+    public IReadOnlyList<string>? FilesToOpen { get; set; }
+
+    /// <summary>What the next "save PDF" dialog returns.</summary>
+    public string? SavePdfPath { get; set; }
+
+    /// <summary>The text last copied to the clipboard.</summary>
+    public string? Clipboard { get; private set; }
+
     /// <summary>What the next "Save as" dialog returns.</summary>
     public string? SaveAsPath { get; set; }
 
     public int SaveDialogs { get; private set; }
 
-    public Task SetClipboardTextAsync(string text) => Task.CompletedTask;
+    public Task SetClipboardTextAsync(string text)
+    {
+        Clipboard = text;
+        return Task.CompletedTask;
+    }
 
-    public Task<string?> PickTextFileAsync() => Task.FromResult<string?>(fileToOpen);
+    public Task<IReadOnlyList<string>> PickInputFilesAsync() =>
+        Task.FromResult(FilesToOpen ?? (IReadOnlyList<string>)[fileToOpen]);
+
+    public Task<string?> PickSavePdfFileAsync(string suggestedName) => Task.FromResult(SavePdfPath);
 
     public Task<string?> PickSaveTextFileAsync(string suggestedName)
     {
@@ -256,7 +274,7 @@ public sealed class DraftPersistenceTests : IDisposable
     }
 
     [Fact]
-    public async Task New_and_open_ask_before_replacing_text_and_save_as_exports()
+    public async Task Add_text_and_open_add_documents_remove_asks_and_save_as_exports()
     {
         using var session = HeadlessUnitTestSession.StartNew(typeof(TestAppBuilder));
         await session.Dispatch(
@@ -268,24 +286,28 @@ public sealed class DraftPersistenceTests : IDisposable
                 workspace.CreateCaseCommand.Execute(null);
                 var input = workspace.Input;
 
-                // Empty text: open without asking.
+                // Opening a file adds a document and shows it.
                 await input.OpenFileCommand.ExecuteAsync(null);
-                Assert.False(input.IsConfirming);
                 Assert.Equal(SyntheticText, input.Text);
+                Assert.Equal("brief.txt", Assert.Single(input.Documents).Name);
 
-                // Open again: asks first; cancelling keeps the text.
+                // "Add text" adds an empty document; the first one keeps its text.
                 input.Text = "Bearbeitet.";
-                await input.OpenFileCommand.ExecuteAsync(null);
+                await input.NewCommand.ExecuteAsync(null);
+                Assert.Equal(2, input.Documents.Count);
+                Assert.Equal("", input.Text);
+                input.SelectedDocument = input.Documents[0];
+                Assert.Equal("Bearbeitet.", input.Text);
+
+                // Removing asks first; cancelling keeps the document.
+                input.RemoveDocumentCommand.Execute(null);
                 Assert.True(input.IsConfirming);
                 input.CancelConfirmCommand.Execute(null);
-                Assert.Equal("Bearbeitet.", input.Text);
-
-                // New: asks first; confirming empties the text.
-                await input.NewCommand.ExecuteAsync(null);
-                Assert.True(input.IsConfirming);
-                Assert.Equal("Bearbeitet.", input.Text);
+                Assert.Equal(2, input.Documents.Count);
+                input.RemoveDocumentCommand.Execute(null);
                 await input.ConfirmCommand.ExecuteAsync(null);
-                Assert.Equal("", input.Text);
+                Assert.Single(input.Documents);
+                Assert.Single(workspace.CurrentCase!.Documents);
 
                 // Save as exports the text; cancelling the dialog writes nothing.
                 input.Text = "Exportierte Fassung.";
@@ -296,6 +318,189 @@ public sealed class DraftPersistenceTests : IDisposable
                 await input.SaveAsCommand.ExecuteAsync(null);
                 Assert.Equal(2, _ui.SaveDialogs);
                 Assert.Equal("Exportierte Fassung.", File.ReadAllText(target));
+                Close(window, services);
+                return true;
+            },
+            CancellationToken.None
+        );
+    }
+
+    /// <summary>A minimal synthetic PDF with one line of Helvetica text per string.</summary>
+    private static byte[] SyntheticPdf(params string[] lines)
+    {
+        var content = new StringBuilder("BT /F1 12 Tf 72 700 Td");
+        foreach (var line in lines)
+        {
+            content.Append(" (").Append(line).Append(") Tj 0 -16 Td");
+        }
+
+        content.Append(" ET");
+        var stream = Encoding.Latin1.GetBytes(content.ToString());
+        string[] objects =
+        [
+            "<< /Type /Catalog /Pages 2 0 R >>",
+            "<< /Type /Pages /Kids [3 0 R] /Count 1 >>",
+            "<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 5 0 R >> >> /Contents 4 0 R >>",
+            $"<< /Length {stream.Length} >>\nstream\n{Encoding.Latin1.GetString(stream)}\nendstream",
+            "<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>",
+        ];
+        var pdf = new StringBuilder("%PDF-1.7\n");
+        var offsets = new List<int>();
+        for (var i = 0; i < objects.Length; i++)
+        {
+            offsets.Add(pdf.Length);
+            pdf.Append(CultureInfo.InvariantCulture, $"{i + 1} 0 obj\n{objects[i]}\nendobj\n");
+        }
+
+        var xref = pdf.Length;
+        pdf.Append(
+            CultureInfo.InvariantCulture,
+            $"xref\n0 {objects.Length + 1}\n0000000000 65535 f \n"
+        );
+        foreach (var offset in offsets)
+        {
+            pdf.Append(CultureInfo.InvariantCulture, $"{offset:D10} 00000 n \n");
+        }
+
+        pdf.Append(
+            CultureInfo.InvariantCulture,
+            $"trailer\n<< /Size {objects.Length + 1} /Root 1 0 R >>\nstartxref\n{xref}\n%%EOF\n"
+        );
+        return Encoding.Latin1.GetBytes(pdf.ToString());
+    }
+
+    /// <summary>Finds the name only where the city is mentioned (i.e. in the text file).</summary>
+    private sealed class OnlyWithCity : IEntityExtractor
+    {
+        public int MaxChunkChars => 4000;
+
+        public Task<string> ExtractRawAsync(
+            string text,
+            IProgress<InferenceProgress>? progress,
+            CancellationToken cancellationToken
+        ) =>
+            Task.FromResult(
+                text.Contains("Olten", StringComparison.Ordinal)
+                    ? """[{"text": "Zora Blumenthal", "type": "PERSON"}]"""
+                    : "[]"
+            );
+    }
+
+    [Fact]
+    public async Task A_case_with_a_pdf_and_a_text_is_anonymized_together()
+    {
+        // The file name contains the name, like real file names often do.
+        var pdfPath = Path.Combine(_root, "Blumenthal_Brief.pdf");
+        File.WriteAllBytes(
+            pdfPath,
+            SyntheticPdf("Telefonnotiz vom 3. Mai", "Zora Blumenthal ruft wegen der Rechnung an.")
+        );
+        var output = Path.Combine(_root, "out");
+        Directory.CreateDirectory(output);
+
+        using var session = HeadlessUnitTestSession.StartNew(typeof(TestAppBuilder));
+        await session.Dispatch(
+            async () =>
+            {
+                var (window, main, services) = Start();
+                var workspace = await OpenSessionAsync(main);
+                workspace.NewCaseName = "Sammlung";
+                workspace.CreateCaseCommand.Execute(null);
+                var input = workspace.Input;
+
+                _ui.FilesToOpen = [pdfPath, InputFile];
+                await input.OpenFileCommand.ExecuteAsync(null);
+                Assert.Equal(2, input.Documents.Count);
+                input.SelectedDocument = input.Documents[0];
+                Assert.True(input.IsReadOnly);
+                Assert.Equal(
+                    "Telefonnotiz vom 3. Mai\nZora Blumenthal ruft wegen der Rechnung an.",
+                    input.Text
+                );
+
+                // The model finds the name only in the text; the PDF gets it from the case.
+                services.ExtractorOverride = new OnlyWithCity();
+                await input.DetectCommand.ExecuteAsync(null);
+                Assert.Null(input.Error);
+                var review = workspace.Review;
+                Assert.True(review.HasSeveralDocuments);
+                var group = Assert.Single(review.Groups, g => g.Text == "Zora Blumenthal");
+                Assert.Equal(2, group.DocumentCount);
+                Assert.Equal("[PERSON_1]", group.Placeholder);
+
+                // Nothing can be exported before the review is confirmed.
+                Assert.False(review.SaveAllCommand.CanExecute(null));
+                review.ApproveAllCommand.Execute(null);
+                review.Confirmed = true;
+
+                _ui.FolderPath = output;
+                await review.SaveAllCommand.ExecuteAsync(null);
+                Assert.Equal(
+                    ["document-1-anonymized.pdf", "document-2-anonymized.txt"],
+                    Directory.GetFiles(output).Select(f => Path.GetFileName(f)).Order().ToArray()
+                );
+                var pdf = File.ReadAllBytes(Path.Combine(output, "document-1-anonymized.pdf"));
+                var pdfText = PdfTextReader.Read(pdf).Text;
+                Assert.Contains(
+                    "[PERSON_1] ruft wegen der Rechnung an.",
+                    pdfText,
+                    StringComparison.Ordinal
+                );
+                Assert.DoesNotContain("Blumenthal", pdfText, StringComparison.Ordinal);
+                Assert.DoesNotContain(
+                    "Blumenthal",
+                    Encoding.Latin1.GetString(pdf),
+                    StringComparison.Ordinal
+                );
+                var text = File.ReadAllText(Path.Combine(output, "document-2-anonymized.txt"));
+                Assert.StartsWith("[PERSON_1] aus", text, StringComparison.Ordinal);
+
+                // Existing files are never overwritten.
+                await review.SaveAllCommand.ExecuteAsync(null);
+                Assert.Contains(
+                    "nothing was overwritten",
+                    review.Message,
+                    StringComparison.Ordinal
+                );
+
+                // The shown document can be saved as PDF and copied.
+                review.SelectedDocument = review.Documents[0];
+                Assert.True(review.SavePdfCommand.CanExecute(null));
+                _ui.SavePdfPath = Path.Combine(_root, "single.pdf");
+                await review.SavePdfCommand.ExecuteAsync(null);
+                Assert.True(File.Exists(_ui.SavePdfPath));
+                await review.CopyCommand.ExecuteAsync(null);
+                Assert.Equal(
+                    "Telefonnotiz vom 3. Mai\n[PERSON_1] ruft wegen der Rechnung an.",
+                    _ui.Clipboard
+                );
+
+                // One review counts its documents once, however often it is exported.
+                Assert.Equal(2, workspace.CurrentCase!.DocumentCount);
+                Assert.Equal(
+                    "Zora Blumenthal",
+                    workspace.CurrentCase.Dictionary.Resolve("PERSON_1")
+                );
+                Close(window, services);
+
+                // After a restart, the documents are back, the PDF from the session.
+                (window, main, services) = Start();
+                var picker = Assert.IsType<SessionPickerViewModel>(main.Current);
+                Assert.Single(picker.Recent).OpenCommand.Execute(null);
+                workspace = Assert.IsType<WorkspaceViewModel>(main.Current);
+                input = workspace.Input;
+                Assert.Equal(
+                    ["Blumenthal_Brief.pdf", "brief.txt"],
+                    input.Documents.Select(d => d.Name)
+                );
+                Assert.Contains("Zora Blumenthal ruft", input.Text, StringComparison.Ordinal);
+
+                // Removing the PDF deletes the stored copy.
+                var stored = Path.Combine(SessionDir, "cases", workspace.CurrentCase!.Id);
+                Assert.Single(Directory.GetFiles(stored, "*.pdf"));
+                input.RemoveDocumentCommand.Execute(null);
+                await input.ConfirmCommand.ExecuteAsync(null);
+                Assert.Empty(Directory.GetFiles(stored));
                 Close(window, services);
                 return true;
             },

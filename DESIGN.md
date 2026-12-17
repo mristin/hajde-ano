@@ -769,8 +769,10 @@ The extracted text of a PDF is not stored; it is recomputed from the PDF.
 * **Review** shows a document selector above the side-by-side view and one shared
   entity list. Export after the confirmation: *Copy anonymized text* (the selected
   document), *Save anonymized PDF…* (the selected PDF document) and *Save all
-  anonymized…* (a folder: every text as `.txt`, every PDF as `.pdf`; existing files
-  are not overwritten without asking).
+  anonymized…* (a folder: every text as `.txt`, every PDF as `.pdf`, with neutral names
+  such as `document-1-anonymized.pdf`, since original file names often contain names;
+  if a file exists already, nothing is written and the user is asked to choose another
+  folder). The decisions are committed to the case at the first export of a review.
 * **Restore** is unchanged (text and `.docx`).
 
 ## CLI

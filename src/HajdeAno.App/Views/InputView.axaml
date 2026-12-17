@@ -8,12 +8,20 @@
     <DockPanel Margin="4,8">
         <StackPanel DockPanel.Dock="Top" Spacing="8" Margin="0,0,0,8">
             <StackPanel Orientation="Horizontal" Spacing="8">
-                <Button Content="New" Command="{Binding NewCommand}" />
-                <Button Content="Open…" Command="{Binding OpenFileCommand}" />
+                <Button
+                    Content="Add text"
+                    Command="{Binding NewCommand}"
+                    ToolTip.Tip="Adds an empty text document to the case, to paste or type into."
+                />
+                <Button
+                    Content="Open files…"
+                    Command="{Binding OpenFileCommand}"
+                    ToolTip.Tip="Adds PDF, text or Markdown files to the case. Several files can be chosen at once."
+                />
                 <Button
                     Content="Save as…"
                     Command="{Binding SaveAsCommand}"
-                    ToolTip.Tip="Exports the original text to a file outside the session. The text of the case is always saved automatically in the session."
+                    ToolTip.Tip="Exports the original text of the selected document to a file outside the session. The documents of the case are always saved automatically in the session."
                 />
                 <TextBlock
                     Text="{Binding DraftStatus}"
@@ -33,6 +41,7 @@
                         Text="{Binding ConfirmQuestion}"
                         VerticalAlignment="Center"
                         FontWeight="SemiBold"
+                        TextWrapping="Wrap"
                     />
                     <Button
                         Classes="accent"
@@ -55,6 +64,7 @@
                     Classes="accent"
                     Content="Detect private information"
                     Command="{Binding DetectCommand}"
+                    ToolTip.Tip="Checks all documents of the case together: a name found in one document is anonymized in all of them."
                 />
                 <Button
                     Content="Cancel"
@@ -93,21 +103,76 @@
             <TextBlock
                 Classes="error"
                 Text="{Binding Error}"
+                TextWrapping="Wrap"
                 IsVisible="{Binding Error, Converter={x:Static ObjectConverters.IsNotNull}}"
             />
             <TextBlock
                 Classes="hint"
                 FontSize="12"
                 TextWrapping="Wrap"
-                Text="The text is saved automatically in the case, in the session folder; it never leaves this computer unless you use Save as…. Detection runs on this computer with the built-in model; nothing is sent anywhere."
+                Text="The documents are saved automatically in the case, in the session folder; they never leave this computer unless you use Save as…. Detection runs on this computer with the built-in model; nothing is sent anywhere."
             />
         </StackPanel>
-        <TextBox
-            Text="{Binding Text}"
-            AcceptsReturn="True"
-            TextWrapping="Wrap"
-            PlaceholderText="Paste the original case description here…"
-            FontSize="14"
-        />
+        <Grid ColumnDefinitions="260,6,*">
+            <DockPanel Grid.Column="0">
+                <StackPanel
+                    DockPanel.Dock="Bottom"
+                    Orientation="Horizontal"
+                    Spacing="6"
+                    Margin="0,6,0,0"
+                >
+                    <Button
+                        Content="▲"
+                        Command="{Binding MoveUpCommand}"
+                        ToolTip.Tip="Move up"
+                        Padding="8,2"
+                    />
+                    <Button
+                        Content="▼"
+                        Command="{Binding MoveDownCommand}"
+                        ToolTip.Tip="Move down"
+                        Padding="8,2"
+                    />
+                    <Button
+                        Content="Remove"
+                        Command="{Binding RemoveDocumentCommand}"
+                        Padding="8,2"
+                    />
+                </StackPanel>
+                <TextBlock DockPanel.Dock="Top" Classes="h2" Text="Documents" Margin="0,0,0,4" />
+                <ListBox
+                    ItemsSource="{Binding Documents}"
+                    SelectedItem="{Binding SelectedDocument}"
+                >
+                    <ListBox.ItemTemplate>
+                        <DataTemplate x:DataType="vm:DocumentItemViewModel">
+                            <StackPanel Spacing="2">
+                                <TextBlock Text="{Binding Name}" TextTrimming="CharacterEllipsis" />
+                                <TextBlock Text="{Binding KindLabel}" FontSize="11" Opacity="0.6" />
+                            </StackPanel>
+                        </DataTemplate>
+                    </ListBox.ItemTemplate>
+                </ListBox>
+            </DockPanel>
+            <DockPanel Grid.Column="2">
+                <TextBlock
+                    DockPanel.Dock="Top"
+                    Text="{Binding SelectedDocument.Details, FallbackValue=''}"
+                    IsVisible="{Binding IsReadOnly}"
+                    Classes="hint"
+                    FontSize="12"
+                    TextWrapping="Wrap"
+                    Margin="0,0,0,4"
+                />
+                <TextBox
+                    Text="{Binding Text}"
+                    IsReadOnly="{Binding IsReadOnly}"
+                    AcceptsReturn="True"
+                    TextWrapping="Wrap"
+                    PlaceholderText="Paste the original case description here, or open PDF and text files…"
+                    FontSize="14"
+                />
+            </DockPanel>
+        </Grid>
     </DockPanel>
 </UserControl>

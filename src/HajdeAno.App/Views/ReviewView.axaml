@@ -13,6 +13,30 @@
                 Text="Run a detection on the Input tab first."
                 IsVisible="{Binding !HasDocument}"
             />
+            <StackPanel
+                Orientation="Horizontal"
+                Spacing="8"
+                IsVisible="{Binding HasSeveralDocuments}"
+            >
+                <TextBlock Text="Document:" VerticalAlignment="Center" />
+                <ComboBox
+                    ItemsSource="{Binding Documents}"
+                    SelectedItem="{Binding SelectedDocument}"
+                    MinWidth="280"
+                >
+                    <ComboBox.ItemTemplate>
+                        <DataTemplate x:DataType="vm:ReviewDocumentViewModel">
+                            <TextBlock Text="{Binding Label}" />
+                        </DataTemplate>
+                    </ComboBox.ItemTemplate>
+                </ComboBox>
+                <TextBlock
+                    Text="Decisions apply to all documents of the case."
+                    VerticalAlignment="Center"
+                    Classes="hint"
+                    FontSize="12"
+                />
+            </StackPanel>
             <TextBlock
                 Text="{Binding ReviewSummary}"
                 FontWeight="SemiBold"
@@ -175,6 +199,18 @@
                         ToolTip.Tip="{Binding CopyBlockedReason}"
                     />
                 </Border>
+                <Button
+                    Content="Save anonymized PDF…"
+                    Command="{Binding SavePdfCommand}"
+                    IsVisible="{Binding IsPdf}"
+                    ToolTip.Tip="Saves the PDF with the private information removed and the placeholders written in its place."
+                />
+                <Button
+                    Content="Save all anonymized…"
+                    Command="{Binding SaveAllCommand}"
+                    IsVisible="{Binding HasSeveralDocuments}"
+                    ToolTip.Tip="Saves every document of the case, anonymized, into a folder: texts as .txt, PDFs as .pdf."
+                />
                 <TextBlock
                     Text="{Binding CopyHint}"
                     VerticalAlignment="Center"

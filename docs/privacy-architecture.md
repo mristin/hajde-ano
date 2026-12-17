@@ -8,13 +8,13 @@ This document describes how Hajde Ano keeps private case data on the local compu
 flowchart LR
     subgraph local["This computer (offline)"]
         direction LR
-        orig["Original text<br/>(memory; draft<br/>in the case file)"]
+        orig["Original texts and PDFs<br/>(memory; documents<br/>in the session)"]
         regex["Regex detector"]
         llm["Built-in model<br/>ONNX Runtime<br/>(in-process)"]
         dict[("Case dictionary<br/>session folder,<br/>optionally AES-256-GCM")]
         merge["Merge spans"]
         ph["Assign placeholders"]
-        anon["Anonymized text"]
+        anon["Anonymized texts<br/>and PDFs"]
         second["Second model pass"]
         review{{"Human review"}}
         restore["Deterministic<br/>restoration"]
@@ -31,19 +31,40 @@ flowchart LR
         dict --> restore --> review2
     end
 
-    review -->|approved text only| cb1["Clipboard"]
+    review -->|approved text only| cb1["Clipboard / chosen files"]
     cb1 -.->|user pastes| ai(["Online AI service"])
     ai -.->|answer with placeholders| restore
     review2 --> cb2["Clipboard"]
 ```
 
-* The **original text** is kept in memory and, as an autosaved draft of the case, in the
-  case file inside the session folder (encrypted if the session is).
+* The **original documents** of a case are kept in memory and in the session folder
+  (encrypted if the session is): texts are autosaved in the case file, PDFs are copied
+  next to it. The text of a PDF is read from the PDF itself and never stored separately.
+* All documents of a case are **analyzed together** with one case dictionary, so a name
+  found in one document is replaced in all of them with the same placeholder.
 * The **built-in model** runs in-process through ONNX Runtime. There is no server,
   no localhost port and no external process. The model only reports which words are
   private; the application performs all replacements itself.
-* The **anonymized text** reaches the clipboard only after the user confirmed the review
-  and resolved every uncertain detection.
+* The **anonymized texts and PDFs** reach the clipboard or the files the user chooses
+  only after the user confirmed the review and resolved every uncertain detection.
+  Exported files get neutral names (`document-1-anonymized.pdf`), since the names of the
+  original files often contain names of persons. Existing files are never overwritten
+  by *Save all anonymized…*.
+* An **anonymized PDF** is a new file built from the original, entirely in memory:
+  * the glyphs of every replaced value are deleted from the content streams (including
+    form XObjects); the remaining glyphs keep their exact positions;
+  * image pixels under a replaced value are painted white in the image data itself;
+    images that cannot be edited safely (JBIG2, JPEG 2000, CMYK JPEG, inline images)
+    make the export fail instead;
+  * the placeholders are written as visible text in place of the values;
+  * only the pages and what they need are copied (whitelist): document information,
+    XMP metadata, annotations, form fields, bookmarks, attachments, scripts, structure
+    trees, hidden text alternatives (`/ActualText`, `/Alt`) and objects of earlier
+    revisions are left out;
+  * before the file is returned, it is read again: every placeholder must be present,
+    no original glyph may remain in a replaced area, and no replaced value may be
+    readable in the extracted text or in any decoded stream or string (unless the
+    reviewer kept the same value in clear elsewhere).
 * **Restoration** is a deterministic dictionary lookup. Unknown or modified
   placeholders are reported and left unchanged.
 
@@ -51,11 +72,13 @@ flowchart LR
 
 | Data | Location | Protection |
 |---|---|---|
-| Case name, entity dictionary (original values ↔ placeholders), terms marked as not sensitive, the text of the case | Encrypted session: `<session folder>/cases/<case id>.case` | AES-256-GCM with a key derived from the password. The case id is authenticated as associated data, so case files can't be swapped. The file name is the random case id and reveals nothing |
+| Case name, entity dictionary (original values ↔ placeholders), terms marked as not sensitive, the list of documents with the texts of the text documents | Encrypted session: `<session folder>/cases/<case id>.case` | AES-256-GCM with a key derived from the password. The case id is authenticated as associated data, so case files can't be swapped. The file name is the random case id and reveals nothing |
 | The same | Unencrypted session: `<session folder>/cases/<case id>.json` | **None** (plain JSON) |
+| The original PDFs of a case | Encrypted session: `<session folder>/cases/<case id>/<document id>.pdf.enc` | AES-256-GCM with the same key; case id and document id are authenticated as associated data. The file names are random ids |
+| The same | Unencrypted session: `<session folder>/cases/<case id>/<document id>.pdf` | **None** |
 | Session marker (format version; for encrypted sessions also salt, iteration count and an encrypted password check) | `<session folder>/hajde-ano-session.json` | Contains no private data. Validated when opening (bounded iteration count, salt size), so a damaged file is reported instead of crashing or hanging |
 | Settings (model path, context size, categories) and the list of recent session folders | `<data dir>/settings.json` | The folder names of the sessions are visible here |
-| Anonymized documents, AI answers, restored texts | Nowhere | Kept in memory only |
+| Anonymized documents, AI answers, restored texts | Nowhere | Kept in memory only, until the user exports them |
 
 The **session folder** is chosen by the user when creating or opening a session, and
 encryption is chosen when the session is created. Files and folders of a session are
@@ -139,6 +162,10 @@ executable on Windows and macOS. All features keep working.
   backup, or put back by someone with access to the folder) is accepted. Deleting a case
   deletes its file, but copies left behind (free disk blocks, snapshots, backups) can
   still be decrypted with the password.
+* **PDF content that is not text.** Text drawn as vector outlines and text inside images
+  (stamps, signatures, letterheads) is not recognized, and a scanned page without an OCR
+  text layer cannot be checked at all (a PDF with such a page is refused). Look at
+  every anonymized PDF before sharing it.
 * **Save as.** *Save as…* on the input screen exports the original text to a file you
   choose, outside the session. Likewise, *Save restored Word document…* writes the
   restored answer, with the original names.

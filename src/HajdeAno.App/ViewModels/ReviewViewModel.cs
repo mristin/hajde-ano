@@ -3,6 +3,8 @@ using CommunityToolkit.Mvvm.ComponentModel;
 using CommunityToolkit.Mvvm.Input;
 using HajdeAno.App.Controls;
 using HajdeAno.Core;
+using HajdeAno.Core.Documents;
+using HajdeAno.Core.Storage;
 
 namespace HajdeAno.App.ViewModels;
 
@@ -12,14 +14,24 @@ public sealed partial class DetectionGroupViewModel : ViewModelBase
     private readonly ReviewViewModel _owner;
     private bool _suppress;
 
-    public DetectionGroupViewModel(ReviewViewModel owner, List<Detection> detections)
+    public DetectionGroupViewModel(
+        ReviewViewModel owner,
+        List<(ReviewDocumentViewModel Document, Detection Detection)> occurrences
+    )
     {
         _owner = owner;
-        Detections = detections;
-        _category = detections[0].Category;
+        Occurrences = occurrences;
+        Detections = occurrences.Select(o => o.Detection).ToList();
+        _category = Detections[0].Category;
     }
 
+    /// <summary>The occurrences in all documents of the case.</summary>
+    public List<(ReviewDocumentViewModel Document, Detection Detection)> Occurrences { get; }
+
     public List<Detection> Detections { get; }
+
+    /// <summary>In how many documents the entity occurs (shown only for several).</summary>
+    public int DocumentCount => Occurrences.Select(o => o.Document).Distinct().Count();
 
     public string Text => TextUtil.NormalizeWhitespace(Detections[0].Text);
 
@@ -27,7 +39,8 @@ public sealed partial class DetectionGroupViewModel : ViewModelBase
 
     public int Count => Detections.Count;
 
-    public string CountText => Count == 1 ? "1×" : $"{Count}×";
+    public string CountText =>
+        _owner.Documents.Count > 1 ? $"{Count}× in {DocumentCount} doc." : $"{Count}×";
 
     public string Sources => string.Join(", ", Detections.Select(d => d.Source).Distinct());
 
@@ -81,15 +94,84 @@ public sealed partial class DetectionGroupViewModel : ViewModelBase
     }
 }
 
-/// <summary>Screen 3: side-by-side review of the detections.</summary>
+/// <summary>A document under review: its text, its detections and, for a PDF, the PDF.</summary>
+public sealed class ReviewDocumentViewModel(
+    CaseDocument document,
+    string text,
+    byte[]? pdf,
+    PdfText? pdfText
+)
+{
+    public CaseDocument Document { get; } = document;
+
+    public string Name => Document.Name;
+
+    public bool IsPdf => Pdf is not null;
+
+    public string Label => IsPdf ? $"{Name} (PDF)" : Name;
+
+    public string Text { get; } = text;
+
+    public byte[]? Pdf { get; } = pdf;
+
+    public PdfText? PdfText { get; } = pdfText;
+
+    public List<Detection> Detections { get; set; } = [];
+
+    public List<string> Warnings { get; } = [];
+
+    public void SetResult(AnalysisResult result)
+    {
+        Detections = result.Detections;
+        Warnings.Clear();
+        Warnings.AddRange(result.Warnings);
+    }
+
+    public string AnonymizedText => Anonymizer.Apply(Text, Detections);
+
+    public override string ToString() => Label;
+}
+
+/// <summary>
+/// Screen 3: side-by-side review of the detections. A case may have several documents:
+/// one of them is shown, the list of entities is shared by all of them, and every decision
+/// applies to the whole case.
+/// </summary>
 public sealed partial class ReviewViewModel(WorkspaceViewModel workspace) : ViewModelBase
 {
     private CaseDictionary? _working;
     private HashSet<string> _preexisting = [];
     private AnonymizationOptions _options = new();
-    private List<Detection> _detections = [];
+
+    /// <summary>Whether the decisions of this review were saved to the case already.</summary>
+    private bool _committed;
 
     public WorkspaceViewModel Workspace => workspace;
+
+    public ObservableCollection<ReviewDocumentViewModel> Documents { get; } = [];
+
+    [ObservableProperty]
+    [NotifyPropertyChangedFor(nameof(IsPdf))]
+    [NotifyCanExecuteChangedFor(nameof(SavePdfCommand))]
+    private ReviewDocumentViewModel? _selectedDocument;
+
+    partial void OnSelectedDocumentChanged(ReviewDocumentViewModel? value)
+    {
+        Text = value?.Text ?? "";
+        SelectionStart = 0;
+        SelectionEnd = 0;
+        RefreshDocument();
+    }
+
+    /// <summary>Whether there is more than one document (shows the selector).</summary>
+    public bool HasSeveralDocuments => Documents.Count > 1;
+
+    public bool IsPdf => SelectedDocument?.IsPdf == true;
+
+    /// <summary>Detections of the shown document.</summary>
+    private List<Detection> ShownDetections => SelectedDocument?.Detections ?? [];
+
+    private IEnumerable<Detection> AllDetections => Documents.SelectMany(d => d.Detections);
 
     [ObservableProperty]
     [NotifyPropertyChangedFor(nameof(HasDocument))]
@@ -120,7 +202,11 @@ public sealed partial class ReviewViewModel(WorkspaceViewModel workspace) : View
     public IReadOnlyList<Category> AllCategories => Categories.All;
 
     [ObservableProperty]
-    [NotifyCanExecuteChangedFor(nameof(CopyCommand))]
+    [NotifyCanExecuteChangedFor(
+        nameof(CopyCommand),
+        nameof(SavePdfCommand),
+        nameof(SaveAllCommand)
+    )]
     private bool _confirmed;
 
     /// <summary>Why "Copy anonymized text" is disabled; shown when the user clicks it anyway.</summary>
@@ -131,7 +217,7 @@ public sealed partial class ReviewViewModel(WorkspaceViewModel workspace) : View
 
     partial void OnPendingCountChanged(int value) => UpdateCopyHint();
 
-    /// <summary>The reasons why the text cannot be copied yet (null if it can).</summary>
+    /// <summary>The reasons why the text cannot be exported yet (null if it can).</summary>
     public string? CopyBlockedReason
     {
         get
@@ -151,12 +237,16 @@ public sealed partial class ReviewViewModel(WorkspaceViewModel workspace) : View
 
             if (!Confirmed)
             {
-                reasons.Add("tick the box confirming that you have reviewed the anonymized text");
+                reasons.Add(
+                    HasSeveralDocuments
+                        ? "tick the box confirming that you have reviewed the anonymized documents"
+                        : "tick the box confirming that you have reviewed the anonymized text"
+                );
             }
 
             return reasons.Count == 0
                 ? null
-                : "To copy the anonymized text, first " + string.Join(", and ", reasons) + ".";
+                : "To export the anonymized text, first " + string.Join(", and ", reasons) + ".";
         }
     }
 
@@ -174,12 +264,24 @@ public sealed partial class ReviewViewModel(WorkspaceViewModel workspace) : View
     }
 
     [ObservableProperty]
-    [NotifyCanExecuteChangedFor(nameof(CopyCommand))]
+    [NotifyCanExecuteChangedFor(
+        nameof(CopyCommand),
+        nameof(SavePdfCommand),
+        nameof(SaveAllCommand)
+    )]
     [NotifyPropertyChangedFor(nameof(ReviewSummary))]
     private int _pendingCount;
 
     [ObservableProperty]
     private string? _message;
+
+    [ObservableProperty]
+    [NotifyCanExecuteChangedFor(
+        nameof(CopyCommand),
+        nameof(SavePdfCommand),
+        nameof(SaveAllCommand)
+    )]
+    private bool _isExporting;
 
     public bool HasDocument => Text.Length > 0;
 
@@ -192,8 +294,9 @@ public sealed partial class ReviewViewModel(WorkspaceViewModel workspace) : View
     {
         _caseId = null;
         _working = null;
-        _detections = [];
-        Text = "";
+        Documents.Clear();
+        SelectedDocument = null;
+        OnPropertyChanged(nameof(HasSeveralDocuments));
         Groups.Clear();
         Warnings.Clear();
         Confirmed = false;
@@ -205,9 +308,29 @@ public sealed partial class ReviewViewModel(WorkspaceViewModel workspace) : View
     /// <summary>Case the reviewed detections belong to.</summary>
     private string? _caseId;
 
+    /// <summary>Review a single text (a case with one text document).</summary>
     public void Load(
         string caseId,
         AnalysisResult result,
+        CaseDictionary working,
+        HashSet<string> preexisting,
+        AnonymizationOptions options
+    )
+    {
+        var document = new ReviewDocumentViewModel(
+            new CaseDocument { Name = "Text", Kind = DocumentKind.Text },
+            result.Text,
+            null,
+            null
+        );
+        document.SetResult(result);
+        Load(caseId, [document], working, preexisting, options);
+    }
+
+    /// <summary>Review the documents of a case, analyzed together.</summary>
+    public void Load(
+        string caseId,
+        IReadOnlyList<ReviewDocumentViewModel> documents,
         CaseDictionary working,
         HashSet<string> preexisting,
         AnonymizationOptions options
@@ -217,30 +340,40 @@ public sealed partial class ReviewViewModel(WorkspaceViewModel workspace) : View
         _working = working;
         _preexisting = preexisting;
         _options = options;
-        _detections = result.Detections;
-        Text = result.Text;
-        Warnings.Clear();
-        foreach (var w in result.Warnings)
+        _committed = false;
+        Documents.Clear();
+        foreach (var d in documents)
         {
-            Warnings.Add(w);
+            Documents.Add(d);
+        }
+
+        OnPropertyChanged(nameof(HasSeveralDocuments));
+        Warnings.Clear();
+        foreach (var d in documents)
+        {
+            foreach (var w in d.Warnings.Distinct())
+            {
+                Warnings.Add(documents.Count > 1 ? $"{d.Name}: {w}" : w);
+            }
         }
 
         Confirmed = false;
         Message = null;
         CopyHint = null;
+        SelectedDocument = documents.Count == 0 ? null : documents[0];
         Rebuild();
     }
 
     private void Rebuild()
     {
         Groups.Clear();
-        foreach (
-            var g in _detections
-                .GroupBy(d => (TextUtil.Key(d.Text), d.Placeholder))
-                .OrderBy(g => g.Min(d => d.Start))
-        )
+        var occurrences = Documents
+            .SelectMany((doc, index) => doc.Detections.Select(d => (doc, d, index)))
+            .GroupBy(x => (TextUtil.Key(x.d.Text), x.d.Placeholder))
+            .OrderBy(g => g.Min(x => (x.index, x.d.Start)));
+        foreach (var g in occurrences)
         {
-            Groups.Add(new DetectionGroupViewModel(this, g.ToList()));
+            Groups.Add(new DetectionGroupViewModel(this, g.Select(x => (x.doc, x.d)).ToList()));
         }
 
         Refresh();
@@ -251,7 +384,12 @@ public sealed partial class ReviewViewModel(WorkspaceViewModel workspace) : View
         PendingCount = Groups.Count(g => g.IsPendingReview);
         OnPropertyChanged(nameof(ReviewSummary));
         UpdateCopyHint();
-        AnonymizedText = Anonymizer.Apply(Text, _detections);
+        RefreshDocument();
+    }
+
+    private void RefreshDocument()
+    {
+        AnonymizedText = Anonymizer.Apply(Text, ShownDetections);
         OriginalSegments = BuildOriginalSegments();
         AnonymizedSegments = BuildAnonymizedSegments();
     }
@@ -268,7 +406,7 @@ public sealed partial class ReviewViewModel(WorkspaceViewModel workspace) : View
     {
         var segments = new List<TextSegment>();
         var pos = 0;
-        foreach (var d in _detections.OrderBy(d => d.Start))
+        foreach (var d in ShownDetections.OrderBy(d => d.Start))
         {
             if (d.Start > pos)
             {
@@ -291,7 +429,7 @@ public sealed partial class ReviewViewModel(WorkspaceViewModel workspace) : View
     {
         var segments = new List<TextSegment>();
         var pos = 0;
-        foreach (var d in _detections.OrderBy(d => d.Start))
+        foreach (var d in ShownDetections.OrderBy(d => d.Start))
         {
             if (d.Start > pos)
             {
@@ -345,14 +483,22 @@ public sealed partial class ReviewViewModel(WorkspaceViewModel workspace) : View
             d.Status = ReviewStatus.Approved;
         }
 
-        Anonymizer.AssignPlaceholders(Text, group.Detections, _working);
+        Anonymizer.AssignPlaceholders(
+            group
+                .Occurrences.GroupBy(o => o.Document)
+                .Select(g =>
+                    (g.Key.Text, (IReadOnlyList<Detection>)g.Select(o => o.Detection).ToList())
+                )
+                .ToList(),
+            _working
+        );
         Rebuild();
     }
 
     [RelayCommand]
     private void ApproveAll()
     {
-        foreach (var d in _detections.Where(d => d.Status == ReviewStatus.Pending))
+        foreach (var d in AllDetections.Where(d => d.Status == ReviewStatus.Pending))
         {
             d.Status = ReviewStatus.Approved;
         }
@@ -376,41 +522,64 @@ public sealed partial class ReviewViewModel(WorkspaceViewModel workspace) : View
             return;
         }
 
-        _detections = Anonymizer.AddManual(
+        var selected = SelectedDocument!;
+        selected.Detections = Anonymizer.AddManual(
             Text,
-            _detections,
+            selected.Detections,
             start,
             end - start,
             ManualCategory,
             _working
         );
+
+        // The same text in the other documents of the case is anonymized as well.
+        var span = Text[start..end].Trim();
+        foreach (var other in Documents.Where(d => d != selected))
+        {
+            foreach (var (s, l) in TextUtil.FindOccurrences(other.Text, span, ignoreCase: false))
+            {
+                if (!other.Detections.Any(d => d.Overlaps(s, s + l)))
+                {
+                    // Adds this and all further occurrences in the document.
+                    other.Detections = Anonymizer.AddManual(
+                        other.Text,
+                        other.Detections,
+                        s,
+                        l,
+                        ManualCategory,
+                        _working
+                    );
+                    break;
+                }
+            }
+        }
+
         Message = null;
         Rebuild();
     }
 
-    private bool CanCopy() => HasDocument && PendingCount == 0 && Confirmed;
+    private bool CanExport() => HasDocument && PendingCount == 0 && Confirmed && !IsExporting;
 
     /// <summary>
-    /// Export: only the reviewed anonymized text leaves the application. The mappings are
-    /// committed to the case dictionary.
+    /// Save the decisions of the review to the case: the mappings go into the case
+    /// dictionary, rejected terms are remembered. Done once per review, at the first export.
     /// </summary>
-    [RelayCommand(CanExecute = nameof(CanCopy))]
-    private async Task CopyAsync()
+    private bool Commit()
     {
         var current = workspace.CurrentCase;
         if (_working is null || current is null)
         {
-            return;
+            return false;
         }
 
         if (current.Id != _caseId)
         {
             Message = "This review belongs to another case; please run the detection again.";
-            return;
+            return false;
         }
 
         foreach (
-            var d in _detections.Where(d =>
+            var d in AllDetections.Where(d =>
                 d.Status == ReviewStatus.Rejected && d.Source != DetectionSource.Manual
             )
         )
@@ -418,19 +587,156 @@ public sealed partial class ReviewViewModel(WorkspaceViewModel workspace) : View
             _working.Ignore(d.Text);
         }
 
-        var used = _detections
+        var used = AllDetections
             .Where(d => d.IsReplaced && d.EntityId is not null)
             .Select(d => d.EntityId!)
             .ToHashSet();
         _working.Prune(_preexisting, used);
 
         current.Dictionary = _working.Clone();
-        current.DocumentCount++;
+        if (!_committed)
+        {
+            current.DocumentCount += Documents.Count;
+            _committed = true;
+        }
+
         workspace.SaveCurrentCase();
         workspace.Entities.Reload();
         _preexisting = _working.Entities.Select(e => e.Id).ToHashSet();
+        return true;
+    }
+
+    /// <summary>
+    /// Export: only the reviewed anonymized text leaves the application. The mappings are
+    /// committed to the case dictionary.
+    /// </summary>
+    [RelayCommand(CanExecute = nameof(CanExport))]
+    private async Task CopyAsync()
+    {
+        if (!Commit())
+        {
+            return;
+        }
 
         await workspace.Ui.SetClipboardTextAsync(AnonymizedText);
         Message = "Anonymized text copied. The mappings were saved to the case.";
+    }
+
+    private bool CanSavePdf() => CanExport() && IsPdf;
+
+    /// <summary>Save the anonymized PDF of the shown document.</summary>
+    [RelayCommand(CanExecute = nameof(CanSavePdf))]
+    private async Task SavePdfAsync()
+    {
+        var document = SelectedDocument;
+        if (document?.Pdf is null)
+        {
+            return;
+        }
+
+        // A neutral name: the name of the original file may contain a name.
+        var path = await workspace.Ui.PickSavePdfFileAsync(
+            $"document-{Documents.IndexOf(document) + 1}-anonymized.pdf"
+        );
+        if (path is null || !Commit())
+        {
+            return;
+        }
+
+        IsExporting = true;
+        try
+        {
+            var pdf = await Task.Run(() =>
+                PdfAnonymizer.Anonymize(document.Pdf, document.Detections)
+            );
+            await File.WriteAllBytesAsync(path, pdf.Pdf);
+            Message = "Anonymized PDF saved. The mappings were saved to the case.";
+        }
+        catch (Exception e) when (e is IOException or UnauthorizedAccessException)
+        {
+            Message = ExportError(e);
+        }
+        finally
+        {
+            IsExporting = false;
+        }
+    }
+
+    /// <summary>
+    /// The message for a failed export. The messages of the PDF anonymizer never contain
+    /// content; other messages may contain a path (with names) and are not shown.
+    /// </summary>
+    private static string ExportError(Exception e) =>
+        e is PdfAnonymizationException
+            ? $"The anonymized PDF could not be made: {e.Message}"
+            : $"Could not save the file ({e.GetType().Name}).";
+
+    /// <summary>File name of an exported document (neutral: no original file names).</summary>
+    private string ExportName(ReviewDocumentViewModel document) =>
+        $"document-{Documents.IndexOf(document) + 1}-anonymized{(document.IsPdf ? ".pdf" : ".txt")}";
+
+    /// <summary>
+    /// Save every document of the case, anonymized, into a folder: texts as .txt, PDFs as
+    /// .pdf. Existing files are never overwritten.
+    /// </summary>
+    [RelayCommand(CanExecute = nameof(CanExport))]
+    private async Task SaveAllAsync()
+    {
+        var folder = await workspace.Ui.PickFolderAsync("Folder for the anonymized documents");
+        if (folder is null)
+        {
+            return;
+        }
+
+        var existing = Documents
+            .Select(ExportName)
+            .Where(n => File.Exists(Path.Combine(folder, n)))
+            .ToList();
+        if (existing.Count > 0)
+        {
+            Message =
+                $"The folder already contains {string.Join(", ", existing)}. Choose another folder; nothing was overwritten.";
+            return;
+        }
+
+        if (!Commit())
+        {
+            return;
+        }
+
+        IsExporting = true;
+        try
+        {
+            // Make everything first, so that a refused PDF leaves no partial export.
+            var outputs = new List<(string Name, byte[] Data)>();
+            foreach (var document in Documents)
+            {
+                var data = document.Pdf is { } pdf
+                    ? (await Task.Run(() => PdfAnonymizer.Anonymize(pdf, document.Detections))).Pdf
+                    : System.Text.Encoding.UTF8.GetBytes(document.AnonymizedText);
+                outputs.Add((ExportName(document), data));
+            }
+
+            foreach (var (name, data) in outputs)
+            {
+                await using var stream = new FileStream(
+                    Path.Combine(folder, name),
+                    FileMode.CreateNew,
+                    FileAccess.Write
+                );
+                await stream.WriteAsync(data);
+            }
+
+            Message =
+                $"{outputs.Count} anonymized document(s) saved. The mappings were saved to the case.";
+        }
+        catch (Exception e) when (e is IOException or UnauthorizedAccessException)
+        {
+            Message = ExportError(e);
+        }
+        finally
+        {
+            IsExporting = false;
+        }
     }
 }

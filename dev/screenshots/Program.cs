@@ -34,7 +34,11 @@ internal sealed class NoUi : IUiServices
 {
     public Task SetClipboardTextAsync(string text) => Task.CompletedTask;
 
-    public Task<string?> PickTextFileAsync() => Task.FromResult<string?>(null);
+    public Task<IReadOnlyList<string>> PickInputFilesAsync() =>
+        Task.FromResult<IReadOnlyList<string>>([]);
+
+    public Task<string?> PickSavePdfFileAsync(string suggestedName) =>
+        Task.FromResult<string?>(null);
 
     public Task<string?> PickSaveTextFileAsync(string suggestedName) =>
         Task.FromResult<string?>(null);

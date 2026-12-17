@@ -16,24 +16,39 @@ public sealed class UiServices(TopLevel topLevel) : IUiServices
         }
     }
 
-    public async Task<string?> PickTextFileAsync()
+    public async Task<IReadOnlyList<string>> PickInputFilesAsync()
     {
         var files = await topLevel.StorageProvider.OpenFilePickerAsync(
             new FilePickerOpenOptions
             {
-                Title = "Open a text or Markdown file",
-                AllowMultiple = false,
+                Title = "Add documents to the case",
+                AllowMultiple = true,
                 FileTypeFilter =
                 [
-                    new FilePickerFileType("Text and Markdown")
+                    new FilePickerFileType("PDF, text and Markdown")
                     {
-                        Patterns = ["*.txt", "*.md", "*.markdown"],
+                        Patterns = ["*.pdf", "*.txt", "*.md", "*.markdown"],
                     },
                     FilePickerFileTypes.All,
                 ],
             }
         );
-        return files.Count == 0 ? null : files[0].TryGetLocalPath();
+        return files.Select(f => f.TryGetLocalPath()).OfType<string>().ToList();
+    }
+
+    public async Task<string?> PickSavePdfFileAsync(string suggestedName)
+    {
+        var file = await topLevel.StorageProvider.SaveFilePickerAsync(
+            new FilePickerSaveOptions
+            {
+                Title = "Save the anonymized PDF",
+                SuggestedFileName = suggestedName,
+                DefaultExtension = "pdf",
+                ShowOverwritePrompt = true,
+                FileTypeChoices = [new FilePickerFileType("PDF") { Patterns = ["*.pdf"] }],
+            }
+        );
+        return file?.TryGetLocalPath();
     }
 
     public async Task<string?> PickSaveTextFileAsync(string suggestedName)

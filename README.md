@@ -4,10 +4,11 @@
 Fully offline.**
 
 Hajde Ano is a desktop application for Windows, macOS and Linux.
-It finds names, organizations, addresses, IBANs, case numbers and other private information in texts, using a small built-in model together with deterministic patterns.
+It finds names, organizations, addresses, IBANs, case numbers and other private information in texts and PDFs, using a small built-in model together with deterministic patterns.
 Nothing needs to be downloaded or installed: unpack the application and start it.
 It replaces them with consistent placeholders such as `[PERSON_1]` or `[ORG_2_ABBR]`.
-You then send only the reviewed, anonymized text to an online AI service.
+You then send only the reviewed, anonymized texts and PDFs to an online AI service.
+In an anonymized PDF, the private information is really removed (not just covered) and the placeholders are written in its place.
 When the answer comes back, Hajde Ano puts the original values back in.
 
 No private text, name or mapping ever leaves your computer.
@@ -24,9 +25,11 @@ No private text, name or mapping ever leaves your computer.
 
 2. **Cases.** Create a case, for example one per client.
    Each case has its own dictionary of entities, so the same person gets the same placeholder in every document of that case.
-3. **Input.** Paste the text or open a `.txt`/`.md` file, then click *Detect private information*.
+3. **Input.** A case holds one or more documents: paste or type a text (*Add text*), or open `.pdf`, `.txt` and `.md` files (*Open files…*, several at once).
+   Then click *Detect private information*: all documents of the case are checked together, so a name found in one document is anonymized in all of them, with the same placeholder.
+   For a PDF, the text is read from the PDF itself (born-digital PDFs and scans with an OCR text layer); scanned pages without a text layer are reported, since they cannot be checked.
 
-   ![Input: the text of the case, with the local model shown below it](docs/screenshots/input.png)
+   ![Input: the documents of the case, the text of the selected one, and the local model below](docs/screenshots/input.png)
 
 4. **Detection** runs completely on your computer:
    * regular expressions for structured data (e-mail, phone, IBAN with checksum, AHV number, dates, amounts, Swiss addresses, debt-collection and court references),
@@ -36,10 +39,10 @@ No private text, name or mapping ever leaves your computer.
 
    Every name the model finds is replaced everywhere in the text.
    All replacements are done deterministically by the application, never by the model.
-5. **Review.** Original and anonymized text appear side by side.
+5. **Review.** Original and anonymized text appear side by side; with several documents, you choose the document to show, and every decision applies to all documents of the case.
    Uncertain detections are highlighted in orange and must be decided: anonymize, keep, or change the category.
    You can select any text to anonymize it manually.
-   Copying is only possible after you confirm the review.
+   Exporting is only possible after you confirm the review: *Copy anonymized text*, *Save anonymized PDF…* (for a PDF) or *Save all anonymized…* (every document of the case into a folder, with neutral file names such as `document-1-anonymized.pdf`).
    If you click the copy button too early, it tells you what is still missing.
    (See the screenshot at the top.)
 6. **Restore.** Paste the AI's answer, or open it as a text, Markdown or Word file (`.docx`).
@@ -96,16 +99,22 @@ The built-in model takes about 120 MB of disk space and less than 400 MB of memo
 ## Privacy
 
 * No network access at all: no cloud APIs, no telemetry, no update checks, no model downloads, no local HTTP server, no external processes.
-* Cases are stored in the session folder you choose: the case name, the mappings between original values and placeholders, and the text you are working on (saved automatically).
-  In an **encrypted session**, each case file is encrypted with AES-256-GCM, using a key derived from your password (PBKDF2-HMAC-SHA256, 600 000 iterations); the key is only kept in memory while the session is open.
+* Cases are stored in the session folder you choose: the case name, the mappings between original values and placeholders, and the documents you are working on (texts saved automatically, PDFs copied into the session).
+  In an **encrypted session**, each case file and each PDF is encrypted with AES-256-GCM, using a key derived from your password (PBKDF2-HMAC-SHA256, 600 000 iterations); the key is only kept in memory while the session is open.
   In an **unencrypted session**, the cases are plain JSON; choose a folder only you can access, ideally on an encrypted disk (BitLocker, FileVault, LUKS).
 * Only *Save as…* writes the text to a file outside the session.
-  Deleting a case deletes its file.
+  Deleting a case deletes its files.
 * No logging of texts, names or mappings.
-* Only the text you approved on the *Review* screen is ever exported (clipboard).
+* Only the texts and PDFs you approved on the *Review* screen are ever exported (clipboard, or the files you choose).
+* An anonymized PDF is rebuilt from the original: the glyphs of a replaced value are deleted from the page content, image pixels under it are painted over in the image data, and metadata, annotations, bookmarks, attachments, form fields, scripts and hidden text alternatives are left out.
+  Before it is saved, the result is read again and refused if a replaced value can still be found in it.
   The restored answer contains the original names; it is copied or saved (restored Word document) only when you ask for it.
 
 See [docs/privacy-architecture.md](docs/privacy-architecture.md) for details.
+
+> **PDF limits.** Scanned pages without an OCR text layer cannot be checked; a PDF with such pages is refused for anonymization.
+> Text drawn as vector outlines, and text that only appears inside images (e.g. a stamp or a signature), is not seen as text and therefore not checked: look at the anonymized PDF before you share it.
+> A PDF whose replaced values lie over images that cannot be edited safely (JBIG2, JPEG 2000, CMYK JPEG, inline images) is refused rather than exported with private information left in.
 
 > **No model can guarantee complete anonymization.**
 > Hajde Ano is tuned for recall (it prefers to flag too much over missing a name), but you must always read the anonymized text before you share it.
@@ -118,6 +127,8 @@ Use it only with synthetic data:
 ```sh
 dotnet run --project src/HajdeAno.Cli -- extract case.txt
 dotnet run --project src/HajdeAno.Cli -- anonymize --save-dictionary case.dict case.txt
+dotnet run --project src/HajdeAno.Cli -- anonymize --output-dir out --save-dictionary case.dict note.txt letter.pdf
+dotnet run --project src/HajdeAno.Cli -- pdf-text letter.pdf
 dotnet run --project src/HajdeAno.Cli -- restore --dictionary case.dict answer.txt
 dotnet run --project src/HajdeAno.Cli -- evaluate
 ```
@@ -134,4 +145,5 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for building from source, tests, the pre-
 
 MIT, see [LICENSE](LICENSE).
 The built-in model is fine-tuned from Multilingual MiniLMv2 (Microsoft) and uses the XLM-RoBERTa tokenizer (Facebook), both MIT-licensed; see [src/HajdeAno.Ner/Model/NOTICE.txt](src/HajdeAno.Ner/Model/NOTICE.txt).
-[ONNX Runtime](https://onnxruntime.ai/), [Microsoft.ML.Tokenizers](https://github.com/dotnet/machinelearning) and [Avalonia](https://avaloniaui.net/) are MIT-licensed.
+[ONNX Runtime](https://onnxruntime.ai/), [Microsoft.ML.Tokenizers](https://github.com/dotnet/machinelearning), [Avalonia](https://avaloniaui.net/) and [SkiaSharp](https://github.com/mono/SkiaSharp) are MIT-licensed.
+[PdfPig](https://github.com/UglyToad/PdfPig), used to read and write PDFs, is licensed under the Apache License 2.0.
