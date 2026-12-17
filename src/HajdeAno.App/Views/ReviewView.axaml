@@ -11,15 +11,40 @@
             <Setter Property="Padding" Value="8,6" />
             <Setter Property="CornerRadius" Value="4" />
             <Setter Property="Background" Value="Transparent" />
+            <Setter Property="BorderThickness" Value="2" />
+            <Setter Property="BorderBrush" Value="#336B7280" />
         </Style>
+        <!-- The same colours as the marks in the text and on the pages. -->
         <Style Selector="Border.entity.review">
             <Setter Property="Background" Value="#88F5A623" />
         </Style>
-        <Style Selector="Border.entity.approved">
-            <Setter Property="Background" Value="#553B82F6" />
+        <Style Selector="Border.entity.anonymize">
+            <Setter Property="Background" Value="#552EA043" />
         </Style>
-        <Style Selector="Border.entity.rejected">
-            <Setter Property="Background" Value="#33808080" />
+        <Style Selector="Border.entity.kept">
+            <Setter Property="Background" Value="Transparent" />
+        </Style>
+        <!-- The selected entity is outlined, so that its colour stays visible. -->
+        <Style Selector="ListBox.entities ListBoxItem">
+            <Setter Property="Padding" Value="2" />
+        </Style>
+        <Style Selector="ListBox.entities ListBoxItem /template/ ContentPresenter#PART_ContentPresenter">
+            <Setter Property="Background" Value="Transparent" />
+        </Style>
+        <Style Selector="ListBox.entities ListBoxItem:pointerover /template/ ContentPresenter#PART_ContentPresenter">
+            <Setter Property="Background" Value="Transparent" />
+        </Style>
+        <Style Selector="ListBox.entities ListBoxItem:selected /template/ ContentPresenter#PART_ContentPresenter">
+            <Setter Property="Background" Value="Transparent" />
+        </Style>
+        <Style Selector="ListBox.entities ListBoxItem:selected:pointerover /template/ ContentPresenter#PART_ContentPresenter">
+            <Setter Property="Background" Value="Transparent" />
+        </Style>
+        <Style Selector="ListBox.entities ListBoxItem:selected:focus /template/ ContentPresenter#PART_ContentPresenter">
+            <Setter Property="Background" Value="Transparent" />
+        </Style>
+        <Style Selector="ListBox.entities ListBoxItem:selected Border.entity">
+            <Setter Property="BorderBrush" Value="#1D4ED8" />
         </Style>
     </UserControl.Styles>
     <Grid RowDefinitions="Auto,*,Auto" Margin="4,8">
@@ -205,6 +230,7 @@
                 </DockPanel>
                 <ListBox
                     x:Name="EntityList"
+                    Classes="entities"
                     ItemsSource="{Binding Groups}"
                     SelectedItem="{Binding SelectedGroup}"
                     DoubleTapped="OnEntityDoubleTapped"
@@ -213,12 +239,12 @@
                     <ListBox.ItemTemplate>
                         <DataTemplate x:DataType="vm:DetectionGroupViewModel">
                             <!-- Same colours as in the text: orange = needs a decision,
-                                 blue = will be anonymized, gray = kept in clear. -->
+                                 green = will be anonymized, no fill = kept in clear. -->
                             <Border
                                 Classes="entity"
                                 Classes.review="{Binding IsPendingReview}"
-                                Classes.approved="{Binding IsApproved}"
-                                Classes.rejected="{Binding IsRejected}"
+                                Classes.anonymize="{Binding WillAnonymize}"
+                                Classes.kept="{Binding IsKept}"
                             >
                                 <Grid
                                     ColumnDefinitions="*,Auto"
@@ -299,17 +325,18 @@
                                             MinWidth="150"
                                             FontSize="12"
                                         />
-                                        <Button
-                                            Content="✓ Anonymize"
-                                            Command="{Binding ApproveCommand}"
+                                        <!-- The decision; neither is chosen while it is open. -->
+                                        <RadioButton
+                                            Content="Anonymize"
+                                            IsChecked="{Binding WillAnonymize}"
                                             FontSize="12"
-                                            Padding="6,2"
+                                            ToolTip.Tip="Replace it with the placeholder everywhere in the case"
                                         />
-                                        <Button
-                                            Content="✗ Keep"
-                                            Command="{Binding RejectCommand}"
+                                        <RadioButton
+                                            Content="Keep in clear"
+                                            IsChecked="{Binding IsKept}"
                                             FontSize="12"
-                                            Padding="6,2"
+                                            ToolTip.Tip="Leave it as it is everywhere in the case"
                                         />
                                     </StackPanel>
                                 </Grid>

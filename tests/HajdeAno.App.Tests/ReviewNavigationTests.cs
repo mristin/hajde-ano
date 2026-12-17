@@ -2,12 +2,14 @@ using Avalonia;
 using Avalonia.Controls;
 using Avalonia.Headless;
 using Avalonia.Input;
+using Avalonia.Media;
 using Avalonia.Threading;
 using Avalonia.VisualTree;
 using HajdeAno.App.Controls;
 using HajdeAno.App.Services;
 using HajdeAno.App.ViewModels;
 using HajdeAno.App.Views;
+using HajdeAno.Core;
 using HajdeAno.Core.Llm;
 
 namespace HajdeAno.App.Tests;
@@ -194,17 +196,32 @@ public sealed class ReviewNavigationTests : IDisposable
                 DoubleClick(window, Visible<TextBlock>(window, t => t.Text == Name));
                 Assert.Equal(first, review.SelectionStart);
 
-                // The card turns blue once the entity is approved.
+                // The card has the colour of the text: orange while the decision is open
+                // (neither choice made), green once it is anonymized, no fill when kept.
                 Border Card() =>
                     Visible<Border>(window, b =>
                         b.Classes.Contains("entity") && b.DataContext == review.Groups[0]
                     );
-                Assert.DoesNotContain("approved", Card().Classes);
-                Click(window, Visible<Button>(window, b => b.Content as string == "✓ Anonymize"));
-                Assert.Contains("approved", Card().Classes);
+                RadioButton Choice(string label) =>
+                    Visible<RadioButton>(window, r =>
+                        r.Content as string == label && r.DataContext == review.Groups[0]
+                    );
+                // Found with confidence: green, "Anonymize" chosen.
+                Assert.False(review.Groups[0].NeedsReview);
+                Assert.Contains("anonymize", Card().Classes);
+                Assert.True(Choice("Anonymize").IsChecked);
+                Click(window, Choice("Keep in clear"));
+                Assert.Contains("kept", Card().Classes);
+                Click(window, Choice("Anonymize"));
+                Assert.Contains("anonymize", Card().Classes);
                 Assert.DoesNotContain("review", Card().Classes);
-                Click(window, Visible<Button>(window, b => b.Content as string == "✗ Keep"));
-                Assert.Contains("rejected", Card().Classes);
+                Assert.Equal(ReviewStatus.Approved, review.Groups[0].Status);
+                Click(window, Choice("Keep in clear"));
+                Assert.Contains("kept", Card().Classes);
+                Assert.DoesNotContain("anonymize", Card().Classes);
+                Assert.False(Choice("Anonymize").IsChecked);
+                Assert.Equal(ReviewStatus.Rejected, review.Groups[0].Status);
+                Assert.Equal(Colors.Transparent, ((ISolidColorBrush)Card().Background!).Color);
 
                 window.Close();
                 services.Dispose();

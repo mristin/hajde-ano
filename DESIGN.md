@@ -716,8 +716,13 @@ span (from the character map) and, per line, the area they occupy. Then, per pag
    with a clear message; it is never left as it is.
 3. **Write the placeholder.** For each removed span, the placeholder is drawn as normal,
    visible black text where the span started on its line: Helvetica (a standard PDF font,
-   no embedding needed; placeholders are ASCII), the font size of the removed text,
-   horizontally compressed so that it does not extend much beyond the removed area. A
+   no embedding needed; placeholders are ASCII), the font size of the removed text. A
+   placeholder is often longer than the value ("Mia" becomes "[PERSON_2_FIRST]"): it may
+   use the space after the value up to the next text that stays on the line or the next
+   placeholder (less a word gap); if that is not enough, it is compressed horizontally
+   (down to 60 %) and then made smaller. It never overlaps other text: overlapping
+   letters would garble the extracted text, and the check that every placeholder is in
+   the output would refuse the file. A
    span that continues on another line gets its placeholder on the first line; the
    rest is removed. The placeholder is visible even when the original was invisible
    OCR text, because the original pixels underneath are gone and ChatGPT must be able to
@@ -773,7 +778,13 @@ The extracted text of a PDF is not stored; it is recomputed from the PDF.
   (made again in the background after each decision), with its placeholders marked. A
   switch shows the text instead (for selecting by hand). Double-clicking an entity jumps
   to its first occurrence; ‹ › go to the previous/next one from the cursor; clicking a
-  mark on a page shows its entity in the list. Export after the confirmation: *Copy anonymized text* (the selected
+  mark on a page shows its entity in the list. Entity cards use the colours of the marks
+  (green: will be anonymized; orange: undecided; no fill: kept in clear); the decision is
+  a pair of radio buttons, *Anonymize* and *Keep in clear*, neither chosen while it is
+  open.
+* While a detection runs, the documents of the case cannot change (no adding, removing,
+  moving or typing; no switching or deleting the case): the detection works on the texts
+  as they were when it started, and its result must match the case. Export after the confirmation: *Copy anonymized text* (the selected
   document), *Save anonymized PDF…* (the selected PDF document) and *Save all
   anonymized…* (a folder: every text as `.txt`, every PDF as `.pdf`, with neutral names
   such as `document-1-anonymized.pdf`, since original file names often contain names;

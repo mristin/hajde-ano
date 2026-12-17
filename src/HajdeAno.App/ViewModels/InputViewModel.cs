@@ -95,6 +95,7 @@ public sealed partial class InputViewModel : ViewModelBase, IDisposable
     [ObservableProperty]
     [NotifyPropertyChangedFor(
         nameof(IsReadOnly),
+        nameof(IsTextLocked),
         nameof(HasDocument),
         nameof(ShowPdfPages),
         nameof(ShowTextBox)
@@ -108,6 +109,18 @@ public sealed partial class InputViewModel : ViewModelBase, IDisposable
 
     /// <summary>The text of a PDF cannot be edited: it must match the PDF.</summary>
     public bool IsReadOnly => SelectedDocument?.IsPdf == true;
+
+    /// <summary>
+    /// The text box cannot be edited: a PDF, or a detection is running (it works on the
+    /// texts as they were when it started; a change would not be in its result).
+    /// </summary>
+    public bool IsTextLocked => IsReadOnly || IsBusy;
+
+    /// <summary>
+    /// Documents can be added, removed and moved: not while a detection runs, whose result
+    /// must match the documents of the case.
+    /// </summary>
+    public bool CanChangeDocuments => !IsBusy;
 
     /// <summary>Show PDF documents as pages (otherwise as the text read from them).</summary>
     [ObservableProperty]
@@ -133,7 +146,16 @@ public sealed partial class InputViewModel : ViewModelBase, IDisposable
     private string _text = "";
 
     [ObservableProperty]
-    [NotifyCanExecuteChangedFor(nameof(DetectCommand), nameof(CancelCommand))]
+    [NotifyCanExecuteChangedFor(
+        nameof(DetectCommand),
+        nameof(CancelCommand),
+        nameof(NewCommand),
+        nameof(OpenFileCommand),
+        nameof(RemoveDocumentCommand),
+        nameof(MoveUpCommand),
+        nameof(MoveDownCommand)
+    )]
+    [NotifyPropertyChangedFor(nameof(IsTextLocked), nameof(CanChangeDocuments))]
     private bool _isBusy;
 
     /// <summary>Whether the text has been saved (shown next to the text box).</summary>
@@ -491,9 +513,14 @@ public sealed partial class InputViewModel : ViewModelBase, IDisposable
     }
 
     /// <summary>Add an empty text document to the case.</summary>
-    [RelayCommand]
+    [RelayCommand(CanExecute = nameof(CanChangeDocuments))]
     private Task NewAsync()
     {
+        if (IsBusy)
+        {
+            return Task.CompletedTask;
+        }
+
         if (_draftCase is null)
         {
             Error = "Create or select a case first.";
@@ -511,9 +538,14 @@ public sealed partial class InputViewModel : ViewModelBase, IDisposable
     }
 
     /// <summary>Add files (text, Markdown or PDF) to the case as documents.</summary>
-    [RelayCommand]
+    [RelayCommand(CanExecute = nameof(CanChangeDocuments))]
     private async Task OpenFileAsync()
     {
+        if (IsBusy)
+        {
+            return;
+        }
+
         if (_draftCase is null)
         {
             Error = "Create or select a case first.";
@@ -579,7 +611,7 @@ public sealed partial class InputViewModel : ViewModelBase, IDisposable
         path.EndsWith(".pdf", StringComparison.OrdinalIgnoreCase)
         || bytes.AsSpan().StartsWith("%PDF"u8);
 
-    private bool CanRemoveDocument() => SelectedDocument is not null;
+    private bool CanRemoveDocument() => !IsBusy && SelectedDocument is not null;
 
     /// <summary>Remove the selected document from the case (asks first).</summary>
     [RelayCommand(CanExecute = nameof(CanRemoveDocument))]
@@ -595,6 +627,14 @@ public sealed partial class InputViewModel : ViewModelBase, IDisposable
             $"Remove the document \"{item.Name}\" from the case? Its text{(item.IsPdf ? " and the stored PDF" : "")} will be deleted.";
         _confirmedAction = () =>
         {
+            // Confirmed only after a detection started: the documents stay as they are.
+            if (IsBusy)
+            {
+                Error =
+                    "Wait for the detection to finish (or cancel it) before removing a document.";
+                return Task.CompletedTask;
+            }
+
             _autosave.Stop();
             _dirty = false;
             _draftCase.Documents.Remove(item.Document);
@@ -633,10 +673,10 @@ public sealed partial class InputViewModel : ViewModelBase, IDisposable
         };
     }
 
-    private bool CanMoveUp() => SelectedDocument is { } d && Documents.IndexOf(d) > 0;
+    private bool CanMoveUp() => !IsBusy && SelectedDocument is { } d && Documents.IndexOf(d) > 0;
 
     private bool CanMoveDown() =>
-        SelectedDocument is { } d && Documents.IndexOf(d) < Documents.Count - 1;
+        !IsBusy && SelectedDocument is { } d && Documents.IndexOf(d) < Documents.Count - 1;
 
     /// <summary>Move the selected document up (the order numbers the placeholders).</summary>
     [RelayCommand(CanExecute = nameof(CanMoveUp))]
@@ -648,7 +688,7 @@ public sealed partial class InputViewModel : ViewModelBase, IDisposable
     private void Move(int delta)
     {
         var item = SelectedDocument;
-        if (item is null || _draftCase is null)
+        if (item is null || _draftCase is null || IsBusy)
         {
             return;
         }

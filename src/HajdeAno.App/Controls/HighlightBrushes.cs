@@ -14,8 +14,11 @@ public static class HighlightBrushes
         Color.FromArgb(0x88, 0xF5, 0xA6, 0x23)
     );
 
-    public static readonly IBrush Rejected = new ImmutableSolidColorBrush(
-        Color.FromArgb(0x33, 0x80, 0x80, 0x80)
+    /// <summary>Kept in clear: no fill (it stays as it is), only a thin dashed outline on pages.</summary>
+    public static readonly IPen Kept = new ImmutablePen(
+        new ImmutableSolidColorBrush(Color.FromArgb(0xAA, 0x6B, 0x72, 0x80)),
+        1,
+        new ImmutableDashStyle([3, 2], 0)
     );
 
     public static readonly IBrush Placeholder = new ImmutableSolidColorBrush(
@@ -37,7 +40,6 @@ public static class HighlightBrushes
         {
             SegmentKind.Replaced => Replaced,
             SegmentKind.Review => Review,
-            SegmentKind.Rejected => Rejected,
             SegmentKind.Placeholder => Placeholder,
             SegmentKind.Problem => Problem,
             _ => null,

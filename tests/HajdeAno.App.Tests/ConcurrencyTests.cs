@@ -1,0 +1,484 @@
+using Avalonia.Controls;
+using Avalonia.Headless;
+using Avalonia.Threading;
+using Avalonia.VisualTree;
+using HajdeAno.App.Services;
+using HajdeAno.App.ViewModels;
+using HajdeAno.App.Views;
+using HajdeAno.Core.Documents;
+using HajdeAno.Core.Llm;
+using HajdeAno.Core.Storage;
+
+namespace HajdeAno.App.Tests;
+
+/// <summary>
+/// What the user can do while work runs in the background: detection (on a copy of the
+/// texts), drawing pages and making the anonymized PDF. Each test puts the background work
+/// in a known state (an extractor that waits for the test, PDFs made without waiting for
+/// them) and then does what a user could do at that moment.
+/// </summary>
+public sealed class ConcurrencyTests : IDisposable
+{
+    private static readonly string[] Names = ["Zora Blumenthal", "Ivo Kessler", "Mira Oberholzer"];
+
+    private readonly string _root = Path.Combine(
+        Path.GetTempPath(),
+        "hajde-ano-e2e-" + Guid.NewGuid().ToString("N")
+    );
+
+    public ConcurrencyTests() => Directory.CreateDirectory(_root);
+
+    public void Dispose()
+    {
+        if (Directory.Exists(_root))
+        {
+            Directory.Delete(_root, recursive: true);
+        }
+    }
+
+    /// <summary>Finds the names; waits for <see cref="Release"/> while <see cref="Hold"/> is set.</summary>
+    private sealed class GatedExtractor : IEntityExtractor
+    {
+        private TaskCompletionSource _gate = NewGate();
+
+        public TaskCompletionSource Started { get; private set; } = NewGate();
+
+        public bool Hold { get; set; }
+
+        public int MaxChunkChars => 4000;
+
+        private static TaskCompletionSource NewGate() =>
+            new(TaskCreationOptions.RunContinuationsAsynchronously);
+
+        public void Release()
+        {
+            Hold = false;
+            _gate.TrySetResult();
+        }
+
+        public void Rearm()
+        {
+            _gate = NewGate();
+            Started = NewGate();
+            Hold = true;
+        }
+
+        public async Task<string> ExtractRawAsync(
+            string text,
+            IProgress<InferenceProgress>? progress,
+            CancellationToken cancellationToken
+        )
+        {
+            Started.TrySetResult();
+            if (Hold)
+            {
+                await _gate.Task.WaitAsync(cancellationToken);
+            }
+
+            var found = Names
+                .Where(n => text.Contains(n, StringComparison.Ordinal))
+                .Select(n => $$"""{"text": "{{n}}", "type": "PERSON"}""");
+            return "[" + string.Join(",", found) + "]";
+        }
+    }
+
+    private static void Settle(Window window)
+    {
+        for (var i = 0; i < 3; i++)
+        {
+            Dispatcher.UIThread.RunJobs();
+            AvaloniaHeadlessPlatform.ForceRenderTimerTick();
+            window.UpdateLayout();
+        }
+    }
+
+    /// <summary>Wait for background work (on other threads) while the UI thread keeps running.</summary>
+    private static async Task Until(Window window, Func<bool> condition)
+    {
+        for (var i = 0; i < 300 && !condition(); i++)
+        {
+            await Task.Delay(20);
+            Settle(window);
+        }
+
+        Assert.True(condition(), "Timed out");
+    }
+
+    private sealed record Fixture(
+        Window Window,
+        AppServices Services,
+        FakeUi Ui,
+        WorkspaceViewModel Workspace,
+        GatedExtractor Extractor
+    ) : IDisposable
+    {
+        public InputViewModel Input => Workspace.Input;
+
+        public ReviewViewModel Review => Workspace.Review;
+
+        public void Dispose()
+        {
+            Window.Close();
+            Services.Dispose();
+        }
+    }
+
+    /// <summary>A case with a typed text and a two-page PDF, all with synthetic names.</summary>
+    private async Task<Fixture> CaseAsync()
+    {
+        var pdfPath = Path.Combine(_root, "akte.pdf");
+        File.WriteAllBytes(
+            pdfPath,
+            TestPdfs.Pages(
+                [$"Frau {Names[0]} ist Klaegerin.", $"{Names[1]} ist Zeuge."],
+                ["Ohne Namen.", $"Gruss, {Names[0]}"]
+            )
+        );
+
+        var extractor = new GatedExtractor();
+        var services = new AppServices(Path.Combine(_root, "data"))
+        {
+            ExtractorOverride = extractor,
+        };
+        var window = new MainWindow { Width = 1400, Height = 900 };
+        var ui = new FakeUi(pdfPath);
+        var main = new MainWindowViewModel(services, ui);
+        window.DataContext = main;
+        window.Show();
+        var workspace = await TestSession.OpenAsync(main, Path.Combine(_root, "session"));
+        workspace.NewCaseName = "Gleichzeitig";
+        workspace.CreateCaseCommand.Execute(null);
+
+        var input = workspace.Input;
+        await input.NewCommand.ExecuteAsync(null);
+        input.Text = $"Herr {Names[1]} schreibt an {Names[2]}.";
+        await input.OpenFileCommand.ExecuteAsync(null);
+        Settle(window);
+        Assert.Equal(2, input.Documents.Count);
+        return new Fixture(window, services, ui, workspace, extractor);
+    }
+
+    [Fact]
+    public async Task Documents_cannot_change_while_the_detection_runs()
+    {
+        using var session = HeadlessUnitTestSession.StartNew(typeof(TestAppBuilder));
+        await session.Dispatch(
+            async () =>
+            {
+                using var f = await CaseAsync();
+                var input = f.Input;
+
+                // Asked to remove the text before the detection, confirmed during it.
+                input.SelectedDocument = input.Documents[0];
+                input.RemoveDocumentCommand.Execute(null);
+                Assert.True(input.IsConfirming);
+
+                f.Extractor.Rearm();
+                var detecting = input.DetectCommand.ExecuteAsync(null);
+                await f.Extractor.Started.Task;
+                Settle(f.Window);
+                Assert.True(input.IsBusy);
+
+                // Everything that changes the documents is disabled …
+                Assert.False(input.NewCommand.CanExecute(null));
+                Assert.False(input.OpenFileCommand.CanExecute(null));
+                Assert.False(input.RemoveDocumentCommand.CanExecute(null));
+                input.SelectedDocument = input.Documents[1];
+                Assert.False(input.MoveUpCommand.CanExecute(null));
+                input.SelectedDocument = input.Documents[0];
+                Assert.False(input.MoveDownCommand.CanExecute(null));
+                Assert.True(input.IsTextLocked);
+                var textBox = f
+                    .Window.GetVisualDescendants()
+                    .OfType<TextBox>()
+                    .Single(t => t.IsEffectivelyVisible && t.AcceptsReturn);
+                Assert.True(textBox.IsReadOnly);
+                // … and so is everything that changes the case.
+                Assert.False(f.Workspace.CanSwitchCase);
+                Assert.False(f.Workspace.DeleteCaseCommand.CanExecute(null));
+                Assert.False(f.Workspace.CloseSessionCommand.CanExecute(null));
+
+                // Doing it anyway (a stale button, a keyboard shortcut) changes nothing.
+                await input.NewCommand.ExecuteAsync(null);
+                await input.OpenFileCommand.ExecuteAsync(null);
+                input.MoveDownCommand.Execute(null);
+                await input.ConfirmCommand.ExecuteAsync(null);
+                Assert.NotNull(input.Error);
+                Assert.Equal(2, input.Documents.Count);
+                var caseFile = f.Workspace.CurrentCase!;
+                Assert.Equal(2, caseFile.Documents.Count);
+                Assert.Equal(DocumentKind.Text, caseFile.Documents[0].Kind);
+
+                f.Extractor.Release();
+                await detecting;
+                Settle(f.Window);
+
+                // The review shows exactly the documents of the case, with their texts.
+                Assert.False(input.IsBusy);
+                Assert.True(input.CanChangeDocuments);
+                Assert.Equal(
+                    caseFile.Documents.Select(d => d.Id),
+                    f.Review.Documents.Select(d => d.Document.Id)
+                );
+                Assert.Equal(
+                    input.Documents.Select(d => d.Text),
+                    f.Review.Documents.Select(d => d.Text)
+                );
+                Assert.Equal(3, f.Review.Groups.Count);
+                return true;
+            },
+            CancellationToken.None
+        );
+    }
+
+    [Fact]
+    public async Task Cancelling_the_detection_leaves_the_case_as_it_was()
+    {
+        using var session = HeadlessUnitTestSession.StartNew(typeof(TestAppBuilder));
+        await session.Dispatch(
+            async () =>
+            {
+                using var f = await CaseAsync();
+                var input = f.Input;
+                var caseFile = f.Workspace.CurrentCase!;
+
+                f.Extractor.Rearm();
+                var detecting = input.DetectCommand.ExecuteAsync(null);
+                await f.Extractor.Started.Task;
+                input.CancelCommand.Execute(null);
+                await detecting;
+                Settle(f.Window);
+
+                Assert.Equal("Cancelled.", input.Progress);
+                Assert.False(input.IsBusy);
+                Assert.True(input.NewCommand.CanExecute(null));
+                Assert.Empty(f.Review.Documents);
+                Assert.Empty(caseFile.Dictionary.Entities);
+                Assert.Equal(WorkspaceViewModel.InputTab, f.Workspace.SelectedTab);
+
+                // A second detection runs normally.
+                f.Extractor.Release();
+                await input.DetectCommand.ExecuteAsync(null);
+                Assert.Equal(3, f.Review.Groups.Count);
+                return true;
+            },
+            CancellationToken.None
+        );
+    }
+
+    /// <summary>
+    /// Random review actions (seeded, so a failure can be replayed), with anonymized PDFs
+    /// started and not awaited. After every action, the anonymized text must match the
+    /// decisions; at the end, the saved PDF must too, whatever order the PDFs finished in.
+    /// </summary>
+    [Theory]
+    [InlineData(1)]
+    [InlineData(2)]
+    [InlineData(3)]
+    [InlineData(4)]
+    public async Task Random_review_actions_keep_text_pages_and_pdf_consistent(int seed)
+    {
+        using var session = HeadlessUnitTestSession.StartNew(typeof(TestAppBuilder));
+        await session.Dispatch(
+            async () =>
+            {
+                using var f = await CaseAsync();
+                f.Extractor.Release();
+                await f.Input.DetectCommand.ExecuteAsync(null);
+                var review = f.Review;
+                Assert.Equal(3, review.Groups.Count);
+
+                var random = new Random(seed);
+                var running = new List<Task>();
+                var actions = new List<(string Name, Action Do)>
+                {
+                    ("anonymize", () => Pick(random, review.Groups).WillAnonymize = true),
+                    ("keep", () => Pick(random, review.Groups).IsKept = true),
+                    ("document", () => review.SelectedDocument = Pick(random, review.Documents)),
+                    ("first", () => Pick(random, review.Groups).ShowFirstCommand.Execute(null)),
+                    ("next", () => Pick(random, review.Groups).ShowNextCommand.Execute(null)),
+                    ("previous", () =>
+                        Pick(random, review.Groups).ShowPreviousCommand.Execute(null)
+                    ),
+                    ("zoom", () => review.PageZoom = Pick(random, ReviewViewModel.ZoomOptions)),
+                    ("text/pages", () => review.ShowPages = !review.ShowPages),
+                    ("pdf", () => running.Add(review.UpdateAnonymizedPdfAsync())),
+                    ("settle", () => Settle(f.Window)),
+                };
+
+                var log = new List<string>();
+                for (var step = 0; step < 60; step++)
+                {
+                    var (name, act) = Pick(random, actions);
+                    log.Add(name);
+                    act();
+                    CheckText(review, string.Join(" ", log));
+                }
+
+                // Let every PDF that was started finish, in whatever order, then the last one.
+                await Task.WhenAll(running);
+                review.SelectedDocument = review.Documents.Single(d => d.IsPdf);
+                review.ShowPages = true;
+                await review.UpdateAnonymizedPdfAsync();
+                Settle(f.Window);
+                Assert.Null(review.AnonymizedPdfStatus);
+
+                // The marks show the current decisions: one per anonymized occurrence.
+                var anonymizedHere = review
+                    .Groups.Where(g => g.WillAnonymize)
+                    .Sum(g => Count(review.Text, g.Text));
+                Assert.Equal(
+                    anonymizedHere,
+                    review.AnonymizedPages!.Pages.Sum(p => p.Marks.Count(m => !m.IsCurrent))
+                );
+                Assert.Equal(
+                    Names.Sum(n => Count(review.Text, n)),
+                    review.OriginalPages!.Pages.Sum(p => p.Marks.Count)
+                );
+
+                // The saved PDF matches the decisions.
+                review.Confirmed = true;
+                f.Ui.SavePdfPath = Path.Combine(_root, "out.pdf");
+                await review.SavePdfCommand.ExecuteAsync(null);
+                var saved = PdfTextReader.Read(File.ReadAllBytes(f.Ui.SavePdfPath)).Text;
+                foreach (var group in review.Groups)
+                {
+                    if (group.WillAnonymize)
+                    {
+                        Assert.DoesNotContain(group.Text, saved, StringComparison.Ordinal);
+                    }
+                    else if (
+                        group.IsKept && review.Text.Contains(group.Text, StringComparison.Ordinal)
+                    )
+                    {
+                        Assert.Contains(group.Text, saved, StringComparison.Ordinal);
+                    }
+                }
+
+                return true;
+            },
+            CancellationToken.None
+        );
+    }
+
+    private static T Pick<T>(Random random, IReadOnlyList<T> items) =>
+        items[random.Next(items.Count)];
+
+    private static int Count(string text, string value)
+    {
+        var count = 0;
+        for (
+            var i = text.IndexOf(value, StringComparison.Ordinal);
+            i >= 0;
+            i = text.IndexOf(value, i + 1, StringComparison.Ordinal)
+        )
+        {
+            count++;
+        }
+
+        return count;
+    }
+
+    private static void CheckText(ReviewViewModel review, string steps)
+    {
+        foreach (var group in review.Groups)
+        {
+            if (group.WillAnonymize)
+            {
+                Assert.False(
+                    review.AnonymizedText.Contains(group.Text, StringComparison.Ordinal),
+                    $"\"{group.Text}\" is still in the anonymized text after: {steps}"
+                );
+            }
+            else if (group.IsKept)
+            {
+                Assert.Equal(
+                    Count(review.Text, group.Text),
+                    Count(review.AnonymizedText, group.Text)
+                );
+            }
+        }
+    }
+
+    [Fact]
+    public async Task Deleting_the_case_while_the_anonymized_pdf_is_made_shows_nothing_of_it()
+    {
+        using var session = HeadlessUnitTestSession.StartNew(typeof(TestAppBuilder));
+        await session.Dispatch(
+            async () =>
+            {
+                using var f = await CaseAsync();
+                f.Extractor.Release();
+                await f.Input.DetectCommand.ExecuteAsync(null);
+                var review = f.Review;
+                review.SelectedDocument = review.Documents.Single(d => d.IsPdf);
+
+                var making = review.UpdateAnonymizedPdfAsync();
+                f.Workspace.DeleteCaseCommand.Execute(null);
+                f.Workspace.DeleteCaseCommand.Execute(null);
+                await making;
+                Settle(f.Window);
+
+                Assert.Null(f.Workspace.CurrentCase);
+                Assert.Empty(review.Documents);
+                Assert.Null(review.OriginalPages);
+                Assert.Null(review.AnonymizedPages);
+                return true;
+            },
+            CancellationToken.None
+        );
+    }
+
+    [Fact]
+    public async Task Pages_released_or_disposed_while_drawing_are_never_shown()
+    {
+        using var session = HeadlessUnitTestSession.StartNew(typeof(TestAppBuilder));
+        await session.Dispatch(
+            async () =>
+            {
+                var pdf = TestPdfs.Pages(["Eins."], ["Zwei."], ["Drei."], ["Vier."]);
+                var random = new Random(7);
+                for (var round = 0; round < 30; round++)
+                {
+                    var pages = PdfPagesViewModel.Open(pdf);
+                    var released = new HashSet<PdfPageViewModel>();
+                    foreach (var page in pages.Pages)
+                    {
+                        page.Acquire();
+                        if (random.Next(2) == 0)
+                        {
+                            page.Release();
+                            released.Add(page);
+                        }
+                    }
+
+                    var dispose = random.Next(2) == 0;
+                    if (dispose)
+                    {
+                        pages.Dispose();
+                    }
+
+                    // Let the drawing finish (it runs on other threads).
+                    for (var i = 0; i < 20; i++)
+                    {
+                        await Task.Delay(5);
+                        Dispatcher.UIThread.RunJobs();
+                    }
+
+                    foreach (var page in pages.Pages)
+                    {
+                        if (dispose || released.Contains(page))
+                        {
+                            Assert.Null(page.Image);
+                        }
+                    }
+
+                    pages.Dispose();
+                }
+
+                return true;
+            },
+            CancellationToken.None
+        );
+    }
+}

@@ -83,12 +83,41 @@ public sealed partial class DetectionGroupViewModel : ViewModelBase
 
     public bool IsRejected => Status == ReviewStatus.Rejected;
 
+    /// <summary>
+    /// Will be anonymized: approved, or found with confidence and not rejected (the green
+    /// of the text). The "Anonymize" choice of the card.
+    /// </summary>
+    public bool WillAnonymize
+    {
+        get => Status == ReviewStatus.Approved || (Status == ReviewStatus.Pending && !NeedsReview);
+        set
+        {
+            if (value && Status != ReviewStatus.Approved)
+            {
+                Approve();
+            }
+        }
+    }
+
+    /// <summary>Kept in clear: the "Keep in clear" choice of the card.</summary>
+    public bool IsKept
+    {
+        get => IsRejected;
+        set
+        {
+            if (value && !IsRejected)
+            {
+                Reject();
+            }
+        }
+    }
+
     public string StatusText =>
         Status switch
         {
-            ReviewStatus.Approved => "approved",
+            ReviewStatus.Approved => "confirmed",
             ReviewStatus.Rejected => "kept in clear",
-            _ => NeedsReview ? "needs review" : "auto",
+            _ => NeedsReview ? "decide: anonymize or keep?" : "found automatically",
         };
 
     public IReadOnlyList<Category> AllCategories => Categories.All;
@@ -433,6 +462,21 @@ public sealed partial class ReviewViewModel(WorkspaceViewModel workspace) : View
             // Messages of the anonymizer and the renderer never contain content.
             AnonymizedPdfStatus =
                 $"The anonymized PDF cannot be made: {e.Message} Saving it would fail as well.";
+        }
+#pragma warning disable CA1031 // Runs from a timer: an error must not crash the program.
+        catch (Exception e)
+#pragma warning restore CA1031
+        {
+            if (version != _pdfVersion)
+            {
+                return;
+            }
+
+            AnonymizedPages?.Dispose();
+            AnonymizedPages = null;
+            // Other messages may quote the content: only the type.
+            AnonymizedPdfStatus =
+                $"The anonymized PDF cannot be made because of an internal error ({e.GetType().Name}).";
         }
     }
 

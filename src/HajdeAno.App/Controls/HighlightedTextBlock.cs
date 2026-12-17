@@ -64,7 +64,7 @@ public sealed class HighlightedTextBlock : SelectableTextBlock
                     run.FontWeight = FontWeight.SemiBold;
                     break;
                 case SegmentKind.Rejected:
-                    run.Background = HighlightBrushes.Rejected;
+                    // Kept in clear: no fill, only underlined so that it can be found.
                     run.TextDecorations = Avalonia.Media.TextDecorations.Underline;
                     break;
                 case SegmentKind.Placeholder:

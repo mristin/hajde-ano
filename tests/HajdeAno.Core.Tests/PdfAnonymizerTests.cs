@@ -658,6 +658,119 @@ public sealed class PdfAnonymizerTests
         Assert.Contains("fill pattern", e.Message, StringComparison.Ordinal);
     }
 
+    /// <summary>
+    /// The letters of each placeholder do not overlap any other letter of the page: an
+    /// overlap would garble the extracted text for every reader (and for ChatGPT).
+    /// </summary>
+    private static void AssertNoOverlap(byte[] output)
+    {
+        foreach (var line in Letters(output).GroupBy(l => Math.Round(l.StartBaseLine.Y)))
+        {
+            var letters = line.OrderBy(l => l.StartBaseLine.X).ToList();
+            for (var i = 1; i < letters.Count; i++)
+            {
+                Assert.True(
+                    letters[i].StartBaseLine.X >= letters[i - 1].EndBaseLine.X - 0.01,
+                    $"Letters overlap at x = {letters[i].StartBaseLine.X:0.##} on the line at y = {line.Key}"
+                );
+            }
+        }
+    }
+
+    public static TheoryData<string, string[], string[], string> ShortValues =>
+        new()
+        {
+            {
+                "Liebe Mia, wie geht es?",
+                ["Mia"],
+                ["[PERSON_2_FIRST]"],
+                "Liebe [PERSON_2_FIRST], wie geht es?"
+            },
+            { "CHF 5 bezahlt", ["5"], ["[AMOUNT_12]"], "CHF [AMOUNT_12] bezahlt" },
+            {
+                "Am 1.2. in Olten",
+                ["1.2.", "Olten"],
+                ["[DATE_1]", "[CITY_1]"],
+                "Am [DATE_1] in [CITY_1]"
+            },
+            // Adjacent values: the first placeholder must stop before the second one.
+            {
+                "Frau Zora Blumenthal kommt",
+                ["Zora", "Blumenthal"],
+                ["[PERSON_1_FIRST]", "[PERSON_1_LAST]"],
+                "Frau [PERSON_1_FIRST] [PERSON_1_LAST] kommt"
+            },
+            // Many short values on one line.
+            {
+                "A B C D E",
+                ["A", "B", "C", "D"],
+                ["[ORG_1_ABBR]", "[ORG_2_ABBR]", "[ORG_3_ABBR]", "[ORG_4_ABBR]"],
+                "[ORG_1_ABBR] [ORG_2_ABBR] [ORG_3_ABBR] [ORG_4_ABBR] E"
+            },
+        };
+
+    [Theory]
+    [MemberData(nameof(ShortValues))]
+    public void A_long_placeholder_for_a_short_value_does_not_overlap_the_next_word(
+        string line,
+        string[] values,
+        string[] placeholders,
+        string expected
+    )
+    {
+        var pdf = Document(Secret, $"BT /F1 12 Tf 72 700 Td ({line}) Tj ET");
+
+        var (output, _) = Anonymize(pdf, values.Zip(placeholders).ToArray());
+
+        Assert.Equal(expected, PdfTextReader.Read(output).Text);
+        AssertNoOverlap(output);
+    }
+
+    [Fact]
+    public void A_long_placeholder_uses_the_room_after_the_value_at_full_size()
+    {
+        // At the end of a line there is room: the placeholder keeps the size of the text.
+        var pdf = Document(Secret, "BT /F1 12 Tf 72 700 Td (Liebe Mia) Tj ET");
+
+        var (output, _) = Anonymize(pdf, ("Mia", "[PERSON_2_FIRST]"));
+
+        var bracket = Letters(output).First(l => l.Value == "[");
+        Assert.Equal(12, bracket.PointSize, 0.01);
+        Assert.Equal("Liebe [PERSON_2_FIRST]", PdfTextReader.Read(output).Text);
+    }
+
+    [Fact]
+    public void Placeholders_fit_into_tight_table_cells()
+    {
+        // Cells 40 points apart: "Mia" in the first one, a kept value in the next.
+        var pdf = Document(
+            Secret,
+            "BT /F1 10 Tf 72 700 Td (Mia) Tj 40 0 Td (12) Tj 40 0 Td (Ivo) Tj 40 0 Td (34) Tj ET"
+        );
+
+        var (output, _) = Anonymize(
+            pdf,
+            ("Mia", "[PERSON_12_FIRST]"),
+            ("Ivo", "[PERSON_13_FIRST]")
+        );
+
+        Assert.Equal("[PERSON_12_FIRST] 12 [PERSON_13_FIRST] 34", PdfTextReader.Read(output).Text);
+        AssertNoOverlap(output);
+    }
+
+    [Fact]
+    public void A_long_placeholder_fits_on_a_rotated_page()
+    {
+        var pdf = Document(
+            Secret,
+            ("BT /F1 12 Tf 72 700 Td (Liebe Mia, wie geht es?) Tj ET", "/Rotate 90")
+        );
+
+        var (output, _) = Anonymize(pdf, ("Mia", "[PERSON_2_FIRST]"));
+
+        Assert.Equal("Liebe [PERSON_2_FIRST], wie geht es?", PdfTextReader.Read(output).Text);
+    }
+
     [Fact]
     public void Erases_rgb_scans_with_a_soft_mask()
     {

@@ -97,13 +97,26 @@ public static class PdfAnonymizer
     // Planning: which glyphs go, which areas are erased, where the placeholders go.
     // ---------------------------------------------------------------------------------
 
+    /// <summary>A placeholder to write where a value was removed.</summary>
+    /// <param name="Text">The placeholder.</param>
+    /// <param name="X">Start of the value on its baseline (as displayed, see PagePlan).</param>
+    /// <param name="Y">Start of the value on its baseline (as displayed).</param>
+    /// <param name="Angle">Direction of the line.</param>
+    /// <param name="Size">Font size of the value.</param>
+    /// <param name="Width">Width of the removed value along the line.</param>
+    /// <param name="Room">
+    /// Width the placeholder may take, from the start of the value up to the next text
+    /// that stays on the line (or the next placeholder), less a word gap; infinite if
+    /// nothing follows on the line.
+    /// </param>
     private sealed record PlaceholderPlan(
         string Text,
         double X,
         double Y,
         double Angle,
         double Size,
-        double Width
+        double Width,
+        double Room = double.PositiveInfinity
     );
 
     private sealed class PagePlan
@@ -232,9 +245,65 @@ public static class PdfAnonymizer
                     plan.Removed.Add(i);
                 }
             }
+
+            MeasureRoom(page, plan);
         }
 
         return plans;
+    }
+
+    /// <summary>
+    /// How much room each placeholder has: a placeholder is often longer than the value
+    /// ("Mia" becomes "[PERSON_2_FIRST]"); it may extend over the space after the value,
+    /// but must not overlap text that stays, nor the next placeholder, or text extraction
+    /// would mix their letters.
+    /// </summary>
+    private static void MeasureRoom(Page page, PagePlan plan)
+    {
+        for (var k = 0; k < plan.Placeholders.Count; k++)
+        {
+            var ph = plan.Placeholders[k];
+            var frame = new PdfArea(page.Number, ph.Angle, 0, 0, 0, 0);
+            var (x0, y) = frame.ToFrame(ph.X, ph.Y);
+            var next = double.PositiveInfinity;
+
+            bool OnLine(double fy) => Math.Abs(fy - y) < 0.5 * ph.Size;
+            bool SameDirection(double angle) =>
+                Math.Abs(Math.IEEERemainder(angle - ph.Angle, 2 * Math.PI)) < 10 * Math.PI / 180;
+
+            for (var i = 0; i < page.Letters.Count; i++)
+            {
+                var l = page.Letters[i];
+                if (plan.Removed.Contains(i) || !SameDirection(PdfTextReader.AngleOf(l)))
+                {
+                    continue;
+                }
+
+                var (lx, ly) = frame.ToFrame(l.StartBaseLine.X, l.StartBaseLine.Y);
+                if (OnLine(ly) && lx > x0 + (0.5 * ph.Width))
+                {
+                    next = Math.Min(next, lx);
+                }
+            }
+
+            foreach (var other in plan.Placeholders)
+            {
+                if (ReferenceEquals(other, ph) || !SameDirection(other.Angle))
+                {
+                    continue;
+                }
+
+                var (ox, oy) = frame.ToFrame(other.X, other.Y);
+                if (OnLine(oy) && ox > x0)
+                {
+                    next = Math.Min(next, ox);
+                }
+            }
+
+            // Keep a gap that every reader sees as a space between words.
+            var room = next - x0 - (0.3 * ph.Size);
+            plan.Placeholders[k] = ph with { Room = Math.Max(ph.Width, room) };
+        }
     }
 
     private static bool InAnyArea(Letter l, IEnumerable<PdfArea> areas)
@@ -478,16 +547,42 @@ public static class PdfAnonymizer
         var ascii = new string(
             ph.Text.Select(c => c is >= ' ' and < (char)127 ? c : '?').ToArray()
         );
-        var needed = HelveticaWidth(ascii) / 1000 * ph.Size;
-        // Fit the placeholder to the removed area: compress it if it is wider, stretch it
-        // a little and spread its letters a little if it is narrower, but never so much
-        // that a reader would see gaps between its letters.
-        var scale =
-            needed <= 0 || ph.Width <= 0 ? 100 : Math.Clamp(ph.Width / needed * 100, 50, 120);
+        // Fit the placeholder: it may use the room after the value (see MeasureRoom). If it
+        // is narrower than the value, stretch it a little and spread its letters a little,
+        // but never so much that a reader would see gaps between its letters. If it is
+        // wider than the room, compress it, and if that is not enough, make it smaller: an
+        // overlap with the next word would garble the text for every reader.
+        const double MinScale = 60;
+        var size = ph.Size;
+        var natural = HelveticaWidth(ascii) / 1000 * size;
+        double scale;
+        if (natural <= 0 || ph.Width <= 0)
+        {
+            scale = 100;
+        }
+        else if (natural <= ph.Width)
+        {
+            scale = Math.Min(ph.Width / natural * 100, 120);
+        }
+        else if (natural <= ph.Room)
+        {
+            scale = 100;
+        }
+        else if (natural * MinScale / 100 <= ph.Room)
+        {
+            scale = ph.Room / natural * 100;
+        }
+        else
+        {
+            scale = MinScale;
+            size = ph.Size * ph.Room / (natural * MinScale / 100);
+            natural = HelveticaWidth(ascii) / 1000 * size;
+        }
+
         var spacing =
-            ascii.Length == 0
+            ascii.Length == 0 || natural * scale / 100 >= ph.Width
                 ? 0
-                : Math.Clamp((ph.Width - (needed * scale / 100)) / ascii.Length, 0, 0.08 * ph.Size);
+                : Math.Clamp((ph.Width - (natural * scale / 100)) / ascii.Length, 0, 0.08 * size);
         // The text matrix in the displayed frame, then into user space (where the content
         // stream draws), so that the placeholder appears where the value was.
         var tm = new PdfMatrix(
@@ -504,7 +599,7 @@ public static class PdfAnonymizer
             .Replace(")", "\\)", StringComparison.Ordinal);
         var s = string.Create(
             CultureInfo.InvariantCulture,
-            $"q BT /{fontName} {N(ph.Size)} Tf {N(scale)} Tz 0 Tr {N(spacing * 100 / scale)} Tc 0 Tw 0 Ts 0 g {N(tm.A)} {N(tm.B)} {N(tm.C)} {N(tm.D)} {N(tm.E)} {N(tm.F)} Tm ({escaped}) Tj ET Q\n"
+            $"q BT /{fontName} {N(size)} Tf {N(scale)} Tz 0 Tr {N(spacing * 100 / scale)} Tc 0 Tw 0 Ts 0 g {N(tm.A)} {N(tm.B)} {N(tm.C)} {N(tm.D)} {N(tm.E)} {N(tm.F)} Tm ({escaped}) Tj ET Q\n"
         );
         content.Write(Encoding.ASCII.GetBytes(s));
     }

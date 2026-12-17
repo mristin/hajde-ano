@@ -2,6 +2,7 @@ using Avalonia;
 using Avalonia.Controls;
 using Avalonia.Input;
 using Avalonia.Media;
+using Avalonia.Media.Immutable;
 using HajdeAno.App.ViewModels;
 
 namespace HajdeAno.App.Controls;
@@ -14,8 +15,10 @@ namespace HajdeAno.App.Controls;
 public sealed class PdfPageView : Control
 {
     private static readonly IBrush Paper = Brushes.White;
-    private static readonly IPen Edge = new Pen(
-        new SolidColorBrush(Color.FromArgb(0x40, 0, 0, 0)),
+
+    // Immutable: a mutable brush or pen belongs to the thread that first used it.
+    private static readonly IPen Edge = new ImmutablePen(
+        new ImmutableSolidColorBrush(Color.FromArgb(0x40, 0, 0, 0)),
         1
     );
 
@@ -124,7 +127,9 @@ public sealed class PdfPageView : Control
             var geometry = Polygon(mark.Points, zoom);
             context.DrawGeometry(
                 HighlightBrushes.For(mark.Kind),
-                mark.IsCurrent ? HighlightBrushes.Current : null,
+                mark.IsCurrent ? HighlightBrushes.Current
+                    : mark.Kind == SegmentKind.Rejected ? HighlightBrushes.Kept
+                    : null,
                 geometry
             );
         }
