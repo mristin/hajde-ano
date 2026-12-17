@@ -3,7 +3,6 @@ using Avalonia.Controls;
 using Avalonia.Controls.Documents;
 using Avalonia.Input;
 using Avalonia.Media;
-using Avalonia.Media.Immutable;
 
 namespace HajdeAno.App.Controls;
 
@@ -26,22 +25,6 @@ public sealed class HighlightedTextBlock : SelectableTextBlock
         get => GetValue(SegmentsProperty);
         set => SetValue(SegmentsProperty, value);
     }
-
-    private static readonly IBrush ReplacedBrush = new ImmutableSolidColorBrush(
-        Color.FromArgb(0x55, 0x2E, 0xA0, 0x43)
-    );
-    private static readonly IBrush ReviewBrush = new ImmutableSolidColorBrush(
-        Color.FromArgb(0x88, 0xF5, 0xA6, 0x23)
-    );
-    private static readonly IBrush RejectedBrush = new ImmutableSolidColorBrush(
-        Color.FromArgb(0x33, 0x80, 0x80, 0x80)
-    );
-    private static readonly IBrush PlaceholderBrush = new ImmutableSolidColorBrush(
-        Color.FromArgb(0x55, 0x3B, 0x82, 0xF6)
-    );
-    private static readonly IBrush ProblemBrush = new ImmutableSolidColorBrush(
-        Color.FromArgb(0x77, 0xEF, 0x44, 0x44)
-    );
 
     /// <summary>
     /// Keep the selection when the focus moves elsewhere. SelectableTextBlock clears it,
@@ -74,22 +57,22 @@ public sealed class HighlightedTextBlock : SelectableTextBlock
             switch (s.Kind)
             {
                 case SegmentKind.Replaced:
-                    run.Background = ReplacedBrush;
+                    run.Background = HighlightBrushes.Replaced;
                     break;
                 case SegmentKind.Review:
-                    run.Background = ReviewBrush;
+                    run.Background = HighlightBrushes.Review;
                     run.FontWeight = FontWeight.SemiBold;
                     break;
                 case SegmentKind.Rejected:
-                    run.Background = RejectedBrush;
+                    run.Background = HighlightBrushes.Rejected;
                     run.TextDecorations = Avalonia.Media.TextDecorations.Underline;
                     break;
                 case SegmentKind.Placeholder:
-                    run.Background = PlaceholderBrush;
+                    run.Background = HighlightBrushes.Placeholder;
                     run.FontWeight = FontWeight.SemiBold;
                     break;
                 case SegmentKind.Problem:
-                    run.Background = ProblemBrush;
+                    run.Background = HighlightBrushes.Problem;
                     break;
                 default:
                     break;

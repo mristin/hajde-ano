@@ -73,31 +73,124 @@
 
         <Grid Grid.Row="1" ColumnDefinitions="*,6,*,6,400">
             <DockPanel Grid.Column="0">
-                <TextBlock DockPanel.Dock="Top" Classes="h2" Text="Original" Margin="0,0,0,4" />
-                <Border Classes="card">
-                    <ScrollViewer>
-                        <c:HighlightedTextBlock
-                            x:Name="OriginalText"
-                            Segments="{Binding OriginalSegments}"
-                            TextWrapping="Wrap"
-                            FontSize="14"
-                            SelectionStart="{Binding SelectionStart, Mode=TwoWay}"
-                            SelectionEnd="{Binding SelectionEnd, Mode=TwoWay}"
+                <DockPanel DockPanel.Dock="Top" Margin="0,0,0,4" Height="34">
+                    <!-- PDF documents: the pages, or the text (to select something by hand). -->
+                    <StackPanel
+                        DockPanel.Dock="Right"
+                        Orientation="Horizontal"
+                        Spacing="4"
+                        IsVisible="{Binding IsPdf}"
+                    >
+                        <ComboBox
+                            ItemsSource="{x:Static vm:ReviewViewModel.ZoomOptions}"
+                            SelectedItem="{Binding PageZoom}"
+                            IsVisible="{Binding ShowPages}"
+                            FontSize="12"
+                            MinWidth="100"
+                            ToolTip.Tip="Zoom of the pages (both sides)"
                         />
-                    </ScrollViewer>
+                        <RadioButton
+                            GroupName="ReviewView"
+                            Content="Pages"
+                            IsChecked="{Binding ShowPages}"
+                        />
+                        <RadioButton
+                            GroupName="ReviewView"
+                            Content="Text"
+                            IsChecked="{Binding ShowAsText}"
+                            ToolTip.Tip="Show the text read from the PDF, e.g. to select something by hand."
+                        />
+                    </StackPanel>
+                    <TextBlock Classes="h2" Text="Original" VerticalAlignment="Center" />
+                </DockPanel>
+                <Border Classes="card">
+                    <Panel>
+                        <ScrollViewer IsVisible="{Binding ShowTextView}">
+                            <c:HighlightedTextBlock
+                                x:Name="OriginalText"
+                                Segments="{Binding OriginalSegments}"
+                                TextWrapping="Wrap"
+                                FontSize="14"
+                                SelectionStart="{Binding SelectionStart, Mode=TwoWay}"
+                                SelectionEnd="{Binding SelectionEnd, Mode=TwoWay}"
+                            />
+                        </ScrollViewer>
+                        <ScrollViewer
+                            IsVisible="{Binding ShowPdfPages}"
+                            HorizontalScrollBarVisibility="{Binding PageScrolling}"
+                        >
+                            <ItemsControl
+                                x:Name="OriginalPages"
+                                ItemsSource="{Binding OriginalPages.Pages, FallbackValue={x:Null}}"
+                            >
+                                <ItemsControl.ItemsPanel>
+                                    <ItemsPanelTemplate>
+                                        <VirtualizingStackPanel />
+                                    </ItemsPanelTemplate>
+                                </ItemsControl.ItemsPanel>
+                                <ItemsControl.ItemTemplate>
+                                    <DataTemplate x:DataType="vm:PdfPageViewModel">
+                                        <c:PdfPageView
+                                            Margin="0,0,0,8"
+                                            ToolTip.Tip="Click a marked name to show it in the list of detected entities."
+                                        />
+                                    </DataTemplate>
+                                </ItemsControl.ItemTemplate>
+                            </ItemsControl>
+                        </ScrollViewer>
+                    </Panel>
                 </Border>
             </DockPanel>
             <DockPanel Grid.Column="2">
-                <TextBlock DockPanel.Dock="Top" Classes="h2" Text="Anonymized" Margin="0,0,0,4" />
+                <TextBlock
+                    DockPanel.Dock="Top"
+                    Classes="h2"
+                    Text="Anonymized"
+                    Height="34"
+                    Margin="0,0,0,4"
+                    VerticalAlignment="Center"
+                    Padding="0,6,0,0"
+                />
+                <TextBlock
+                    DockPanel.Dock="Top"
+                    Text="{Binding AnonymizedPdfStatus}"
+                    IsVisible="{Binding AnonymizedPdfStatus, Converter={x:Static ObjectConverters.IsNotNull}}"
+                    TextWrapping="Wrap"
+                    Foreground="#B76E00"
+                    FontSize="12"
+                    Margin="0,0,0,4"
+                />
                 <Border Classes="card">
-                    <ScrollViewer>
-                        <c:HighlightedTextBlock
-                            x:Name="AnonymizedText"
-                            Segments="{Binding AnonymizedSegments}"
-                            TextWrapping="Wrap"
-                            FontSize="14"
-                        />
-                    </ScrollViewer>
+                    <Panel>
+                        <ScrollViewer IsVisible="{Binding ShowTextView}">
+                            <c:HighlightedTextBlock
+                                x:Name="AnonymizedText"
+                                Segments="{Binding AnonymizedSegments}"
+                                TextWrapping="Wrap"
+                                FontSize="14"
+                            />
+                        </ScrollViewer>
+                        <ScrollViewer
+                            IsVisible="{Binding ShowPdfPages}"
+                            HorizontalScrollBarVisibility="{Binding PageScrolling}"
+                        >
+                            <ItemsControl
+                                x:Name="AnonymizedPages"
+                                ItemsSource="{Binding AnonymizedPages.Pages, FallbackValue={x:Null}}"
+                            >
+                                <ItemsControl.ItemsPanel>
+                                    <ItemsPanelTemplate>
+                                        <VirtualizingStackPanel />
+                                    </ItemsPanelTemplate>
+                                </ItemsControl.ItemsPanel>
+                                <ItemsControl.ItemTemplate>
+                                    <DataTemplate x:DataType="vm:PdfPageViewModel">
+                                        <c:PdfPageView Margin="0,0,0,8" />
+                                    </DataTemplate>
+                                </ItemsControl.ItemTemplate>
+                            </ItemsControl>
+                        </ScrollViewer>
+                    </Panel>
                 </Border>
             </DockPanel>
             <DockPanel Grid.Column="4">
@@ -111,7 +204,9 @@
                     <TextBlock Classes="h2" Text="Detected entities" VerticalAlignment="Center" />
                 </DockPanel>
                 <ListBox
+                    x:Name="EntityList"
                     ItemsSource="{Binding Groups}"
+                    SelectedItem="{Binding SelectedGroup}"
                     DoubleTapped="OnEntityDoubleTapped"
                     ToolTip.Tip="Double-click an entity to show its first occurrence in the text; ‹ and › go to the previous and next one from the cursor."
                 >

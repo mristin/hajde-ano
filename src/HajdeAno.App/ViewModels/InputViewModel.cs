@@ -37,6 +37,16 @@ public sealed partial class DocumentItemViewModel(CaseDocument document) : ViewM
 
     /// <summary>The text that detection works on.</summary>
     public string Text => IsPdf ? PdfText?.Text ?? "" : Document.Text ?? "";
+
+    /// <summary>The pages of a PDF for the preview (null if they cannot be drawn).</summary>
+    [ObservableProperty]
+    private PdfPagesViewModel? _pages;
+
+    public void DisposePages()
+    {
+        Pages?.Dispose();
+        Pages = null;
+    }
 }
 
 /// <summary>
@@ -83,7 +93,12 @@ public sealed partial class InputViewModel : ViewModelBase, IDisposable
     public ObservableCollection<DocumentItemViewModel> Documents { get; } = [];
 
     [ObservableProperty]
-    [NotifyPropertyChangedFor(nameof(IsReadOnly), nameof(HasDocument))]
+    [NotifyPropertyChangedFor(
+        nameof(IsReadOnly),
+        nameof(HasDocument),
+        nameof(ShowPdfPages),
+        nameof(ShowTextBox)
+    )]
     [NotifyCanExecuteChangedFor(
         nameof(RemoveDocumentCommand),
         nameof(MoveUpCommand),
@@ -93,6 +108,22 @@ public sealed partial class InputViewModel : ViewModelBase, IDisposable
 
     /// <summary>The text of a PDF cannot be edited: it must match the PDF.</summary>
     public bool IsReadOnly => SelectedDocument?.IsPdf == true;
+
+    /// <summary>Show PDF documents as pages (otherwise as the text read from them).</summary>
+    [ObservableProperty]
+    [NotifyPropertyChangedFor(nameof(ShowPdfPages), nameof(ShowTextBox), nameof(ShowAsText))]
+    private bool _showPages = true;
+
+    /// <summary>The opposite of <see cref="ShowPages"/>, for the "Text" switch.</summary>
+    public bool ShowAsText
+    {
+        get => !ShowPages;
+        set => ShowPages = !value;
+    }
+
+    public bool ShowPdfPages => IsReadOnly && ShowPages && SelectedDocument?.Pages is not null;
+
+    public bool ShowTextBox => !ShowPdfPages;
 
     public bool HasDocument => SelectedDocument is not null;
 
@@ -149,6 +180,8 @@ public sealed partial class InputViewModel : ViewModelBase, IDisposable
 
         Error = item?.LoadError;
         DetectCommand.NotifyCanExecuteChanged();
+        OnPropertyChanged(nameof(ShowPdfPages));
+        OnPropertyChanged(nameof(ShowTextBox));
     }
 
     partial void OnTextChanged(string value)
@@ -219,6 +252,11 @@ public sealed partial class InputViewModel : ViewModelBase, IDisposable
         _loadingDraft = true;
         try
         {
+            foreach (var d in Documents)
+            {
+                d.DisposePages();
+            }
+
             Documents.Clear();
             foreach (var d in caseFile?.Documents ?? [])
             {
@@ -317,6 +355,11 @@ public sealed partial class InputViewModel : ViewModelBase, IDisposable
         _loadingDraft = true;
         try
         {
+            foreach (var d in Documents)
+            {
+                d.DisposePages();
+            }
+
             Documents.Clear();
             SelectedDocument = null;
             Text = "";
@@ -360,6 +403,17 @@ public sealed partial class InputViewModel : ViewModelBase, IDisposable
     {
         item.Pdf = pdf;
         item.PdfText = text;
+        item.DisposePages();
+        try
+        {
+            item.Pages = PdfPagesViewModel.Open(pdf);
+        }
+        catch (InvalidDataException)
+        {
+            // Shown as text instead; detection does not need the pages.
+            item.Pages = null;
+        }
+
         var details = $"PDF · {text.PageCount} page(s)";
         if (text.PagesWithoutText.Count > 0)
         {
@@ -565,6 +619,7 @@ public sealed partial class InputViewModel : ViewModelBase, IDisposable
             try
             {
                 Documents.Remove(item);
+                item.DisposePages();
                 SelectedDocument =
                     Documents.Count == 0 ? null : Documents[Math.Min(index, Documents.Count - 1)];
             }

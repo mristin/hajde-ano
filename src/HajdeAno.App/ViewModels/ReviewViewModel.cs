@@ -1,4 +1,5 @@
 using System.Collections.ObjectModel;
+using Avalonia.Threading;
 using CommunityToolkit.Mvvm.ComponentModel;
 using CommunityToolkit.Mvvm.Input;
 using HajdeAno.App.Controls;
@@ -121,9 +122,17 @@ public sealed partial class DetectionGroupViewModel : ViewModelBase
 }
 
 /// <summary>Ranges of an occurrence in the original and in the anonymized text.</summary>
-public sealed class OccurrenceEventArgs(int start, int end, int anonymizedStart, int anonymizedEnd)
-    : EventArgs
+public sealed class OccurrenceEventArgs(
+    int start,
+    int end,
+    int anonymizedStart,
+    int anonymizedEnd,
+    int? page = null
+) : EventArgs
 {
+    /// <summary>For a PDF: the page (1-based) where the occurrence starts.</summary>
+    public int? Page { get; } = page;
+
     public int Start { get; } = start;
 
     public int End { get; } = end;
@@ -168,6 +177,18 @@ public sealed class ReviewDocumentViewModel(
 
     public string AnonymizedText => Anonymizer.Apply(Text, Detections);
 
+    /// <summary>The pages of the PDF for the preview (opened when first shown).</summary>
+    public PdfPagesViewModel? Pages { get; set; }
+
+    /// <summary>Why the pages cannot be shown (no content of the PDF), if so.</summary>
+    public string? PagesError { get; set; }
+
+    public void DisposePages()
+    {
+        Pages?.Dispose();
+        Pages = null;
+    }
+
     public override string ToString() => Label;
 }
 
@@ -190,7 +211,7 @@ public sealed partial class ReviewViewModel(WorkspaceViewModel workspace) : View
     public ObservableCollection<ReviewDocumentViewModel> Documents { get; } = [];
 
     [ObservableProperty]
-    [NotifyPropertyChangedFor(nameof(IsPdf))]
+    [NotifyPropertyChangedFor(nameof(IsPdf), nameof(ShowPdfPages), nameof(ShowTextView))]
     [NotifyCanExecuteChangedFor(nameof(SavePdfCommand))]
     private ReviewDocumentViewModel? _selectedDocument;
 
@@ -199,7 +220,284 @@ public sealed partial class ReviewViewModel(WorkspaceViewModel workspace) : View
         Text = value?.Text ?? "";
         SelectionStart = 0;
         SelectionEnd = 0;
+        _current = null;
+        _pdfKey = null;
+        AnonymizedPages?.Dispose();
+        AnonymizedPages = null;
+        AnonymizedPdfStatus = null;
+        OriginalPages = OpenPages(value);
         RefreshDocument();
+    }
+
+    // ---------------------------------------------------------------------------------
+    // PDF previews: the pages of the original with the detections marked, and the pages
+    // of the anonymized PDF exactly as it will be saved.
+    // ---------------------------------------------------------------------------------
+
+    /// <summary>Show PDF documents as pages (otherwise as text, e.g. to select by hand).</summary>
+    [ObservableProperty]
+    [NotifyPropertyChangedFor(nameof(ShowPdfPages), nameof(ShowTextView))]
+    private bool _showPages = true;
+
+    partial void OnShowPagesChanged(bool value)
+    {
+        OnPropertyChanged(nameof(ShowAsText));
+        RefreshDocument();
+    }
+
+    /// <summary>The opposite of <see cref="ShowPages"/>, for the "Text" switch.</summary>
+    public bool ShowAsText
+    {
+        get => !ShowPages;
+        set => ShowPages = !value;
+    }
+
+    public bool ShowPdfPages => IsPdf && ShowPages && OriginalPages is not null;
+
+    /// <summary>A choice of zoom for the pages: 0 fits the width.</summary>
+    public sealed record ZoomOption(string Label, double Factor)
+    {
+        public override string ToString() => Label;
+    }
+
+    public static IReadOnlyList<ZoomOption> ZoomOptions { get; } =
+    [new("Fit width", 0), new("100 %", 1), new("150 %", 1.5), new("200 %", 2)];
+
+    /// <summary>Zoom of both page previews.</summary>
+    [ObservableProperty]
+    [NotifyPropertyChangedFor(nameof(PageScrolling))]
+    private ZoomOption _pageZoom = ZoomOptions[0];
+
+    partial void OnPageZoomChanged(ZoomOption value) => ApplyZoom();
+
+    /// <summary>Scroll sideways only when zoomed (fitting the width needs no scrolling).</summary>
+    public Avalonia.Controls.Primitives.ScrollBarVisibility PageScrolling =>
+        PageZoom.Factor > 0
+            ? Avalonia.Controls.Primitives.ScrollBarVisibility.Auto
+            : Avalonia.Controls.Primitives.ScrollBarVisibility.Disabled;
+
+    private void ApplyZoom()
+    {
+        if (OriginalPages is not null)
+        {
+            OriginalPages.Zoom = PageZoom.Factor;
+        }
+
+        if (AnonymizedPages is not null)
+        {
+            AnonymizedPages.Zoom = PageZoom.Factor;
+        }
+    }
+
+    partial void OnOriginalPagesChanged(PdfPagesViewModel? value) => ApplyZoom();
+
+    partial void OnAnonymizedPagesChanged(PdfPagesViewModel? value) => ApplyZoom();
+
+    public bool ShowTextView => !ShowPdfPages;
+
+    [ObservableProperty]
+    [NotifyPropertyChangedFor(nameof(ShowPdfPages), nameof(ShowTextView))]
+    private PdfPagesViewModel? _originalPages;
+
+    [ObservableProperty]
+    private PdfPagesViewModel? _anonymizedPages;
+
+    /// <summary>"Updating…", or why the anonymized PDF cannot be made (no content).</summary>
+    [ObservableProperty]
+    private string? _anonymizedPdfStatus;
+
+    /// <summary>The group shown in the list (selected when a mark is clicked).</summary>
+    [ObservableProperty]
+    private DetectionGroupViewModel? _selectedGroup;
+
+    /// <summary>The occurrence that was jumped to (outlined on the pages).</summary>
+    private Detection? _current;
+
+    /// <summary>The text of the anonymized PDF shown (to mark its placeholders).</summary>
+    private PdfText? _anonymizedPdfText;
+
+    /// <summary>The replacements the shown anonymized PDF was made with.</summary>
+    private string? _pdfKey;
+
+    private int _pdfVersion;
+    private DispatcherTimer? _pdfTimer;
+
+    private PdfPagesViewModel? OpenPages(ReviewDocumentViewModel? document)
+    {
+        if (document?.Pdf is not { } pdf)
+        {
+            return null;
+        }
+
+        if (document.Pages is null && document.PagesError is null)
+        {
+            try
+            {
+                document.Pages = PdfPagesViewModel.Open(pdf);
+                document.Pages.MarkClicked = mark => ShowDetection(mark.Detection);
+            }
+            catch (InvalidDataException e)
+            {
+                // The message of the renderer never contains content of the PDF.
+                document.PagesError = e.Message;
+            }
+        }
+
+        if (document.PagesError is not null)
+        {
+            Message = $"The pages cannot be shown ({document.PagesError}); showing the text.";
+        }
+
+        return document.Pages;
+    }
+
+    /// <summary>The replacements of the shown PDF, as the anonymized PDF is made from them.</summary>
+    private List<PdfReplacement> Replacements() =>
+        ShownDetections
+            .Where(d => d.IsReplaced)
+            .OrderBy(d => d.Start)
+            .Select(d => new PdfReplacement(d.Start, d.Length, d.Placeholder!))
+            .ToList();
+
+    /// <summary>Make the anonymized PDF again (soon) if the replacements changed.</summary>
+    private void ScheduleAnonymizedPdf()
+    {
+        if (!IsPdf || OriginalPages is null)
+        {
+            return;
+        }
+
+        var key = string.Join("|", Replacements());
+        if (key == _pdfKey)
+        {
+            return;
+        }
+
+        _pdfKey = key;
+        AnonymizedPdfStatus = "Updating the anonymized PDF…";
+        if (_pdfTimer is null)
+        {
+            _pdfTimer = new DispatcherTimer { Interval = TimeSpan.FromMilliseconds(400) };
+            _pdfTimer.Tick += async (_, _) => await UpdateAnonymizedPdfAsync();
+        }
+
+        _pdfTimer.Stop();
+        _pdfTimer.Start();
+    }
+
+    /// <summary>
+    /// Make the anonymized PDF of the shown document now and show its pages (also used by
+    /// the tests, instead of waiting for the timer).
+    /// </summary>
+    public async Task UpdateAnonymizedPdfAsync()
+    {
+        _pdfTimer?.Stop();
+        var document = SelectedDocument;
+        if (document?.Pdf is not { } pdf || OriginalPages is null)
+        {
+            return;
+        }
+
+        var version = ++_pdfVersion;
+        var replacements = Replacements();
+        _pdfKey = string.Join("|", replacements);
+        AnonymizedPdfStatus = "Updating the anonymized PDF…";
+        try
+        {
+            var (pages, text) = await Task.Run(() =>
+            {
+                var output = PdfAnonymizer.Anonymize(pdf, replacements).Pdf;
+                return (PdfPagesViewModel.Open(output), PdfTextReader.Read(output));
+            });
+            if (version != _pdfVersion || SelectedDocument != document)
+            {
+                pages.Dispose();
+                return;
+            }
+
+            AnonymizedPages?.Dispose();
+            AnonymizedPages = pages;
+            _anonymizedPdfText = text;
+            AnonymizedPdfStatus = null;
+            UpdatePageMarks();
+        }
+        catch (Exception e) when (e is IOException or InvalidDataException)
+        {
+            if (version != _pdfVersion)
+            {
+                return;
+            }
+
+            AnonymizedPages?.Dispose();
+            AnonymizedPages = null;
+            // Messages of the anonymizer and the renderer never contain content.
+            AnonymizedPdfStatus =
+                $"The anonymized PDF cannot be made: {e.Message} Saving it would fail as well.";
+        }
+    }
+
+    /// <summary>Mark the detections on the pages, in the colours of the text.</summary>
+    private void UpdatePageMarks()
+    {
+        if (SelectedDocument?.PdfText is not { } text)
+        {
+            return;
+        }
+
+        OriginalPages?.SetMarks(
+            ShownDetections.Select(d =>
+                (text, d.Start, d.Length, KindOf(d), d == _current, (Detection?)d)
+            )
+        );
+
+        if (AnonymizedPages is null || _anonymizedPdfText is not { } anonymized)
+        {
+            return;
+        }
+
+        // Placeholders are blue (orange while their entity needs a decision); the occurrence
+        // that was jumped to is outlined at the same place, since the pages keep their layout.
+        var review = ShownDetections
+            .Where(d => KindOf(d) == SegmentKind.Review)
+            .Select(d => d.Placeholder)
+            .ToHashSet();
+        var marks = PlaceholderPattern()
+            .Matches(anonymized.Text)
+            .Select(m =>
+                (
+                    anonymized,
+                    m.Index,
+                    m.Length,
+                    review.Contains(m.Value) ? SegmentKind.Review : SegmentKind.Placeholder,
+                    false,
+                    (Detection?)null
+                )
+            )
+            .ToList();
+        if (_current is { } current)
+        {
+            marks.Add((text, current.Start, current.Length, SegmentKind.Plain, true, null));
+        }
+
+        AnonymizedPages.SetMarks(marks);
+    }
+
+    [System.Text.RegularExpressions.GeneratedRegex(@"\[[A-Z][A-Z0-9_]*\]")]
+    private static partial System.Text.RegularExpressions.Regex PlaceholderPattern();
+
+    /// <summary>A mark on a page was clicked: show its entity in the list and outline it.</summary>
+    private void ShowDetection(Detection? detection)
+    {
+        if (detection is null)
+        {
+            return;
+        }
+
+        _current = detection;
+        SelectionStart = detection.Start;
+        SelectionEnd = detection.End;
+        SelectedGroup = Groups.FirstOrDefault(g => g.Detections.Contains(detection));
+        UpdatePageMarks();
     }
 
     /// <summary>Whether there is more than one document (shows the selector).</summary>
@@ -333,8 +631,13 @@ public sealed partial class ReviewViewModel(WorkspaceViewModel workspace) : View
     {
         _caseId = null;
         _working = null;
-        Documents.Clear();
         SelectedDocument = null;
+        foreach (var d in Documents)
+        {
+            d.DisposePages();
+        }
+
+        Documents.Clear();
         OnPropertyChanged(nameof(HasSeveralDocuments));
         Groups.Clear();
         Warnings.Clear();
@@ -380,6 +683,12 @@ public sealed partial class ReviewViewModel(WorkspaceViewModel workspace) : View
         _preexisting = preexisting;
         _options = options;
         _committed = false;
+        SelectedDocument = null;
+        foreach (var d in Documents.Except(documents))
+        {
+            d.DisposePages();
+        }
+
         Documents.Clear();
         foreach (var d in documents)
         {
@@ -431,6 +740,11 @@ public sealed partial class ReviewViewModel(WorkspaceViewModel workspace) : View
         AnonymizedText = Anonymizer.Apply(Text, ShownDetections);
         OriginalSegments = BuildOriginalSegments();
         AnonymizedSegments = BuildAnonymizedSegments();
+        if (ShowPdfPages)
+        {
+            UpdatePageMarks();
+            ScheduleAnonymizedPdf();
+        }
     }
 
     private static SegmentKind KindOf(Detection d) =>
@@ -553,6 +867,11 @@ public sealed partial class ReviewViewModel(WorkspaceViewModel workspace) : View
 
         SelectionStart = detection.Start;
         SelectionEnd = detection.End;
+        _current = detection;
+        SelectedGroup = group;
+        UpdatePageMarks();
+        var quads = document.PdfText?.Quads(detection.Start, detection.Length);
+        int? page = quads is { Count: > 0 } ? quads[0].Page : null;
         var (anonymizedStart, anonymizedEnd) = AnonymizedRange(detection);
         Message =
             ordered.Count == 1
@@ -560,7 +879,13 @@ public sealed partial class ReviewViewModel(WorkspaceViewModel workspace) : View
                 : $"\"{group.Text}\": occurrence {index + 1} of {ordered.Count}.";
         OccurrenceShown?.Invoke(
             this,
-            new OccurrenceEventArgs(detection.Start, detection.End, anonymizedStart, anonymizedEnd)
+            new OccurrenceEventArgs(
+                detection.Start,
+                detection.End,
+                anonymizedStart,
+                anonymizedEnd,
+                page
+            )
         );
     }
 

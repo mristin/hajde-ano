@@ -1,0 +1,259 @@
+using System.Collections.ObjectModel;
+using System.Runtime.InteropServices;
+using Avalonia;
+using Avalonia.Media.Imaging;
+using Avalonia.Platform;
+using Avalonia.Threading;
+using CommunityToolkit.Mvvm.ComponentModel;
+using HajdeAno.App.Controls;
+using HajdeAno.Core;
+using HajdeAno.Core.Documents;
+using HajdeAno.Core.Documents.Pdf;
+
+namespace HajdeAno.App.ViewModels;
+
+/// <summary>A marked area on a page, in pixels of the drawn page.</summary>
+/// <param name="Points">The corners of the area.</param>
+/// <param name="Kind">The colour, as in the text.</param>
+/// <param name="IsCurrent">Whether this is the occurrence that was jumped to (outlined).</param>
+/// <param name="Detection">The detection it marks, if any (clicking it shows the entity).</param>
+public sealed record PageMark(
+    IReadOnlyList<Point> Points,
+    SegmentKind Kind,
+    bool IsCurrent,
+    Detection? Detection
+);
+
+/// <summary>
+/// A page of a PDF in a preview. It is drawn when it comes into view and released when it
+/// leaves, so that long documents do not fill the memory.
+/// </summary>
+public sealed partial class PdfPageViewModel : ViewModelBase
+{
+    private readonly PdfPagesViewModel _owner;
+    private int _users;
+
+    internal PdfPageViewModel(PdfPagesViewModel owner, PdfPageGeometry geometry)
+    {
+        _owner = owner;
+        Geometry = geometry;
+    }
+
+    public PdfPageGeometry Geometry { get; }
+
+    public int Number => Geometry.Page;
+
+    /// <summary>The drawn page; null until it is drawn (or after it was released).</summary>
+    [ObservableProperty]
+    private Bitmap? _image;
+
+    [ObservableProperty]
+    private IReadOnlyList<PageMark> _marks = [];
+
+    /// <summary>Zoom of the pages: 0 to fit the width, else the size relative to print.</summary>
+    public double Zoom => _owner.Zoom;
+
+    internal void ZoomChanged() => OnPropertyChanged(nameof(Zoom));
+
+    /// <summary>Called by the view when the page comes into view.</summary>
+    public void Acquire()
+    {
+        _users++;
+        if (_users == 1 && Image is null)
+        {
+            _owner.Draw(this);
+        }
+    }
+
+    /// <summary>Called by the view when the page leaves the view.</summary>
+    public void Release()
+    {
+        _users = Math.Max(0, _users - 1);
+        if (_users == 0)
+        {
+            var image = Image;
+            Image = null;
+            image?.Dispose();
+        }
+    }
+
+    internal bool IsWanted => _users > 0;
+
+    internal void Clicked(PageMark mark) => _owner.Click(mark);
+}
+
+/// <summary>The pages of a PDF, drawn with PDFium, for a preview.</summary>
+public sealed class PdfPagesViewModel : IDisposable
+{
+    /// <summary>Pixels per point: sharp enough to read, small enough for long documents.</summary>
+    public const double Scale = 1.5;
+
+    private readonly PdfPageRenderer _renderer;
+    private bool _disposed;
+
+    private PdfPagesViewModel(PdfPageRenderer renderer, List<PdfPageGeometry> geometries)
+    {
+        _renderer = renderer;
+        foreach (var g in geometries)
+        {
+            Pages.Add(new PdfPageViewModel(this, g));
+        }
+    }
+
+    /// <summary>
+    /// Open a PDF for previewing (reads the page geometry; call off the UI thread). Throws
+    /// <see cref="InvalidDataException"/> without content if PDFium cannot read it.
+    /// </summary>
+    public static PdfPagesViewModel Open(byte[] pdf)
+    {
+        var renderer = PdfPageRenderer.Open(pdf);
+        try
+        {
+            var geometries = Enumerable
+                .Range(1, renderer.PageCount)
+                .Select(p => renderer.Geometry(p, Scale))
+                .ToList();
+            return new PdfPagesViewModel(renderer, geometries);
+        }
+        catch
+        {
+            renderer.Dispose();
+            throw;
+        }
+    }
+
+    public ObservableCollection<PdfPageViewModel> Pages { get; } = [];
+
+    /// <summary>Zoom of the pages: 0 to fit the width, else the size relative to print.</summary>
+    public double Zoom
+    {
+        get => _zoom;
+        set
+        {
+            if (value.Equals(_zoom))
+            {
+                return;
+            }
+
+            _zoom = value;
+            foreach (var page in Pages)
+            {
+                page.ZoomChanged();
+            }
+        }
+    }
+
+    private double _zoom;
+
+    /// <summary>Called when the user clicks a mark on a page.</summary>
+    public Action<PageMark>? MarkClicked { get; set; }
+
+    internal void Click(PageMark mark) => MarkClicked?.Invoke(mark);
+
+    /// <summary>
+    /// Mark text on the pages: every range of a text of this PDF (or of a PDF with the same
+    /// pages) gets one mark per line it spans, on its page.
+    /// </summary>
+    public void SetMarks(
+        IEnumerable<(
+            PdfText Text,
+            int Start,
+            int Length,
+            SegmentKind Kind,
+            bool IsCurrent,
+            Detection? Detection
+        )> ranges
+    )
+    {
+        var pages = Pages.ToDictionary(p => p.Number);
+        var byPage = Pages.ToDictionary(p => p.Number, _ => new List<PageMark>());
+        foreach (var (text, start, length, kind, isCurrent, detection) in ranges)
+        {
+            foreach (var quad in text.Quads(start, length))
+            {
+                if (pages.TryGetValue(quad.Page, out var page))
+                {
+                    var points = quad
+                        .Corners.Select(c => page.Geometry.ToPixel(c.X, c.Y))
+                        .Select(c => new Point(c.X, c.Y))
+                        .ToList();
+                    byPage[quad.Page].Add(new PageMark(points, kind, isCurrent, detection));
+                }
+            }
+        }
+
+        foreach (var page in Pages)
+        {
+            // The outlined mark is drawn last, on top.
+            page.Marks = byPage[page.Number].OrderBy(m => m.IsCurrent).ToList();
+        }
+    }
+
+    /// <summary>Draw a page in the background and show it, if it is still wanted.</summary>
+    internal void Draw(PdfPageViewModel page)
+    {
+        _ = Task.Run(() =>
+            {
+                try
+                {
+                    return _disposed ? null : _renderer.Render(page.Number, Scale);
+                }
+                catch (Exception e) when (e is InvalidDataException or ObjectDisposedException)
+                {
+                    return null;
+                }
+            })
+            .ContinueWith(
+                t =>
+                {
+                    if (t.Result is { } drawn && page.IsWanted && !_disposed)
+                    {
+                        page.Image = ToBitmap(drawn);
+                    }
+                },
+                TaskScheduler.FromCurrentSynchronizationContext()
+            );
+    }
+
+    private static WriteableBitmap ToBitmap(PdfPageImage image)
+    {
+        var bitmap = new WriteableBitmap(
+            new PixelSize(image.Width, image.Height),
+            new Vector(96, 96),
+            PixelFormat.Bgra8888,
+            AlphaFormat.Premul
+        );
+        using var buffer = bitmap.Lock();
+        var stride = image.Width * 4;
+        for (var row = 0; row < image.Height; row++)
+        {
+            Marshal.Copy(
+                image.Bgra,
+                row * stride,
+                buffer.Address + (row * buffer.RowBytes),
+                stride
+            );
+        }
+
+        return bitmap;
+    }
+
+    public void Dispose()
+    {
+        if (_disposed)
+        {
+            return;
+        }
+
+        _disposed = true;
+        Dispatcher.UIThread.VerifyAccess();
+        foreach (var page in Pages)
+        {
+            var image = page.Image;
+            page.Image = null;
+            image?.Dispose();
+        }
+
+        _renderer.Dispose();
+    }
+}

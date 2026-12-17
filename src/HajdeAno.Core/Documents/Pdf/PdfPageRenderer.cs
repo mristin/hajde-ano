@@ -2,17 +2,16 @@ using System.Runtime.InteropServices;
 
 namespace HajdeAno.Core.Documents.Pdf;
 
-/// <summary>A page of a PDF drawn into pixels (BGRA, premultiplied, rows top to bottom).</summary>
-public sealed class PdfPageImage
+/// <summary>Where a page of a PDF lands in pixels when it is drawn at some scale.</summary>
+public sealed class PdfPageGeometry
 {
     private readonly PdfMatrix _toPixel;
 
-    internal PdfPageImage(int page, int width, int height, byte[] bgra, PdfMatrix toPixel)
+    internal PdfPageGeometry(int page, int width, int height, PdfMatrix toPixel)
     {
         Page = page;
         Width = width;
         Height = height;
-        Bgra = bgra;
         _toPixel = toPixel;
     }
 
@@ -23,10 +22,24 @@ public sealed class PdfPageImage
 
     public int Height { get; }
 
-    public byte[] Bgra { get; }
-
-    /// <summary>Map PDF user space (points, y up) of the page to pixels of the image.</summary>
+    /// <summary>Map PDF user space (points, y up) of the page to pixels (y down).</summary>
     public (double X, double Y) ToPixel(double x, double y) => _toPixel.Apply(x, y);
+}
+
+/// <summary>A page of a PDF drawn into pixels (BGRA, premultiplied, rows top to bottom).</summary>
+public sealed class PdfPageImage(PdfPageGeometry geometry, byte[] bgra)
+{
+    public PdfPageGeometry Geometry { get; } = geometry;
+
+    public int Page => Geometry.Page;
+
+    public int Width => Geometry.Width;
+
+    public int Height => Geometry.Height;
+
+    public byte[] Bgra { get; } = bgra;
+
+    public (double X, double Y) ToPixel(double x, double y) => Geometry.ToPixel(x, y);
 }
 
 /// <summary>
@@ -102,6 +115,30 @@ public sealed partial class PdfPageRenderer : IDisposable
         }
     }
 
+    /// <summary>Where the page (1-based) lands in pixels at <paramref name="scale"/> pixels per point.</summary>
+    public PdfPageGeometry Geometry(int page, double scale)
+    {
+        lock (Gate)
+        {
+            var handle = LoadPage(page);
+            try
+            {
+                return Geometry(handle, page, scale);
+            }
+            finally
+            {
+                FPDF_ClosePage(handle);
+            }
+        }
+    }
+
+    private static PdfPageGeometry Geometry(IntPtr handle, int page, double scale)
+    {
+        var width = Math.Clamp((int)Math.Round(FPDF_GetPageWidthF(handle) * scale), 1, 10_000);
+        var height = Math.Clamp((int)Math.Round(FPDF_GetPageHeightF(handle) * scale), 1, 10_000);
+        return new PdfPageGeometry(page, width, height, ToPixel(handle, width, height));
+    }
+
     /// <summary>Draw the page (1-based) at <paramref name="scale"/> pixels per point.</summary>
     public PdfPageImage Render(int page, double scale)
     {
@@ -110,16 +147,8 @@ public sealed partial class PdfPageRenderer : IDisposable
             var handle = LoadPage(page);
             try
             {
-                var width = Math.Clamp(
-                    (int)Math.Round(FPDF_GetPageWidthF(handle) * scale),
-                    1,
-                    10_000
-                );
-                var height = Math.Clamp(
-                    (int)Math.Round(FPDF_GetPageHeightF(handle) * scale),
-                    1,
-                    10_000
-                );
+                var geometry = Geometry(handle, page, scale);
+                var (width, height) = (geometry.Width, geometry.Height);
                 var stride = width * 4;
                 var pixels = new byte[stride * height];
                 var pin = GCHandle.Alloc(pixels, GCHandleType.Pinned);
@@ -161,13 +190,7 @@ public sealed partial class PdfPageRenderer : IDisposable
                     pin.Free();
                 }
 
-                return new PdfPageImage(
-                    page,
-                    width,
-                    height,
-                    pixels,
-                    ToPixel(handle, width, height)
-                );
+                return new PdfPageImage(geometry, pixels);
             }
             finally
             {

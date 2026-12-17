@@ -42,6 +42,9 @@ flowchart LR
   next to it. The text of a PDF is read from the PDF itself and never stored separately.
 * All documents of a case are **analyzed together** with one case dictionary, so a name
   found in one document is replaced in all of them with the same placeholder.
+* **PDF previews** are drawn in-process by PDFium (the build without JavaScript), from
+  memory: no file is written for them, and the drawn pages are kept in memory only while
+  they are visible. The anonymized PDF shown in the review is made in memory as well.
 * The **built-in model** runs in-process through ONNX Runtime. There is no server,
   no localhost port and no external process. The model only reports which words are
   private; the application performs all replacements itself.

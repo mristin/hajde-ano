@@ -1,0 +1,202 @@
+using Avalonia;
+using Avalonia.Controls;
+using Avalonia.Input;
+using Avalonia.Media;
+using HajdeAno.App.ViewModels;
+
+namespace HajdeAno.App.Controls;
+
+/// <summary>
+/// Shows a page of a PDF (see <see cref="PdfPageViewModel"/>) as wide as there is room,
+/// with its marks on top. The page is drawn when the control is shown and released when it
+/// is removed (e.g. scrolled out of a virtualizing list).
+/// </summary>
+public sealed class PdfPageView : Control
+{
+    private static readonly IBrush Paper = Brushes.White;
+    private static readonly IPen Edge = new Pen(
+        new SolidColorBrush(Color.FromArgb(0x40, 0, 0, 0)),
+        1
+    );
+
+    private PdfPageViewModel? _page;
+
+    public PdfPageView()
+    {
+        Cursor = new Cursor(StandardCursorType.Arrow);
+    }
+
+    private PdfPageViewModel? Page => DataContext as PdfPageViewModel;
+
+    /// <summary>Pixels of the drawn page per device-independent pixel of this control.</summary>
+    private double Zoom => Page is { } p && Bounds.Width > 0 ? Bounds.Width / p.Geometry.Width : 1;
+
+    protected override void OnDataContextChanged(EventArgs e)
+    {
+        base.OnDataContextChanged(e);
+        Swap(IsAttached ? Page : null);
+        InvalidateMeasure();
+        InvalidateVisual();
+    }
+
+    private bool IsAttached { get; set; }
+
+    protected override void OnAttachedToVisualTree(VisualTreeAttachmentEventArgs e)
+    {
+        base.OnAttachedToVisualTree(e);
+        IsAttached = true;
+        Swap(Page);
+    }
+
+    protected override void OnDetachedFromVisualTree(VisualTreeAttachmentEventArgs e)
+    {
+        base.OnDetachedFromVisualTree(e);
+        IsAttached = false;
+        Swap(null);
+    }
+
+    /// <summary>Hold the page that is shown (so it is drawn) and let go of the previous one.</summary>
+    private void Swap(PdfPageViewModel? page)
+    {
+        if (ReferenceEquals(page, _page))
+        {
+            return;
+        }
+
+        if (_page is not null)
+        {
+            _page.PropertyChanged -= OnPageChanged;
+            _page.Release();
+        }
+
+        _page = page;
+        if (_page is not null)
+        {
+            _page.PropertyChanged += OnPageChanged;
+            _page.Acquire();
+        }
+    }
+
+    private void OnPageChanged(object? sender, System.ComponentModel.PropertyChangedEventArgs e)
+    {
+        if (e.PropertyName == nameof(PdfPageViewModel.Zoom))
+        {
+            InvalidateMeasure();
+        }
+
+        InvalidateVisual();
+    }
+
+    protected override Size MeasureOverride(Size availableSize)
+    {
+        if (Page is not { } page)
+        {
+            return default;
+        }
+
+        // Zoomed: the size relative to print (points to device-independent pixels);
+        // otherwise as wide as there is room.
+        var print = page.Geometry.Width / PdfPagesViewModel.Scale * 96 / 72;
+        var width =
+            page.Zoom > 0 ? print * page.Zoom
+            : double.IsInfinity(availableSize.Width) ? print
+            : availableSize.Width;
+        return new Size(width, width * page.Geometry.Height / page.Geometry.Width);
+    }
+
+    public override void Render(DrawingContext context)
+    {
+        if (Page is not { } page)
+        {
+            return;
+        }
+
+        var bounds = new Rect(Bounds.Size);
+        context.DrawRectangle(Paper, Edge, bounds);
+        if (page.Image is { } image)
+        {
+            context.DrawImage(image, new Rect(image.Size), bounds);
+        }
+
+        var zoom = Zoom;
+        foreach (var mark in page.Marks)
+        {
+            var geometry = Polygon(mark.Points, zoom);
+            context.DrawGeometry(
+                HighlightBrushes.For(mark.Kind),
+                mark.IsCurrent ? HighlightBrushes.Current : null,
+                geometry
+            );
+        }
+    }
+
+    private static StreamGeometry Polygon(IReadOnlyList<Point> points, double zoom)
+    {
+        var geometry = new StreamGeometry();
+        using var g = geometry.Open();
+        g.BeginFigure(points[0] * zoom, true);
+        foreach (var p in points.Skip(1))
+        {
+            g.LineTo(p * zoom);
+        }
+
+        g.EndFigure(true);
+        return geometry;
+    }
+
+    /// <summary>The mark under the pointer, if any.</summary>
+    private PageMark? MarkAt(Point point)
+    {
+        if (Page is not { } page)
+        {
+            return null;
+        }
+
+        var zoom = Zoom;
+        return page
+            .Marks.Where(m => m.Detection is not null)
+            .LastOrDefault(m => Polygon(m.Points, zoom).FillContains(point));
+    }
+
+    protected override void OnPointerMoved(PointerEventArgs e)
+    {
+        base.OnPointerMoved(e);
+        Cursor = new Cursor(
+            MarkAt(e.GetPosition(this)) is null ? StandardCursorType.Arrow : StandardCursorType.Hand
+        );
+    }
+
+    protected override void OnPointerPressed(PointerPressedEventArgs e)
+    {
+        base.OnPointerPressed(e);
+        if (MarkAt(e.GetPosition(this)) is { } mark && Page is { } page)
+        {
+            page.Clicked(mark);
+            e.Handled = true;
+        }
+    }
+
+    /// <summary>Scroll so that the outlined mark is in view, with some room around it.</summary>
+    public bool RevealCurrent()
+    {
+        if (Page?.Marks.LastOrDefault(m => m.IsCurrent) is not { } mark)
+        {
+            return false;
+        }
+
+        var zoom = Zoom;
+        var xs = mark.Points.Select(p => p.X * zoom).ToList();
+        var ys = mark.Points.Select(p => p.Y * zoom).ToList();
+        var height = ys.Max() - ys.Min();
+        var margin = Math.Max(40, height * 4);
+        this.BringIntoView(
+            new Rect(
+                xs.Min(),
+                ys.Min() - margin,
+                Math.Max(1, xs.Max() - xs.Min()),
+                height + (2 * margin)
+            )
+        );
+        return true;
+    }
+}

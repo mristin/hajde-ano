@@ -23,10 +23,16 @@ public partial class ReviewView : UserControl
             _review.OccurrenceShown -= OnOccurrenceShown;
         }
 
+        if (_review is not null)
+        {
+            _review.PropertyChanged -= OnReviewChanged;
+        }
+
         _review = DataContext as ReviewViewModel;
         if (_review is not null)
         {
             _review.OccurrenceShown += OnOccurrenceShown;
+            _review.PropertyChanged += OnReviewChanged;
         }
     }
 
@@ -64,16 +70,66 @@ public partial class ReviewView : UserControl
         }
     }
 
+    /// <summary>Keep the entity selected in the list (e.g. after clicking a mark) in view.</summary>
+    private void OnReviewChanged(object? sender, System.ComponentModel.PropertyChangedEventArgs e)
+    {
+        if (
+            e.PropertyName == nameof(ReviewViewModel.SelectedGroup)
+            && _review?.SelectedGroup is { } group
+        )
+        {
+            EntityList.ScrollIntoView(group);
+        }
+    }
+
     private void OnOccurrenceShown(object? sender, OccurrenceEventArgs e)
     {
         // The text may just have changed (another document): wait for the layout.
         Dispatcher.UIThread.Post(
             () =>
             {
+                if (_review?.ShowPdfPages == true && e.Page is { } page)
+                {
+                    RevealPage(OriginalPages, page);
+                    RevealPage(AnonymizedPages, page);
+                    return;
+                }
+
                 Reveal(OriginalText, e.Start, e.End);
                 AnonymizedText.SelectionStart = e.AnonymizedStart;
                 AnonymizedText.SelectionEnd = e.AnonymizedEnd;
                 Reveal(AnonymizedText, e.AnonymizedStart, e.AnonymizedEnd);
+            },
+            DispatcherPriority.Loaded
+        );
+    }
+
+    /// <summary>Scroll the pages to the outlined mark on the page (1-based).</summary>
+    private static void RevealPage(ItemsControl pages, int page)
+    {
+        if (page < 1 || page > pages.ItemCount)
+        {
+            return;
+        }
+
+        // The pages are virtualized: bring the page in first, then its mark.
+        pages.ScrollIntoView(page - 1);
+        Dispatcher.UIThread.Post(
+            () =>
+            {
+                if (pages.ContainerFromIndex(page - 1) is not Control container)
+                {
+                    return;
+                }
+
+                var view = container
+                    .GetSelfAndVisualDescendants()
+                    .OfType<PdfPageView>()
+                    .FirstOrDefault();
+                if (view?.RevealCurrent() != true)
+                {
+                    container.BringIntoView();
+                }
             },
             DispatcherPriority.Loaded
         );

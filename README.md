@@ -40,6 +40,8 @@ No private text, name or mapping ever leaves your computer.
    Every name the model finds is replaced everywhere in the text.
    All replacements are done deterministically by the application, never by the model.
 5. **Review.** Original and anonymized text appear side by side; with several documents, you choose the document to show, and every decision applies to all documents of the case.
+   A PDF is shown as pages: the detected names are marked on the original, and next to it you see the anonymized PDF exactly as it will be saved, with the placeholders marked (switch to *Text* to select something by hand).
+   Double-click an entity in the list to jump to its first occurrence, and use ‹ › to go to the previous or next one.
    Uncertain detections are highlighted in orange and must be decided: anonymize, keep, or change the category.
    You can select any text to anonymize it manually.
    Exporting is only possible after you confirm the review: *Copy anonymized text*, *Save anonymized PDF…* (for a PDF) or *Save all anonymized…* (every document of the case into a folder, with neutral file names such as `document-1-anonymized.pdf`).
@@ -148,3 +150,4 @@ MIT, see [LICENSE](LICENSE).
 The built-in model is fine-tuned from Multilingual MiniLMv2 (Microsoft) and uses the XLM-RoBERTa tokenizer (Facebook), both MIT-licensed; see [src/HajdeAno.Ner/Model/NOTICE.txt](src/HajdeAno.Ner/Model/NOTICE.txt).
 [ONNX Runtime](https://onnxruntime.ai/), [Microsoft.ML.Tokenizers](https://github.com/dotnet/machinelearning), [Avalonia](https://avaloniaui.net/) and [SkiaSharp](https://github.com/mono/SkiaSharp) are MIT-licensed.
 [PdfPig](https://github.com/UglyToad/PdfPig), used to read and write PDFs, is licensed under the Apache License 2.0.
+[PDFium](https://pdfium.googlesource.com/pdfium/), which draws the PDF pages in the previews, is BSD-3-Clause-licensed; the binaries come from [pdfium-binaries](https://github.com/bblanchon/pdfium-binaries) (Apache License 2.0), in the build without JavaScript.
