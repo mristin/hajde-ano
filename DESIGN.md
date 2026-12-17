@@ -683,10 +683,13 @@ either; the review shows a permanent warning for PDFs that contain images.
 
 ## PDF output: the anonymized PDF
 
-Library: **PDFsharp** (MIT, pure managed code) to rewrite the document; PdfPig to read
-glyphs and images; **SkiaSharp** (MIT, already shipped with the application through
-Avalonia) to decode and encode JPEG images. All processing happens in memory; only the
-final file is written, to the path the user chose.
+Library: **PdfPig** again, for reading and for writing: its object model (tokens),
+content-stream parser and token writer are public. The writer is our own small
+serializer on top of them, so that we decide exactly which objects end up in the output
+(see step 4). **SkiaSharp** (MIT, already shipped with the application through Avalonia)
+decodes and encodes JPEG images. (PDFsharp was considered; its current versions are
+AGPL-licensed.) All processing happens in memory; only the final file is written, to the
+path the user chose.
 
 For every replaced detection of a PDF document, the writer collects the glyphs of the
 span (from the character map) and, per line, the area they occupy. Then, per page:
@@ -719,7 +722,11 @@ span (from the character map) and, per line, the area they occupy. Then, per pag
    rest is removed. The placeholder is visible even when the original was invisible
    OCR text, because the original pixels underneath are gone and ChatGPT must be able to
    read it, either as text or from the image.
-4. **Remove other places where private information hides.** The document information
+4. **Remove other places where private information hides.** The output is built from
+   a whitelist rather than by deleting known hiding places: a new catalog and page tree,
+   and per page only what is needed to draw it (media box, crop box, rotation,
+   resources, contents) plus the objects these refer to. Everything else of the source is
+   never copied, in particular: the document information
    dictionary and the XMP metadata, all annotations (comments, links, form fields) and
    the interactive form, outlines (bookmarks), named destinations, embedded files,
    JavaScript and actions, the structure tree (tagged PDF, which may repeat the text as

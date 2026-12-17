@@ -1,0 +1,510 @@
+using System.Text;
+using UglyToad.PdfPig;
+using UglyToad.PdfPig.Content;
+
+namespace HajdeAno.Core.Documents;
+
+/// <summary>A glyph of a PDF: the letter <paramref name="Letter"/> of page <paramref name="Page"/>.</summary>
+/// <param name="Page">The 1-based page number.</param>
+/// <param name="Letter">Index into <see cref="Page.Letters"/> of PdfPig.</param>
+/// <param name="Line">Index into <see cref="PdfText.Lines"/>.</param>
+public sealed record PdfGlyphRef(int Page, int Letter, int Line);
+
+/// <summary>A reconstructed line of text of a PDF page.</summary>
+/// <param name="Page">The 1-based page number.</param>
+/// <param name="Angle">Direction of the baseline in radians (0 is left to right).</param>
+public sealed record PdfLine(int Page, double Angle);
+
+/// <summary>The text of a PDF, reconstructed from the positions of its glyphs.</summary>
+/// <remarks>
+/// Every character of <see cref="Text"/> maps to the glyph it came from, or to null for
+/// spaces and line breaks that the reader inserted. Detection works on the text; the
+/// anonymized PDF is produced from the glyphs of the detected spans.
+/// </remarks>
+public sealed class PdfText
+{
+    public required string Text { get; init; }
+
+    /// <summary>For every character of <see cref="Text"/>: its glyph, or null if inserted.</summary>
+    public required IReadOnlyList<PdfGlyphRef?> Map { get; init; }
+
+    public required IReadOnlyList<PdfLine> Lines { get; init; }
+
+    public required int PageCount { get; init; }
+
+    /// <summary>Pages with images but no text at all: scans without OCR (1-based).</summary>
+    public required IReadOnlyList<int> PagesWithoutText { get; init; }
+
+    /// <summary>Pages that contain images (1-based).</summary>
+    public required IReadOnlyList<int> PagesWithImages { get; init; }
+}
+
+/// <summary>
+/// Read the text of a PDF. The order of the glyphs in the file is not trusted: OCR text
+/// layers position each word on its own, often without spaces and in arbitrary order.
+/// Words, lines, columns and the reading order are reconstructed from the geometry.
+/// </summary>
+public static class PdfTextReader
+{
+    /// <summary>Gap along the baseline, relative to the font size, that separates words.</summary>
+    internal const double WordGap = 0.18;
+
+    /// <summary>Gap along the baseline, relative to the font size, that separates columns.</summary>
+    internal const double ColumnGap = 2.5;
+
+    /// <summary>Open a PDF for reading; the text is never logged.</summary>
+    /// <exception cref="InvalidDataException">The data is not a readable PDF.</exception>
+    public static PdfDocument Open(ReadOnlyMemory<byte> pdf)
+    {
+        try
+        {
+            return PdfDocument.Open(pdf, new ParsingOptions { UseLenientParsing = true });
+        }
+        catch (Exception e) when (e is not OutOfMemoryException)
+        {
+            // The message of the parser may quote content of the file.
+            throw new InvalidDataException(
+                $"The file is not a readable PDF ({e.GetType().Name}).",
+                e
+            );
+        }
+    }
+
+    /// <exception cref="InvalidDataException">The data is not a readable PDF.</exception>
+    public static PdfText Read(ReadOnlyMemory<byte> pdf)
+    {
+        using var document = Open(pdf);
+        return Read(document);
+    }
+
+    public static PdfText Read(PdfDocument document)
+    {
+        var text = new StringBuilder();
+        var map = new List<PdfGlyphRef?>();
+        var lines = new List<PdfLine>();
+        var withoutText = new List<int>();
+        var withImages = new List<int>();
+
+        for (var number = 1; number <= document.NumberOfPages; number++)
+        {
+            Page page;
+            try
+            {
+                page = document.GetPage(number);
+            }
+            catch (Exception e) when (e is not OutOfMemoryException)
+            {
+                throw new InvalidDataException(
+                    $"Page {number} of the PDF cannot be read ({e.GetType().Name}).",
+                    e
+                );
+            }
+
+            var hasImages = page.NumberOfImages > 0;
+            if (hasImages)
+            {
+                withImages.Add(number);
+            }
+
+            var pageLines = ReadLines(page.Letters);
+            if (pageLines.Count == 0)
+            {
+                if (hasImages)
+                {
+                    withoutText.Add(number);
+                }
+
+                continue;
+            }
+
+            if (text.Length > 0)
+            {
+                Append(text, map, "\n\n");
+            }
+
+            Line? previous = null;
+            foreach (var line in pageLines)
+            {
+                if (previous is not null)
+                {
+                    Append(text, map, IsParagraphBreak(previous, line) ? "\n\n" : "\n");
+                }
+
+                var lineIndex = lines.Count;
+                lines.Add(new PdfLine(number, line.Angle));
+                Glyph? last = null;
+                foreach (var g in line.Glyphs)
+                {
+                    if (last is not null && g.X0 - last.X1 > WordGap * Math.Max(g.Size, last.Size))
+                    {
+                        Append(text, map, " ");
+                    }
+
+                    foreach (var c in g.Value)
+                    {
+                        text.Append(c);
+                        map.Add(new PdfGlyphRef(number, g.Index, lineIndex));
+                    }
+
+                    last = g;
+                }
+
+                previous = line;
+            }
+        }
+
+        return new PdfText
+        {
+            Text = text.ToString(),
+            Map = map,
+            Lines = lines,
+            PageCount = document.NumberOfPages,
+            PagesWithoutText = withoutText,
+            PagesWithImages = withImages,
+        };
+    }
+
+    private static void Append(StringBuilder text, List<PdfGlyphRef?> map, string s)
+    {
+        text.Append(s);
+        for (var i = 0; i < s.Length; i++)
+        {
+            map.Add(null);
+        }
+    }
+
+    private static bool IsParagraphBreak(Line previous, Line line)
+    {
+        if (Math.Abs(previous.Angle - line.Angle) > 1e-6)
+        {
+            return true;
+        }
+
+        // A line that is not directly below the previous one starts a new block (the next
+        // column, or a paragraph after extra spacing).
+        var size = Math.Max(previous.Size, line.Size);
+        var down = previous.Y - line.Y;
+        return down < 0 || down > 1.9 * size;
+    }
+
+    /// <summary>A glyph in the upright frame of its orientation.</summary>
+    internal sealed record Glyph(
+        int Index,
+        string Value,
+        double X0,
+        double X1,
+        double Y,
+        double Size
+    );
+
+    /// <summary>A line in the upright frame of its orientation.</summary>
+    internal sealed class Line(double angle, List<Glyph> glyphs, int row)
+    {
+        public double Angle { get; } = angle;
+
+        /// <summary>The row (baseline) the line was cut from.</summary>
+        public int Row { get; } = row;
+
+        public List<Glyph> Glyphs { get; } = glyphs;
+
+        public double X0 => Glyphs[0].X0;
+
+        public double X1 => Glyphs.Max(g => g.X1);
+
+        /// <summary>Baseline (median of the glyphs).</summary>
+        public double Y { get; } = Median(glyphs.Select(g => g.Y));
+
+        public double Size { get; } = Median(glyphs.Select(g => g.Size));
+
+        public double Bottom => Y - (0.3 * Size);
+
+        public double Top => Y + (0.9 * Size);
+    }
+
+    /// <summary>Reconstruct the lines of a page, in reading order.</summary>
+    internal static List<Line> ReadLines(IReadOnlyList<Letter> letters)
+    {
+        var result = new List<Line>();
+        foreach (var group in GroupByOrientation(letters).OrderByDescending(g => g.Glyphs.Count))
+        {
+            var lines = BuildLines(group.Glyphs)
+                .Select(l => new Line(group.Angle, l.Glyphs, l.Row))
+                .ToList();
+            result.AddRange(JoinRows(ReadingOrder(lines)));
+        }
+
+        return result;
+    }
+
+    private sealed record OrientationGroup(double Angle, List<Glyph> Glyphs);
+
+    /// <summary>
+    /// Group the glyphs by the direction of their baseline and rotate every group into an
+    /// upright frame (text running left to right, y up).
+    /// </summary>
+    private static List<OrientationGroup> GroupByOrientation(IReadOnlyList<Letter> letters)
+    {
+        var candidates = new List<(int Index, Letter Letter, double Angle)>();
+        for (var i = 0; i < letters.Count; i++)
+        {
+            var l = letters[i];
+            if (string.IsNullOrWhiteSpace(l.Value) || l.Value.All(char.IsControl))
+            {
+                continue;
+            }
+
+            candidates.Add((i, l, AngleOf(l)));
+        }
+
+        // Cluster the angles: consecutive angles (sorted) closer than 3° belong together.
+        // This keeps slightly skewed scanned lines in one group.
+        var sorted = candidates.OrderBy(c => c.Angle).ToList();
+        var clusters = new List<List<(int Index, Letter Letter, double Angle)>>();
+        foreach (var c in sorted)
+        {
+            if (clusters.Count > 0 && c.Angle - clusters[^1][^1].Angle < 3 * Math.PI / 180)
+            {
+                clusters[^1].Add(c);
+            }
+            else
+            {
+                clusters.Add([c]);
+            }
+        }
+
+        // The angles wrap around at ±180°.
+        if (
+            clusters.Count > 1
+            && clusters[0][0].Angle + (2 * Math.PI) - clusters[^1][^1].Angle < 3 * Math.PI / 180
+        )
+        {
+            clusters[0].AddRange(clusters[^1]);
+            clusters.RemoveAt(clusters.Count - 1);
+        }
+
+        var groups = new List<OrientationGroup>();
+        foreach (var cluster in clusters)
+        {
+            // Mean direction (as a vector, to handle the wrap-around).
+            var angle = Math.Atan2(
+                cluster.Sum(c => Math.Sin(c.Angle)),
+                cluster.Sum(c => Math.Cos(c.Angle))
+            );
+            var cos = Math.Cos(angle);
+            var sin = Math.Sin(angle);
+            var glyphs = new List<Glyph>();
+            foreach (var (index, l, _) in cluster)
+            {
+                var start = l.StartBaseLine;
+                var x0 = (start.X * cos) + (start.Y * sin);
+                var y = (-start.X * sin) + (start.Y * cos);
+                var advance = Distance(
+                    l.StartBaseLine.X,
+                    l.StartBaseLine.Y,
+                    l.EndBaseLine.X,
+                    l.EndBaseLine.Y
+                );
+                if (advance <= 0)
+                {
+                    advance = Math.Max(l.BoundingBox.Width, 0.01);
+                }
+
+                var size = l.PointSize > 0 ? l.PointSize : Math.Max(l.BoundingBox.Height, 1);
+                glyphs.Add(new Glyph(index, l.Value, x0, x0 + advance, y, size));
+            }
+
+            groups.Add(new OrientationGroup(angle, glyphs));
+        }
+
+        return groups;
+    }
+
+    internal static double AngleOf(Letter l)
+    {
+        var dx = l.EndBaseLine.X - l.StartBaseLine.X;
+        var dy = l.EndBaseLine.Y - l.StartBaseLine.Y;
+        if (Math.Abs(dx) + Math.Abs(dy) < 1e-9)
+        {
+            return l.TextOrientation switch
+            {
+                TextOrientation.Rotate90 => Math.PI / 2,
+                TextOrientation.Rotate180 => Math.PI,
+                TextOrientation.Rotate270 => -Math.PI / 2,
+                _ => 0,
+            };
+        }
+
+        return Math.Atan2(dy, dx);
+    }
+
+    private static double Distance(double x0, double y0, double x1, double y1) =>
+        Math.Sqrt(((x1 - x0) * (x1 - x0)) + ((y1 - y0) * (y1 - y0)));
+
+    /// <summary>
+    /// Build lines from glyphs: glyphs on the same baseline form a row; a row is split
+    /// where a wide gap separates columns. Duplicated glyphs (simulated bold) are dropped.
+    /// </summary>
+    private static List<(List<Glyph> Glyphs, int Row)> BuildLines(List<Glyph> glyphs)
+    {
+        // Rows: sort by baseline (top first) and join glyphs whose baseline is close to the
+        // row's baseline, relative to the smaller font size (tolerates superscripts and
+        // the jitter of OCR word boxes).
+        var rows = new List<(double Y, double Size, List<Glyph> Glyphs)>();
+        foreach (var g in glyphs.OrderByDescending(g => g.Y).ThenBy(g => g.X0))
+        {
+            var joined = false;
+            for (var r = rows.Count - 1; r >= 0 && r >= rows.Count - 3; r--)
+            {
+                var row = rows[r];
+                if (Math.Abs(row.Y - g.Y) <= 0.45 * Math.Min(row.Size, g.Size))
+                {
+                    row.Glyphs.Add(g);
+                    joined = true;
+                    break;
+                }
+            }
+
+            if (!joined)
+            {
+                rows.Add((g.Y, g.Size, [g]));
+            }
+        }
+
+        var lines = new List<(List<Glyph> Glyphs, int Row)>();
+        for (var rowIndex = 0; rowIndex < rows.Count; rowIndex++)
+        {
+            var row = rows[rowIndex];
+            var ordered = row.Glyphs.OrderBy(g => g.X0).ToList();
+            var current = new List<Glyph>();
+            foreach (var g in ordered)
+            {
+                if (current.Count > 0)
+                {
+                    var last = current[^1];
+                    var size = Math.Max(last.Size, g.Size);
+                    if (
+                        g.Value == last.Value
+                        && Math.Abs(g.X0 - last.X0) < 0.15 * size
+                        && Math.Abs(g.Y - last.Y) < 0.15 * size
+                    )
+                    {
+                        continue; // Duplicate (simulated bold or shadow).
+                    }
+
+                    if (g.X0 - current.Max(c => c.X1) > ColumnGap * size)
+                    {
+                        lines.Add((current, rowIndex));
+                        current = [];
+                    }
+                }
+
+                current.Add(g);
+            }
+
+            if (current.Count > 0)
+            {
+                lines.Add((current, rowIndex));
+            }
+        }
+
+        return lines;
+    }
+
+    /// <summary>
+    /// Join parts of the same row that are read one right after the other (a label and
+    /// its value), so that they form one line again. Parts of real columns are not
+    /// adjacent in reading order and stay apart.
+    /// </summary>
+    private static List<Line> JoinRows(List<Line> ordered)
+    {
+        var result = new List<Line>();
+        foreach (var line in ordered)
+        {
+            if (result.Count > 0 && result[^1].Row == line.Row && line.X0 > result[^1].X1)
+            {
+                var previous = result[^1];
+                result[^1] = new Line(
+                    previous.Angle,
+                    [.. previous.Glyphs, .. line.Glyphs],
+                    line.Row
+                );
+            }
+            else
+            {
+                result.Add(line);
+            }
+        }
+
+        return result;
+    }
+
+    /// <summary>
+    /// Order lines for reading by recursive XY-cut: split at the widest empty band, either
+    /// horizontal (top part first) or vertical (left part first).
+    /// </summary>
+    internal static List<Line> ReadingOrder(List<Line> lines)
+    {
+        var result = new List<Line>();
+        Cut(lines, result, 0);
+        return result;
+    }
+
+    private static void Cut(List<Line> lines, List<Line> result, int depth)
+    {
+        if (lines.Count <= 1 || depth > 64)
+        {
+            result.AddRange(lines.OrderByDescending(l => l.Y).ThenBy(l => l.X0));
+            return;
+        }
+
+        var (hGap, hAt) = WidestGap(lines.Select(l => (l.Bottom, l.Top)));
+        var (vGap, vAt) = WidestGap(lines.Select(l => (l.X0, l.X1)));
+        var size = Median(lines.Select(l => l.Size));
+
+        // A vertical cut (columns) needs a real gutter; a horizontal cut any gap.
+        if (vGap > 0.8 * size && vGap >= hGap)
+        {
+            Cut(lines.Where(l => l.X1 <= vAt).ToList(), result, depth + 1);
+            Cut(lines.Where(l => l.X1 > vAt).ToList(), result, depth + 1);
+        }
+        else if (hGap > 0)
+        {
+            Cut(lines.Where(l => l.Bottom >= hAt).ToList(), result, depth + 1);
+            Cut(lines.Where(l => l.Bottom < hAt).ToList(), result, depth + 1);
+        }
+        else
+        {
+            result.AddRange(lines.OrderByDescending(l => l.Y).ThenBy(l => l.X0));
+        }
+    }
+
+    /// <summary>
+    /// The widest gap between the projected intervals and a coordinate inside it (the
+    /// lower end of the gap). (0, NaN) if the intervals cover one connected range.
+    /// </summary>
+    private static (double Width, double At) WidestGap(
+        IEnumerable<(double Low, double High)> intervals
+    )
+    {
+        var sorted = intervals.OrderBy(i => i.Low).ToList();
+        var best = (Width: 0.0, At: double.NaN);
+        var reach = sorted[0].High;
+        foreach (var (low, high) in sorted.Skip(1))
+        {
+            if (low - reach > best.Width)
+            {
+                best = (low - reach, reach);
+            }
+
+            reach = Math.Max(reach, high);
+        }
+
+        return best;
+    }
+
+    private static double Median(IEnumerable<double> values)
+    {
+        var sorted = values.OrderBy(v => v).ToList();
+        return sorted.Count == 0 ? 0 : sorted[sorted.Count / 2];
+    }
+}
