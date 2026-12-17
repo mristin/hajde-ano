@@ -27,7 +27,15 @@ public sealed class SessionTests : IDisposable
         var c = new CaseFile
         {
             Name = "Fall Muster-Testperson",
-            Draft = "Entwurf: Zora Blumenthal schreibt an die Vermieterin.",
+            Documents =
+            [
+                new CaseDocument
+                {
+                    Name = "Entwurf",
+                    Kind = DocumentKind.Text,
+                    Text = "Entwurf: Zora Blumenthal schreibt an die Vermieterin.",
+                },
+            ],
         };
         c.Dictionary.Assign("Anna Müller", Category.Person);
         return c;
@@ -46,7 +54,9 @@ public sealed class SessionTests : IDisposable
         var loaded = Assert.Single(cases);
         Assert.Equal("Fall Muster-Testperson", loaded.Name);
         Assert.Equal("Anna", loaded.Dictionary.Resolve("PERSON_1_FIRST"));
-        Assert.Equal("Entwurf: Zora Blumenthal schreibt an die Vermieterin.", loaded.Draft);
+        var document = Assert.Single(loaded.Documents);
+        Assert.Equal("Entwurf", document.Name);
+        Assert.Equal("Entwurf: Zora Blumenthal schreibt an die Vermieterin.", document.Text);
     }
 
     [Fact]
@@ -124,16 +134,16 @@ public sealed class SessionTests : IDisposable
     }
 
     [Fact]
-    public void Saving_updates_revision_and_draft()
+    public void Saving_updates_revision_and_documents()
     {
         var session = Session.Create(_dir);
         var c = SampleCase();
         session.Save(c);
         Assert.Equal(1, c.Revision);
-        c.Draft = "Neuer Entwurf";
+        c.Documents[0].Text = "Neuer Entwurf";
         session.Save(c);
         Assert.Equal(2, c.Revision);
-        Assert.Equal("Neuer Entwurf", session.Load(c.Id).Draft);
+        Assert.Equal("Neuer Entwurf", session.Load(c.Id).Documents[0].Text);
     }
 
     [Fact]
@@ -279,5 +289,78 @@ public sealed class SessionTests : IDisposable
         var session = Session.Create(_dir, Password, Iterations);
         session.Dispose();
         Assert.Throws<ObjectDisposedException>(() => session.Save(SampleCase()));
+    }
+
+    [Fact]
+    public void The_text_of_earlier_versions_becomes_a_text_document()
+    {
+        var session = Session.Create(_dir);
+        var c = new CaseFile { Name = "Alt", Draft = "Text aus einer alten Version." };
+        session.Save(c);
+
+        var loaded = session.Load(c.Id);
+
+        Assert.Null(loaded.Draft);
+        var document = Assert.Single(loaded.Documents);
+        Assert.Equal(DocumentKind.Text, document.Kind);
+        Assert.Equal("Text aus einer alten Version.", document.Text);
+    }
+
+    [Theory]
+    [InlineData(false)]
+    [InlineData(true)]
+    public void Stores_the_files_of_documents_next_to_the_case(bool encrypted)
+    {
+        var session = encrypted ? Session.Create(_dir, Password, Iterations) : Session.Create(_dir);
+        var c = SampleCase();
+        session.Save(c);
+        var pdf = Encoding.Latin1.GetBytes("%PDF-1.7 Zora Blumenthal");
+
+        session.SaveDocumentData(c.Id, "doc1", pdf);
+
+        Assert.Equal(pdf, session.LoadDocumentData(c.Id, "doc1"));
+        var file = Assert.Single(Directory.GetFiles(Path.Combine(_dir, "cases", c.Id)));
+        if (encrypted)
+        {
+            Assert.EndsWith(".pdf.enc", file, StringComparison.Ordinal);
+            Assert.DoesNotContain(
+                "Blumenthal",
+                Encoding.Latin1.GetString(File.ReadAllBytes(file)),
+                StringComparison.Ordinal
+            );
+
+            // The file belongs to its case and document: it cannot be swapped.
+            File.Copy(file, Path.Combine(_dir, "cases", c.Id, "doc2.pdf.enc"));
+            Assert.Throws<InvalidDataException>(() => session.LoadDocumentData(c.Id, "doc2"));
+        }
+        else
+        {
+            Assert.EndsWith(".pdf", file, StringComparison.Ordinal);
+        }
+
+        session.DeleteDocumentData(c.Id, "doc1");
+        Assert.Throws<FileNotFoundException>(() => session.LoadDocumentData(c.Id, "doc1"));
+    }
+
+    [Fact]
+    public void Deleting_a_case_deletes_the_files_of_its_documents()
+    {
+        var session = Session.Create(_dir);
+        var c = SampleCase();
+        session.Save(c);
+        session.SaveDocumentData(c.Id, "doc1", [1, 2, 3]);
+
+        session.Delete(c.Id);
+
+        Assert.False(Directory.Exists(Path.Combine(_dir, "cases", c.Id)));
+        Assert.False(session.Contains(c.Id));
+    }
+
+    [Fact]
+    public void Document_ids_cannot_escape_the_session()
+    {
+        var session = Session.Create(_dir);
+        Assert.Throws<ArgumentException>(() => session.SaveDocumentData("case1", "../x", [1]));
+        Assert.Throws<ArgumentException>(() => session.LoadDocumentData("../x", "doc"));
     }
 }

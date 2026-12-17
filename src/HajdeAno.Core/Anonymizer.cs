@@ -82,11 +82,128 @@ public sealed class Anonymizer(IEntityExtractor? extractor, AnonymizationOptions
         CaseDictionary dictionary,
         IProgress<AnalysisProgress>? progress,
         CancellationToken cancellationToken
+    ) =>
+        (
+            await AnalyzeCollectionAsync([text], dictionary, progress, cancellationToken)
+                .ConfigureAwait(false)
+        )[0];
+
+    /// <summary>
+    /// Analyze the documents of a case together (see DESIGN.md, "Collection analysis"):
+    /// <list type="number">
+    /// <item>detect candidates in every document;</item>
+    /// <item>assign placeholders over all documents at once, full names first, so that a
+    /// surname in one document links to the full name in another one;</item>
+    /// <item>match the dictionary, which now holds the entities of all documents, in every
+    /// document again (a name found in one document is replaced in all of them);</item>
+    /// <item>run the second model pass over every anonymized text.</item>
+    /// </list>
+    /// The dictionary is extended with newly found entities.
+    /// </summary>
+    /// <returns>One result per document, in the same order.</returns>
+    public async Task<List<AnalysisResult>> AnalyzeCollectionAsync(
+        IReadOnlyList<string> texts,
+        CaseDictionary dictionary,
+        IProgress<AnalysisProgress>? progress,
+        CancellationToken cancellationToken
+    )
+    {
+        var passes = extractor is not null && options.SecondPass ? 2 : 1;
+        var results = new List<AnalysisResult>(texts.Count);
+        for (var i = 0; i < texts.Count; i++)
+        {
+            results.Add(
+                await DetectAsync(
+                        texts[i],
+                        dictionary,
+                        passes,
+                        ForDocument(progress, i, texts.Count, 0, passes),
+                        cancellationToken
+                    )
+                    .ConfigureAwait(false)
+            );
+        }
+
+        AssignPlaceholders(
+            results.Select(r => (r.Text, (IReadOnlyList<Detection>)r.Detections)).ToList(),
+            dictionary
+        );
+        if (results.Count > 1)
+        {
+            Propagate(results, dictionary);
+        }
+
+        if (extractor is not null && options.SecondPass)
+        {
+            for (var i = 0; i < results.Count; i++)
+            {
+                await SecondPassAsync(
+                        results[i],
+                        dictionary,
+                        passes,
+                        ForDocument(progress, i, texts.Count, 1, passes),
+                        cancellationToken
+                    )
+                    .ConfigureAwait(false);
+            }
+        }
+
+        progress?.Report(new AnalysisProgress("Done.", 1));
+        return results;
+    }
+
+    /// <summary>
+    /// Map the progress of one document in one phase to the progress of the collection.
+    /// The fractions reported within a document already account for the phase (see
+    /// <see cref="DescribePass"/>).
+    /// </summary>
+    private static SyncProgress<AnalysisProgress>? ForDocument(
+        IProgress<AnalysisProgress>? progress,
+        int index,
+        int count,
+        int phase,
+        int passes
+    )
+    {
+        if (progress is null)
+        {
+            return null;
+        }
+
+        var phaseStart = (double)phase / passes;
+        var phaseLength = 1.0 / passes;
+        return new SyncProgress<AnalysisProgress>(p =>
+            progress.Report(
+                new AnalysisProgress(
+                    count == 1 ? p.Message : $"Document {index + 1} of {count}: {p.Message}",
+                    p.Fraction is null
+                        ? null
+                        : Math.Min(
+                            0.99,
+                            phaseStart
+                                + (
+                                    (
+                                        (index * phaseLength)
+                                        + Math.Max(0, p.Fraction.Value - phaseStart)
+                                    ) / count
+                                )
+                        )
+                )
+            )
+        );
+    }
+
+    /// <summary>Find the candidates of one document (no placeholders yet).</summary>
+    private async Task<AnalysisResult> DetectAsync(
+        string text,
+        CaseDictionary dictionary,
+        int passes,
+        SyncProgress<AnalysisProgress>? progress,
+        CancellationToken cancellationToken
     )
     {
         var result = new AnalysisResult { Text = text, Detections = [] };
         var candidates = new List<Detection>();
-        var passes = extractor is not null && options.SecondPass ? 2 : 1;
 
         progress?.Report(new AnalysisProgress("Running pattern detection…", 0));
         candidates.AddRange(RegexDetector.Detect(text));
@@ -117,58 +234,98 @@ public sealed class Anonymizer(IEntityExtractor? extractor, AnonymizationOptions
         }
 
         progress?.Report(
-            new AnalysisProgress("Matching the case dictionary…", passes == 2 ? 0.5 : 0.95)
+            new AnalysisProgress("Matching the case dictionary…", passes == 2 ? 0.49 : 0.95)
         );
         candidates.AddRange(DictionaryDetections(text, dictionary));
         candidates.AddRange(FuzzyDetections(text, dictionary));
 
-        result.Detections.AddRange(Resolve(text, candidates, dictionary));
+        result.Detections.AddRange(Filter(text, candidates, dictionary));
+        return result;
+    }
 
-        if (extractor is not null && options.SecondPass)
+    /// <summary>
+    /// Collect what the model still considers private in the anonymized text and locate
+    /// those strings in the original, outside of existing detections.
+    /// </summary>
+    private async Task SecondPassAsync(
+        AnalysisResult result,
+        CaseDictionary dictionary,
+        int passes,
+        SyncProgress<AnalysisProgress>? progress,
+        CancellationToken cancellationToken
+    )
+    {
+        var text = result.Text;
+        var anonymized = Apply(text, result.Detections);
+        var started = System.Diagnostics.Stopwatch.StartNew();
+
+        var (leftovers, chunks, invalid) = await CollectLeftoversAsync(
+                anonymized,
+                progress is null
+                    ? null
+                    : new SyncProgress<ChunkProgress>(p =>
+                        progress.Report(DescribePass(1, passes, p))
+                    ),
+                cancellationToken
+            )
+            .ConfigureAwait(false);
+        var (located, hallucinated) = LlmDetector.Locate(
+            text,
+            leftovers,
+            DetectionSource.SecondPass
+        );
+        var stats = new LlmRunStats(
+            chunks,
+            invalid,
+            leftovers.Count,
+            hallucinated,
+            started.Elapsed
+        );
+        var fresh = located.Where(d => !result.Detections.Any(e => e.Overlaps(d))).ToList();
+        result.SecondPassStats = stats;
+        AddStatsWarnings(result, stats, "second pass");
+        if (fresh.Count > 0)
         {
-            var anonymized = Apply(text, result.Detections);
-            var started = System.Diagnostics.Stopwatch.StartNew();
+            result.Warnings.Add(
+                $"The second pass found {fresh.Count} additional span(s); please review them."
+            );
+            var merged = Resolve(text, result.Detections.Concat(fresh), dictionary);
+            result.Detections.Clear();
+            result.Detections.AddRange(merged);
+        }
+    }
 
-            // Collect what the model still considers private in the anonymized text and
-            // locate those strings in the original, outside of existing detections.
-            var (leftovers, chunks, invalid) = await CollectLeftoversAsync(
-                    anonymized,
-                    progress is null
-                        ? null
-                        : new SyncProgress<ChunkProgress>(p =>
-                            progress.Report(DescribePass(1, passes, p))
-                        ),
-                    cancellationToken
-                )
-                .ConfigureAwait(false);
-            var (located, hallucinated) = LlmDetector.Locate(
-                text,
-                leftovers,
-                DetectionSource.SecondPass
-            );
-            var stats = new LlmRunStats(
-                chunks,
-                invalid,
-                leftovers.Count,
-                hallucinated,
-                started.Elapsed
-            );
-            var fresh = located.Where(d => !result.Detections.Any(e => e.Overlaps(d))).ToList();
-            result.SecondPassStats = stats;
-            AddStatsWarnings(result, stats, "second pass");
-            if (fresh.Count > 0)
+    /// <summary>
+    /// Match the case dictionary (which now holds the entities of all documents) in every
+    /// document again, so that a name found in one document is replaced in all of them.
+    /// Existing detections are kept as they are.
+    /// </summary>
+    /// <returns>Number of added detections.</returns>
+    public int Propagate(IReadOnlyList<AnalysisResult> results, CaseDictionary dictionary)
+    {
+        var added = 0;
+        foreach (var result in results)
+        {
+            var fresh = DictionaryDetections(result.Text, dictionary)
+                .Concat(FuzzyDetections(result.Text, dictionary))
+                .Where(d => !result.Detections.Any(e => e.Overlaps(d)))
+                .ToList();
+            if (fresh.Count == 0)
             {
-                result.Warnings.Add(
-                    $"The second pass found {fresh.Count} additional span(s); please review them."
-                );
-                var merged = Resolve(text, result.Detections.Concat(fresh), dictionary);
-                result.Detections.Clear();
-                result.Detections.AddRange(merged);
+                continue;
             }
+
+            foreach (var d in Resolve(result.Text, fresh, dictionary))
+            {
+                d.Note ??= "Found through another document of the case";
+                result.Detections.Add(d);
+                added++;
+            }
+
+            result.Detections.Sort((a, b) => a.Start.CompareTo(b.Start));
         }
 
-        progress?.Report(new AnalysisProgress("Done.", 1));
-        return result;
+        return added;
     }
 
     /// <summary>Describe the progress of a model pass and estimate the overall fraction.</summary>
@@ -273,6 +430,18 @@ public sealed class Anonymizer(IEntityExtractor? extractor, AnonymizationOptions
         CaseDictionary dictionary
     )
     {
+        var merged = Filter(text, candidates, dictionary);
+        AssignPlaceholders(text, merged, dictionary);
+        return merged;
+    }
+
+    /// <summary>Filter, trim and merge candidate detections (no placeholders yet).</summary>
+    private List<Detection> Filter(
+        string text,
+        IEnumerable<Detection> candidates,
+        CaseDictionary dictionary
+    )
+    {
         var filtered = candidates
             .Select(TrimHonorifics)
             .Where(d => d is not null)
@@ -282,9 +451,7 @@ public sealed class Anonymizer(IEntityExtractor? extractor, AnonymizationOptions
             .Where(d => !Restorer.ContainsPlaceholderLike(d.Text))
             .ToList();
 
-        var merged = SpanMerger.Merge(text, filtered);
-        AssignPlaceholders(text, merged, dictionary);
-        return merged;
+        return SpanMerger.Merge(text, filtered);
     }
 
     /// <summary>Assign placeholders in document order (so numbering follows reading order).</summary>
@@ -292,19 +459,28 @@ public sealed class Anonymizer(IEntityExtractor? extractor, AnonymizationOptions
         string text,
         IReadOnlyList<Detection> detections,
         CaseDictionary dictionary
+    ) => AssignPlaceholders([(text, detections)], dictionary);
+
+    /// <summary>
+    /// Assign placeholders over several documents at once: in the order of the documents
+    /// and, within a document, in reading order, but full names before partial mentions in
+    /// all documents, so that "Frau Müller" in the first document links up with "Anna
+    /// Müller" in the second one.
+    /// </summary>
+    public static void AssignPlaceholders(
+        IReadOnlyList<(string Text, IReadOnlyList<Detection> Detections)> documents,
+        CaseDictionary dictionary
     )
     {
-        // Full names before partial mentions so that "Anna" after "Anna Müller" links up,
-        // even if "Anna" occurs first in the text.
-        var order = detections
-            .Select((d, i) => (d, i))
+        var order = documents
+            .SelectMany((doc, docIndex) => doc.Detections.Select((d, i) => (doc, d, docIndex, i)))
             .OrderBy(x => x.d.Text.Contains(' ', StringComparison.Ordinal) ? 0 : 1)
             .ThenBy(x => x.d.Category == Category.OrganizationAbbreviation ? 1 : 0)
+            .ThenBy(x => x.docIndex)
             .ThenBy(x => x.i)
-            .Select(x => x.d)
             .ToList();
 
-        foreach (var d in order)
+        foreach (var (doc, d, _, _) in order)
         {
             if (d.Placeholder is not null && dictionary.Find(d.EntityId ?? "") is not null)
             {
@@ -314,7 +490,7 @@ public sealed class Anonymizer(IEntityExtractor? extractor, AnonymizationOptions
             Entity? hint = null;
             if (d.Category == Category.OrganizationAbbreviation)
             {
-                hint = PrecedingOrganization(text, d, detections, dictionary);
+                hint = PrecedingOrganization(doc.Text, d, doc.Detections, dictionary);
             }
 
             var a = dictionary.Assign(d.Text, d.Category, hint);

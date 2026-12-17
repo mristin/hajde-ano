@@ -5,6 +5,30 @@ using System.Text.Json.Serialization;
 
 namespace HajdeAno.Core.Storage;
 
+/// <summary>The format of a document of a case.</summary>
+public enum DocumentKind
+{
+    /// <summary>Plain text (pasted, or a text or Markdown file).</summary>
+    Text,
+
+    /// <summary>A PDF; its bytes are stored next to the case file.</summary>
+    Pdf,
+}
+
+/// <summary>A document of a case (see DESIGN.md, "Document Collections").</summary>
+public sealed class CaseDocument
+{
+    public string Id { get; set; } = Guid.NewGuid().ToString("N");
+
+    /// <summary>Name shown to the user (e.g. the file name). Never used for exports.</summary>
+    public string Name { get; set; } = "";
+
+    public DocumentKind Kind { get; set; }
+
+    /// <summary>The text of a text document; null for a PDF (its text is read from it).</summary>
+    public string? Text { get; set; }
+}
+
 /// <summary>A case (header plus dictionary), stored as a JSON file in the session folder.</summary>
 public sealed class CaseFile
 {
@@ -22,8 +46,14 @@ public sealed class CaseFile
     /// <summary>Number of documents anonymized within this case (no content is stored).</summary>
     public int DocumentCount { get; set; }
 
-    /// <summary>Unfinished input text of the case.</summary>
+    /// <summary>
+    /// The single input text of earlier versions. Read for compatibility only: it is
+    /// turned into a text document when the case is loaded.
+    /// </summary>
     public string? Draft { get; set; }
+
+    /// <summary>The documents of the case, in the order the user added them.</summary>
+    public List<CaseDocument> Documents { get; set; } = [];
 
     public CaseDictionary Dictionary { get; set; } = new();
 }
@@ -50,6 +80,8 @@ public sealed record LoadedCases(List<CaseFile> Cases, int Unreadable);
 /// <item><c>cases/&lt;id&gt;.json</c>: one plain JSON file per case (unencrypted session), or
 /// <c>cases/&lt;id&gt;.case</c>: one AES-256-GCM encrypted file per case (encrypted
 /// session). The id is random and reveals nothing.</item>
+/// <item><c>cases/&lt;id&gt;/&lt;document id&gt;.pdf</c> (or <c>.pdf.enc</c>, encrypted
+/// like the case file): the original PDFs of the case.</item>
 /// </list>
 /// <para>Writes go to a temporary file which is then renamed, so a crash never leaves a
 /// half-written file. In an encrypted session, only ciphertext is ever written.</para>
@@ -60,6 +92,8 @@ public sealed class Session : IDisposable
     private const string CasesDirName = "cases";
     private const string PlainExtension = ".json";
     private const string EncryptedExtension = ".case";
+    private const string PlainDataExtension = ".pdf";
+    private const string EncryptedDataExtension = ".pdf.enc";
     private const string Kdf = "PBKDF2-HMAC-SHA256";
     private const int CurrentVersion = 1;
     private const int MinPasswordLength = 8;
@@ -415,6 +449,29 @@ public sealed class Session : IDisposable
             throw new InvalidDataException("Invalid case file");
         }
 
+        // Earlier versions had a single input text.
+        if (caseFile.Draft is not null)
+        {
+            if (caseFile.Documents.Count == 0)
+            {
+                caseFile.Documents.Add(
+                    new CaseDocument
+                    {
+                        Name = "Text",
+                        Kind = DocumentKind.Text,
+                        Text = caseFile.Draft,
+                    }
+                );
+            }
+
+            caseFile.Draft = null;
+        }
+
+        foreach (var document in caseFile.Documents)
+        {
+            CheckId(document.Id);
+        }
+
         return caseFile;
     }
 
@@ -440,15 +497,97 @@ public sealed class Session : IDisposable
         return new LoadedCases(cases, unreadable);
     }
 
-    /// <summary>Delete a case.</summary>
-    public void Delete(string id) => File.Delete(CasePath(id));
+    /// <summary>Delete a case and the files of its documents.</summary>
+    public void Delete(string id)
+    {
+        File.Delete(CasePath(id));
+        var data = DataDir(id);
+        if (System.IO.Directory.Exists(data))
+        {
+            System.IO.Directory.Delete(data, recursive: true);
+        }
+    }
+
+    private string DataDir(string caseId)
+    {
+        CheckId(caseId);
+        return Path.Combine(CasesDir, caseId);
+    }
+
+    private string DataPath(string caseId, string documentId)
+    {
+        CheckId(documentId);
+        return Path.Combine(
+            DataDir(caseId),
+            documentId + (IsEncrypted ? EncryptedDataExtension : PlainDataExtension)
+        );
+    }
+
+    private static byte[] DataAssociatedData(string caseId, string documentId) =>
+        Encoding.ASCII.GetBytes(caseId + "/" + documentId);
+
+    /// <summary>
+    /// Store the original file of a document of a case (atomically; encrypted in an
+    /// encrypted session).
+    /// </summary>
+    public void SaveDocumentData(string caseId, string documentId, byte[] data)
+    {
+        ObjectDisposedException.ThrowIf(_disposed, this);
+        var path = DataPath(caseId, documentId);
+        CreatePrivateDirectory(DataDir(caseId));
+        AtomicWrite(
+            path,
+            IsEncrypted
+                ? Crypto.Encrypt(CasesKey, data, DataAssociatedData(caseId, documentId))
+                : data
+        );
+    }
+
+    /// <summary>
+    /// Load the original file of a document. Throws <see cref="FileNotFoundException"/> if
+    /// it does not exist and <see cref="InvalidDataException"/> if it is damaged.
+    /// </summary>
+    public byte[] LoadDocumentData(string caseId, string documentId)
+    {
+        ObjectDisposedException.ThrowIf(_disposed, this);
+        var path = DataPath(caseId, documentId);
+        if (!File.Exists(path))
+        {
+            throw new FileNotFoundException("The file of the document is missing");
+        }
+
+        var data = File.ReadAllBytes(path);
+        if (!IsEncrypted)
+        {
+            return data;
+        }
+
+        try
+        {
+            return Crypto.Decrypt(CasesKey, data, DataAssociatedData(caseId, documentId));
+        }
+        catch (CryptographicException e)
+        {
+            throw new InvalidDataException("The file of the document is damaged", e);
+        }
+    }
+
+    /// <summary>Delete the original file of a document (if there is one).</summary>
+    public void DeleteDocumentData(string caseId, string documentId)
+    {
+        var path = DataPath(caseId, documentId);
+        if (File.Exists(path))
+        {
+            File.Delete(path);
+        }
+    }
 
     /// <summary>Remove temporary files of interrupted writes.</summary>
     private void CleanUp()
     {
         foreach (
             var path in System
-                .IO.Directory.EnumerateFiles(CasesDir, "*.tmp")
+                .IO.Directory.EnumerateFiles(CasesDir, "*.tmp", SearchOption.AllDirectories)
                 .Concat(System.IO.Directory.EnumerateFiles(Directory, "*.tmp"))
         )
         {

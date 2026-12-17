@@ -3,6 +3,7 @@ using System.Globalization;
 using System.Text;
 using System.Text.Json;
 using HajdeAno.Core;
+using HajdeAno.Core.Documents;
 using HajdeAno.Core.Llm;
 using HajdeAno.Ner;
 
@@ -22,8 +23,14 @@ internal static class Program
           extract   [--raw] FILE
                     Run the model on FILE and print the validated entities as JSON.
           anonymize [--patterns-only] [--dictionary IN.dict]
-                    [--save-dictionary OUT.dict] [--lenient] [--no-second-pass] FILE
-                    Print the anonymized text.
+                    [--save-dictionary OUT.dict] [--lenient] [--no-second-pass]
+                    [--output-dir DIR] FILE...
+                    Anonymize the files (text or PDF) together, as one case. Without
+                    --output-dir, print the anonymized text of every file; with it,
+                    write document-N.txt for texts and document-N.pdf (anonymized
+                    PDF) for PDFs into DIR.
+          pdf-text  FILE.pdf
+                    Print the text of a PDF as it is read for detection.
           restore   --dictionary DICT.dict FILE
                     Restore the placeholders in FILE.
           evaluate  [--patterns-only] [--data DIR] [--report OUT.md]
@@ -54,6 +61,7 @@ internal static class Program
             {
                 "extract" => await ExtractAsync(options),
                 "anonymize" => await AnonymizeAsync(options),
+                "pdf-text" => PdfText(options),
                 "restore" => Restore(options),
                 "evaluate" => await EvaluateAsync(options),
                 _ => Fail($"Unknown command: {args[0]}\n\n{Usage}"),
@@ -72,6 +80,10 @@ internal static class Program
             return Fail(e.Message);
         }
         catch (InvalidDataException e)
+        {
+            return Fail(e.Message);
+        }
+        catch (PdfAnonymizationException e)
         {
             return Fail(e.Message);
         }
@@ -207,9 +219,55 @@ internal static class Program
         );
     }
 
+    /// <summary>A file of the case: its text and, for a PDF, its bytes.</summary>
+    private sealed record InputDocument(string Path, string Text, byte[]? Pdf);
+
+    private static bool IsPdf(string path, byte[] bytes) =>
+        path.EndsWith(".pdf", StringComparison.OrdinalIgnoreCase)
+        || bytes.AsSpan().StartsWith("%PDF"u8);
+
+    private static async Task<InputDocument> ReadDocumentAsync(string path)
+    {
+        var bytes = await File.ReadAllBytesAsync(path);
+        if (!IsPdf(path, bytes))
+        {
+            return new InputDocument(path, await File.ReadAllTextAsync(path), null);
+        }
+
+        var text = PdfTextReader.Read(bytes);
+        foreach (var page in text.PagesWithoutText)
+        {
+            Console.Error.WriteLine(
+                $"Warning: {path}: page {page} is an image without text (no OCR); it cannot be checked."
+            );
+        }
+
+        return new InputDocument(path, text.Text, bytes);
+    }
+
+    private static int PdfText(Options o)
+    {
+        var text = PdfTextReader.Read(File.ReadAllBytes(o.File()));
+        Console.WriteLine(text.Text);
+        Console.Error.WriteLine(
+            $"{text.PageCount} page(s), {text.Lines.Count} line(s); pages without text: {(text.PagesWithoutText.Count == 0 ? "none" : string.Join(", ", text.PagesWithoutText))}"
+        );
+        return 0;
+    }
+
     private static async Task<int> AnonymizeAsync(Options o)
     {
-        var text = await File.ReadAllTextAsync(o.File());
+        if (o.Positional.Count == 0)
+        {
+            throw new ArgumentException("Missing input file");
+        }
+
+        var documents = new List<InputDocument>();
+        foreach (var path in o.Positional)
+        {
+            documents.Add(await ReadDocumentAsync(path));
+        }
+
         var extractor = LoadModel(o);
         using var disposable = extractor as IDisposable;
         var dictionary = o.Get("--dictionary") is { } dictPath
@@ -224,17 +282,60 @@ internal static class Program
                 SecondPass = !o.Flags.Contains("--no-second-pass"),
             }
         );
-        var result = await anonymizer.AnalyzeAsync(text, dictionary, null, CancellationToken.None);
-        Console.WriteLine(result.AnonymizedText);
-        foreach (var w in result.Warnings)
+        var results = await anonymizer.AnalyzeCollectionAsync(
+            documents.Select(d => d.Text).ToList(),
+            dictionary,
+            null,
+            CancellationToken.None
+        );
+
+        var outputDir = o.Get("--output-dir");
+        if (outputDir is not null)
         {
-            Console.Error.WriteLine($"Warning: {w}");
+            Directory.CreateDirectory(outputDir);
         }
 
-        var review = result.Detections.Count(d => d.NeedsReview);
-        Console.Error.WriteLine(
-            $"{result.Detections.Count} detection(s), {review} need(s) review."
-        );
+        for (var i = 0; i < documents.Count; i++)
+        {
+            var (document, result) = (documents[i], results[i]);
+            foreach (var w in result.Warnings)
+            {
+                Console.Error.WriteLine($"Warning: {document.Path}: {w}");
+            }
+
+            var review = result.Detections.Count(d => d.NeedsReview);
+            Console.Error.WriteLine(
+                $"{document.Path}: {result.Detections.Count} detection(s), {review} need(s) review."
+            );
+
+            if (outputDir is null)
+            {
+                if (documents.Count > 1)
+                {
+                    Console.WriteLine($"===== {document.Path} =====");
+                }
+
+                Console.WriteLine(result.AnonymizedText);
+                continue;
+            }
+
+            // Neutral names: the names of the inputs may contain private information.
+            var name = Path.Combine(
+                outputDir,
+                $"document-{i + 1}{(document.Pdf is null ? ".txt" : ".pdf")}"
+            );
+            if (document.Pdf is null)
+            {
+                await File.WriteAllTextAsync(name, result.AnonymizedText);
+            }
+            else
+            {
+                var pdf = PdfAnonymizer.Anonymize(document.Pdf, result.Detections);
+                await File.WriteAllBytesAsync(name, pdf.Pdf);
+            }
+
+            Console.Error.WriteLine($"{document.Path} -> {name}");
+        }
 
         if (o.Get("--save-dictionary") is { } outPath)
         {
