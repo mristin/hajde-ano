@@ -54,7 +54,9 @@ jobs:
           - name: macos
             # NOTE (mristin):
             # The bundles need to be signed with codesign, so we package them on macOS.
-            os: macos-latest
+            # The arm64 runners behind macos-latest are often out of capacity, so we
+            # package on Intel; only osx-x64 is self-tested there.
+            os: macos-15-intel
             rids: osx-arm64 osx-x64
     runs-on: ${{ matrix.os }}
     steps:
