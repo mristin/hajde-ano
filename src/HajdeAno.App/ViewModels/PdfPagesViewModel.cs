@@ -80,6 +80,19 @@ public sealed partial class PdfPageViewModel : ViewModelBase
     internal bool IsWanted => _users > 0;
 
     internal void Clicked(PageMark mark) => _owner.Click(mark);
+
+    /// <summary>The selected text on this page (one area per line), in pixels.</summary>
+    [ObservableProperty]
+    private IReadOnlyList<IReadOnlyList<Point>> _selection = [];
+
+    /// <summary>Text can be selected on this page (the original, not the anonymized PDF).</summary>
+    public bool CanSelect => _owner.Text is not null;
+
+    /// <summary>The character at (or nearest to) a point in pixels of the drawn page.</summary>
+    public int? CharacterAt(Point pixel) => _owner.CharacterAt(Number, pixel);
+
+    /// <summary>Select the characters from one to the other (both included).</summary>
+    internal void Select(int anchor, int focus) => _owner.Select(anchor, focus);
 }
 
 /// <summary>The pages of a PDF, drawn with PDFium, for a preview.</summary>
@@ -144,6 +157,108 @@ public sealed class PdfPagesViewModel : IDisposable
     }
 
     private double _zoom;
+
+    /// <summary>
+    /// The text of the PDF, to select in (null: no selection, e.g. the anonymized PDF,
+    /// whose text differs from the one under review).
+    /// </summary>
+    public PdfText? Text { get; set; }
+
+    /// <summary>Called when the user selects text on a page: start and end in the text.</summary>
+    public Action<int, int>? Selected { get; set; }
+
+    private Dictionary<int, List<(int Index, Rect Box)>>? _boxes;
+
+    /// <summary>The boxes of the characters of each page, in pixels (made when first needed).</summary>
+    private Dictionary<int, List<(int Index, Rect Box)>> Boxes()
+    {
+        if (_boxes is not null || Text is not { } text)
+        {
+            return _boxes ?? [];
+        }
+
+        var pages = Pages.ToDictionary(p => p.Number);
+        _boxes = [];
+        for (var i = 0; i < text.Map.Count; i++)
+        {
+            if (text.Map[i] is not { } glyph || !pages.TryGetValue(glyph.Page, out var page))
+            {
+                continue;
+            }
+
+            foreach (var quad in text.Quads(i, 1))
+            {
+                var corners = quad.Corners.Select(c => page.Geometry.ToPixel(c.X, c.Y)).ToList();
+                var box = new Rect(
+                    new Point(corners.Min(c => c.X), corners.Min(c => c.Y)),
+                    new Point(corners.Max(c => c.X), corners.Max(c => c.Y))
+                );
+                if (!_boxes.TryGetValue(quad.Page, out var list))
+                {
+                    _boxes[quad.Page] = list = [];
+                }
+
+                list.Add((i, box));
+            }
+        }
+
+        return _boxes;
+    }
+
+    internal int? CharacterAt(int page, Point pixel)
+    {
+        if (!Boxes().TryGetValue(page, out var boxes) || boxes.Count == 0)
+        {
+            return null;
+        }
+
+        static double Distance(Rect r, Point p)
+        {
+            var dx = Math.Max(0, Math.Max(r.Left - p.X, p.X - r.Right));
+            var dy = Math.Max(0, Math.Max(r.Top - p.Y, p.Y - r.Bottom));
+            return (dx * dx) + (dy * dy * 4); // Prefer the line under the pointer.
+        }
+
+        return boxes.MinBy(b => Distance(b.Box, pixel)).Index;
+    }
+
+    internal void Select(int anchor, int focus)
+    {
+        var start = Math.Min(anchor, focus);
+        var end = Math.Max(anchor, focus) + 1;
+        ShowSelection(start, end);
+        Selected?.Invoke(start, end);
+    }
+
+    /// <summary>Show a selection on the pages (empty: none).</summary>
+    public void ShowSelection(int start, int end)
+    {
+        var byPage = Pages.ToDictionary(p => p.Number, _ => new List<IReadOnlyList<Point>>());
+        if (Text is { } text && end > start)
+        {
+            var pages = Pages.ToDictionary(p => p.Number);
+            foreach (var quad in text.Quads(start, end - start))
+            {
+                if (pages.TryGetValue(quad.Page, out var page))
+                {
+                    byPage[quad.Page]
+                        .Add(
+                            quad.Corners.Select(c => page.Geometry.ToPixel(c.X, c.Y))
+                                .Select(c => new Point(c.X, c.Y))
+                                .ToList()
+                        );
+                }
+            }
+        }
+
+        foreach (var page in Pages)
+        {
+            if (byPage[page.Number].Count > 0 || page.Selection.Count > 0)
+            {
+                page.Selection = byPage[page.Number];
+            }
+        }
+    }
 
     /// <summary>Called when the user clicks a mark on a page.</summary>
     public Action<PageMark>? MarkClicked { get; set; }

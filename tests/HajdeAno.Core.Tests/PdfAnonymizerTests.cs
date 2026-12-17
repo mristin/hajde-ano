@@ -666,12 +666,15 @@ public sealed class PdfAnonymizerTests
     {
         foreach (var line in Letters(output).GroupBy(l => Math.Round(l.StartBaseLine.Y)))
         {
-            var letters = line.OrderBy(l => l.StartBaseLine.X).ToList();
+            // Spaces are invisible and ignored by readers: a placeholder may cover them.
+            var letters = line.Where(l => !string.IsNullOrWhiteSpace(l.Value))
+                .OrderBy(l => l.StartBaseLine.X)
+                .ToList();
             for (var i = 1; i < letters.Count; i++)
             {
                 Assert.True(
                     letters[i].StartBaseLine.X >= letters[i - 1].EndBaseLine.X - 0.01,
-                    $"Letters overlap at x = {letters[i].StartBaseLine.X:0.##} on the line at y = {line.Key}"
+                    $"Letters overlap at x = {letters[i].StartBaseLine.X:0.##} on the line at y = {line.Key}: \"{letters[i - 1].Value}\" ({letters[i - 1].StartBaseLine.X:0.##}-{letters[i - 1].EndBaseLine.X:0.##}, {letters[i - 1].PointSize:0.#} pt) and \"{letters[i].Value}\" ({letters[i].EndBaseLine.X:0.##}, {letters[i].PointSize:0.#} pt)"
                 );
             }
         }

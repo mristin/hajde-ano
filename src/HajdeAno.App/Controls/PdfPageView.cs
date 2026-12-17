@@ -133,6 +133,11 @@ public sealed class PdfPageView : Control
                 geometry
             );
         }
+
+        foreach (var area in page.Selection)
+        {
+            context.DrawGeometry(HighlightBrushes.Selection, null, Polygon(area, zoom));
+        }
     }
 
     private static StreamGeometry Polygon(IReadOnlyList<Point> points, double zoom)
@@ -163,22 +168,71 @@ public sealed class PdfPageView : Control
             .LastOrDefault(m => Polygon(m.Points, zoom).FillContains(point));
     }
 
+    // Pressing starts a selection; dragging selects text (on the original); releasing
+    // without dragging on a mark shows its entity.
+    private Point? _pressedAt;
+    private int? _anchor;
+    private bool _dragging;
+
     protected override void OnPointerMoved(PointerEventArgs e)
     {
         base.OnPointerMoved(e);
+        var point = e.GetPosition(this);
+        if (_pressedAt is { } start && Page is { } page)
+        {
+            var moved = point - start;
+            _dragging |= Math.Abs(moved.X) + Math.Abs(moved.Y) > 4;
+            if (_dragging && _anchor is { } anchor && page.CharacterAt(point / Zoom) is { } focus)
+            {
+                page.Select(anchor, focus);
+            }
+
+            e.Handled = true;
+            return;
+        }
+
         Cursor = new Cursor(
-            MarkAt(e.GetPosition(this)) is null ? StandardCursorType.Arrow : StandardCursorType.Hand
+            MarkAt(point) is not null ? StandardCursorType.Hand
+            : Page?.CanSelect == true ? StandardCursorType.Ibeam
+            : StandardCursorType.Arrow
         );
     }
 
     protected override void OnPointerPressed(PointerPressedEventArgs e)
     {
         base.OnPointerPressed(e);
-        if (MarkAt(e.GetPosition(this)) is { } mark && Page is { } page)
+        if (Page is not { } page || !e.GetCurrentPoint(this).Properties.IsLeftButtonPressed)
+        {
+            return;
+        }
+
+        var point = e.GetPosition(this);
+        _pressedAt = point;
+        _dragging = false;
+        _anchor = page.CanSelect ? page.CharacterAt(point / Zoom) : null;
+        e.Pointer.Capture(this);
+        e.Handled = true;
+    }
+
+    protected override void OnPointerReleased(PointerReleasedEventArgs e)
+    {
+        base.OnPointerReleased(e);
+        if (_pressedAt is null)
+        {
+            return;
+        }
+
+        var point = e.GetPosition(this);
+        if (!_dragging && MarkAt(point) is { } mark && Page is { } page)
         {
             page.Clicked(mark);
-            e.Handled = true;
         }
+
+        _pressedAt = null;
+        _anchor = null;
+        _dragging = false;
+        e.Pointer.Capture(null);
+        e.Handled = true;
     }
 
     /// <summary>Scroll so that the outlined mark is in view, with some room around it.</summary>

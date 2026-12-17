@@ -104,11 +104,8 @@ public static class PdfAnonymizer
     /// <param name="Angle">Direction of the line.</param>
     /// <param name="Size">Font size of the value.</param>
     /// <param name="Width">Width of the removed value along the line.</param>
-    /// <param name="Room">
-    /// Width the placeholder may take, from the start of the value up to the next text
-    /// that stays on the line (or the next placeholder), less a word gap; infinite if
-    /// nothing follows on the line.
-    /// </param>
+    /// <param name="Scale">Horizontal scale in percent (Tz), set by <see cref="Layout"/>.</param>
+    /// <param name="FontSize">Font size to write, set by <see cref="Layout"/>.</param>
     private sealed record PlaceholderPlan(
         string Text,
         double X,
@@ -116,8 +113,17 @@ public static class PdfAnonymizer
         double Angle,
         double Size,
         double Width,
-        double Room = double.PositiveInfinity
-    );
+        double Scale = 100,
+        double FontSize = 0
+    )
+    {
+        /// <summary>The placeholder as written: ASCII only, never anything raw.</summary>
+        public string Ascii { get; } =
+            new(Text.Select(c => c is >= ' ' and < (char)127 ? c : '?').ToArray());
+
+        /// <summary>Width at the size of the value, without scaling.</summary>
+        public double Natural => HelveticaWidth(Ascii) / 1000 * Size;
+    }
 
     private sealed class PagePlan
     {
@@ -246,63 +252,245 @@ public static class PdfAnonymizer
                 }
             }
 
-            MeasureRoom(page, plan);
+            Layout(page, plan);
         }
 
         return plans;
     }
 
     /// <summary>
-    /// How much room each placeholder has: a placeholder is often longer than the value
-    /// ("Mia" becomes "[PERSON_2_FIRST]"); it may extend over the space after the value,
-    /// but must not overlap text that stays, nor the next placeholder, or text extraction
-    /// would mix their letters.
+    /// Where text starts after a wide gap on its row (the start of a column), from the
+    /// kept letters of the page, as (x, y, angle) on the page.
     /// </summary>
-    private static void MeasureRoom(Page page, PagePlan plan)
+    private static List<(double X, double Y, double Angle)> ColumnStarts(Page page, PagePlan plan)
     {
-        for (var k = 0; k < plan.Placeholders.Count; k++)
+        var letters = page
+            .Letters.Where(
+                (l, i) => !plan.Removed.Contains(i) && !string.IsNullOrWhiteSpace(l.Value)
+            )
+            .Select(l =>
+            {
+                var angle = PdfTextReader.AngleOf(l);
+                var frame = new PdfArea(page.Number, angle, 0, 0, 0, 0);
+                var (x0, y) = frame.ToFrame(l.StartBaseLine.X, l.StartBaseLine.Y);
+                var (x1, _) = frame.ToFrame(l.EndBaseLine.X, l.EndBaseLine.Y);
+                return (L: l, Angle: angle, X0: x0, X1: x1, Y: y, Size: Size(l));
+            })
+            .OrderBy(l => Math.Round(l.Angle, 2))
+            .ThenByDescending(l => l.Y)
+            .ThenBy(l => l.X0)
+            .ToList();
+        // Rows: letters of one direction on (almost) the same baseline, left to right.
+        var rows = new List<(double Angle, double Y, double Size, List<int> Members)>();
+        for (var i = 0; i < letters.Count; i++)
         {
-            var ph = plan.Placeholders[k];
-            var frame = new PdfArea(page.Number, ph.Angle, 0, 0, 0, 0);
-            var (x0, y) = frame.ToFrame(ph.X, ph.Y);
-            var next = double.PositiveInfinity;
-
-            bool OnLine(double fy) => Math.Abs(fy - y) < 0.5 * ph.Size;
-            bool SameDirection(double angle) =>
-                Math.Abs(Math.IEEERemainder(angle - ph.Angle, 2 * Math.PI)) < 10 * Math.PI / 180;
-
-            for (var i = 0; i < page.Letters.Count; i++)
+            var l = letters[i];
+            var row = rows.FindLastIndex(r =>
+                Math.Abs(Math.IEEERemainder(r.Angle - l.Angle, 2 * Math.PI)) < 0.01
+                && Math.Abs(r.Y - l.Y) < 0.5 * Math.Min(r.Size, l.Size)
+            );
+            if (row < 0 || row < rows.Count - 3)
             {
-                var l = page.Letters[i];
-                if (plan.Removed.Contains(i) || !SameDirection(PdfTextReader.AngleOf(l)))
+                rows.Add((l.Angle, l.Y, l.Size, [i]));
+            }
+            else
+            {
+                rows[row].Members.Add(i);
+            }
+        }
+
+        var result = new List<(double, double, double)>();
+        foreach (var row in rows)
+        {
+            var before = double.NegativeInfinity;
+            foreach (var i in row.Members.OrderBy(i => letters[i].X0))
+            {
+                var l = letters[i];
+                if (l.X0 - before > PdfTextReader.ColumnGap * l.Size)
                 {
-                    continue;
+                    result.Add((l.L.StartBaseLine.X, l.L.StartBaseLine.Y, l.Angle));
                 }
 
-                var (lx, ly) = frame.ToFrame(l.StartBaseLine.X, l.StartBaseLine.Y);
-                if (OnLine(ly) && lx > x0 + (0.5 * ph.Width))
+                before = Math.Max(before, l.X1);
+            }
+        }
+
+        return result;
+    }
+
+    /// <summary>
+    /// Lay out the placeholders of each line. A placeholder is often longer than the value
+    /// ("Mia" becomes "[PERSON_2_FIRST]"), or much shorter. It must never overlap text that
+    /// stays or another placeholder, and must not leave a gap that a reader would take for
+    /// a column break: either would mix up the text for every reader (and the check that
+    /// every placeholder is in the output would refuse the file).
+    /// <list type="bullet">
+    /// <item>Placeholders with no kept text between them (adjacent values) form a run that
+    /// shares the room up to the next kept text, one after another with a word gap.</item>
+    /// <item>A placeholder shorter than its value is stretched over all of it: a gap
+    /// would be read as a space (before a comma) or a column break.</item>
+    /// <item>A run that does not fit is compressed (down to 60 %), then made smaller.</item>
+    /// </list>
+    /// </summary>
+    private static void Layout(Page page, PagePlan plan)
+    {
+        const double Gap = 0.3; // A word gap, relative to the font size (the reader: 0.18).
+        const double MinScale = 60;
+
+        static bool SameDirection(double a, double b) =>
+            Math.Abs(Math.IEEERemainder(a - b, 2 * Math.PI)) < 10 * Math.PI / 180;
+
+        var starts = ColumnStarts(page, plan);
+
+        // Each placeholder in the frame of its line: start, baseline, where the next kept
+        // text on the line starts, and where the next column starts.
+        var items = plan
+            .Placeholders.Select(ph =>
+            {
+                var frame = new PdfArea(page.Number, ph.Angle, 0, 0, 0, 0);
+                var (x, y) = frame.ToFrame(ph.X, ph.Y);
+                var kept = double.PositiveInfinity;
+                for (var i = 0; i < page.Letters.Count; i++)
                 {
-                    next = Math.Min(next, lx);
+                    var l = page.Letters[i];
+                    if (
+                        plan.Removed.Contains(i)
+                        || string.IsNullOrWhiteSpace(l.Value)
+                        || !SameDirection(PdfTextReader.AngleOf(l), ph.Angle)
+                    )
+                    {
+                        continue;
+                    }
+
+                    var (lx, ly) = frame.ToFrame(l.StartBaseLine.X, l.StartBaseLine.Y);
+                    if (Math.Abs(ly - y) < 0.5 * ph.Size && lx > x + (0.5 * ph.Width))
+                    {
+                        kept = Math.Min(kept, lx);
+                    }
+                }
+
+                // Text of another column nearby (a few lines up or down), to the right of
+                // the value: the placeholder must leave the gutter before it.
+                var valueEnd = x + ph.Width;
+                var barrier = double.PositiveInfinity;
+                foreach (var (sx, sy, sAngle) in starts)
+                {
+                    if (!SameDirection(sAngle, ph.Angle))
+                    {
+                        continue;
+                    }
+
+                    var (fx, fy) = frame.ToFrame(sx, sy);
+                    if (fx > valueEnd && Math.Abs(fy - y) < 4 * ph.Size)
+                    {
+                        barrier = Math.Min(barrier, fx);
+                    }
+                }
+
+                return (Ph: ph, Frame: frame, X: x, Y: y, Kept: kept, Barrier: barrier);
+            })
+            .OrderBy(i => Math.Round(i.Ph.Angle, 2))
+            .ThenByDescending(i => i.Y)
+            .ThenBy(i => i.X)
+            .ToList();
+
+        var result = new Dictionary<PlaceholderPlan, PlaceholderPlan>();
+
+        bool SameLine(int a, int b) =>
+            SameDirection(items[a].Ph.Angle, items[b].Ph.Angle)
+            && Math.Abs(items[a].Y - items[b].Y) < 0.5 * items[a].Ph.Size;
+
+        // Where the text after a placeholder starts: kept text, or the next placeholder.
+        double Next(int a) =>
+            a + 1 < items.Count && SameLine(a, a + 1) && items[a + 1].X > items[a].X
+                ? Math.Min(items[a].Kept, items[a + 1].X)
+                : items[a].Kept;
+
+        // A gap wider than this after a value separates columns (the reader: 2.5).
+        const double WordSpace = 2.0;
+        var k = 0;
+        while (k < items.Count)
+        {
+            // A run: the next placeholder follows on the same line after a word gap, with
+            // no kept text between them.
+            var run = new List<int> { k };
+            while (
+                k + 1 < items.Count
+                && SameLine(k, k + 1)
+                && items[k + 1].X > items[k].X
+                && items[k + 1].X < items[k].Kept
+                && items[k + 1].X - (items[k].X + items[k].Ph.Width) <= WordSpace * items[k].Ph.Size
+            )
+            {
+                k++;
+                run.Add(k);
+            }
+
+            k++;
+            var last = items[run[^1]];
+            var size = items[run[0]].Ph.Size;
+            var next = Next(run[^1]);
+            var valueEnd = last.X + last.Ph.Width;
+            // Up to the next word; before a column gap, only so far that it stays one.
+            var columnMargin = (PdfTextReader.ColumnGap + 0.5) * size;
+            var end =
+                next - valueEnd > WordSpace * size ? next - columnMargin : next - (Gap * size);
+            end = Math.Max(Math.Min(end, last.Barrier - columnMargin), valueEnd);
+
+            // Natural layout: each at its value (or after the previous one), stretched over
+            // its value if shorter.
+            var widths = run.Select(i =>
+                {
+                    var ph = items[i].Ph;
+                    return ph.Natural <= 0 || ph.Natural >= ph.Width ? ph.Natural : ph.Width;
+                })
+                .ToList();
+            var positions = new List<double>();
+            var cursor = double.NegativeInfinity;
+            for (var j = 0; j < run.Count; j++)
+            {
+                var x = Math.Max(items[run[j]].X, cursor);
+                positions.Add(x);
+                cursor = x + widths[j] + (Gap * items[run[j]].Ph.Size);
+            }
+
+            var factor = 1.0;
+            if (positions[^1] + widths[^1] > end)
+            {
+                // Packed from the start of the run, all compressed alike.
+                var gaps = Gap * size * (run.Count - 1);
+                var natural = run.Sum(i => items[i].Ph.Natural);
+                factor =
+                    natural <= 0 ? 1 : Math.Max(0.01, (end - items[run[0]].X - gaps) / natural);
+                cursor = items[run[0]].X;
+                for (var j = 0; j < run.Count; j++)
+                {
+                    widths[j] = items[run[j]].Ph.Natural * factor;
+                    positions[j] = cursor;
+                    cursor += widths[j] + (Gap * size);
                 }
             }
 
-            foreach (var other in plan.Placeholders)
+            for (var j = 0; j < run.Count; j++)
             {
-                if (ReferenceEquals(other, ph) || !SameDirection(other.Angle))
+                var item = items[run[j]];
+                var ph = item.Ph;
+                var scale = ph.Natural <= 0 ? 100 : widths[j] / ph.Natural * 100;
+                var fontSize = ph.Size;
+                if (scale < MinScale)
                 {
-                    continue;
+                    fontSize = ph.Size * scale / MinScale;
+                    scale = MinScale;
                 }
 
-                var (ox, oy) = frame.ToFrame(other.X, other.Y);
-                if (OnLine(oy) && ox > x0)
-                {
-                    next = Math.Min(next, ox);
-                }
+                var (px, py) = item.Frame.ToPage(positions[j], item.Y);
+                result[ph] = ph with { X = px, Y = py, Scale = scale, FontSize = fontSize };
             }
+        }
 
-            // Keep a gap that every reader sees as a space between words.
-            var room = next - x0 - (0.3 * ph.Size);
-            plan.Placeholders[k] = ph with { Room = Math.Max(ph.Width, room) };
+        for (var i = 0; i < plan.Placeholders.Count; i++)
+        {
+            plan.Placeholders[i] = result[plan.Placeholders[i]];
         }
     }
 
@@ -315,7 +503,20 @@ public static class PdfAnonymizer
         return areas.Any(a =>
             a.Contains(cx, cy)
             && Math.Abs(Math.IEEERemainder(angle - a.Angle, 2 * Math.PI)) < 10 * Math.PI / 180
+            && OnTheLineOf(l, a)
         );
+    }
+
+    /// <summary>
+    /// The letter stands on the line of the area: its baseline is in the lower half of the
+    /// area (which reaches from below the descenders to above the ascenders). With tight
+    /// line spacing, the area also covers the bottom of the line above, e.g. the center of
+    /// a "." there, which must stay.
+    /// </summary>
+    private static bool OnTheLineOf(Letter l, PdfArea area)
+    {
+        var (_, baseline) = area.ToFrame(l.StartBaseLine.X, l.StartBaseLine.Y);
+        return baseline >= area.Y0 && baseline <= (area.Y0 + area.Y1) / 2;
     }
 
     private static double Size(Letter l) =>
@@ -543,46 +744,10 @@ public static class PdfAnonymizer
         PdfMatrix displayToUser
     )
     {
-        // Placeholders are ASCII; anything else is replaced, never written raw.
-        var ascii = new string(
-            ph.Text.Select(c => c is >= ' ' and < (char)127 ? c : '?').ToArray()
-        );
-        // Fit the placeholder: it may use the room after the value (see MeasureRoom). If it
-        // is narrower than the value, stretch it a little and spread its letters a little,
-        // but never so much that a reader would see gaps between its letters. If it is
-        // wider than the room, compress it, and if that is not enough, make it smaller: an
-        // overlap with the next word would garble the text for every reader.
-        const double MinScale = 60;
-        var size = ph.Size;
-        var natural = HelveticaWidth(ascii) / 1000 * size;
-        double scale;
-        if (natural <= 0 || ph.Width <= 0)
-        {
-            scale = 100;
-        }
-        else if (natural <= ph.Width)
-        {
-            scale = Math.Min(ph.Width / natural * 100, 120);
-        }
-        else if (natural <= ph.Room)
-        {
-            scale = 100;
-        }
-        else if (natural * MinScale / 100 <= ph.Room)
-        {
-            scale = ph.Room / natural * 100;
-        }
-        else
-        {
-            scale = MinScale;
-            size = ph.Size * ph.Room / (natural * MinScale / 100);
-            natural = HelveticaWidth(ascii) / 1000 * size;
-        }
-
-        var spacing =
-            ascii.Length == 0 || natural * scale / 100 >= ph.Width
-                ? 0
-                : Math.Clamp((ph.Width - (natural * scale / 100)) / ascii.Length, 0, 0.08 * size);
+        // Laid out by Layout: position, horizontal scale and size.
+        var ascii = ph.Ascii;
+        var size = ph.FontSize > 0 ? ph.FontSize : ph.Size;
+        var scale = ph.Scale;
         // The text matrix in the displayed frame, then into user space (where the content
         // stream draws), so that the placeholder appears where the value was.
         var tm = new PdfMatrix(
@@ -599,7 +764,7 @@ public static class PdfAnonymizer
             .Replace(")", "\\)", StringComparison.Ordinal);
         var s = string.Create(
             CultureInfo.InvariantCulture,
-            $"q BT /{fontName} {N(size)} Tf {N(scale)} Tz 0 Tr {N(spacing * 100 / scale)} Tc 0 Tw 0 Ts 0 g {N(tm.A)} {N(tm.B)} {N(tm.C)} {N(tm.D)} {N(tm.E)} {N(tm.F)} Tm ({escaped}) Tj ET Q\n"
+            $"q BT /{fontName} {N(size)} Tf {N(scale)} Tz 0 Tr 0 Tc 0 Tw 0 Ts 0 g {N(tm.A)} {N(tm.B)} {N(tm.C)} {N(tm.D)} {N(tm.E)} {N(tm.F)} Tm ({escaped}) Tj ET Q\n"
         );
         content.Write(Encoding.ASCII.GetBytes(s));
     }

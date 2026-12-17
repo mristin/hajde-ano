@@ -401,6 +401,50 @@ public sealed class ConcurrencyTests : IDisposable
     }
 
     [Fact]
+    public async Task Detecting_again_asks_first_and_keeps_the_review_when_cancelled()
+    {
+        using var session = HeadlessUnitTestSession.StartNew(typeof(TestAppBuilder));
+        await session.Dispatch(
+            async () =>
+            {
+                using var f = await CaseAsync();
+                f.Extractor.Release();
+                var input = f.Input;
+                var review = f.Review;
+                await input.DetectCommand.ExecuteAsync(null);
+                var group = review.Groups[0];
+                group.IsKept = true;
+                Assert.True(review.HasUnexportedDecisions);
+
+                // Asks, and says that the decision would be lost; cancelling keeps it.
+                await input.DetectCommand.ExecuteAsync(null);
+                Assert.True(input.IsConfirming);
+                Assert.Contains("lost", input.ConfirmQuestion, StringComparison.Ordinal);
+                Assert.False(input.IsBusy);
+                input.CancelConfirmCommand.Execute(null);
+                Assert.Same(group, review.Groups[0]);
+                Assert.True(group.IsKept);
+
+                // Confirmed: a new review, without the decision.
+                await input.DetectCommand.ExecuteAsync(null);
+                await input.ConfirmCommand.ExecuteAsync(null);
+                Assert.NotSame(group, review.Groups[0]);
+                Assert.DoesNotContain(review.Groups, g => g.IsKept);
+                Assert.False(review.HasUnexportedDecisions);
+
+                // After an export nothing is lost, and the question says so.
+                review.Confirmed = true;
+                await review.CopyCommand.ExecuteAsync(null);
+                await input.DetectCommand.ExecuteAsync(null);
+                Assert.DoesNotContain("lost", input.ConfirmQuestion, StringComparison.Ordinal);
+                input.CancelConfirmCommand.Execute(null);
+                return true;
+            },
+            CancellationToken.None
+        );
+    }
+
+    [Fact]
     public async Task Deleting_the_case_while_the_anonymized_pdf_is_made_shows_nothing_of_it()
     {
         using var session = HeadlessUnitTestSession.StartNew(typeof(TestAppBuilder));

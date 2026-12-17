@@ -194,13 +194,63 @@ public sealed class PdfPreviewTests : IDisposable
                 Settle(window);
                 Assert.Same(group, review.SelectedGroup);
 
+                // Dragging over a word on the page (even not to its very end) selects the
+                // whole word in the text, shown on the page; "Anonymize selection" then
+                // anonymizes it like a detection.
+                var pdfText = review.SelectedDocument!.PdfText!;
+                // Fit the page into the column (zoomed, the word may be outside of it), and
+                // find the view again: scrolling may have given it another page.
+                review.PageZoom = ReviewViewModel.ZoomOptions[0];
+                Settle(window);
+                view = Pages(window, "OriginalPages")
+                    .Single(v => v.DataContext == original.Pages[2]);
+                zoom = view.Bounds.Width / original.Pages[2].Geometry.Width;
+                var word = pdfText.Text.IndexOf("bestreitet", StringComparison.Ordinal);
+                var quad = Assert.Single(pdfText.Quads(word, "bestreitet".Length));
+                var pixels = quad
+                    .Corners.Select(c => original.Pages[2].Geometry.ToPixel(c.X, c.Y))
+                    .ToList();
+                var midY = pixels.Average(c => c.Y) * zoom;
+                var from = view.TranslatePoint(
+                    new Point((pixels.Min(c => c.X) * zoom) + 2, midY),
+                    window
+                )!.Value;
+                var to = view.TranslatePoint(
+                    new Point((pixels.Max(c => c.X) * zoom) - 2, midY),
+                    window
+                )!.Value;
+                window.MouseMove(from);
+                window.MouseDown(from, MouseButton.Left);
+                window.MouseMove(
+                    new Point((from.X + to.X) / 2, from.Y),
+                    RawInputModifiers.LeftMouseButton
+                );
+                window.MouseMove(to, RawInputModifiers.LeftMouseButton);
+                window.MouseUp(to, MouseButton.Left);
+                Settle(window);
+                Assert.Equal(word, review.SelectionStart);
+                Assert.Equal(word + "bestreitet".Length, review.SelectionEnd);
+                Assert.Single(original.Pages[2].Selection);
+                // A drag over a mark does not select its entity.
+                Assert.Same(group, review.SelectedGroup);
+
+                review.AnonymizeSelectionCommand.Execute(null);
+                Assert.Empty(original.Pages[2].Selection);
+                Assert.Contains(review.Groups, g => g.Text == "bestreitet" && g.WillAnonymize);
+                await review.UpdateAnonymizedPdfAsync();
+                Assert.Null(review.AnonymizedPdfStatus);
+                Assert.Equal(2, review.AnonymizedPages!.Pages[2].Marks.Count(m => !m.IsCurrent));
+
                 // Keeping the name in clear updates the marks and the anonymized PDF.
                 group.RejectCommand.Execute(null);
-                Assert.Equal(SegmentKind.Rejected, original.Pages[2].Marks[0].Kind);
+                Assert.Equal(
+                    SegmentKind.Rejected,
+                    original.Pages[2].Marks.Single(m => m.Detection?.Text == Name).Kind
+                );
                 await review.UpdateAnonymizedPdfAsync();
-                Assert.DoesNotContain(review.AnonymizedPages!.Pages[2].Marks, m => !m.IsCurrent);
+                Assert.Single(review.AnonymizedPages!.Pages[2].Marks, m => !m.IsCurrent);
 
-                // The text view is still there, e.g. to select something by hand.
+                // The text view is still there.
                 review.ShowAsText = true;
                 Assert.True(review.ShowTextView);
                 Assert.False(review.ShowPdfPages);

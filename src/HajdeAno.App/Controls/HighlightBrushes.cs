@@ -29,6 +29,11 @@ public static class HighlightBrushes
         Color.FromArgb(0x77, 0xEF, 0x44, 0x44)
     );
 
+    /// <summary>Text selected on a page (to anonymize it by hand).</summary>
+    public static readonly IBrush Selection = new ImmutableSolidColorBrush(
+        Color.FromArgb(0x66, 0x60, 0xA5, 0xFA)
+    );
+
     /// <summary>Outline of the occurrence that was jumped to.</summary>
     public static readonly IPen Current = new ImmutablePen(
         new ImmutableSolidColorBrush(Color.FromRgb(0x1D, 0x4E, 0xD8)),

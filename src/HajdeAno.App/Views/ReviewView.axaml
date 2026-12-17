@@ -225,6 +225,15 @@
                         Content="Approve all"
                         Command="{Binding ApproveAllCommand}"
                         Padding="8,2"
+                        Margin="4,0,0,0"
+                    />
+                    <Button
+                        DockPanel.Dock="Right"
+                        Content="{Binding NextUndecidedLabel}"
+                        Command="{Binding NextUndecidedCommand}"
+                        Classes="accent"
+                        Padding="8,2"
+                        ToolTip.Tip="Go to the next entity that still needs your decision (orange) and show it in the text"
                     />
                     <TextBlock Classes="h2" Text="Detected entities" VerticalAlignment="Center" />
                 </DockPanel>

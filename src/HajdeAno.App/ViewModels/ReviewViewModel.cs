@@ -235,6 +235,12 @@ public sealed partial class ReviewViewModel(WorkspaceViewModel workspace) : View
     /// <summary>Whether the decisions of this review were saved to the case already.</summary>
     private bool _committed;
 
+    /// <summary>
+    /// Decisions were made since the review was loaded or last exported: they reach the
+    /// case only on export, so a new detection would lose them.
+    /// </summary>
+    public bool HasUnexportedDecisions { get; private set; }
+
     public WorkspaceViewModel Workspace => workspace;
 
     public ObservableCollection<ReviewDocumentViewModel> Documents { get; } = [];
@@ -351,6 +357,41 @@ public sealed partial class ReviewViewModel(WorkspaceViewModel workspace) : View
     private int _pdfVersion;
     private DispatcherTimer? _pdfTimer;
 
+    /// <summary>
+    /// Text was selected on a page: select it, extended to whole words (dragging over a
+    /// small page is not precise, and a part of a word is hardly ever what is meant), without
+    /// spaces at the ends.
+    /// </summary>
+    private void SelectOnPage(int start, int end)
+    {
+        static bool InWord(char c) => char.IsLetterOrDigit(c);
+
+        while (start > 0 && start < Text.Length && InWord(Text[start]) && InWord(Text[start - 1]))
+        {
+            start--;
+        }
+
+        while (end < Text.Length && end > 0 && InWord(Text[end - 1]) && InWord(Text[end]))
+        {
+            end++;
+        }
+
+        while (start < end && char.IsWhiteSpace(Text[start]))
+        {
+            start++;
+        }
+
+        while (end > start && char.IsWhiteSpace(Text[end - 1]))
+        {
+            end--;
+        }
+
+        SelectionStart = start;
+        SelectionEnd = end;
+        Message =
+            end > start ? "Choose the category below and click \"Anonymize selection\"." : null;
+    }
+
     private PdfPagesViewModel? OpenPages(ReviewDocumentViewModel? document)
     {
         if (document?.Pdf is not { } pdf)
@@ -364,6 +405,16 @@ public sealed partial class ReviewViewModel(WorkspaceViewModel workspace) : View
             {
                 document.Pages = PdfPagesViewModel.Open(pdf);
                 document.Pages.MarkClicked = mark => ShowDetection(mark.Detection);
+                if (document.PdfText is { } pdfText && pdfText.Text == document.Text)
+                {
+                    // Text selected on the pages is the selection to anonymize by hand.
+                    document.Pages.Text = pdfText;
+                    document.Pages.Selected = (start, end) =>
+                    {
+                        SelectOnPage(start, end);
+                        document.Pages.ShowSelection(SelectionStart, SelectionEnd);
+                    };
+                }
             }
             catch (InvalidDataException e)
             {
@@ -648,10 +699,34 @@ public sealed partial class ReviewViewModel(WorkspaceViewModel workspace) : View
     [NotifyCanExecuteChangedFor(
         nameof(CopyCommand),
         nameof(SavePdfCommand),
-        nameof(SaveAllCommand)
+        nameof(SaveAllCommand),
+        nameof(NextUndecidedCommand)
     )]
-    [NotifyPropertyChangedFor(nameof(ReviewSummary))]
+    [NotifyPropertyChangedFor(nameof(ReviewSummary), nameof(NextUndecidedLabel))]
     private int _pendingCount;
+
+    public string NextUndecidedLabel => $"Next to decide ({PendingCount}) ›";
+
+    private bool HasUndecided() => PendingCount > 0;
+
+    /// <summary>
+    /// Select the next entity that still needs a decision, after the selected one in the
+    /// list (wrapping around), and show its first occurrence.
+    /// </summary>
+    [RelayCommand(CanExecute = nameof(HasUndecided))]
+    private void NextUndecided()
+    {
+        var start = SelectedGroup is { } selected ? Groups.IndexOf(selected) : -1;
+        for (var i = 1; i <= Groups.Count; i++)
+        {
+            var group = Groups[(start + i + Groups.Count) % Groups.Count];
+            if (group.IsPendingReview)
+            {
+                group.ShowFirstCommand.Execute(null);
+                return;
+            }
+        }
+    }
 
     [ObservableProperty]
     private string? _message;
@@ -727,6 +802,7 @@ public sealed partial class ReviewViewModel(WorkspaceViewModel workspace) : View
         _preexisting = preexisting;
         _options = options;
         _committed = false;
+        HasUnexportedDecisions = false;
         SelectedDocument = null;
         foreach (var d in Documents.Except(documents))
         {
@@ -869,6 +945,7 @@ public sealed partial class ReviewViewModel(WorkspaceViewModel workspace) : View
     /// </summary>
     internal void ShowOccurrence(DetectionGroupViewModel group, bool first, int step)
     {
+        SelectedDocument?.Pages?.ShowSelection(0, 0);
         var ordered = group
             .Occurrences.Select(o =>
                 (o.Document, o.Detection, Index: Documents.IndexOf(o.Document))
@@ -956,6 +1033,7 @@ public sealed partial class ReviewViewModel(WorkspaceViewModel workspace) : View
 
     internal void SetStatus(DetectionGroupViewModel group, ReviewStatus status)
     {
+        HasUnexportedDecisions = true;
         foreach (var d in group.Detections)
         {
             d.Status = status;
@@ -967,6 +1045,7 @@ public sealed partial class ReviewViewModel(WorkspaceViewModel workspace) : View
 
     internal void ChangeCategory(DetectionGroupViewModel group, Category category)
     {
+        HasUnexportedDecisions = true;
         if (_working is null)
         {
             return;
@@ -995,6 +1074,7 @@ public sealed partial class ReviewViewModel(WorkspaceViewModel workspace) : View
     [RelayCommand]
     private void ApproveAll()
     {
+        HasUnexportedDecisions = true;
         foreach (var d in AllDetections.Where(d => d.Status == ReviewStatus.Pending))
         {
             d.Status = ReviewStatus.Approved;
@@ -1006,6 +1086,7 @@ public sealed partial class ReviewViewModel(WorkspaceViewModel workspace) : View
     [RelayCommand]
     private void AnonymizeSelection()
     {
+        HasUnexportedDecisions = true;
         if (_working is null)
         {
             return;
@@ -1052,6 +1133,7 @@ public sealed partial class ReviewViewModel(WorkspaceViewModel workspace) : View
         }
 
         Message = null;
+        selected.Pages?.ShowSelection(0, 0);
         Rebuild();
     }
 
@@ -1096,6 +1178,8 @@ public sealed partial class ReviewViewModel(WorkspaceViewModel workspace) : View
             current.DocumentCount += Documents.Count;
             _committed = true;
         }
+
+        HasUnexportedDecisions = false;
 
         workspace.SaveCurrentCase();
         workspace.Entities.Reload();

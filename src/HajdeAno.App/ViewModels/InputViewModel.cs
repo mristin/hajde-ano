@@ -752,8 +752,27 @@ public sealed partial class InputViewModel : ViewModelBase, IDisposable
             || Documents.Any(d => d.IsPdf || !string.IsNullOrWhiteSpace(d.Document.Text))
         );
 
+    /// <summary>
+    /// Detect in all documents of the case. A review that is already there is replaced,
+    /// so ask first (decisions reach the case only when the text is exported).
+    /// </summary>
     [RelayCommand(CanExecute = nameof(CanDetect))]
-    private async Task DetectAsync()
+    private Task DetectAsync()
+    {
+        var review = _workspace.Review;
+        if (review.Documents.Count == 0)
+        {
+            return RunDetectionAsync();
+        }
+
+        ConfirmQuestion = review.HasUnexportedDecisions
+            ? "Detect again? The current review is replaced, and the decisions you made since the last export are lost (they are saved to the case only when you copy or save the anonymized text)."
+            : "Detect again? The current review is replaced by a new one (what you exported is saved in the case).";
+        _confirmedAction = RunDetectionAsync;
+        return Task.CompletedTask;
+    }
+
+    private async Task RunDetectionAsync()
     {
         var caseFile = _workspace.CurrentCase;
         if (caseFile is null)

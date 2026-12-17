@@ -719,8 +719,11 @@ span (from the character map) and, per line, the area they occupy. Then, per pag
    no embedding needed; placeholders are ASCII), the font size of the removed text. A
    placeholder is often longer than the value ("Mia" becomes "[PERSON_2_FIRST]"): it may
    use the space after the value up to the next text that stays on the line or the next
-   placeholder (less a word gap); if that is not enough, it is compressed horizontally
-   (down to 60 %) and then made smaller. It never overlaps other text: overlapping
+   placeholder (less a word gap), but never into the gutter before another column;
+   adjacent values share their room (placeholders one after another); a placeholder
+   shorter than its value is stretched over it (a gap would read as a space or a column
+   break); if the room is not enough, it is compressed horizontally (down to 60 %) and
+   then made smaller. It never overlaps other text: overlapping
    letters would garble the extracted text, and the check that every placeholder is in
    the output would refuse the file. A
    span that continues on another line gets its placeholder on the first line; the
@@ -781,7 +784,10 @@ The extracted text of a PDF is not stored; it is recomputed from the PDF.
   mark on a page shows its entity in the list. Entity cards use the colours of the marks
   (green: will be anonymized; orange: undecided; no fill: kept in clear); the decision is
   a pair of radio buttons, *Anonymize* and *Keep in clear*, neither chosen while it is
-  open.
+  open. *Next to decide* selects the next undecided entity after the selected one
+  (wrapping) and shows it. Text can be selected on the original pages by dragging (it
+  snaps to whole words) and anonymized like a selection in the text. Detecting again
+  replaces the review, so it asks first (decisions reach the case only on export).
 * While a detection runs, the documents of the case cannot change (no adding, removing,
   moving or typing; no switching or deleting the case): the detection works on the texts
   as they were when it started, and its result must match the case. Export after the confirmation: *Copy anonymized text* (the selected
