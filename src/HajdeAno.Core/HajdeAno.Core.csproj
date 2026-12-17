@@ -1,11 +1,17 @@
 <Project Sdk="Microsoft.NET.Sdk">
   <PropertyGroup>
     <RootNamespace>HajdeAno.Core</RootNamespace>
+    <!-- For the source-generated P/Invoke into PDFium (page previews). -->
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
   </PropertyGroup>
   <ItemGroup>
     <PackageReference Include="PdfPig" />
     <PackageReference Include="SkiaSharp" />
     <PackageReference Include="SkiaSharp.NativeAssets.Linux" />
+    <!-- PDFium (BSD-3-Clause; binaries Apache-2.0), without V8/JavaScript, to draw pages. -->
+    <PackageReference Include="bblanchon.PDFium.Linux" />
+    <PackageReference Include="bblanchon.PDFium.Win32" />
+    <PackageReference Include="bblanchon.PDFium.macOS" />
   </ItemGroup>
   <ItemGroup>
     <InternalsVisibleTo Include="HajdeAno.Core.Tests" />

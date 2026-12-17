@@ -8,12 +8,22 @@ namespace HajdeAno.Core.Documents;
 /// <param name="Page">The 1-based page number.</param>
 /// <param name="Letter">Index into <see cref="Page.Letters"/> of PdfPig.</param>
 /// <param name="Line">Index into <see cref="PdfText.Lines"/>.</param>
-public sealed record PdfGlyphRef(int Page, int Letter, int Line);
+/// <param name="X0">Start of the glyph along its line (in the frame of the line).</param>
+/// <param name="X1">End of the glyph along its line (in the frame of the line).</param>
+public sealed record PdfGlyphRef(int Page, int Letter, int Line, double X0 = 0, double X1 = 0);
 
 /// <summary>A reconstructed line of text of a PDF page.</summary>
 /// <param name="Page">The 1-based page number.</param>
 /// <param name="Angle">Direction of the baseline in radians (0 is left to right).</param>
-public sealed record PdfLine(int Page, double Angle);
+/// <param name="Bottom">Lower edge of the line (in its frame: page space rotated by -Angle).</param>
+/// <param name="Top">Upper edge of the line (in its frame).</param>
+public sealed record PdfLine(int Page, double Angle, double Bottom = 0, double Top = 0);
+
+/// <summary>
+/// A quadrilateral on a PDF page, in PDF user space (points, y up): where some text is.
+/// The corners go around: start of the baseline side, its end, then the upper side back.
+/// </summary>
+public sealed record PdfQuad(int Page, IReadOnlyList<(double X, double Y)> Corners);
 
 /// <summary>The text of a PDF, reconstructed from the positions of its glyphs.</summary>
 /// <remarks>
@@ -37,6 +47,55 @@ public sealed class PdfText
 
     /// <summary>Pages that contain images (1-based).</summary>
     public required IReadOnlyList<int> PagesWithImages { get; init; }
+
+    /// <summary>Per page (index 0 is page 1): from the frame of the glyphs to user space.</summary>
+    internal IReadOnlyList<Pdf.PdfMatrix> DisplayToUser { get; init; } = [];
+
+    /// <summary>
+    /// Where the characters <paramref name="start"/> to <paramref name="start"/> +
+    /// <paramref name="length"/> are on the pages: one quadrilateral per line they span.
+    /// Inserted spaces and line breaks have no place of their own.
+    /// </summary>
+    public IReadOnlyList<PdfQuad> Quads(int start, int length)
+    {
+        var end = Math.Min(Map.Count, start + length);
+        var extents = new Dictionary<int, (double X0, double X1)>();
+        var order = new List<int>();
+        for (var i = Math.Max(0, start); i < end; i++)
+        {
+            if (Map[i] is not { } glyph)
+            {
+                continue;
+            }
+
+            if (extents.TryGetValue(glyph.Line, out var e))
+            {
+                extents[glyph.Line] = (Math.Min(e.X0, glyph.X0), Math.Max(e.X1, glyph.X1));
+            }
+            else
+            {
+                extents[glyph.Line] = (glyph.X0, glyph.X1);
+                order.Add(glyph.Line);
+            }
+        }
+
+        var quads = new List<PdfQuad>(order.Count);
+        foreach (var index in order)
+        {
+            var line = Lines[index];
+            var (x0, x1) = extents[index];
+            var area = new Pdf.PdfArea(line.Page, line.Angle, x0, x1, line.Bottom, line.Top);
+            var toUser =
+                line.Page - 1 < DisplayToUser.Count
+                    ? DisplayToUser[line.Page - 1]
+                    : Pdf.PdfMatrix.Identity;
+            quads.Add(
+                new PdfQuad(line.Page, area.Corners().Select(c => toUser.Apply(c.X, c.Y)).ToList())
+            );
+        }
+
+        return quads;
+    }
 }
 
 /// <summary>
@@ -84,6 +143,7 @@ public static class PdfTextReader
         var lines = new List<PdfLine>();
         var withoutText = new List<int>();
         var withImages = new List<int>();
+        var displayToUser = new List<Pdf.PdfMatrix>();
 
         for (var number = 1; number <= document.NumberOfPages; number++)
         {
@@ -100,6 +160,7 @@ public static class PdfTextReader
                 );
             }
 
+            displayToUser.Add(Pdf.PdfMatrix.DisplayToUser(page));
             var hasImages = page.NumberOfImages > 0;
             if (hasImages)
             {
@@ -131,7 +192,7 @@ public static class PdfTextReader
                 }
 
                 var lineIndex = lines.Count;
-                lines.Add(new PdfLine(number, line.Angle));
+                lines.Add(new PdfLine(number, line.Angle, line.Bottom, line.Top));
                 Glyph? last = null;
                 foreach (var g in line.Glyphs)
                 {
@@ -143,7 +204,7 @@ public static class PdfTextReader
                     foreach (var c in g.Value)
                     {
                         text.Append(c);
-                        map.Add(new PdfGlyphRef(number, g.Index, lineIndex));
+                        map.Add(new PdfGlyphRef(number, g.Index, lineIndex, g.X0, g.X1));
                     }
 
                     last = g;
@@ -161,6 +222,7 @@ public static class PdfTextReader
             PageCount = document.NumberOfPages,
             PagesWithoutText = withoutText,
             PagesWithImages = withImages,
+            DisplayToUser = displayToUser,
         };
     }
 
