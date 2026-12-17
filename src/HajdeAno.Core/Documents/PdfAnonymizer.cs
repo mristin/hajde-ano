@@ -115,6 +115,12 @@ public static class PdfAnonymizer
         public List<PdfArea> EraseAreas { get; } = [];
 
         public List<PlaceholderPlan> Placeholders { get; } = [];
+
+        /// <summary>
+        /// The areas and placeholders are in the frame of PdfPig's letters (as displayed);
+        /// this maps them to user space, where content, images and text matrices live.
+        /// </summary>
+        public PdfMatrix DisplayToUser { get; set; } = PdfMatrix.Identity;
     }
 
     private static Dictionary<int, PagePlan> Plan(
@@ -155,7 +161,10 @@ public static class PdfAnonymizer
                 var page = GetPage(pageNumber);
                 var plan = plans.TryGetValue(pageNumber, out var p)
                     ? p
-                    : plans[pageNumber] = new PagePlan();
+                    : plans[pageNumber] = new PagePlan
+                    {
+                        DisplayToUser = PdfMatrix.DisplayToUser(page),
+                    };
                 var angle = text.Lines[line].Angle;
                 var frame = new PdfArea(pageNumber, angle, 0, 0, 0, 0);
 
@@ -343,7 +352,7 @@ public static class PdfAnonymizer
             resources = resources.With(NameToken.Font, fonts.With(fontName, font));
             foreach (var ph in plan.Placeholders)
             {
-                WritePlaceholder(content, ph, fontName);
+                WritePlaceholder(content, ph, fontName, plan.DisplayToUser);
             }
         }
 
@@ -458,7 +467,12 @@ public static class PdfAnonymizer
     internal static double HelveticaWidth(string text) =>
         text.Sum(c => HelveticaWidths.Value.GetValueOrDefault(c, 556));
 
-    private static void WritePlaceholder(MemoryStream content, PlaceholderPlan ph, string fontName)
+    private static void WritePlaceholder(
+        MemoryStream content,
+        PlaceholderPlan ph,
+        string fontName,
+        PdfMatrix displayToUser
+    )
     {
         // Placeholders are ASCII; anything else is replaced, never written raw.
         var ascii = new string(
@@ -474,15 +488,23 @@ public static class PdfAnonymizer
             ascii.Length == 0
                 ? 0
                 : Math.Clamp((ph.Width - (needed * scale / 100)) / ascii.Length, 0, 0.08 * ph.Size);
-        var cos = Math.Cos(ph.Angle);
-        var sin = Math.Sin(ph.Angle);
+        // The text matrix in the displayed frame, then into user space (where the content
+        // stream draws), so that the placeholder appears where the value was.
+        var tm = new PdfMatrix(
+            Math.Cos(ph.Angle),
+            Math.Sin(ph.Angle),
+            -Math.Sin(ph.Angle),
+            Math.Cos(ph.Angle),
+            ph.X,
+            ph.Y
+        ).Then(displayToUser);
         var escaped = ascii
             .Replace("\\", "\\\\", StringComparison.Ordinal)
             .Replace("(", "\\(", StringComparison.Ordinal)
             .Replace(")", "\\)", StringComparison.Ordinal);
         var s = string.Create(
             CultureInfo.InvariantCulture,
-            $"q BT /{fontName} {N(ph.Size)} Tf {N(scale)} Tz 0 Tr {N(spacing * 100 / scale)} Tc 0 Tw 0 Ts 0 g {N(cos)} {N(sin)} {N(-sin)} {N(cos)} {N(ph.X)} {N(ph.Y)} Tm ({escaped}) Tj ET Q\n"
+            $"q BT /{fontName} {N(ph.Size)} Tf {N(scale)} Tz 0 Tr {N(spacing * 100 / scale)} Tc 0 Tw 0 Ts 0 g {N(tm.A)} {N(tm.B)} {N(tm.C)} {N(tm.D)} {N(tm.E)} {N(tm.F)} Tm ({escaped}) Tj ET Q\n"
         );
         content.Write(Encoding.ASCII.GetBytes(s));
     }
@@ -923,7 +945,7 @@ public static class PdfAnonymizer
 
             foreach (var area in plan.EraseAreas)
             {
-                var points = area.Corners().Select(c => inverse.Apply(c.X, c.Y)).ToList();
+                var points = UserCorners(area).Select(c => inverse.Apply(c.X, c.Y)).ToList();
                 var x0 = (int)Math.Floor(points.Min(p => p.X) * width);
                 var x1 = (int)Math.Ceiling(points.Max(p => p.X) * width);
                 var y0 = (int)Math.Floor((1 - points.Max(p => p.Y)) * height);
@@ -1009,6 +1031,10 @@ public static class PdfAnonymizer
             }
         }
 
+        /// <summary>The corners of an area in user space (where images are placed).</summary>
+        private IEnumerable<(double X, double Y)> UserCorners(PdfArea area) =>
+            area.Corners().Select(c => plan.DisplayToUser.Apply(c.X, c.Y));
+
         private void CheckInlineImage(TextGraphicsState state)
         {
             if (plan.EraseAreas.Count == 0)
@@ -1023,7 +1049,7 @@ public static class PdfAnonymizer
             var (minY, maxY) = (corners.Min(c => c.Y), corners.Max(c => c.Y));
             foreach (var area in plan.EraseAreas)
             {
-                var a = area.Corners().ToList();
+                var a = UserCorners(area).ToList();
                 if (
                     a.Max(c => c.X) >= minX
                     && a.Min(c => c.X) <= maxX

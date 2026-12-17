@@ -313,11 +313,28 @@ public sealed class PdfAnonymizerTests
         Assert.Equal("Blumenthal und Blumenthal", text.Text);
     }
 
-    public static TheoryData<string> ScanKinds => ["flate", "jpeg", "bitonal"];
+    public static TheoryData<string, string> ScanKinds =>
+        new()
+        {
+            { "flate", "" },
+            { "jpeg", "" },
+            { "bitonal", "" },
+            // Scans are often turned with /Rotate, and cropped: positions read from the
+            // letters are as displayed, the images are placed in user space.
+            { "flate", "/Rotate 90" },
+            { "flate", "/Rotate 180" },
+            { "flate", "/Rotate 270" },
+            { "flate", "/CropBox [30 600 500 800]" },
+            { "bitonal", "/Rotate 90 /CropBox [30 600 500 800]" },
+            { "jpeg", "/Rotate 270 /CropBox [30 600 500 800]" },
+        };
 
     [Theory]
     [MemberData(nameof(ScanKinds))]
-    public void Erases_the_name_in_the_scanned_image_and_the_ocr_layer(string kind)
+    public void Erases_the_name_in_the_scanned_image_and_the_ocr_layer(
+        string kind,
+        string pageExtra
+    )
     {
         const double Size = 14;
         var words = new List<(string, double, double)>
@@ -328,7 +345,7 @@ public sealed class PdfAnonymizerTests
             ("Betreibung", 72, 650),
             ("2024-118734", 160, 650),
         };
-        var pdf = Scan(words, Size, kind);
+        var pdf = Scan(words, Size, kind, pageExtra);
         Assert.Equal(
             "Frau Zora Blumenthal\n\nBetreibung 2024-118734",
             PdfTextReader.Read(pdf).Text
@@ -341,6 +358,12 @@ public sealed class PdfAnonymizerTests
         AssertPlaceholder(output, "[PERSON_1]");
         AssertPlaceholder(output, "[CASE_ID_1]");
         Assert.Equal("Frau [PERSON_1]\n\nBetreibung [CASE_ID_1]", PdfTextReader.Read(output).Text);
+
+        // The placeholder starts where the name started, as the page is displayed.
+        var zora = Assert.Single(Letters(pdf), l => l.Value == "Z");
+        var bracket = Letters(output).First(l => l.Value == "[");
+        Assert.InRange(bracket.StartBaseLine.X - zora.StartBaseLine.X, -1, 1);
+        Assert.InRange(bracket.StartBaseLine.Y - zora.StartBaseLine.Y, -1, 1);
 
         // The placeholders are visible (the pixels underneath are gone).
         Assert.All(Letters(output).Where(l => l.Value == "["), l =>

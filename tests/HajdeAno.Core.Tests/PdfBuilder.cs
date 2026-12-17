@@ -158,7 +158,8 @@ internal sealed partial class PdfBuilder
     public static byte[] Scan(
         IReadOnlyList<(string Word, double X, double Y)> words,
         double size,
-        string imageKind = "flate"
+        string imageKind = "flate",
+        string pageExtra = ""
     )
     {
         const int Dpi = 100;
@@ -202,7 +203,7 @@ internal sealed partial class PdfBuilder
         content.Append("ET\n");
         var contents = b.Stream("", content.ToString(), flate: true);
         var page = b.Object(
-            $"<< /Type /Page /Parent {pagesObj} 0 R /MediaBox [0 0 {Width} {Height}] /Resources << /Font << /F1 {font} 0 R >> /XObject << /Im1 {image} 0 R >> >> /Contents {contents} 0 R >>"
+            $"<< /Type /Page /Parent {pagesObj} 0 R /MediaBox [0 0 {Width} {Height}] /Resources << /Font << /F1 {font} 0 R >> /XObject << /Im1 {image} 0 R >> >> /Contents {contents} 0 R {pageExtra} >>"
         );
         b.Set(pagesObj, $"<< /Type /Pages /Kids [{page} 0 R] /Count 1 >>");
         b.Set(catalog, $"<< /Type /Catalog /Pages {pagesObj} 0 R >>");

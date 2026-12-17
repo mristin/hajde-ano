@@ -12,6 +12,26 @@ internal readonly record struct PdfMatrix(
 {
     public static readonly PdfMatrix Identity = new(1, 0, 0, 1, 0, 0);
 
+    /// <summary>
+    /// From the coordinates PdfPig reports for letters to PDF user space. PdfPig gives
+    /// positions as the page is displayed: relative to the lower left corner of the crop
+    /// box and turned by /Rotate (y up). Content streams, images and PDFium work in user
+    /// space, so areas found on the letters must go through this before they meet them.
+    /// </summary>
+    public static PdfMatrix DisplayToUser(UglyToad.PdfPig.Content.Page page)
+    {
+        var crop = page.CropBox.Bounds;
+        var (cx, cy, w, h) = (crop.Left, crop.Bottom, crop.Width, crop.Height);
+        var rotation = ((page.Rotation.Value % 360) + 360) % 360;
+        return rotation switch
+        {
+            90 => new PdfMatrix(0, 1, -1, 0, w + cx, cy),
+            180 => new PdfMatrix(-1, 0, 0, -1, w + cx, h + cy),
+            270 => new PdfMatrix(0, -1, 1, 0, cx, h + cy),
+            _ => new PdfMatrix(1, 0, 0, 1, cx, cy),
+        };
+    }
+
     public static PdfMatrix FromArray(IReadOnlyList<double> v) =>
         v.Count == 6 ? new PdfMatrix(v[0], v[1], v[2], v[3], v[4], v[5]) : Identity;
 
