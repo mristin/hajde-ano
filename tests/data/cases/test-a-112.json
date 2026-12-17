@@ -1,0 +1,239 @@
+{
+  "name": "test-a-112",
+  "description": "Cook collects final pay via debt collection based on a signed acknowledgment of debt, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "Fallverlauf Fatos Kurteshi, Koch, Restaurant Gleis 9 in Oerlikon (Gleisneun Gastro AG)\n\n30.06.2025 – Austritt. Offen: anteiliger 13. Monatslohn und neun Ferientage, zusammen CHF 3'842.70.\n14.07.2025 – Treffen mit dem Geschäftsführer, Herrn Pius Inderbitzin. Er unterschreibt eine Schuldanerkennung über CHF 3'842.70, zahlbar bis 31.08.2025.\n05.09.2025 – Keine Zahlung. Betreibungsbegehren beim Betreibungsamt Zürich 11.\n19.09.2025 – Rechtsvorschlag gegen den Zahlungsbefehl in der Betreibung Nr. 88171.\n02.10.2025 – Gesuch um provisorische Rechtsöffnung beim Bezirksgericht Zürich, gestützt auf die Schuldanerkennung.\n11.11.2025 – Provisorische Rechtsöffnung erteilt (Geschäfts-Nr. EB251203). Inderbitzin hat keine Aberkennungsklage erhoben.\n25.11.2025 – Fortsetzungsbegehren gestellt.\n\nHerr Kurteshi (kosovarischer Staatsangehöriger) arbeitet inzwischen in Wallisellen und möchte über jeden Schritt per SMS informiert werden."
+  ],
+  "expected": [
+    {
+      "text": "Fatos Kurteshi",
+      "type": "PERSON"
+    },
+    {
+      "text": "Restaurant Gleis 9",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Oerlikon",
+      "type": "CITY"
+    },
+    {
+      "text": "Gleisneun Gastro AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "30.06.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 3'842.70",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "14.07.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Pius Inderbitzin",
+      "type": "PERSON"
+    },
+    {
+      "text": "31.08.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "05.09.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Betreibungsamt Zürich 11",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "19.09.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "88171",
+      "type": "DEBT_COLLECTION_REF"
+    },
+    {
+      "text": "02.10.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Bezirksgericht Zürich",
+      "type": "COURT"
+    },
+    {
+      "text": "11.11.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "EB251203",
+      "type": "CASE_NUMBER"
+    },
+    {
+      "text": "Inderbitzin",
+      "type": "PERSON"
+    },
+    {
+      "text": "25.11.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Kurteshi",
+      "type": "PERSON"
+    },
+    {
+      "text": "kosovarischer",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Wallisellen",
+      "type": "CITY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 12,
+        "end": 26,
+        "text": "Fatos Kurteshi",
+        "type": "PERSON"
+      },
+      {
+        "start": 34,
+        "end": 52,
+        "text": "Restaurant Gleis 9",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 56,
+        "end": 64,
+        "text": "Oerlikon",
+        "type": "CITY"
+      },
+      {
+        "start": 66,
+        "end": 85,
+        "text": "Gleisneun Gastro AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 88,
+        "end": 98,
+        "text": "30.06.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 174,
+        "end": 186,
+        "text": "CHF 3'842.70",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 188,
+        "end": 198,
+        "text": "14.07.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 240,
+        "end": 256,
+        "text": "Pius Inderbitzin",
+        "type": "PERSON"
+      },
+      {
+        "start": 303,
+        "end": 315,
+        "text": "CHF 3'842.70",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 329,
+        "end": 339,
+        "text": "31.08.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 341,
+        "end": 351,
+        "text": "05.09.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 394,
+        "end": 418,
+        "text": "Betreibungsamt Zürich 11",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 420,
+        "end": 430,
+        "text": "19.09.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 496,
+        "end": 501,
+        "text": "88171",
+        "type": "DEBT_COLLECTION_REF"
+      },
+      {
+        "start": 503,
+        "end": 513,
+        "text": "02.10.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 559,
+        "end": 580,
+        "text": "Bezirksgericht Zürich",
+        "type": "COURT"
+      },
+      {
+        "start": 618,
+        "end": 628,
+        "text": "11.11.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 682,
+        "end": 690,
+        "text": "EB251203",
+        "type": "CASE_NUMBER"
+      },
+      {
+        "start": 693,
+        "end": 704,
+        "text": "Inderbitzin",
+        "type": "PERSON"
+      },
+      {
+        "start": 742,
+        "end": 752,
+        "text": "25.11.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 792,
+        "end": 800,
+        "text": "Kurteshi",
+        "type": "PERSON"
+      },
+      {
+        "start": 802,
+        "end": 815,
+        "text": "kosovarischer",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 858,
+        "end": 869,
+        "text": "Wallisellen",
+        "type": "CITY"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "name": "train-es-0918-ch",
+  "description": "Very short SMS from client about social assistance payment delay, Spanish. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "Hola Sr. Pfister, aqui Jhonatan Rios. Hoy es 5 y todavia no llego la plata del Sozialamt Thun, mañana me cobran el alquiler 1'190 francos. Que hago??"
+  ],
+  "expected": [
+    {
+      "text": "Pfister",
+      "type": "PERSON"
+    },
+    {
+      "text": "Jhonatan Rios",
+      "type": "PERSON"
+    },
+    {
+      "text": "Sozialamt Thun",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "1'190 francos",
+      "type": "AMOUNT"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 9,
+        "end": 16,
+        "text": "Pfister",
+        "type": "PERSON"
+      },
+      {
+        "start": 23,
+        "end": 36,
+        "text": "Jhonatan Rios",
+        "type": "PERSON"
+      },
+      {
+        "start": 79,
+        "end": 93,
+        "text": "Sozialamt Thun",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 124,
+        "end": 137,
+        "text": "1'190 francos",
+        "type": "AMOUNT"
+      }
+    ]
+  ]
+}

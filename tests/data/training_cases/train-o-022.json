@@ -1,0 +1,175 @@
+{
+  "name": "train-o-022",
+  "description": "Three documents: eviction threat, worker's reply in broken German, counsellor note, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "Herr Wojciechowski\n\nIhre Anstellung als Abwäscher endet am 15.03.2025. Das Zimmer Nr. 4 im Personalhaus ist bis zu diesem Datum zu räumen. Andernfalls wird ein Ausweisungsverfahren eingeleitet und die Kosten werden Ihnen belastet.\n\nRestaurant Bergsonne, Wengen\nT. Feuz",
+    "Sehr geehrte Herr Feuz\n\nich habe bekommen ihre brief. Ich habe kein wohnung bis 15 märz, das ist unmöglich in Wengen. Ich bitte bis ende april bleiben, ich zahle miete Fr. 450.- wie immer. Bitte antworten.\n\nGrzegorz Wojciechowski",
+    "Notiz Beratungsstelle Berner Oberland, 10.03.2025: Zimmerbenutzung im Arbeitsvertrag geregelt, kein separater Mietvertrag. Gute Chancen auf gütliche Lösung bis 30.04.2025. Telefon mit Herrn Thomas Feuz am 11.03.2025 vereinbart. Klient: 079 352 07 64."
+  ],
+  "expected": [
+    {
+      "text": "Wojciechowski",
+      "type": "PERSON"
+    },
+    {
+      "text": "15.03.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Restaurant Bergsonne",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Wengen",
+      "type": "CITY"
+    },
+    {
+      "text": "T. Feuz",
+      "type": "PERSON"
+    },
+    {
+      "text": "Feuz",
+      "type": "PERSON"
+    },
+    {
+      "text": "15 märz",
+      "type": "DATE"
+    },
+    {
+      "text": "Fr. 450.-",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Grzegorz Wojciechowski",
+      "type": "PERSON"
+    },
+    {
+      "text": "Beratungsstelle Berner Oberland",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "10.03.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "30.04.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Thomas Feuz",
+      "type": "PERSON"
+    },
+    {
+      "text": "11.03.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "079 352 07 64",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 5,
+        "end": 18,
+        "text": "Wojciechowski",
+        "type": "PERSON"
+      },
+      {
+        "start": 59,
+        "end": 69,
+        "text": "15.03.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 232,
+        "end": 252,
+        "text": "Restaurant Bergsonne",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 254,
+        "end": 260,
+        "text": "Wengen",
+        "type": "CITY"
+      },
+      {
+        "start": 261,
+        "end": 268,
+        "text": "T. Feuz",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 18,
+        "end": 22,
+        "text": "Feuz",
+        "type": "PERSON"
+      },
+      {
+        "start": 80,
+        "end": 87,
+        "text": "15 märz",
+        "type": "DATE"
+      },
+      {
+        "start": 110,
+        "end": 116,
+        "text": "Wengen",
+        "type": "CITY"
+      },
+      {
+        "start": 168,
+        "end": 177,
+        "text": "Fr. 450.-",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 207,
+        "end": 229,
+        "text": "Grzegorz Wojciechowski",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 6,
+        "end": 37,
+        "text": "Beratungsstelle Berner Oberland",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 39,
+        "end": 49,
+        "text": "10.03.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 160,
+        "end": 170,
+        "text": "30.04.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 190,
+        "end": 201,
+        "text": "Thomas Feuz",
+        "type": "PERSON"
+      },
+      {
+        "start": 205,
+        "end": 215,
+        "text": "11.03.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 236,
+        "end": 249,
+        "text": "079 352 07 64",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

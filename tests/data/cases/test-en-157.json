@@ -1,0 +1,93 @@
+{
+  "name": "test-en-157",
+  "description": "Voice message transcript, driver locked out of company room, English, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "Transcript of voice message, received 18.03.2025, 22:41\n\n\"Hello, this is Gurpreet, Gurpreet Sandhu, I am the driver from Zollfrei Transport in Pratteln. I came back from the tour to Genève and my key does not work anymore, they changed the lock of my room. All my things are inside, my passport also. My boss Mister Wyss says I am not working there anymore so I have no room. Nobody told me before. I am sleeping in the truck tonight. Please call me back, 076 551 08 47. Thank you.\""
+  ],
+  "expected": [
+    {
+      "text": "18.03.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Gurpreet",
+      "type": "PERSON"
+    },
+    {
+      "text": "Gurpreet Sandhu",
+      "type": "PERSON"
+    },
+    {
+      "text": "Zollfrei Transport",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Pratteln",
+      "type": "CITY"
+    },
+    {
+      "text": "Genève",
+      "type": "CITY"
+    },
+    {
+      "text": "Wyss",
+      "type": "PERSON"
+    },
+    {
+      "text": "076 551 08 47",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 38,
+        "end": 48,
+        "text": "18.03.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 73,
+        "end": 81,
+        "text": "Gurpreet",
+        "type": "PERSON"
+      },
+      {
+        "start": 83,
+        "end": 98,
+        "text": "Gurpreet Sandhu",
+        "type": "PERSON"
+      },
+      {
+        "start": 121,
+        "end": 139,
+        "text": "Zollfrei Transport",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 143,
+        "end": 151,
+        "text": "Pratteln",
+        "type": "CITY"
+      },
+      {
+        "start": 182,
+        "end": 188,
+        "text": "Genève",
+        "type": "CITY"
+      },
+      {
+        "start": 316,
+        "end": 320,
+        "text": "Wyss",
+        "type": "PERSON"
+      },
+      {
+        "start": 456,
+        "end": 469,
+        "text": "076 551 08 47",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

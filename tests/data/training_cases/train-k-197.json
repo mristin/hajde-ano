@@ -1,0 +1,145 @@
+{
+  "name": "train-k-197",
+  "description": "Apprentice logistician dismissed by WhatsApp after oversleeping, boss's message and union note, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "[03.03.2026 05:48] Dario: guete morge Herr Schürch, han verschlofe sorry, bin um 7 da",
+    "[03.03.2026 06:02] Ruedi Schürch: Das isch s 3. Mal. Du chunsch nüm. Lehrvertrag isch ufglöst. Schlüssel und Badge bringsch hüt zrugg is Lager Hinwil.",
+    "Notiz Syna Zürcher Oberland, 05.03.2026: Dario Pellandini-Huber, 16, Logistiker EFZ, 1. Lj., Oberland Paketlogistik AG. Fristlose Auflösung per WhatsApp, vorher keine schriftliche Verwarnung (laut ihm nur mündlich). Mutter, Frau Ursula Huber, kommt mit. Prüfen: wichtiger Grund? Meldung ans MBA. Lohn März CHF 790.– zurückfordern."
+  ],
+  "expected": [
+    {
+      "text": "03.03.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Dario",
+      "type": "PERSON"
+    },
+    {
+      "text": "Schürch",
+      "type": "PERSON"
+    },
+    {
+      "text": "Ruedi Schürch",
+      "type": "PERSON"
+    },
+    {
+      "text": "Hinwil",
+      "type": "CITY"
+    },
+    {
+      "text": "Syna Zürcher Oberland",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "05.03.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Dario Pellandini-Huber",
+      "type": "PERSON"
+    },
+    {
+      "text": "Oberland Paketlogistik AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Ursula Huber",
+      "type": "PERSON"
+    },
+    {
+      "text": "MBA",
+      "type": "ORG_ABBREVIATION"
+    },
+    {
+      "text": "CHF 790.–",
+      "type": "AMOUNT"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 1,
+        "end": 11,
+        "text": "03.03.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 19,
+        "end": 24,
+        "text": "Dario",
+        "type": "PERSON"
+      },
+      {
+        "start": 43,
+        "end": 50,
+        "text": "Schürch",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 1,
+        "end": 11,
+        "text": "03.03.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 19,
+        "end": 32,
+        "text": "Ruedi Schürch",
+        "type": "PERSON"
+      },
+      {
+        "start": 143,
+        "end": 149,
+        "text": "Hinwil",
+        "type": "CITY"
+      }
+    ],
+    [
+      {
+        "start": 6,
+        "end": 27,
+        "text": "Syna Zürcher Oberland",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 29,
+        "end": 39,
+        "text": "05.03.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 41,
+        "end": 63,
+        "text": "Dario Pellandini-Huber",
+        "type": "PERSON"
+      },
+      {
+        "start": 93,
+        "end": 118,
+        "text": "Oberland Paketlogistik AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 229,
+        "end": 241,
+        "text": "Ursula Huber",
+        "type": "PERSON"
+      },
+      {
+        "start": 291,
+        "end": 294,
+        "text": "MBA",
+        "type": "ORG_ABBREVIATION"
+      },
+      {
+        "start": 306,
+        "end": 315,
+        "text": "CHF 790.–",
+        "type": "AMOUNT"
+      }
+    ]
+  ]
+}

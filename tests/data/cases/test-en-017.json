@@ -1,0 +1,53 @@
+{
+  "name": "test-en-017",
+  "description": "Short e-mail from a hotel manager refusing to pay overtime, Gastro, English. Written by hand, all data is fictional.",
+  "documents": [
+    "Hi Kateryna,\n\nas discussed, the extra hours in December were voluntary, we never asked you to stay. We cannot pay CHF 1,240 for that. You can take two days off in February instead.\n\nBest,\nSandro Marbach\nFront Office Manager, Grand Hotel Kurhaus Arosa"
+  ],
+  "expected": [
+    {
+      "text": "Kateryna",
+      "type": "PERSON"
+    },
+    {
+      "text": "CHF 1,240",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Sandro Marbach",
+      "type": "PERSON"
+    },
+    {
+      "text": "Grand Hotel Kurhaus Arosa",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 3,
+        "end": 11,
+        "text": "Kateryna",
+        "type": "PERSON"
+      },
+      {
+        "start": 114,
+        "end": 123,
+        "text": "CHF 1,240",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 188,
+        "end": 202,
+        "text": "Sandro Marbach",
+        "type": "PERSON"
+      },
+      {
+        "start": 225,
+        "end": 250,
+        "text": "Grand Hotel Kurhaus Arosa",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

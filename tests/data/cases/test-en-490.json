@@ -1,0 +1,83 @@
+{
+  "name": "test-en-490",
+  "description": "Short internal e-mail about the Kowalczyk couple's hearing, Gastro, English. Written by hand, all data is fictional.",
+  "documents": [
+    "Hi Lukas, reminder: the Kowalczyk couple have their hearing at the Arbeitsgericht Winterthur on 21 January 2026 at 13:30 (case AN250918). Both were dishwashers at Gasthof Eulachstübli Elgg. I can't go, can you cover? File is on my desk. Thanks, Regula"
+  ],
+  "expected": [
+    {
+      "text": "Lukas",
+      "type": "PERSON"
+    },
+    {
+      "text": "Kowalczyk",
+      "type": "FAMILY"
+    },
+    {
+      "text": "Arbeitsgericht Winterthur",
+      "type": "COURT"
+    },
+    {
+      "text": "21 January 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "AN250918",
+      "type": "CASE_NUMBER"
+    },
+    {
+      "text": "Gasthof Eulachstübli Elgg",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Regula",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 3,
+        "end": 8,
+        "text": "Lukas",
+        "type": "PERSON"
+      },
+      {
+        "start": 24,
+        "end": 33,
+        "text": "Kowalczyk",
+        "type": "FAMILY"
+      },
+      {
+        "start": 67,
+        "end": 92,
+        "text": "Arbeitsgericht Winterthur",
+        "type": "COURT"
+      },
+      {
+        "start": 96,
+        "end": 111,
+        "text": "21 January 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 127,
+        "end": 135,
+        "text": "AN250918",
+        "type": "CASE_NUMBER"
+      },
+      {
+        "start": 163,
+        "end": 188,
+        "text": "Gasthof Eulachstübli Elgg",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 245,
+        "end": 251,
+        "text": "Regula",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,221 @@
+{
+  "name": "train-o-102",
+  "description": "Two brothers working in the same kebab shop owned by their uncle, unpaid wages, WhatsApp chat in broken German. Written by hand, all data is fictional.",
+  "documents": [
+    "[14.02.26, 21:37] Rezan: hallo frau imhof, ich bin bruder von dilan. wir beide arbeiten bei Antalya Grill in olten, chef ist unser onkel\n[14.02.26, 21:38] Rezan: seit dezember kein lohn für beide. er sagt familie muss warten, geschäft geht schlecht\n[14.02.26, 21:40] Rezan: ich 4200 franken offen, dilan ca 3600 franken\n[14.02.26, 21:41] Rezan: haben kein vertrag nur mündlich\n[15.02.26, 08:12] Brigitte Imhof: Guten Morgen Rezan. Bringt bitte beide eure Lohnabrechnungen oder Kontoauszüge mit, wenn ihr welche habt. Termin Dienstag 17.02. um 14 Uhr bei der Unia Olten, Römerstrasse 9.\n[15.02.26, 08:15] Rezan: danke viel mal. dilan hat angst wegen familie, onkel wird sehr böse\n[15.02.26, 08:17] Brigitte Imhof: Das verstehe ich gut. Wir besprechen zuerst alles vertraulich, ohne dass wir den Arbeitgeber kontaktieren."
+  ],
+  "expected": [
+    {
+      "text": "Rezan",
+      "type": "PERSON"
+    },
+    {
+      "text": "imhof",
+      "type": "PERSON"
+    },
+    {
+      "text": "dilan",
+      "type": "PERSON"
+    },
+    {
+      "text": "Antalya Grill",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "olten",
+      "type": "CITY"
+    },
+    {
+      "text": "4200 franken",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "3600 franken",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Brigitte Imhof",
+      "type": "PERSON"
+    },
+    {
+      "text": "17.02.",
+      "type": "DATE"
+    },
+    {
+      "text": "Unia Olten",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Römerstrasse 9",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "14.02.26",
+      "type": "DATE"
+    },
+    {
+      "text": "15.02.26",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 1,
+        "end": 9,
+        "text": "14.02.26",
+        "type": "DATE"
+      },
+      {
+        "start": 18,
+        "end": 23,
+        "text": "Rezan",
+        "type": "PERSON"
+      },
+      {
+        "start": 36,
+        "end": 41,
+        "text": "imhof",
+        "type": "PERSON"
+      },
+      {
+        "start": 62,
+        "end": 67,
+        "text": "dilan",
+        "type": "PERSON"
+      },
+      {
+        "start": 92,
+        "end": 105,
+        "text": "Antalya Grill",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 109,
+        "end": 114,
+        "text": "olten",
+        "type": "CITY"
+      },
+      {
+        "start": 138,
+        "end": 146,
+        "text": "14.02.26",
+        "type": "DATE"
+      },
+      {
+        "start": 155,
+        "end": 160,
+        "text": "Rezan",
+        "type": "PERSON"
+      },
+      {
+        "start": 250,
+        "end": 258,
+        "text": "14.02.26",
+        "type": "DATE"
+      },
+      {
+        "start": 267,
+        "end": 272,
+        "text": "Rezan",
+        "type": "PERSON"
+      },
+      {
+        "start": 278,
+        "end": 290,
+        "text": "4200 franken",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 298,
+        "end": 303,
+        "text": "dilan",
+        "type": "PERSON"
+      },
+      {
+        "start": 307,
+        "end": 319,
+        "text": "3600 franken",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 321,
+        "end": 329,
+        "text": "14.02.26",
+        "type": "DATE"
+      },
+      {
+        "start": 338,
+        "end": 343,
+        "text": "Rezan",
+        "type": "PERSON"
+      },
+      {
+        "start": 378,
+        "end": 386,
+        "text": "15.02.26",
+        "type": "DATE"
+      },
+      {
+        "start": 395,
+        "end": 409,
+        "text": "Brigitte Imhof",
+        "type": "PERSON"
+      },
+      {
+        "start": 424,
+        "end": 429,
+        "text": "Rezan",
+        "type": "PERSON"
+      },
+      {
+        "start": 533,
+        "end": 539,
+        "text": "17.02.",
+        "type": "DATE"
+      },
+      {
+        "start": 558,
+        "end": 568,
+        "text": "Unia Olten",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 570,
+        "end": 584,
+        "text": "Römerstrasse 9",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 587,
+        "end": 595,
+        "text": "15.02.26",
+        "type": "DATE"
+      },
+      {
+        "start": 604,
+        "end": 609,
+        "text": "Rezan",
+        "type": "PERSON"
+      },
+      {
+        "start": 627,
+        "end": 632,
+        "text": "dilan",
+        "type": "PERSON"
+      },
+      {
+        "start": 680,
+        "end": 688,
+        "text": "15.02.26",
+        "type": "DATE"
+      },
+      {
+        "start": 697,
+        "end": 711,
+        "text": "Brigitte Imhof",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

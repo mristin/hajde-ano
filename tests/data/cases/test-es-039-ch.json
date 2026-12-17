@@ -1,0 +1,73 @@
+{
+  "name": "test-es-039-ch",
+  "description": "Short file note on a waiter's unpaid public holidays, Gastro, Spanish. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "Nota 20/02/2025 (L. Saez): El Sr. Matias Gorosito, camarero en la Brasserie du Vieux-Port, Yverdon-les-Bains, nunca cobró los días festivos trabajados en 2024 (6 días). Pedir lista de turnos. Estimación CHF 780.–."
+  ],
+  "expected": [
+    {
+      "text": "20/02/2025",
+      "type": "DATE"
+    },
+    {
+      "text": "L. Saez",
+      "type": "PERSON"
+    },
+    {
+      "text": "Matias Gorosito",
+      "type": "PERSON"
+    },
+    {
+      "text": "Brasserie du Vieux-Port",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Yverdon-les-Bains",
+      "type": "CITY"
+    },
+    {
+      "text": "CHF 780.–",
+      "type": "AMOUNT"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 5,
+        "end": 15,
+        "text": "20/02/2025",
+        "type": "DATE"
+      },
+      {
+        "start": 17,
+        "end": 24,
+        "text": "L. Saez",
+        "type": "PERSON"
+      },
+      {
+        "start": 34,
+        "end": 49,
+        "text": "Matias Gorosito",
+        "type": "PERSON"
+      },
+      {
+        "start": 66,
+        "end": 89,
+        "text": "Brasserie du Vieux-Port",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 91,
+        "end": 108,
+        "text": "Yverdon-les-Bains",
+        "type": "CITY"
+      },
+      {
+        "start": 203,
+        "end": 212,
+        "text": "CHF 780.–",
+        "type": "AMOUNT"
+      }
+    ]
+  ]
+}

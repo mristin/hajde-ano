@@ -1,0 +1,63 @@
+{
+  "name": "test-c-123",
+  "description": "Reference letter with a remark on the worker's origin, Reinigung, Saas-Fee. Written by hand, all data is fictional.",
+  "documents": [
+    "Im Arbeitszeugnis der Saas Clean Partner GmbH für Angie Paola Lozano Mena, Kolumbianerin, steht der Satz: „Frau Lozano war trotz ihrer Herkunft stets pünktlich.“ Sie verlangt die Streichung; Brief an Geschäftsführer Remo Bumann geht heute raus."
+  ],
+  "expected": [
+    {
+      "text": "Saas Clean Partner GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Angie Paola Lozano Mena",
+      "type": "PERSON"
+    },
+    {
+      "text": "Kolumbianerin",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Lozano",
+      "type": "PERSON"
+    },
+    {
+      "text": "Remo Bumann",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 22,
+        "end": 45,
+        "text": "Saas Clean Partner GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 50,
+        "end": 73,
+        "text": "Angie Paola Lozano Mena",
+        "type": "PERSON"
+      },
+      {
+        "start": 75,
+        "end": 88,
+        "text": "Kolumbianerin",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 112,
+        "end": 118,
+        "text": "Lozano",
+        "type": "PERSON"
+      },
+      {
+        "start": 216,
+        "end": 227,
+        "text": "Remo Bumann",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

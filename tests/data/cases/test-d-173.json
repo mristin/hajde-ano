@@ -1,0 +1,53 @@
+{
+  "name": "test-d-173",
+  "description": "Repair of a company e-bike with reported faulty brakes deducted from a courier's wage, Logistik, Zürich. Written by hand, all data is fictional.",
+  "documents": [
+    "Herrn Mahad Osman Kulmiye, E-Bike-Kurier bei der Blitzkurier Zürich GmbH, wurden im November 2026 Fr. 380.– für die Reparatur des Firmen-E-Bikes abgezogen, dessen Bremsen er seit Wochen als defekt gemeldet hatte."
+  ],
+  "expected": [
+    {
+      "text": "Mahad Osman Kulmiye",
+      "type": "PERSON"
+    },
+    {
+      "text": "Blitzkurier Zürich GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "November 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Fr. 380.–",
+      "type": "AMOUNT"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 6,
+        "end": 25,
+        "text": "Mahad Osman Kulmiye",
+        "type": "PERSON"
+      },
+      {
+        "start": 49,
+        "end": 72,
+        "text": "Blitzkurier Zürich GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 84,
+        "end": 97,
+        "text": "November 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 98,
+        "end": 107,
+        "text": "Fr. 380.–",
+        "type": "AMOUNT"
+      }
+    ]
+  ]
+}

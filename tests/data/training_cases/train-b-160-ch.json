@@ -1,0 +1,186 @@
+{
+  "name": "train-b-160-ch",
+  "description": "Employer's lawyer rejects a claim for holiday pay citing a doctored holiday card, e-mail and union note, Gastro. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "Von: kanzlei@roetzer-recht.example.ch\nAn: Unia Solothurn\nBetreff: Hakan Uçar ./. Ochsen Solothurn GmbH\n\nSehr geehrte Damen und Herren\n\nNamens der Ochsen Solothurn GmbH weisen wir die Forderung Ihres Mitglieds Hakan Uçar über CHF 2'865.– (Ferienentschädigung) zurück. Herr Uçar hat sämtliche Ferien während der Betriebsferien im Januar 2026 und im Juli 2026 bezogen. Die Ferienkarte liegt bei.\n\nMit freundlichen Grüssen\nlic. iur. Andrea Rötzer",
+    "Notiz Unia Solothurn, 3.12.2026: Die Ferienkarte wurde nachträglich von Hand ergänzt (andere Tinte). Während der Betriebsferien im Juli 2026 hat Herr Uçar laut Dienstplan im Partyservice des Restaurants Zum Roten Ochsen gearbeitet (Hochzeit in Bettlach, Fotos vorhanden). Kollege Ramazan Seker kann das bestätigen. Antwort an die Ochsen mit Beweisofferte."
+  ],
+  "expected": [
+    {
+      "text": "kanzlei@roetzer-recht.example.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "Unia Solothurn",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Hakan Uçar",
+      "type": "PERSON"
+    },
+    {
+      "text": "Ochsen Solothurn GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "CHF 2'865.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Uçar",
+      "type": "PERSON"
+    },
+    {
+      "text": "Januar 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Juli 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Andrea Rötzer",
+      "type": "PERSON"
+    },
+    {
+      "text": "3.12.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Restaurants Zum Roten Ochsen",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Bettlach",
+      "type": "CITY"
+    },
+    {
+      "text": "Ramazan Seker",
+      "type": "PERSON"
+    },
+    {
+      "text": "Ochsen",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 5,
+        "end": 37,
+        "text": "kanzlei@roetzer-recht.example.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 42,
+        "end": 56,
+        "text": "Unia Solothurn",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 66,
+        "end": 76,
+        "text": "Hakan Uçar",
+        "type": "PERSON"
+      },
+      {
+        "start": 81,
+        "end": 102,
+        "text": "Ochsen Solothurn GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 146,
+        "end": 167,
+        "text": "Ochsen Solothurn GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 209,
+        "end": 219,
+        "text": "Hakan Uçar",
+        "type": "PERSON"
+      },
+      {
+        "start": 225,
+        "end": 236,
+        "text": "CHF 2'865.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 272,
+        "end": 276,
+        "text": "Uçar",
+        "type": "PERSON"
+      },
+      {
+        "start": 328,
+        "end": 339,
+        "text": "Januar 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 347,
+        "end": 356,
+        "text": "Juli 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 429,
+        "end": 442,
+        "text": "Andrea Rötzer",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 6,
+        "end": 20,
+        "text": "Unia Solothurn",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 22,
+        "end": 31,
+        "text": "3.12.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 131,
+        "end": 140,
+        "text": "Juli 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 150,
+        "end": 154,
+        "text": "Uçar",
+        "type": "PERSON"
+      },
+      {
+        "start": 191,
+        "end": 219,
+        "text": "Restaurants Zum Roten Ochsen",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 244,
+        "end": 252,
+        "text": "Bettlach",
+        "type": "CITY"
+      },
+      {
+        "start": 280,
+        "end": 293,
+        "text": "Ramazan Seker",
+        "type": "PERSON"
+      },
+      {
+        "start": 330,
+        "end": 336,
+        "text": "Ochsen",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

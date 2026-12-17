@@ -1,0 +1,73 @@
+{
+  "name": "train-es-0539",
+  "description": "Holiday pay deducted for public holidays, cleaner in hotel kitchen, Gastro, Spanish e-mail short. Written by hand, all data is fictional.",
+  "documents": [
+    "Hola Sr. Imhof,\n\nen mi nómina de diciembre la empresa Steward Pro Services AG me descontó 2 días de vacaciones por el 25 y 26 de diciembre, cuando el Kurhaus Arosa estaba cerrado. ¿Eso es correcto? Mi número de personal es P-20817.\n\nSaludos,\nEvelyn Paucar"
+  ],
+  "expected": [
+    {
+      "text": "Imhof",
+      "type": "PERSON"
+    },
+    {
+      "text": "Steward Pro Services AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "26 de diciembre",
+      "type": "DATE"
+    },
+    {
+      "text": "Kurhaus Arosa",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "P-20817",
+      "type": "CUSTOMER_NUMBER"
+    },
+    {
+      "text": "Evelyn Paucar",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 9,
+        "end": 14,
+        "text": "Imhof",
+        "type": "PERSON"
+      },
+      {
+        "start": 54,
+        "end": 77,
+        "text": "Steward Pro Services AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 123,
+        "end": 138,
+        "text": "26 de diciembre",
+        "type": "DATE"
+      },
+      {
+        "start": 150,
+        "end": 163,
+        "text": "Kurhaus Arosa",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 223,
+        "end": 230,
+        "text": "P-20817",
+        "type": "CUSTOMER_NUMBER"
+      },
+      {
+        "start": 242,
+        "end": 255,
+        "text": "Evelyn Paucar",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

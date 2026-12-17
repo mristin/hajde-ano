@@ -1,0 +1,73 @@
+{
+  "name": "train-es-0354",
+  "description": "SMS from scaffolder after fall on site asking about Suva, Spanish, construction. Written by hand, all data is fictional.",
+  "documents": [
+    "Hola Sr. Imboden, soy Darwin Quiñónez del andamio de Gerüstbau Albis GmbH. Me cai el martes en la obra de Adliswil y tengo el tobillo roto. El jefe dice que no avisa a la Suva porque yo no tenia el arnes. Que hago? Mi numero nuevo 076 309 81 54"
+  ],
+  "expected": [
+    {
+      "text": "Imboden",
+      "type": "PERSON"
+    },
+    {
+      "text": "Darwin Quiñónez",
+      "type": "PERSON"
+    },
+    {
+      "text": "Gerüstbau Albis GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Adliswil",
+      "type": "CITY"
+    },
+    {
+      "text": "Suva",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "076 309 81 54",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 9,
+        "end": 16,
+        "text": "Imboden",
+        "type": "PERSON"
+      },
+      {
+        "start": 22,
+        "end": 37,
+        "text": "Darwin Quiñónez",
+        "type": "PERSON"
+      },
+      {
+        "start": 53,
+        "end": 73,
+        "text": "Gerüstbau Albis GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 106,
+        "end": 114,
+        "text": "Adliswil",
+        "type": "CITY"
+      },
+      {
+        "start": 171,
+        "end": 175,
+        "text": "Suva",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 231,
+        "end": 244,
+        "text": "076 309 81 54",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

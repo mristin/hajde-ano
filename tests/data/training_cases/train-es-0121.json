@@ -1,0 +1,165 @@
+{
+  "name": "train-es-0121",
+  "description": "Long letter of a warehouse worker complaining to the labour inspectorate about heat and breaks, Logistik, Spanish with German words. Written by hand, all data is fictional.",
+  "documents": [
+    "Al Arbeitsinspektorat des Kantons Solothurn\nWerkhofstrasse 59\n4509 Solothurn\n\nEgerkingen, 15 de julio de 2024\n\nDenuncia por condiciones de trabajo\n\nMe llamo Maricruz Olivares Pacheco, trabajo desde hace dos años como Kommissioniererin en la nave 3 de Gäu Logistikzentrum AG, Hausimollstrasse 6, 4622 Egerkingen. Escribo también en nombre de varias compañeras que tienen miedo de firmar.\n\nDesde finales de junio la temperatura en la nave pasa los 34 grados por la tarde. No hay ventiladores en la zona de picking y la empresa solo da una pausa de 15 minutos en un turno de 9 horas. El 9 de julio de 2024 una compañera, la señora Vesna, se desmayó junto a la cinta y nadie llamó a una ambulancia; el Teamleiter le dijo que se sentara diez minutos y siguiera.\n\nAdemás, el agua solo se puede tomar en la cantina, que está a cinco minutos caminando, y si uno tarda le restan puntos en la evaluación de rendimiento (\"Leistungsbewertung\").\n\nLes pido por favor una inspección sin aviso previo. Pueden contactarme al 079 744 05 68 o a maricruz.olivares@bluewin.ch. No quiero que la empresa sepa mi nombre si es posible.\n\nAtentamente,\nMaricruz Olivares Pacheco"
+  ],
+  "expected": [
+    {
+      "text": "Arbeitsinspektorat des Kantons Solothurn",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "Werkhofstrasse 59",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "4509",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Solothurn",
+      "type": "CITY"
+    },
+    {
+      "text": "Egerkingen",
+      "type": "CITY"
+    },
+    {
+      "text": "15 de julio de 2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Maricruz Olivares Pacheco",
+      "type": "PERSON"
+    },
+    {
+      "text": "Gäu Logistikzentrum AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Hausimollstrasse 6",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "4622",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "9 de julio de 2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Vesna",
+      "type": "PERSON"
+    },
+    {
+      "text": "079 744 05 68",
+      "type": "PHONE"
+    },
+    {
+      "text": "maricruz.olivares@bluewin.ch",
+      "type": "EMAIL"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 3,
+        "end": 43,
+        "text": "Arbeitsinspektorat des Kantons Solothurn",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 44,
+        "end": 61,
+        "text": "Werkhofstrasse 59",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 62,
+        "end": 66,
+        "text": "4509",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 67,
+        "end": 76,
+        "text": "Solothurn",
+        "type": "CITY"
+      },
+      {
+        "start": 78,
+        "end": 88,
+        "text": "Egerkingen",
+        "type": "CITY"
+      },
+      {
+        "start": 90,
+        "end": 109,
+        "text": "15 de julio de 2024",
+        "type": "DATE"
+      },
+      {
+        "start": 157,
+        "end": 182,
+        "text": "Maricruz Olivares Pacheco",
+        "type": "PERSON"
+      },
+      {
+        "start": 251,
+        "end": 273,
+        "text": "Gäu Logistikzentrum AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 275,
+        "end": 293,
+        "text": "Hausimollstrasse 6",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 295,
+        "end": 299,
+        "text": "4622",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 300,
+        "end": 310,
+        "text": "Egerkingen",
+        "type": "CITY"
+      },
+      {
+        "start": 584,
+        "end": 602,
+        "text": "9 de julio de 2024",
+        "type": "DATE"
+      },
+      {
+        "start": 628,
+        "end": 633,
+        "text": "Vesna",
+        "type": "PERSON"
+      },
+      {
+        "start": 1008,
+        "end": 1021,
+        "text": "079 744 05 68",
+        "type": "PHONE"
+      },
+      {
+        "start": 1026,
+        "end": 1054,
+        "text": "maricruz.olivares@bluewin.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 1125,
+        "end": 1150,
+        "text": "Maricruz Olivares Pacheco",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

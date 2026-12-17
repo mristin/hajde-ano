@@ -1,0 +1,218 @@
+{
+  "name": "test-es-450",
+  "description": "Temp agency withholds final pay and deposit for a staff room, gastro, Spanish chat and advice note, two documents. Written by hand, all data is fictional.",
+  "documents": [
+    "[20:41] fernanda sosa: hola!! la agencia Bergjob Wallis no me paga el ultimo mes del hotel en Zermatt, dicen que tengo que esperar la \"abrechnung\" del hotel\n[20:42] fernanda sosa: y tampoco devuelven los 500 francos de garantia del cuarto\n[20:59] Héctor Amacker: Hola Fernanda, ¿hasta qué día trabajaste?\n[21:01] fernanda sosa: hasta el 19 de abril",
+    "Nota de asesoría, Unia Oberwallis, Visp, 23.04.2025, H. Amacker\nFernanda Sosa Urquiza, uruguaya, camarera de pisos en el Hotel Matterhornblick Zermatt por Bergjob Wallis GmbH del 15.12.2024 al 19.04.2025. Salario de abril pendiente (aprox. CHF 2'480.– netos) y garantía de CHF 500.– por la habitación del personal. El salario se paga al final de la relación laboral, no después de la factura del hotel. Carta a la agencia con plazo al 05.05.2025."
+  ],
+  "expected": [
+    {
+      "text": "fernanda sosa",
+      "type": "PERSON"
+    },
+    {
+      "text": "Bergjob Wallis",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Zermatt",
+      "type": "CITY"
+    },
+    {
+      "text": "500 francos",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Héctor Amacker",
+      "type": "PERSON"
+    },
+    {
+      "text": "Fernanda",
+      "type": "PERSON"
+    },
+    {
+      "text": "19 de abril",
+      "type": "DATE"
+    },
+    {
+      "text": "Unia Oberwallis",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Visp",
+      "type": "CITY"
+    },
+    {
+      "text": "23.04.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "H. Amacker",
+      "type": "PERSON"
+    },
+    {
+      "text": "Fernanda Sosa Urquiza",
+      "type": "PERSON"
+    },
+    {
+      "text": "uruguaya",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Hotel Matterhornblick Zermatt",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Bergjob Wallis GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "15.12.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "19.04.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 2'480.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 500.–",
+      "type": "AMOUNT"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 8,
+        "end": 21,
+        "text": "fernanda sosa",
+        "type": "PERSON"
+      },
+      {
+        "start": 41,
+        "end": 55,
+        "text": "Bergjob Wallis",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 94,
+        "end": 101,
+        "text": "Zermatt",
+        "type": "CITY"
+      },
+      {
+        "start": 165,
+        "end": 178,
+        "text": "fernanda sosa",
+        "type": "PERSON"
+      },
+      {
+        "start": 204,
+        "end": 215,
+        "text": "500 francos",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 247,
+        "end": 261,
+        "text": "Héctor Amacker",
+        "type": "PERSON"
+      },
+      {
+        "start": 268,
+        "end": 276,
+        "text": "Fernanda",
+        "type": "PERSON"
+      },
+      {
+        "start": 313,
+        "end": 326,
+        "text": "fernanda sosa",
+        "type": "PERSON"
+      },
+      {
+        "start": 337,
+        "end": 348,
+        "text": "19 de abril",
+        "type": "DATE"
+      }
+    ],
+    [
+      {
+        "start": 18,
+        "end": 33,
+        "text": "Unia Oberwallis",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 35,
+        "end": 39,
+        "text": "Visp",
+        "type": "CITY"
+      },
+      {
+        "start": 41,
+        "end": 51,
+        "text": "23.04.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 53,
+        "end": 63,
+        "text": "H. Amacker",
+        "type": "PERSON"
+      },
+      {
+        "start": 64,
+        "end": 85,
+        "text": "Fernanda Sosa Urquiza",
+        "type": "PERSON"
+      },
+      {
+        "start": 87,
+        "end": 95,
+        "text": "uruguaya",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 121,
+        "end": 150,
+        "text": "Hotel Matterhornblick Zermatt",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 155,
+        "end": 174,
+        "text": "Bergjob Wallis GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 179,
+        "end": 189,
+        "text": "15.12.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 193,
+        "end": 203,
+        "text": "19.04.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 240,
+        "end": 251,
+        "text": "CHF 2'480.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 273,
+        "end": 282,
+        "text": "CHF 500.–",
+        "type": "AMOUNT"
+      }
+    ]
+  ]
+}

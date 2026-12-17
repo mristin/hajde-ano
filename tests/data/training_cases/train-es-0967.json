@@ -1,0 +1,83 @@
+{
+  "name": "train-es-0967",
+  "description": "Short counsellor SMS reminding of insolvency fund deadline, cleaning, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Hola Nayeli, recuerda: el formulario para la indemnización por insolvencia de CleanStar Ticino SA tiene que llegar a la cassa disoccupazione en Bellinzona antes del 19/07/2024. Trae también el certificado del Ufficio dei fallimenti. Saludos, Fabrizia (OCST)"
+  ],
+  "expected": [
+    {
+      "text": "Nayeli",
+      "type": "PERSON"
+    },
+    {
+      "text": "CleanStar Ticino SA",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Bellinzona",
+      "type": "CITY"
+    },
+    {
+      "text": "19/07/2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Ufficio dei fallimenti",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "Fabrizia",
+      "type": "PERSON"
+    },
+    {
+      "text": "OCST",
+      "type": "ORG_ABBREVIATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 5,
+        "end": 11,
+        "text": "Nayeli",
+        "type": "PERSON"
+      },
+      {
+        "start": 78,
+        "end": 97,
+        "text": "CleanStar Ticino SA",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 144,
+        "end": 154,
+        "text": "Bellinzona",
+        "type": "CITY"
+      },
+      {
+        "start": 165,
+        "end": 175,
+        "text": "19/07/2024",
+        "type": "DATE"
+      },
+      {
+        "start": 209,
+        "end": 231,
+        "text": "Ufficio dei fallimenti",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 242,
+        "end": 250,
+        "text": "Fabrizia",
+        "type": "PERSON"
+      },
+      {
+        "start": 252,
+        "end": 256,
+        "text": "OCST",
+        "type": "ORG_ABBREVIATION"
+      }
+    ]
+  ]
+}

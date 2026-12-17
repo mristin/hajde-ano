@@ -1,0 +1,73 @@
+{
+  "name": "test-es-339",
+  "description": "Chilean nanny asks about wage when family goes on holiday without her, short e-mail, domestic work, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Asunto: vacaciones de los patrones\n\nHola Sr. Arancibia: la familia para la que trabajo en Küssnacht am Rigi se va tres semanas a Mallorca del 14 de julio al 3 de agosto y no me lleva. La señora dice que esas semanas no me paga porque «no trabajo». Yo estoy disponible. ¿Tienen que pagarme igual? Saludos, Constanza Vergara Pino"
+  ],
+  "expected": [
+    {
+      "text": "Arancibia",
+      "type": "PERSON"
+    },
+    {
+      "text": "Küssnacht am Rigi",
+      "type": "CITY"
+    },
+    {
+      "text": "Mallorca",
+      "type": "CITY"
+    },
+    {
+      "text": "14 de julio",
+      "type": "DATE"
+    },
+    {
+      "text": "3 de agosto",
+      "type": "DATE"
+    },
+    {
+      "text": "Constanza Vergara Pino",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 45,
+        "end": 54,
+        "text": "Arancibia",
+        "type": "PERSON"
+      },
+      {
+        "start": 90,
+        "end": 107,
+        "text": "Küssnacht am Rigi",
+        "type": "CITY"
+      },
+      {
+        "start": 129,
+        "end": 137,
+        "text": "Mallorca",
+        "type": "CITY"
+      },
+      {
+        "start": 142,
+        "end": 153,
+        "text": "14 de julio",
+        "type": "DATE"
+      },
+      {
+        "start": 157,
+        "end": 168,
+        "text": "3 de agosto",
+        "type": "DATE"
+      },
+      {
+        "start": 305,
+        "end": 327,
+        "text": "Constanza Vergara Pino",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

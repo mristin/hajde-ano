@@ -1,0 +1,113 @@
+{
+  "name": "test-es-472",
+  "description": "WhatsApp messages about a confusing payment order and a missed deadline, cleaning, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Yuleisy: hola fer, me dejaron un papel amarillo del correo, era de la betreibungsamt, ya lo recogi\nYuleisy: dice 2.870 francos de una empresa q se llama Kreditwerk Inkasso AG, yo nunca tuve nada con ellos\nFernanda: ay no. cuando lo recogiste?\nYuleisy: el 2 de mayo\nFernanda: tienes 10 dias para el rechtsvorschlag!! hoy es 9, ve mañana temprano a la oficina en Wetzikon\nYuleisy: ok ok, me acompañas?\nFernanda: si, a las 8 en la Bahnhofstrasse frente al quiosco"
+  ],
+  "expected": [
+    {
+      "text": "Yuleisy",
+      "type": "PERSON"
+    },
+    {
+      "text": "fer",
+      "type": "PERSON"
+    },
+    {
+      "text": "2.870 francos",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Kreditwerk Inkasso AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Fernanda",
+      "type": "PERSON"
+    },
+    {
+      "text": "2 de mayo",
+      "type": "DATE"
+    },
+    {
+      "text": "Wetzikon",
+      "type": "CITY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 7,
+        "text": "Yuleisy",
+        "type": "PERSON"
+      },
+      {
+        "start": 14,
+        "end": 17,
+        "text": "fer",
+        "type": "PERSON"
+      },
+      {
+        "start": 99,
+        "end": 106,
+        "text": "Yuleisy",
+        "type": "PERSON"
+      },
+      {
+        "start": 113,
+        "end": 126,
+        "text": "2.870 francos",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 153,
+        "end": 174,
+        "text": "Kreditwerk Inkasso AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 205,
+        "end": 213,
+        "text": "Fernanda",
+        "type": "PERSON"
+      },
+      {
+        "start": 243,
+        "end": 250,
+        "text": "Yuleisy",
+        "type": "PERSON"
+      },
+      {
+        "start": 255,
+        "end": 264,
+        "text": "2 de mayo",
+        "type": "DATE"
+      },
+      {
+        "start": 265,
+        "end": 273,
+        "text": "Fernanda",
+        "type": "PERSON"
+      },
+      {
+        "start": 361,
+        "end": 369,
+        "text": "Wetzikon",
+        "type": "CITY"
+      },
+      {
+        "start": 370,
+        "end": 377,
+        "text": "Yuleisy",
+        "type": "PERSON"
+      },
+      {
+        "start": 400,
+        "end": 408,
+        "text": "Fernanda",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

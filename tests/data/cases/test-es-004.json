@@ -1,0 +1,133 @@
+{
+  "name": "test-es-004",
+  "description": "File note on a couple working and living in a hotel staff house, room deduction, Gastro, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Nota de expediente, Servicio de asesoría de la Misión Católica de Lengua Española de Lucerna, 12.06.2024\n\nHoy vinieron los esposos Villacorta, ambos peruanos. Él trabaja de lavaplatos y ella de camarera de pisos en el Seehotel Vitznau Bucht. Desde marzo viven en un estudio de la casa del personal en la Seestrasse 31, 6354 Vitznau.\n\nEl hotel descuenta a cada uno CHF 690.– al mes por \"alojamiento\", es decir CHF 1'380.– por un solo estudio de 18 m². No tienen contrato de alquiler. Cuando se quejaron, la gerente, Sra. Ursina Plattner, les dijo que si no les gusta pueden irse en dos semanas.\n\nExplicamos que el alojamiento ligado al trabajo no puede rescindirse así sin más. Revisamos juntos las nóminas. Siguiente cita: 26.06.2024."
+  ],
+  "expected": [
+    {
+      "text": "Misión Católica de Lengua Española de Lucerna",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "12.06.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Villacorta",
+      "type": "FAMILY"
+    },
+    {
+      "text": "peruanos",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Seehotel Vitznau Bucht",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Seestrasse 31",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "6354",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Vitznau",
+      "type": "CITY"
+    },
+    {
+      "text": "CHF 690.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 1'380.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Ursina Plattner",
+      "type": "PERSON"
+    },
+    {
+      "text": "26.06.2024",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 47,
+        "end": 92,
+        "text": "Misión Católica de Lengua Española de Lucerna",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 94,
+        "end": 104,
+        "text": "12.06.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 131,
+        "end": 141,
+        "text": "Villacorta",
+        "type": "FAMILY"
+      },
+      {
+        "start": 149,
+        "end": 157,
+        "text": "peruanos",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 218,
+        "end": 240,
+        "text": "Seehotel Vitznau Bucht",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 304,
+        "end": 317,
+        "text": "Seestrasse 31",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 319,
+        "end": 323,
+        "text": "6354",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 324,
+        "end": 331,
+        "text": "Vitznau",
+        "type": "CITY"
+      },
+      {
+        "start": 364,
+        "end": 373,
+        "text": "CHF 690.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 409,
+        "end": 420,
+        "text": "CHF 1'380.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 520,
+        "end": 535,
+        "text": "Ursina Plattner",
+        "type": "PERSON"
+      },
+      {
+        "start": 723,
+        "end": 733,
+        "text": "26.06.2024",
+        "type": "DATE"
+      }
+    ]
+  ]
+}

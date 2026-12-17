@@ -1,0 +1,201 @@
+{
+  "name": "train-es-0891",
+  "description": "WhatsApp chat of a ski lift attendant about unpaid night shifts for snow grooming, ski resort, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "[07.01.26 22:14] Yeferson: hola don Ramiro, otra vez anoche hasta las 3 con la pistenbully y en el plan dice solo hasta las 22h\n[07.01.26 22:15] Yeferson: el jefe Zurbriggen dice q las horas de noche no se pagan aparte\n[07.01.26 22:31] Ramiro Unia Visp: Hola Yeferson. Anota cada noche: fecha, hora de inicio y fin. Las horas nocturnas tienen suplemento.\n[07.01.26 22:33] Yeferson: ok. desde el 20.12. son 9 noches. en diciembre me pagaron CHF 4.180 nada mas\n[07.01.26 22:35] Ramiro Unia Visp: Mándame foto del recibo de sueldo. La empresa es Saastal Pistenbetrieb AG verdad?\n[07.01.26 22:36] Yeferson: si, en Saas-Fee. mi correo yeferson.mosquera88@gmail.com"
+  ],
+  "expected": [
+    {
+      "text": "07.01.26",
+      "type": "DATE"
+    },
+    {
+      "text": "Yeferson",
+      "type": "PERSON"
+    },
+    {
+      "text": "Ramiro",
+      "type": "PERSON"
+    },
+    {
+      "text": "Zurbriggen",
+      "type": "PERSON"
+    },
+    {
+      "text": "Unia",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Visp",
+      "type": "CITY"
+    },
+    {
+      "text": "20.12.",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 4.180",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Saastal Pistenbetrieb AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Saas-Fee",
+      "type": "CITY"
+    },
+    {
+      "text": "yeferson.mosquera88@gmail.com",
+      "type": "EMAIL"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 1,
+        "end": 9,
+        "text": "07.01.26",
+        "type": "DATE"
+      },
+      {
+        "start": 17,
+        "end": 25,
+        "text": "Yeferson",
+        "type": "PERSON"
+      },
+      {
+        "start": 36,
+        "end": 42,
+        "text": "Ramiro",
+        "type": "PERSON"
+      },
+      {
+        "start": 129,
+        "end": 137,
+        "text": "07.01.26",
+        "type": "DATE"
+      },
+      {
+        "start": 145,
+        "end": 153,
+        "text": "Yeferson",
+        "type": "PERSON"
+      },
+      {
+        "start": 163,
+        "end": 173,
+        "text": "Zurbriggen",
+        "type": "PERSON"
+      },
+      {
+        "start": 220,
+        "end": 228,
+        "text": "07.01.26",
+        "type": "DATE"
+      },
+      {
+        "start": 236,
+        "end": 242,
+        "text": "Ramiro",
+        "type": "PERSON"
+      },
+      {
+        "start": 243,
+        "end": 247,
+        "text": "Unia",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 248,
+        "end": 252,
+        "text": "Visp",
+        "type": "CITY"
+      },
+      {
+        "start": 259,
+        "end": 267,
+        "text": "Yeferson",
+        "type": "PERSON"
+      },
+      {
+        "start": 356,
+        "end": 364,
+        "text": "07.01.26",
+        "type": "DATE"
+      },
+      {
+        "start": 372,
+        "end": 380,
+        "text": "Yeferson",
+        "type": "PERSON"
+      },
+      {
+        "start": 395,
+        "end": 401,
+        "text": "20.12.",
+        "type": "DATE"
+      },
+      {
+        "start": 440,
+        "end": 449,
+        "text": "CHF 4.180",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 460,
+        "end": 468,
+        "text": "07.01.26",
+        "type": "DATE"
+      },
+      {
+        "start": 476,
+        "end": 482,
+        "text": "Ramiro",
+        "type": "PERSON"
+      },
+      {
+        "start": 483,
+        "end": 487,
+        "text": "Unia",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 488,
+        "end": 492,
+        "text": "Visp",
+        "type": "CITY"
+      },
+      {
+        "start": 543,
+        "end": 567,
+        "text": "Saastal Pistenbetrieb AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 577,
+        "end": 585,
+        "text": "07.01.26",
+        "type": "DATE"
+      },
+      {
+        "start": 593,
+        "end": 601,
+        "text": "Yeferson",
+        "type": "PERSON"
+      },
+      {
+        "start": 610,
+        "end": 618,
+        "text": "Saas-Fee",
+        "type": "CITY"
+      },
+      {
+        "start": 630,
+        "end": 659,
+        "text": "yeferson.mosquera88@gmail.com",
+        "type": "EMAIL"
+      }
+    ]
+  ]
+}

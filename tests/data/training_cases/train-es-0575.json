@@ -1,0 +1,149 @@
+{
+  "name": "train-es-0575",
+  "description": "Chat with counsellor about permit renewal tied to laundry job, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Ximena: buenas tardes señora Kunz, le escribo por lo del permiso\nXimena: el Migrationsamt de Thurgau me pide un contrato de trabajo actual, pero la lavandería cerró el 30 de abril\nSilvia Kunz (Caritas Hinterthurgau): Hola Ximena. ¿Tienes la carta de la oficina? ¿Qué número de referencia tiene?\nXimena: dice ZEMIS 4471.209.6 y mi permiso es el L 0815562\nSilvia Kunz (Caritas Hinterthurgau): Perfecto. Inscríbete ya en el RAV de Frauenfeld y pide una constancia. Con eso pedimos una prórroga del plazo. Ven el martes a las 10 a la Freiestrasse 4.\nXimena: mil gracias 🙏🙏"
+  ],
+  "expected": [
+    {
+      "text": "Ximena",
+      "type": "PERSON"
+    },
+    {
+      "text": "Kunz",
+      "type": "PERSON"
+    },
+    {
+      "text": "Migrationsamt de Thurgau",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "30 de abril",
+      "type": "DATE"
+    },
+    {
+      "text": "Silvia Kunz",
+      "type": "PERSON"
+    },
+    {
+      "text": "Caritas Hinterthurgau",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "4471.209.6",
+      "type": "CASE_NUMBER"
+    },
+    {
+      "text": "L 0815562",
+      "type": "PERMIT_NUMBER"
+    },
+    {
+      "text": "RAV de Frauenfeld",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "Freiestrasse 4",
+      "type": "ADDRESS"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 6,
+        "text": "Ximena",
+        "type": "PERSON"
+      },
+      {
+        "start": 29,
+        "end": 33,
+        "text": "Kunz",
+        "type": "PERSON"
+      },
+      {
+        "start": 65,
+        "end": 71,
+        "text": "Ximena",
+        "type": "PERSON"
+      },
+      {
+        "start": 76,
+        "end": 100,
+        "text": "Migrationsamt de Thurgau",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 168,
+        "end": 179,
+        "text": "30 de abril",
+        "type": "DATE"
+      },
+      {
+        "start": 180,
+        "end": 191,
+        "text": "Silvia Kunz",
+        "type": "PERSON"
+      },
+      {
+        "start": 193,
+        "end": 214,
+        "text": "Caritas Hinterthurgau",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 222,
+        "end": 228,
+        "text": "Ximena",
+        "type": "PERSON"
+      },
+      {
+        "start": 295,
+        "end": 301,
+        "text": "Ximena",
+        "type": "PERSON"
+      },
+      {
+        "start": 314,
+        "end": 324,
+        "text": "4471.209.6",
+        "type": "CASE_NUMBER"
+      },
+      {
+        "start": 344,
+        "end": 353,
+        "text": "L 0815562",
+        "type": "PERMIT_NUMBER"
+      },
+      {
+        "start": 354,
+        "end": 365,
+        "text": "Silvia Kunz",
+        "type": "PERSON"
+      },
+      {
+        "start": 367,
+        "end": 388,
+        "text": "Caritas Hinterthurgau",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 421,
+        "end": 438,
+        "text": "RAV de Frauenfeld",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 530,
+        "end": 544,
+        "text": "Freiestrasse 4",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 546,
+        "end": 552,
+        "text": "Ximena",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

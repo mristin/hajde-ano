@@ -1,0 +1,53 @@
+{
+  "name": "train-es-0139",
+  "description": "Short WhatsApp of a warehouse worker to a counsellor on a warning letter, Logistik, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Doña Rebeca, me dieron una Verwarnung por llegar 4 minutos tarde dos veces. El jefe Pirmin dice que a la tercera me echan. Es legal eso? Trabajo en Linth Logistik Glarus desde el 2021. Gracias. Nelson"
+  ],
+  "expected": [
+    {
+      "text": "Rebeca",
+      "type": "PERSON"
+    },
+    {
+      "text": "Pirmin",
+      "type": "PERSON"
+    },
+    {
+      "text": "Linth Logistik Glarus",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Nelson",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 5,
+        "end": 11,
+        "text": "Rebeca",
+        "type": "PERSON"
+      },
+      {
+        "start": 84,
+        "end": 90,
+        "text": "Pirmin",
+        "type": "PERSON"
+      },
+      {
+        "start": 148,
+        "end": 169,
+        "text": "Linth Logistik Glarus",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 194,
+        "end": 200,
+        "text": "Nelson",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

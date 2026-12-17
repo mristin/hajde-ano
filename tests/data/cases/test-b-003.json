@@ -1,0 +1,278 @@
+{
+  "name": "test-b-003",
+  "description": "Dismissal during sick leave contested by a lawyer, employer's e-mail reply, Reinigung, Burgdorf. Written by hand, all data is fictional.",
+  "documents": [
+    "Einschreiben\n\nPutzwerk Emmental GmbH\nz. H. Frau Beatrice Lüthi-Gerber\nKirchbergstrasse 77\n3400 Burgdorf\n\nBurgdorf, 8. Oktober 2026\n\nKündigung vom 25. September 2026 – Frau Dragana Stojiljković\n\nSehr geehrte Frau Lüthi-Gerber\n\nIch zeige Ihnen an, dass mich Frau Stojiljković mit der Wahrung ihrer Interessen beauftragt hat.\n\nSie haben meiner Mandantin am 25. September 2026 auf Ende November 2026 gekündigt. Zu diesem Zeitpunkt war Frau Stojiljković seit dem 14. September 2026 wegen einer Diskushernie vollständig arbeitsunfähig, was Ihnen aufgrund des Arztzeugnisses von Dr. med. Hanspeter Ryser bekannt war. Die Kündigung ist gemäss Art. 336c Abs. 1 lit. b OR nichtig.\n\nVorsorglich erhebe ich ausserdem Einsprache im Sinne von Art. 336b OR. Meine Mandantin hat guten Grund zur Annahme, dass sie entlassen wurde, weil sie sich über die fehlenden Sonntagszuschläge im Objekt Alterszentrum Schlossmatt beschwert hatte.\n\nSie bietet Ihnen ihre Arbeitskraft ausdrücklich an, sobald sie wieder arbeitsfähig ist.\n\nFreundliche Grüsse\n\nlic. iur. Sandra Marti-Hofer\nRechtsanwältin, Hohengasse 4, 3400 Burgdorf",
+    "Von: putzwerk.emmental@example.ch\nAn: Sandra Marti-Hofer\nBetreff: Stojiljković\n\nSehr geehrte Frau Marti-Hofer\nDas Arztzeugnis lag bei unserer Buchhaltung, ich habe es erst jetzt gesehen. Wir sprechen die Kündigung nach Ablauf der Sperrfrist neu aus. Der Lohnausfall wird über die Krankentaggeldversicherung bei der Swica abgerechnet, Schadennummer 26-448120. Mit den Sonntagszuschlägen hat die Kündigung nichts zu tun.\nFreundliche Grüsse\nB. Lüthi-Gerber, Putzwerk Emmental"
+  ],
+  "expected": [
+    {
+      "text": "Putzwerk Emmental GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Beatrice Lüthi-Gerber",
+      "type": "PERSON"
+    },
+    {
+      "text": "Lüthi-Gerber",
+      "type": "PERSON"
+    },
+    {
+      "text": "Kirchbergstrasse 77",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "3400",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Burgdorf",
+      "type": "CITY"
+    },
+    {
+      "text": "8. Oktober 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "25. September 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Dragana Stojiljković",
+      "type": "PERSON"
+    },
+    {
+      "text": "Stojiljković",
+      "type": "PERSON"
+    },
+    {
+      "text": "November 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "14. September 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Hanspeter Ryser",
+      "type": "PERSON"
+    },
+    {
+      "text": "Alterszentrum Schlossmatt",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Sandra Marti-Hofer",
+      "type": "PERSON"
+    },
+    {
+      "text": "Hohengasse 4",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "putzwerk.emmental@example.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "Marti-Hofer",
+      "type": "PERSON"
+    },
+    {
+      "text": "Swica",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "26-448120",
+      "type": "CUSTOMER_NUMBER"
+    },
+    {
+      "text": "B. Lüthi-Gerber",
+      "type": "PERSON"
+    },
+    {
+      "text": "Putzwerk Emmental",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 14,
+        "end": 36,
+        "text": "Putzwerk Emmental GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 48,
+        "end": 69,
+        "text": "Beatrice Lüthi-Gerber",
+        "type": "PERSON"
+      },
+      {
+        "start": 70,
+        "end": 89,
+        "text": "Kirchbergstrasse 77",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 90,
+        "end": 94,
+        "text": "3400",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 95,
+        "end": 103,
+        "text": "Burgdorf",
+        "type": "CITY"
+      },
+      {
+        "start": 105,
+        "end": 113,
+        "text": "Burgdorf",
+        "type": "CITY"
+      },
+      {
+        "start": 115,
+        "end": 130,
+        "text": "8. Oktober 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 146,
+        "end": 164,
+        "text": "25. September 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 172,
+        "end": 192,
+        "text": "Dragana Stojiljković",
+        "type": "PERSON"
+      },
+      {
+        "start": 212,
+        "end": 224,
+        "text": "Lüthi-Gerber",
+        "type": "PERSON"
+      },
+      {
+        "start": 261,
+        "end": 273,
+        "text": "Stojiljković",
+        "type": "PERSON"
+      },
+      {
+        "start": 354,
+        "end": 372,
+        "text": "25. September 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 382,
+        "end": 395,
+        "text": "November 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 436,
+        "end": 448,
+        "text": "Stojiljković",
+        "type": "PERSON"
+      },
+      {
+        "start": 458,
+        "end": 476,
+        "text": "14. September 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 581,
+        "end": 596,
+        "text": "Hanspeter Ryser",
+        "type": "PERSON"
+      },
+      {
+        "start": 875,
+        "end": 900,
+        "text": "Alterszentrum Schlossmatt",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 1038,
+        "end": 1056,
+        "text": "Sandra Marti-Hofer",
+        "type": "PERSON"
+      },
+      {
+        "start": 1073,
+        "end": 1085,
+        "text": "Hohengasse 4",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 1087,
+        "end": 1091,
+        "text": "3400",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 1092,
+        "end": 1100,
+        "text": "Burgdorf",
+        "type": "CITY"
+      }
+    ],
+    [
+      {
+        "start": 5,
+        "end": 33,
+        "text": "putzwerk.emmental@example.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 38,
+        "end": 56,
+        "text": "Sandra Marti-Hofer",
+        "type": "PERSON"
+      },
+      {
+        "start": 66,
+        "end": 78,
+        "text": "Stojiljković",
+        "type": "PERSON"
+      },
+      {
+        "start": 98,
+        "end": 109,
+        "text": "Marti-Hofer",
+        "type": "PERSON"
+      },
+      {
+        "start": 315,
+        "end": 320,
+        "text": "Swica",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 348,
+        "end": 357,
+        "text": "26-448120",
+        "type": "CUSTOMER_NUMBER"
+      },
+      {
+        "start": 438,
+        "end": 453,
+        "text": "B. Lüthi-Gerber",
+        "type": "PERSON"
+      },
+      {
+        "start": 455,
+        "end": 472,
+        "text": "Putzwerk Emmental",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

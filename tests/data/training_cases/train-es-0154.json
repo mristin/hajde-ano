@@ -1,0 +1,63 @@
+{
+  "name": "train-es-0154",
+  "description": "Short SMS from a landlord-employer ordering a warehouse worker out of the company flat, Logistik, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Sr. Quintero, como ya no trabaja para Transportes Rheintal Kuster GmbH, la llave del piso de la Industriestrasse 5 se entrega el viernes 07.02.2025 a las 17h. Después cambiamos la cerradura. R. Kuster"
+  ],
+  "expected": [
+    {
+      "text": "Quintero",
+      "type": "PERSON"
+    },
+    {
+      "text": "Transportes Rheintal Kuster GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Industriestrasse 5",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "07.02.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "R. Kuster",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 4,
+        "end": 12,
+        "text": "Quintero",
+        "type": "PERSON"
+      },
+      {
+        "start": 38,
+        "end": 70,
+        "text": "Transportes Rheintal Kuster GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 96,
+        "end": 114,
+        "text": "Industriestrasse 5",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 137,
+        "end": 147,
+        "text": "07.02.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 191,
+        "end": 200,
+        "text": "R. Kuster",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

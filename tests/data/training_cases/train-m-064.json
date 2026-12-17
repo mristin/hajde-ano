@@ -1,0 +1,121 @@
+{
+  "name": "train-m-064",
+  "description": "Chat between two night cleaners about a new subcontractor taking over the hospital contract, Reinigung. Written by hand, all data is fictional.",
+  "documents": [
+    "Nadia: hesch ghört? ab 1. april isch nüm Proxima sondern irgend e firma us polen oder so, \"MZ Clean Solutions\"\nGoran: ja de vorarbeiter Hr. Lüthi hets gseit. mir müend neue vertrag unterschriebe\nNadia: und weniger lohn??? ich ha ghört nur no 19.50\nGoran: ich frög morn bi de unia. die händ gseit betriebsübergang, vertrag gaht automatisch über\nNadia: ok sägsch mer bscheid. min sohn het am 28.3. geburtstag, ich bin dä tag nöd da"
+  ],
+  "expected": [
+    {
+      "text": "Nadia",
+      "type": "PERSON"
+    },
+    {
+      "text": "1. april",
+      "type": "DATE"
+    },
+    {
+      "text": "Proxima",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "polen",
+      "type": "COUNTRY"
+    },
+    {
+      "text": "MZ Clean Solutions",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Goran",
+      "type": "PERSON"
+    },
+    {
+      "text": "Lüthi",
+      "type": "PERSON"
+    },
+    {
+      "text": "unia",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "28.3.",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 5,
+        "text": "Nadia",
+        "type": "PERSON"
+      },
+      {
+        "start": 23,
+        "end": 31,
+        "text": "1. april",
+        "type": "DATE"
+      },
+      {
+        "start": 41,
+        "end": 48,
+        "text": "Proxima",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 75,
+        "end": 80,
+        "text": "polen",
+        "type": "COUNTRY"
+      },
+      {
+        "start": 91,
+        "end": 109,
+        "text": "MZ Clean Solutions",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 111,
+        "end": 116,
+        "text": "Goran",
+        "type": "PERSON"
+      },
+      {
+        "start": 140,
+        "end": 145,
+        "text": "Lüthi",
+        "type": "PERSON"
+      },
+      {
+        "start": 195,
+        "end": 200,
+        "text": "Nadia",
+        "type": "PERSON"
+      },
+      {
+        "start": 248,
+        "end": 253,
+        "text": "Goran",
+        "type": "PERSON"
+      },
+      {
+        "start": 275,
+        "end": 279,
+        "text": "unia",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 344,
+        "end": 349,
+        "text": "Nadia",
+        "type": "PERSON"
+      },
+      {
+        "start": 390,
+        "end": 395,
+        "text": "28.3.",
+        "type": "DATE"
+      }
+    ]
+  ]
+}

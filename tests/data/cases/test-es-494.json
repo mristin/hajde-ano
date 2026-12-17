@@ -1,0 +1,73 @@
+{
+  "name": "test-es-494",
+  "description": "Very short WhatsApp from a counsellor after a successful conciliation, Gastro, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Mauricio!! Acuerdo firmado en el Friedensrichteramt Uster: El Faro Tapas GmbH te paga CHF 2'400.– hasta el 15.12. 🎉 Te mando el acta en PDF. Saludos, Elena"
+  ],
+  "expected": [
+    {
+      "text": "Mauricio",
+      "type": "PERSON"
+    },
+    {
+      "text": "Friedensrichteramt Uster",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "El Faro Tapas GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "CHF 2'400.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "15.12.",
+      "type": "DATE"
+    },
+    {
+      "text": "Elena",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 8,
+        "text": "Mauricio",
+        "type": "PERSON"
+      },
+      {
+        "start": 33,
+        "end": 57,
+        "text": "Friedensrichteramt Uster",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 59,
+        "end": 77,
+        "text": "El Faro Tapas GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 86,
+        "end": 97,
+        "text": "CHF 2'400.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 107,
+        "end": 113,
+        "text": "15.12.",
+        "type": "DATE"
+      },
+      {
+        "start": 150,
+        "end": 155,
+        "text": "Elena",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

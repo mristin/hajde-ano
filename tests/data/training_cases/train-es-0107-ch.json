@@ -1,0 +1,260 @@
+{
+  "name": "train-es-0107-ch",
+  "description": "Two documents: claim letter for unpaid holiday pay of a temp warehouse worker and the agency's reply, Logistik, Spanish. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "Sindicato Unia – Región Ginebra\nChemin Surinam 5, 1203 Ginebra\n\nGinebra, 17 de enero de 2025\n\nInterimax Genève SA\nRue de Lyon 77\n1203 Ginebra\n\nReclamación – Sra. Daniela Fuentealba Rojas, AVS 756.4471.0389.52\n\nSeñoras y señores:\n\nNuestra afiliada trabajó para ustedes en misión en el centro logístico de Lacustre Fret SA en Satigny del 1 de julio al 20 de diciembre de 2024. En las nóminas no aparece la indemnización de vacaciones del 8,33 % que exige el CCT de la Location de services. Según nuestros cálculos se le adeudan CHF 2'312.40.\n\nLes rogamos transferir el importe a la cuenta CH31 0076 8300 1452 9087 2 antes del 7 de febrero de 2025.\n\nAtentamente,\nNoemi Basaldua, secretaria sindical",
+    "Traducción al español de la respuesta de Interimax Genève SA, 29.01.2025:\n\nEstimada Sra. Basaldua: Las vacaciones de la Sra. Fuentealba Rojas se pagaron incluidas en el salario horario de CHF 27.10, como figura en cada nómina. No vemos ninguna deuda. Saludos cordiales, Thierry Monachon, responsable de agencia."
+  ],
+  "expected": [
+    {
+      "text": "Sindicato Unia – Región Ginebra",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Chemin Surinam 5",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "1203",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Ginebra",
+      "type": "CITY"
+    },
+    {
+      "text": "17 de enero de 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Interimax Genève SA",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Rue de Lyon 77",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "Daniela Fuentealba Rojas",
+      "type": "PERSON"
+    },
+    {
+      "text": "756.4471.0389.52",
+      "type": "SOCIAL_SECURITY_NUMBER"
+    },
+    {
+      "text": "Lacustre Fret SA",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Satigny",
+      "type": "CITY"
+    },
+    {
+      "text": "1 de julio",
+      "type": "DATE"
+    },
+    {
+      "text": "20 de diciembre de 2024",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 2'312.40",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CH31 0076 8300 1452 9087 2",
+      "type": "IBAN"
+    },
+    {
+      "text": "7 de febrero de 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Noemi Basaldua",
+      "type": "PERSON"
+    },
+    {
+      "text": "29.01.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Basaldua",
+      "type": "PERSON"
+    },
+    {
+      "text": "Fuentealba Rojas",
+      "type": "PERSON"
+    },
+    {
+      "text": "CHF 27.10",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Thierry Monachon",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 31,
+        "text": "Sindicato Unia – Región Ginebra",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 32,
+        "end": 48,
+        "text": "Chemin Surinam 5",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 50,
+        "end": 54,
+        "text": "1203",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 55,
+        "end": 62,
+        "text": "Ginebra",
+        "type": "CITY"
+      },
+      {
+        "start": 64,
+        "end": 71,
+        "text": "Ginebra",
+        "type": "CITY"
+      },
+      {
+        "start": 73,
+        "end": 92,
+        "text": "17 de enero de 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 94,
+        "end": 113,
+        "text": "Interimax Genève SA",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 114,
+        "end": 128,
+        "text": "Rue de Lyon 77",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 129,
+        "end": 133,
+        "text": "1203",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 134,
+        "end": 141,
+        "text": "Ginebra",
+        "type": "CITY"
+      },
+      {
+        "start": 162,
+        "end": 186,
+        "text": "Daniela Fuentealba Rojas",
+        "type": "PERSON"
+      },
+      {
+        "start": 192,
+        "end": 208,
+        "text": "756.4471.0389.52",
+        "type": "SOCIAL_SECURITY_NUMBER"
+      },
+      {
+        "start": 304,
+        "end": 320,
+        "text": "Lacustre Fret SA",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 324,
+        "end": 331,
+        "text": "Satigny",
+        "type": "CITY"
+      },
+      {
+        "start": 336,
+        "end": 346,
+        "text": "1 de julio",
+        "type": "DATE"
+      },
+      {
+        "start": 350,
+        "end": 373,
+        "text": "20 de diciembre de 2024",
+        "type": "DATE"
+      },
+      {
+        "start": 526,
+        "end": 538,
+        "text": "CHF 2'312.40",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 587,
+        "end": 613,
+        "text": "CH31 0076 8300 1452 9087 2",
+        "type": "IBAN"
+      },
+      {
+        "start": 624,
+        "end": 644,
+        "text": "7 de febrero de 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 660,
+        "end": 674,
+        "text": "Noemi Basaldua",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 41,
+        "end": 60,
+        "text": "Interimax Genève SA",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 62,
+        "end": 72,
+        "text": "29.01.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 89,
+        "end": 97,
+        "text": "Basaldua",
+        "type": "PERSON"
+      },
+      {
+        "start": 125,
+        "end": 141,
+        "text": "Fuentealba Rojas",
+        "type": "PERSON"
+      },
+      {
+        "start": 188,
+        "end": 197,
+        "text": "CHF 27.10",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 270,
+        "end": 286,
+        "text": "Thierry Monachon",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

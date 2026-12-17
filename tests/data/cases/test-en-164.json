@@ -1,0 +1,123 @@
+{
+  "name": "test-en-164",
+  "description": "Couple working at a mountain hut, flat with broken water supply, chat in English, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "Signal chat, advice centre Unia Oberwallis\n\n[14.10.2025 19:20] Advisor Lea: Good evening, I got your message through the form. You and your husband both work at Hotel Triftkessel Saas-Almagell, right?\n[14.10.2025 19:31] client: yes we are the Kariuki couple, the hotel gives us a small flat in the annex. since 3 weeks no hot water and the toilet is broken, we use the guest toilet at night\n[14.10.2025 19:32] client: still they take 1100 chf every month\n[14.10.2025 19:40] Advisor Lea: That is a serious defect. Please write an e-mail to the hotel with a deadline of 10 days for the repair and keep a copy. If nothing happens, you can ask for a rent reduction. Can you come to Visp on 21.10.2025?\n[14.10.2025 19:41] client: we have only Tuesday free"
+  ],
+  "expected": [
+    {
+      "text": "Unia Oberwallis",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "14.10.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Lea",
+      "type": "PERSON"
+    },
+    {
+      "text": "Hotel Triftkessel Saas-Almagell",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Kariuki",
+      "type": "FAMILY"
+    },
+    {
+      "text": "1100 chf",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Visp",
+      "type": "CITY"
+    },
+    {
+      "text": "21.10.2025",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 27,
+        "end": 42,
+        "text": "Unia Oberwallis",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 45,
+        "end": 55,
+        "text": "14.10.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 71,
+        "end": 74,
+        "text": "Lea",
+        "type": "PERSON"
+      },
+      {
+        "start": 161,
+        "end": 192,
+        "text": "Hotel Triftkessel Saas-Almagell",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 202,
+        "end": 212,
+        "text": "14.10.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 243,
+        "end": 250,
+        "text": "Kariuki",
+        "type": "FAMILY"
+      },
+      {
+        "start": 392,
+        "end": 402,
+        "text": "14.10.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 434,
+        "end": 442,
+        "text": "1100 chf",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 456,
+        "end": 466,
+        "text": "14.10.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 482,
+        "end": 485,
+        "text": "Lea",
+        "type": "PERSON"
+      },
+      {
+        "start": 678,
+        "end": 682,
+        "text": "Visp",
+        "type": "CITY"
+      },
+      {
+        "start": 686,
+        "end": 696,
+        "text": "21.10.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 699,
+        "end": 709,
+        "text": "14.10.2025",
+        "type": "DATE"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,135 @@
+{
+  "name": "test-es-242",
+  "description": "Hotel laundry worker with occupational asthma, Suva decision of unsuitability, letter in Spanish, Reinigung. Written by hand, all data is fictional.",
+  "documents": [
+    "Davos, 14 de enero de 2025\n\nEstimada Sra. Celeste Marroquín:\n\nComo le expliqué en nuestra cita, la Suva ha dictado el 07.01.2025 una «decisión de ineptitud» (Nichteignungsverfügung): usted ya no puede trabajar en la lavandería del Hotel Schatzalp Residenz por su asma causada por el polvo de los tejidos y los productos químicos.\n\nEsto tiene consecuencias importantes:\n• Usted tiene derecho a una indemnización de transición (Übergangsentschädigung) de la Suva durante un máximo de cuatro meses si pierde ingresos.\n• El hotel debe intentar darle otro puesto sin exposición. El Sr. Curdin Pally, director, ya me dijo por teléfono que podría trabajar en la recepción del personal.\n\nLe ruego que me confirme antes del 24.01.2025 si acepta esta propuesta.\n\nCordialmente,\nEvaristo Navarrete\nUnia Graubünden, oficina de Davos\nTel. 081 410 22 73"
+  ],
+  "expected": [
+    {
+      "text": "Davos",
+      "type": "CITY"
+    },
+    {
+      "text": "14 de enero de 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Celeste Marroquín",
+      "type": "PERSON"
+    },
+    {
+      "text": "Suva",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "07.01.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Hotel Schatzalp Residenz",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Curdin Pally",
+      "type": "PERSON"
+    },
+    {
+      "text": "24.01.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Evaristo Navarrete",
+      "type": "PERSON"
+    },
+    {
+      "text": "Unia Graubünden",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "081 410 22 73",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 5,
+        "text": "Davos",
+        "type": "CITY"
+      },
+      {
+        "start": 7,
+        "end": 26,
+        "text": "14 de enero de 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 42,
+        "end": 59,
+        "text": "Celeste Marroquín",
+        "type": "PERSON"
+      },
+      {
+        "start": 99,
+        "end": 103,
+        "text": "Suva",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 118,
+        "end": 128,
+        "text": "07.01.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 231,
+        "end": 255,
+        "text": "Hotel Schatzalp Residenz",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 456,
+        "end": 460,
+        "text": "Suva",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 581,
+        "end": 593,
+        "text": "Curdin Pally",
+        "type": "PERSON"
+      },
+      {
+        "start": 715,
+        "end": 725,
+        "text": "24.01.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 767,
+        "end": 785,
+        "text": "Evaristo Navarrete",
+        "type": "PERSON"
+      },
+      {
+        "start": 786,
+        "end": 801,
+        "text": "Unia Graubünden",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 814,
+        "end": 819,
+        "text": "Davos",
+        "type": "CITY"
+      },
+      {
+        "start": 825,
+        "end": 838,
+        "text": "081 410 22 73",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

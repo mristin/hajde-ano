@@ -1,0 +1,113 @@
+{
+  "name": "train-i-138",
+  "description": "SMS sequence between a warehouse worker and HR about missing salary certificate for the unemployment fund, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "12.02.2026 09:05 – An: Frau Kälin HR\nGuten Morgen, die Arbeitslosenkasse braucht immer noch die Arbeitgeberbescheinigung und die Lohnabrechnungen Oktober–Januar. Ohne das zahlen sie nichts. Gruss Wiktoria Nowak\n\n12.02.2026 11:47 – Von: Frau Kälin HR\nHallo Frau Nowak, das ist in Bearbeitung. Unsere Buchhaltung ist überlastet.\n\n19.02.2026 08:30 – An: Frau Kälin HR\nImmer noch nichts. Ich habe kein Geld für die Miete (CHF 1'380.–). Die Kasse sagt, Sie müssen es bis 26.02. schicken, sonst melden sie es.\n\n19.02.2026 08:52 – Von: Frau Kälin HR\nWird heute verschickt."
+  ],
+  "expected": [
+    {
+      "text": "12.02.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Kälin",
+      "type": "PERSON"
+    },
+    {
+      "text": "Wiktoria Nowak",
+      "type": "PERSON"
+    },
+    {
+      "text": "Nowak",
+      "type": "PERSON"
+    },
+    {
+      "text": "19.02.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 1'380.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "26.02.",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 10,
+        "text": "12.02.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 28,
+        "end": 33,
+        "text": "Kälin",
+        "type": "PERSON"
+      },
+      {
+        "start": 196,
+        "end": 210,
+        "text": "Wiktoria Nowak",
+        "type": "PERSON"
+      },
+      {
+        "start": 212,
+        "end": 222,
+        "text": "12.02.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 241,
+        "end": 246,
+        "text": "Kälin",
+        "type": "PERSON"
+      },
+      {
+        "start": 261,
+        "end": 266,
+        "text": "Nowak",
+        "type": "PERSON"
+      },
+      {
+        "start": 328,
+        "end": 338,
+        "text": "19.02.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 356,
+        "end": 361,
+        "text": "Kälin",
+        "type": "PERSON"
+      },
+      {
+        "start": 418,
+        "end": 429,
+        "text": "CHF 1'380.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 466,
+        "end": 472,
+        "text": "26.02.",
+        "type": "DATE"
+      },
+      {
+        "start": 505,
+        "end": 515,
+        "text": "19.02.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 534,
+        "end": 539,
+        "text": "Kälin",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

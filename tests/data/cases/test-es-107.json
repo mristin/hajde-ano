@@ -1,0 +1,103 @@
+{
+  "name": "test-es-107",
+  "description": "Voice message transcript of a warehouse worker injured by a pallet, Spanish, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "Transcripción de mensaje de voz (recibido el 09.01.2025, 18:42)\n\n\"Buenas tardes, le habla Yuliana Restrepo Arango, la que vino con mi prima Maritza. Mire, el martes se me cayó un palé en el pie en el almacén de Distrilog AG en Frauenfeld y el capataz, el señor Odermatt, no quiso apuntar el accidente. Dice que si lo declaro a la Suva me quedo sin contrato. Estoy con el pie hinchado y el médico me dio baja hasta el 20 de enero. ¿Qué hago? Mi número es el 079 552 08 61. Gracias.\""
+  ],
+  "expected": [
+    {
+      "text": "09.01.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Yuliana Restrepo Arango",
+      "type": "PERSON"
+    },
+    {
+      "text": "Maritza",
+      "type": "PERSON"
+    },
+    {
+      "text": "Distrilog AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Frauenfeld",
+      "type": "CITY"
+    },
+    {
+      "text": "Odermatt",
+      "type": "PERSON"
+    },
+    {
+      "text": "Suva",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "20 de enero",
+      "type": "DATE"
+    },
+    {
+      "text": "079 552 08 61",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 45,
+        "end": 55,
+        "text": "09.01.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 90,
+        "end": 113,
+        "text": "Yuliana Restrepo Arango",
+        "type": "PERSON"
+      },
+      {
+        "start": 140,
+        "end": 147,
+        "text": "Maritza",
+        "type": "PERSON"
+      },
+      {
+        "start": 211,
+        "end": 223,
+        "text": "Distrilog AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 227,
+        "end": 237,
+        "text": "Frauenfeld",
+        "type": "CITY"
+      },
+      {
+        "start": 261,
+        "end": 269,
+        "text": "Odermatt",
+        "type": "PERSON"
+      },
+      {
+        "start": 330,
+        "end": 334,
+        "text": "Suva",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 417,
+        "end": 428,
+        "text": "20 de enero",
+        "type": "DATE"
+      },
+      {
+        "start": 457,
+        "end": 470,
+        "text": "079 552 08 61",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

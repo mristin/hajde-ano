@@ -1,0 +1,172 @@
+{
+  "name": "test-c-145",
+  "description": "Withholding tax deducted from a mover's wages but never paid to the tax office, Logistik, Interlaken. Written by hand, all data is fictional.",
+  "documents": [
+    "Steuerverwaltung des Kantons Bern\nAbteilung Quellensteuer\n\nHerrn\nGergely Fodor\nWeissenaustrasse 17\n3800 Unterseen\n\nBern, 3. März 2026\nReferenz: QST-2025-884231\n\nSehr geehrter Herr Fodor\nFür das Jahr 2025 sind bei uns keine Quellensteuerabrechnungen Ihrer Arbeitgeberin, der Brienz-Interlaken Umzüge & Logistik GmbH, eingegangen. Wir stellen Ihnen deshalb die Steuer von CHF 3'214.80 direkt in Rechnung. Falls Ihnen die Quellensteuer bereits vom Lohn abgezogen wurde, reichen Sie uns bitte die Lohnabrechnungen und den Lohnausweis 2025 bis 31. März 2026 ein.\nFreundliche Grüsse",
+    "Notiz von Herrn Fodor (Ungar, Möbelträger und Fahrer): Auf allen meinen Lohnabrechnungen 2025 steht „Quellensteuer“, zusammen genau 3'214.80 Franken. Der Chef, Herr Lauener, sagt, er hat alles bezahlt, und will mir den Lohnausweis nicht geben."
+  ],
+  "expected": [
+    {
+      "text": "Steuerverwaltung des Kantons Bern",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "Gergely Fodor",
+      "type": "PERSON"
+    },
+    {
+      "text": "Weissenaustrasse 17",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "3800",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Unterseen",
+      "type": "CITY"
+    },
+    {
+      "text": "Bern",
+      "type": "CITY"
+    },
+    {
+      "text": "3. März 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "QST-2025-884231",
+      "type": "CUSTOMER_NUMBER"
+    },
+    {
+      "text": "Fodor",
+      "type": "PERSON"
+    },
+    {
+      "text": "Brienz-Interlaken Umzüge & Logistik GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "CHF 3'214.80",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "31. März 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Ungar",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "3'214.80 Franken",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Lauener",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 33,
+        "text": "Steuerverwaltung des Kantons Bern",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 65,
+        "end": 78,
+        "text": "Gergely Fodor",
+        "type": "PERSON"
+      },
+      {
+        "start": 79,
+        "end": 98,
+        "text": "Weissenaustrasse 17",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 99,
+        "end": 103,
+        "text": "3800",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 104,
+        "end": 113,
+        "text": "Unterseen",
+        "type": "CITY"
+      },
+      {
+        "start": 115,
+        "end": 119,
+        "text": "Bern",
+        "type": "CITY"
+      },
+      {
+        "start": 121,
+        "end": 133,
+        "text": "3. März 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 144,
+        "end": 159,
+        "text": "QST-2025-884231",
+        "type": "CUSTOMER_NUMBER"
+      },
+      {
+        "start": 180,
+        "end": 185,
+        "text": "Fodor",
+        "type": "PERSON"
+      },
+      {
+        "start": 274,
+        "end": 314,
+        "text": "Brienz-Interlaken Umzüge & Logistik GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 370,
+        "end": 382,
+        "text": "CHF 3'214.80",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 539,
+        "end": 552,
+        "text": "31. März 2026",
+        "type": "DATE"
+      }
+    ],
+    [
+      {
+        "start": 16,
+        "end": 21,
+        "text": "Fodor",
+        "type": "PERSON"
+      },
+      {
+        "start": 23,
+        "end": 28,
+        "text": "Ungar",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 132,
+        "end": 148,
+        "text": "3'214.80 Franken",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 165,
+        "end": 172,
+        "text": "Lauener",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

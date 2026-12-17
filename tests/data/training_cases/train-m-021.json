@@ -1,0 +1,137 @@
+{
+  "name": "train-m-021",
+  "description": "WhatsApp chat between two meal couriers about a missing platform payment, French. Written by hand, all data is fictional.",
+  "documents": [
+    "[12/09/2025 21:47] Moussa: frère tu as reçu le virement de LivrOuest?\n[12/09/2025 21:49] Abdou Sène: non rien. ils disent bug de l'appli\n[12/09/2025 21:50] Moussa: moi il manque 340 francs, 3 semaines de courses\n[12/09/2025 21:52] Abdou Sène: va voir le syndicat à Genève, ils m'ont aidé l'année passée\n[12/09/2025 21:53] Moussa: ok demain. tu as le numéro?\n[12/09/2025 21:53] Abdou Sène: 022 818 03 40"
+  ],
+  "expected": [
+    {
+      "text": "12/09/2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Moussa",
+      "type": "PERSON"
+    },
+    {
+      "text": "LivrOuest",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Abdou Sène",
+      "type": "PERSON"
+    },
+    {
+      "text": "340 francs",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Genève",
+      "type": "CITY"
+    },
+    {
+      "text": "022 818 03 40",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 1,
+        "end": 11,
+        "text": "12/09/2025",
+        "type": "DATE"
+      },
+      {
+        "start": 19,
+        "end": 25,
+        "text": "Moussa",
+        "type": "PERSON"
+      },
+      {
+        "start": 59,
+        "end": 68,
+        "text": "LivrOuest",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 71,
+        "end": 81,
+        "text": "12/09/2025",
+        "type": "DATE"
+      },
+      {
+        "start": 89,
+        "end": 99,
+        "text": "Abdou Sène",
+        "type": "PERSON"
+      },
+      {
+        "start": 138,
+        "end": 148,
+        "text": "12/09/2025",
+        "type": "DATE"
+      },
+      {
+        "start": 156,
+        "end": 162,
+        "text": "Moussa",
+        "type": "PERSON"
+      },
+      {
+        "start": 178,
+        "end": 188,
+        "text": "340 francs",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 213,
+        "end": 223,
+        "text": "12/09/2025",
+        "type": "DATE"
+      },
+      {
+        "start": 231,
+        "end": 241,
+        "text": "Abdou Sène",
+        "type": "PERSON"
+      },
+      {
+        "start": 265,
+        "end": 271,
+        "text": "Genève",
+        "type": "CITY"
+      },
+      {
+        "start": 304,
+        "end": 314,
+        "text": "12/09/2025",
+        "type": "DATE"
+      },
+      {
+        "start": 322,
+        "end": 328,
+        "text": "Moussa",
+        "type": "PERSON"
+      },
+      {
+        "start": 359,
+        "end": 369,
+        "text": "12/09/2025",
+        "type": "DATE"
+      },
+      {
+        "start": 377,
+        "end": 387,
+        "text": "Abdou Sène",
+        "type": "PERSON"
+      },
+      {
+        "start": 389,
+        "end": 402,
+        "text": "022 818 03 40",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

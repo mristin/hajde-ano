@@ -1,0 +1,53 @@
+{
+  "name": "test-en-172",
+  "description": "Very short WhatsApp, cleaner asking whether she must leave the flat after quitting, English, Reinigung. Written by hand, all data is fictional.",
+  "documents": [
+    "Hello Sabine, I quit at Sparkle Clean but they say I must leave the apartment in 2 weeks. Is that true?? I have kids in school in Dietikon. Joy O."
+  ],
+  "expected": [
+    {
+      "text": "Sabine",
+      "type": "PERSON"
+    },
+    {
+      "text": "Sparkle Clean",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Dietikon",
+      "type": "CITY"
+    },
+    {
+      "text": "Joy O.",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 6,
+        "end": 12,
+        "text": "Sabine",
+        "type": "PERSON"
+      },
+      {
+        "start": 24,
+        "end": 37,
+        "text": "Sparkle Clean",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 130,
+        "end": 138,
+        "text": "Dietikon",
+        "type": "CITY"
+      },
+      {
+        "start": 140,
+        "end": 146,
+        "text": "Joy O.",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

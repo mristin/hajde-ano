@@ -1,0 +1,113 @@
+{
+  "name": "test-en-302",
+  "description": "Au pair texts a friend that her host family keeps her passport, chat, care and domestic work, English. Written by hand, all data is fictional.",
+  "documents": [
+    "[18:42] Wanjiru: hey are u free tmrw?? need advice\n[18:43] Wanjiru: the Grandjean family took my passport \"for safety\" and now madame says i get it back only in july\n[18:43] Wanjiru: also they want me to clean the whole house in Epalinges every saturday, thats not in the au pair contract\n[18:47] Abena: no way. thats not allowed\n[18:47] Abena: my cousin went to a place in lausanne, Point d'Appui Travailleuses, they help for free\n[18:48] Abena: their number 021 614 37 80\n[18:50] Wanjiru: ok thx. pocket money also late, 2 weeks now, CHF 820 missing"
+  ],
+  "expected": [
+    {
+      "text": "Wanjiru",
+      "type": "PERSON"
+    },
+    {
+      "text": "Grandjean",
+      "type": "FAMILY"
+    },
+    {
+      "text": "Epalinges",
+      "type": "CITY"
+    },
+    {
+      "text": "Abena",
+      "type": "PERSON"
+    },
+    {
+      "text": "Point d'Appui Travailleuses",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "021 614 37 80",
+      "type": "PHONE"
+    },
+    {
+      "text": "CHF 820",
+      "type": "AMOUNT"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 8,
+        "end": 15,
+        "text": "Wanjiru",
+        "type": "PERSON"
+      },
+      {
+        "start": 59,
+        "end": 66,
+        "text": "Wanjiru",
+        "type": "PERSON"
+      },
+      {
+        "start": 72,
+        "end": 81,
+        "text": "Grandjean",
+        "type": "FAMILY"
+      },
+      {
+        "start": 174,
+        "end": 181,
+        "text": "Wanjiru",
+        "type": "PERSON"
+      },
+      {
+        "start": 229,
+        "end": 238,
+        "text": "Epalinges",
+        "type": "CITY"
+      },
+      {
+        "start": 297,
+        "end": 302,
+        "text": "Abena",
+        "type": "PERSON"
+      },
+      {
+        "start": 338,
+        "end": 343,
+        "text": "Abena",
+        "type": "PERSON"
+      },
+      {
+        "start": 384,
+        "end": 411,
+        "text": "Point d'Appui Travailleuses",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 440,
+        "end": 445,
+        "text": "Abena",
+        "type": "PERSON"
+      },
+      {
+        "start": 460,
+        "end": 473,
+        "text": "021 614 37 80",
+        "type": "PHONE"
+      },
+      {
+        "start": 482,
+        "end": 489,
+        "text": "Wanjiru",
+        "type": "PERSON"
+      },
+      {
+        "start": 536,
+        "end": 543,
+        "text": "CHF 820",
+        "type": "AMOUNT"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,133 @@
+{
+  "name": "train-k-094",
+  "description": "E-mail in imperfect French from a cleaner dismissed during maternity leave, Reinigung. Written by hand, all data is fictional.",
+  "documents": [
+    "De: rosarioalves83@hotmail.com\nÀ: info@syndicat-ne.ch\nDate: 19.01.2026\nObjet: licenciement pendant mon congé\n\nBonjour madame monsieur,\n\nje suis Rosário Alves Pinheiro, je travaille dans le nettoyage chez Clean Express Montagnes à La Chaux-de-Fonds depuis 2020. Mon bébé est né le 27 novembre 2025, je suis en congé maternité. Hier j'ai reçu une lettre recommandée de licenciement pour le 31 mars, signée par Mme Sandoz. Elle dit que mon poste au collège est supprimé.\n\nEst-ce que ils peuvent faire ça quand je suis en congé? Je comprends pas bien les lois en Suisse. Je peux venir à la permanence avec la lettre, je suis libre le matin.\n\nMerci beaucoup\nRosário\n032 913 47 50"
+  ],
+  "expected": [
+    {
+      "text": "rosarioalves83@hotmail.com",
+      "type": "EMAIL"
+    },
+    {
+      "text": "info@syndicat-ne.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "19.01.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Rosário Alves Pinheiro",
+      "type": "PERSON"
+    },
+    {
+      "text": "Clean Express Montagnes",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "La Chaux-de-Fonds",
+      "type": "CITY"
+    },
+    {
+      "text": "27 novembre 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "31 mars",
+      "type": "DATE"
+    },
+    {
+      "text": "Sandoz",
+      "type": "PERSON"
+    },
+    {
+      "text": "Suisse",
+      "type": "COUNTRY"
+    },
+    {
+      "text": "Rosário",
+      "type": "PERSON"
+    },
+    {
+      "text": "032 913 47 50",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 4,
+        "end": 30,
+        "text": "rosarioalves83@hotmail.com",
+        "type": "EMAIL"
+      },
+      {
+        "start": 34,
+        "end": 53,
+        "text": "info@syndicat-ne.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 60,
+        "end": 70,
+        "text": "19.01.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 144,
+        "end": 166,
+        "text": "Rosário Alves Pinheiro",
+        "type": "PERSON"
+      },
+      {
+        "start": 204,
+        "end": 227,
+        "text": "Clean Express Montagnes",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 230,
+        "end": 247,
+        "text": "La Chaux-de-Fonds",
+        "type": "CITY"
+      },
+      {
+        "start": 280,
+        "end": 296,
+        "text": "27 novembre 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 388,
+        "end": 395,
+        "text": "31 mars",
+        "type": "DATE"
+      },
+      {
+        "start": 412,
+        "end": 418,
+        "text": "Sandoz",
+        "type": "PERSON"
+      },
+      {
+        "start": 559,
+        "end": 565,
+        "text": "Suisse",
+        "type": "COUNTRY"
+      },
+      {
+        "start": 653,
+        "end": 660,
+        "text": "Rosário",
+        "type": "PERSON"
+      },
+      {
+        "start": 661,
+        "end": 674,
+        "text": "032 913 47 50",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

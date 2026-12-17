@@ -1,0 +1,73 @@
+{
+  "name": "train-g-071",
+  "description": "Very short SMS from a delivery rider about a stolen e-bike, St. Gallen, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "Grüezi Herr Kobelt, Velo vo de Firma isch gstohle worde vor em Migros Neudorf. Chef vo Tellerflitzer will jetzt Fr. 2'400 vo mim Lohn. Gruess Amanuel"
+  ],
+  "expected": [
+    {
+      "text": "Kobelt",
+      "type": "PERSON"
+    },
+    {
+      "text": "Migros",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Neudorf",
+      "type": "CITY"
+    },
+    {
+      "text": "Tellerflitzer",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Fr. 2'400",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Amanuel",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 12,
+        "end": 18,
+        "text": "Kobelt",
+        "type": "PERSON"
+      },
+      {
+        "start": 63,
+        "end": 69,
+        "text": "Migros",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 70,
+        "end": 77,
+        "text": "Neudorf",
+        "type": "CITY"
+      },
+      {
+        "start": 87,
+        "end": 100,
+        "text": "Tellerflitzer",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 112,
+        "end": 121,
+        "text": "Fr. 2'400",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 142,
+        "end": 149,
+        "text": "Amanuel",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

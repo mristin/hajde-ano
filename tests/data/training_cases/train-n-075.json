@@ -1,0 +1,92 @@
+{
+  "name": "train-n-075",
+  "description": "Request for interim reference at a family-run café and reply, two documents, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "Betreff: Zwischenzeugnis\n\nGuten Tag Familie Zgraggen\n\nIch arbeite seit bald drei Jahren bei Ihnen im Café Reussbrücke. Weil ich nächstes Jahr die Ausbildung zur Fachfrau Hauswirtschaft machen möchte, brauche ich für die Bewerbung ein Zwischenzeugnis. Könnten Sie mir dieses bis Ende Monat ausstellen?\n\nVielen Dank und freundliche Grüsse\nShqipe Zymberi",
+    "Liebe Shqipe\n\nNatürlich, das machen wir gern. Mein Mann schreibt es am Wochenende, du bekommst es spätestens am 28.11. Wir hoffen aber, dass du uns bis zum Ende der Saison im Frühling erhalten bleibst!\n\nHerzlich\nMonika Zgraggen\nCafé Reussbrücke, Altdorf"
+  ],
+  "expected": [
+    {
+      "text": "Zgraggen",
+      "type": "PERSON"
+    },
+    {
+      "text": "Café Reussbrücke",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Shqipe Zymberi",
+      "type": "PERSON"
+    },
+    {
+      "text": "Shqipe",
+      "type": "PERSON"
+    },
+    {
+      "text": "28.11.",
+      "type": "DATE"
+    },
+    {
+      "text": "Monika Zgraggen",
+      "type": "PERSON"
+    },
+    {
+      "text": "Altdorf",
+      "type": "CITY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 44,
+        "end": 52,
+        "text": "Zgraggen",
+        "type": "PERSON"
+      },
+      {
+        "start": 101,
+        "end": 117,
+        "text": "Café Reussbrücke",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 337,
+        "end": 351,
+        "text": "Shqipe Zymberi",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 6,
+        "end": 12,
+        "text": "Shqipe",
+        "type": "PERSON"
+      },
+      {
+        "start": 112,
+        "end": 118,
+        "text": "28.11.",
+        "type": "DATE"
+      },
+      {
+        "start": 212,
+        "end": 227,
+        "text": "Monika Zgraggen",
+        "type": "PERSON"
+      },
+      {
+        "start": 228,
+        "end": 244,
+        "text": "Café Reussbrücke",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 246,
+        "end": 253,
+        "text": "Altdorf",
+        "type": "CITY"
+      }
+    ]
+  ]
+}

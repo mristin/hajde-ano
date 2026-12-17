@@ -1,0 +1,142 @@
+{
+  "name": "train-i-067",
+  "description": "E-mail exchange between a cleaner and her employer's HR about cockroaches in the company flat, French, Reinigung. Written by hand, all data is fictional.",
+  "documents": [
+    "De: Rosa Elena Quispe Mamani\nÀ: rh@brillantlac.ch\nDate: 18 août 2025\nObjet: cafards appartement Morges\n\nBonjour Madame Cuendet,\nComme je vous l'ai dit au téléphone, il y a des cafards dans la cuisine de l'appartement que la société me loue à la Rue Louis-de-Savoie 61. J'ai mis des pièges mais ça ne suffit pas. Ma fille de 4 ans dort dans la même pièce. Pouvez-vous envoyer un désinsectiseur?\nMerci,\nRosa Elena Quispe",
+    "De: Murielle Cuendet <rh@brillantlac.ch>\nDate: 25 août 2025\n\nMadame Quispe,\nL'appartement vous est mis à disposition à prix réduit en tant que collaboratrice de Brillant Lac Nettoyages SA. L'entretien courant est à votre charge. Si vous n'êtes pas satisfaite, vous pouvez le rendre avec un mois de préavis.\nCordialement,\nM. Cuendet, Ressources humaines"
+  ],
+  "expected": [
+    {
+      "text": "Rosa Elena Quispe Mamani",
+      "type": "PERSON"
+    },
+    {
+      "text": "rh@brillantlac.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "18 août 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Morges",
+      "type": "CITY"
+    },
+    {
+      "text": "Cuendet",
+      "type": "PERSON"
+    },
+    {
+      "text": "Rue Louis-de-Savoie 61",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "Rosa Elena Quispe",
+      "type": "PERSON"
+    },
+    {
+      "text": "Murielle Cuendet",
+      "type": "PERSON"
+    },
+    {
+      "text": "25 août 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Quispe",
+      "type": "PERSON"
+    },
+    {
+      "text": "Brillant Lac Nettoyages SA",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "M. Cuendet",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 4,
+        "end": 28,
+        "text": "Rosa Elena Quispe Mamani",
+        "type": "PERSON"
+      },
+      {
+        "start": 32,
+        "end": 49,
+        "text": "rh@brillantlac.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 56,
+        "end": 68,
+        "text": "18 août 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 96,
+        "end": 102,
+        "text": "Morges",
+        "type": "CITY"
+      },
+      {
+        "start": 119,
+        "end": 126,
+        "text": "Cuendet",
+        "type": "PERSON"
+      },
+      {
+        "start": 245,
+        "end": 267,
+        "text": "Rue Louis-de-Savoie 61",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 401,
+        "end": 418,
+        "text": "Rosa Elena Quispe",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 4,
+        "end": 20,
+        "text": "Murielle Cuendet",
+        "type": "PERSON"
+      },
+      {
+        "start": 22,
+        "end": 39,
+        "text": "rh@brillantlac.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 47,
+        "end": 59,
+        "text": "25 août 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 68,
+        "end": 74,
+        "text": "Quispe",
+        "type": "PERSON"
+      },
+      {
+        "start": 161,
+        "end": 187,
+        "text": "Brillant Lac Nettoyages SA",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 321,
+        "end": 331,
+        "text": "M. Cuendet",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

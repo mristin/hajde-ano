@@ -1,0 +1,231 @@
+{
+  "name": "test-a-025-ch",
+  "description": "Temp warehouse picker sent home early and paid only for hours worked, Logistik. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "Von: oksana.melnychuk@example.com\nAn: thurgau@example.org\nDatum: 02.12.2025\nBetreff: Frage Lohn\n\nGuten Tag\nIch bin Oksana Melnychuk, Ukrainerin mit Status S (Ausweis S 0047 1129). Ich arbeite über die Agentur JobBridge Ostschweiz GmbH als Kommissioniererin im Verteilzentrum der Thurlog AG in Frauenfeld. Im Vertrag stehen 42 Stunden, aber seit Oktober 2025 werde ich oft nach drei Stunden nach Hause geschickt und nur diese Stunden werden bezahlt. Im November bekam ich nur CHF 1'905.60 netto. Ist das erlaubt?\nMit freundlichen Grüssen\nO. Melnychuk",
+    "Sehr geehrte Frau Melnychuk\n\nWenn der Einsatzbetrieb Sie nach Hause schickt, obwohl Sie arbeiten möchten, schuldet die Arbeitgeberin – das ist die Agentur, nicht die Thurlog – grundsätzlich trotzdem den Lohn für die vereinbarte Zeit. Bitte senden Sie uns Ihren Rahmenvertrag, die Einsatzverträge und Ihre Lohnabrechnungen. Wir prüfen auch, ob der Mindestlohn eingehalten ist.\n\nFreundliche Grüsse\nDaniel Hug, Syna Region Ostschweiz",
+    "Nachtrag 09.12.2025: Disponent der JobBridge, Herr Ivan Petrovic, sagt am Telefon, Arbeit auf Abruf sei «in der Logistik normal». Brief an die JobBridge geht morgen raus, Kopie an Frau Melnychuk. – DH"
+  ],
+  "expected": [
+    {
+      "text": "oksana.melnychuk@example.com",
+      "type": "EMAIL"
+    },
+    {
+      "text": "thurgau@example.org",
+      "type": "EMAIL"
+    },
+    {
+      "text": "02.12.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Oksana Melnychuk",
+      "type": "PERSON"
+    },
+    {
+      "text": "Ukrainerin",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "S 0047 1129",
+      "type": "PERMIT_NUMBER"
+    },
+    {
+      "text": "JobBridge Ostschweiz GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Thurlog AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Frauenfeld",
+      "type": "CITY"
+    },
+    {
+      "text": "Oktober 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 1'905.60",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "O. Melnychuk",
+      "type": "PERSON"
+    },
+    {
+      "text": "Melnychuk",
+      "type": "PERSON"
+    },
+    {
+      "text": "Thurlog",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Daniel Hug",
+      "type": "PERSON"
+    },
+    {
+      "text": "Syna Region Ostschweiz",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "09.12.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "JobBridge",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Ivan Petrovic",
+      "type": "PERSON"
+    },
+    {
+      "text": "DH",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 5,
+        "end": 33,
+        "text": "oksana.melnychuk@example.com",
+        "type": "EMAIL"
+      },
+      {
+        "start": 38,
+        "end": 57,
+        "text": "thurgau@example.org",
+        "type": "EMAIL"
+      },
+      {
+        "start": 65,
+        "end": 75,
+        "text": "02.12.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 115,
+        "end": 131,
+        "text": "Oksana Melnychuk",
+        "type": "PERSON"
+      },
+      {
+        "start": 133,
+        "end": 143,
+        "text": "Ukrainerin",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 166,
+        "end": 177,
+        "text": "S 0047 1129",
+        "type": "PERMIT_NUMBER"
+      },
+      {
+        "start": 209,
+        "end": 234,
+        "text": "JobBridge Ostschweiz GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 279,
+        "end": 289,
+        "text": "Thurlog AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 293,
+        "end": 303,
+        "text": "Frauenfeld",
+        "type": "CITY"
+      },
+      {
+        "start": 345,
+        "end": 357,
+        "text": "Oktober 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 475,
+        "end": 487,
+        "text": "CHF 1'905.60",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 537,
+        "end": 549,
+        "text": "O. Melnychuk",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 18,
+        "end": 27,
+        "text": "Melnychuk",
+        "type": "PERSON"
+      },
+      {
+        "start": 166,
+        "end": 173,
+        "text": "Thurlog",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 396,
+        "end": 406,
+        "text": "Daniel Hug",
+        "type": "PERSON"
+      },
+      {
+        "start": 408,
+        "end": 430,
+        "text": "Syna Region Ostschweiz",
+        "type": "ORGANIZATION"
+      }
+    ],
+    [
+      {
+        "start": 9,
+        "end": 19,
+        "text": "09.12.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 35,
+        "end": 44,
+        "text": "JobBridge",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 51,
+        "end": 64,
+        "text": "Ivan Petrovic",
+        "type": "PERSON"
+      },
+      {
+        "start": 143,
+        "end": 152,
+        "text": "JobBridge",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 185,
+        "end": 194,
+        "text": "Melnychuk",
+        "type": "PERSON"
+      },
+      {
+        "start": 198,
+        "end": 200,
+        "text": "DH",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

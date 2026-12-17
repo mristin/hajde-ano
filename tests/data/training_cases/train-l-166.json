@@ -1,0 +1,178 @@
+{
+  "name": "train-l-166",
+  "description": "Debt collection against domestic worker employer for unpaid final wage, Betreibungsbegehren. Written by hand, all data is fictional.",
+  "documents": [
+    "Betreibungsbegehren\nan das Betreibungsamt Meilen-Herrliberg-Erlenbach\n\nGläubigerin: Kanchana Srisuwan, Dorfstrasse 3a, 8706 Meilen\nSchuldner: Herr Beat Ochsenbein, Schipfgut 17, 8704 Herrliberg\n\nForderung: CHF 2'745.– nebst Zins zu 5 % seit 01.07.2025\nForderungsgrund: Ausstehender Lohn Juni 2025 und Ferienentschädigung aus Arbeitsvertrag als Haushaltshilfe\n\nMeilen, 12.08.2025\nK. Srisuwan",
+    "Betreibungsamt Meilen-Herrliberg-Erlenbach\nZahlungsbefehl Nr. 25-04412 ist am 20.08.2025 zugestellt worden. Der Schuldner hat Rechtsvorschlag erhoben."
+  ],
+  "expected": [
+    {
+      "text": "Betreibungsamt Meilen-Herrliberg-Erlenbach",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "Kanchana Srisuwan",
+      "type": "PERSON"
+    },
+    {
+      "text": "Dorfstrasse 3a",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "8706",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Meilen",
+      "type": "CITY"
+    },
+    {
+      "text": "Beat Ochsenbein",
+      "type": "PERSON"
+    },
+    {
+      "text": "Schipfgut 17",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "8704",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Herrliberg",
+      "type": "CITY"
+    },
+    {
+      "text": "CHF 2'745.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "01.07.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "12.08.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "K. Srisuwan",
+      "type": "PERSON"
+    },
+    {
+      "text": "25-04412",
+      "type": "DEBT_COLLECTION_REF"
+    },
+    {
+      "text": "20.08.2025",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 27,
+        "end": 69,
+        "text": "Betreibungsamt Meilen-Herrliberg-Erlenbach",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 84,
+        "end": 101,
+        "text": "Kanchana Srisuwan",
+        "type": "PERSON"
+      },
+      {
+        "start": 103,
+        "end": 117,
+        "text": "Dorfstrasse 3a",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 119,
+        "end": 123,
+        "text": "8706",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 124,
+        "end": 130,
+        "text": "Meilen",
+        "type": "CITY"
+      },
+      {
+        "start": 147,
+        "end": 162,
+        "text": "Beat Ochsenbein",
+        "type": "PERSON"
+      },
+      {
+        "start": 164,
+        "end": 176,
+        "text": "Schipfgut 17",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 178,
+        "end": 182,
+        "text": "8704",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 183,
+        "end": 193,
+        "text": "Herrliberg",
+        "type": "CITY"
+      },
+      {
+        "start": 206,
+        "end": 217,
+        "text": "CHF 2'745.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 241,
+        "end": 251,
+        "text": "01.07.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 360,
+        "end": 366,
+        "text": "Meilen",
+        "type": "CITY"
+      },
+      {
+        "start": 368,
+        "end": 378,
+        "text": "12.08.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 379,
+        "end": 390,
+        "text": "K. Srisuwan",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 0,
+        "end": 42,
+        "text": "Betreibungsamt Meilen-Herrliberg-Erlenbach",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 62,
+        "end": 70,
+        "text": "25-04412",
+        "type": "DEBT_COLLECTION_REF"
+      },
+      {
+        "start": 78,
+        "end": 88,
+        "text": "20.08.2025",
+        "type": "DATE"
+      }
+    ]
+  ]
+}

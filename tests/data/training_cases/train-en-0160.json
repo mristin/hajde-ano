@@ -1,0 +1,103 @@
+{
+  "name": "train-en-0160",
+  "description": "Short complaint from Indian waiter about rent deducted after he moved out, Gastro, English. Written by hand, all data is fictional.",
+  "documents": [
+    "To Zum Goldenen Löwen, Mr Stadelmann\n\nI moved out from the staff room on 28.02.2025 and gave back the keys to you personally. But in my March pay slip you deducted again Fr. 490 rent. Please pay back this money to my account CH62 0076 1016 0382 9471 5 within 10 days.\n\nRegards\nArjun Pillai\nKnonauerstrasse 9, 6330 Cham"
+  ],
+  "expected": [
+    {
+      "text": "Zum Goldenen Löwen",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Stadelmann",
+      "type": "PERSON"
+    },
+    {
+      "text": "28.02.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Fr. 490",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CH62 0076 1016 0382 9471 5",
+      "type": "IBAN"
+    },
+    {
+      "text": "Arjun Pillai",
+      "type": "PERSON"
+    },
+    {
+      "text": "Knonauerstrasse 9",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "6330",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Cham",
+      "type": "CITY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 3,
+        "end": 21,
+        "text": "Zum Goldenen Löwen",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 26,
+        "end": 36,
+        "text": "Stadelmann",
+        "type": "PERSON"
+      },
+      {
+        "start": 73,
+        "end": 83,
+        "text": "28.02.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 170,
+        "end": 177,
+        "text": "Fr. 490",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 225,
+        "end": 251,
+        "text": "CH62 0076 1016 0382 9471 5",
+        "type": "IBAN"
+      },
+      {
+        "start": 277,
+        "end": 289,
+        "text": "Arjun Pillai",
+        "type": "PERSON"
+      },
+      {
+        "start": 290,
+        "end": 307,
+        "text": "Knonauerstrasse 9",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 309,
+        "end": 313,
+        "text": "6330",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 314,
+        "end": 318,
+        "text": "Cham",
+        "type": "CITY"
+      }
+    ]
+  ]
+}

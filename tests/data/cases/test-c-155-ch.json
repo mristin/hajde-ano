@@ -1,0 +1,134 @@
+{
+  "name": "test-c-155-ch",
+  "description": "Storm days without cable car freight deducted from a monthly salary, Logistik, Engelberg. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "[03.03.26 06:20] Disponent Kurt: Heute kein Materialtransport, Föhnsturm, die Bahn steht. Bleib zu Hause. Der Tag wird nicht bezahlt.\n[03.03.26 06:25] Alvaro: otra vez? ya es el cuarto día. ich habe monatslohn!\n[03.03.26 06:40] Disponent Kurt: Wetterausfall ist höhere Gewalt. Steht so im Reglement.",
+    "Notiz, 5.3.2026: Alvaro Peinado Garrido, Spanier, Monatslohn CHF 4'600.– bei der Ristis Materialtransporte AG in Engelberg. Im Februar 2026 wurden ihm drei, nun ein vierter Tag wegen Sturm abgezogen. Wetterbedingte Ausfälle gehören zum Betriebsrisiko der Arbeitgeberin; der Monatslohn ist geschuldet, wenn er arbeitsbereit war. Reglement verlangen."
+  ],
+  "expected": [
+    {
+      "text": "03.03.26",
+      "type": "DATE"
+    },
+    {
+      "text": "Kurt",
+      "type": "PERSON"
+    },
+    {
+      "text": "Alvaro",
+      "type": "PERSON"
+    },
+    {
+      "text": "5.3.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Alvaro Peinado Garrido",
+      "type": "PERSON"
+    },
+    {
+      "text": "Spanier",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "CHF 4'600.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Ristis Materialtransporte AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Engelberg",
+      "type": "CITY"
+    },
+    {
+      "text": "Februar 2026",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 1,
+        "end": 9,
+        "text": "03.03.26",
+        "type": "DATE"
+      },
+      {
+        "start": 27,
+        "end": 31,
+        "text": "Kurt",
+        "type": "PERSON"
+      },
+      {
+        "start": 135,
+        "end": 143,
+        "text": "03.03.26",
+        "type": "DATE"
+      },
+      {
+        "start": 151,
+        "end": 157,
+        "text": "Alvaro",
+        "type": "PERSON"
+      },
+      {
+        "start": 212,
+        "end": 220,
+        "text": "03.03.26",
+        "type": "DATE"
+      },
+      {
+        "start": 238,
+        "end": 242,
+        "text": "Kurt",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 7,
+        "end": 15,
+        "text": "5.3.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 17,
+        "end": 39,
+        "text": "Alvaro Peinado Garrido",
+        "type": "PERSON"
+      },
+      {
+        "start": 41,
+        "end": 48,
+        "text": "Spanier",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 61,
+        "end": 72,
+        "text": "CHF 4'600.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 81,
+        "end": 109,
+        "text": "Ristis Materialtransporte AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 113,
+        "end": 122,
+        "text": "Engelberg",
+        "type": "CITY"
+      },
+      {
+        "start": 127,
+        "end": 139,
+        "text": "Februar 2026",
+        "type": "DATE"
+      }
+    ]
+  ]
+}

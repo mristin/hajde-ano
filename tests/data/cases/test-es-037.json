@@ -1,0 +1,129 @@
+{
+  "name": "test-es-037",
+  "description": "Chat between a kitchen worker and a union counsellor about forced unpaid cleaning after closing, Gastro, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Santiago Lucumí: buenas, después de cerrar el restaurante nos hacen limpiar 1 hora y la patrona Sra. Odermatt no la marca en el tiempo\nRaquel (Unia): Hola Santiago. Desde cuándo pasa?\nSantiago Lucumí: desde que empecé, 15/05/2024\nRaquel (Unia): Esa hora es trabajo y se paga. Apunta cada día la hora de salida, con foto del reloj si puedes.\nSantiago Lucumí: ok. y si me echan?\nRaquel (Unia): Un despido por reclamar derechos sería abusivo. Ven el martes a la oficina, Strassburgstrasse 11 en Zúrich."
+  ],
+  "expected": [
+    {
+      "text": "Santiago Lucumí",
+      "type": "PERSON"
+    },
+    {
+      "text": "Odermatt",
+      "type": "PERSON"
+    },
+    {
+      "text": "Raquel",
+      "type": "PERSON"
+    },
+    {
+      "text": "Unia",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Santiago",
+      "type": "PERSON"
+    },
+    {
+      "text": "15/05/2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Strassburgstrasse 11",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "Zúrich",
+      "type": "CITY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 15,
+        "text": "Santiago Lucumí",
+        "type": "PERSON"
+      },
+      {
+        "start": 101,
+        "end": 109,
+        "text": "Odermatt",
+        "type": "PERSON"
+      },
+      {
+        "start": 135,
+        "end": 141,
+        "text": "Raquel",
+        "type": "PERSON"
+      },
+      {
+        "start": 143,
+        "end": 147,
+        "text": "Unia",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 155,
+        "end": 163,
+        "text": "Santiago",
+        "type": "PERSON"
+      },
+      {
+        "start": 184,
+        "end": 199,
+        "text": "Santiago Lucumí",
+        "type": "PERSON"
+      },
+      {
+        "start": 219,
+        "end": 229,
+        "text": "15/05/2024",
+        "type": "DATE"
+      },
+      {
+        "start": 230,
+        "end": 236,
+        "text": "Raquel",
+        "type": "PERSON"
+      },
+      {
+        "start": 238,
+        "end": 242,
+        "text": "Unia",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 341,
+        "end": 356,
+        "text": "Santiago Lucumí",
+        "type": "PERSON"
+      },
+      {
+        "start": 377,
+        "end": 383,
+        "text": "Raquel",
+        "type": "PERSON"
+      },
+      {
+        "start": 385,
+        "end": 389,
+        "text": "Unia",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 468,
+        "end": 488,
+        "text": "Strassburgstrasse 11",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 492,
+        "end": 498,
+        "text": "Zúrich",
+        "type": "CITY"
+      }
+    ]
+  ]
+}

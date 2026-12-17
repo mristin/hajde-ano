@@ -1,0 +1,103 @@
+{
+  "name": "test-en-040",
+  "description": "Counsellor e-mail to an Eritrean dishwasher explaining how to record hours, Gastro, simple English. Written by hand, all data is fictional.",
+  "documents": [
+    "Hello Mr Berhane,\n\nas we discussed today, please write down your hours every day: date, start, end, breaks. Take a photo of the roster each week. This is important for the claim against Restaurant Thurbrücke Wil.\n\nIf Mr Ammann asks you to sign a paper about your hours, do not sign before you show it to me.\n\nNext meeting: 4 November 2024, 14:00, at our office Obere Bahnhofstrasse 25, Wil.\n\nKind regards\nSelina Rutz, Arbeitsberatung Fürstenland, 071 913 20 44"
+  ],
+  "expected": [
+    {
+      "text": "Berhane",
+      "type": "PERSON"
+    },
+    {
+      "text": "Restaurant Thurbrücke Wil",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Ammann",
+      "type": "PERSON"
+    },
+    {
+      "text": "4 November 2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Obere Bahnhofstrasse 25",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "Wil",
+      "type": "CITY"
+    },
+    {
+      "text": "Selina Rutz",
+      "type": "PERSON"
+    },
+    {
+      "text": "Arbeitsberatung Fürstenland",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "071 913 20 44",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 9,
+        "end": 16,
+        "text": "Berhane",
+        "type": "PERSON"
+      },
+      {
+        "start": 186,
+        "end": 211,
+        "text": "Restaurant Thurbrücke Wil",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 220,
+        "end": 226,
+        "text": "Ammann",
+        "type": "PERSON"
+      },
+      {
+        "start": 323,
+        "end": 338,
+        "text": "4 November 2024",
+        "type": "DATE"
+      },
+      {
+        "start": 361,
+        "end": 384,
+        "text": "Obere Bahnhofstrasse 25",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 386,
+        "end": 389,
+        "text": "Wil",
+        "type": "CITY"
+      },
+      {
+        "start": 405,
+        "end": 416,
+        "text": "Selina Rutz",
+        "type": "PERSON"
+      },
+      {
+        "start": 418,
+        "end": 445,
+        "text": "Arbeitsberatung Fürstenland",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 447,
+        "end": 460,
+        "text": "071 913 20 44",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

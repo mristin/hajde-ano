@@ -1,0 +1,153 @@
+{
+  "name": "test-es-211",
+  "description": "Dishwasher with skin disease, occupational illness claim to Suva, letter, Gastro, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Zúrich, 3 de marzo de 2025\n\nSuva\nDivisión de enfermedades profesionales\nApartado postal\n6002 Lucerna\n\nAsunto: Notificación de posible enfermedad profesional – Sr. Edwin Yupanqui Sallo, AHV 756.4410.2873.06\n\nMuy señores míos:\n\nEl Sr. Yupanqui trabaja desde mayo de 2022 como lavaplatos en el restaurante Oepfelchammer am Rindermarkt, explotado por Rindermarkt Gastro AG. Desde el otoño de 2024 padece un eccema grave en ambas manos. El dermatólogo, Dr. Christoph Schnyder, relaciona la afección con el contacto continuo con detergentes industriales y guantes de látex.\n\nEl empleador se niega a notificar el caso alegando que «es una alergia personal». Por ello lo notificamos nosotros directamente.\n\nAdjuntamos el informe médico del 14.02.2025.\n\nAtentamente,\nFernanda Lagos Riquelme\nAsesora jurídica, Unia Zúrich-Schaffhausen"
+  ],
+  "expected": [
+    {
+      "text": "Zúrich",
+      "type": "CITY"
+    },
+    {
+      "text": "3 de marzo de 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Suva",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "6002",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Lucerna",
+      "type": "CITY"
+    },
+    {
+      "text": "Edwin Yupanqui Sallo",
+      "type": "PERSON"
+    },
+    {
+      "text": "756.4410.2873.06",
+      "type": "SOCIAL_SECURITY_NUMBER"
+    },
+    {
+      "text": "Yupanqui",
+      "type": "PERSON"
+    },
+    {
+      "text": "Oepfelchammer am Rindermarkt",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Rindermarkt Gastro AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Christoph Schnyder",
+      "type": "PERSON"
+    },
+    {
+      "text": "14.02.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Fernanda Lagos Riquelme",
+      "type": "PERSON"
+    },
+    {
+      "text": "Unia Zúrich-Schaffhausen",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 6,
+        "text": "Zúrich",
+        "type": "CITY"
+      },
+      {
+        "start": 8,
+        "end": 26,
+        "text": "3 de marzo de 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 28,
+        "end": 32,
+        "text": "Suva",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 88,
+        "end": 92,
+        "text": "6002",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 93,
+        "end": 100,
+        "text": "Lucerna",
+        "type": "CITY"
+      },
+      {
+        "start": 163,
+        "end": 183,
+        "text": "Edwin Yupanqui Sallo",
+        "type": "PERSON"
+      },
+      {
+        "start": 189,
+        "end": 205,
+        "text": "756.4410.2873.06",
+        "type": "SOCIAL_SECURITY_NUMBER"
+      },
+      {
+        "start": 233,
+        "end": 241,
+        "text": "Yupanqui",
+        "type": "PERSON"
+      },
+      {
+        "start": 303,
+        "end": 331,
+        "text": "Oepfelchammer am Rindermarkt",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 347,
+        "end": 368,
+        "text": "Rindermarkt Gastro AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 452,
+        "end": 470,
+        "text": "Christoph Schnyder",
+        "type": "PERSON"
+      },
+      {
+        "start": 732,
+        "end": 742,
+        "text": "14.02.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 758,
+        "end": 781,
+        "text": "Fernanda Lagos Riquelme",
+        "type": "PERSON"
+      },
+      {
+        "start": 800,
+        "end": 824,
+        "text": "Unia Zúrich-Schaffhausen",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

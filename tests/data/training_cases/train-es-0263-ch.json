@@ -1,0 +1,139 @@
+{
+  "name": "train-es-0263-ch",
+  "description": "Chat among cleaning colleagues about dismissal without notice, Spanish with Swiss German words. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "Grupo \"chicas limpieza Zug\"\n\nKarla M.: chicas a la Gladys la echaron hoy, fristlos dicen\nGladys: si 😢 la señora Gisler dijo que me vaya ya, porque no limpié bien el Büro de la Baarerstrasse\nKarla M.: pero eso no es motivo!! nunca te dieron Verwarnung\nRocio: anda al sindicato Gladys, a mi prima le ayudaron, Unia en Zug, Gotthardstrasse 2 creo\nGladys: y el salario de este mes? me deben como 1900 francos\nRocio: te lo tienen que pagar igual. y hasta el fin del preaviso"
+  ],
+  "expected": [
+    {
+      "text": "Zug",
+      "type": "CITY"
+    },
+    {
+      "text": "Karla M.",
+      "type": "PERSON"
+    },
+    {
+      "text": "Gladys",
+      "type": "PERSON"
+    },
+    {
+      "text": "Gisler",
+      "type": "PERSON"
+    },
+    {
+      "text": "Baarerstrasse",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "Rocio",
+      "type": "PERSON"
+    },
+    {
+      "text": "Unia",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Gotthardstrasse 2",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "1900 francos",
+      "type": "AMOUNT"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 23,
+        "end": 26,
+        "text": "Zug",
+        "type": "CITY"
+      },
+      {
+        "start": 29,
+        "end": 37,
+        "text": "Karla M.",
+        "type": "PERSON"
+      },
+      {
+        "start": 51,
+        "end": 57,
+        "text": "Gladys",
+        "type": "PERSON"
+      },
+      {
+        "start": 89,
+        "end": 95,
+        "text": "Gladys",
+        "type": "PERSON"
+      },
+      {
+        "start": 112,
+        "end": 118,
+        "text": "Gisler",
+        "type": "PERSON"
+      },
+      {
+        "start": 176,
+        "end": 189,
+        "text": "Baarerstrasse",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 190,
+        "end": 198,
+        "text": "Karla M.",
+        "type": "PERSON"
+      },
+      {
+        "start": 251,
+        "end": 256,
+        "text": "Rocio",
+        "type": "PERSON"
+      },
+      {
+        "start": 276,
+        "end": 282,
+        "text": "Gladys",
+        "type": "PERSON"
+      },
+      {
+        "start": 308,
+        "end": 312,
+        "text": "Unia",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 316,
+        "end": 319,
+        "text": "Zug",
+        "type": "CITY"
+      },
+      {
+        "start": 321,
+        "end": 338,
+        "text": "Gotthardstrasse 2",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 344,
+        "end": 350,
+        "text": "Gladys",
+        "type": "PERSON"
+      },
+      {
+        "start": 392,
+        "end": 404,
+        "text": "1900 francos",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 405,
+        "end": 410,
+        "text": "Rocio",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

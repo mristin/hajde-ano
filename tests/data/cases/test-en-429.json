@@ -1,0 +1,119 @@
+{
+  "name": "test-en-429",
+  "description": "Employer's English reply denying obligation to support permit renewal, restaurant, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "Dear Mr Hossain,\n\nWe have received your request of 2 March 2026 to sign the form for the Office cantonal de la population et des migrations about your permit renewal. As you know, your contract with Le Comptoir des Pâquis ends on 31 March 2026 and will not be extended. We are therefore not able to confirm an ongoing employment.\n\nWe will of course give you a work certificate and pay your remaining holidays (9 days, CHF 1,142.–) with the final salary.\n\nKind regards\nÉlodie Vuilleumier\nManager, Le Comptoir des Pâquis, Rue de Berne 31, 1201 Genève"
+  ],
+  "expected": [
+    {
+      "text": "Hossain",
+      "type": "PERSON"
+    },
+    {
+      "text": "2 March 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Office cantonal de la population et des migrations",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "Le Comptoir des Pâquis",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "31 March 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 1,142.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Élodie Vuilleumier",
+      "type": "PERSON"
+    },
+    {
+      "text": "Rue de Berne 31",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "1201",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Genève",
+      "type": "CITY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 8,
+        "end": 15,
+        "text": "Hossain",
+        "type": "PERSON"
+      },
+      {
+        "start": 51,
+        "end": 63,
+        "text": "2 March 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 89,
+        "end": 139,
+        "text": "Office cantonal de la population et des migrations",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 199,
+        "end": 221,
+        "text": "Le Comptoir des Pâquis",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 230,
+        "end": 243,
+        "text": "31 March 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 418,
+        "end": 429,
+        "text": "CHF 1,142.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 468,
+        "end": 486,
+        "text": "Élodie Vuilleumier",
+        "type": "PERSON"
+      },
+      {
+        "start": 496,
+        "end": 518,
+        "text": "Le Comptoir des Pâquis",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 520,
+        "end": 535,
+        "text": "Rue de Berne 31",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 537,
+        "end": 541,
+        "text": "1201",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 542,
+        "end": 548,
+        "text": "Genève",
+        "type": "CITY"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,129 @@
+{
+  "name": "train-es-0389",
+  "description": "Seasonal ski rental shop worker without contract, first-name chat, Spanish with lowercase names, seasonal retail/tourism. Written by hand, all data is fictional.",
+  "documents": [
+    "yamileth: hola profe, me acuerdo que dijo que le escribiera si tenia problemas\nyamileth: estoy en un alquiler de esquis en laax, el patron se llama reto\nyamileth: no tengo contrato escrito y me paga en efectivo 150 por dia\nyamileth: la tienda se llama Snowpoint Flims-Laax\nProfe Gerardo: Hola yamileth. 150 qué, francos? ¿Y te descuentan algo para AVS?\nyamileth: si 150 francos, no descuenta nada\nProfe Gerardo: Eso es trabajo en negro. Ven el jueves 6.2. al local de la misión en Chur y lo hablamos."
+  ],
+  "expected": [
+    {
+      "text": "yamileth",
+      "type": "PERSON"
+    },
+    {
+      "text": "laax",
+      "type": "CITY"
+    },
+    {
+      "text": "reto",
+      "type": "PERSON"
+    },
+    {
+      "text": "Snowpoint Flims-Laax",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Gerardo",
+      "type": "PERSON"
+    },
+    {
+      "text": "150 francos",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "6.2.",
+      "type": "DATE"
+    },
+    {
+      "text": "Chur",
+      "type": "CITY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 8,
+        "text": "yamileth",
+        "type": "PERSON"
+      },
+      {
+        "start": 79,
+        "end": 87,
+        "text": "yamileth",
+        "type": "PERSON"
+      },
+      {
+        "start": 123,
+        "end": 127,
+        "text": "laax",
+        "type": "CITY"
+      },
+      {
+        "start": 148,
+        "end": 152,
+        "text": "reto",
+        "type": "PERSON"
+      },
+      {
+        "start": 153,
+        "end": 161,
+        "text": "yamileth",
+        "type": "PERSON"
+      },
+      {
+        "start": 223,
+        "end": 231,
+        "text": "yamileth",
+        "type": "PERSON"
+      },
+      {
+        "start": 252,
+        "end": 272,
+        "text": "Snowpoint Flims-Laax",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 279,
+        "end": 286,
+        "text": "Gerardo",
+        "type": "PERSON"
+      },
+      {
+        "start": 293,
+        "end": 301,
+        "text": "yamileth",
+        "type": "PERSON"
+      },
+      {
+        "start": 353,
+        "end": 361,
+        "text": "yamileth",
+        "type": "PERSON"
+      },
+      {
+        "start": 366,
+        "end": 377,
+        "text": "150 francos",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 403,
+        "end": 410,
+        "text": "Gerardo",
+        "type": "PERSON"
+      },
+      {
+        "start": 451,
+        "end": 455,
+        "text": "6.2.",
+        "type": "DATE"
+      },
+      {
+        "start": 481,
+        "end": 485,
+        "text": "Chur",
+        "type": "CITY"
+      }
+    ]
+  ]
+}

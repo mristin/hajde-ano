@@ -1,0 +1,69 @@
+{
+  "name": "test-es-267",
+  "description": "Short e-mail from employer confirming notice period, Gastro, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Hola Nahuel:\n\nTe confirmo por escrito lo que hablamos ayer: tu contrato en la Trattoria del Ponte termina con el preaviso de un mes el 30.06.2025. Hasta entonces trabajas según el plan. El certificado de trabajo te lo mando la próxima semana.\n\nSaludos\nSandra Frischknecht\nTrattoria del Ponte, Rapperswil"
+  ],
+  "expected": [
+    {
+      "text": "Nahuel",
+      "type": "PERSON"
+    },
+    {
+      "text": "Trattoria del Ponte",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "30.06.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Sandra Frischknecht",
+      "type": "PERSON"
+    },
+    {
+      "text": "Rapperswil",
+      "type": "CITY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 5,
+        "end": 11,
+        "text": "Nahuel",
+        "type": "PERSON"
+      },
+      {
+        "start": 78,
+        "end": 97,
+        "text": "Trattoria del Ponte",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 135,
+        "end": 145,
+        "text": "30.06.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 252,
+        "end": 271,
+        "text": "Sandra Frischknecht",
+        "type": "PERSON"
+      },
+      {
+        "start": 272,
+        "end": 291,
+        "text": "Trattoria del Ponte",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 293,
+        "end": 303,
+        "text": "Rapperswil",
+        "type": "CITY"
+      }
+    ]
+  ]
+}

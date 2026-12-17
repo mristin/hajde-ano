@@ -1,0 +1,198 @@
+{
+  "name": "train-j-113",
+  "description": "SMS from property manager ending a caretaker's service flat, reply and tenancy association note, Mietschutz, Reinigung. Written by hand, all data is fictional.",
+  "documents": [
+    "SMS von «Kessler Immobilien», 12.02.2026, 16:05\nSehr geehrter Herr Bekim Kuçi, da Ihr Arbeitsverhältnis als Hauswart per 31.03.2026 endet, ist die Dienstwohnung an der Gotthardstrasse 77 bis zum gleichen Datum zu räumen. Freundliche Grüsse, P. Hösli\n\nAntwort, 12.02.2026, 21:40\nGuten Tag Frau Hösli, ich wohne dort mit Frau und 3 Kinder, Schule hier. Wo sollen wir gehen in 6 Wochen? Ich habe Mieterverband gefragt. Bekim",
+    "Aktennotiz Mieterinnen- und Mieterverband Zug, 19.02.2026\n\nFamilie Kuçi, Gotthardstrasse 77, 6300 Zug. Separater Mietvertrag vom 1.8.2019, Mietzins CHF 1'780.– netto, kein Hinweis auf Koppelung an die Hauswartstelle. Kündigung per SMS ist formungültig. Klient informiert, Erstreckungsbegehren vorsorglich bei der Schlichtungsbehörde Miet- und Pachtrecht des Kantons Zug vorbereiten."
+  ],
+  "expected": [
+    {
+      "text": "Kessler Immobilien",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "12.02.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Bekim Kuçi",
+      "type": "PERSON"
+    },
+    {
+      "text": "31.03.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Gotthardstrasse 77",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "P. Hösli",
+      "type": "PERSON"
+    },
+    {
+      "text": "Hösli",
+      "type": "PERSON"
+    },
+    {
+      "text": "Mieterverband",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Bekim",
+      "type": "PERSON"
+    },
+    {
+      "text": "Mieterinnen- und Mieterverband Zug",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "19.02.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Kuçi",
+      "type": "FAMILY"
+    },
+    {
+      "text": "6300",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Zug",
+      "type": "CITY"
+    },
+    {
+      "text": "1.8.2019",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 1'780.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Schlichtungsbehörde Miet- und Pachtrecht des Kantons Zug",
+      "type": "GOVERNMENT_AGENCY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 9,
+        "end": 27,
+        "text": "Kessler Immobilien",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 30,
+        "end": 40,
+        "text": "12.02.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 67,
+        "end": 77,
+        "text": "Bekim Kuçi",
+        "type": "PERSON"
+      },
+      {
+        "start": 121,
+        "end": 131,
+        "text": "31.03.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 168,
+        "end": 186,
+        "text": "Gotthardstrasse 77",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 241,
+        "end": 249,
+        "text": "P. Hösli",
+        "type": "PERSON"
+      },
+      {
+        "start": 260,
+        "end": 270,
+        "text": "12.02.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 293,
+        "end": 298,
+        "text": "Hösli",
+        "type": "PERSON"
+      },
+      {
+        "start": 393,
+        "end": 406,
+        "text": "Mieterverband",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 416,
+        "end": 421,
+        "text": "Bekim",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 11,
+        "end": 45,
+        "text": "Mieterinnen- und Mieterverband Zug",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 47,
+        "end": 57,
+        "text": "19.02.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 67,
+        "end": 71,
+        "text": "Kuçi",
+        "type": "FAMILY"
+      },
+      {
+        "start": 73,
+        "end": 91,
+        "text": "Gotthardstrasse 77",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 93,
+        "end": 97,
+        "text": "6300",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 98,
+        "end": 101,
+        "text": "Zug",
+        "type": "CITY"
+      },
+      {
+        "start": 129,
+        "end": 137,
+        "text": "1.8.2019",
+        "type": "DATE"
+      },
+      {
+        "start": 148,
+        "end": 159,
+        "text": "CHF 1'780.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 313,
+        "end": 369,
+        "text": "Schlichtungsbehörde Miet- und Pachtrecht des Kantons Zug",
+        "type": "GOVERNMENT_AGENCY"
+      }
+    ]
+  ]
+}

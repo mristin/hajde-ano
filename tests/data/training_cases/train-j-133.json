@@ -1,0 +1,105 @@
+{
+  "name": "train-j-133",
+  "description": "Very short lowercase SMS exchange about unpaid travel time between cleaning sites, Reinigung. Written by hand, all data is fictional.",
+  "documents": [
+    "SMS Ivana Lukač / Adrian Gfeller (Putzwerk Gfeller), 06.06.2025\n\nivana: chef nach objekt seefeld muss ich noch nach oerlikon, 40 min tram. ist das arbeitszeit?\nchef adi: nein weg ist privat\nivana: aber ich fahre zwischen zwei kunden für euch 😕\nchef adi: regel ist regel"
+  ],
+  "expected": [
+    {
+      "text": "Ivana Lukač",
+      "type": "PERSON"
+    },
+    {
+      "text": "Adrian Gfeller",
+      "type": "PERSON"
+    },
+    {
+      "text": "Putzwerk Gfeller",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "06.06.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "ivana",
+      "type": "PERSON"
+    },
+    {
+      "text": "seefeld",
+      "type": "CITY"
+    },
+    {
+      "text": "oerlikon",
+      "type": "CITY"
+    },
+    {
+      "text": "adi",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 4,
+        "end": 15,
+        "text": "Ivana Lukač",
+        "type": "PERSON"
+      },
+      {
+        "start": 18,
+        "end": 32,
+        "text": "Adrian Gfeller",
+        "type": "PERSON"
+      },
+      {
+        "start": 34,
+        "end": 50,
+        "text": "Putzwerk Gfeller",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 53,
+        "end": 63,
+        "text": "06.06.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 65,
+        "end": 70,
+        "text": "ivana",
+        "type": "PERSON"
+      },
+      {
+        "start": 89,
+        "end": 96,
+        "text": "seefeld",
+        "type": "CITY"
+      },
+      {
+        "start": 116,
+        "end": 124,
+        "text": "oerlikon",
+        "type": "CITY"
+      },
+      {
+        "start": 165,
+        "end": 168,
+        "text": "adi",
+        "type": "PERSON"
+      },
+      {
+        "start": 190,
+        "end": 195,
+        "text": "ivana",
+        "type": "PERSON"
+      },
+      {
+        "start": 249,
+        "end": 252,
+        "text": "adi",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,141 @@
+{
+  "name": "train-m-003-ch",
+  "description": "WhatsApp chat between courier and dispatcher about a blocked app account and van rent, Logistik. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "Chatverlauf, von Dragan Simeunovic weitergeleitet an Unia Zürich\n\n[07.03.25, 06:12] Dragan: guten morgen ivana, app sagt mein account ist deaktiviert??\n[07.03.25, 06:14] Ivana Pejcinovic Dispo: Hallo Dragan, Kunde in Dübendorf hat reklamiert. Bis Montag gesperrt.\n[07.03.25, 06:15] Dragan: aber ich hab lieferwagen gemietet für 95 fr pro tag, wer zahlt das\n[07.03.25, 06:20] Ivana Pejcinovic Dispo: Das ist dein Risiko, du bist selbständig. Sorry.\n[07.03.25, 06:21] Dragan: selbständig mit eure tour und eure uniform haha"
+  ],
+  "expected": [
+    {
+      "text": "Dragan Simeunovic",
+      "type": "PERSON"
+    },
+    {
+      "text": "Unia Zürich",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "07.03.25",
+      "type": "DATE"
+    },
+    {
+      "text": "Dragan",
+      "type": "PERSON"
+    },
+    {
+      "text": "ivana",
+      "type": "PERSON"
+    },
+    {
+      "text": "Ivana Pejcinovic",
+      "type": "PERSON"
+    },
+    {
+      "text": "Dübendorf",
+      "type": "CITY"
+    },
+    {
+      "text": "95 fr",
+      "type": "AMOUNT"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 17,
+        "end": 34,
+        "text": "Dragan Simeunovic",
+        "type": "PERSON"
+      },
+      {
+        "start": 53,
+        "end": 64,
+        "text": "Unia Zürich",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 67,
+        "end": 75,
+        "text": "07.03.25",
+        "type": "DATE"
+      },
+      {
+        "start": 84,
+        "end": 90,
+        "text": "Dragan",
+        "type": "PERSON"
+      },
+      {
+        "start": 105,
+        "end": 110,
+        "text": "ivana",
+        "type": "PERSON"
+      },
+      {
+        "start": 153,
+        "end": 161,
+        "text": "07.03.25",
+        "type": "DATE"
+      },
+      {
+        "start": 170,
+        "end": 186,
+        "text": "Ivana Pejcinovic",
+        "type": "PERSON"
+      },
+      {
+        "start": 200,
+        "end": 206,
+        "text": "Dragan",
+        "type": "PERSON"
+      },
+      {
+        "start": 217,
+        "end": 226,
+        "text": "Dübendorf",
+        "type": "CITY"
+      },
+      {
+        "start": 265,
+        "end": 273,
+        "text": "07.03.25",
+        "type": "DATE"
+      },
+      {
+        "start": 282,
+        "end": 288,
+        "text": "Dragan",
+        "type": "PERSON"
+      },
+      {
+        "start": 328,
+        "end": 333,
+        "text": "95 fr",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 358,
+        "end": 366,
+        "text": "07.03.25",
+        "type": "DATE"
+      },
+      {
+        "start": 375,
+        "end": 391,
+        "text": "Ivana Pejcinovic",
+        "type": "PERSON"
+      },
+      {
+        "start": 449,
+        "end": 457,
+        "text": "07.03.25",
+        "type": "DATE"
+      },
+      {
+        "start": 466,
+        "end": 472,
+        "text": "Dragan",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

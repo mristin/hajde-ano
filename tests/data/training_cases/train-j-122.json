@@ -1,0 +1,158 @@
+{
+  "name": "train-j-122",
+  "description": "SMS from a temp agency ending a night-shift warehouse assignment and union note, French, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "SMS de «Tempora Placement», 12.05.2025, 17:31\nBonjour Ousmane, votre mission chez Logipôle Chavornay SA se termine ce soir. Merci de rendre le gilet et le badge à l'agence d'Yverdon. Bonne soirée.\n\nRéponse, 12.05.2025, 18:02\nbonsoir, la mission était prévue jusqu'au 31 mai, on m'a dit oralement. et mes heures de nuit 22h-6h payé normal sans majoration? Ousmane Diédhiou",
+    "Note Unia Vaud, secrétariat d'Yverdon-les-Bains, 14 mai 2025\n\nM. Ousmane Diédhiou, sénégalais, permis B, placé par Tempora Placement SA depuis février. Selon la CCT location de services, le délai de congé pendant les trois premiers mois est de deux jours ouvrables: deux jours à réclamer. Majoration de nuit de 25 % jamais versée, environ 1'100 francs. Lettre à l'agence à envoyer."
+  ],
+  "expected": [
+    {
+      "text": "Tempora Placement",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "12.05.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Ousmane",
+      "type": "PERSON"
+    },
+    {
+      "text": "Logipôle Chavornay SA",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Yverdon",
+      "type": "CITY"
+    },
+    {
+      "text": "31 mai",
+      "type": "DATE"
+    },
+    {
+      "text": "Ousmane Diédhiou",
+      "type": "PERSON"
+    },
+    {
+      "text": "Unia Vaud",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Yverdon-les-Bains",
+      "type": "CITY"
+    },
+    {
+      "text": "14 mai 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "sénégalais",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Tempora Placement SA",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "1'100 francs",
+      "type": "AMOUNT"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 8,
+        "end": 25,
+        "text": "Tempora Placement",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 28,
+        "end": 38,
+        "text": "12.05.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 54,
+        "end": 61,
+        "text": "Ousmane",
+        "type": "PERSON"
+      },
+      {
+        "start": 82,
+        "end": 103,
+        "text": "Logipôle Chavornay SA",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 174,
+        "end": 181,
+        "text": "Yverdon",
+        "type": "CITY"
+      },
+      {
+        "start": 207,
+        "end": 217,
+        "text": "12.05.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 267,
+        "end": 273,
+        "text": "31 mai",
+        "type": "DATE"
+      },
+      {
+        "start": 355,
+        "end": 371,
+        "text": "Ousmane Diédhiou",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 5,
+        "end": 14,
+        "text": "Unia Vaud",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 30,
+        "end": 47,
+        "text": "Yverdon-les-Bains",
+        "type": "CITY"
+      },
+      {
+        "start": 49,
+        "end": 60,
+        "text": "14 mai 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 65,
+        "end": 81,
+        "text": "Ousmane Diédhiou",
+        "type": "PERSON"
+      },
+      {
+        "start": 83,
+        "end": 93,
+        "text": "sénégalais",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 115,
+        "end": 135,
+        "text": "Tempora Placement SA",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 339,
+        "end": 351,
+        "text": "1'100 francs",
+        "type": "AMOUNT"
+      }
+    ]
+  ]
+}

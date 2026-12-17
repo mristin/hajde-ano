@@ -1,0 +1,200 @@
+{
+  "name": "test-d-111",
+  "description": "On-call warehouse worker summoned and sent home by SMS without guaranteed hours, Logistik, Vernier. Written by hand, all data is fictional.",
+  "documents": [
+    "SMS reçus par M. Alioune Badara Sène, magasinier « sur appel » chez Rhône Stockage SA, Vernier :\n\n[Lun 05.10 06:02] Rhône Stockage: Alioune tu peux venir à 7h ? camion arrivé\n[Lun 05.10 11:15] Rhône Stockage: ok tu peux rentrer, plus de travail\n[Mer 07.10 21:40] Rhône Stockage: demain pas besoin\n[Jeu 08.10 05:55] Rhône Stockage: finalement viens à 6h30 svp",
+    "Note du SIT, 14.10.2026 : M. Sène, Sénégalais, est « auxiliaire » depuis deux ans, sans nombre d'heures garanti. En septembre 2026, il a été appelé 11 fois, souvent pour 3 ou 4 heures, payées CHF 23.– l'heure (salaire du mois : CHF 812.–). Il doit être disponible à toute heure, sinon on ne le rappelle plus. Revendications : rémunération de la disponibilité et garantie d'un minimum d'heures. Responsable du personnel : Mme Laetitia Gremaud."
+  ],
+  "expected": [
+    {
+      "text": "Alioune Badara Sène",
+      "type": "PERSON"
+    },
+    {
+      "text": "Rhône Stockage SA",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Vernier",
+      "type": "CITY"
+    },
+    {
+      "text": "05.10",
+      "type": "DATE"
+    },
+    {
+      "text": "Rhône Stockage",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Alioune",
+      "type": "PERSON"
+    },
+    {
+      "text": "07.10",
+      "type": "DATE"
+    },
+    {
+      "text": "08.10",
+      "type": "DATE"
+    },
+    {
+      "text": "SIT",
+      "type": "ORG_ABBREVIATION"
+    },
+    {
+      "text": "14.10.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Sène",
+      "type": "PERSON"
+    },
+    {
+      "text": "Sénégalais",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "septembre 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 23.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 812.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Laetitia Gremaud",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 17,
+        "end": 36,
+        "text": "Alioune Badara Sène",
+        "type": "PERSON"
+      },
+      {
+        "start": 68,
+        "end": 85,
+        "text": "Rhône Stockage SA",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 87,
+        "end": 94,
+        "text": "Vernier",
+        "type": "CITY"
+      },
+      {
+        "start": 103,
+        "end": 108,
+        "text": "05.10",
+        "type": "DATE"
+      },
+      {
+        "start": 116,
+        "end": 130,
+        "text": "Rhône Stockage",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 132,
+        "end": 139,
+        "text": "Alioune",
+        "type": "PERSON"
+      },
+      {
+        "start": 180,
+        "end": 185,
+        "text": "05.10",
+        "type": "DATE"
+      },
+      {
+        "start": 193,
+        "end": 207,
+        "text": "Rhône Stockage",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 250,
+        "end": 255,
+        "text": "07.10",
+        "type": "DATE"
+      },
+      {
+        "start": 263,
+        "end": 277,
+        "text": "Rhône Stockage",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 302,
+        "end": 307,
+        "text": "08.10",
+        "type": "DATE"
+      },
+      {
+        "start": 315,
+        "end": 329,
+        "text": "Rhône Stockage",
+        "type": "ORGANIZATION"
+      }
+    ],
+    [
+      {
+        "start": 8,
+        "end": 11,
+        "text": "SIT",
+        "type": "ORG_ABBREVIATION"
+      },
+      {
+        "start": 13,
+        "end": 23,
+        "text": "14.10.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 29,
+        "end": 33,
+        "text": "Sène",
+        "type": "PERSON"
+      },
+      {
+        "start": 35,
+        "end": 45,
+        "text": "Sénégalais",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 116,
+        "end": 130,
+        "text": "septembre 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 192,
+        "end": 200,
+        "text": "CHF 23.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 228,
+        "end": 237,
+        "text": "CHF 812.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 425,
+        "end": 441,
+        "text": "Laetitia Gremaud",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "name": "train-en-0028",
+  "description": "Very short chat from a cleaner in a hotel kitchen asking about payslip, Gastro, English. Written by hand, all data is fictional.",
+  "documents": [
+    "Good evening sir Florin, I am Nnamdi from Hotel Sempacherhof Sursee kitchen cleaning. No payslip since 3 months and salary always different. Who can I ask? Manager Mr Hofstetter not answer."
+  ],
+  "expected": [
+    {
+      "text": "Florin",
+      "type": "PERSON"
+    },
+    {
+      "text": "Nnamdi",
+      "type": "PERSON"
+    },
+    {
+      "text": "Hotel Sempacherhof Sursee",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Hofstetter",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 17,
+        "end": 23,
+        "text": "Florin",
+        "type": "PERSON"
+      },
+      {
+        "start": 30,
+        "end": 36,
+        "text": "Nnamdi",
+        "type": "PERSON"
+      },
+      {
+        "start": 42,
+        "end": 67,
+        "text": "Hotel Sempacherhof Sursee",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 167,
+        "end": 177,
+        "text": "Hofstetter",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

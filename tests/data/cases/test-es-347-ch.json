@@ -1,0 +1,131 @@
+{
+  "name": "test-es-347-ch",
+  "description": "Two families share a nanny, dispute over who pays sick days, domestic work, Spanish. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "Nota de expediente – 25.02.2025\n\nLa Sra. Thalia Escalona Mijares, venezolana, trabaja como niñera compartida (nanny sharing) para dos familias en Zug: la familia Rüttimann y la familia Annen. Cada familia le paga la mitad, CHF 1.850 al mes cada una, sin contrato escrito.\n\nEstuvo enferma del 3 al 14 de febrero. Los Annen le pagaron febrero completo; los Rüttimann le descontaron CHF 690 por los días de ausencia, diciendo que «la otra familia es la empleadora principal».\n\nAnálisis: hay dos relaciones laborales independientes; cada empleadora debe el salario durante la enfermedad según art. 324a CO. Escribir carta a los Rüttimann. Teléfono de la Sra. Escalona: 078 177 30 64."
+  ],
+  "expected": [
+    {
+      "text": "25.02.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Thalia Escalona Mijares",
+      "type": "PERSON"
+    },
+    {
+      "text": "venezolana",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Zug",
+      "type": "CITY"
+    },
+    {
+      "text": "Rüttimann",
+      "type": "FAMILY"
+    },
+    {
+      "text": "Annen",
+      "type": "FAMILY"
+    },
+    {
+      "text": "CHF 1.850",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 690",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Escalona",
+      "type": "PERSON"
+    },
+    {
+      "text": "078 177 30 64",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 21,
+        "end": 31,
+        "text": "25.02.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 41,
+        "end": 64,
+        "text": "Thalia Escalona Mijares",
+        "type": "PERSON"
+      },
+      {
+        "start": 66,
+        "end": 76,
+        "text": "venezolana",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 146,
+        "end": 149,
+        "text": "Zug",
+        "type": "CITY"
+      },
+      {
+        "start": 162,
+        "end": 171,
+        "text": "Rüttimann",
+        "type": "FAMILY"
+      },
+      {
+        "start": 185,
+        "end": 190,
+        "text": "Annen",
+        "type": "FAMILY"
+      },
+      {
+        "start": 223,
+        "end": 232,
+        "text": "CHF 1.850",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 316,
+        "end": 321,
+        "text": "Annen",
+        "type": "FAMILY"
+      },
+      {
+        "start": 355,
+        "end": 364,
+        "text": "Rüttimann",
+        "type": "FAMILY"
+      },
+      {
+        "start": 380,
+        "end": 387,
+        "text": "CHF 690",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 624,
+        "end": 633,
+        "text": "Rüttimann",
+        "type": "FAMILY"
+      },
+      {
+        "start": 655,
+        "end": 663,
+        "text": "Escalona",
+        "type": "PERSON"
+      },
+      {
+        "start": 665,
+        "end": 678,
+        "text": "078 177 30 64",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,153 @@
+{
+  "name": "test-es-150-ch",
+  "description": "Advice note on a Chilean truck driver with withheld 13th salary and IBAN for payment, Spanish, Logistik. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "Nota de asesoría – Syna Turgovia, Weinfelden, 2 de diciembre de 2025\n\nAcude el Sr. Cristobal Ignacio Henriquez Soto, chileno, permiso C, conductor de camión cisterna en Bodensee Tankfahrten AG, Romanshorn, desde el 01.05.2019. Dejó la empresa el 31.10.2025 por propia renuncia.\n\nLa empresa no le pagó la parte proporcional del salario 13 (10/12 de CHF 5'900.–, es decir CHF 4'916.65) alegando que \"solo se paga a quien está en diciembre\". El contrato dice lo contrario.\n\nSe redacta carta exigiendo el pago a su cuenta IBAN CH38 0078 4012 5566 9103 2 hasta el 19.12.2025. Persona de contacto en la empresa: Sra. Bettina Kressibucher, Recursos Humanos."
+  ],
+  "expected": [
+    {
+      "text": "Syna Turgovia",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Weinfelden",
+      "type": "CITY"
+    },
+    {
+      "text": "2 de diciembre de 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Cristobal Ignacio Henriquez Soto",
+      "type": "PERSON"
+    },
+    {
+      "text": "chileno",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Bodensee Tankfahrten AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Romanshorn",
+      "type": "CITY"
+    },
+    {
+      "text": "01.05.2019",
+      "type": "DATE"
+    },
+    {
+      "text": "31.10.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 5'900.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 4'916.65",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CH38 0078 4012 5566 9103 2",
+      "type": "IBAN"
+    },
+    {
+      "text": "19.12.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Bettina Kressibucher",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 19,
+        "end": 32,
+        "text": "Syna Turgovia",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 34,
+        "end": 44,
+        "text": "Weinfelden",
+        "type": "CITY"
+      },
+      {
+        "start": 46,
+        "end": 68,
+        "text": "2 de diciembre de 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 83,
+        "end": 115,
+        "text": "Cristobal Ignacio Henriquez Soto",
+        "type": "PERSON"
+      },
+      {
+        "start": 117,
+        "end": 124,
+        "text": "chileno",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 169,
+        "end": 192,
+        "text": "Bodensee Tankfahrten AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 194,
+        "end": 204,
+        "text": "Romanshorn",
+        "type": "CITY"
+      },
+      {
+        "start": 215,
+        "end": 225,
+        "text": "01.05.2019",
+        "type": "DATE"
+      },
+      {
+        "start": 246,
+        "end": 256,
+        "text": "31.10.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 348,
+        "end": 359,
+        "text": "CHF 5'900.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 370,
+        "end": 382,
+        "text": "CHF 4'916.65",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 523,
+        "end": 549,
+        "text": "CH38 0078 4012 5566 9103 2",
+        "type": "IBAN"
+      },
+      {
+        "start": 559,
+        "end": 569,
+        "text": "19.12.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 611,
+        "end": 631,
+        "text": "Bettina Kressibucher",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

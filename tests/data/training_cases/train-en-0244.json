@@ -1,0 +1,63 @@
+{
+  "name": "train-en-0244",
+  "description": "Short SMS from waiter about doctor's note requirement from day one, Gastro, English. Written by hand, all data is fictional.",
+  "documents": [
+    "Hey Mr Pfister, Dev here (waiter, Zum Goldenen Fass, Schaffhausen). Manager wants a doctor's note from the first day sick, even for 1 day flu. Doctor costs me CHF 80 each time with my franchise. Is that allowed?"
+  ],
+  "expected": [
+    {
+      "text": "Pfister",
+      "type": "PERSON"
+    },
+    {
+      "text": "Dev",
+      "type": "PERSON"
+    },
+    {
+      "text": "Zum Goldenen Fass",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Schaffhausen",
+      "type": "CITY"
+    },
+    {
+      "text": "CHF 80",
+      "type": "AMOUNT"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 7,
+        "end": 14,
+        "text": "Pfister",
+        "type": "PERSON"
+      },
+      {
+        "start": 16,
+        "end": 19,
+        "text": "Dev",
+        "type": "PERSON"
+      },
+      {
+        "start": 34,
+        "end": 51,
+        "text": "Zum Goldenen Fass",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 53,
+        "end": 65,
+        "text": "Schaffhausen",
+        "type": "CITY"
+      },
+      {
+        "start": 159,
+        "end": 165,
+        "text": "CHF 80",
+        "type": "AMOUNT"
+      }
+    ]
+  ]
+}

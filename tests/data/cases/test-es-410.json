@@ -1,0 +1,173 @@
+{
+  "name": "test-es-410",
+  "description": "Short form for a family allowance claim via a temp agency, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "SOLICITUD DE ASIGNACIONES FAMILIARES (traducción de ayuda)\n\nEmpleador: Primajob Aargau AG, Bahnhofplatz 3, 5000 Aarau\nCaja: Familienausgleichskasse der Ausgleichskasse Aargau\nSolicitante: Gisela Mora Villalobos\nFecha de nacimiento: 07.12.1987\nNacionalidad: costarricense\nN.º AVS: 756.9120.3348.06\nHijos: Thiago (nacido el 03.04.2016), Valeria (nacida el 21.09.2019)\nCuenta: CH62 0076 1016 0458 2297 3\nInicio de la actividad: 13.01.2025\n\nObservación de la agencia: misiones de duración variable, ingreso mensual previsto menos de CHF 600.–."
+  ],
+  "expected": [
+    {
+      "text": "Primajob Aargau AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Bahnhofplatz 3",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "5000",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Aarau",
+      "type": "CITY"
+    },
+    {
+      "text": "Familienausgleichskasse der Ausgleichskasse Aargau",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "Gisela Mora Villalobos",
+      "type": "PERSON"
+    },
+    {
+      "text": "07.12.1987",
+      "type": "DATE_OF_BIRTH"
+    },
+    {
+      "text": "costarricense",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "756.9120.3348.06",
+      "type": "SOCIAL_SECURITY_NUMBER"
+    },
+    {
+      "text": "Thiago",
+      "type": "PERSON"
+    },
+    {
+      "text": "03.04.2016",
+      "type": "DATE_OF_BIRTH"
+    },
+    {
+      "text": "Valeria",
+      "type": "PERSON"
+    },
+    {
+      "text": "21.09.2019",
+      "type": "DATE_OF_BIRTH"
+    },
+    {
+      "text": "CH62 0076 1016 0458 2297 3",
+      "type": "IBAN"
+    },
+    {
+      "text": "13.01.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 600.–",
+      "type": "AMOUNT"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 71,
+        "end": 89,
+        "text": "Primajob Aargau AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 91,
+        "end": 105,
+        "text": "Bahnhofplatz 3",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 107,
+        "end": 111,
+        "text": "5000",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 112,
+        "end": 117,
+        "text": "Aarau",
+        "type": "CITY"
+      },
+      {
+        "start": 124,
+        "end": 174,
+        "text": "Familienausgleichskasse der Ausgleichskasse Aargau",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 188,
+        "end": 210,
+        "text": "Gisela Mora Villalobos",
+        "type": "PERSON"
+      },
+      {
+        "start": 232,
+        "end": 242,
+        "text": "07.12.1987",
+        "type": "DATE_OF_BIRTH"
+      },
+      {
+        "start": 257,
+        "end": 270,
+        "text": "costarricense",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 280,
+        "end": 296,
+        "text": "756.9120.3348.06",
+        "type": "SOCIAL_SECURITY_NUMBER"
+      },
+      {
+        "start": 304,
+        "end": 310,
+        "text": "Thiago",
+        "type": "PERSON"
+      },
+      {
+        "start": 322,
+        "end": 332,
+        "text": "03.04.2016",
+        "type": "DATE_OF_BIRTH"
+      },
+      {
+        "start": 335,
+        "end": 342,
+        "text": "Valeria",
+        "type": "PERSON"
+      },
+      {
+        "start": 354,
+        "end": 364,
+        "text": "21.09.2019",
+        "type": "DATE_OF_BIRTH"
+      },
+      {
+        "start": 374,
+        "end": 400,
+        "text": "CH62 0076 1016 0458 2297 3",
+        "type": "IBAN"
+      },
+      {
+        "start": 425,
+        "end": 435,
+        "text": "13.01.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 529,
+        "end": 538,
+        "text": "CHF 600.–",
+        "type": "AMOUNT"
+      }
+    ]
+  ]
+}

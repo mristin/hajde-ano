@@ -1,0 +1,137 @@
+{
+  "name": "test-es-413",
+  "description": "Chat between two temp workers about missing sickness pay, logistics, Spanish with Swiss German words. Written by hand, all data is fictional.",
+  "documents": [
+    "Leidy: oye nelson te pagaron la krankentaggeld?\nNelson: nada parce, la agencia dice que la aseguradora todavia no decide\nLeidy: a mi igual, Swisstemp Logistik me dijo que llame a la Helvetia Kranken yo misma\nNelson: q pena. estoy sin plata desde el 12 de mayo\nLeidy: anda a la Unia de Olten, el martes atienden en español. pregunta por Fabiola\nNelson: ok gracias leidy"
+  ],
+  "expected": [
+    {
+      "text": "Leidy",
+      "type": "PERSON"
+    },
+    {
+      "text": "nelson",
+      "type": "PERSON"
+    },
+    {
+      "text": "Nelson",
+      "type": "PERSON"
+    },
+    {
+      "text": "Swisstemp Logistik",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Helvetia Kranken",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "12 de mayo",
+      "type": "DATE"
+    },
+    {
+      "text": "Unia",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Olten",
+      "type": "CITY"
+    },
+    {
+      "text": "Fabiola",
+      "type": "PERSON"
+    },
+    {
+      "text": "leidy",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 5,
+        "text": "Leidy",
+        "type": "PERSON"
+      },
+      {
+        "start": 11,
+        "end": 17,
+        "text": "nelson",
+        "type": "PERSON"
+      },
+      {
+        "start": 48,
+        "end": 54,
+        "text": "Nelson",
+        "type": "PERSON"
+      },
+      {
+        "start": 121,
+        "end": 126,
+        "text": "Leidy",
+        "type": "PERSON"
+      },
+      {
+        "start": 140,
+        "end": 158,
+        "text": "Swisstemp Logistik",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 182,
+        "end": 198,
+        "text": "Helvetia Kranken",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 208,
+        "end": 214,
+        "text": "Nelson",
+        "type": "PERSON"
+      },
+      {
+        "start": 249,
+        "end": 259,
+        "text": "12 de mayo",
+        "type": "DATE"
+      },
+      {
+        "start": 260,
+        "end": 265,
+        "text": "Leidy",
+        "type": "PERSON"
+      },
+      {
+        "start": 277,
+        "end": 281,
+        "text": "Unia",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 285,
+        "end": 290,
+        "text": "Olten",
+        "type": "CITY"
+      },
+      {
+        "start": 336,
+        "end": 343,
+        "text": "Fabiola",
+        "type": "PERSON"
+      },
+      {
+        "start": 344,
+        "end": 350,
+        "text": "Nelson",
+        "type": "PERSON"
+      },
+      {
+        "start": 363,
+        "end": 368,
+        "text": "leidy",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

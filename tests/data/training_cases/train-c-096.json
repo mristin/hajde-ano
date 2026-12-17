@@ -1,0 +1,193 @@
+{
+  "name": "train-c-096",
+  "description": "Chef offered a small lump sum with a full-settlement clause despite large overtime, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "Von: Sergio Blanco Rivas\nAn: Unia St. Gallen\n\nHallo zusammen, mein Ex-Chef hat mir diese Vereinbarung geschickt (siehe unten). Soll ich unterschreiben? Ich habe über 200 Überstunden, er bietet 1'500 Franken. Gracias, Sergio",
+    "Aufhebungsvereinbarung zwischen der Restaurant Zum Grünen Turm AG, St. Gallen, und Herrn Sergio Blanco Rivas, geb. 11.11.1990\n1. Das Arbeitsverhältnis endet im gegenseitigen Einvernehmen per 30. November 2025.\n2. Die Arbeitgeberin bezahlt eine Pauschale von CHF 1'500.– netto.\n3. Mit Erfüllung dieser Vereinbarung erklären sich die Parteien als per Saldo aller Ansprüche auseinandergesetzt.\nSt. Gallen, 14. November 2025\nFür die Arbeitgeberin: Martin Fehr, Geschäftsführer",
+    "Hola Sergio, bitte NICHT unterschreiben. Mit der Saldoklausel verzichtest du auf alle Überstunden (bei 200 Stunden à ca. CHF 30.– sind das mit Zuschlag über CHF 7'000.–). Ausserdem riskierst du mit einer Aufhebungsvereinbarung Einstelltage beim RAV. Komm am Donnerstag vorbei. Gruss, Nicole Hug, Unia St. Gallen"
+  ],
+  "expected": [
+    {
+      "text": "Sergio Blanco Rivas",
+      "type": "PERSON"
+    },
+    {
+      "text": "Unia St. Gallen",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "1'500 Franken",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Sergio",
+      "type": "PERSON"
+    },
+    {
+      "text": "Restaurant Zum Grünen Turm AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "St. Gallen",
+      "type": "CITY"
+    },
+    {
+      "text": "11.11.1990",
+      "type": "DATE_OF_BIRTH"
+    },
+    {
+      "text": "30. November 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 1'500.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "14. November 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Martin Fehr",
+      "type": "PERSON"
+    },
+    {
+      "text": "CHF 30.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 7'000.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "RAV",
+      "type": "ORG_ABBREVIATION"
+    },
+    {
+      "text": "Nicole Hug",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 5,
+        "end": 24,
+        "text": "Sergio Blanco Rivas",
+        "type": "PERSON"
+      },
+      {
+        "start": 29,
+        "end": 44,
+        "text": "Unia St. Gallen",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 193,
+        "end": 206,
+        "text": "1'500 Franken",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 217,
+        "end": 223,
+        "text": "Sergio",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 36,
+        "end": 65,
+        "text": "Restaurant Zum Grünen Turm AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 67,
+        "end": 77,
+        "text": "St. Gallen",
+        "type": "CITY"
+      },
+      {
+        "start": 89,
+        "end": 108,
+        "text": "Sergio Blanco Rivas",
+        "type": "PERSON"
+      },
+      {
+        "start": 115,
+        "end": 125,
+        "text": "11.11.1990",
+        "type": "DATE_OF_BIRTH"
+      },
+      {
+        "start": 191,
+        "end": 208,
+        "text": "30. November 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 258,
+        "end": 269,
+        "text": "CHF 1'500.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 391,
+        "end": 401,
+        "text": "St. Gallen",
+        "type": "CITY"
+      },
+      {
+        "start": 403,
+        "end": 420,
+        "text": "14. November 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 444,
+        "end": 455,
+        "text": "Martin Fehr",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 5,
+        "end": 11,
+        "text": "Sergio",
+        "type": "PERSON"
+      },
+      {
+        "start": 121,
+        "end": 129,
+        "text": "CHF 30.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 157,
+        "end": 168,
+        "text": "CHF 7'000.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 245,
+        "end": 248,
+        "text": "RAV",
+        "type": "ORG_ABBREVIATION"
+      },
+      {
+        "start": 284,
+        "end": 294,
+        "text": "Nicole Hug",
+        "type": "PERSON"
+      },
+      {
+        "start": 296,
+        "end": 311,
+        "text": "Unia St. Gallen",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

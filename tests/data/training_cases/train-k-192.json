@@ -1,0 +1,113 @@
+{
+  "name": "train-k-192",
+  "description": "Phone note, courier company wants to hire an asylum seeker as apprentice and asks about the permit, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "Telefonnotiz 06.11.2025, Sozialdienst Asyl Emmen\n\nAnruf von Herrn Thomas Mattmann, Disponent bei der Hochdorfer Kurierdienst GmbH: Er möchte Mohammad Rezaei (N-Ausweis, ZEMIS-Nr. 1290 4471) ab Januar als Lernenden Logistiker EBA anstellen und fragt, wer das Gesuch beim Amt für Migration Luzern einreicht. Auskunft: Der Arbeitgeber stellt das Gesuch, der Lehrvertrag muss vorher vom Kanton genehmigt sein. Lohnvorschlag CHF 750.– im 1. Lehrjahr, liegt unter der Empfehlung des Branchenverbands. Rückruf Mattmann: 041 910 33 52."
+  ],
+  "expected": [
+    {
+      "text": "06.11.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Sozialdienst Asyl Emmen",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "Thomas Mattmann",
+      "type": "PERSON"
+    },
+    {
+      "text": "Hochdorfer Kurierdienst GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Mohammad Rezaei",
+      "type": "PERSON"
+    },
+    {
+      "text": "1290 4471",
+      "type": "PERMIT_NUMBER"
+    },
+    {
+      "text": "Amt für Migration Luzern",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "CHF 750.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Mattmann",
+      "type": "PERSON"
+    },
+    {
+      "text": "041 910 33 52",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 13,
+        "end": 23,
+        "text": "06.11.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 25,
+        "end": 48,
+        "text": "Sozialdienst Asyl Emmen",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 66,
+        "end": 81,
+        "text": "Thomas Mattmann",
+        "type": "PERSON"
+      },
+      {
+        "start": 101,
+        "end": 129,
+        "text": "Hochdorfer Kurierdienst GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 141,
+        "end": 156,
+        "text": "Mohammad Rezaei",
+        "type": "PERSON"
+      },
+      {
+        "start": 179,
+        "end": 188,
+        "text": "1290 4471",
+        "type": "PERMIT_NUMBER"
+      },
+      {
+        "start": 270,
+        "end": 294,
+        "text": "Amt für Migration Luzern",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 420,
+        "end": 429,
+        "text": "CHF 750.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 503,
+        "end": 511,
+        "text": "Mattmann",
+        "type": "PERSON"
+      },
+      {
+        "start": 513,
+        "end": 526,
+        "text": "041 910 33 52",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,148 @@
+{
+  "name": "train-l-075-ch",
+  "description": "Portuguese voice message from a thermal hotel worker in Leukerbad and the counsellor's German summary, Gastro, two documents. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "Mensagem de voz, 03/03/2025: «Olá, boa tarde, fala a Marcia, Marcia Gouveia Cardoso, trabalho na lavandaria do Hotel Thermalis em Leukerbad. Queria saber se é normal o patrão descontar 120 francos por mês pela roupa de trabalho. E também disseram que no fim da temporada temos de deixar o quarto no mesmo dia. O meu número é o 077 412 93 85. Obrigada.»",
+    "Zusammenfassung Beratungsstelle, 04.03.2025: Frau Gouveia Cardoso, Wäscherei Hotel Thermalis, Leukerbad. Abzug Arbeitskleidung CHF 120.– monatlich (unzulässig, Arbeitgeber muss Berufskleidung stellen). Auszug aus Personalzimmer am letzten Arbeitstag: prüfen, was im Vertrag steht. Rückruf erledigt, Termin 11.03.2025 in Susten."
+  ],
+  "expected": [
+    {
+      "text": "03/03/2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Marcia",
+      "type": "PERSON"
+    },
+    {
+      "text": "Marcia Gouveia Cardoso",
+      "type": "PERSON"
+    },
+    {
+      "text": "Hotel Thermalis",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Leukerbad",
+      "type": "CITY"
+    },
+    {
+      "text": "120 francos",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "077 412 93 85",
+      "type": "PHONE"
+    },
+    {
+      "text": "04.03.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Gouveia Cardoso",
+      "type": "PERSON"
+    },
+    {
+      "text": "CHF 120.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "11.03.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Susten",
+      "type": "CITY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 17,
+        "end": 27,
+        "text": "03/03/2025",
+        "type": "DATE"
+      },
+      {
+        "start": 53,
+        "end": 59,
+        "text": "Marcia",
+        "type": "PERSON"
+      },
+      {
+        "start": 61,
+        "end": 83,
+        "text": "Marcia Gouveia Cardoso",
+        "type": "PERSON"
+      },
+      {
+        "start": 111,
+        "end": 126,
+        "text": "Hotel Thermalis",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 130,
+        "end": 139,
+        "text": "Leukerbad",
+        "type": "CITY"
+      },
+      {
+        "start": 185,
+        "end": 196,
+        "text": "120 francos",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 327,
+        "end": 340,
+        "text": "077 412 93 85",
+        "type": "PHONE"
+      }
+    ],
+    [
+      {
+        "start": 33,
+        "end": 43,
+        "text": "04.03.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 50,
+        "end": 65,
+        "text": "Gouveia Cardoso",
+        "type": "PERSON"
+      },
+      {
+        "start": 77,
+        "end": 92,
+        "text": "Hotel Thermalis",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 94,
+        "end": 103,
+        "text": "Leukerbad",
+        "type": "CITY"
+      },
+      {
+        "start": 127,
+        "end": 136,
+        "text": "CHF 120.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 306,
+        "end": 316,
+        "text": "11.03.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 320,
+        "end": 326,
+        "text": "Susten",
+        "type": "CITY"
+      }
+    ]
+  ]
+}

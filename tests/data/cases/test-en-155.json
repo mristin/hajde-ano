@@ -1,0 +1,43 @@
+{
+  "name": "test-en-155",
+  "description": "Short SMS, boss tells a chambermaid to leave the room, English, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "Maricel you finish here Friday. Room 12 must be empty Sunday 6pm, new girl comes Monday. Key to reception. – Urs, Hotel Sonnmatt"
+  ],
+  "expected": [
+    {
+      "text": "Maricel",
+      "type": "PERSON"
+    },
+    {
+      "text": "Urs",
+      "type": "PERSON"
+    },
+    {
+      "text": "Hotel Sonnmatt",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 7,
+        "text": "Maricel",
+        "type": "PERSON"
+      },
+      {
+        "start": 109,
+        "end": 112,
+        "text": "Urs",
+        "type": "PERSON"
+      },
+      {
+        "start": 114,
+        "end": 128,
+        "text": "Hotel Sonnmatt",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

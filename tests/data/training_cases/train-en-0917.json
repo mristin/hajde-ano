@@ -1,0 +1,141 @@
+{
+  "name": "train-en-0917",
+  "description": "WhatsApp messages between two counsellors on a Brazilian cleaner's family reunification and income, cleaning, English. Written by hand, all data is fictional.",
+  "documents": [
+    "Carla: hey, quick one on Luana Batista dos Reis – the Migrationsamt Zug wants proof her income is stable for her son to join\nCarla: she has 3 employers, all private households, in total around CHF 3,300\nSimon: is she declared everywhere? AHV?\nCarla: two are via Quitt, one pays cash 😬\nSimon: then only 2 count. Ask her to bring the Quitt statements for 12 months. And the lease, Chamerstrasse 21 is a 2.5 room flat right?\nCarla: yes 2.5\nSimon: should be ok for mother and one child. Deadline from the office?\nCarla: 30.01.2026\nSimon: ok, I can see her Thursday at 9"
+  ],
+  "expected": [
+    {
+      "text": "Carla",
+      "type": "PERSON"
+    },
+    {
+      "text": "Luana Batista dos Reis",
+      "type": "PERSON"
+    },
+    {
+      "text": "Migrationsamt Zug",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "CHF 3,300",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Simon",
+      "type": "PERSON"
+    },
+    {
+      "text": "Quitt",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Chamerstrasse 21",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "30.01.2026",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 5,
+        "text": "Carla",
+        "type": "PERSON"
+      },
+      {
+        "start": 25,
+        "end": 47,
+        "text": "Luana Batista dos Reis",
+        "type": "PERSON"
+      },
+      {
+        "start": 54,
+        "end": 71,
+        "text": "Migrationsamt Zug",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 125,
+        "end": 130,
+        "text": "Carla",
+        "type": "PERSON"
+      },
+      {
+        "start": 193,
+        "end": 202,
+        "text": "CHF 3,300",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 203,
+        "end": 208,
+        "text": "Simon",
+        "type": "PERSON"
+      },
+      {
+        "start": 243,
+        "end": 248,
+        "text": "Carla",
+        "type": "PERSON"
+      },
+      {
+        "start": 262,
+        "end": 267,
+        "text": "Quitt",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 285,
+        "end": 290,
+        "text": "Simon",
+        "type": "PERSON"
+      },
+      {
+        "start": 332,
+        "end": 337,
+        "text": "Quitt",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 379,
+        "end": 395,
+        "text": "Chamerstrasse 21",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 422,
+        "end": 427,
+        "text": "Carla",
+        "type": "PERSON"
+      },
+      {
+        "start": 437,
+        "end": 442,
+        "text": "Simon",
+        "type": "PERSON"
+      },
+      {
+        "start": 509,
+        "end": 514,
+        "text": "Carla",
+        "type": "PERSON"
+      },
+      {
+        "start": 516,
+        "end": 526,
+        "text": "30.01.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 527,
+        "end": 532,
+        "text": "Simon",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

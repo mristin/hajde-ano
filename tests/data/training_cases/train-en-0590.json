@@ -1,0 +1,63 @@
+{
+  "name": "train-en-0590",
+  "description": "Laundry worker on call without guaranteed hours, SMS to union secretary, English. Written by hand, all data is fictional.",
+  "documents": [
+    "hi Mr Pellandini its Arjun from the laundry in Bellinzona, Lavanderia Ticino Pulito. this month they call me only 6 days, 380 francs. contract say \"su chiamata\". i have family, how to pay rent? can i come wednesday?"
+  ],
+  "expected": [
+    {
+      "text": "Pellandini",
+      "type": "PERSON"
+    },
+    {
+      "text": "Arjun",
+      "type": "PERSON"
+    },
+    {
+      "text": "Bellinzona",
+      "type": "CITY"
+    },
+    {
+      "text": "Lavanderia Ticino Pulito",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "380 francs",
+      "type": "AMOUNT"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 6,
+        "end": 16,
+        "text": "Pellandini",
+        "type": "PERSON"
+      },
+      {
+        "start": 21,
+        "end": 26,
+        "text": "Arjun",
+        "type": "PERSON"
+      },
+      {
+        "start": 47,
+        "end": 57,
+        "text": "Bellinzona",
+        "type": "CITY"
+      },
+      {
+        "start": 59,
+        "end": 83,
+        "text": "Lavanderia Ticino Pulito",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 122,
+        "end": 132,
+        "text": "380 francs",
+        "type": "AMOUNT"
+      }
+    ]
+  ]
+}

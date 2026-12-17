@@ -1,0 +1,165 @@
+{
+  "name": "train-j-194",
+  "description": "Payslip complaint in table form with AHV number, hotel night porter, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "Reklamation Lohnabrechnungen – Hotel Stadtgarten Olten\n\nName: Prakash Gurung\nAHV-Nr.: 756.4419.2087.31\nPersonalnummer: 1188\nFunktion: Nachtportier, seit 1. Februar 2025\n\nAn: Stadtgarten Hotel Betriebs AG, Frau Beatrice Kamber, Römerstrasse 3, 4600 Olten\n\nSehr geehrte Frau Kamber\n\nAuf meinen Lohnabrechnungen fehlen die Nachtzuschläge und die Kompensation für Feiertage:\n\nMonat        Nachtstunden  Zuschlag bezahlt  Feiertage gearbeitet\nOkt. 2025    168           0                 0\nNov. 2025    176           0                 0\nDez. 2025    184           0                 2 (25./26.12.)\n\nGemäss L-GAV habe ich Anspruch auf eine Zeitgutschrift von 10 % der Nachtarbeit sowie auf Kompensation der Feiertage. Zudem wurde im Dezember die Kinderzulage von CHF 215.– nicht ausbezahlt.\n\nBitte überprüfen Sie das bis Ende Januar.\n\nFreundliche Grüsse\nPrakash Gurung, Olten, 12.01.2026"
+  ],
+  "expected": [
+    {
+      "text": "Hotel Stadtgarten Olten",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Prakash Gurung",
+      "type": "PERSON"
+    },
+    {
+      "text": "756.4419.2087.31",
+      "type": "SOCIAL_SECURITY_NUMBER"
+    },
+    {
+      "text": "1188",
+      "type": "CUSTOMER_NUMBER"
+    },
+    {
+      "text": "1. Februar 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Stadtgarten Hotel Betriebs AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Beatrice Kamber",
+      "type": "PERSON"
+    },
+    {
+      "text": "Römerstrasse 3",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "4600",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Olten",
+      "type": "CITY"
+    },
+    {
+      "text": "Kamber",
+      "type": "PERSON"
+    },
+    {
+      "text": "25./26.12.",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 215.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "12.01.2026",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 31,
+        "end": 54,
+        "text": "Hotel Stadtgarten Olten",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 62,
+        "end": 76,
+        "text": "Prakash Gurung",
+        "type": "PERSON"
+      },
+      {
+        "start": 86,
+        "end": 102,
+        "text": "756.4419.2087.31",
+        "type": "SOCIAL_SECURITY_NUMBER"
+      },
+      {
+        "start": 119,
+        "end": 123,
+        "text": "1188",
+        "type": "CUSTOMER_NUMBER"
+      },
+      {
+        "start": 153,
+        "end": 168,
+        "text": "1. Februar 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 174,
+        "end": 203,
+        "text": "Stadtgarten Hotel Betriebs AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 210,
+        "end": 225,
+        "text": "Beatrice Kamber",
+        "type": "PERSON"
+      },
+      {
+        "start": 227,
+        "end": 241,
+        "text": "Römerstrasse 3",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 243,
+        "end": 247,
+        "text": "4600",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 248,
+        "end": 253,
+        "text": "Olten",
+        "type": "CITY"
+      },
+      {
+        "start": 273,
+        "end": 279,
+        "text": "Kamber",
+        "type": "PERSON"
+      },
+      {
+        "start": 580,
+        "end": 590,
+        "text": "25./26.12.",
+        "type": "DATE"
+      },
+      {
+        "start": 756,
+        "end": 765,
+        "text": "CHF 215.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 847,
+        "end": 861,
+        "text": "Prakash Gurung",
+        "type": "PERSON"
+      },
+      {
+        "start": 863,
+        "end": 868,
+        "text": "Olten",
+        "type": "CITY"
+      },
+      {
+        "start": 870,
+        "end": 880,
+        "text": "12.01.2026",
+        "type": "DATE"
+      }
+    ]
+  ]
+}

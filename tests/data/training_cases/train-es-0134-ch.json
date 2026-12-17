@@ -1,0 +1,251 @@
+{
+  "name": "train-es-0134-ch",
+  "description": "Three documents: union demand to an online retailer's warehouse about wage theft in the clock-in system, employer reply, union note, Logistik, Spanish. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "Sindicato Unia, sección de Berna – Monbijoustrasse 61, 3007 Berna\n\nBerna, 5 de mayo de 2025\n\nWebkorb Schweiz AG\nLogistikzentrum Niederbipp\nSr. Thomas Zürcher, director\n\nAsunto: tiempo no remunerado en los torniquetes\n\nEstimado Sr. Zürcher:\n\nVarios de sus empleados, entre ellos la Sra. Ximena Arellano Vidal y el Sr. Oscar Llanos, nos informan de que el sistema de fichaje registra la entrada solo en el puesto de trabajo, no en el torniquete de la entrada. Entre control de seguridad, taquillas y caminata se pierden unos 12 minutos por turno. Para una persona a tiempo completo esto supone unos CHF 1'600.– al año.\n\nLe pedimos una reunión antes del 23 de mayo de 2025.\n\nAtentamente,\nJimena Arroyo, secretaria sindical",
+    "Traducción – respuesta de Webkorb Schweiz AG, 14.05.2025: Señora Arroyo, el tiempo entre el torniquete y el puesto no es tiempo de trabajo según nuestro reglamento interno. No vemos motivo para una reunión. Atentamente, T. Zürcher.",
+    "Nota interna Unia, 15.05.2025: Consultar con el servicio jurídico (Lic. Sandro Petrig). Proponer a Ximena y Oscar presentar reclamación individual como caso piloto."
+  ],
+  "expected": [
+    {
+      "text": "Sindicato Unia, sección de Berna",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Monbijoustrasse 61",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "3007",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Berna",
+      "type": "CITY"
+    },
+    {
+      "text": "5 de mayo de 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Webkorb Schweiz AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Niederbipp",
+      "type": "CITY"
+    },
+    {
+      "text": "Thomas Zürcher",
+      "type": "PERSON"
+    },
+    {
+      "text": "Zürcher",
+      "type": "PERSON"
+    },
+    {
+      "text": "Ximena Arellano Vidal",
+      "type": "PERSON"
+    },
+    {
+      "text": "Oscar Llanos",
+      "type": "PERSON"
+    },
+    {
+      "text": "CHF 1'600.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "23 de mayo de 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Jimena Arroyo",
+      "type": "PERSON"
+    },
+    {
+      "text": "14.05.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Arroyo",
+      "type": "PERSON"
+    },
+    {
+      "text": "T. Zürcher",
+      "type": "PERSON"
+    },
+    {
+      "text": "15.05.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Unia",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Sandro Petrig",
+      "type": "PERSON"
+    },
+    {
+      "text": "Ximena",
+      "type": "PERSON"
+    },
+    {
+      "text": "Oscar",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 32,
+        "text": "Sindicato Unia, sección de Berna",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 35,
+        "end": 53,
+        "text": "Monbijoustrasse 61",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 55,
+        "end": 59,
+        "text": "3007",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 60,
+        "end": 65,
+        "text": "Berna",
+        "type": "CITY"
+      },
+      {
+        "start": 67,
+        "end": 72,
+        "text": "Berna",
+        "type": "CITY"
+      },
+      {
+        "start": 74,
+        "end": 91,
+        "text": "5 de mayo de 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 93,
+        "end": 111,
+        "text": "Webkorb Schweiz AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 128,
+        "end": 138,
+        "text": "Niederbipp",
+        "type": "CITY"
+      },
+      {
+        "start": 143,
+        "end": 157,
+        "text": "Thomas Zürcher",
+        "type": "PERSON"
+      },
+      {
+        "start": 231,
+        "end": 238,
+        "text": "Zürcher",
+        "type": "PERSON"
+      },
+      {
+        "start": 286,
+        "end": 307,
+        "text": "Ximena Arellano Vidal",
+        "type": "PERSON"
+      },
+      {
+        "start": 317,
+        "end": 329,
+        "text": "Oscar Llanos",
+        "type": "PERSON"
+      },
+      {
+        "start": 597,
+        "end": 608,
+        "text": "CHF 1'600.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 651,
+        "end": 669,
+        "text": "23 de mayo de 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 685,
+        "end": 698,
+        "text": "Jimena Arroyo",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 26,
+        "end": 44,
+        "text": "Webkorb Schweiz AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 46,
+        "end": 56,
+        "text": "14.05.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 65,
+        "end": 71,
+        "text": "Arroyo",
+        "type": "PERSON"
+      },
+      {
+        "start": 220,
+        "end": 230,
+        "text": "T. Zürcher",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 13,
+        "end": 17,
+        "text": "Unia",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 19,
+        "end": 29,
+        "text": "15.05.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 72,
+        "end": 85,
+        "text": "Sandro Petrig",
+        "type": "PERSON"
+      },
+      {
+        "start": 99,
+        "end": 105,
+        "text": "Ximena",
+        "type": "PERSON"
+      },
+      {
+        "start": 108,
+        "end": 113,
+        "text": "Oscar",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

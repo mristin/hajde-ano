@@ -1,0 +1,162 @@
+{
+  "name": "train-j-055",
+  "description": "Cross-border G permit driver, dispute about expenses, e-mail in French and reply. Written by hand, all data is fictional.",
+  "documents": [
+    "Objet: frais de repas non payés – permis G\n\nBonjour Madame Favre,\n\nJe suis chauffeur poids lourd frontalier (permis G n° G 7735 0216), domicilié à Annemasse, employé par Transalp Fret SA à Meyrin depuis le 12 février 2023. Depuis janvier, la société ne me rembourse plus les frais de repas (CHF 18.– par jour selon le contrat). Cela fait environ CHF 1'100.– à ce jour.\n\nLe chef de dépôt, M. Grégory Pittet, dit que c'est une décision de la direction. J'ai peur de perdre mon poste car sans contrat, je perds aussi mon permis G.\n\nMerci de votre aide,\nYannick Durieux\n+33 6 41 27 88 05",
+    "Bonjour Monsieur Durieux,\n\nLe permis G est lié à l'activité en Suisse, mais un changement d'employeur reste possible. Votre créance de CHF 1'100.– est fondée sur le contrat. Pouvez-vous passer à notre permanence d'Unia Genève jeudi avec vos fiches de salaire?\n\nCordialement,\nMélanie Favre"
+  ],
+  "expected": [
+    {
+      "text": "Favre",
+      "type": "PERSON"
+    },
+    {
+      "text": "G 7735 0216",
+      "type": "PERMIT_NUMBER"
+    },
+    {
+      "text": "Annemasse",
+      "type": "CITY"
+    },
+    {
+      "text": "Transalp Fret SA",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Meyrin",
+      "type": "CITY"
+    },
+    {
+      "text": "12 février 2023",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 18.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 1'100.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Grégory Pittet",
+      "type": "PERSON"
+    },
+    {
+      "text": "Yannick Durieux",
+      "type": "PERSON"
+    },
+    {
+      "text": "+33 6 41 27 88 05",
+      "type": "PHONE"
+    },
+    {
+      "text": "Durieux",
+      "type": "PERSON"
+    },
+    {
+      "text": "Unia Genève",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Mélanie Favre",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 59,
+        "end": 64,
+        "text": "Favre",
+        "type": "PERSON"
+      },
+      {
+        "start": 121,
+        "end": 132,
+        "text": "G 7735 0216",
+        "type": "PERMIT_NUMBER"
+      },
+      {
+        "start": 147,
+        "end": 156,
+        "text": "Annemasse",
+        "type": "CITY"
+      },
+      {
+        "start": 170,
+        "end": 186,
+        "text": "Transalp Fret SA",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 189,
+        "end": 195,
+        "text": "Meyrin",
+        "type": "CITY"
+      },
+      {
+        "start": 206,
+        "end": 221,
+        "text": "12 février 2023",
+        "type": "DATE"
+      },
+      {
+        "start": 291,
+        "end": 299,
+        "text": "CHF 18.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 346,
+        "end": 357,
+        "text": "CHF 1'100.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 391,
+        "end": 405,
+        "text": "Grégory Pittet",
+        "type": "PERSON"
+      },
+      {
+        "start": 550,
+        "end": 565,
+        "text": "Yannick Durieux",
+        "type": "PERSON"
+      },
+      {
+        "start": 566,
+        "end": 583,
+        "text": "+33 6 41 27 88 05",
+        "type": "PHONE"
+      }
+    ],
+    [
+      {
+        "start": 17,
+        "end": 24,
+        "text": "Durieux",
+        "type": "PERSON"
+      },
+      {
+        "start": 135,
+        "end": 146,
+        "text": "CHF 1'100.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 214,
+        "end": 225,
+        "text": "Unia Genève",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 275,
+        "end": 288,
+        "text": "Mélanie Favre",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

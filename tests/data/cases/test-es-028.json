@@ -1,0 +1,67 @@
+{
+  "name": "test-es-028",
+  "description": "SMS exchange between a dishwasher and the restaurant manager about extra shifts, Gastro, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Jefe Dario: Wilson mañana doble turno, falta gente\nWilson: otra vez? ya hice 3 dobles esta semana y no veo eso en el sueldo\nJefe Dario: se paga a fin de mes tranquilo\nWilson: el mes pasado tampoco, faltan como 900 francos\nJefe Dario: hablamos en la Trattoria"
+  ],
+  "expected": [
+    {
+      "text": "Dario",
+      "type": "PERSON"
+    },
+    {
+      "text": "Wilson",
+      "type": "PERSON"
+    },
+    {
+      "text": "900 francos",
+      "type": "AMOUNT"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 5,
+        "end": 10,
+        "text": "Dario",
+        "type": "PERSON"
+      },
+      {
+        "start": 12,
+        "end": 18,
+        "text": "Wilson",
+        "type": "PERSON"
+      },
+      {
+        "start": 51,
+        "end": 57,
+        "text": "Wilson",
+        "type": "PERSON"
+      },
+      {
+        "start": 129,
+        "end": 134,
+        "text": "Dario",
+        "type": "PERSON"
+      },
+      {
+        "start": 167,
+        "end": 173,
+        "text": "Wilson",
+        "type": "PERSON"
+      },
+      {
+        "start": 210,
+        "end": 221,
+        "text": "900 francos",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 227,
+        "end": 232,
+        "text": "Dario",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

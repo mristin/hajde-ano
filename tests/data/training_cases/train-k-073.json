@@ -1,0 +1,43 @@
+{
+  "name": "train-k-073",
+  "description": "Short SMS from a kitchen worker announcing her pregnancy to the boss, French, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "Bonjour Mme Cuendet, c'est Awa. Je voulais vous dire que je suis enceinte de 3 mois, le médecin dit que tout va bien. Je peux continuer à la plonge mais pas porter les caisses de la cave. Je vous apporte le certificat lundi. Merci de votre compréhension. Awa Ndiaye Sarr"
+  ],
+  "expected": [
+    {
+      "text": "Cuendet",
+      "type": "PERSON"
+    },
+    {
+      "text": "Awa",
+      "type": "PERSON"
+    },
+    {
+      "text": "Awa Ndiaye Sarr",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 12,
+        "end": 19,
+        "text": "Cuendet",
+        "type": "PERSON"
+      },
+      {
+        "start": 27,
+        "end": 30,
+        "text": "Awa",
+        "type": "PERSON"
+      },
+      {
+        "start": 255,
+        "end": 270,
+        "text": "Awa Ndiaye Sarr",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

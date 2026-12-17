@@ -1,0 +1,113 @@
+{
+  "name": "train-es-0766",
+  "description": "E-mail of a waitress to her counsellor about being paid less than male colleagues and losing tips, Gastro, Spanish with mistakes. Written by hand, all data is fictional.",
+  "documents": [
+    "De: anaflaviaroque88@gmail.com\nPara: beratung@frauenzentrale-luzern.ch\nEnviado: 02/12/2024\n\nHola señora Achermann,\n\nperdon que escribo en español, mi aleman no es bueno. Trabajo de mesera en la Brasserie Pilatusblick en Kriens desde abril 2023. Los dos chicos que sirven conmigo ganan 22 francos la hora y yo 19.50, lo vi en el papel del Lohn que dejaron en la oficina. Tambien el jefe, el señor Felix Gisler, reparte las propinas y a mi me da menos \"porque las mujeres trabajan mas lento\". En noviembre me dio solo CHF 85 de propina y a ellos mas de 200.\n\nPuedo hacer algo sin perder el trabajo? Tengo una hija y no puedo quedar sin plata.\n\nGracias\nAna Flávia Roque\nTel 079 288 14 57"
+  ],
+  "expected": [
+    {
+      "text": "anaflaviaroque88@gmail.com",
+      "type": "EMAIL"
+    },
+    {
+      "text": "beratung@frauenzentrale-luzern.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "02/12/2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Achermann",
+      "type": "PERSON"
+    },
+    {
+      "text": "Brasserie Pilatusblick",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Kriens",
+      "type": "CITY"
+    },
+    {
+      "text": "Felix Gisler",
+      "type": "PERSON"
+    },
+    {
+      "text": "CHF 85",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Ana Flávia Roque",
+      "type": "PERSON"
+    },
+    {
+      "text": "079 288 14 57",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 4,
+        "end": 30,
+        "text": "anaflaviaroque88@gmail.com",
+        "type": "EMAIL"
+      },
+      {
+        "start": 37,
+        "end": 70,
+        "text": "beratung@frauenzentrale-luzern.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 80,
+        "end": 90,
+        "text": "02/12/2024",
+        "type": "DATE"
+      },
+      {
+        "start": 104,
+        "end": 113,
+        "text": "Achermann",
+        "type": "PERSON"
+      },
+      {
+        "start": 194,
+        "end": 216,
+        "text": "Brasserie Pilatusblick",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 220,
+        "end": 226,
+        "text": "Kriens",
+        "type": "CITY"
+      },
+      {
+        "start": 396,
+        "end": 408,
+        "text": "Felix Gisler",
+        "type": "PERSON"
+      },
+      {
+        "start": 516,
+        "end": 522,
+        "text": "CHF 85",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 650,
+        "end": 666,
+        "text": "Ana Flávia Roque",
+        "type": "PERSON"
+      },
+      {
+        "start": 671,
+        "end": 684,
+        "text": "079 288 14 57",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

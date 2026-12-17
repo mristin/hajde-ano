@@ -1,0 +1,109 @@
+{
+  "name": "test-es-396",
+  "description": "Family running hut kiosk for a mountain railway, unclear employment status, Spanish e-mail, seasonal. Written by hand, all data is fictional.",
+  "documents": [
+    "De: familia.goycoechea@yahoo.es\nPara: beratung@kabo-bern.ch\nFecha: 08.09.2024\nAsunto: ¿somos empleados o autónomos?\n\nBuenas tardes:\n\nSomos los Goycoechea, una pareja de Montevideo que vive en Meiringen. Este verano llevamos el quiosco de la estación alta de Hasliberg Bergbahnen AG. Nos dijeron que éramos «socios», pero el horario, los precios y la mercancía los decide la empresa. Nos pagan el 12 % de las ventas, unos CHF 3'100.– al mes para los dos, sin cotizaciones sociales.\n\nAhora la temporada se acaba el 20.10.2024 y no sabemos si tenemos derecho al paro.\n\nGracias por su ayuda,\nlos Goycoechea"
+  ],
+  "expected": [
+    {
+      "text": "familia.goycoechea@yahoo.es",
+      "type": "EMAIL"
+    },
+    {
+      "text": "beratung@kabo-bern.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "08.09.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Goycoechea",
+      "type": "FAMILY"
+    },
+    {
+      "text": "Montevideo",
+      "type": "CITY"
+    },
+    {
+      "text": "Meiringen",
+      "type": "CITY"
+    },
+    {
+      "text": "Hasliberg Bergbahnen AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "CHF 3'100.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "20.10.2024",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 4,
+        "end": 31,
+        "text": "familia.goycoechea@yahoo.es",
+        "type": "EMAIL"
+      },
+      {
+        "start": 38,
+        "end": 59,
+        "text": "beratung@kabo-bern.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 67,
+        "end": 77,
+        "text": "08.09.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 143,
+        "end": 153,
+        "text": "Goycoechea",
+        "type": "FAMILY"
+      },
+      {
+        "start": 169,
+        "end": 179,
+        "text": "Montevideo",
+        "type": "CITY"
+      },
+      {
+        "start": 192,
+        "end": 201,
+        "text": "Meiringen",
+        "type": "CITY"
+      },
+      {
+        "start": 258,
+        "end": 281,
+        "text": "Hasliberg Bergbahnen AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 421,
+        "end": 432,
+        "text": "CHF 3'100.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 513,
+        "end": 523,
+        "text": "20.10.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 592,
+        "end": 602,
+        "text": "Goycoechea",
+        "type": "FAMILY"
+      }
+    ]
+  ]
+}

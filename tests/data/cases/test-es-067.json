@@ -1,0 +1,135 @@
+{
+  "name": "test-es-067",
+  "description": "Employer reply refusing surcharge for holiday work, cleaning of train station, Reinigung, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Estimado Sr. Villacrés:\n\nAcusamos recibo de su carta del 08.01.2025 relativa al trabajo realizado el 25 de diciembre y el 26 de diciembre de 2024 en la estación de Olten. Le recordamos que su contrato con Mittelland Clean Services AG prevé expresamente el trabajo en días festivos y que el salario horario de CHF 23.10 ya incluye todos los suplementos.\n\nPor tanto no vemos motivo para un pago adicional. Quedamos a su disposición para una conversación con su superior, Sr. Ilir Morina.\n\nAtentamente\nBrigitte Studer-Fluri\nRecursos Humanos\nMittelland Clean Services AG, Aarburgerstrasse 64, 4600 Olten"
+  ],
+  "expected": [
+    {
+      "text": "Villacrés",
+      "type": "PERSON"
+    },
+    {
+      "text": "08.01.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "25 de diciembre",
+      "type": "DATE"
+    },
+    {
+      "text": "26 de diciembre de 2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Olten",
+      "type": "CITY"
+    },
+    {
+      "text": "Mittelland Clean Services AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "CHF 23.10",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Ilir Morina",
+      "type": "PERSON"
+    },
+    {
+      "text": "Brigitte Studer-Fluri",
+      "type": "PERSON"
+    },
+    {
+      "text": "Aarburgerstrasse 64",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "4600",
+      "type": "POSTAL_CODE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 13,
+        "end": 22,
+        "text": "Villacrés",
+        "type": "PERSON"
+      },
+      {
+        "start": 57,
+        "end": 67,
+        "text": "08.01.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 101,
+        "end": 116,
+        "text": "25 de diciembre",
+        "type": "DATE"
+      },
+      {
+        "start": 122,
+        "end": 145,
+        "text": "26 de diciembre de 2024",
+        "type": "DATE"
+      },
+      {
+        "start": 164,
+        "end": 169,
+        "text": "Olten",
+        "type": "CITY"
+      },
+      {
+        "start": 205,
+        "end": 233,
+        "text": "Mittelland Clean Services AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 309,
+        "end": 318,
+        "text": "CHF 23.10",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 473,
+        "end": 484,
+        "text": "Ilir Morina",
+        "type": "PERSON"
+      },
+      {
+        "start": 499,
+        "end": 520,
+        "text": "Brigitte Studer-Fluri",
+        "type": "PERSON"
+      },
+      {
+        "start": 538,
+        "end": 566,
+        "text": "Mittelland Clean Services AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 568,
+        "end": 587,
+        "text": "Aarburgerstrasse 64",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 589,
+        "end": 593,
+        "text": "4600",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 594,
+        "end": 599,
+        "text": "Olten",
+        "type": "CITY"
+      }
+    ]
+  ]
+}

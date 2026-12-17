@@ -1,0 +1,139 @@
+{
+  "name": "train-es-0362",
+  "description": "Chat between two construction workers about missing payslips and the site boss, Spanish with slang, construction. Written by hand, all data is fictional.",
+  "documents": [
+    "Kevin: oye brother te pagaron ya?\nLeandro: nada wey, el Brunner dice que el lunes\nKevin: lo mismo dijo la otra semana jaja\nLeandro: yo voy a ir al sindicato, la de Unia en Olten habla español\nKevin: pasame el contacto porfa, me deben como 2800 francos\nLeandro: es la señora Bustamante, 062 296 41 70, dile que vas de parte mia\nKevin: va, y si Zemp Tiefbau no paga?\nLeandro: pues a la Betreibung, que mas"
+  ],
+  "expected": [
+    {
+      "text": "Kevin",
+      "type": "PERSON"
+    },
+    {
+      "text": "Leandro",
+      "type": "PERSON"
+    },
+    {
+      "text": "Brunner",
+      "type": "PERSON"
+    },
+    {
+      "text": "Olten",
+      "type": "CITY"
+    },
+    {
+      "text": "2800 francos",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Bustamante",
+      "type": "PERSON"
+    },
+    {
+      "text": "062 296 41 70",
+      "type": "PHONE"
+    },
+    {
+      "text": "Zemp Tiefbau",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Unia",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 5,
+        "text": "Kevin",
+        "type": "PERSON"
+      },
+      {
+        "start": 34,
+        "end": 41,
+        "text": "Leandro",
+        "type": "PERSON"
+      },
+      {
+        "start": 56,
+        "end": 63,
+        "text": "Brunner",
+        "type": "PERSON"
+      },
+      {
+        "start": 82,
+        "end": 87,
+        "text": "Kevin",
+        "type": "PERSON"
+      },
+      {
+        "start": 123,
+        "end": 130,
+        "text": "Leandro",
+        "type": "PERSON"
+      },
+      {
+        "start": 164,
+        "end": 168,
+        "text": "Unia",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 172,
+        "end": 177,
+        "text": "Olten",
+        "type": "CITY"
+      },
+      {
+        "start": 192,
+        "end": 197,
+        "text": "Kevin",
+        "type": "PERSON"
+      },
+      {
+        "start": 239,
+        "end": 251,
+        "text": "2800 francos",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 252,
+        "end": 259,
+        "text": "Leandro",
+        "type": "PERSON"
+      },
+      {
+        "start": 274,
+        "end": 284,
+        "text": "Bustamante",
+        "type": "PERSON"
+      },
+      {
+        "start": 286,
+        "end": 299,
+        "text": "062 296 41 70",
+        "type": "PHONE"
+      },
+      {
+        "start": 327,
+        "end": 332,
+        "text": "Kevin",
+        "type": "PERSON"
+      },
+      {
+        "start": 343,
+        "end": 355,
+        "text": "Zemp Tiefbau",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 365,
+        "end": 372,
+        "text": "Leandro",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,152 @@
+{
+  "name": "train-es-0009",
+  "description": "Employer reply and union note about a staff flat and unpaid wages, two documents, Gastro, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Estimada Sra. Ferrer:\n\nEn respuesta a su carta del 12.02.2024 le informamos que el Sr. Danilo Paucar recibió todos sus salarios. La diferencia de CHF 1'150.– corresponde a la limpieza final del estudio del personal en la Sonnhaldenweg 3, que dejó en malas condiciones. Las llaves no se entregaron hasta el 03.02.2024.\n\nAtentamente\nBeat Gisler\nGasthof Sonnhalde AG, Entlebuch",
+    "Nota interna Syna Luzern, 20.02.2024 (Ferrer): Danilo tiene fotos del estudio del día de la salida, todo limpio. No firmó ningún protocolo de entrega. Descontar la limpieza del salario sin acuerdo escrito no está permitido. Preparar respuesta y fijar plazo hasta el 05.03.2024."
+  ],
+  "expected": [
+    {
+      "text": "Ferrer",
+      "type": "PERSON"
+    },
+    {
+      "text": "12.02.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Danilo Paucar",
+      "type": "PERSON"
+    },
+    {
+      "text": "CHF 1'150.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Sonnhaldenweg 3",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "03.02.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Beat Gisler",
+      "type": "PERSON"
+    },
+    {
+      "text": "Gasthof Sonnhalde AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Entlebuch",
+      "type": "CITY"
+    },
+    {
+      "text": "Syna Luzern",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "20.02.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Danilo",
+      "type": "PERSON"
+    },
+    {
+      "text": "05.03.2024",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 14,
+        "end": 20,
+        "text": "Ferrer",
+        "type": "PERSON"
+      },
+      {
+        "start": 51,
+        "end": 61,
+        "text": "12.02.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 87,
+        "end": 100,
+        "text": "Danilo Paucar",
+        "type": "PERSON"
+      },
+      {
+        "start": 146,
+        "end": 157,
+        "text": "CHF 1'150.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 221,
+        "end": 236,
+        "text": "Sonnhaldenweg 3",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 306,
+        "end": 316,
+        "text": "03.02.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 331,
+        "end": 342,
+        "text": "Beat Gisler",
+        "type": "PERSON"
+      },
+      {
+        "start": 343,
+        "end": 363,
+        "text": "Gasthof Sonnhalde AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 365,
+        "end": 374,
+        "text": "Entlebuch",
+        "type": "CITY"
+      }
+    ],
+    [
+      {
+        "start": 13,
+        "end": 24,
+        "text": "Syna Luzern",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 26,
+        "end": 36,
+        "text": "20.02.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 38,
+        "end": 44,
+        "text": "Ferrer",
+        "type": "PERSON"
+      },
+      {
+        "start": 47,
+        "end": 53,
+        "text": "Danilo",
+        "type": "PERSON"
+      },
+      {
+        "start": 266,
+        "end": 276,
+        "text": "05.03.2024",
+        "type": "DATE"
+      }
+    ]
+  ]
+}

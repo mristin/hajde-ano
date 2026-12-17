@@ -1,0 +1,63 @@
+{
+  "name": "train-o-186",
+  "description": "German short WhatsApp of a Fribourg kitchen worker in mixed German-French, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "Hoi Stefan, sorry dass ich störe. Chef vom Le Tilleul in Murten hat mich heute rausgeworfen, sofort, ohne Grund. Il a dit «demain tu reviens plus». Lohn August fehlt noch, ca. 3'400.- Fr. Kann ich morgen kommen? Gruss Nuno"
+  ],
+  "expected": [
+    {
+      "text": "Stefan",
+      "type": "PERSON"
+    },
+    {
+      "text": "Le Tilleul",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Murten",
+      "type": "CITY"
+    },
+    {
+      "text": "3'400.- Fr.",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Nuno",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 4,
+        "end": 10,
+        "text": "Stefan",
+        "type": "PERSON"
+      },
+      {
+        "start": 43,
+        "end": 53,
+        "text": "Le Tilleul",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 57,
+        "end": 63,
+        "text": "Murten",
+        "type": "CITY"
+      },
+      {
+        "start": 176,
+        "end": 187,
+        "text": "3'400.- Fr.",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 218,
+        "end": 222,
+        "text": "Nuno",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

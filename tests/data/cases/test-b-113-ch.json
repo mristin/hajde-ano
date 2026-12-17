@@ -1,0 +1,201 @@
+{
+  "name": "test-b-113-ch",
+  "description": "Waiter without weekly rest days for months, complaint to the cantonal labour inspectorate, Gastro, Grenchen. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "Amt für Wirtschaft und Arbeit des Kantons Solothurn\nArbeitsinspektorat\nRathausgasse 16\n4509 Solothurn\n\nGrenchen, 21. Mai 2026\n\nMeldung: Ruhetage und Arbeitszeiten im Restaurant Uhrmacherstube, Grenchen\n\nSehr geehrte Damen und Herren\n\nIch arbeite seit dem 1. Dezember 2025 als Kellner im Restaurant Uhrmacherstube an der Bettlachstrasse 8 in Grenchen. Der Betrieb gehört der Uhrmacherstube Gastro GmbH, Geschäftsführer ist Herr Nicola Fasel.\n\nSeit Februar 2026 habe ich keinen einzigen freien Tag pro Woche gehabt, nur einen halben Tag am Montag. In den Wochen vom 6. April und vom 4. Mai 2026 habe ich zwölf Tage am Stück gearbeitet. Meine Arbeitszeit ist meistens von 10 bis 23 Uhr. Wenn ich frage, sagt Herr Fasel, die Saison sei so, und wer nicht will, kann gehen.\n\nIch möchte, dass Sie den Betrieb kontrollieren. Bitte nennen Sie meinen Namen nicht gegenüber dem Arbeitgeber.\n\nFreundliche Grüsse\nBerzan Kilinç\nTelefon 079 337 08 92"
+  ],
+  "expected": [
+    {
+      "text": "Amt für Wirtschaft und Arbeit des Kantons Solothurn",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "Rathausgasse 16",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "4509",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Solothurn",
+      "type": "CITY"
+    },
+    {
+      "text": "Grenchen",
+      "type": "CITY"
+    },
+    {
+      "text": "21. Mai 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Restaurant Uhrmacherstube",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "1. Dezember 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Bettlachstrasse 8",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "Uhrmacherstube Gastro GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Nicola Fasel",
+      "type": "PERSON"
+    },
+    {
+      "text": "Februar 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "6. April",
+      "type": "DATE"
+    },
+    {
+      "text": "4. Mai 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Fasel",
+      "type": "PERSON"
+    },
+    {
+      "text": "Berzan Kilinç",
+      "type": "PERSON"
+    },
+    {
+      "text": "079 337 08 92",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 51,
+        "text": "Amt für Wirtschaft und Arbeit des Kantons Solothurn",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 71,
+        "end": 86,
+        "text": "Rathausgasse 16",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 87,
+        "end": 91,
+        "text": "4509",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 92,
+        "end": 101,
+        "text": "Solothurn",
+        "type": "CITY"
+      },
+      {
+        "start": 103,
+        "end": 111,
+        "text": "Grenchen",
+        "type": "CITY"
+      },
+      {
+        "start": 113,
+        "end": 125,
+        "text": "21. Mai 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 166,
+        "end": 191,
+        "text": "Restaurant Uhrmacherstube",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 193,
+        "end": 201,
+        "text": "Grenchen",
+        "type": "CITY"
+      },
+      {
+        "start": 255,
+        "end": 271,
+        "text": "1. Dezember 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 287,
+        "end": 312,
+        "text": "Restaurant Uhrmacherstube",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 320,
+        "end": 337,
+        "text": "Bettlachstrasse 8",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 341,
+        "end": 349,
+        "text": "Grenchen",
+        "type": "CITY"
+      },
+      {
+        "start": 374,
+        "end": 400,
+        "text": "Uhrmacherstube Gastro GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 427,
+        "end": 439,
+        "text": "Nicola Fasel",
+        "type": "PERSON"
+      },
+      {
+        "start": 447,
+        "end": 459,
+        "text": "Februar 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 564,
+        "end": 572,
+        "text": "6. April",
+        "type": "DATE"
+      },
+      {
+        "start": 581,
+        "end": 592,
+        "text": "4. Mai 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 710,
+        "end": 715,
+        "text": "Fasel",
+        "type": "PERSON"
+      },
+      {
+        "start": 900,
+        "end": 913,
+        "text": "Berzan Kilinç",
+        "type": "PERSON"
+      },
+      {
+        "start": 922,
+        "end": 935,
+        "text": "079 337 08 92",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

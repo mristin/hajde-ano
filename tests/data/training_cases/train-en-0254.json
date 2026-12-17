@@ -1,0 +1,43 @@
+{
+  "name": "train-en-0254",
+  "description": "Short SMS from a dismissed dishwasher asking about notice period, Gastro, English. Written by hand, all data is fictional.",
+  "documents": [
+    "Hi its Rohan Mehta-Iyer. Hotel Urnersee Panorama gave me notice today, 2 weeks only. I work there 14 months. Is this correct?? Call me 076 309 81 44"
+  ],
+  "expected": [
+    {
+      "text": "Rohan Mehta-Iyer",
+      "type": "PERSON"
+    },
+    {
+      "text": "Hotel Urnersee Panorama",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "076 309 81 44",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 7,
+        "end": 23,
+        "text": "Rohan Mehta-Iyer",
+        "type": "PERSON"
+      },
+      {
+        "start": 25,
+        "end": 48,
+        "text": "Hotel Urnersee Panorama",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 135,
+        "end": 148,
+        "text": "076 309 81 44",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

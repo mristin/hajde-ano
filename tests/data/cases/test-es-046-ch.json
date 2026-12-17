@@ -1,0 +1,89 @@
+{
+  "name": "test-es-046-ch",
+  "description": "Payslip complaint e-mail of a pizza baker about wrong hourly wage, Gastro, Spanish. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "Para: info@pizzeria-vesuvio-schlieren.ch\nAsunto: error en mi nómina\n\nBuenas tardes:\n\nMi nombre es Edwin Yanez, pizzero desde el 3 de junio de 2024. En el contrato dice CHF 23.50 por hora, pero en la nómina de agosto me pagaron CHF 21.– por hora. Son 186 horas, o sea CHF 465.– menos.\n\nMi número de personal es P-0412. Por favor corrijan la nómina.\n\nGracias,\nEdwin Yanez"
+  ],
+  "expected": [
+    {
+      "text": "info@pizzeria-vesuvio-schlieren.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "Edwin Yanez",
+      "type": "PERSON"
+    },
+    {
+      "text": "3 de junio de 2024",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 23.50",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 21.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 465.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "P-0412",
+      "type": "CUSTOMER_NUMBER"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 6,
+        "end": 40,
+        "text": "info@pizzeria-vesuvio-schlieren.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 98,
+        "end": 109,
+        "text": "Edwin Yanez",
+        "type": "PERSON"
+      },
+      {
+        "start": 128,
+        "end": 146,
+        "text": "3 de junio de 2024",
+        "type": "DATE"
+      },
+      {
+        "start": 168,
+        "end": 177,
+        "text": "CHF 23.50",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 227,
+        "end": 235,
+        "text": "CHF 21.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 267,
+        "end": 276,
+        "text": "CHF 465.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 310,
+        "end": 316,
+        "text": "P-0412",
+        "type": "CUSTOMER_NUMBER"
+      },
+      {
+        "start": 358,
+        "end": 369,
+        "text": "Edwin Yanez",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

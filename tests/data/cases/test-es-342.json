@@ -1,0 +1,69 @@
+{
+  "name": "test-es-342",
+  "description": "Very short WhatsApp of an au pair who lost her room key and is locked out, domestic work, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "xime: Sofi estoy afuera de la casa en Uster, los Zimmerli no contestan y ya son las 11 de la noche 😭 me puedo quedar en tu pieza?\nSofi: si obvio, vente, Florastrasse 9, 3er piso"
+  ],
+  "expected": [
+    {
+      "text": "xime",
+      "type": "PERSON"
+    },
+    {
+      "text": "Sofi",
+      "type": "PERSON"
+    },
+    {
+      "text": "Uster",
+      "type": "CITY"
+    },
+    {
+      "text": "Zimmerli",
+      "type": "FAMILY"
+    },
+    {
+      "text": "Florastrasse 9",
+      "type": "ADDRESS"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 4,
+        "text": "xime",
+        "type": "PERSON"
+      },
+      {
+        "start": 6,
+        "end": 10,
+        "text": "Sofi",
+        "type": "PERSON"
+      },
+      {
+        "start": 38,
+        "end": 43,
+        "text": "Uster",
+        "type": "CITY"
+      },
+      {
+        "start": 49,
+        "end": 57,
+        "text": "Zimmerli",
+        "type": "FAMILY"
+      },
+      {
+        "start": 130,
+        "end": 134,
+        "text": "Sofi",
+        "type": "PERSON"
+      },
+      {
+        "start": 153,
+        "end": 167,
+        "text": "Florastrasse 9",
+        "type": "ADDRESS"
+      }
+    ]
+  ]
+}

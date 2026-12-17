@@ -1,0 +1,63 @@
+{
+  "name": "train-es-0372-ch",
+  "description": "Roofer's message about being told to work on a roof without fall protection in heat, Spanish SMS, construction. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "Sra. Valdivieso buenos dias, aqui Oscar Llanos. Hoy 34 grados en el tejado en Wohlen y Bedachungen Koller AG no pone barandilla. Dos compañeros se marearon. Le mando fotos por whatsapp. Puede llamar a la Suva sin decir mi nombre?"
+  ],
+  "expected": [
+    {
+      "text": "Valdivieso",
+      "type": "PERSON"
+    },
+    {
+      "text": "Oscar Llanos",
+      "type": "PERSON"
+    },
+    {
+      "text": "Wohlen",
+      "type": "CITY"
+    },
+    {
+      "text": "Bedachungen Koller AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Suva",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 5,
+        "end": 15,
+        "text": "Valdivieso",
+        "type": "PERSON"
+      },
+      {
+        "start": 34,
+        "end": 46,
+        "text": "Oscar Llanos",
+        "type": "PERSON"
+      },
+      {
+        "start": 78,
+        "end": 84,
+        "text": "Wohlen",
+        "type": "CITY"
+      },
+      {
+        "start": 87,
+        "end": 108,
+        "text": "Bedachungen Koller AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 204,
+        "end": 208,
+        "text": "Suva",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,171 @@
+{
+  "name": "train-n-131",
+  "description": "Waitress asks for her staff room deposit, inn deducts a cleaning invoice, union phone note, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "Sehr geehrter Herr Hug\n\nAm 31.10.2025 habe ich das Personalzimmer im Landgasthof Schwanenhof abgegeben. Bis heute habe ich die Kaution von CHF 600.– nicht zurückbekommen. Bitte überweisen Sie das Geld auf mein Konto CH21 8080 8004 5521 9937 0.\n\nFreundliche Grüsse\nZelal Ekinci",
+    "Grüezi Frau Ekinci\n\nDas Zimmer war nicht sauber, der Kühlschrank voller Essensreste und das WC verkalkt. Wir mussten eine Firma kommen lassen (Rechnung Fr. 380.–). Den Rest von Fr. 220.– überweisen wir Ende Monat.\n\nGruss Reto Hug\nLandgasthof Schwanenhof, Sursee",
+    "Telefonnotiz Unia Sektion Luzern, 18.11.2025 (M. Fankhauser): Frau Ekinci bestreitet, der Kühlschrank sei geputzt gewesen. Kein Protokoll, keine Fotos des Arbeitgebers. Rechnung der Reinigungsfirma verlangen; prüfen, ob die Reinigung überhaupt nach ihrem Auszug erfolgte."
+  ],
+  "expected": [
+    {
+      "text": "Hug",
+      "type": "PERSON"
+    },
+    {
+      "text": "31.10.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Landgasthof Schwanenhof",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "CHF 600.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CH21 8080 8004 5521 9937 0",
+      "type": "IBAN"
+    },
+    {
+      "text": "Zelal Ekinci",
+      "type": "PERSON"
+    },
+    {
+      "text": "Ekinci",
+      "type": "PERSON"
+    },
+    {
+      "text": "Fr. 380.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Fr. 220.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Reto Hug",
+      "type": "PERSON"
+    },
+    {
+      "text": "Sursee",
+      "type": "CITY"
+    },
+    {
+      "text": "Unia Sektion Luzern",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "18.11.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "M. Fankhauser",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 19,
+        "end": 22,
+        "text": "Hug",
+        "type": "PERSON"
+      },
+      {
+        "start": 27,
+        "end": 37,
+        "text": "31.10.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 69,
+        "end": 92,
+        "text": "Landgasthof Schwanenhof",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 139,
+        "end": 148,
+        "text": "CHF 600.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 216,
+        "end": 242,
+        "text": "CH21 8080 8004 5521 9937 0",
+        "type": "IBAN"
+      },
+      {
+        "start": 264,
+        "end": 276,
+        "text": "Zelal Ekinci",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 12,
+        "end": 18,
+        "text": "Ekinci",
+        "type": "PERSON"
+      },
+      {
+        "start": 152,
+        "end": 161,
+        "text": "Fr. 380.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 177,
+        "end": 186,
+        "text": "Fr. 220.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 221,
+        "end": 229,
+        "text": "Reto Hug",
+        "type": "PERSON"
+      },
+      {
+        "start": 230,
+        "end": 253,
+        "text": "Landgasthof Schwanenhof",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 255,
+        "end": 261,
+        "text": "Sursee",
+        "type": "CITY"
+      }
+    ],
+    [
+      {
+        "start": 13,
+        "end": 32,
+        "text": "Unia Sektion Luzern",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 34,
+        "end": 44,
+        "text": "18.11.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 46,
+        "end": 59,
+        "text": "M. Fankhauser",
+        "type": "PERSON"
+      },
+      {
+        "start": 67,
+        "end": 73,
+        "text": "Ekinci",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

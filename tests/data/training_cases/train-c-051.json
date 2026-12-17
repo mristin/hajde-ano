@@ -1,0 +1,234 @@
+{
+  "name": "train-c-051",
+  "description": "Waiter charged for cash shortfalls and card tips withheld by the owner, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "[22.06.25, 23:58] Chef Roman: Kasse heute Abend minus 85.50 Fr. Zieh ich dir ab, Diego. Ab jetzt zählst du vor Schichtende zweimal.\n[23.06.25, 00:04] Diego Huerta: Señor Roman, ich war nicht allein an Kasse, Selina und neue Aushilfe auch. Warum nur ich?\n[23.06.25, 00:05] Chef Roman: Weil du Schichtleiter bist.\n[23.06.25, 00:11] Diego Huerta: Ich bin nicht Schichtleiter, im Vertrag steht Servicemitarbeiter. Und Trinkgeld von Kreditkarte, wo ist das? Seit April wir bekommen nichts.\n[23.06.25, 08:30] Chef Roman: Trinkgeld Kreditkarte geht in die Teamkasse für Personalessen. Diskussion beendet.",
+    "Notiz Unia Luzern, 26.6.2025: Arbeitgeber Seebistro Tribschen GmbH (Roman Bucher), Luzern. Diego Huerta Salazar, peruanischer Staatsangehöriger. Abzüge für Kassenmanko total CHF 312.– seit Mai, ohne schriftliche Abrede. Trinkgeld via Karte ca. CHF 600.– pro Monat einbehalten. Kollegin Selina Wicki ist bereit, als Zeugin aufzutreten."
+  ],
+  "expected": [
+    {
+      "text": "22.06.25",
+      "type": "DATE"
+    },
+    {
+      "text": "23.06.25",
+      "type": "DATE"
+    },
+    {
+      "text": "Roman",
+      "type": "PERSON"
+    },
+    {
+      "text": "85.50 Fr.",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Diego",
+      "type": "PERSON"
+    },
+    {
+      "text": "Diego Huerta",
+      "type": "PERSON"
+    },
+    {
+      "text": "Selina",
+      "type": "PERSON"
+    },
+    {
+      "text": "Unia",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Luzern",
+      "type": "CITY"
+    },
+    {
+      "text": "26.6.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Seebistro Tribschen GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Roman Bucher",
+      "type": "PERSON"
+    },
+    {
+      "text": "Diego Huerta Salazar",
+      "type": "PERSON"
+    },
+    {
+      "text": "peruanischer",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "CHF 312.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 600.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Selina Wicki",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 1,
+        "end": 9,
+        "text": "22.06.25",
+        "type": "DATE"
+      },
+      {
+        "start": 23,
+        "end": 28,
+        "text": "Roman",
+        "type": "PERSON"
+      },
+      {
+        "start": 54,
+        "end": 63,
+        "text": "85.50 Fr.",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 81,
+        "end": 86,
+        "text": "Diego",
+        "type": "PERSON"
+      },
+      {
+        "start": 133,
+        "end": 141,
+        "text": "23.06.25",
+        "type": "DATE"
+      },
+      {
+        "start": 150,
+        "end": 162,
+        "text": "Diego Huerta",
+        "type": "PERSON"
+      },
+      {
+        "start": 170,
+        "end": 175,
+        "text": "Roman",
+        "type": "PERSON"
+      },
+      {
+        "start": 208,
+        "end": 214,
+        "text": "Selina",
+        "type": "PERSON"
+      },
+      {
+        "start": 255,
+        "end": 263,
+        "text": "23.06.25",
+        "type": "DATE"
+      },
+      {
+        "start": 277,
+        "end": 282,
+        "text": "Roman",
+        "type": "PERSON"
+      },
+      {
+        "start": 313,
+        "end": 321,
+        "text": "23.06.25",
+        "type": "DATE"
+      },
+      {
+        "start": 330,
+        "end": 342,
+        "text": "Diego Huerta",
+        "type": "PERSON"
+      },
+      {
+        "start": 486,
+        "end": 494,
+        "text": "23.06.25",
+        "type": "DATE"
+      },
+      {
+        "start": 508,
+        "end": 513,
+        "text": "Roman",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 6,
+        "end": 10,
+        "text": "Unia",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 11,
+        "end": 17,
+        "text": "Luzern",
+        "type": "CITY"
+      },
+      {
+        "start": 19,
+        "end": 28,
+        "text": "26.6.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 42,
+        "end": 66,
+        "text": "Seebistro Tribschen GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 68,
+        "end": 80,
+        "text": "Roman Bucher",
+        "type": "PERSON"
+      },
+      {
+        "start": 83,
+        "end": 89,
+        "text": "Luzern",
+        "type": "CITY"
+      },
+      {
+        "start": 91,
+        "end": 111,
+        "text": "Diego Huerta Salazar",
+        "type": "PERSON"
+      },
+      {
+        "start": 113,
+        "end": 125,
+        "text": "peruanischer",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 174,
+        "end": 183,
+        "text": "CHF 312.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 244,
+        "end": 253,
+        "text": "CHF 600.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 286,
+        "end": 298,
+        "text": "Selina Wicki",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

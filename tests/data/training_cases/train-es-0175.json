@@ -1,0 +1,123 @@
+{
+  "name": "train-es-0175",
+  "description": "Online contact form from a courier about bedbugs in a company-provided room, Spanish, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "Formulario de contacto – www.mieterverband.ch/es\n\nNombre: Franklin Mosquera Angulo\nCorreo: f.mosquera.r@outlook.com\nTeléfono: 079 271 55 48\nCódigo postal / localidad: 8302 Kloten\n\nMensaje:\nTrabajo de repartidor para Aerocargo Handling Kloten AG y la empresa me da un cuarto en una casa con otros 8 compañeros (Schaffhauserstrasse 120). Desde hace tres semanas hay chinches en las camas, tengo picaduras en todo el cuerpo y el médico me dio un certificado el 03.06.2024. El encargado dice que cada uno tiene que pagar 150 francos para el fumigador. ¿Es correcto? Pago 780 francos al mes por el cuarto."
+  ],
+  "expected": [
+    {
+      "text": "www.mieterverband.ch/es",
+      "type": "URL"
+    },
+    {
+      "text": "Franklin Mosquera Angulo",
+      "type": "PERSON"
+    },
+    {
+      "text": "f.mosquera.r@outlook.com",
+      "type": "EMAIL"
+    },
+    {
+      "text": "079 271 55 48",
+      "type": "PHONE"
+    },
+    {
+      "text": "8302",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Kloten",
+      "type": "CITY"
+    },
+    {
+      "text": "Aerocargo Handling Kloten AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Schaffhauserstrasse 120",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "03.06.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "150 francos",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "780 francos",
+      "type": "AMOUNT"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 25,
+        "end": 48,
+        "text": "www.mieterverband.ch/es",
+        "type": "URL"
+      },
+      {
+        "start": 58,
+        "end": 82,
+        "text": "Franklin Mosquera Angulo",
+        "type": "PERSON"
+      },
+      {
+        "start": 91,
+        "end": 115,
+        "text": "f.mosquera.r@outlook.com",
+        "type": "EMAIL"
+      },
+      {
+        "start": 126,
+        "end": 139,
+        "text": "079 271 55 48",
+        "type": "PHONE"
+      },
+      {
+        "start": 167,
+        "end": 171,
+        "text": "8302",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 172,
+        "end": 178,
+        "text": "Kloten",
+        "type": "CITY"
+      },
+      {
+        "start": 216,
+        "end": 244,
+        "text": "Aerocargo Handling Kloten AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 310,
+        "end": 333,
+        "text": "Schaffhauserstrasse 120",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 458,
+        "end": 468,
+        "text": "03.06.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 517,
+        "end": 528,
+        "text": "150 francos",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 567,
+        "end": 578,
+        "text": "780 francos",
+        "type": "AMOUNT"
+      }
+    ]
+  ]
+}

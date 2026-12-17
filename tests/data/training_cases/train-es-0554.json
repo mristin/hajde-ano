@@ -1,0 +1,63 @@
+{
+  "name": "train-es-0554",
+  "description": "Short SMS of laundry worker about missing wage, laundry, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Hola Sra. Pfister, soy Wilmer Cajas de la lavandería Wäscherei Glattal. Hoy 25.3. todavía no llegó el sueldo de febrero, ni los 2.840 francos. El jefe no contesta. Qué hago?"
+  ],
+  "expected": [
+    {
+      "text": "Pfister",
+      "type": "PERSON"
+    },
+    {
+      "text": "Wilmer Cajas",
+      "type": "PERSON"
+    },
+    {
+      "text": "Wäscherei Glattal",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "25.3.",
+      "type": "DATE"
+    },
+    {
+      "text": "2.840 francos",
+      "type": "AMOUNT"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 10,
+        "end": 17,
+        "text": "Pfister",
+        "type": "PERSON"
+      },
+      {
+        "start": 23,
+        "end": 35,
+        "text": "Wilmer Cajas",
+        "type": "PERSON"
+      },
+      {
+        "start": 53,
+        "end": 70,
+        "text": "Wäscherei Glattal",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 76,
+        "end": 81,
+        "text": "25.3.",
+        "type": "DATE"
+      },
+      {
+        "start": 128,
+        "end": 141,
+        "text": "2.840 francos",
+        "type": "AMOUNT"
+      }
+    ]
+  ]
+}

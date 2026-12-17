@@ -1,0 +1,208 @@
+{
+  "name": "train-g-156",
+  "description": "Payment order against a warehouse worker in Schwyz for alleged damage, with advice note, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "Zahlungsbefehl Nr. 2025-03918\nBetreibungsamt Innerschwyz, Ibach\n\nGläubigerin: Mythen Lager & Umschlag AG, Gewerbezone Rubiswil 3, 6438 Ibach\nSchuldner: Joaquim Ferreira Gaspar, Bahnhofstrasse 55, 6440 Brunnen\n\nForderung: CHF 2'350.00 nebst Zins zu 5 % seit 01.06.2025\nForderungsgrund: Schaden Hubstapler gemäss Rapport vom 28.05.2025\n\nZugestellt am 14.07.2025",
+    "Notiz Beratungsstelle Unia Schwyz, 15.07.2025: Herr Ferreira Gaspar war heute da, sofort Rechtsvorschlag erhoben. Er sagt, der Stapler hatte schon vorher einen Defekt an der Gabel, Kollege Rui hat das gesehen. Ferreira Gaspar arbeitet weiter dort, will keinen Streit, aber nicht zahlen."
+  ],
+  "expected": [
+    {
+      "text": "2025-03918",
+      "type": "DEBT_COLLECTION_REF"
+    },
+    {
+      "text": "Betreibungsamt Innerschwyz",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "Ibach",
+      "type": "CITY"
+    },
+    {
+      "text": "Mythen Lager & Umschlag AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Gewerbezone Rubiswil 3",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "6438",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Joaquim Ferreira Gaspar",
+      "type": "PERSON"
+    },
+    {
+      "text": "Bahnhofstrasse 55",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "6440",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Brunnen",
+      "type": "CITY"
+    },
+    {
+      "text": "CHF 2'350.00",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "01.06.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "28.05.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "14.07.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Unia Schwyz",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "15.07.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Ferreira Gaspar",
+      "type": "PERSON"
+    },
+    {
+      "text": "Rui",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 19,
+        "end": 29,
+        "text": "2025-03918",
+        "type": "DEBT_COLLECTION_REF"
+      },
+      {
+        "start": 30,
+        "end": 56,
+        "text": "Betreibungsamt Innerschwyz",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 58,
+        "end": 63,
+        "text": "Ibach",
+        "type": "CITY"
+      },
+      {
+        "start": 78,
+        "end": 104,
+        "text": "Mythen Lager & Umschlag AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 106,
+        "end": 128,
+        "text": "Gewerbezone Rubiswil 3",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 130,
+        "end": 134,
+        "text": "6438",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 135,
+        "end": 140,
+        "text": "Ibach",
+        "type": "CITY"
+      },
+      {
+        "start": 152,
+        "end": 175,
+        "text": "Joaquim Ferreira Gaspar",
+        "type": "PERSON"
+      },
+      {
+        "start": 177,
+        "end": 194,
+        "text": "Bahnhofstrasse 55",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 196,
+        "end": 200,
+        "text": "6440",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 201,
+        "end": 208,
+        "text": "Brunnen",
+        "type": "CITY"
+      },
+      {
+        "start": 221,
+        "end": 233,
+        "text": "CHF 2'350.00",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 257,
+        "end": 267,
+        "text": "01.06.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 323,
+        "end": 333,
+        "text": "28.05.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 349,
+        "end": 359,
+        "text": "14.07.2025",
+        "type": "DATE"
+      }
+    ],
+    [
+      {
+        "start": 22,
+        "end": 33,
+        "text": "Unia Schwyz",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 35,
+        "end": 45,
+        "text": "15.07.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 52,
+        "end": 67,
+        "text": "Ferreira Gaspar",
+        "type": "PERSON"
+      },
+      {
+        "start": 189,
+        "end": 192,
+        "text": "Rui",
+        "type": "PERSON"
+      },
+      {
+        "start": 210,
+        "end": 225,
+        "text": "Ferreira Gaspar",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

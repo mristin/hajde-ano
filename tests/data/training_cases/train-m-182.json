@@ -1,0 +1,123 @@
+{
+  "name": "train-m-182",
+  "description": "Pizzeria boss imposes unpaid holidays during winter closure, forwarded WhatsApp chat, French, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "Conversation WhatsApp transmise par M. Rui Quaresma Barbosa, 18.12.2025\n\nFabrice (patron): Salut Rui, on ferme du 22 décembre au 7 janvier. Tu prends tes vacances là.\nRui: Mais j'ai plus de jours, j'ai pris 3 semaines en juillet quand tu m'as dit\nFabrice (patron): Alors c'est sans salaire, désolé. Tout le monde pareil\nRui: c'est pas juste, moi je veux travailler. c'est toi qui ferme\nFabrice (patron): La Pizzeria Valère ne paie pas les gens à rester chez eux. Bonne fêtes\nRui: je vais demander au syndicat à Sion"
+  ],
+  "expected": [
+    {
+      "text": "Rui Quaresma Barbosa",
+      "type": "PERSON"
+    },
+    {
+      "text": "18.12.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Fabrice",
+      "type": "PERSON"
+    },
+    {
+      "text": "Rui",
+      "type": "PERSON"
+    },
+    {
+      "text": "22 décembre",
+      "type": "DATE"
+    },
+    {
+      "text": "7 janvier",
+      "type": "DATE"
+    },
+    {
+      "text": "Pizzeria Valère",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Sion",
+      "type": "CITY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 39,
+        "end": 59,
+        "text": "Rui Quaresma Barbosa",
+        "type": "PERSON"
+      },
+      {
+        "start": 61,
+        "end": 71,
+        "text": "18.12.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 73,
+        "end": 80,
+        "text": "Fabrice",
+        "type": "PERSON"
+      },
+      {
+        "start": 97,
+        "end": 100,
+        "text": "Rui",
+        "type": "PERSON"
+      },
+      {
+        "start": 114,
+        "end": 125,
+        "text": "22 décembre",
+        "type": "DATE"
+      },
+      {
+        "start": 129,
+        "end": 138,
+        "text": "7 janvier",
+        "type": "DATE"
+      },
+      {
+        "start": 167,
+        "end": 170,
+        "text": "Rui",
+        "type": "PERSON"
+      },
+      {
+        "start": 247,
+        "end": 254,
+        "text": "Fabrice",
+        "type": "PERSON"
+      },
+      {
+        "start": 320,
+        "end": 323,
+        "text": "Rui",
+        "type": "PERSON"
+      },
+      {
+        "start": 386,
+        "end": 393,
+        "text": "Fabrice",
+        "type": "PERSON"
+      },
+      {
+        "start": 407,
+        "end": 422,
+        "text": "Pizzeria Valère",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 475,
+        "end": 478,
+        "text": "Rui",
+        "type": "PERSON"
+      },
+      {
+        "start": 511,
+        "end": 515,
+        "text": "Sion",
+        "type": "CITY"
+      }
+    ]
+  ]
+}

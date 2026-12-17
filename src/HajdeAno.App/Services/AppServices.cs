@@ -43,8 +43,6 @@ public interface IUiServices
     /// <summary>Ask where to save a restored Word document; returns null if cancelled.</summary>
     Task<string?> PickSaveWordFileAsync(string suggestedName);
 
-    Task<string?> PickModelFileAsync();
-
     /// <summary>Ask for a folder (for a session); returns null if cancelled.</summary>
     Task<string?> PickFolderAsync(string title);
 }

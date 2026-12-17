@@ -1,0 +1,116 @@
+{
+  "name": "test-es-287",
+  "description": "Employer's written reasons for dismissal and worker's comment, Reinigung, Spanish translation. Written by hand, all data is fictional.",
+  "documents": [
+    "Traducción de la motivación escrita\n\nFlorin Gebäudedienste AG, Allschwil, 05.05.2025\n\nEstimada Sra. Nuria Bellido Ferrer:\n\nA petición suya le comunicamos el motivo de su despido del 28.04.2025: la pérdida del contrato de limpieza con el cliente Pharmapark Allschwil, en cuyos edificios usted trabajaba. No tenemos otro puesto equivalente.\n\nAtentamente,\nMarco Strub",
+    "Comentario de la Sra. Bellido para la asesora (escrito a mano, transcrito): «No es verdad, el contrato con el cliente sigue, mi colega Joana todavía va todos los días. Pusieron a una chica nueva con menos sueldo. Yo gano 24 francos la hora y la nueva 21.»"
+  ],
+  "expected": [
+    {
+      "text": "Florin Gebäudedienste AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Allschwil",
+      "type": "CITY"
+    },
+    {
+      "text": "05.05.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Nuria Bellido Ferrer",
+      "type": "PERSON"
+    },
+    {
+      "text": "28.04.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Pharmapark Allschwil",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Marco Strub",
+      "type": "PERSON"
+    },
+    {
+      "text": "Bellido",
+      "type": "PERSON"
+    },
+    {
+      "text": "Joana",
+      "type": "PERSON"
+    },
+    {
+      "text": "24 francos",
+      "type": "AMOUNT"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 37,
+        "end": 61,
+        "text": "Florin Gebäudedienste AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 63,
+        "end": 72,
+        "text": "Allschwil",
+        "type": "CITY"
+      },
+      {
+        "start": 74,
+        "end": 84,
+        "text": "05.05.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 100,
+        "end": 120,
+        "text": "Nuria Bellido Ferrer",
+        "type": "PERSON"
+      },
+      {
+        "start": 182,
+        "end": 192,
+        "text": "28.04.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 245,
+        "end": 265,
+        "text": "Pharmapark Allschwil",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 353,
+        "end": 364,
+        "text": "Marco Strub",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 22,
+        "end": 29,
+        "text": "Bellido",
+        "type": "PERSON"
+      },
+      {
+        "start": 135,
+        "end": 140,
+        "text": "Joana",
+        "type": "PERSON"
+      },
+      {
+        "start": 221,
+        "end": 231,
+        "text": "24 francos",
+        "type": "AMOUNT"
+      }
+    ]
+  ]
+}

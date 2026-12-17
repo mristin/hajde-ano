@@ -1,0 +1,148 @@
+{
+  "name": "train-l-047",
+  "description": "Request to the unemployment fund about bad-weather compensation and reply, Bau, two documents. Written by hand, all data is fictional.",
+  "documents": [
+    "Arbeitslosenkasse Unia, Zahlstelle Chur\n\nBetrifft: Schlechtwetterentschädigung Januar 2026, Betrieb Engadiner Hoch- und Tiefbau AG, Zernez, BUR-Nr. 87451236\n\nSehr geehrte Damen und Herren\n\nUnser Mitglied, Herr Florin Caduff-Sialm, Bauarbeiter, wurde vom 12. bis 23. Januar 2026 wegen starken Schneefalls nicht beschäftigt. Die Arbeitgeberin teilt ihm mit, die Kasse habe die Schlechtwetterentschädigung abgelehnt, deshalb erhalte er nichts. Wir bitten um Auskunft, ob ein Antrag eingegangen ist und mit welcher Begründung abgelehnt wurde.\n\nFreundliche Grüsse\nGian Andri Tscharner, Gewerkschaftssekretär",
+    "Sehr geehrter Herr Tscharner\n\nDie Voranmeldung der Engadiner Hoch- und Tiefbau AG ging erst am 02.02.2026 ein, also verspätet. Für die Zeit vor der Voranmeldung besteht kein Anspruch. Die Lohnfortzahlungspflicht der Arbeitgeberin bleibt davon unberührt.\n\nFreundliche Grüsse\nCorina Mischol, Arbeitslosenkasse Unia"
+  ],
+  "expected": [
+    {
+      "text": "Arbeitslosenkasse Unia",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Chur",
+      "type": "CITY"
+    },
+    {
+      "text": "Januar 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Engadiner Hoch- und Tiefbau AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Zernez",
+      "type": "CITY"
+    },
+    {
+      "text": "87451236",
+      "type": "CUSTOMER_NUMBER"
+    },
+    {
+      "text": "Florin Caduff-Sialm",
+      "type": "PERSON"
+    },
+    {
+      "text": "23. Januar 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Gian Andri Tscharner",
+      "type": "PERSON"
+    },
+    {
+      "text": "Tscharner",
+      "type": "PERSON"
+    },
+    {
+      "text": "02.02.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Corina Mischol",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 22,
+        "text": "Arbeitslosenkasse Unia",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 35,
+        "end": 39,
+        "text": "Chur",
+        "type": "CITY"
+      },
+      {
+        "start": 79,
+        "end": 90,
+        "text": "Januar 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 100,
+        "end": 130,
+        "text": "Engadiner Hoch- und Tiefbau AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 132,
+        "end": 138,
+        "text": "Zernez",
+        "type": "CITY"
+      },
+      {
+        "start": 148,
+        "end": 156,
+        "text": "87451236",
+        "type": "CUSTOMER_NUMBER"
+      },
+      {
+        "start": 210,
+        "end": 229,
+        "text": "Florin Caduff-Sialm",
+        "type": "PERSON"
+      },
+      {
+        "start": 262,
+        "end": 277,
+        "text": "23. Januar 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 559,
+        "end": 579,
+        "text": "Gian Andri Tscharner",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 19,
+        "end": 28,
+        "text": "Tscharner",
+        "type": "PERSON"
+      },
+      {
+        "start": 51,
+        "end": 81,
+        "text": "Engadiner Hoch- und Tiefbau AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 95,
+        "end": 105,
+        "text": "02.02.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 274,
+        "end": 288,
+        "text": "Corina Mischol",
+        "type": "PERSON"
+      },
+      {
+        "start": 290,
+        "end": 312,
+        "text": "Arbeitslosenkasse Unia",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

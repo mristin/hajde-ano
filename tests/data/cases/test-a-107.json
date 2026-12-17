@@ -1,0 +1,171 @@
+{
+  "name": "test-a-107",
+  "description": "Cleaner's deposit kept for 'repairs' without inspection and two months' rent deducted after she left (French), Reinigung. Written by hand, all data is fictional.",
+  "documents": [
+    "De: Fernanda Tavares <fernanda.tavares@example.pt>\nÀ: ASLOCA Nord vaudois\nObjet: Appartement et garantie\n\nBonjour,\n\nJe m'appelle Fernanda Tavares, je suis portugaise et je travaillais comme nettoyeuse pour Nordclean Services SA à Yverdon-les-Bains jusqu'au 31 décembre 2025. L'entreprise me louait aussi un studio à l'avenue des Bains 51, 1400 Yverdon-les-Bains.\n\nJ'ai rendu les clés le 5 janvier à M. Thierry Rochat, le responsable. Il m'a dit que la garantie de 1'800 francs serait gardée pour la «remise en état», mais il n'y a pas eu d'état des lieux. En plus, ils ont retenu deux mois de loyer (janvier et février 2026) sur mon dernier salaire, alors que je suis partie le 5 janvier.\n\nQue puis-je faire?\n\nMerci beaucoup,\nFernanda"
+  ],
+  "expected": [
+    {
+      "text": "Fernanda Tavares",
+      "type": "PERSON"
+    },
+    {
+      "text": "fernanda.tavares@example.pt",
+      "type": "EMAIL"
+    },
+    {
+      "text": "ASLOCA Nord vaudois",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "portugaise",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Nordclean Services SA",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Yverdon-les-Bains",
+      "type": "CITY"
+    },
+    {
+      "text": "31 décembre 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "avenue des Bains 51",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "1400",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "5 janvier",
+      "type": "DATE"
+    },
+    {
+      "text": "Thierry Rochat",
+      "type": "PERSON"
+    },
+    {
+      "text": "1'800 francs",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "février 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Fernanda",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 4,
+        "end": 20,
+        "text": "Fernanda Tavares",
+        "type": "PERSON"
+      },
+      {
+        "start": 22,
+        "end": 49,
+        "text": "fernanda.tavares@example.pt",
+        "type": "EMAIL"
+      },
+      {
+        "start": 54,
+        "end": 73,
+        "text": "ASLOCA Nord vaudois",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 129,
+        "end": 145,
+        "text": "Fernanda Tavares",
+        "type": "PERSON"
+      },
+      {
+        "start": 155,
+        "end": 165,
+        "text": "portugaise",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 206,
+        "end": 227,
+        "text": "Nordclean Services SA",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 230,
+        "end": 247,
+        "text": "Yverdon-les-Bains",
+        "type": "CITY"
+      },
+      {
+        "start": 257,
+        "end": 273,
+        "text": "31 décembre 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 318,
+        "end": 337,
+        "text": "avenue des Bains 51",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 339,
+        "end": 343,
+        "text": "1400",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 344,
+        "end": 361,
+        "text": "Yverdon-les-Bains",
+        "type": "CITY"
+      },
+      {
+        "start": 387,
+        "end": 396,
+        "text": "5 janvier",
+        "type": "DATE"
+      },
+      {
+        "start": 402,
+        "end": 416,
+        "text": "Thierry Rochat",
+        "type": "PERSON"
+      },
+      {
+        "start": 464,
+        "end": 476,
+        "text": "1'800 francs",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 611,
+        "end": 623,
+        "text": "février 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 678,
+        "end": 687,
+        "text": "5 janvier",
+        "type": "DATE"
+      },
+      {
+        "start": 726,
+        "end": 734,
+        "text": "Fernanda",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

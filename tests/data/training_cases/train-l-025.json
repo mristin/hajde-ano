@@ -1,0 +1,85 @@
+{
+  "name": "train-l-025",
+  "description": "Short chat between foreman and worker cancelling the shift due to snow, Bau. Written by hand, all data is fictional.",
+  "documents": [
+    "Gruppenchat «Baustelle Seefeld Horgen»\n\n05:41 Polier Reto Huwiler: Morgen zäme. Wegen Schnee heute kein Einsatz. Meldet euch morgen 6 Uhr wieder.\n05:47 Gonçalo: ok chef. wird bezahlt?\n05:52 Polier Reto Huwiler: Schlechtwetter wird über die ALK abgerechnet, 80 %.\n05:53 Vehbi K.: und wer kein anrechenbar? ich habe nur 4 monat hier\n06:20 Polier Reto Huwiler: Frag im Büro bei Frau Nüssli."
+  ],
+  "expected": [
+    {
+      "text": "Horgen",
+      "type": "CITY"
+    },
+    {
+      "text": "Reto Huwiler",
+      "type": "PERSON"
+    },
+    {
+      "text": "Gonçalo",
+      "type": "PERSON"
+    },
+    {
+      "text": "ALK",
+      "type": "ORG_ABBREVIATION"
+    },
+    {
+      "text": "Vehbi K.",
+      "type": "PERSON"
+    },
+    {
+      "text": "Nüssli",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 31,
+        "end": 37,
+        "text": "Horgen",
+        "type": "CITY"
+      },
+      {
+        "start": 53,
+        "end": 65,
+        "text": "Reto Huwiler",
+        "type": "PERSON"
+      },
+      {
+        "start": 152,
+        "end": 159,
+        "text": "Gonçalo",
+        "type": "PERSON"
+      },
+      {
+        "start": 197,
+        "end": 209,
+        "text": "Reto Huwiler",
+        "type": "PERSON"
+      },
+      {
+        "start": 240,
+        "end": 243,
+        "text": "ALK",
+        "type": "ORG_ABBREVIATION"
+      },
+      {
+        "start": 269,
+        "end": 277,
+        "text": "Vehbi K.",
+        "type": "PERSON"
+      },
+      {
+        "start": 344,
+        "end": 356,
+        "text": "Reto Huwiler",
+        "type": "PERSON"
+      },
+      {
+        "start": 380,
+        "end": 386,
+        "text": "Nüssli",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

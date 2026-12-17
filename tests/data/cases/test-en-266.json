@@ -1,0 +1,163 @@
+{
+  "name": "test-en-266",
+  "description": "Request to the unemployment fund after summary dismissal, English summary of a form, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "Summary of the application form (prepared in English for the client)\n\nApplicant: Emeka Chukwuemeka Obi\nAHV no.: 756.4419.2087.33\nAddress: Hohlstrasse 214, 8004 Zürich\nPhone: 079 871 34 05\nLast employer: Rapidpost Distribution AG, Rümlang\nEmployed from: 01.03.2022 to 14.02.2025 (summary dismissal)\nLast monthly wage: CHF 4,480\nIBAN for payments: CH42 0900 0000 8761 2234 5\n\nNote from the counsellor: the Arbeitslosenkasse Unia may impose waiting days (Einstelltage) if it finds that the dismissal was his own fault. Mr Obi contests the dismissal; mention that a claim is pending before the Arbeitsgericht Bülach."
+  ],
+  "expected": [
+    {
+      "text": "Emeka Chukwuemeka Obi",
+      "type": "PERSON"
+    },
+    {
+      "text": "756.4419.2087.33",
+      "type": "SOCIAL_SECURITY_NUMBER"
+    },
+    {
+      "text": "Hohlstrasse 214",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "8004",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Zürich",
+      "type": "CITY"
+    },
+    {
+      "text": "079 871 34 05",
+      "type": "PHONE"
+    },
+    {
+      "text": "Rapidpost Distribution AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Rümlang",
+      "type": "CITY"
+    },
+    {
+      "text": "01.03.2022",
+      "type": "DATE"
+    },
+    {
+      "text": "14.02.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 4,480",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CH42 0900 0000 8761 2234 5",
+      "type": "IBAN"
+    },
+    {
+      "text": "Arbeitslosenkasse Unia",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "Obi",
+      "type": "PERSON"
+    },
+    {
+      "text": "Arbeitsgericht Bülach",
+      "type": "COURT"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 81,
+        "end": 102,
+        "text": "Emeka Chukwuemeka Obi",
+        "type": "PERSON"
+      },
+      {
+        "start": 112,
+        "end": 128,
+        "text": "756.4419.2087.33",
+        "type": "SOCIAL_SECURITY_NUMBER"
+      },
+      {
+        "start": 138,
+        "end": 153,
+        "text": "Hohlstrasse 214",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 155,
+        "end": 159,
+        "text": "8004",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 160,
+        "end": 166,
+        "text": "Zürich",
+        "type": "CITY"
+      },
+      {
+        "start": 174,
+        "end": 187,
+        "text": "079 871 34 05",
+        "type": "PHONE"
+      },
+      {
+        "start": 203,
+        "end": 228,
+        "text": "Rapidpost Distribution AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 230,
+        "end": 237,
+        "text": "Rümlang",
+        "type": "CITY"
+      },
+      {
+        "start": 253,
+        "end": 263,
+        "text": "01.03.2022",
+        "type": "DATE"
+      },
+      {
+        "start": 267,
+        "end": 277,
+        "text": "14.02.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 317,
+        "end": 326,
+        "text": "CHF 4,480",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 346,
+        "end": 372,
+        "text": "CH42 0900 0000 8761 2234 5",
+        "type": "IBAN"
+      },
+      {
+        "start": 404,
+        "end": 426,
+        "text": "Arbeitslosenkasse Unia",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 519,
+        "end": 522,
+        "text": "Obi",
+        "type": "PERSON"
+      },
+      {
+        "start": 590,
+        "end": 611,
+        "text": "Arbeitsgericht Bülach",
+        "type": "COURT"
+      }
+    ]
+  ]
+}

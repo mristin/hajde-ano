@@ -1,0 +1,83 @@
+{
+  "name": "test-en-005",
+  "description": "Short SMS from a dishwasher about a missing payslip, Gastro, imperfect English. Written by hand, all data is fictional.",
+  "documents": [
+    "Hello Ms Gerber this is Tesfay from kitchen. Again no payslip for Oktober and only 1800 francs on bank, normal is 3900 francs. Boss Kurt say wait. I can come Thursday office Syna in Olten?"
+  ],
+  "expected": [
+    {
+      "text": "Gerber",
+      "type": "PERSON"
+    },
+    {
+      "text": "Tesfay",
+      "type": "PERSON"
+    },
+    {
+      "text": "1800 francs",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "3900 francs",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Kurt",
+      "type": "PERSON"
+    },
+    {
+      "text": "Syna",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Olten",
+      "type": "CITY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 9,
+        "end": 15,
+        "text": "Gerber",
+        "type": "PERSON"
+      },
+      {
+        "start": 24,
+        "end": 30,
+        "text": "Tesfay",
+        "type": "PERSON"
+      },
+      {
+        "start": 83,
+        "end": 94,
+        "text": "1800 francs",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 114,
+        "end": 125,
+        "text": "3900 francs",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 132,
+        "end": 136,
+        "text": "Kurt",
+        "type": "PERSON"
+      },
+      {
+        "start": 174,
+        "end": 178,
+        "text": "Syna",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 182,
+        "end": 187,
+        "text": "Olten",
+        "type": "CITY"
+      }
+    ]
+  ]
+}

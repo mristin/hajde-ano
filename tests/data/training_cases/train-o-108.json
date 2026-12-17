@@ -1,0 +1,129 @@
+{
+  "name": "train-o-108",
+  "description": "Email from a restaurant owner couple to the union about a cook's sick leave, English and German mix, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "Von: Ristorante Da Ciccio <info@daciccio-wohlen.ch>\nAn: beratung.aargau@unia.ch\nDatum: 19.05.2026\nBetreff: Herr Kanagaratnam\n\nGuten Tag\n\nWir sind das Ehepaar Iacobelli, Besitzer vom Ristorante Da Ciccio in Wohlen. Unser Koch Herr Sivakumar Kanagaratnam ist seit 3 Wochen krank. Er hat uns gesagt, dass er bei Ihnen Mitglied ist. We are a small family business, my wife does the service and I cook with him. Wir können nicht 80 % Lohn zahlen und gleichzeitig einen Ersatz. Haben wir keine Krankentaggeldversicherung? Wir dachten, die Gastrosocial macht das.\n\nBitte rufen Sie uns an: 056 610 44 82\n\nGrazie\nFrancesco Iacobelli"
+  ],
+  "expected": [
+    {
+      "text": "Ristorante Da Ciccio",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "info@daciccio-wohlen.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "beratung.aargau@unia.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "19.05.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Kanagaratnam",
+      "type": "PERSON"
+    },
+    {
+      "text": "Iacobelli",
+      "type": "PERSON"
+    },
+    {
+      "text": "Wohlen",
+      "type": "CITY"
+    },
+    {
+      "text": "Sivakumar Kanagaratnam",
+      "type": "PERSON"
+    },
+    {
+      "text": "Gastrosocial",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "056 610 44 82",
+      "type": "PHONE"
+    },
+    {
+      "text": "Francesco Iacobelli",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 5,
+        "end": 25,
+        "text": "Ristorante Da Ciccio",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 27,
+        "end": 50,
+        "text": "info@daciccio-wohlen.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 56,
+        "end": 79,
+        "text": "beratung.aargau@unia.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 87,
+        "end": 97,
+        "text": "19.05.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 112,
+        "end": 124,
+        "text": "Kanagaratnam",
+        "type": "PERSON"
+      },
+      {
+        "start": 158,
+        "end": 167,
+        "text": "Iacobelli",
+        "type": "PERSON"
+      },
+      {
+        "start": 182,
+        "end": 202,
+        "text": "Ristorante Da Ciccio",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 206,
+        "end": 212,
+        "text": "Wohlen",
+        "type": "CITY"
+      },
+      {
+        "start": 230,
+        "end": 252,
+        "text": "Sivakumar Kanagaratnam",
+        "type": "PERSON"
+      },
+      {
+        "start": 533,
+        "end": 545,
+        "text": "Gastrosocial",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 582,
+        "end": 595,
+        "text": "056 610 44 82",
+        "type": "PHONE"
+      },
+      {
+        "start": 604,
+        "end": 623,
+        "text": "Francesco Iacobelli",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

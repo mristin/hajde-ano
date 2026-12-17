@@ -1,0 +1,53 @@
+{
+  "name": "test-en-232",
+  "description": "Two-line e-mail from cleaner asking whether she must use holidays for physiotherapy, Reinigung, English. Written by hand, all data is fictional.",
+  "documents": [
+    "Hello Ms Odermatt-Lang, my boss at Brillant Hauswartungen GmbH says I must take holidays for the physiotherapy after my accident (twice a week, 1 hour). Is that right? Kind regards, Grace Mutoni, grace.mutoni77@gmail.com"
+  ],
+  "expected": [
+    {
+      "text": "Odermatt-Lang",
+      "type": "PERSON"
+    },
+    {
+      "text": "Brillant Hauswartungen GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Grace Mutoni",
+      "type": "PERSON"
+    },
+    {
+      "text": "grace.mutoni77@gmail.com",
+      "type": "EMAIL"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 9,
+        "end": 22,
+        "text": "Odermatt-Lang",
+        "type": "PERSON"
+      },
+      {
+        "start": 35,
+        "end": 62,
+        "text": "Brillant Hauswartungen GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 182,
+        "end": 194,
+        "text": "Grace Mutoni",
+        "type": "PERSON"
+      },
+      {
+        "start": 196,
+        "end": 220,
+        "text": "grace.mutoni77@gmail.com",
+        "type": "EMAIL"
+      }
+    ]
+  ]
+}

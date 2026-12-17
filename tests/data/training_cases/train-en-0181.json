@@ -1,0 +1,241 @@
+{
+  "name": "train-en-0181",
+  "description": "Three documents on deposit kept by employer in cash for staff room: client e-mail, counsellor letter, employer reply, Gastro, English. Written by hand, all data is fictional.",
+  "documents": [
+    "Hi Mr Schwab, it's Liam Doherty. I finished at Café Rathaus in Liestal on 31 March. Ms Thommen still has my CHF 1,500 deposit for the room, she keeps it in the office safe. She says I get it \"when the new guy moves in\". Can she do that? My number is 078 227 94 13.",
+    "Café Rathaus Liestal GmbH\nMs Isabelle Thommen\nRathausstrasse 30\n4410 Liestal\n\nLiestal, 10 April 2025\n\nDeposit Mr Liam Doherty\n\nDear Ms Thommen\n\nThe deposit of CHF 1,500 that Mr Doherty paid in cash for the staff room should have been placed in a blocked account in his name. It cannot be made dependent on a new tenant. Please return the full amount within ten days, unless you can show specific damage.\n\nKind regards\nAndreas Schwab, Mieterverband Baselland",
+    "Dear Mr Schwab, ok, the money was transferred to Mr Doherty today. Regards, I. Thommen, 16.04.2025"
+  ],
+  "expected": [
+    {
+      "text": "Schwab",
+      "type": "PERSON"
+    },
+    {
+      "text": "Liam Doherty",
+      "type": "PERSON"
+    },
+    {
+      "text": "Café Rathaus",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Liestal",
+      "type": "CITY"
+    },
+    {
+      "text": "31 March",
+      "type": "DATE"
+    },
+    {
+      "text": "Thommen",
+      "type": "PERSON"
+    },
+    {
+      "text": "CHF 1,500",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "078 227 94 13",
+      "type": "PHONE"
+    },
+    {
+      "text": "Café Rathaus Liestal GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Isabelle Thommen",
+      "type": "PERSON"
+    },
+    {
+      "text": "Rathausstrasse 30",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "4410",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "10 April 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Doherty",
+      "type": "PERSON"
+    },
+    {
+      "text": "Andreas Schwab",
+      "type": "PERSON"
+    },
+    {
+      "text": "Mieterverband Baselland",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "I. Thommen",
+      "type": "PERSON"
+    },
+    {
+      "text": "16.04.2025",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 6,
+        "end": 12,
+        "text": "Schwab",
+        "type": "PERSON"
+      },
+      {
+        "start": 19,
+        "end": 31,
+        "text": "Liam Doherty",
+        "type": "PERSON"
+      },
+      {
+        "start": 47,
+        "end": 59,
+        "text": "Café Rathaus",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 63,
+        "end": 70,
+        "text": "Liestal",
+        "type": "CITY"
+      },
+      {
+        "start": 74,
+        "end": 82,
+        "text": "31 March",
+        "type": "DATE"
+      },
+      {
+        "start": 87,
+        "end": 94,
+        "text": "Thommen",
+        "type": "PERSON"
+      },
+      {
+        "start": 108,
+        "end": 117,
+        "text": "CHF 1,500",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 250,
+        "end": 263,
+        "text": "078 227 94 13",
+        "type": "PHONE"
+      }
+    ],
+    [
+      {
+        "start": 0,
+        "end": 25,
+        "text": "Café Rathaus Liestal GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 29,
+        "end": 45,
+        "text": "Isabelle Thommen",
+        "type": "PERSON"
+      },
+      {
+        "start": 46,
+        "end": 63,
+        "text": "Rathausstrasse 30",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 64,
+        "end": 68,
+        "text": "4410",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 69,
+        "end": 76,
+        "text": "Liestal",
+        "type": "CITY"
+      },
+      {
+        "start": 78,
+        "end": 85,
+        "text": "Liestal",
+        "type": "CITY"
+      },
+      {
+        "start": 87,
+        "end": 100,
+        "text": "10 April 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 113,
+        "end": 125,
+        "text": "Liam Doherty",
+        "type": "PERSON"
+      },
+      {
+        "start": 135,
+        "end": 142,
+        "text": "Thommen",
+        "type": "PERSON"
+      },
+      {
+        "start": 159,
+        "end": 168,
+        "text": "CHF 1,500",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 177,
+        "end": 184,
+        "text": "Doherty",
+        "type": "PERSON"
+      },
+      {
+        "start": 418,
+        "end": 432,
+        "text": "Andreas Schwab",
+        "type": "PERSON"
+      },
+      {
+        "start": 434,
+        "end": 457,
+        "text": "Mieterverband Baselland",
+        "type": "ORGANIZATION"
+      }
+    ],
+    [
+      {
+        "start": 8,
+        "end": 14,
+        "text": "Schwab",
+        "type": "PERSON"
+      },
+      {
+        "start": 52,
+        "end": 59,
+        "text": "Doherty",
+        "type": "PERSON"
+      },
+      {
+        "start": 76,
+        "end": 86,
+        "text": "I. Thommen",
+        "type": "PERSON"
+      },
+      {
+        "start": 88,
+        "end": 98,
+        "text": "16.04.2025",
+        "type": "DATE"
+      }
+    ]
+  ]
+}

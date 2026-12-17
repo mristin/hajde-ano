@@ -1,0 +1,216 @@
+{
+  "name": "train-i-096-ch",
+  "description": "Cleaning company invoices repair costs for a staff flat, and the worker's transcribed voice message in Spanish and French, Reinigung. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "Nettoyages Plateau-Net Sàrl\nChemin de Bérée 38\n1010 Lausanne\n\nFacture no 2026-044 – remise en état logement du personnel\nDestinataire: Mme Yesenia Paredes Huaman\nDate: 12 mars 2026\n\nRemplacement moquette chambre: CHF 1'120.–\nPeinture séjour: CHF 640.–\nNettoyage final: CHF 280.–\nTotal: CHF 2'040.–\n\nMontant compensé avec la garantie (CHF 1'350.–). Solde à payer dans les 10 jours: CHF 690.–, IBAN de la société CH21 0483 5099 6620 1100 0.",
+    "Transcription message vocal de Mme Paredes à l'ASLOCA, 14.03.2026:\n«Hola, buenas... bonjour, c'est Yesenia. J'ai reçu la facture de monsieur Rapin, deux mille francs! La moquette elle avait déjà vingt ans, c'était tout sale quand je suis entrée. Yo no voy a pagar eso. Et ils ont pris toute la garantie. ¿Qué hago? Gracias.»"
+  ],
+  "expected": [
+    {
+      "text": "Nettoyages Plateau-Net Sàrl",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Chemin de Bérée 38",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "1010",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Lausanne",
+      "type": "CITY"
+    },
+    {
+      "text": "2026-044",
+      "type": "CUSTOMER_NUMBER"
+    },
+    {
+      "text": "Yesenia Paredes Huaman",
+      "type": "PERSON"
+    },
+    {
+      "text": "12 mars 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 1'120.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 640.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 280.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 2'040.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 1'350.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 690.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CH21 0483 5099 6620 1100 0",
+      "type": "IBAN"
+    },
+    {
+      "text": "Paredes",
+      "type": "PERSON"
+    },
+    {
+      "text": "ASLOCA",
+      "type": "ORG_ABBREVIATION"
+    },
+    {
+      "text": "14.03.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Yesenia",
+      "type": "PERSON"
+    },
+    {
+      "text": "Rapin",
+      "type": "PERSON"
+    },
+    {
+      "text": "deux mille francs",
+      "type": "AMOUNT"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 27,
+        "text": "Nettoyages Plateau-Net Sàrl",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 28,
+        "end": 46,
+        "text": "Chemin de Bérée 38",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 47,
+        "end": 51,
+        "text": "1010",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 52,
+        "end": 60,
+        "text": "Lausanne",
+        "type": "CITY"
+      },
+      {
+        "start": 73,
+        "end": 81,
+        "text": "2026-044",
+        "type": "CUSTOMER_NUMBER"
+      },
+      {
+        "start": 139,
+        "end": 161,
+        "text": "Yesenia Paredes Huaman",
+        "type": "PERSON"
+      },
+      {
+        "start": 168,
+        "end": 180,
+        "text": "12 mars 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 213,
+        "end": 224,
+        "text": "CHF 1'120.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 242,
+        "end": 251,
+        "text": "CHF 640.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 269,
+        "end": 278,
+        "text": "CHF 280.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 286,
+        "end": 297,
+        "text": "CHF 2'040.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 334,
+        "end": 345,
+        "text": "CHF 1'350.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 381,
+        "end": 390,
+        "text": "CHF 690.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 411,
+        "end": 437,
+        "text": "CH21 0483 5099 6620 1100 0",
+        "type": "IBAN"
+      }
+    ],
+    [
+      {
+        "start": 35,
+        "end": 42,
+        "text": "Paredes",
+        "type": "PERSON"
+      },
+      {
+        "start": 47,
+        "end": 53,
+        "text": "ASLOCA",
+        "type": "ORG_ABBREVIATION"
+      },
+      {
+        "start": 55,
+        "end": 65,
+        "text": "14.03.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 99,
+        "end": 106,
+        "text": "Yesenia",
+        "type": "PERSON"
+      },
+      {
+        "start": 141,
+        "end": 146,
+        "text": "Rapin",
+        "type": "PERSON"
+      },
+      {
+        "start": 148,
+        "end": 165,
+        "text": "deux mille francs",
+        "type": "AMOUNT"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,180 @@
+{
+  "name": "train-es-0215-ch",
+  "description": "Employer letter refusing to recognise a commuting accident, with union file note, Gastro, Spanish translation. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "(Traducción del alemán)\n\nHotel Weisshorn Panorama Arosa\nPoststrasse 40\n7050 Arosa\n\nSr. Matias Ugarte Zabala\nPersonalhaus Tschuggen, habitación 7\n7050 Arosa\n\nArosa, 18.12.2024\n\nSu ausencia desde el 10.12.2024\n\nEstimado Sr. Ugarte:\n\nUsted afirma haberse caído en el hielo camino al trabajo. No hay testigos y no informó a la recepción el mismo día. Por ello no consideramos este caso como accidente y no lo hemos declarado al asegurador. Las ausencias se contarán como vacaciones no pagadas.\n\nLe recordamos que su contrato de temporada termina el 13 de abril de 2025.\n\nSaludos,\nReto Casty, director",
+    "Nota Syna Coira, 20.12.2024 (A. Lendi): El Sr. Ugarte tiene radiografía del hospital de Chur del mismo día con fractura de tobillo. Accidente de trayecto = accidente no profesional, cubierto si trabaja más de 8 h/semana. Declarar nosotros a la aseguradora; carta al hotel: las ausencias por accidente no se pueden imputar a vacaciones."
+  ],
+  "expected": [
+    {
+      "text": "Hotel Weisshorn Panorama Arosa",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Poststrasse 40",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "7050",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Arosa",
+      "type": "CITY"
+    },
+    {
+      "text": "Matias Ugarte Zabala",
+      "type": "PERSON"
+    },
+    {
+      "text": "18.12.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "10.12.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Ugarte",
+      "type": "PERSON"
+    },
+    {
+      "text": "13 de abril de 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Reto Casty",
+      "type": "PERSON"
+    },
+    {
+      "text": "Syna Coira",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "20.12.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "A. Lendi",
+      "type": "PERSON"
+    },
+    {
+      "text": "Chur",
+      "type": "CITY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 25,
+        "end": 55,
+        "text": "Hotel Weisshorn Panorama Arosa",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 56,
+        "end": 70,
+        "text": "Poststrasse 40",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 71,
+        "end": 75,
+        "text": "7050",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 76,
+        "end": 81,
+        "text": "Arosa",
+        "type": "CITY"
+      },
+      {
+        "start": 87,
+        "end": 107,
+        "text": "Matias Ugarte Zabala",
+        "type": "PERSON"
+      },
+      {
+        "start": 145,
+        "end": 149,
+        "text": "7050",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 150,
+        "end": 155,
+        "text": "Arosa",
+        "type": "CITY"
+      },
+      {
+        "start": 157,
+        "end": 162,
+        "text": "Arosa",
+        "type": "CITY"
+      },
+      {
+        "start": 164,
+        "end": 174,
+        "text": "18.12.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 197,
+        "end": 207,
+        "text": "10.12.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 222,
+        "end": 228,
+        "text": "Ugarte",
+        "type": "PERSON"
+      },
+      {
+        "start": 545,
+        "end": 564,
+        "text": "13 de abril de 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 576,
+        "end": 586,
+        "text": "Reto Casty",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 5,
+        "end": 15,
+        "text": "Syna Coira",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 17,
+        "end": 27,
+        "text": "20.12.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 29,
+        "end": 37,
+        "text": "A. Lendi",
+        "type": "PERSON"
+      },
+      {
+        "start": 47,
+        "end": 53,
+        "text": "Ugarte",
+        "type": "PERSON"
+      },
+      {
+        "start": 88,
+        "end": 92,
+        "text": "Chur",
+        "type": "CITY"
+      }
+    ]
+  ]
+}

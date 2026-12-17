@@ -1,0 +1,109 @@
+{
+  "name": "test-en-237",
+  "description": "Chat in poor English: cleaner with pregnancy complications, employer wants her to keep cleaning with chemicals, Reinigung. Written by hand, all data is fictional.",
+  "documents": [
+    "[14/08/2025 16:02] Thiri: hello madam, i am pregnant 4 month, doctor says no strong chemical and no ladder\n[14/08/2025 16:03] Thiri: my boss mr Schöni from Sternglanz Reinigung say other job not have, i must work normal or go home without money\n[14/08/2025 16:20] Counsellor Ritter: Hello Thiri. Your employer must give you safe work or pay you 80 % if he can't. Can you send me the doctor letter? Also your contract. I call you tomorrow 10:00 ok?\n[14/08/2025 16:21] Thiri: ok thank you so much 🙏 my number 079 604 52 18"
+  ],
+  "expected": [
+    {
+      "text": "14/08/2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Thiri",
+      "type": "PERSON"
+    },
+    {
+      "text": "Schöni",
+      "type": "PERSON"
+    },
+    {
+      "text": "Sternglanz Reinigung",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Ritter",
+      "type": "PERSON"
+    },
+    {
+      "text": "079 604 52 18",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 1,
+        "end": 11,
+        "text": "14/08/2025",
+        "type": "DATE"
+      },
+      {
+        "start": 19,
+        "end": 24,
+        "text": "Thiri",
+        "type": "PERSON"
+      },
+      {
+        "start": 108,
+        "end": 118,
+        "text": "14/08/2025",
+        "type": "DATE"
+      },
+      {
+        "start": 126,
+        "end": 131,
+        "text": "Thiri",
+        "type": "PERSON"
+      },
+      {
+        "start": 144,
+        "end": 150,
+        "text": "Schöni",
+        "type": "PERSON"
+      },
+      {
+        "start": 156,
+        "end": 176,
+        "text": "Sternglanz Reinigung",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 246,
+        "end": 256,
+        "text": "14/08/2025",
+        "type": "DATE"
+      },
+      {
+        "start": 275,
+        "end": 281,
+        "text": "Ritter",
+        "type": "PERSON"
+      },
+      {
+        "start": 289,
+        "end": 294,
+        "text": "Thiri",
+        "type": "PERSON"
+      },
+      {
+        "start": 449,
+        "end": 459,
+        "text": "14/08/2025",
+        "type": "DATE"
+      },
+      {
+        "start": 467,
+        "end": 472,
+        "text": "Thiri",
+        "type": "PERSON"
+      },
+      {
+        "start": 507,
+        "end": 520,
+        "text": "079 604 52 18",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

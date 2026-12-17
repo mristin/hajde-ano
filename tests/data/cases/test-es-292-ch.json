@@ -1,0 +1,63 @@
+{
+  "name": "test-es-292-ch",
+  "description": "SMS from warehouse worker asking about notice when resigning vs dismissal, Logistik, Spanish. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "Hola Sr. Echeverria, soy Kevin Alarcon de Dietikon. El jefe de Sigma Cargo me dijo q si no firmo la renuncia me despide y pierdo el paro. Llevo 2 años. ¿Es mejor q me despidan? Mi correo es kevin.alarcon.d@outlook.com"
+  ],
+  "expected": [
+    {
+      "text": "Echeverria",
+      "type": "PERSON"
+    },
+    {
+      "text": "Kevin Alarcon",
+      "type": "PERSON"
+    },
+    {
+      "text": "Dietikon",
+      "type": "CITY"
+    },
+    {
+      "text": "Sigma Cargo",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "kevin.alarcon.d@outlook.com",
+      "type": "EMAIL"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 9,
+        "end": 19,
+        "text": "Echeverria",
+        "type": "PERSON"
+      },
+      {
+        "start": 25,
+        "end": 38,
+        "text": "Kevin Alarcon",
+        "type": "PERSON"
+      },
+      {
+        "start": 42,
+        "end": 50,
+        "text": "Dietikon",
+        "type": "CITY"
+      },
+      {
+        "start": 63,
+        "end": 74,
+        "text": "Sigma Cargo",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 190,
+        "end": 217,
+        "text": "kevin.alarcon.d@outlook.com",
+        "type": "EMAIL"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "name": "test-es-349-ch",
+  "description": "Live-in carer denied weekly day off, transcribed voice message to counsellor, care work, Spanish. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "Mensaje de voz transcrito (de la Sra. Ruth Noemi Cabanas, 14.04.2025):\n«Hola doña Teresa, perdone la molestia. Le cuento que desde que llegué donde la señora Trudi Bachofen en Langenthal, el 20 de enero, no he tenido ni un día libre completo. La agencia, Heimhilfe Oberaargau, dice que mi día libre es el miércoles, pero la hija de la señora no viene a reemplazarme y yo no puedo dejar sola a la señora. Estoy muy cansada. Mi salario es 3.300 francos. ¿Me pueden pagar los días libres que no tuve?»"
+  ],
+  "expected": [
+    {
+      "text": "Ruth Noemi Cabanas",
+      "type": "PERSON"
+    },
+    {
+      "text": "14.04.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Teresa",
+      "type": "PERSON"
+    },
+    {
+      "text": "Trudi Bachofen",
+      "type": "PERSON"
+    },
+    {
+      "text": "Langenthal",
+      "type": "CITY"
+    },
+    {
+      "text": "20 de enero",
+      "type": "DATE"
+    },
+    {
+      "text": "Heimhilfe Oberaargau",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "3.300 francos",
+      "type": "AMOUNT"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 38,
+        "end": 56,
+        "text": "Ruth Noemi Cabanas",
+        "type": "PERSON"
+      },
+      {
+        "start": 58,
+        "end": 68,
+        "text": "14.04.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 82,
+        "end": 88,
+        "text": "Teresa",
+        "type": "PERSON"
+      },
+      {
+        "start": 158,
+        "end": 172,
+        "text": "Trudi Bachofen",
+        "type": "PERSON"
+      },
+      {
+        "start": 176,
+        "end": 186,
+        "text": "Langenthal",
+        "type": "CITY"
+      },
+      {
+        "start": 191,
+        "end": 202,
+        "text": "20 de enero",
+        "type": "DATE"
+      },
+      {
+        "start": 255,
+        "end": 275,
+        "text": "Heimhilfe Oberaargau",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 437,
+        "end": 450,
+        "text": "3.300 francos",
+        "type": "AMOUNT"
+      }
+    ]
+  ]
+}

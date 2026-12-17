@@ -1,0 +1,164 @@
+{
+  "name": "test-es-176",
+  "description": "Translated official notice of a company flat and the worker's message to a counsellor, Logistik, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Notificación de rescisión de arrendamiento de vivienda – traducción\n\nArrendador: Werdenberg Speditions AG, Bahnhofstrasse 44, 9470 Buchs SG\nInquilino: Sr. Kevin Alexis Burgos Ledesma\nObjeto: apartamento de 2½ habitaciones, Werdenbergstrasse 3, 9470 Buchs SG\nFecha de terminación: 31 de marzo de 2025\nMotivo (facultativo): el apartamento está reservado para empleados activos.\n\nSi desea impugnar la rescisión, debe presentar una solicitud ante la autoridad de conciliación dentro de los 30 días siguientes a la recepción.\n\nBuchs, 20.12.2024 – firma: R. Zogg",
+    "hola Sra. Bianchi, me llego esta carta el 23 de diciembre, mi contrato de trabajo termina en febrero. tengo 2 niñas en la escuela de Buchs. se puede pedir mas tiempo? Kevin"
+  ],
+  "expected": [
+    {
+      "text": "Werdenberg Speditions AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Bahnhofstrasse 44",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "9470",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Buchs SG",
+      "type": "CITY"
+    },
+    {
+      "text": "Buchs",
+      "type": "CITY"
+    },
+    {
+      "text": "Kevin Alexis Burgos Ledesma",
+      "type": "PERSON"
+    },
+    {
+      "text": "Werdenbergstrasse 3",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "31 de marzo de 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "20.12.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "R. Zogg",
+      "type": "PERSON"
+    },
+    {
+      "text": "Bianchi",
+      "type": "PERSON"
+    },
+    {
+      "text": "23 de diciembre",
+      "type": "DATE"
+    },
+    {
+      "text": "Kevin",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 81,
+        "end": 105,
+        "text": "Werdenberg Speditions AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 107,
+        "end": 124,
+        "text": "Bahnhofstrasse 44",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 126,
+        "end": 130,
+        "text": "9470",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 131,
+        "end": 139,
+        "text": "Buchs SG",
+        "type": "CITY"
+      },
+      {
+        "start": 155,
+        "end": 182,
+        "text": "Kevin Alexis Burgos Ledesma",
+        "type": "PERSON"
+      },
+      {
+        "start": 223,
+        "end": 242,
+        "text": "Werdenbergstrasse 3",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 244,
+        "end": 248,
+        "text": "9470",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 249,
+        "end": 257,
+        "text": "Buchs SG",
+        "type": "CITY"
+      },
+      {
+        "start": 280,
+        "end": 299,
+        "text": "31 de marzo de 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 522,
+        "end": 527,
+        "text": "Buchs",
+        "type": "CITY"
+      },
+      {
+        "start": 529,
+        "end": 539,
+        "text": "20.12.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 549,
+        "end": 556,
+        "text": "R. Zogg",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 10,
+        "end": 17,
+        "text": "Bianchi",
+        "type": "PERSON"
+      },
+      {
+        "start": 42,
+        "end": 57,
+        "text": "23 de diciembre",
+        "type": "DATE"
+      },
+      {
+        "start": 133,
+        "end": 138,
+        "text": "Buchs",
+        "type": "CITY"
+      },
+      {
+        "start": 167,
+        "end": 172,
+        "text": "Kevin",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

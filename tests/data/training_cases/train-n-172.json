@@ -1,0 +1,53 @@
+{
+  "name": "train-n-172",
+  "description": "Short SMS by a courier asking for help with cold apartment, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "Grüezi Herr Stadelmann, hier Kiflom vo de Tour 14. Heizig im Zimmer isch sit em 19.12. kaputt, de Chef seit erscht im Januar. Mues ich trotzdem die 550.- zahle? 076 913 28 04"
+  ],
+  "expected": [
+    {
+      "text": "Stadelmann",
+      "type": "PERSON"
+    },
+    {
+      "text": "Kiflom",
+      "type": "PERSON"
+    },
+    {
+      "text": "19.12.",
+      "type": "DATE"
+    },
+    {
+      "text": "076 913 28 04",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 12,
+        "end": 22,
+        "text": "Stadelmann",
+        "type": "PERSON"
+      },
+      {
+        "start": 29,
+        "end": 35,
+        "text": "Kiflom",
+        "type": "PERSON"
+      },
+      {
+        "start": 80,
+        "end": 86,
+        "text": "19.12.",
+        "type": "DATE"
+      },
+      {
+        "start": 161,
+        "end": 174,
+        "text": "076 913 28 04",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

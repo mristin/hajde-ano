@@ -1,0 +1,107 @@
+{
+  "name": "test-en-408",
+  "description": "Short WhatsApp chat, temp worker asks about accident insurance after injury, logistics, English. Written by hand, all data is fictional.",
+  "documents": [
+    "[14:02] Marco: bro i fell from the ramp at the depot in Dietikon, my wrist is broken\n[14:03] Marco: agency say i have to go to doctor myself and pay\n[14:05] Tendai: no man, the agency pays Suva. which agency? Jobvia?\n[14:05] Marco: yes Jobvia Personaldienste\n[14:07] Tendai: tell them to make the accident report today. date of accident 9.10. write it down\n[14:08] Marco: ok thx"
+  ],
+  "expected": [
+    {
+      "text": "Marco",
+      "type": "PERSON"
+    },
+    {
+      "text": "Dietikon",
+      "type": "CITY"
+    },
+    {
+      "text": "Tendai",
+      "type": "PERSON"
+    },
+    {
+      "text": "Suva",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Jobvia",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Jobvia Personaldienste",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "9.10.",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 8,
+        "end": 13,
+        "text": "Marco",
+        "type": "PERSON"
+      },
+      {
+        "start": 56,
+        "end": 64,
+        "text": "Dietikon",
+        "type": "CITY"
+      },
+      {
+        "start": 93,
+        "end": 98,
+        "text": "Marco",
+        "type": "PERSON"
+      },
+      {
+        "start": 157,
+        "end": 163,
+        "text": "Tendai",
+        "type": "PERSON"
+      },
+      {
+        "start": 189,
+        "end": 193,
+        "text": "Suva",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 209,
+        "end": 215,
+        "text": "Jobvia",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 225,
+        "end": 230,
+        "text": "Marco",
+        "type": "PERSON"
+      },
+      {
+        "start": 236,
+        "end": 258,
+        "text": "Jobvia Personaldienste",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 267,
+        "end": 273,
+        "text": "Tendai",
+        "type": "PERSON"
+      },
+      {
+        "start": 337,
+        "end": 342,
+        "text": "9.10.",
+        "type": "DATE"
+      },
+      {
+        "start": 365,
+        "end": 370,
+        "text": "Marco",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

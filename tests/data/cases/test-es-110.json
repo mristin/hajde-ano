@@ -1,0 +1,83 @@
+{
+  "name": "test-es-110",
+  "description": "Short note on missing time records at a parcel hub, Spanish, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "Nota breve, 05.03.2025 – Rosaura Mendieta (dominicana) dice que en el hub de PaketPunkt Mittelland AG en Härkingen se borran los fichajes de la noche. Jefa de turno: Sra. Vesna Radojčić. Pide copia de sus registros de 2024. Cliente n.º 55-20417."
+  ],
+  "expected": [
+    {
+      "text": "05.03.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Rosaura Mendieta",
+      "type": "PERSON"
+    },
+    {
+      "text": "dominicana",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "PaketPunkt Mittelland AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Härkingen",
+      "type": "CITY"
+    },
+    {
+      "text": "Vesna Radojčić",
+      "type": "PERSON"
+    },
+    {
+      "text": "55-20417",
+      "type": "CUSTOMER_NUMBER"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 12,
+        "end": 22,
+        "text": "05.03.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 25,
+        "end": 41,
+        "text": "Rosaura Mendieta",
+        "type": "PERSON"
+      },
+      {
+        "start": 43,
+        "end": 53,
+        "text": "dominicana",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 77,
+        "end": 101,
+        "text": "PaketPunkt Mittelland AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 105,
+        "end": 114,
+        "text": "Härkingen",
+        "type": "CITY"
+      },
+      {
+        "start": 171,
+        "end": 185,
+        "text": "Vesna Radojčić",
+        "type": "PERSON"
+      },
+      {
+        "start": 236,
+        "end": 244,
+        "text": "55-20417",
+        "type": "CUSTOMER_NUMBER"
+      }
+    ]
+  ]
+}

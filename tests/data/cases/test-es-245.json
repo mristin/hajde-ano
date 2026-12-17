@@ -1,0 +1,103 @@
+{
+  "name": "test-es-245",
+  "description": "Couple of cleaners at a hospital, husband with chronic illness, staff housing tied to job, advice note, Reinigung, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Nota de asesoría – Mieterverband Basel-Stadt, consulta en español, 05/05/2025\n\nEl matrimonio Arismendi, venezolanos, trabaja para Medi-Clean Rheinknie AG en la limpieza de una clínica privada. Desde 2021 alquilan a la empresa un piso de dos habitaciones en la Klybeckstrasse 230 (CHF 1'280.– más gastos). El Sr. está de baja desde hace diez meses por una enfermedad renal; la empresa le ha despedido al terminar el período de protección y ahora quiere que la pareja deje el piso el 30/06/2025, aunque la Sra. sigue trabajando.\n\nEl contrato de alquiler está a nombre de los dos y no hay vínculo escrito con el contrato de trabajo. La rescisión llegó por carta simple, sin formulario oficial del cantón: es nula.\n\nPasos: carta a la empresa; en caso necesario, impugnación ante la Staatliche Schlichtungsstelle für Mietstreitigkeiten Basel-Stadt."
+  ],
+  "expected": [
+    {
+      "text": "Mieterverband Basel-Stadt",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "05/05/2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Arismendi",
+      "type": "FAMILY"
+    },
+    {
+      "text": "venezolanos",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Medi-Clean Rheinknie AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Klybeckstrasse 230",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "CHF 1'280.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "30/06/2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Staatliche Schlichtungsstelle für Mietstreitigkeiten Basel-Stadt",
+      "type": "GOVERNMENT_AGENCY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 19,
+        "end": 44,
+        "text": "Mieterverband Basel-Stadt",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 67,
+        "end": 77,
+        "text": "05/05/2025",
+        "type": "DATE"
+      },
+      {
+        "start": 93,
+        "end": 102,
+        "text": "Arismendi",
+        "type": "FAMILY"
+      },
+      {
+        "start": 104,
+        "end": 115,
+        "text": "venezolanos",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 130,
+        "end": 153,
+        "text": "Medi-Clean Rheinknie AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 260,
+        "end": 278,
+        "text": "Klybeckstrasse 230",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 280,
+        "end": 291,
+        "text": "CHF 1'280.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 482,
+        "end": 492,
+        "text": "30/06/2025",
+        "type": "DATE"
+      },
+      {
+        "start": 778,
+        "end": 842,
+        "text": "Staatliche Schlichtungsstelle für Mietstreitigkeiten Basel-Stadt",
+        "type": "GOVERNMENT_AGENCY"
+      }
+    ]
+  ]
+}

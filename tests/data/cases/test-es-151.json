@@ -1,0 +1,161 @@
+{
+  "name": "test-es-151",
+  "description": "WhatsApp chat about the notice of a staff room after dismissal, hotel, Gastro, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "[14.11.2024, 21:07] Yesenia: hola señora Ott, el jefe del Hotel Bergkristall me dijo hoy que tengo que salir de la habitación del personal hasta el 30 de noviembre porque ya no trabajo ahí\n[14.11.2024, 21:09] Yesenia: no tengo donde ir, mi hija está en la escuela en Grindelwald\n[14.11.2024, 21:15] Regula Ott: Buenas noches Yesenia. ¿Le dio algo por escrito? Sin la carta con el formulario oficial del cantón no la pueden echar así.\n[14.11.2024, 21:16] Yesenia: solo un papel que dice Kündigung Personalzimmer\n[14.11.2024, 21:18] Regula Ott: Mándeme una foto mañana. Y venga el martes a la oficina de Unia en Interlaken, Centralstrasse 41."
+  ],
+  "expected": [
+    {
+      "text": "14.11.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Yesenia",
+      "type": "PERSON"
+    },
+    {
+      "text": "Ott",
+      "type": "PERSON"
+    },
+    {
+      "text": "Hotel Bergkristall",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "30 de noviembre",
+      "type": "DATE"
+    },
+    {
+      "text": "Grindelwald",
+      "type": "CITY"
+    },
+    {
+      "text": "Regula Ott",
+      "type": "PERSON"
+    },
+    {
+      "text": "Unia",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Interlaken",
+      "type": "CITY"
+    },
+    {
+      "text": "Centralstrasse 41",
+      "type": "ADDRESS"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 1,
+        "end": 11,
+        "text": "14.11.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 20,
+        "end": 27,
+        "text": "Yesenia",
+        "type": "PERSON"
+      },
+      {
+        "start": 41,
+        "end": 44,
+        "text": "Ott",
+        "type": "PERSON"
+      },
+      {
+        "start": 58,
+        "end": 76,
+        "text": "Hotel Bergkristall",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 148,
+        "end": 163,
+        "text": "30 de noviembre",
+        "type": "DATE"
+      },
+      {
+        "start": 190,
+        "end": 200,
+        "text": "14.11.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 209,
+        "end": 216,
+        "text": "Yesenia",
+        "type": "PERSON"
+      },
+      {
+        "start": 267,
+        "end": 278,
+        "text": "Grindelwald",
+        "type": "CITY"
+      },
+      {
+        "start": 280,
+        "end": 290,
+        "text": "14.11.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 299,
+        "end": 309,
+        "text": "Regula Ott",
+        "type": "PERSON"
+      },
+      {
+        "start": 325,
+        "end": 332,
+        "text": "Yesenia",
+        "type": "PERSON"
+      },
+      {
+        "start": 435,
+        "end": 445,
+        "text": "14.11.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 454,
+        "end": 461,
+        "text": "Yesenia",
+        "type": "PERSON"
+      },
+      {
+        "start": 512,
+        "end": 522,
+        "text": "14.11.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 531,
+        "end": 541,
+        "text": "Regula Ott",
+        "type": "PERSON"
+      },
+      {
+        "start": 602,
+        "end": 606,
+        "text": "Unia",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 610,
+        "end": 620,
+        "text": "Interlaken",
+        "type": "CITY"
+      },
+      {
+        "start": 622,
+        "end": 639,
+        "text": "Centralstrasse 41",
+        "type": "ADDRESS"
+      }
+    ]
+  ]
+}

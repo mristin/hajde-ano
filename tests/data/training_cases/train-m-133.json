@@ -1,0 +1,128 @@
+{
+  "name": "train-m-133",
+  "description": "Employer demands driver signs a monthly time report showing fewer hours, driver refuses, two e-mails, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "Von: disposition@rotorcargo.ch\nAn: g.lleshi@gmx.ch\nDatum: 01.10.2025\nBetreff: Arbeitszeitrapport September\n\nHallo Gjergj\n\nIm Anhang dein Arbeitszeitrapport für September (176 Std.). Bitte unterschreiben und bis Freitag zurück, sonst können wir den Lohn nicht freigeben.\n\nGruss Remo Kuster\nRotor Cargo AG, Disposition",
+    "Von: g.lleshi@gmx.ch\nAn: disposition@rotorcargo.ch\nDatum: 02.10.2025\n\nHallo Remo\n\nIch unterschreibe das nicht. Nach meine Fahrtenschreiber und meine Notizen ich habe im September 214 Stunden gemacht, mit Laden und Warten bei Kunde in Rothenburg. Der Lohn muss trotzdem kommen, ohne Unterschrift.\n\nGjergj Lleshi"
+  ],
+  "expected": [
+    {
+      "text": "disposition@rotorcargo.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "g.lleshi@gmx.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "01.10.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Gjergj",
+      "type": "PERSON"
+    },
+    {
+      "text": "Remo Kuster",
+      "type": "PERSON"
+    },
+    {
+      "text": "Rotor Cargo AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "02.10.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Remo",
+      "type": "PERSON"
+    },
+    {
+      "text": "Rothenburg",
+      "type": "CITY"
+    },
+    {
+      "text": "Gjergj Lleshi",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 5,
+        "end": 30,
+        "text": "disposition@rotorcargo.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 35,
+        "end": 50,
+        "text": "g.lleshi@gmx.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 58,
+        "end": 68,
+        "text": "01.10.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 114,
+        "end": 120,
+        "text": "Gjergj",
+        "type": "PERSON"
+      },
+      {
+        "start": 277,
+        "end": 288,
+        "text": "Remo Kuster",
+        "type": "PERSON"
+      },
+      {
+        "start": 289,
+        "end": 303,
+        "text": "Rotor Cargo AG",
+        "type": "ORGANIZATION"
+      }
+    ],
+    [
+      {
+        "start": 5,
+        "end": 20,
+        "text": "g.lleshi@gmx.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 25,
+        "end": 50,
+        "text": "disposition@rotorcargo.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 58,
+        "end": 68,
+        "text": "02.10.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 76,
+        "end": 80,
+        "text": "Remo",
+        "type": "PERSON"
+      },
+      {
+        "start": 234,
+        "end": 244,
+        "text": "Rothenburg",
+        "type": "CITY"
+      },
+      {
+        "start": 297,
+        "end": 310,
+        "text": "Gjergj Lleshi",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

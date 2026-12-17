@@ -1,0 +1,53 @@
+{
+  "name": "train-en-0299",
+  "description": "Two-line SMS from employer withdrawing a summary dismissal, Reinigung, English. Written by hand, all data is fictional.",
+  "documents": [
+    "Ms Ferhati, after talking to Mr Hostettler from the union we take back the dismissal from yesterday. Please come to work Monday 6:00 Swissport hangar as usual. Blitzblank Flughafenreinigung"
+  ],
+  "expected": [
+    {
+      "text": "Ferhati",
+      "type": "PERSON"
+    },
+    {
+      "text": "Hostettler",
+      "type": "PERSON"
+    },
+    {
+      "text": "Swissport",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Blitzblank Flughafenreinigung",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 3,
+        "end": 10,
+        "text": "Ferhati",
+        "type": "PERSON"
+      },
+      {
+        "start": 32,
+        "end": 42,
+        "text": "Hostettler",
+        "type": "PERSON"
+      },
+      {
+        "start": 133,
+        "end": 142,
+        "text": "Swissport",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 160,
+        "end": 189,
+        "text": "Blitzblank Flughafenreinigung",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

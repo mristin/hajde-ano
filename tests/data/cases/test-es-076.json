@@ -1,0 +1,132 @@
+{
+  "name": "test-es-076",
+  "description": "Nanny-cleaner for wealthy couple, dismissal during illness, two documents, Reinigung, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Correo de la Sra. Ana Belén Montenegro a la oficina de asesoría, 02.12.2024:\n\nBuenos días. Trabajo desde 2022 como limpiadora y a veces niñera para el matrimonio Vontobel-Iselin en Zollikon. El 18 de noviembre me operaron de la rodilla y tengo certificado médico hasta el 15 de diciembre. Ayer me llegó una carta de despido. ¿Pueden despedirme estando de baja? Les adjunto la carta.",
+    "Zollikon, 29.11.2024\n\nQuerida Ana Belén:\n\nLamentablemente hemos decidido terminar nuestra colaboración con efecto al 31.12.2024. Te agradecemos todo lo que has hecho por nosotros y por los niños. El salario de diciembre te lo pagaremos como siempre.\n\nCon cariño,\nMathias y Claudine Vontobel-Iselin"
+  ],
+  "expected": [
+    {
+      "text": "Ana Belén Montenegro",
+      "type": "PERSON"
+    },
+    {
+      "text": "02.12.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Vontobel-Iselin",
+      "type": "PERSON"
+    },
+    {
+      "text": "Zollikon",
+      "type": "CITY"
+    },
+    {
+      "text": "18 de noviembre",
+      "type": "DATE"
+    },
+    {
+      "text": "15 de diciembre",
+      "type": "DATE"
+    },
+    {
+      "text": "29.11.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Ana Belén",
+      "type": "PERSON"
+    },
+    {
+      "text": "31.12.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Mathias",
+      "type": "PERSON"
+    },
+    {
+      "text": "Claudine Vontobel-Iselin",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 18,
+        "end": 38,
+        "text": "Ana Belén Montenegro",
+        "type": "PERSON"
+      },
+      {
+        "start": 65,
+        "end": 75,
+        "text": "02.12.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 162,
+        "end": 177,
+        "text": "Vontobel-Iselin",
+        "type": "PERSON"
+      },
+      {
+        "start": 181,
+        "end": 189,
+        "text": "Zollikon",
+        "type": "CITY"
+      },
+      {
+        "start": 194,
+        "end": 209,
+        "text": "18 de noviembre",
+        "type": "DATE"
+      },
+      {
+        "start": 272,
+        "end": 287,
+        "text": "15 de diciembre",
+        "type": "DATE"
+      }
+    ],
+    [
+      {
+        "start": 0,
+        "end": 8,
+        "text": "Zollikon",
+        "type": "CITY"
+      },
+      {
+        "start": 10,
+        "end": 20,
+        "text": "29.11.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 30,
+        "end": 39,
+        "text": "Ana Belén",
+        "type": "PERSON"
+      },
+      {
+        "start": 117,
+        "end": 127,
+        "text": "31.12.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 263,
+        "end": 270,
+        "text": "Mathias",
+        "type": "PERSON"
+      },
+      {
+        "start": 273,
+        "end": 297,
+        "text": "Claudine Vontobel-Iselin",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "name": "train-h-135",
+  "description": "Short payroll message to a cleaner in Geneva about a deduction for a lost badge, French. Written by hand, all data is fictional.",
+  "documents": [
+    "Monsieur Ahmeti, votre salaire de décembre a été versé hier sur le compte CH37 8080 8001 6639 4521 0. La différence de CHF 312.– correspond à l'amende pour le badge perdu. Pour toute question, adressez-vous au bureau RH. Net-Horizon SA, Vernier"
+  ],
+  "expected": [
+    {
+      "text": "Ahmeti",
+      "type": "PERSON"
+    },
+    {
+      "text": "CH37 8080 8001 6639 4521 0",
+      "type": "IBAN"
+    },
+    {
+      "text": "CHF 312.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Net-Horizon SA",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Vernier",
+      "type": "CITY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 9,
+        "end": 15,
+        "text": "Ahmeti",
+        "type": "PERSON"
+      },
+      {
+        "start": 74,
+        "end": 100,
+        "text": "CH37 8080 8001 6639 4521 0",
+        "type": "IBAN"
+      },
+      {
+        "start": 119,
+        "end": 128,
+        "text": "CHF 312.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 221,
+        "end": 235,
+        "text": "Net-Horizon SA",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 237,
+        "end": 244,
+        "text": "Vernier",
+        "type": "CITY"
+      }
+    ]
+  ]
+}

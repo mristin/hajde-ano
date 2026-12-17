@@ -1,0 +1,43 @@
+{
+  "name": "train-m-179",
+  "description": "Very short SMS about an unpaid public holiday, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "Chef sagt Feiertag am 1. Mai gibt es nicht in Luzern?? Ich hab 9 Std gearbeitet. Stimmt das? Gruss Nermina"
+  ],
+  "expected": [
+    {
+      "text": "1. Mai",
+      "type": "DATE"
+    },
+    {
+      "text": "Luzern",
+      "type": "CITY"
+    },
+    {
+      "text": "Nermina",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 22,
+        "end": 28,
+        "text": "1. Mai",
+        "type": "DATE"
+      },
+      {
+        "start": 46,
+        "end": 52,
+        "text": "Luzern",
+        "type": "CITY"
+      },
+      {
+        "start": 99,
+        "end": 106,
+        "text": "Nermina",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

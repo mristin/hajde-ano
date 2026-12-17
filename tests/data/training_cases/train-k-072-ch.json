@@ -1,0 +1,171 @@
+{
+  "name": "train-k-072-ch",
+  "description": "Courier dismissed for missing a late shift to care for a sick child, SMS, e-mail and advice note, Logistik. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "SMS Disposition Blitzkurier Ostschweiz, 20.11.2025, 13:02:\n«Tamara, du bist heute Spätschicht 15-23 Tour Gossau. Keine Ausrede mehr. Reto»",
+    "Von: tamara.ostojic@gmx.ch\nAn: dispo@blitzkurier-ost.ch\nDatum: 20.11.2025, 13:40\n\nHallo Reto\n\nMeine Tochter hat 39.5 Fieber, die Kita nimmt sie nicht, mein Mann ist bis Samstag auf Montage in Chur. Ich habe heute Morgen um 7 angerufen und es gesagt. Ich kann heute und morgen nicht fahren, ein Arztzeugnis für das Kind bringe ich. Am Montag bin ich wieder da.\n\nGruss Tamara Ostojic",
+    "Beratung Unia Region St. Gallen-Appenzell, 27.11.2025: Frau Ostojic erhielt am 24.11.2025 die fristlose Kündigung wegen «Arbeitsverweigerung». Nach Art. 36 Abs. 3 ArG darf sie gegen Arztzeugnis bis zu drei Tage für die Betreuung des kranken Kindes fehlen. Fristlose Kündigung ungerechtfertigt: Lohn bis Ende Kündigungsfrist plus Entschädigung fordern. Chef der Disposition ist Herr Reto Schlegel."
+  ],
+  "expected": [
+    {
+      "text": "Blitzkurier Ostschweiz",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "20.11.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Tamara",
+      "type": "PERSON"
+    },
+    {
+      "text": "Gossau",
+      "type": "CITY"
+    },
+    {
+      "text": "Reto",
+      "type": "PERSON"
+    },
+    {
+      "text": "tamara.ostojic@gmx.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "dispo@blitzkurier-ost.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "Chur",
+      "type": "CITY"
+    },
+    {
+      "text": "Tamara Ostojic",
+      "type": "PERSON"
+    },
+    {
+      "text": "Unia Region St. Gallen-Appenzell",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "27.11.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Ostojic",
+      "type": "PERSON"
+    },
+    {
+      "text": "24.11.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Reto Schlegel",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 16,
+        "end": 38,
+        "text": "Blitzkurier Ostschweiz",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 40,
+        "end": 50,
+        "text": "20.11.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 60,
+        "end": 66,
+        "text": "Tamara",
+        "type": "PERSON"
+      },
+      {
+        "start": 105,
+        "end": 111,
+        "text": "Gossau",
+        "type": "CITY"
+      },
+      {
+        "start": 133,
+        "end": 137,
+        "text": "Reto",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 5,
+        "end": 26,
+        "text": "tamara.ostojic@gmx.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 31,
+        "end": 55,
+        "text": "dispo@blitzkurier-ost.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 63,
+        "end": 73,
+        "text": "20.11.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 88,
+        "end": 92,
+        "text": "Reto",
+        "type": "PERSON"
+      },
+      {
+        "start": 192,
+        "end": 196,
+        "text": "Chur",
+        "type": "CITY"
+      },
+      {
+        "start": 367,
+        "end": 381,
+        "text": "Tamara Ostojic",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 9,
+        "end": 41,
+        "text": "Unia Region St. Gallen-Appenzell",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 43,
+        "end": 53,
+        "text": "27.11.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 60,
+        "end": 67,
+        "text": "Ostojic",
+        "type": "PERSON"
+      },
+      {
+        "start": 79,
+        "end": 89,
+        "text": "24.11.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 382,
+        "end": 395,
+        "text": "Reto Schlegel",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

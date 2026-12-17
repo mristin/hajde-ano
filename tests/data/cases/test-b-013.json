@@ -1,0 +1,83 @@
+{
+  "name": "test-b-013",
+  "description": "Sickness benefit claim never reported to the daily allowance insurer, two-sentence note, Reinigung, Liestal. Written by hand, all data is fictional.",
+  "documents": [
+    "Şivan Ekinci, Kurde aus Syrien, ist seit Juni 2026 krankgeschrieben; seine Arbeitgeberin, die Hygiena Reinigungen GmbH in Liestal, hat den Fall laut ihm nie der Krankentaggeldversicherung gemeldet. Auf unsere Nachfrage bestätigt die Visana, dass unter seinem Namen kein Fall eröffnet wurde."
+  ],
+  "expected": [
+    {
+      "text": "Şivan Ekinci",
+      "type": "PERSON"
+    },
+    {
+      "text": "Kurde",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Syrien",
+      "type": "COUNTRY"
+    },
+    {
+      "text": "Juni 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Hygiena Reinigungen GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Liestal",
+      "type": "CITY"
+    },
+    {
+      "text": "Visana",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 12,
+        "text": "Şivan Ekinci",
+        "type": "PERSON"
+      },
+      {
+        "start": 14,
+        "end": 19,
+        "text": "Kurde",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 24,
+        "end": 30,
+        "text": "Syrien",
+        "type": "COUNTRY"
+      },
+      {
+        "start": 41,
+        "end": 50,
+        "text": "Juni 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 94,
+        "end": 118,
+        "text": "Hygiena Reinigungen GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 122,
+        "end": 129,
+        "text": "Liestal",
+        "type": "CITY"
+      },
+      {
+        "start": 233,
+        "end": 239,
+        "text": "Visana",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

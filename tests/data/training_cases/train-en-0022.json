@@ -1,0 +1,97 @@
+{
+  "name": "train-en-0022",
+  "description": "SMS exchange between a banquet waiter on call and the event manager about unpaid hours, Gastro, English. Written by hand, all data is fictional.",
+  "documents": [
+    "Mateus: Hi Corinne, for the wedding Saturday at Schloss Wartensee I was there from 14h to 3h, but in the list you wrote 18 to 1. Why?\nCorinne Lüthold: Mateus the aperitif was not your job, you came early yourself\nMateus: you told me 14h in the WhatsApp!!\nCorinne Lüthold: send me screenshot I check with Mr Bärtschi\nMateus: sent. 6 hours missing = 162 francs"
+  ],
+  "expected": [
+    {
+      "text": "Mateus",
+      "type": "PERSON"
+    },
+    {
+      "text": "Corinne",
+      "type": "PERSON"
+    },
+    {
+      "text": "Schloss Wartensee",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Corinne Lüthold",
+      "type": "PERSON"
+    },
+    {
+      "text": "Bärtschi",
+      "type": "PERSON"
+    },
+    {
+      "text": "162 francs",
+      "type": "AMOUNT"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 6,
+        "text": "Mateus",
+        "type": "PERSON"
+      },
+      {
+        "start": 11,
+        "end": 18,
+        "text": "Corinne",
+        "type": "PERSON"
+      },
+      {
+        "start": 48,
+        "end": 65,
+        "text": "Schloss Wartensee",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 134,
+        "end": 149,
+        "text": "Corinne Lüthold",
+        "type": "PERSON"
+      },
+      {
+        "start": 151,
+        "end": 157,
+        "text": "Mateus",
+        "type": "PERSON"
+      },
+      {
+        "start": 213,
+        "end": 219,
+        "text": "Mateus",
+        "type": "PERSON"
+      },
+      {
+        "start": 255,
+        "end": 270,
+        "text": "Corinne Lüthold",
+        "type": "PERSON"
+      },
+      {
+        "start": 307,
+        "end": 315,
+        "text": "Bärtschi",
+        "type": "PERSON"
+      },
+      {
+        "start": 316,
+        "end": 322,
+        "text": "Mateus",
+        "type": "PERSON"
+      },
+      {
+        "start": 348,
+        "end": 358,
+        "text": "162 francs",
+        "type": "AMOUNT"
+      }
+    ]
+  ]
+}

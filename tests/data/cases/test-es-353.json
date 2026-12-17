@@ -1,0 +1,173 @@
+{
+  "name": "test-es-353",
+  "description": "Seasonal hotel worker evicted from staff room after season, Spanish letter from counsellor, mountain hotel. Written by hand, all data is fictional.",
+  "documents": [
+    "Misión Católica de Lengua Española\nServicio Social\nLöwenstrasse 120\n8001 Zürich\n\nZúrich, 7 de abril de 2025\n\nEstimada Sra. Itziar Garmendia Olaizola:\n\nSiguiendo nuestra conversación telefónica le resumo su situación. Usted trabajó desde el 15 de diciembre de 2024 como camarera de pisos en el Berghotel Schwarzhorn en Grächen, propiedad de la Alpenresort Wallis AG. El contrato de temporada termina el 20 de abril de 2025, pero el gerente, Sr. Reto Imboden, le pidió dejar la habitación del personal ya el 10 de abril.\n\nMientras dure el contrato, la habitación forma parte de su salario en especie. Si la obligan a salir antes, le corresponde una compensación. Le recomiendo no firmar nada y enviarme el contrato.\n\nUn cordial saludo,\nMaite Errázuriz\nTrabajadora social\n044 362 71 40"
+  ],
+  "expected": [
+    {
+      "text": "Misión Católica de Lengua Española",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Löwenstrasse 120",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "8001",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Zürich",
+      "type": "CITY"
+    },
+    {
+      "text": "Zúrich",
+      "type": "CITY"
+    },
+    {
+      "text": "7 de abril de 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Itziar Garmendia Olaizola",
+      "type": "PERSON"
+    },
+    {
+      "text": "15 de diciembre de 2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Berghotel Schwarzhorn",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Grächen",
+      "type": "CITY"
+    },
+    {
+      "text": "Alpenresort Wallis AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "20 de abril de 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Reto Imboden",
+      "type": "PERSON"
+    },
+    {
+      "text": "10 de abril",
+      "type": "DATE"
+    },
+    {
+      "text": "Maite Errázuriz",
+      "type": "PERSON"
+    },
+    {
+      "text": "044 362 71 40",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 34,
+        "text": "Misión Católica de Lengua Española",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 51,
+        "end": 67,
+        "text": "Löwenstrasse 120",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 68,
+        "end": 72,
+        "text": "8001",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 73,
+        "end": 79,
+        "text": "Zürich",
+        "type": "CITY"
+      },
+      {
+        "start": 81,
+        "end": 87,
+        "text": "Zúrich",
+        "type": "CITY"
+      },
+      {
+        "start": 89,
+        "end": 107,
+        "text": "7 de abril de 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 123,
+        "end": 148,
+        "text": "Itziar Garmendia Olaizola",
+        "type": "PERSON"
+      },
+      {
+        "start": 240,
+        "end": 263,
+        "text": "15 de diciembre de 2024",
+        "type": "DATE"
+      },
+      {
+        "start": 293,
+        "end": 314,
+        "text": "Berghotel Schwarzhorn",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 318,
+        "end": 325,
+        "text": "Grächen",
+        "type": "CITY"
+      },
+      {
+        "start": 343,
+        "end": 364,
+        "text": "Alpenresort Wallis AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 402,
+        "end": 421,
+        "text": "20 de abril de 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 444,
+        "end": 456,
+        "text": "Reto Imboden",
+        "type": "PERSON"
+      },
+      {
+        "start": 506,
+        "end": 517,
+        "text": "10 de abril",
+        "type": "DATE"
+      },
+      {
+        "start": 734,
+        "end": 749,
+        "text": "Maite Errázuriz",
+        "type": "PERSON"
+      },
+      {
+        "start": 769,
+        "end": 782,
+        "text": "044 362 71 40",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

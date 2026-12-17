@@ -1,0 +1,85 @@
+{
+  "name": "train-en-0967",
+  "description": "Short SMS exchange about a payment order from the debt collection office, logistics, English. Written by hand, all data is fictional.",
+  "documents": [
+    "Arjun: Sir I got Zahlungsbefehl from Betreibungsamt Olten-Gösgen, CHF 3,215.60, it says from Rapidis Logistik GmbH?? They are my old employer, they owe ME money!\nHr. Wyss: Arjun, file a Rechtsvorschlag within 10 days, just write it on the form or tell the office. Then come Tuesday to Riggenbachstrasse 2.\nArjun: ok I go tomorrow morning. thank you"
+  ],
+  "expected": [
+    {
+      "text": "Arjun",
+      "type": "PERSON"
+    },
+    {
+      "text": "Betreibungsamt Olten-Gösgen",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "CHF 3,215.60",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Rapidis Logistik GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Wyss",
+      "type": "PERSON"
+    },
+    {
+      "text": "Riggenbachstrasse 2",
+      "type": "ADDRESS"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 5,
+        "text": "Arjun",
+        "type": "PERSON"
+      },
+      {
+        "start": 37,
+        "end": 64,
+        "text": "Betreibungsamt Olten-Gösgen",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 66,
+        "end": 78,
+        "text": "CHF 3,215.60",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 93,
+        "end": 114,
+        "text": "Rapidis Logistik GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 166,
+        "end": 170,
+        "text": "Wyss",
+        "type": "PERSON"
+      },
+      {
+        "start": 172,
+        "end": 177,
+        "text": "Arjun",
+        "type": "PERSON"
+      },
+      {
+        "start": 285,
+        "end": 304,
+        "text": "Riggenbachstrasse 2",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 306,
+        "end": 311,
+        "text": "Arjun",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

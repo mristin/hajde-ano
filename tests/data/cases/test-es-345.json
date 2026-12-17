@@ -1,0 +1,126 @@
+{
+  "name": "test-es-345",
+  "description": "Agency carer's sickness: daily allowance insurance refuses, with insurer letter, care work and social insurance, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Carta de Helvetia Krankentaggeld AG (traducción), 03.03.2025\nSiniestro n.º KTG-2025-118204\n\nEstimada Sra. Virginia Aldana Pacheco:\n\nsu empleadora, Familienpflege Limmat GmbH, nos comunicó su incapacidad laboral desde el 13.01.2025. Según nuestros documentos, la enfermedad ya existía antes del inicio del seguro (reserva por enfermedad preexistente). Por eso no pagamos indemnizaciones diarias.\n\nAtentamente,\nDepartamento de prestaciones",
+    "Nota de la asesora Pilar Odriozola, 07.03.2025: la Sra. Aldana nunca firmó ningún cuestionario de salud ni recibió notificación de reserva. Si no hay reserva válida, el seguro debe pagar 80 % del salario (CHF 3.520 al mes). Si Familienpflege Limmat no informó de la reserva, responde la empleadora. Pedir copia de la póliza y del cuestionario."
+  ],
+  "expected": [
+    {
+      "text": "Helvetia Krankentaggeld AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "03.03.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "KTG-2025-118204",
+      "type": "CASE_NUMBER"
+    },
+    {
+      "text": "Virginia Aldana Pacheco",
+      "type": "PERSON"
+    },
+    {
+      "text": "Familienpflege Limmat GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "13.01.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Pilar Odriozola",
+      "type": "PERSON"
+    },
+    {
+      "text": "07.03.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Aldana",
+      "type": "PERSON"
+    },
+    {
+      "text": "CHF 3.520",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Familienpflege Limmat",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 9,
+        "end": 35,
+        "text": "Helvetia Krankentaggeld AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 50,
+        "end": 60,
+        "text": "03.03.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 75,
+        "end": 90,
+        "text": "KTG-2025-118204",
+        "type": "CASE_NUMBER"
+      },
+      {
+        "start": 106,
+        "end": 129,
+        "text": "Virginia Aldana Pacheco",
+        "type": "PERSON"
+      },
+      {
+        "start": 147,
+        "end": 173,
+        "text": "Familienpflege Limmat GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 220,
+        "end": 230,
+        "text": "13.01.2025",
+        "type": "DATE"
+      }
+    ],
+    [
+      {
+        "start": 19,
+        "end": 34,
+        "text": "Pilar Odriozola",
+        "type": "PERSON"
+      },
+      {
+        "start": 36,
+        "end": 46,
+        "text": "07.03.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 56,
+        "end": 62,
+        "text": "Aldana",
+        "type": "PERSON"
+      },
+      {
+        "start": 205,
+        "end": 214,
+        "text": "CHF 3.520",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 227,
+        "end": 248,
+        "text": "Familienpflege Limmat",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

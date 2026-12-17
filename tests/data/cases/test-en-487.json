@@ -1,0 +1,136 @@
+{
+  "name": "test-en-487",
+  "description": "Letter from a debt collection agency and the worker's counsellor's response, cleaning, English. Written by hand, all data is fictional.",
+  "documents": [
+    "Creditreform Inkasso Ostschweiz\nRef. 7718-445-CR\n\nDear Mr Mebrahtu Woldegiorgis,\n\nOn behalf of our client Spotless Homes Rapperswil GmbH, we demand payment of CHF 860.00 (damaged vacuum cleaner) plus collection fees of CHF 145.00 within 10 days. Otherwise we will start an enforcement.\n\nRapperswil-Jona, 5 May 2025",
+    "Reply, 12 May 2025:\n\nMr Woldegiorgis disputes the claim. The vacuum cleaner was old and broke during normal use; under Art. 321e CO the employee is liable only for negligence. Collection fees are not owed at all. Please stop contacting our client directly.\n\nMirjam Eggenberger, Solidaritätsnetz Rapperswil-Jona"
+  ],
+  "expected": [
+    {
+      "text": "Creditreform Inkasso Ostschweiz",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "7718-445-CR",
+      "type": "CUSTOMER_NUMBER"
+    },
+    {
+      "text": "Mebrahtu Woldegiorgis",
+      "type": "PERSON"
+    },
+    {
+      "text": "Spotless Homes Rapperswil GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "CHF 860.00",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 145.00",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Rapperswil-Jona",
+      "type": "CITY"
+    },
+    {
+      "text": "5 May 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "12 May 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Woldegiorgis",
+      "type": "PERSON"
+    },
+    {
+      "text": "Mirjam Eggenberger",
+      "type": "PERSON"
+    },
+    {
+      "text": "Solidaritätsnetz Rapperswil-Jona",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 31,
+        "text": "Creditreform Inkasso Ostschweiz",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 37,
+        "end": 48,
+        "text": "7718-445-CR",
+        "type": "CUSTOMER_NUMBER"
+      },
+      {
+        "start": 58,
+        "end": 79,
+        "text": "Mebrahtu Woldegiorgis",
+        "type": "PERSON"
+      },
+      {
+        "start": 106,
+        "end": 136,
+        "text": "Spotless Homes Rapperswil GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 159,
+        "end": 169,
+        "text": "CHF 860.00",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 219,
+        "end": 229,
+        "text": "CHF 145.00",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 287,
+        "end": 302,
+        "text": "Rapperswil-Jona",
+        "type": "CITY"
+      },
+      {
+        "start": 304,
+        "end": 314,
+        "text": "5 May 2025",
+        "type": "DATE"
+      }
+    ],
+    [
+      {
+        "start": 7,
+        "end": 18,
+        "text": "12 May 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 24,
+        "end": 36,
+        "text": "Woldegiorgis",
+        "type": "PERSON"
+      },
+      {
+        "start": 258,
+        "end": 276,
+        "text": "Mirjam Eggenberger",
+        "type": "PERSON"
+      },
+      {
+        "start": 278,
+        "end": 310,
+        "text": "Solidaritätsnetz Rapperswil-Jona",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

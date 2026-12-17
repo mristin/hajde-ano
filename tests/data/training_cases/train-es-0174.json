@@ -1,0 +1,204 @@
+{
+  "name": "train-es-0174",
+  "description": "Letter from a farm-hotel employer terminating the flat of a married couple of seasonal workers, with counsellor note, two documents, Spanish, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "Hotel-Restaurant Bergkristall\nFamilie Imboden\nDorfstrasse 61\n3920 Zermatt\n\nA los esposos Moncayo\nZermatt, 2 de octubre de 2024\n\nTraducción del alemán\n\nEstimados señores:\n\nComo saben, la temporada de verano termina el 20 de octubre de 2024. Les comunicamos que el estudio del personal que ocupan en el edificio «Arvenhüs» debe quedar libre ese mismo día. Para la próxima temporada de invierno no necesitamos personal de limpieza adicional.\n\nEl último alquiler de CHF 1'050.– se descontará del sueldo de octubre completo, aunque el estudio se deje a mitad de mes.\n\nAtentamente,\nAndreas Imboden",
+    "Nota CSI (Centro Social Italo-Hispano) Visp, 07/10/2024, A. Peñalver: los Moncayo tienen contrato de temporada hasta 20/10, el estudio va ligado. Pero el alquiler de octubre completo no se puede descontar: solo hasta el 20. Diferencia aprox. CHF 373.–. Escribir a Imboden."
+  ],
+  "expected": [
+    {
+      "text": "Hotel-Restaurant Bergkristall",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Imboden",
+      "type": "PERSON"
+    },
+    {
+      "text": "Dorfstrasse 61",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "3920",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Zermatt",
+      "type": "CITY"
+    },
+    {
+      "text": "Moncayo",
+      "type": "FAMILY"
+    },
+    {
+      "text": "2 de octubre de 2024",
+      "type": "DATE"
+    },
+    {
+      "text": "20 de octubre de 2024",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 1'050.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Andreas Imboden",
+      "type": "PERSON"
+    },
+    {
+      "text": "Centro Social Italo-Hispano",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "CSI",
+      "type": "ORG_ABBREVIATION"
+    },
+    {
+      "text": "Visp",
+      "type": "CITY"
+    },
+    {
+      "text": "07/10/2024",
+      "type": "DATE"
+    },
+    {
+      "text": "A. Peñalver",
+      "type": "PERSON"
+    },
+    {
+      "text": "20/10",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 373.–",
+      "type": "AMOUNT"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 29,
+        "text": "Hotel-Restaurant Bergkristall",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 38,
+        "end": 45,
+        "text": "Imboden",
+        "type": "PERSON"
+      },
+      {
+        "start": 46,
+        "end": 60,
+        "text": "Dorfstrasse 61",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 61,
+        "end": 65,
+        "text": "3920",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 66,
+        "end": 73,
+        "text": "Zermatt",
+        "type": "CITY"
+      },
+      {
+        "start": 89,
+        "end": 96,
+        "text": "Moncayo",
+        "type": "FAMILY"
+      },
+      {
+        "start": 97,
+        "end": 104,
+        "text": "Zermatt",
+        "type": "CITY"
+      },
+      {
+        "start": 106,
+        "end": 126,
+        "text": "2 de octubre de 2024",
+        "type": "DATE"
+      },
+      {
+        "start": 217,
+        "end": 238,
+        "text": "20 de octubre de 2024",
+        "type": "DATE"
+      },
+      {
+        "start": 462,
+        "end": 473,
+        "text": "CHF 1'050.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 576,
+        "end": 591,
+        "text": "Andreas Imboden",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 5,
+        "end": 8,
+        "text": "CSI",
+        "type": "ORG_ABBREVIATION"
+      },
+      {
+        "start": 10,
+        "end": 37,
+        "text": "Centro Social Italo-Hispano",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 39,
+        "end": 43,
+        "text": "Visp",
+        "type": "CITY"
+      },
+      {
+        "start": 45,
+        "end": 55,
+        "text": "07/10/2024",
+        "type": "DATE"
+      },
+      {
+        "start": 57,
+        "end": 68,
+        "text": "A. Peñalver",
+        "type": "PERSON"
+      },
+      {
+        "start": 74,
+        "end": 81,
+        "text": "Moncayo",
+        "type": "FAMILY"
+      },
+      {
+        "start": 117,
+        "end": 122,
+        "text": "20/10",
+        "type": "DATE"
+      },
+      {
+        "start": 242,
+        "end": 251,
+        "text": "CHF 373.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 264,
+        "end": 271,
+        "text": "Imboden",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

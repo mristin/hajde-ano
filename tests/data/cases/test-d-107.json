@@ -1,0 +1,53 @@
+{
+  "name": "test-d-107",
+  "description": "Cleaner without wages for months, Reinigung, Zürich Altstetten. Written by hand, all data is fictional.",
+  "documents": [
+    "Frau Clarisse Akissi N'Dri, Unterhaltsreinigerin bei der Nettissima GmbH in Altstetten, hat seit Juli keinen Lohn mehr bekommen; der Chef, Herr Toni Brändli, sagt jedes Mal, die Bank habe ‚ein Problem‘."
+  ],
+  "expected": [
+    {
+      "text": "Clarisse Akissi N'Dri",
+      "type": "PERSON"
+    },
+    {
+      "text": "Nettissima GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Altstetten",
+      "type": "CITY"
+    },
+    {
+      "text": "Toni Brändli",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 5,
+        "end": 26,
+        "text": "Clarisse Akissi N'Dri",
+        "type": "PERSON"
+      },
+      {
+        "start": 57,
+        "end": 72,
+        "text": "Nettissima GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 76,
+        "end": 86,
+        "text": "Altstetten",
+        "type": "CITY"
+      },
+      {
+        "start": 144,
+        "end": 156,
+        "text": "Toni Brändli",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

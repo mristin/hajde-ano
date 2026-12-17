@@ -1,0 +1,103 @@
+{
+  "name": "test-c-003",
+  "description": "Cash wages below the cleaning minimum wage in holiday flats, Reinigung, Interlaken. Written by hand, all data is fictional.",
+  "documents": [
+    "Telefonnotiz, 9.7.24, 16:20. Anruferin: Zsófia Kertész, ungarisch, spricht etwas Deutsch, die Tochter übersetzt teilweise. Reinigt seit Mai Ferienwohnungen in Interlaken und Unterseen für die Jungfrau Homecare GmbH (Chef: ein Herr Ritschard, Vorname unbekannt). Lohn bar auf die Hand, 19 Franken pro Stunde, keine Lohnabrechnung, keine Ferienentschädigung. Am Wechseltag samstags bis zu 14 Wohnungen. Auf den Mindestlohn nach GAV Reinigung Deutschschweiz hingewiesen. Sie notiert ab jetzt jede Stunde und bringt die Notizen mit. Rückruf auf 078 902 17 55."
+  ],
+  "expected": [
+    {
+      "text": "9.7.24",
+      "type": "DATE"
+    },
+    {
+      "text": "Zsófia Kertész",
+      "type": "PERSON"
+    },
+    {
+      "text": "ungarisch",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Interlaken",
+      "type": "CITY"
+    },
+    {
+      "text": "Unterseen",
+      "type": "CITY"
+    },
+    {
+      "text": "Jungfrau Homecare GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Ritschard",
+      "type": "PERSON"
+    },
+    {
+      "text": "19 Franken",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "078 902 17 55",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 14,
+        "end": 20,
+        "text": "9.7.24",
+        "type": "DATE"
+      },
+      {
+        "start": 40,
+        "end": 54,
+        "text": "Zsófia Kertész",
+        "type": "PERSON"
+      },
+      {
+        "start": 56,
+        "end": 65,
+        "text": "ungarisch",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 159,
+        "end": 169,
+        "text": "Interlaken",
+        "type": "CITY"
+      },
+      {
+        "start": 174,
+        "end": 183,
+        "text": "Unterseen",
+        "type": "CITY"
+      },
+      {
+        "start": 192,
+        "end": 214,
+        "text": "Jungfrau Homecare GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 231,
+        "end": 240,
+        "text": "Ritschard",
+        "type": "PERSON"
+      },
+      {
+        "start": 285,
+        "end": 295,
+        "text": "19 Franken",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 541,
+        "end": 554,
+        "text": "078 902 17 55",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

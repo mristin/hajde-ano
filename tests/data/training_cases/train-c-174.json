@@ -1,0 +1,200 @@
+{
+  "name": "train-c-174",
+  "description": "Seasonal bartender gone abroad still waits for the last wage and the flat deposit, Gastro, Mietschutz. Written by hand, all data is fictional.",
+  "documents": [
+    "Agustina: Hola Corsin, Saison ist fertig am 12.4., wann kommt letzte Lohn und mein Depot für Wohnung? 1500 Fr.\nCorsin Gilli: Lohn kommt Ende Monat. Depot erst wenn Wohnung kontrolliert.\nAgustina: Ok, wir können zusammen kontrollieren am Montag? Ich fliege am 16.4. nach Buenos Aires.\nCorsin Gilli: Montag habe ich keine Zeit. Lass einfach Schlüssel im Briefkasten.\nAgustina: Aber dann ich habe keine Protokoll. Bitte schreib mir, dass Wohnung ok ist.\nCorsin Gilli: Ja ja, kein Problem.",
+    "Hallo, ich bin Agustina Bellucci, Argentinierin, ich habe die Wintersaison in der Bar Lej Lounge in St. Moritz gearbeitet (Firma Lej Nightlife GmbH). Jetzt ich bin zurück in Argentinien und Herr Gilli antwortet nicht mehr. Lohn April ist nicht gekommen und Depot auch nicht. Meine Konto: CH56 0483 5012 3456 7800 9. Danke für Hilfe!\nagus.bellucci@example.com.ar"
+  ],
+  "expected": [
+    {
+      "text": "Agustina",
+      "type": "PERSON"
+    },
+    {
+      "text": "Corsin",
+      "type": "PERSON"
+    },
+    {
+      "text": "12.4.",
+      "type": "DATE"
+    },
+    {
+      "text": "1500 Fr.",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Corsin Gilli",
+      "type": "PERSON"
+    },
+    {
+      "text": "16.4.",
+      "type": "DATE"
+    },
+    {
+      "text": "Buenos Aires",
+      "type": "CITY"
+    },
+    {
+      "text": "Agustina Bellucci",
+      "type": "PERSON"
+    },
+    {
+      "text": "Argentinierin",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Bar Lej Lounge",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "St. Moritz",
+      "type": "CITY"
+    },
+    {
+      "text": "Lej Nightlife GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Argentinien",
+      "type": "COUNTRY"
+    },
+    {
+      "text": "Gilli",
+      "type": "PERSON"
+    },
+    {
+      "text": "CH56 0483 5012 3456 7800 9",
+      "type": "IBAN"
+    },
+    {
+      "text": "agus.bellucci@example.com.ar",
+      "type": "EMAIL"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 8,
+        "text": "Agustina",
+        "type": "PERSON"
+      },
+      {
+        "start": 15,
+        "end": 21,
+        "text": "Corsin",
+        "type": "PERSON"
+      },
+      {
+        "start": 44,
+        "end": 49,
+        "text": "12.4.",
+        "type": "DATE"
+      },
+      {
+        "start": 102,
+        "end": 110,
+        "text": "1500 Fr.",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 111,
+        "end": 123,
+        "text": "Corsin Gilli",
+        "type": "PERSON"
+      },
+      {
+        "start": 186,
+        "end": 194,
+        "text": "Agustina",
+        "type": "PERSON"
+      },
+      {
+        "start": 259,
+        "end": 264,
+        "text": "16.4.",
+        "type": "DATE"
+      },
+      {
+        "start": 270,
+        "end": 282,
+        "text": "Buenos Aires",
+        "type": "CITY"
+      },
+      {
+        "start": 284,
+        "end": 296,
+        "text": "Corsin Gilli",
+        "type": "PERSON"
+      },
+      {
+        "start": 365,
+        "end": 373,
+        "text": "Agustina",
+        "type": "PERSON"
+      },
+      {
+        "start": 451,
+        "end": 463,
+        "text": "Corsin Gilli",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 15,
+        "end": 32,
+        "text": "Agustina Bellucci",
+        "type": "PERSON"
+      },
+      {
+        "start": 34,
+        "end": 47,
+        "text": "Argentinierin",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 82,
+        "end": 96,
+        "text": "Bar Lej Lounge",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 100,
+        "end": 110,
+        "text": "St. Moritz",
+        "type": "CITY"
+      },
+      {
+        "start": 129,
+        "end": 147,
+        "text": "Lej Nightlife GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 174,
+        "end": 185,
+        "text": "Argentinien",
+        "type": "COUNTRY"
+      },
+      {
+        "start": 195,
+        "end": 200,
+        "text": "Gilli",
+        "type": "PERSON"
+      },
+      {
+        "start": 288,
+        "end": 314,
+        "text": "CH56 0483 5012 3456 7800 9",
+        "type": "IBAN"
+      },
+      {
+        "start": 333,
+        "end": 361,
+        "text": "agus.bellucci@example.com.ar",
+        "type": "EMAIL"
+      }
+    ]
+  ]
+}

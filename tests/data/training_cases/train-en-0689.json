@@ -1,0 +1,113 @@
+{
+  "name": "train-en-0689",
+  "description": "Waiter complains landlord entered flat without notice, English e-mail. Written by hand, all data is fictional.",
+  "documents": [
+    "To: hausverwaltung@lindenhof-wohnen.ch\nFrom: kofi.adomako@gmail.com\nDate: 27.03.2025\n\nDear Mrs Egli,\nyesterday when I came home from my shift at Brasserie Zum Goldenen Fass I found that someone had been in my flat. The caretaker Mr Rexhepi later told me he showed it to a buyer. Nobody informed me. Visits must be announced in advance and agreed with me. Please make sure this does not happen again.\nKofi Adomako\nLindenhofstrasse 21, 8180 Bülach"
+  ],
+  "expected": [
+    {
+      "text": "hausverwaltung@lindenhof-wohnen.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "kofi.adomako@gmail.com",
+      "type": "EMAIL"
+    },
+    {
+      "text": "27.03.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Egli",
+      "type": "PERSON"
+    },
+    {
+      "text": "Brasserie Zum Goldenen Fass",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Rexhepi",
+      "type": "PERSON"
+    },
+    {
+      "text": "Kofi Adomako",
+      "type": "PERSON"
+    },
+    {
+      "text": "Lindenhofstrasse 21",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "8180",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Bülach",
+      "type": "CITY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 4,
+        "end": 38,
+        "text": "hausverwaltung@lindenhof-wohnen.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 45,
+        "end": 67,
+        "text": "kofi.adomako@gmail.com",
+        "type": "EMAIL"
+      },
+      {
+        "start": 74,
+        "end": 84,
+        "text": "27.03.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 95,
+        "end": 99,
+        "text": "Egli",
+        "type": "PERSON"
+      },
+      {
+        "start": 145,
+        "end": 172,
+        "text": "Brasserie Zum Goldenen Fass",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 232,
+        "end": 239,
+        "text": "Rexhepi",
+        "type": "PERSON"
+      },
+      {
+        "start": 400,
+        "end": 412,
+        "text": "Kofi Adomako",
+        "type": "PERSON"
+      },
+      {
+        "start": 413,
+        "end": 432,
+        "text": "Lindenhofstrasse 21",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 434,
+        "end": 438,
+        "text": "8180",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 439,
+        "end": 445,
+        "text": "Bülach",
+        "type": "CITY"
+      }
+    ]
+  ]
+}

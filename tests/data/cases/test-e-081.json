@@ -1,0 +1,335 @@
+{
+  "name": "test-e-081",
+  "description": "Handover note between union secretaries on several open cases from one mountain hotel, Gastro and Mietschutz. Written by hand, all data is fictional.",
+  "documents": [
+    "Übergabe an Flurina (ich bin ab 1.12. in Elternzeit) – Dossier Hotel Lavanter, Lenzerheide\n\nBetreiberin: Heidsee Hotelbetriebs AG, VR-Präsident Herr Konrad Hitz, operativ Direktor Herr Silvio Brenn. Personalhaus: „Casa Sporz“, Voa Principala 61.\n\n1) Wanchai Boonsong (Thai, Koch) – Lohnnachforderung Einstufung L-GAV, Fr. 6'240.– gefordert, Antwort Brenn steht aus, Frist war 20.11.2026. Bitte Mahnung.\n2) Lejla und Edin Hodžić (bosnisch, Service/Hauswart) – wohnen mit Tochter Amra (geb. 07.07.2020) in der 2-Zimmer-Wohnung im Casa Sporz. Brenn verlangt neu Fr. 1'480.– statt Fr. 1'100.–, ohne Formular. Ich habe den beiden gesagt, sie sollen nur den alten Betrag zahlen. Mieterverband Graubünden ist informiert (Herr Andri Casanova).\n3) Rolando Pizarro Toro (Chile, Barman) – Kündigung während Probezeit, ist ok, aber Ferienguthaben (6 Tage) offen. Kleinkram, nur Mail an Lohnbüro (lohn@example-heidsee.ch).\n4) Nomvula? – nein, Name falsch notiert: richtig ist Nomsa Dlamini, Zimmerfrau, Südafrikanerin. Sie hat sich nach dem Treffen nicht mehr gemeldet, Handy 078 551 20 47. Vielleicht nochmals versuchen.\n\nDanke dir! Sandra"
+  ],
+  "expected": [
+    {
+      "text": "Flurina",
+      "type": "PERSON"
+    },
+    {
+      "text": "1.12.",
+      "type": "DATE"
+    },
+    {
+      "text": "Hotel Lavanter",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Lenzerheide",
+      "type": "CITY"
+    },
+    {
+      "text": "Heidsee Hotelbetriebs AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Konrad Hitz",
+      "type": "PERSON"
+    },
+    {
+      "text": "Silvio Brenn",
+      "type": "PERSON"
+    },
+    {
+      "text": "Casa Sporz",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Voa Principala 61",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "Wanchai Boonsong",
+      "type": "PERSON"
+    },
+    {
+      "text": "Thai",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Fr. 6'240.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Brenn",
+      "type": "PERSON"
+    },
+    {
+      "text": "20.11.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "bosnisch",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Amra",
+      "type": "PERSON"
+    },
+    {
+      "text": "07.07.2020",
+      "type": "DATE_OF_BIRTH"
+    },
+    {
+      "text": "Fr. 1'480.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Fr. 1'100.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Mieterverband Graubünden",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Andri Casanova",
+      "type": "PERSON"
+    },
+    {
+      "text": "Rolando Pizarro Toro",
+      "type": "PERSON"
+    },
+    {
+      "text": "Chile",
+      "type": "COUNTRY"
+    },
+    {
+      "text": "lohn@example-heidsee.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "Nomvula",
+      "type": "PERSON"
+    },
+    {
+      "text": "Nomsa Dlamini",
+      "type": "PERSON"
+    },
+    {
+      "text": "Südafrikanerin",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "078 551 20 47",
+      "type": "PHONE"
+    },
+    {
+      "text": "Sandra",
+      "type": "PERSON"
+    },
+    {
+      "text": "Lejla",
+      "type": "PERSON"
+    },
+    {
+      "text": "Edin Hodžić",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 12,
+        "end": 19,
+        "text": "Flurina",
+        "type": "PERSON"
+      },
+      {
+        "start": 32,
+        "end": 37,
+        "text": "1.12.",
+        "type": "DATE"
+      },
+      {
+        "start": 63,
+        "end": 77,
+        "text": "Hotel Lavanter",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 79,
+        "end": 90,
+        "text": "Lenzerheide",
+        "type": "CITY"
+      },
+      {
+        "start": 105,
+        "end": 129,
+        "text": "Heidsee Hotelbetriebs AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 149,
+        "end": 160,
+        "text": "Konrad Hitz",
+        "type": "PERSON"
+      },
+      {
+        "start": 185,
+        "end": 197,
+        "text": "Silvio Brenn",
+        "type": "PERSON"
+      },
+      {
+        "start": 214,
+        "end": 224,
+        "text": "Casa Sporz",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 227,
+        "end": 244,
+        "text": "Voa Principala 61",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 250,
+        "end": 266,
+        "text": "Wanchai Boonsong",
+        "type": "PERSON"
+      },
+      {
+        "start": 268,
+        "end": 272,
+        "text": "Thai",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 318,
+        "end": 329,
+        "text": "Fr. 6'240.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 349,
+        "end": 354,
+        "text": "Brenn",
+        "type": "PERSON"
+      },
+      {
+        "start": 376,
+        "end": 386,
+        "text": "20.11.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 406,
+        "end": 411,
+        "text": "Lejla",
+        "type": "PERSON"
+      },
+      {
+        "start": 416,
+        "end": 427,
+        "text": "Edin Hodžić",
+        "type": "PERSON"
+      },
+      {
+        "start": 429,
+        "end": 437,
+        "text": "bosnisch",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 478,
+        "end": 482,
+        "text": "Amra",
+        "type": "PERSON"
+      },
+      {
+        "start": 489,
+        "end": 499,
+        "text": "07.07.2020",
+        "type": "DATE_OF_BIRTH"
+      },
+      {
+        "start": 528,
+        "end": 538,
+        "text": "Casa Sporz",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 540,
+        "end": 545,
+        "text": "Brenn",
+        "type": "PERSON"
+      },
+      {
+        "start": 559,
+        "end": 570,
+        "text": "Fr. 1'480.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 577,
+        "end": 588,
+        "text": "Fr. 1'100.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 673,
+        "end": 697,
+        "text": "Mieterverband Graubünden",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 719,
+        "end": 733,
+        "text": "Andri Casanova",
+        "type": "PERSON"
+      },
+      {
+        "start": 739,
+        "end": 759,
+        "text": "Rolando Pizarro Toro",
+        "type": "PERSON"
+      },
+      {
+        "start": 761,
+        "end": 766,
+        "text": "Chile",
+        "type": "COUNTRY"
+      },
+      {
+        "start": 884,
+        "end": 907,
+        "text": "lohn@example-heidsee.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 913,
+        "end": 920,
+        "text": "Nomvula",
+        "type": "PERSON"
+      },
+      {
+        "start": 963,
+        "end": 976,
+        "text": "Nomsa Dlamini",
+        "type": "PERSON"
+      },
+      {
+        "start": 990,
+        "end": 1004,
+        "text": "Südafrikanerin",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 1063,
+        "end": 1076,
+        "text": "078 551 20 47",
+        "type": "PHONE"
+      },
+      {
+        "start": 1121,
+        "end": 1127,
+        "text": "Sandra",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

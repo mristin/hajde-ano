@@ -1,0 +1,288 @@
+{
+  "name": "train-d-148",
+  "description": "Courier's working hours cut on paper, SMS with the dispatcher and adviser's comment, Logistik, Vevey. Written by hand, all data is fictional.",
+  "documents": [
+    "SMS zwischen Herrn Amanuel Teklehaimanot (Kurier) und dem Disponenten der Rivieroute Logistics Sàrl, von Herrn Teklehaimanot abgeschrieben und der Beratung gebracht:\n\n3.11. 19:48 Amanuel: Hallo Pascal heute 10 Std gefahren, Montreux, Blonay, Chexbres, zurück Vevey 19:20. Bitte so aufschreiben\n3.11. 20:05 Pascal: ok aber Tour ist offiziell 8h, mehr zahlt der Kunde nicht\n3.11. 20:07 Amanuel: aber ich fahre die Tour nicht schneller, viel Pakete\n3.11. 20:30 Pascal: musst dich besser organisieren. Ich schreib 8h\n17.11. 18:55 Amanuel: wieder 9,5 Std. Ich schreibe jetzt alle Zeiten selber auf\n17.11. 19:10 Pascal: mach was du willst, die Abrechnung macht Frau Bonzon nicht ich",
+    "Kommentar der Beraterin (Unia Vevey, Jacqueline Sommer), 24.11.2025: Herr Teklehaimanot, eritreischer Staatsangehöriger, ist seit März 2025 bei der Rivieroute angestellt, Stundenlohn CHF 24.–. Er hat seit 3. November 2025 ein eigenes Heft mit Start- und Endzeiten und den Scans der Lieferapp. Der Disponent (nur Vorname „Pascal“ bekannt) bestätigt im Chat, dass die tatsächliche Zeit länger war. Wir fordern die Arbeitszeitkontrolle der Firma heraus und machen die Differenz rückwirkend geltend. Herr Teklehaimanot will vorerst weiterarbeiten."
+  ],
+  "expected": [
+    {
+      "text": "Amanuel Teklehaimanot",
+      "type": "PERSON"
+    },
+    {
+      "text": "Rivieroute Logistics Sàrl",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Teklehaimanot",
+      "type": "PERSON"
+    },
+    {
+      "text": "3.11.",
+      "type": "DATE"
+    },
+    {
+      "text": "Amanuel",
+      "type": "PERSON"
+    },
+    {
+      "text": "Pascal",
+      "type": "PERSON"
+    },
+    {
+      "text": "Montreux",
+      "type": "CITY"
+    },
+    {
+      "text": "Blonay",
+      "type": "CITY"
+    },
+    {
+      "text": "Chexbres",
+      "type": "CITY"
+    },
+    {
+      "text": "Vevey",
+      "type": "CITY"
+    },
+    {
+      "text": "17.11.",
+      "type": "DATE"
+    },
+    {
+      "text": "Bonzon",
+      "type": "PERSON"
+    },
+    {
+      "text": "Unia Vevey",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Jacqueline Sommer",
+      "type": "PERSON"
+    },
+    {
+      "text": "24.11.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "eritreischer",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "März 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Rivieroute",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "CHF 24.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "3. November 2025",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 19,
+        "end": 40,
+        "text": "Amanuel Teklehaimanot",
+        "type": "PERSON"
+      },
+      {
+        "start": 74,
+        "end": 99,
+        "text": "Rivieroute Logistics Sàrl",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 111,
+        "end": 124,
+        "text": "Teklehaimanot",
+        "type": "PERSON"
+      },
+      {
+        "start": 167,
+        "end": 172,
+        "text": "3.11.",
+        "type": "DATE"
+      },
+      {
+        "start": 179,
+        "end": 186,
+        "text": "Amanuel",
+        "type": "PERSON"
+      },
+      {
+        "start": 194,
+        "end": 200,
+        "text": "Pascal",
+        "type": "PERSON"
+      },
+      {
+        "start": 224,
+        "end": 232,
+        "text": "Montreux",
+        "type": "CITY"
+      },
+      {
+        "start": 234,
+        "end": 240,
+        "text": "Blonay",
+        "type": "CITY"
+      },
+      {
+        "start": 242,
+        "end": 250,
+        "text": "Chexbres",
+        "type": "CITY"
+      },
+      {
+        "start": 259,
+        "end": 264,
+        "text": "Vevey",
+        "type": "CITY"
+      },
+      {
+        "start": 294,
+        "end": 299,
+        "text": "3.11.",
+        "type": "DATE"
+      },
+      {
+        "start": 306,
+        "end": 312,
+        "text": "Pascal",
+        "type": "PERSON"
+      },
+      {
+        "start": 372,
+        "end": 377,
+        "text": "3.11.",
+        "type": "DATE"
+      },
+      {
+        "start": 384,
+        "end": 391,
+        "text": "Amanuel",
+        "type": "PERSON"
+      },
+      {
+        "start": 446,
+        "end": 451,
+        "text": "3.11.",
+        "type": "DATE"
+      },
+      {
+        "start": 458,
+        "end": 464,
+        "text": "Pascal",
+        "type": "PERSON"
+      },
+      {
+        "start": 513,
+        "end": 519,
+        "text": "17.11.",
+        "type": "DATE"
+      },
+      {
+        "start": 526,
+        "end": 533,
+        "text": "Amanuel",
+        "type": "PERSON"
+      },
+      {
+        "start": 593,
+        "end": 599,
+        "text": "17.11.",
+        "type": "DATE"
+      },
+      {
+        "start": 606,
+        "end": 612,
+        "text": "Pascal",
+        "type": "PERSON"
+      },
+      {
+        "start": 660,
+        "end": 666,
+        "text": "Bonzon",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 25,
+        "end": 35,
+        "text": "Unia Vevey",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 37,
+        "end": 54,
+        "text": "Jacqueline Sommer",
+        "type": "PERSON"
+      },
+      {
+        "start": 57,
+        "end": 67,
+        "text": "24.11.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 74,
+        "end": 87,
+        "text": "Teklehaimanot",
+        "type": "PERSON"
+      },
+      {
+        "start": 89,
+        "end": 101,
+        "text": "eritreischer",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 130,
+        "end": 139,
+        "text": "März 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 148,
+        "end": 158,
+        "text": "Rivieroute",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 183,
+        "end": 191,
+        "text": "CHF 24.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 205,
+        "end": 221,
+        "text": "3. November 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 321,
+        "end": 327,
+        "text": "Pascal",
+        "type": "PERSON"
+      },
+      {
+        "start": 501,
+        "end": 514,
+        "text": "Teklehaimanot",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

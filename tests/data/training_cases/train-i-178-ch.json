@@ -1,0 +1,99 @@
+{
+  "name": "train-i-178-ch",
+  "description": "Short email from a counsellor to a temp agency requesting time sheets, Gastro. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "An: dispo@gipfeltemp.ch\nDatum: 05.02.2026\nBetreff: Frau Pham Thi Lan, Ihre Personalnummer 40817\n\nGuten Tag\n\nFrau Pham Thi Lan, die Sie seit Oktober an das Hotel Belvédère Arosa verleihen, hat uns beauftragt, ihre Lohnansprüche zu prüfen. Bitte senden Sie uns bis 19.02.2026 sämtliche Stundenrapporte und Lohnabrechnungen ab Einsatzbeginn. Die Vollmacht liegt bei.\n\nFreundliche Grüsse\nCorsin Derungs, Beratungsstelle Arbeit Graubünden"
+  ],
+  "expected": [
+    {
+      "text": "dispo@gipfeltemp.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "05.02.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Pham Thi Lan",
+      "type": "PERSON"
+    },
+    {
+      "text": "40817",
+      "type": "CUSTOMER_NUMBER"
+    },
+    {
+      "text": "Hotel Belvédère Arosa",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "19.02.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Corsin Derungs",
+      "type": "PERSON"
+    },
+    {
+      "text": "Beratungsstelle Arbeit Graubünden",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 4,
+        "end": 23,
+        "text": "dispo@gipfeltemp.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 31,
+        "end": 41,
+        "text": "05.02.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 56,
+        "end": 68,
+        "text": "Pham Thi Lan",
+        "type": "PERSON"
+      },
+      {
+        "start": 90,
+        "end": 95,
+        "text": "40817",
+        "type": "CUSTOMER_NUMBER"
+      },
+      {
+        "start": 113,
+        "end": 125,
+        "text": "Pham Thi Lan",
+        "type": "PERSON"
+      },
+      {
+        "start": 155,
+        "end": 176,
+        "text": "Hotel Belvédère Arosa",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 263,
+        "end": 273,
+        "text": "19.02.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 384,
+        "end": 398,
+        "text": "Corsin Derungs",
+        "type": "PERSON"
+      },
+      {
+        "start": 400,
+        "end": 433,
+        "text": "Beratungsstelle Arbeit Graubünden",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

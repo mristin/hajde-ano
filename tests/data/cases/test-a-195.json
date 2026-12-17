@@ -1,0 +1,133 @@
+{
+  "name": "test-a-195",
+  "description": "Cook unpaid for two months while the owner 'waits for a bank loan' (French), Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "De: Juan Camilo Osorio <jc.osorio@example.co>\nÀ: permanence@sit-example.ch\nDate: 3 février 2026\nObjet: salaire non payé\n\nBonjour,\n\nJe suis colombien, j'ai un permis B et je travaille comme cuisinier au restaurant «La Table du Rhône» à Genève depuis septembre 2025. Le patron s'appelle M. Didier Monnet.\n\nMes salaires de décembre et de janvier ne sont pas payés, environ CHF 8'400 au total. M. Monnet dit qu'il attend «un prêt de la banque» et que je dois être patient.\n\nEst-ce que je peux arrêter de travailler jusqu'à ce qu'il paie?\n\nMerci,\nJuan Camilo"
+  ],
+  "expected": [
+    {
+      "text": "Juan Camilo Osorio",
+      "type": "PERSON"
+    },
+    {
+      "text": "jc.osorio@example.co",
+      "type": "EMAIL"
+    },
+    {
+      "text": "permanence@sit-example.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "3 février 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "colombien",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "La Table du Rhône",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Genève",
+      "type": "CITY"
+    },
+    {
+      "text": "septembre 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Didier Monnet",
+      "type": "PERSON"
+    },
+    {
+      "text": "CHF 8'400",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Monnet",
+      "type": "PERSON"
+    },
+    {
+      "text": "Juan Camilo",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 4,
+        "end": 22,
+        "text": "Juan Camilo Osorio",
+        "type": "PERSON"
+      },
+      {
+        "start": 24,
+        "end": 44,
+        "text": "jc.osorio@example.co",
+        "type": "EMAIL"
+      },
+      {
+        "start": 49,
+        "end": 74,
+        "text": "permanence@sit-example.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 81,
+        "end": 95,
+        "text": "3 février 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 139,
+        "end": 148,
+        "text": "colombien",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 214,
+        "end": 231,
+        "text": "La Table du Rhône",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 235,
+        "end": 241,
+        "text": "Genève",
+        "type": "CITY"
+      },
+      {
+        "start": 249,
+        "end": 263,
+        "text": "septembre 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 288,
+        "end": 301,
+        "text": "Didier Monnet",
+        "type": "PERSON"
+      },
+      {
+        "start": 370,
+        "end": 379,
+        "text": "CHF 8'400",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 393,
+        "end": 399,
+        "text": "Monnet",
+        "type": "PERSON"
+      },
+      {
+        "start": 542,
+        "end": 553,
+        "text": "Juan Camilo",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

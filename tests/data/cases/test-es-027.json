@@ -1,0 +1,220 @@
+{
+  "name": "test-es-027",
+  "description": "Debt collection against a restaurant for unpaid wages, note and payment order translation, Gastro, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Nota de seguimiento, 18.12.2024 – asesora Pilar Urquiza\n\nLa Sra. Kenia Bolaños obtuvo el 10 de octubre de 2024 un acuerdo ante la Schlichtungsbehörde Bezirk Baden: el Restaurant Limmatstübli debía pagarle CHF 3'900.– hasta el 15.11.2024. No pagó.\n\nHoy presentamos el Betreibungsbegehren en el Betreibungsamt Wettingen contra la Limmatstübli Gastro GmbH. Número de procedimiento: 2024-77591. La Sra. Bolaños tiene que pagar el anticipo de CHF 73.–.",
+    "Traducción del Zahlungsbefehl, 06.01.2025: Deudora Limmatstübli Gastro GmbH, Landstrasse 88, 5430 Wettingen. Acreedora: Kenia Bolaños. Importe: CHF 3'900.– más 5 % de interés desde el 16.11.2024. Betreibung n.º 2024-77591."
+  ],
+  "expected": [
+    {
+      "text": "18.12.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Pilar Urquiza",
+      "type": "PERSON"
+    },
+    {
+      "text": "Kenia Bolaños",
+      "type": "PERSON"
+    },
+    {
+      "text": "10 de octubre de 2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Schlichtungsbehörde Bezirk Baden",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "Restaurant Limmatstübli",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "CHF 3'900.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "15.11.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Betreibungsamt Wettingen",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "Limmatstübli Gastro GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "2024-77591",
+      "type": "DEBT_COLLECTION_REF"
+    },
+    {
+      "text": "Bolaños",
+      "type": "PERSON"
+    },
+    {
+      "text": "CHF 73.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "06.01.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Landstrasse 88",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "5430",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Wettingen",
+      "type": "CITY"
+    },
+    {
+      "text": "16.11.2024",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 21,
+        "end": 31,
+        "text": "18.12.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 42,
+        "end": 55,
+        "text": "Pilar Urquiza",
+        "type": "PERSON"
+      },
+      {
+        "start": 65,
+        "end": 78,
+        "text": "Kenia Bolaños",
+        "type": "PERSON"
+      },
+      {
+        "start": 89,
+        "end": 110,
+        "text": "10 de octubre de 2024",
+        "type": "DATE"
+      },
+      {
+        "start": 130,
+        "end": 162,
+        "text": "Schlichtungsbehörde Bezirk Baden",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 167,
+        "end": 190,
+        "text": "Restaurant Limmatstübli",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 205,
+        "end": 216,
+        "text": "CHF 3'900.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 226,
+        "end": 236,
+        "text": "15.11.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 293,
+        "end": 317,
+        "text": "Betreibungsamt Wettingen",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 328,
+        "end": 352,
+        "text": "Limmatstübli Gastro GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 379,
+        "end": 389,
+        "text": "2024-77591",
+        "type": "DEBT_COLLECTION_REF"
+      },
+      {
+        "start": 399,
+        "end": 406,
+        "text": "Bolaños",
+        "type": "PERSON"
+      },
+      {
+        "start": 438,
+        "end": 446,
+        "text": "CHF 73.–",
+        "type": "AMOUNT"
+      }
+    ],
+    [
+      {
+        "start": 31,
+        "end": 41,
+        "text": "06.01.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 51,
+        "end": 75,
+        "text": "Limmatstübli Gastro GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 77,
+        "end": 91,
+        "text": "Landstrasse 88",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 93,
+        "end": 97,
+        "text": "5430",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 98,
+        "end": 107,
+        "text": "Wettingen",
+        "type": "CITY"
+      },
+      {
+        "start": 120,
+        "end": 133,
+        "text": "Kenia Bolaños",
+        "type": "PERSON"
+      },
+      {
+        "start": 144,
+        "end": 155,
+        "text": "CHF 3'900.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 184,
+        "end": 194,
+        "text": "16.11.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 211,
+        "end": 221,
+        "text": "2024-77591",
+        "type": "DEBT_COLLECTION_REF"
+      }
+    ]
+  ]
+}

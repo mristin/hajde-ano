@@ -1,0 +1,184 @@
+{
+  "name": "train-g-092",
+  "description": "Two documents: termination for refusing Sunday work at a pharma distribution centre in Thurgau, and union objection, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "Pharmalink Ostschweiz AG\nLogistikzentrum Müllheim\n\nFrau Gülsüm Karadavut\nPfarrgasse 3\n8556 Wigoltingen\n\nMüllheim, 12. September 2025\n\nKündigung des Arbeitsverhältnisses\n\nSehr geehrte Frau Karadavut\n\nSie haben sich wiederholt geweigert, die angeordneten Sonntagseinsätze zu leisten, zuletzt am 7. September 2025. Wir kündigen das Arbeitsverhältnis daher per 30. November 2025.\n\nFreundliche Grüsse\nRoger Sutter, Leiter Logistikzentrum",
+    "Unia Thurgau\n\nSehr geehrter Herr Sutter\n\nFrau Karadavut hat Sonntagsarbeit nicht ohne ihr Einverständnis zu leisten (Art. 19 Abs. 5 ArG). Eine Bewilligung des Arbeitsinspektorats für Sonntagsarbeit in Ihrem Betrieb liegt uns nicht vor. Die Kündigung ist missbräuchlich. Wir erheben hiermit Einsprache und ersuchen um Weiterbeschäftigung.\n\nFreundliche Grüsse\nFabienne Kressibucher\nUnia Thurgau, 19.09.2025"
+  ],
+  "expected": [
+    {
+      "text": "Pharmalink Ostschweiz AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Müllheim",
+      "type": "CITY"
+    },
+    {
+      "text": "Gülsüm Karadavut",
+      "type": "PERSON"
+    },
+    {
+      "text": "Pfarrgasse 3",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "8556",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Wigoltingen",
+      "type": "CITY"
+    },
+    {
+      "text": "12. September 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Karadavut",
+      "type": "PERSON"
+    },
+    {
+      "text": "7. September 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "30. November 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Roger Sutter",
+      "type": "PERSON"
+    },
+    {
+      "text": "Unia Thurgau",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Sutter",
+      "type": "PERSON"
+    },
+    {
+      "text": "Fabienne Kressibucher",
+      "type": "PERSON"
+    },
+    {
+      "text": "19.09.2025",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 24,
+        "text": "Pharmalink Ostschweiz AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 41,
+        "end": 49,
+        "text": "Müllheim",
+        "type": "CITY"
+      },
+      {
+        "start": 56,
+        "end": 72,
+        "text": "Gülsüm Karadavut",
+        "type": "PERSON"
+      },
+      {
+        "start": 73,
+        "end": 85,
+        "text": "Pfarrgasse 3",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 86,
+        "end": 90,
+        "text": "8556",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 91,
+        "end": 102,
+        "text": "Wigoltingen",
+        "type": "CITY"
+      },
+      {
+        "start": 104,
+        "end": 112,
+        "text": "Müllheim",
+        "type": "CITY"
+      },
+      {
+        "start": 114,
+        "end": 132,
+        "text": "12. September 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 188,
+        "end": 197,
+        "text": "Karadavut",
+        "type": "PERSON"
+      },
+      {
+        "start": 293,
+        "end": 310,
+        "text": "7. September 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 357,
+        "end": 374,
+        "text": "30. November 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 396,
+        "end": 408,
+        "text": "Roger Sutter",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 0,
+        "end": 12,
+        "text": "Unia Thurgau",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 33,
+        "end": 39,
+        "text": "Sutter",
+        "type": "PERSON"
+      },
+      {
+        "start": 46,
+        "end": 55,
+        "text": "Karadavut",
+        "type": "PERSON"
+      },
+      {
+        "start": 358,
+        "end": 379,
+        "text": "Fabienne Kressibucher",
+        "type": "PERSON"
+      },
+      {
+        "start": 380,
+        "end": 392,
+        "text": "Unia Thurgau",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 394,
+        "end": 404,
+        "text": "19.09.2025",
+        "type": "DATE"
+      }
+    ]
+  ]
+}

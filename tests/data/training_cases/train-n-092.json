@@ -1,0 +1,183 @@
+{
+  "name": "train-n-092",
+  "description": "Transcribed payslip with deductions for uniform and damage, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "LOHNABRECHNUNG November 2025\n\nArbeitgeber: Gasthaus Hirschen Mönchaltorf, Hirschen Gastro Oberland GmbH\nMitarbeiterin: Tsige Woldemichael, Personal-Nr. 0731\nAHV-Nr.: 756.8820.3154.09\nAuszahlung auf: CH62 0070 0110 0058 4127 3\n\nMonatslohn brutto            CHF 4'150.00\nAHV/IV/EO                    - CHF 219.95\nALV                          - CHF 45.65\nNBU                          - CHF 54.35\nBVG                          - CHF 141.10\nVerpflegung (20 Tage)        - CHF 232.00\nBerufskleidung               - CHF 80.00\nSchaden Kaffeemaschine       - CHF 300.00\n\nNettolohn                    CHF 3'076.95\n\nAusbezahlt am 25.11.2025"
+  ],
+  "expected": [
+    {
+      "text": "November 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Gasthaus Hirschen Mönchaltorf",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Hirschen Gastro Oberland GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Tsige Woldemichael",
+      "type": "PERSON"
+    },
+    {
+      "text": "0731",
+      "type": "CUSTOMER_NUMBER"
+    },
+    {
+      "text": "756.8820.3154.09",
+      "type": "SOCIAL_SECURITY_NUMBER"
+    },
+    {
+      "text": "CH62 0070 0110 0058 4127 3",
+      "type": "IBAN"
+    },
+    {
+      "text": "CHF 4'150.00",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 219.95",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 45.65",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 54.35",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 141.10",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 232.00",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 80.00",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 300.00",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 3'076.95",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "25.11.2025",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 15,
+        "end": 28,
+        "text": "November 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 43,
+        "end": 72,
+        "text": "Gasthaus Hirschen Mönchaltorf",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 74,
+        "end": 103,
+        "text": "Hirschen Gastro Oberland GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 119,
+        "end": 137,
+        "text": "Tsige Woldemichael",
+        "type": "PERSON"
+      },
+      {
+        "start": 152,
+        "end": 156,
+        "text": "0731",
+        "type": "CUSTOMER_NUMBER"
+      },
+      {
+        "start": 166,
+        "end": 182,
+        "text": "756.8820.3154.09",
+        "type": "SOCIAL_SECURITY_NUMBER"
+      },
+      {
+        "start": 199,
+        "end": 225,
+        "text": "CH62 0070 0110 0058 4127 3",
+        "type": "IBAN"
+      },
+      {
+        "start": 256,
+        "end": 268,
+        "text": "CHF 4'150.00",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 300,
+        "end": 310,
+        "text": "CHF 219.95",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 342,
+        "end": 351,
+        "text": "CHF 45.65",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 383,
+        "end": 392,
+        "text": "CHF 54.35",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 424,
+        "end": 434,
+        "text": "CHF 141.10",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 466,
+        "end": 476,
+        "text": "CHF 232.00",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 508,
+        "end": 517,
+        "text": "CHF 80.00",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 549,
+        "end": 559,
+        "text": "CHF 300.00",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 590,
+        "end": 602,
+        "text": "CHF 3'076.95",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 618,
+        "end": 628,
+        "text": "25.11.2025",
+        "type": "DATE"
+      }
+    ]
+  ]
+}

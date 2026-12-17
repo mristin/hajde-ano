@@ -1,0 +1,73 @@
+{
+  "name": "test-b-111",
+  "description": "Female dispatcher paid less than male colleagues for the same job, short note, Logistik, Langenthal. Written by hand, all data is fictional.",
+  "documents": [
+    "Nives Grubišić, Disponentin bei der Mittelland Cargo Langenthal AG seit 2019, hat durch eine versehentlich weitergeleitete Excel-Datei erfahren, dass ihre zwei männlichen Kollegen in derselben Funktion CHF 6'100.– bzw. CHF 6'250.– verdienen, sie selbst CHF 5'300.–. Personalchef Urs Glauser begründete dies mit «Verhandlungsgeschick»; sie prüft nun mit uns eine Klage nach dem Gleichstellungsgesetz."
+  ],
+  "expected": [
+    {
+      "text": "Nives Grubišić",
+      "type": "PERSON"
+    },
+    {
+      "text": "Mittelland Cargo Langenthal AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "CHF 6'100.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 6'250.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 5'300.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Urs Glauser",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 14,
+        "text": "Nives Grubišić",
+        "type": "PERSON"
+      },
+      {
+        "start": 36,
+        "end": 66,
+        "text": "Mittelland Cargo Langenthal AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 202,
+        "end": 213,
+        "text": "CHF 6'100.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 219,
+        "end": 230,
+        "text": "CHF 6'250.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 253,
+        "end": 264,
+        "text": "CHF 5'300.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 279,
+        "end": 290,
+        "text": "Urs Glauser",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

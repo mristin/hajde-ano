@@ -1,0 +1,129 @@
+{
+  "name": "train-en-0531",
+  "description": "Banquet waiter paid only for event hours, not for set-up, e-mail to lawyer, hotel. Written by hand, all data is fictional.",
+  "documents": [
+    "Dear Mr Hänggi,\n\nThank you for the first consultation. As you asked, here are the facts in writing.\n\nI am Olumide Fashola, born 03.04.1991, and I work as extra banquet waiter for Congress Hotel Rheinpark in Rheinfelden since February 2024. For each event I am paid from the start of the dinner until the end, but we must be there 2 hours earlier to set the tables and stay 1 hour after to clear. These hours are never paid. In 2024 I worked 41 events, so about 120 hours are missing, at CHF 25.80 that is about CHF 3'100.\n\nThe banquet manager is Ms Daniela Kym. I have her WhatsApp messages with the arrival times.\n\nBest regards,\nOlumide Fashola\nKaiseraugst, 15 March 2025"
+  ],
+  "expected": [
+    {
+      "text": "Hänggi",
+      "type": "PERSON"
+    },
+    {
+      "text": "Olumide Fashola",
+      "type": "PERSON"
+    },
+    {
+      "text": "03.04.1991",
+      "type": "DATE_OF_BIRTH"
+    },
+    {
+      "text": "Congress Hotel Rheinpark",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Rheinfelden",
+      "type": "CITY"
+    },
+    {
+      "text": "February 2024",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 25.80",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 3'100",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Daniela Kym",
+      "type": "PERSON"
+    },
+    {
+      "text": "Kaiseraugst",
+      "type": "CITY"
+    },
+    {
+      "text": "15 March 2025",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 8,
+        "end": 14,
+        "text": "Hänggi",
+        "type": "PERSON"
+      },
+      {
+        "start": 106,
+        "end": 121,
+        "text": "Olumide Fashola",
+        "type": "PERSON"
+      },
+      {
+        "start": 128,
+        "end": 138,
+        "text": "03.04.1991",
+        "type": "DATE_OF_BIRTH"
+      },
+      {
+        "start": 179,
+        "end": 203,
+        "text": "Congress Hotel Rheinpark",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 207,
+        "end": 218,
+        "text": "Rheinfelden",
+        "type": "CITY"
+      },
+      {
+        "start": 225,
+        "end": 238,
+        "text": "February 2024",
+        "type": "DATE"
+      },
+      {
+        "start": 487,
+        "end": 496,
+        "text": "CHF 25.80",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 511,
+        "end": 520,
+        "text": "CHF 3'100",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 549,
+        "end": 560,
+        "text": "Daniela Kym",
+        "type": "PERSON"
+      },
+      {
+        "start": 630,
+        "end": 645,
+        "text": "Olumide Fashola",
+        "type": "PERSON"
+      },
+      {
+        "start": 646,
+        "end": 657,
+        "text": "Kaiseraugst",
+        "type": "CITY"
+      },
+      {
+        "start": 659,
+        "end": 672,
+        "text": "15 March 2025",
+        "type": "DATE"
+      }
+    ]
+  ]
+}

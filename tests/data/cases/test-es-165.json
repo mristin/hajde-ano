@@ -1,0 +1,83 @@
+{
+  "name": "test-es-165",
+  "description": "File note on disputed rent arrears for a room rented from a cleaning company, Reinigung, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Nota de archivo 03.06.2024 – llamada del Sr. Ruedi Gasser (Gasser Gebäudeservice GmbH): dice que el Sr. Óscar Villca dejó la pieza llena de basura y que debe CHF 1'150 de alquiler. Villca dice que pagó en efectivo al Sr. Gasser y que nunca recibió recibo. Pedir al cliente extractos bancarios y fotos de la pieza."
+  ],
+  "expected": [
+    {
+      "text": "03.06.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Ruedi Gasser",
+      "type": "PERSON"
+    },
+    {
+      "text": "Gasser Gebäudeservice GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Óscar Villca",
+      "type": "PERSON"
+    },
+    {
+      "text": "CHF 1'150",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Villca",
+      "type": "PERSON"
+    },
+    {
+      "text": "Gasser",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 16,
+        "end": 26,
+        "text": "03.06.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 45,
+        "end": 57,
+        "text": "Ruedi Gasser",
+        "type": "PERSON"
+      },
+      {
+        "start": 59,
+        "end": 85,
+        "text": "Gasser Gebäudeservice GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 104,
+        "end": 116,
+        "text": "Óscar Villca",
+        "type": "PERSON"
+      },
+      {
+        "start": 158,
+        "end": 167,
+        "text": "CHF 1'150",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 181,
+        "end": 187,
+        "text": "Villca",
+        "type": "PERSON"
+      },
+      {
+        "start": 221,
+        "end": 227,
+        "text": "Gasser",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

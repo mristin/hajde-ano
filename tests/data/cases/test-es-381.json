@@ -1,0 +1,145 @@
+{
+  "name": "test-es-381",
+  "description": "Crane operator with wrongly calculated early retirement contributions, Spanish e-mail to foundation, construction. Written by hand, all data is fictional.",
+  "documents": [
+    "Para: info@far-suisse.ch\nDe: m.cuadrado.leon@gmail.com\nFecha: 16.01.2025\nAsunto: cotizaciones jubilación anticipada – Mariano Cuadrado León\n\nEstimados señores:\n\nTrabajo como gruista desde 2006 en la construcción, los últimos ocho años en Kranbau Linth AG en Glarus. Nací el 23.05.1963. Mi empleador me dijo que no tengo derecho a la jubilación anticipada porque entre marzo de 2016 y junio de 2017 trabajé en una empresa de Liechtenstein, Vaduzer Bau Anstalt.\n\nMi número AVS es 756.2280.6619.04. Les pido que comprueben mis años de cotización y me digan si puedo jubilarme a los 62.\n\nSaludos cordiales,\nMariano Cuadrado León\nSchweizerhofstrasse 3, 8750 Glarus"
+  ],
+  "expected": [
+    {
+      "text": "info@far-suisse.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "m.cuadrado.leon@gmail.com",
+      "type": "EMAIL"
+    },
+    {
+      "text": "16.01.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Mariano Cuadrado León",
+      "type": "PERSON"
+    },
+    {
+      "text": "Kranbau Linth AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Glarus",
+      "type": "CITY"
+    },
+    {
+      "text": "23.05.1963",
+      "type": "DATE_OF_BIRTH"
+    },
+    {
+      "text": "Liechtenstein",
+      "type": "COUNTRY"
+    },
+    {
+      "text": "Vaduzer Bau Anstalt",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "756.2280.6619.04",
+      "type": "SOCIAL_SECURITY_NUMBER"
+    },
+    {
+      "text": "Schweizerhofstrasse 3",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "8750",
+      "type": "POSTAL_CODE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 6,
+        "end": 24,
+        "text": "info@far-suisse.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 29,
+        "end": 54,
+        "text": "m.cuadrado.leon@gmail.com",
+        "type": "EMAIL"
+      },
+      {
+        "start": 62,
+        "end": 72,
+        "text": "16.01.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 118,
+        "end": 139,
+        "text": "Mariano Cuadrado León",
+        "type": "PERSON"
+      },
+      {
+        "start": 238,
+        "end": 254,
+        "text": "Kranbau Linth AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 258,
+        "end": 264,
+        "text": "Glarus",
+        "type": "CITY"
+      },
+      {
+        "start": 274,
+        "end": 284,
+        "text": "23.05.1963",
+        "type": "DATE_OF_BIRTH"
+      },
+      {
+        "start": 424,
+        "end": 437,
+        "text": "Liechtenstein",
+        "type": "COUNTRY"
+      },
+      {
+        "start": 439,
+        "end": 458,
+        "text": "Vaduzer Bau Anstalt",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 478,
+        "end": 494,
+        "text": "756.2280.6619.04",
+        "type": "SOCIAL_SECURITY_NUMBER"
+      },
+      {
+        "start": 603,
+        "end": 624,
+        "text": "Mariano Cuadrado León",
+        "type": "PERSON"
+      },
+      {
+        "start": 625,
+        "end": 646,
+        "text": "Schweizerhofstrasse 3",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 648,
+        "end": 652,
+        "text": "8750",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 653,
+        "end": 659,
+        "text": "Glarus",
+        "type": "CITY"
+      }
+    ]
+  ]
+}

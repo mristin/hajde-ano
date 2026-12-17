@@ -1,0 +1,75 @@
+{
+  "name": "test-es-332",
+  "description": "Chat between au pair and her mother about leaving host family, domestic work, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "mamá: mija como te fue hoy con los niños\nAgustina: mal ma, la Sra. Hofstetter me grito porque el chiquito se cayo en el parque\nAgustina: y me dijo q me descuenta 50 francos por el pantalon roto 🙄\nmamá: eso no puede ser, llama a la agencia\nAgustina: ya le escribi a Lorena de Globetrotter Au-Pair, dice q mañana me llama\nmamá: cuidate mucho, te quiero"
+  ],
+  "expected": [
+    {
+      "text": "Agustina",
+      "type": "PERSON"
+    },
+    {
+      "text": "Hofstetter",
+      "type": "PERSON"
+    },
+    {
+      "text": "50 francos",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Lorena",
+      "type": "PERSON"
+    },
+    {
+      "text": "Globetrotter Au-Pair",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 41,
+        "end": 49,
+        "text": "Agustina",
+        "type": "PERSON"
+      },
+      {
+        "start": 67,
+        "end": 77,
+        "text": "Hofstetter",
+        "type": "PERSON"
+      },
+      {
+        "start": 127,
+        "end": 135,
+        "text": "Agustina",
+        "type": "PERSON"
+      },
+      {
+        "start": 162,
+        "end": 172,
+        "text": "50 francos",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 239,
+        "end": 247,
+        "text": "Agustina",
+        "type": "PERSON"
+      },
+      {
+        "start": 265,
+        "end": 271,
+        "text": "Lorena",
+        "type": "PERSON"
+      },
+      {
+        "start": 275,
+        "end": 295,
+        "text": "Globetrotter Au-Pair",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

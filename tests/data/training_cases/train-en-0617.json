@@ -1,0 +1,111 @@
+{
+  "name": "train-en-0617",
+  "description": "Chat of a restaurant owner couple recruiting a delivery driver off the books, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "Telegram, 3 Mar 2025\n\nSilvio Bernasconi: ciao Rui, we need someone for delivery evenings, Pizzeria da Silvio in Chiasso. 5pm to 11pm\nRui Almeida Sequeira: ok how much?\nSilvio Bernasconi: 18 per hour cash, you use your scooter, we pay petrol 5 francs per night\nRui Almeida Sequeira: and contract? i need it for my permit renewal\nSilvio Bernasconi: my wife Graziella does the papers, later. start friday ok?"
+  ],
+  "expected": [
+    {
+      "text": "3 Mar 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Silvio Bernasconi",
+      "type": "PERSON"
+    },
+    {
+      "text": "Rui",
+      "type": "PERSON"
+    },
+    {
+      "text": "Pizzeria da Silvio",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Chiasso",
+      "type": "CITY"
+    },
+    {
+      "text": "Rui Almeida Sequeira",
+      "type": "PERSON"
+    },
+    {
+      "text": "5 francs",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Graziella",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 10,
+        "end": 20,
+        "text": "3 Mar 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 22,
+        "end": 39,
+        "text": "Silvio Bernasconi",
+        "type": "PERSON"
+      },
+      {
+        "start": 46,
+        "end": 49,
+        "text": "Rui",
+        "type": "PERSON"
+      },
+      {
+        "start": 90,
+        "end": 108,
+        "text": "Pizzeria da Silvio",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 112,
+        "end": 119,
+        "text": "Chiasso",
+        "type": "CITY"
+      },
+      {
+        "start": 133,
+        "end": 153,
+        "text": "Rui Almeida Sequeira",
+        "type": "PERSON"
+      },
+      {
+        "start": 168,
+        "end": 185,
+        "text": "Silvio Bernasconi",
+        "type": "PERSON"
+      },
+      {
+        "start": 241,
+        "end": 249,
+        "text": "5 francs",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 260,
+        "end": 280,
+        "text": "Rui Almeida Sequeira",
+        "type": "PERSON"
+      },
+      {
+        "start": 328,
+        "end": 345,
+        "text": "Silvio Bernasconi",
+        "type": "PERSON"
+      },
+      {
+        "start": 355,
+        "end": 364,
+        "text": "Graziella",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

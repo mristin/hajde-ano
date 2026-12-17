@@ -1,0 +1,109 @@
+{
+  "name": "test-es-241",
+  "description": "Bakery delivery driver with repeated sick notes, warning letter, advice in Spanish, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "Resumen de la consulta del 29.04.2025 – Unia Seeland – oficina de Lyss\n\nEl Sr. Germán Ocampo Villalba, argentino, repartidor de la panadería industrial Seeland Beck AG en Lyss, ha recibido una amonestación escrita del 22.04.2025 por «ausencias reiteradas». Desde enero ha tenido tres bajas cortas por migraña, siempre con certificado médico. El jefe de logística, Sr. Adrian Moser-Kohler, exige ahora un certificado desde el primer día y una visita al médico de confianza de la empresa.\n\nRespuesta: el empleador puede pedir certificado desde el primer día si lo comunica con antelación; también puede pedir un examen por un médico de confianza, pagado por la empresa. La amonestación por bajas justificadas no tiene fundamento. Redactamos una toma de posición para el expediente personal.\n\nContacto: 079 266 81 40"
+  ],
+  "expected": [
+    {
+      "text": "29.04.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Unia Seeland",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Germán Ocampo Villalba",
+      "type": "PERSON"
+    },
+    {
+      "text": "argentino",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Seeland Beck AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Lyss",
+      "type": "CITY"
+    },
+    {
+      "text": "22.04.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Adrian Moser-Kohler",
+      "type": "PERSON"
+    },
+    {
+      "text": "079 266 81 40",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 27,
+        "end": 37,
+        "text": "29.04.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 40,
+        "end": 52,
+        "text": "Unia Seeland",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 66,
+        "end": 70,
+        "text": "Lyss",
+        "type": "CITY"
+      },
+      {
+        "start": 79,
+        "end": 101,
+        "text": "Germán Ocampo Villalba",
+        "type": "PERSON"
+      },
+      {
+        "start": 103,
+        "end": 112,
+        "text": "argentino",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 152,
+        "end": 167,
+        "text": "Seeland Beck AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 171,
+        "end": 175,
+        "text": "Lyss",
+        "type": "CITY"
+      },
+      {
+        "start": 218,
+        "end": 228,
+        "text": "22.04.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 368,
+        "end": 387,
+        "text": "Adrian Moser-Kohler",
+        "type": "PERSON"
+      },
+      {
+        "start": 800,
+        "end": 813,
+        "text": "079 266 81 40",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

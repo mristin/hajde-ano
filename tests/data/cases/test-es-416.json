@@ -1,0 +1,180 @@
+{
+  "name": "test-es-416",
+  "description": "Disability insurance application help and employer reply, cleaning, Spanish, two documents. Written by hand, all data is fictional.",
+  "documents": [
+    "Nota de asesoría – Pro Infirmis Zürich, 19.09.2024\n\nLa Sra. Rocío Benavente Palau, española, 54 años, limpiadora desde 2009 en Putzteufel Reinigungs AG, sufre una hernia discal desde finales de 2023. Está de baja al 100 % desde el 05.02.2024. El seguro de indemnización diaria terminará sus pagos el 04.02.2026.\n\nHoy presentamos la solicitud a la IV-Stelle des Kantons Zürich (Sozialversicherungsanstalt Zürich). Número AVS: 756.3381.5074.29. El empleador debe rellenar el cuestionario del empleador. Pedimos a la Sra. Benavente que nos traiga los informes del Dr. Kurath.",
+    "Sehr geehrte Damen und Herren\n\nWir bestätigen, dass Frau Benavente seit dem 05.02.2024 arbeitsunfähig ist. Eine Weiterbeschäftigung mit leichteren Arbeiten ist in unserem Betrieb leider nicht möglich. Der Fragebogen wurde am 30.09.2024 an die Sozialversicherungsanstalt Zürich gesandt.\n\nFreundliche Grüsse\nPutzteufel Reinigungs AG\nDaniel Oberholzer, Personalleiter"
+  ],
+  "expected": [
+    {
+      "text": "Pro Infirmis Zürich",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "19.09.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Rocío Benavente Palau",
+      "type": "PERSON"
+    },
+    {
+      "text": "española",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Putzteufel Reinigungs AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "05.02.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "04.02.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "IV-Stelle des Kantons Zürich",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "Sozialversicherungsanstalt Zürich",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "756.3381.5074.29",
+      "type": "SOCIAL_SECURITY_NUMBER"
+    },
+    {
+      "text": "Benavente",
+      "type": "PERSON"
+    },
+    {
+      "text": "Kurath",
+      "type": "PERSON"
+    },
+    {
+      "text": "30.09.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Daniel Oberholzer",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 19,
+        "end": 38,
+        "text": "Pro Infirmis Zürich",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 40,
+        "end": 50,
+        "text": "19.09.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 60,
+        "end": 81,
+        "text": "Rocío Benavente Palau",
+        "type": "PERSON"
+      },
+      {
+        "start": 83,
+        "end": 91,
+        "text": "española",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 127,
+        "end": 151,
+        "text": "Putzteufel Reinigungs AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 231,
+        "end": 241,
+        "text": "05.02.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 300,
+        "end": 310,
+        "text": "04.02.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 347,
+        "end": 375,
+        "text": "IV-Stelle des Kantons Zürich",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 377,
+        "end": 410,
+        "text": "Sozialversicherungsanstalt Zürich",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 425,
+        "end": 441,
+        "text": "756.3381.5074.29",
+        "type": "SOCIAL_SECURITY_NUMBER"
+      },
+      {
+        "start": 519,
+        "end": 528,
+        "text": "Benavente",
+        "type": "PERSON"
+      },
+      {
+        "start": 565,
+        "end": 571,
+        "text": "Kurath",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 57,
+        "end": 66,
+        "text": "Benavente",
+        "type": "PERSON"
+      },
+      {
+        "start": 76,
+        "end": 86,
+        "text": "05.02.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 225,
+        "end": 235,
+        "text": "30.09.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 243,
+        "end": 276,
+        "text": "Sozialversicherungsanstalt Zürich",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 306,
+        "end": 330,
+        "text": "Putzteufel Reinigungs AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 331,
+        "end": 348,
+        "text": "Daniel Oberholzer",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

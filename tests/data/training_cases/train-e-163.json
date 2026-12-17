@@ -1,0 +1,53 @@
+{
+  "name": "train-e-163",
+  "description": "Warehouse clerk still without a work reference months after leaving, two-sentence note, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "Frau Corinne Hänggi wartet seit ihrem Austritt am 31. August 2025 auf ihr Arbeitszeugnis von der Jura Logistik Delsberg AG. Ihr ehemaliger Chef, Herr Marc Schaller, hat ihr am Telefon gesagt, er habe «Wichtigeres zu tun»."
+  ],
+  "expected": [
+    {
+      "text": "Corinne Hänggi",
+      "type": "PERSON"
+    },
+    {
+      "text": "31. August 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Jura Logistik Delsberg AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Marc Schaller",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 5,
+        "end": 19,
+        "text": "Corinne Hänggi",
+        "type": "PERSON"
+      },
+      {
+        "start": 50,
+        "end": 65,
+        "text": "31. August 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 97,
+        "end": 122,
+        "text": "Jura Logistik Delsberg AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 150,
+        "end": 163,
+        "text": "Marc Schaller",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

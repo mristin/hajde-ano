@@ -1,0 +1,63 @@
+{
+  "name": "test-e-020",
+  "description": "Short SMS about wages paid only in cash, Reinigung. Written by hand, all data is fictional.",
+  "documents": [
+    "SMS an 079 300 15 15 (Gewerkschaft), 2.2.26, 06:48:\nGuten morgen. Ich Mustafa Al-Rubaie. Chef von Blitzblank Reinigungen Sargans gibt lohn immer bar in kuvert, kein zettel, Januar nur 1900. Brauche zettel für migrationsamt. Bitte anrufen nach 15 uhr."
+  ],
+  "expected": [
+    {
+      "text": "079 300 15 15",
+      "type": "PHONE"
+    },
+    {
+      "text": "2.2.26",
+      "type": "DATE"
+    },
+    {
+      "text": "Mustafa Al-Rubaie",
+      "type": "PERSON"
+    },
+    {
+      "text": "Blitzblank Reinigungen",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Sargans",
+      "type": "CITY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 7,
+        "end": 20,
+        "text": "079 300 15 15",
+        "type": "PHONE"
+      },
+      {
+        "start": 37,
+        "end": 43,
+        "text": "2.2.26",
+        "type": "DATE"
+      },
+      {
+        "start": 70,
+        "end": 87,
+        "text": "Mustafa Al-Rubaie",
+        "type": "PERSON"
+      },
+      {
+        "start": 98,
+        "end": 120,
+        "text": "Blitzblank Reinigungen",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 121,
+        "end": 128,
+        "text": "Sargans",
+        "type": "CITY"
+      }
+    ]
+  ]
+}

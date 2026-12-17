@@ -1,0 +1,194 @@
+{
+  "name": "test-e-104",
+  "description": "Daily sickness allowance insurer confirms the employer never reported a waitress's illness, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "Allianz Suisse, Kollektiv-Krankentaggeld\nBrief an Frau Rosmary Quintero Belisario, Mellingerstrasse 77, 5400 Baden\n\nVertrag Nr. KTG-2219.664 / Versicherungsnehmerin: Trattoria Limmatbogen GmbH\n\nBaden, 20. Oktober 2026\n\nSehr geehrte Frau Quintero\n\nWir bestätigen Ihnen auf Ihre Anfrage vom 14. Oktober 2026, dass uns bisher keine Krankmeldung für Sie vorliegt. Die Versicherungsnehmerin hat die Pflicht, Arbeitsunfähigkeiten innert 30 Tagen zu melden. Wir haben die Trattoria Limmatbogen GmbH heute angeschrieben. Sofern die Arbeitsunfähigkeit ab 1. August 2026 ärztlich belegt ist, wird die Wartefrist von 30 Tagen ab diesem Datum gerechnet.\n\nFreundliche Grüsse\nLeistungsdienst KTG, Nadja Inderbitzin",
+    "Notiz Unia Aargau: Frau Quintero (Venezolanerin, Servicemitarbeiterin) hat seit August keinen Lohn mehr erhalten. Der Wirt, Herr Pasquale Ferrigno, behauptete, „die Versicherung zahle direkt“. Jetzt ist klar, dass er nie gemeldet hat. Forderung: Lohnfortzahlung durch den Arbeitgeber bis zur Leistung der Versicherung, rund CHF 3'600.– pro Monat."
+  ],
+  "expected": [
+    {
+      "text": "Allianz Suisse",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Rosmary Quintero Belisario",
+      "type": "PERSON"
+    },
+    {
+      "text": "Mellingerstrasse 77",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "5400",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Baden",
+      "type": "CITY"
+    },
+    {
+      "text": "KTG-2219.664",
+      "type": "CUSTOMER_NUMBER"
+    },
+    {
+      "text": "Trattoria Limmatbogen GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "20. Oktober 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Quintero",
+      "type": "PERSON"
+    },
+    {
+      "text": "14. Oktober 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "1. August 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Nadja Inderbitzin",
+      "type": "PERSON"
+    },
+    {
+      "text": "Unia Aargau",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Venezolanerin",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Pasquale Ferrigno",
+      "type": "PERSON"
+    },
+    {
+      "text": "CHF 3'600.–",
+      "type": "AMOUNT"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 14,
+        "text": "Allianz Suisse",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 55,
+        "end": 81,
+        "text": "Rosmary Quintero Belisario",
+        "type": "PERSON"
+      },
+      {
+        "start": 83,
+        "end": 102,
+        "text": "Mellingerstrasse 77",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 104,
+        "end": 108,
+        "text": "5400",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 109,
+        "end": 114,
+        "text": "Baden",
+        "type": "CITY"
+      },
+      {
+        "start": 128,
+        "end": 140,
+        "text": "KTG-2219.664",
+        "type": "CUSTOMER_NUMBER"
+      },
+      {
+        "start": 166,
+        "end": 192,
+        "text": "Trattoria Limmatbogen GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 194,
+        "end": 199,
+        "text": "Baden",
+        "type": "CITY"
+      },
+      {
+        "start": 201,
+        "end": 217,
+        "text": "20. Oktober 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 237,
+        "end": 245,
+        "text": "Quintero",
+        "type": "PERSON"
+      },
+      {
+        "start": 289,
+        "end": 305,
+        "text": "14. Oktober 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 465,
+        "end": 491,
+        "text": "Trattoria Limmatbogen GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 546,
+        "end": 560,
+        "text": "1. August 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 683,
+        "end": 700,
+        "text": "Nadja Inderbitzin",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 6,
+        "end": 17,
+        "text": "Unia Aargau",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 24,
+        "end": 32,
+        "text": "Quintero",
+        "type": "PERSON"
+      },
+      {
+        "start": 34,
+        "end": 47,
+        "text": "Venezolanerin",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 129,
+        "end": 146,
+        "text": "Pasquale Ferrigno",
+        "type": "PERSON"
+      },
+      {
+        "start": 324,
+        "end": 335,
+        "text": "CHF 3'600.–",
+        "type": "AMOUNT"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,127 @@
+{
+  "name": "train-en-0142",
+  "description": "Chat in a group of food delivery riders about an account deactivation, Logistik, couriers, imperfect English. Written by hand, all data is fictional.",
+  "documents": [
+    "Riders Lausanne 🚲\n\nRahim: guys my account deactivated since yesterday, no reason\nThiago: same happen to Joãozinho last month. app say 'fraud' but he never do nothing\nRahim: i have 600 francs not paid from last week in the app\nŞeyma: write to support@roulerapide.ch and also go Unia in Lausanne, rue Pichard. they help Joãozinho\nThiago: yes ask for Mme Cuendet"
+  ],
+  "expected": [
+    {
+      "text": "Lausanne",
+      "type": "CITY"
+    },
+    {
+      "text": "Rahim",
+      "type": "PERSON"
+    },
+    {
+      "text": "Thiago",
+      "type": "PERSON"
+    },
+    {
+      "text": "Joãozinho",
+      "type": "PERSON"
+    },
+    {
+      "text": "600 francs",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Şeyma",
+      "type": "PERSON"
+    },
+    {
+      "text": "support@roulerapide.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "Unia",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Cuendet",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 7,
+        "end": 15,
+        "text": "Lausanne",
+        "type": "CITY"
+      },
+      {
+        "start": 19,
+        "end": 24,
+        "text": "Rahim",
+        "type": "PERSON"
+      },
+      {
+        "start": 81,
+        "end": 87,
+        "text": "Thiago",
+        "type": "PERSON"
+      },
+      {
+        "start": 104,
+        "end": 113,
+        "text": "Joãozinho",
+        "type": "PERSON"
+      },
+      {
+        "start": 166,
+        "end": 171,
+        "text": "Rahim",
+        "type": "PERSON"
+      },
+      {
+        "start": 180,
+        "end": 190,
+        "text": "600 francs",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 226,
+        "end": 231,
+        "text": "Şeyma",
+        "type": "PERSON"
+      },
+      {
+        "start": 242,
+        "end": 264,
+        "text": "support@roulerapide.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 277,
+        "end": 281,
+        "text": "Unia",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 285,
+        "end": 293,
+        "text": "Lausanne",
+        "type": "CITY"
+      },
+      {
+        "start": 318,
+        "end": 327,
+        "text": "Joãozinho",
+        "type": "PERSON"
+      },
+      {
+        "start": 328,
+        "end": 334,
+        "text": "Thiago",
+        "type": "PERSON"
+      },
+      {
+        "start": 352,
+        "end": 359,
+        "text": "Cuendet",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

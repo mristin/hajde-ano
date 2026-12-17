@@ -1,0 +1,83 @@
+{
+  "name": "train-k-032",
+  "description": "Threatening SMS from dispatcher doubting a driver's sick note, French, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "SMS reçu le 12.12.2025 à 19h04 (numéro 079 401 66 23), transmis par M. Fabio Lourenço Matias, chauffeur-livreur chez Roulex Distribution SA:\n\n«Salut Fabio, ton certificat ça va pas, ton médecin c'est un copain. Lundi tu es au dépôt à Crissier à 5h ou tu prends tes affaires. Steve»"
+  ],
+  "expected": [
+    {
+      "text": "12.12.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "079 401 66 23",
+      "type": "PHONE"
+    },
+    {
+      "text": "Fabio Lourenço Matias",
+      "type": "PERSON"
+    },
+    {
+      "text": "Roulex Distribution SA",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Fabio",
+      "type": "PERSON"
+    },
+    {
+      "text": "Crissier",
+      "type": "CITY"
+    },
+    {
+      "text": "Steve",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 12,
+        "end": 22,
+        "text": "12.12.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 39,
+        "end": 52,
+        "text": "079 401 66 23",
+        "type": "PHONE"
+      },
+      {
+        "start": 71,
+        "end": 92,
+        "text": "Fabio Lourenço Matias",
+        "type": "PERSON"
+      },
+      {
+        "start": 117,
+        "end": 139,
+        "text": "Roulex Distribution SA",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 149,
+        "end": 154,
+        "text": "Fabio",
+        "type": "PERSON"
+      },
+      {
+        "start": 234,
+        "end": 242,
+        "text": "Crissier",
+        "type": "CITY"
+      },
+      {
+        "start": 275,
+        "end": 280,
+        "text": "Steve",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

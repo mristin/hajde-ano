@@ -1,0 +1,167 @@
+{
+  "name": "test-c-101",
+  "description": "Overtime and missing rest days to be settled only at season end, Gastro, Saas-Fee. Written by hand, all data is fictional.",
+  "documents": [
+    "Herr Frei, ich habe nochmal meine Stunden gezählt. Vom 15. Dezember bis 31. Januar habe ich 312 Stunden gearbeitet, der Vertrag sagt 42 pro Woche, das sind etwa 282. Also 30 Überstunden. Und vier Wochen lang hatte ich nur 1 Tag frei statt 2. Bitte bezahlen Sie das oder geben Sie mir die Freitage, bevor die Saison fertig ist. Joaquín",
+    "Joaquín, Überstunden werden am Saisonende verrechnet, wie jedes Jahr. Freie Tage gibt es im April, wenn weniger los ist.\nGruss Urs Frei, Hotel Lärchenwald",
+    "Notiz, 4.2.2026: Joaquín Moreno Pradas, Spanier aus Granada, Kellner im Hotel Lärchenwald in Saas-Fee, Arbeitgeberin Lärchenwald Hotel AG. Fehlende Ruhetage müssen nachgewährt werden, solange der Vertrag läuft. Saisonende und Vertragsende am 19.4.2026: Wenn bis dahin nicht kompensiert, sind Überstunden und Ruhetage auszuzahlen. Joaquín führt seine Stundenliste weiter."
+  ],
+  "expected": [
+    {
+      "text": "Frei",
+      "type": "PERSON"
+    },
+    {
+      "text": "15. Dezember",
+      "type": "DATE"
+    },
+    {
+      "text": "31. Januar",
+      "type": "DATE"
+    },
+    {
+      "text": "Joaquín",
+      "type": "PERSON"
+    },
+    {
+      "text": "Urs Frei",
+      "type": "PERSON"
+    },
+    {
+      "text": "Hotel Lärchenwald",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "4.2.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Joaquín Moreno Pradas",
+      "type": "PERSON"
+    },
+    {
+      "text": "Spanier",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Granada",
+      "type": "CITY"
+    },
+    {
+      "text": "Saas-Fee",
+      "type": "CITY"
+    },
+    {
+      "text": "Lärchenwald Hotel AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "19.4.2026",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 5,
+        "end": 9,
+        "text": "Frei",
+        "type": "PERSON"
+      },
+      {
+        "start": 55,
+        "end": 67,
+        "text": "15. Dezember",
+        "type": "DATE"
+      },
+      {
+        "start": 72,
+        "end": 82,
+        "text": "31. Januar",
+        "type": "DATE"
+      },
+      {
+        "start": 327,
+        "end": 334,
+        "text": "Joaquín",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 0,
+        "end": 7,
+        "text": "Joaquín",
+        "type": "PERSON"
+      },
+      {
+        "start": 127,
+        "end": 135,
+        "text": "Urs Frei",
+        "type": "PERSON"
+      },
+      {
+        "start": 137,
+        "end": 154,
+        "text": "Hotel Lärchenwald",
+        "type": "ORGANIZATION"
+      }
+    ],
+    [
+      {
+        "start": 7,
+        "end": 15,
+        "text": "4.2.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 17,
+        "end": 38,
+        "text": "Joaquín Moreno Pradas",
+        "type": "PERSON"
+      },
+      {
+        "start": 40,
+        "end": 47,
+        "text": "Spanier",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 52,
+        "end": 59,
+        "text": "Granada",
+        "type": "CITY"
+      },
+      {
+        "start": 72,
+        "end": 89,
+        "text": "Hotel Lärchenwald",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 93,
+        "end": 101,
+        "text": "Saas-Fee",
+        "type": "CITY"
+      },
+      {
+        "start": 117,
+        "end": 137,
+        "text": "Lärchenwald Hotel AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 242,
+        "end": 251,
+        "text": "19.4.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 330,
+        "end": 337,
+        "text": "Joaquín",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "name": "test-es-145",
+  "description": "One-line SMS confirming appointment, Spanish, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "Confirmado Sra. Brunner: lunes 2 de junio a las 10h en la oficina de Olten. Llevo el contrato de Logistikzentrum Dulliken. – Nicanor"
+  ],
+  "expected": [
+    {
+      "text": "Brunner",
+      "type": "PERSON"
+    },
+    {
+      "text": "2 de junio",
+      "type": "DATE"
+    },
+    {
+      "text": "Olten",
+      "type": "CITY"
+    },
+    {
+      "text": "Logistikzentrum Dulliken",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Nicanor",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 16,
+        "end": 23,
+        "text": "Brunner",
+        "type": "PERSON"
+      },
+      {
+        "start": 31,
+        "end": 41,
+        "text": "2 de junio",
+        "type": "DATE"
+      },
+      {
+        "start": 69,
+        "end": 74,
+        "text": "Olten",
+        "type": "CITY"
+      },
+      {
+        "start": 97,
+        "end": 121,
+        "text": "Logistikzentrum Dulliken",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 125,
+        "end": 132,
+        "text": "Nicanor",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

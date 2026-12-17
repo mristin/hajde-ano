@@ -1,0 +1,93 @@
+{
+  "name": "train-c-199-ch",
+  "description": "Wife asks on behalf of a long-distance truck driver who receives no expenses for nights in the cab, Logistik. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "Guten Tag, mein Mann Gelu Barbulescu fährt LKW für die Simplon Transit AG in Naters, oft nach Italien. Er schläft 3 bis 4 Nächte pro Woche in der Kabine und bekommt keine Spesen, nur CHF 4'900 Lohn. Der Chef, Herr Raoul Eggel, sagt, Spesen sind «im Lohn drin», aber im Vertrag steht nichts davon. Wir wohnen in Brig. Bitte können Sie uns sagen, was er verlangen kann?\nMit Dank, Mihaela Barbulescu"
+  ],
+  "expected": [
+    {
+      "text": "Gelu Barbulescu",
+      "type": "PERSON"
+    },
+    {
+      "text": "Simplon Transit AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Naters",
+      "type": "CITY"
+    },
+    {
+      "text": "Italien",
+      "type": "COUNTRY"
+    },
+    {
+      "text": "CHF 4'900",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Raoul Eggel",
+      "type": "PERSON"
+    },
+    {
+      "text": "Brig",
+      "type": "CITY"
+    },
+    {
+      "text": "Mihaela Barbulescu",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 21,
+        "end": 36,
+        "text": "Gelu Barbulescu",
+        "type": "PERSON"
+      },
+      {
+        "start": 55,
+        "end": 73,
+        "text": "Simplon Transit AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 77,
+        "end": 83,
+        "text": "Naters",
+        "type": "CITY"
+      },
+      {
+        "start": 94,
+        "end": 101,
+        "text": "Italien",
+        "type": "COUNTRY"
+      },
+      {
+        "start": 183,
+        "end": 192,
+        "text": "CHF 4'900",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 214,
+        "end": 225,
+        "text": "Raoul Eggel",
+        "type": "PERSON"
+      },
+      {
+        "start": 311,
+        "end": 315,
+        "text": "Brig",
+        "type": "CITY"
+      },
+      {
+        "start": 378,
+        "end": 396,
+        "text": "Mihaela Barbulescu",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

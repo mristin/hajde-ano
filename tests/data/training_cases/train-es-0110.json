@@ -1,0 +1,103 @@
+{
+  "name": "train-es-0110",
+  "description": "File note on a debt collection against a parcel subcontractor driver, Logistik, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Nota de expediente BE-2025-0142, 08.01.2025\n\nLa Sra. Rocío Manzanares trae una orden de pago de la Betreibungsamt Bern-Mittelland, procedimiento n.º 31024587, por CHF 4'210.65. Acreedor: Leasing Fahrzeugpark AG, por las cuotas de la furgoneta que tenía que alquilar para trabajar como subcontratista de Expressgut Swiss GmbH. Dice que nunca fue independiente: tenía horario fijo, rutas asignadas y uniforme de la empresa.\n\nPlazo de oposición: 10 días desde la notificación del 06.01.2025. Hacemos la oposición hoy por escrito. Revisar si hay relación laboral encubierta y reclamar contribuciones AVS."
+  ],
+  "expected": [
+    {
+      "text": "BE-2025-0142",
+      "type": "CASE_NUMBER"
+    },
+    {
+      "text": "08.01.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Rocío Manzanares",
+      "type": "PERSON"
+    },
+    {
+      "text": "Betreibungsamt Bern-Mittelland",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "31024587",
+      "type": "DEBT_COLLECTION_REF"
+    },
+    {
+      "text": "CHF 4'210.65",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Leasing Fahrzeugpark AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Expressgut Swiss GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "06.01.2025",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 19,
+        "end": 31,
+        "text": "BE-2025-0142",
+        "type": "CASE_NUMBER"
+      },
+      {
+        "start": 33,
+        "end": 43,
+        "text": "08.01.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 53,
+        "end": 69,
+        "text": "Rocío Manzanares",
+        "type": "PERSON"
+      },
+      {
+        "start": 99,
+        "end": 129,
+        "text": "Betreibungsamt Bern-Mittelland",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 149,
+        "end": 157,
+        "text": "31024587",
+        "type": "DEBT_COLLECTION_REF"
+      },
+      {
+        "start": 163,
+        "end": 175,
+        "text": "CHF 4'210.65",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 187,
+        "end": 210,
+        "text": "Leasing Fahrzeugpark AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 303,
+        "end": 324,
+        "text": "Expressgut Swiss GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 477,
+        "end": 487,
+        "text": "06.01.2025",
+        "type": "DATE"
+      }
+    ]
+  ]
+}

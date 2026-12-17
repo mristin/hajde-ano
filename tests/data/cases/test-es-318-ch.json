@@ -1,0 +1,83 @@
+{
+  "name": "test-es-318-ch",
+  "description": "Debt collection against former nanny for alleged damage, domestic work and debt collection, Spanish. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "Hola Sr. Contreras, le mando foto del papel que me llegó. Dice Zahlungsbefehl, Betreibungsamt Winterthur, Betreibung Nr. 24-031876, por CHF 1'480.– de la señora Dominique Seiler, donde yo era niñera hasta el 31.08.2024. Ella dice que rompí una lámpara de diseño, pero no es verdad, se cayó cuando el niño jugaba. Que hago? Tengo 10 dias? Saludos, Wendy Lizbeth Chacon"
+  ],
+  "expected": [
+    {
+      "text": "Contreras",
+      "type": "PERSON"
+    },
+    {
+      "text": "Betreibungsamt Winterthur",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "24-031876",
+      "type": "DEBT_COLLECTION_REF"
+    },
+    {
+      "text": "CHF 1'480.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Dominique Seiler",
+      "type": "PERSON"
+    },
+    {
+      "text": "31.08.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Wendy Lizbeth Chacon",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 9,
+        "end": 18,
+        "text": "Contreras",
+        "type": "PERSON"
+      },
+      {
+        "start": 79,
+        "end": 104,
+        "text": "Betreibungsamt Winterthur",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 121,
+        "end": 130,
+        "text": "24-031876",
+        "type": "DEBT_COLLECTION_REF"
+      },
+      {
+        "start": 136,
+        "end": 147,
+        "text": "CHF 1'480.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 161,
+        "end": 177,
+        "text": "Dominique Seiler",
+        "type": "PERSON"
+      },
+      {
+        "start": 208,
+        "end": 218,
+        "text": "31.08.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 347,
+        "end": 367,
+        "text": "Wendy Lizbeth Chacon",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

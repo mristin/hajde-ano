@@ -1,0 +1,63 @@
+{
+  "name": "train-es-0479",
+  "description": "Short thank-you message after payment agreed at conciliation, Gastro, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Hola Martina! Te cuento que hoy por fin me llegaron los 2'750 francos de Gasthaus Surenenhof Engelberg, lo que acordamos en la conciliación del 14 de octubre. Mil gracias por todo. Un abrazo, Begoña"
+  ],
+  "expected": [
+    {
+      "text": "Martina",
+      "type": "PERSON"
+    },
+    {
+      "text": "2'750 francos",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Gasthaus Surenenhof Engelberg",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "14 de octubre",
+      "type": "DATE"
+    },
+    {
+      "text": "Begoña",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 5,
+        "end": 12,
+        "text": "Martina",
+        "type": "PERSON"
+      },
+      {
+        "start": 56,
+        "end": 69,
+        "text": "2'750 francos",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 73,
+        "end": 102,
+        "text": "Gasthaus Surenenhof Engelberg",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 144,
+        "end": 157,
+        "text": "14 de octubre",
+        "type": "DATE"
+      },
+      {
+        "start": 192,
+        "end": 198,
+        "text": "Begoña",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "name": "train-es-0440",
+  "description": "Agency e-mail announcing end of mission and worker's reply about notice period, cleaning, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "De: dispo@sauberjob.ch\nPara: elvia.cayambe@bluewin.ch\nFecha: 19.02.2025\n\nEstimada Sra. Cayambe, le informamos que su misión en el Kantonsspital Liestal termina mañana, 20.02.2025. Gracias por su trabajo. Saludos, Equipo Sauberjob AG",
+    "De: elvia.cayambe@bluewin.ch\nPara: dispo@sauberjob.ch\n\nBuenas tardes, trabajo con ustedes desde agosto, más de seis meses seguidos. Según el contrato el preaviso es de 7 días. Por favor páguenme hasta el 26.02.2025. Elvia Cayambe"
+  ],
+  "expected": [
+    {
+      "text": "dispo@sauberjob.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "elvia.cayambe@bluewin.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "19.02.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Cayambe",
+      "type": "PERSON"
+    },
+    {
+      "text": "Kantonsspital Liestal",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "20.02.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Sauberjob AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "26.02.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Elvia Cayambe",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 4,
+        "end": 22,
+        "text": "dispo@sauberjob.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 29,
+        "end": 53,
+        "text": "elvia.cayambe@bluewin.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 61,
+        "end": 71,
+        "text": "19.02.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 87,
+        "end": 94,
+        "text": "Cayambe",
+        "type": "PERSON"
+      },
+      {
+        "start": 130,
+        "end": 151,
+        "text": "Kantonsspital Liestal",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 168,
+        "end": 178,
+        "text": "20.02.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 220,
+        "end": 232,
+        "text": "Sauberjob AG",
+        "type": "ORGANIZATION"
+      }
+    ],
+    [
+      {
+        "start": 4,
+        "end": 28,
+        "text": "elvia.cayambe@bluewin.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 35,
+        "end": 53,
+        "text": "dispo@sauberjob.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 204,
+        "end": 214,
+        "text": "26.02.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 216,
+        "end": 229,
+        "text": "Elvia Cayambe",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

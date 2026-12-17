@@ -1,0 +1,176 @@
+{
+  "name": "train-m-177",
+  "description": "Warehouse worker asks to have sick days during holidays rebooked, e-mail and HR reply, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "Von: bogdan.lazar77@bluewin.ch\nAn: claudia.wirz@gaeupark-kommissionierung.ch\nDatum: 04.08.2025\nBetreff: Ferien und Krankheit\n\nGuten Tag Frau Wirz\n\nIch war vom 7.7. bis 25.7. in Ferien in Rumänien. Am 10.7. bin ich krank geworden, hohes Fieber, ich war im Spital in Cluj. Das Arztzeugnis bis 18.7. lege ich bei (mit Übersetzung). Bitte buchen Sie diese Tage nicht als Ferien.\n\nFreundliche Grüsse\nBogdan Lazăr, Kommissionierer, Personal-Nr. 40817",
+    "Guten Tag Herr Lazăr\n\nDanke für das Zeugnis. Wir schreiben Ihnen 7 Ferientage gut. Für die Zukunft: Bitte melden Sie eine Krankheit während der Ferien sofort telefonisch, nicht erst nach der Rückkehr.\n\nFreundliche Grüsse\nClaudia Wirz\nHR, Gäupark Kommissionierung AG, Härkingen"
+  ],
+  "expected": [
+    {
+      "text": "bogdan.lazar77@bluewin.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "claudia.wirz@gaeupark-kommissionierung.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "04.08.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Wirz",
+      "type": "PERSON"
+    },
+    {
+      "text": "7.7.",
+      "type": "DATE"
+    },
+    {
+      "text": "25.7.",
+      "type": "DATE"
+    },
+    {
+      "text": "Rumänien",
+      "type": "COUNTRY"
+    },
+    {
+      "text": "10.7.",
+      "type": "DATE"
+    },
+    {
+      "text": "Cluj",
+      "type": "CITY"
+    },
+    {
+      "text": "18.7.",
+      "type": "DATE"
+    },
+    {
+      "text": "Bogdan Lazăr",
+      "type": "PERSON"
+    },
+    {
+      "text": "40817",
+      "type": "CUSTOMER_NUMBER"
+    },
+    {
+      "text": "Lazăr",
+      "type": "PERSON"
+    },
+    {
+      "text": "Claudia Wirz",
+      "type": "PERSON"
+    },
+    {
+      "text": "Gäupark Kommissionierung AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Härkingen",
+      "type": "CITY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 5,
+        "end": 30,
+        "text": "bogdan.lazar77@bluewin.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 35,
+        "end": 76,
+        "text": "claudia.wirz@gaeupark-kommissionierung.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 84,
+        "end": 94,
+        "text": "04.08.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 141,
+        "end": 145,
+        "text": "Wirz",
+        "type": "PERSON"
+      },
+      {
+        "start": 159,
+        "end": 163,
+        "text": "7.7.",
+        "type": "DATE"
+      },
+      {
+        "start": 168,
+        "end": 173,
+        "text": "25.7.",
+        "type": "DATE"
+      },
+      {
+        "start": 187,
+        "end": 195,
+        "text": "Rumänien",
+        "type": "COUNTRY"
+      },
+      {
+        "start": 200,
+        "end": 205,
+        "text": "10.7.",
+        "type": "DATE"
+      },
+      {
+        "start": 265,
+        "end": 269,
+        "text": "Cluj",
+        "type": "CITY"
+      },
+      {
+        "start": 291,
+        "end": 296,
+        "text": "18.7.",
+        "type": "DATE"
+      },
+      {
+        "start": 395,
+        "end": 407,
+        "text": "Bogdan Lazăr",
+        "type": "PERSON"
+      },
+      {
+        "start": 439,
+        "end": 444,
+        "text": "40817",
+        "type": "CUSTOMER_NUMBER"
+      }
+    ],
+    [
+      {
+        "start": 15,
+        "end": 20,
+        "text": "Lazăr",
+        "type": "PERSON"
+      },
+      {
+        "start": 221,
+        "end": 233,
+        "text": "Claudia Wirz",
+        "type": "PERSON"
+      },
+      {
+        "start": 238,
+        "end": 265,
+        "text": "Gäupark Kommissionierung AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 267,
+        "end": 276,
+        "text": "Härkingen",
+        "type": "CITY"
+      }
+    ]
+  ]
+}

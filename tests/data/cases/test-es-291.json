@@ -1,0 +1,285 @@
+{
+  "name": "test-es-291",
+  "description": "Dismissal of a cook during illness, letter, employer reply and file note, Gastro, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Unia Zentralschweiz\nHertensteinstrasse 51\n6004 Luzern\n\nGasthaus Pilatusblick GmbH\nSr. Toni Bucheli\nHauptstrasse 9\n6010 Kriens\n\nLuzern, 11 de marzo de 2025\n\nNulidad del despido del Sr. Eusebio Tarqui Flores\n\nEstimado Sr. Bucheli:\n\nEl Sr. Tarqui, cocinero en su establecimiento desde 2018, recibió el 3 de marzo de 2025 una carta de despido para el 31 de mayo de 2025. Desde el 24 de febrero de 2025 está incapacitado por una operación de rodilla. El despido durante este período es nulo (art. 336c CO). Le pedimos que lo confirme hasta el 21.03.2025.\n\nAtentamente,\nAndrea Vonarburg",
+    "Respuesta por correo de T. Bucheli, 14.03.2025 (traducción): No sabíamos de la operación, nadie nos mandó el certificado. Si es así, retiramos la carta. Pero el Sr. Tarqui Flores tiene que mandarnos el certificado de inmediato.",
+    "Nota Vonarburg, 17.03.2025: Eusebio confirma que envió el certificado por WhatsApp al jefe de cocina, Sr. Fabian Achermann-Lustenberger, el 25.02. Captura guardada. Enviada copia del certificado por correo certificado."
+  ],
+  "expected": [
+    {
+      "text": "Unia Zentralschweiz",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Hertensteinstrasse 51",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "6004",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Luzern",
+      "type": "CITY"
+    },
+    {
+      "text": "Gasthaus Pilatusblick GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Toni Bucheli",
+      "type": "PERSON"
+    },
+    {
+      "text": "Hauptstrasse 9",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "6010",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Kriens",
+      "type": "CITY"
+    },
+    {
+      "text": "11 de marzo de 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Eusebio Tarqui Flores",
+      "type": "PERSON"
+    },
+    {
+      "text": "Bucheli",
+      "type": "PERSON"
+    },
+    {
+      "text": "Tarqui",
+      "type": "PERSON"
+    },
+    {
+      "text": "3 de marzo de 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "31 de mayo de 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "24 de febrero de 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "21.03.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Andrea Vonarburg",
+      "type": "PERSON"
+    },
+    {
+      "text": "T. Bucheli",
+      "type": "PERSON"
+    },
+    {
+      "text": "14.03.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Tarqui Flores",
+      "type": "PERSON"
+    },
+    {
+      "text": "Vonarburg",
+      "type": "PERSON"
+    },
+    {
+      "text": "17.03.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Eusebio",
+      "type": "PERSON"
+    },
+    {
+      "text": "Fabian Achermann-Lustenberger",
+      "type": "PERSON"
+    },
+    {
+      "text": "25.02.",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 19,
+        "text": "Unia Zentralschweiz",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 20,
+        "end": 41,
+        "text": "Hertensteinstrasse 51",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 42,
+        "end": 46,
+        "text": "6004",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 47,
+        "end": 53,
+        "text": "Luzern",
+        "type": "CITY"
+      },
+      {
+        "start": 55,
+        "end": 81,
+        "text": "Gasthaus Pilatusblick GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 86,
+        "end": 98,
+        "text": "Toni Bucheli",
+        "type": "PERSON"
+      },
+      {
+        "start": 99,
+        "end": 113,
+        "text": "Hauptstrasse 9",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 114,
+        "end": 118,
+        "text": "6010",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 119,
+        "end": 125,
+        "text": "Kriens",
+        "type": "CITY"
+      },
+      {
+        "start": 127,
+        "end": 133,
+        "text": "Luzern",
+        "type": "CITY"
+      },
+      {
+        "start": 135,
+        "end": 154,
+        "text": "11 de marzo de 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 184,
+        "end": 205,
+        "text": "Eusebio Tarqui Flores",
+        "type": "PERSON"
+      },
+      {
+        "start": 220,
+        "end": 227,
+        "text": "Bucheli",
+        "type": "PERSON"
+      },
+      {
+        "start": 237,
+        "end": 243,
+        "text": "Tarqui",
+        "type": "PERSON"
+      },
+      {
+        "start": 299,
+        "end": 317,
+        "text": "3 de marzo de 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 347,
+        "end": 365,
+        "text": "31 de mayo de 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 376,
+        "end": 397,
+        "text": "24 de febrero de 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 538,
+        "end": 548,
+        "text": "21.03.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 564,
+        "end": 580,
+        "text": "Andrea Vonarburg",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 24,
+        "end": 34,
+        "text": "T. Bucheli",
+        "type": "PERSON"
+      },
+      {
+        "start": 36,
+        "end": 46,
+        "text": "14.03.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 165,
+        "end": 178,
+        "text": "Tarqui Flores",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 5,
+        "end": 14,
+        "text": "Vonarburg",
+        "type": "PERSON"
+      },
+      {
+        "start": 16,
+        "end": 26,
+        "text": "17.03.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 28,
+        "end": 35,
+        "text": "Eusebio",
+        "type": "PERSON"
+      },
+      {
+        "start": 106,
+        "end": 135,
+        "text": "Fabian Achermann-Lustenberger",
+        "type": "PERSON"
+      },
+      {
+        "start": 140,
+        "end": 146,
+        "text": "25.02.",
+        "type": "DATE"
+      }
+    ]
+  ]
+}

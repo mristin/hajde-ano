@@ -1,0 +1,65 @@
+{
+  "name": "test-en-132",
+  "description": "E-mail from warehouse planning ordering unpaid Sunday work, Logistik, English. Written by hand, all data is fictional.",
+  "documents": [
+    "From: planung@korntal-logistik.ch\nTo: Sujeevan\nSubject: Sunday 14.09.\n\nSujeevan, you are planned on Sunday 14.09. from 06:00 to 14:30 in hall C (inventory). No extra pay, it compensates the short week after the holiday. Bring your safety shoes.\n\nThanks\nTeam Planning, Korntal Logistik AG"
+  ],
+  "expected": [
+    {
+      "text": "planung@korntal-logistik.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "Sujeevan",
+      "type": "PERSON"
+    },
+    {
+      "text": "14.09.",
+      "type": "DATE"
+    },
+    {
+      "text": "Korntal Logistik AG",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 6,
+        "end": 33,
+        "text": "planung@korntal-logistik.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 38,
+        "end": 46,
+        "text": "Sujeevan",
+        "type": "PERSON"
+      },
+      {
+        "start": 63,
+        "end": 69,
+        "text": "14.09.",
+        "type": "DATE"
+      },
+      {
+        "start": 71,
+        "end": 79,
+        "text": "Sujeevan",
+        "type": "PERSON"
+      },
+      {
+        "start": 107,
+        "end": 113,
+        "text": "14.09.",
+        "type": "DATE"
+      },
+      {
+        "start": 268,
+        "end": 287,
+        "text": "Korntal Logistik AG",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

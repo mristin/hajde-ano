@@ -1,0 +1,43 @@
+{
+  "name": "test-en-224",
+  "description": "Very short WhatsApp: delivery driver reports back pain and asks about doctor's note, Logistik, English. Written by hand, all data is fictional.",
+  "documents": [
+    "Babajide 07:02: morning boss cant drive today my back is blocked, ill go to doctor at 10\nRoman (Quickpack Spreitenbach) 07:05: ok send me the paper. who takes your tour?"
+  ],
+  "expected": [
+    {
+      "text": "Babajide",
+      "type": "PERSON"
+    },
+    {
+      "text": "Roman",
+      "type": "PERSON"
+    },
+    {
+      "text": "Quickpack Spreitenbach",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 8,
+        "text": "Babajide",
+        "type": "PERSON"
+      },
+      {
+        "start": 89,
+        "end": 94,
+        "text": "Roman",
+        "type": "PERSON"
+      },
+      {
+        "start": 96,
+        "end": 118,
+        "text": "Quickpack Spreitenbach",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

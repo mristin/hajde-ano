@@ -1,0 +1,89 @@
+{
+  "name": "train-o-089",
+  "description": "Worker's handwritten-style letter in imperfect German to the landlord about meter readings in a flat rented through the employer, Reinigung. Written by hand, all data is fictional.",
+  "documents": [
+    "Sehr geerte Herr Wolfisberg\n\nIch bin Hatice Arslan, ich wohne Wohnung 2 in Haus Gerliswilstrasse 17 Emmenbrücke. Wohnung hat meine Firma Hygiena Zentral AG gemietet für mich und Kollegin. Jetzt kommt Rechnung Nebenkosten 2024 Fr. 870.- an Firma und Firma will von mein Lohn nehmen. Aber Zähler für Strom ist zusammen mit Wohnung 1, die haben Sauna! Bitte können Sie kontrollieren.\n\nDanke viel mal\nHatice Arslan\nTel 076 228 14 90"
+  ],
+  "expected": [
+    {
+      "text": "Wolfisberg",
+      "type": "PERSON"
+    },
+    {
+      "text": "Hatice Arslan",
+      "type": "PERSON"
+    },
+    {
+      "text": "Gerliswilstrasse 17",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "Emmenbrücke",
+      "type": "CITY"
+    },
+    {
+      "text": "Hygiena Zentral AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Fr. 870.-",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "076 228 14 90",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 17,
+        "end": 27,
+        "text": "Wolfisberg",
+        "type": "PERSON"
+      },
+      {
+        "start": 37,
+        "end": 50,
+        "text": "Hatice Arslan",
+        "type": "PERSON"
+      },
+      {
+        "start": 80,
+        "end": 99,
+        "text": "Gerliswilstrasse 17",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 100,
+        "end": 111,
+        "text": "Emmenbrücke",
+        "type": "CITY"
+      },
+      {
+        "start": 137,
+        "end": 155,
+        "text": "Hygiena Zentral AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 226,
+        "end": 235,
+        "text": "Fr. 870.-",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 397,
+        "end": 410,
+        "text": "Hatice Arslan",
+        "type": "PERSON"
+      },
+      {
+        "start": 415,
+        "end": 428,
+        "text": "076 228 14 90",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

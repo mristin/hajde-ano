@@ -1,0 +1,53 @@
+{
+  "name": "train-en-0775",
+  "description": "Short SMS from a waiter to his counsellor about reduced hours after speaking at a staff meeting, Gastro, English. Written by hand, all data is fictional.",
+  "documents": [
+    "Hi Ms Zehnder its Usman Chaudhry. After I said at the staff meeting that tips must be shared, Mr Ammeter cut me from 42 to 18 hours. New plan from 3 November. What can I do?? Can I come Thursday?"
+  ],
+  "expected": [
+    {
+      "text": "Zehnder",
+      "type": "PERSON"
+    },
+    {
+      "text": "Usman Chaudhry",
+      "type": "PERSON"
+    },
+    {
+      "text": "Ammeter",
+      "type": "PERSON"
+    },
+    {
+      "text": "3 November",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 6,
+        "end": 13,
+        "text": "Zehnder",
+        "type": "PERSON"
+      },
+      {
+        "start": 18,
+        "end": 32,
+        "text": "Usman Chaudhry",
+        "type": "PERSON"
+      },
+      {
+        "start": 97,
+        "end": 104,
+        "text": "Ammeter",
+        "type": "PERSON"
+      },
+      {
+        "start": 147,
+        "end": 157,
+        "text": "3 November",
+        "type": "DATE"
+      }
+    ]
+  ]
+}

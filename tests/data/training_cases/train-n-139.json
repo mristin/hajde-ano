@@ -1,0 +1,113 @@
+{
+  "name": "train-n-139",
+  "description": "Cleaning company waives the painting deduction and releases the deposit of an employee flat, Reinigung. Written by hand, all data is fictional.",
+  "documents": [
+    "Betreff: Ihre Kaution – Wohnung Moosstrasse 5\n\nSehr geehrte Frau Rajaratnam\n\nNach nochmaliger Prüfung der Abnahmefotos vom 07.11.2025 verzichten wir auf den Abzug für den Anstrich. Wir haben die Bank Linth heute angewiesen, die Mietkaution von CHF 1'350.– samt Zins auf Ihr Konto zu überweisen. Für die verspätete Rückmeldung entschuldigen wir uns.\n\nFreundliche Grüsse\nPatrick Elmer\nGlarnerland Reinigungen AG, Moosstrasse 1, 8750 Glarus"
+  ],
+  "expected": [
+    {
+      "text": "Moosstrasse 5",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "Rajaratnam",
+      "type": "PERSON"
+    },
+    {
+      "text": "07.11.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Bank Linth",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "CHF 1'350.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Patrick Elmer",
+      "type": "PERSON"
+    },
+    {
+      "text": "Glarnerland Reinigungen AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Moosstrasse 1",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "8750",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Glarus",
+      "type": "CITY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 32,
+        "end": 45,
+        "text": "Moosstrasse 5",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 65,
+        "end": 75,
+        "text": "Rajaratnam",
+        "type": "PERSON"
+      },
+      {
+        "start": 123,
+        "end": 133,
+        "text": "07.11.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 195,
+        "end": 205,
+        "text": "Bank Linth",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 244,
+        "end": 255,
+        "text": "CHF 1'350.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 369,
+        "end": 382,
+        "text": "Patrick Elmer",
+        "type": "PERSON"
+      },
+      {
+        "start": 383,
+        "end": 409,
+        "text": "Glarnerland Reinigungen AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 411,
+        "end": 424,
+        "text": "Moosstrasse 1",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 426,
+        "end": 430,
+        "text": "8750",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 431,
+        "end": 437,
+        "text": "Glarus",
+        "type": "CITY"
+      }
+    ]
+  ]
+}

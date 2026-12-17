@@ -1,0 +1,158 @@
+{
+  "name": "test-c-081",
+  "description": "Sickness benefits never reported to the insurer and wages stopped, Gastro, Interlaken. Written by hand, all data is fictional.",
+  "documents": [
+    "An: leistungen-ktg@groupemutuel.example.ch\nBetreff: Krankentaggeld Herr Angel Hristozov, Vertrag Nr. KT-55120-B\n\nSehr geehrte Damen und Herren\n\nHerr Angel Hristozov ist Chef de partie im Hotel Grünegg in Interlaken. Seit dem 3. Juni 2025 ist er nach einer Herzoperation vollständig arbeitsunfähig. Laut Arbeitgeberin sei der Fall bei Ihnen gemeldet; laut Ihrer telefonischen Auskunft vom 1. August 2025 liegt jedoch keine Meldung vor. Die Arbeitgeberin bezahlt seit Juli keinen Lohn mehr.\nBitte bestätigen Sie uns, ob die Grünegg Hotel AG bei Ihnen für das Krankentaggeld kollektiv versichert ist, und eröffnen Sie das Leistungsdossier. Arztzeugnisse und Vollmacht liegen bei.\n\nFreundliche Grüsse\nLivia Brunner\nUnia Berner Oberland",
+    "Antwort Groupe Mutuel, 12.8.2025: Der Vertrag KT-55120-B ist seit 1. Januar 2025 wegen Prämienausstand sistiert. Wir haben die Arbeitgeberin informiert."
+  ],
+  "expected": [
+    {
+      "text": "leistungen-ktg@groupemutuel.example.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "Angel Hristozov",
+      "type": "PERSON"
+    },
+    {
+      "text": "KT-55120-B",
+      "type": "CUSTOMER_NUMBER"
+    },
+    {
+      "text": "Hotel Grünegg",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Interlaken",
+      "type": "CITY"
+    },
+    {
+      "text": "3. Juni 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "1. August 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Grünegg Hotel AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Livia Brunner",
+      "type": "PERSON"
+    },
+    {
+      "text": "Unia Berner Oberland",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Groupe Mutuel",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "12.8.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "1. Januar 2025",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 4,
+        "end": 42,
+        "text": "leistungen-ktg@groupemutuel.example.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 72,
+        "end": 87,
+        "text": "Angel Hristozov",
+        "type": "PERSON"
+      },
+      {
+        "start": 101,
+        "end": 111,
+        "text": "KT-55120-B",
+        "type": "CUSTOMER_NUMBER"
+      },
+      {
+        "start": 149,
+        "end": 164,
+        "text": "Angel Hristozov",
+        "type": "PERSON"
+      },
+      {
+        "start": 187,
+        "end": 200,
+        "text": "Hotel Grünegg",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 204,
+        "end": 214,
+        "text": "Interlaken",
+        "type": "CITY"
+      },
+      {
+        "start": 225,
+        "end": 237,
+        "text": "3. Juni 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 388,
+        "end": 402,
+        "text": "1. August 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 522,
+        "end": 538,
+        "text": "Grünegg Hotel AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 697,
+        "end": 710,
+        "text": "Livia Brunner",
+        "type": "PERSON"
+      },
+      {
+        "start": 711,
+        "end": 731,
+        "text": "Unia Berner Oberland",
+        "type": "ORGANIZATION"
+      }
+    ],
+    [
+      {
+        "start": 8,
+        "end": 21,
+        "text": "Groupe Mutuel",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 23,
+        "end": 32,
+        "text": "12.8.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 46,
+        "end": 56,
+        "text": "KT-55120-B",
+        "type": "CUSTOMER_NUMBER"
+      },
+      {
+        "start": 66,
+        "end": 80,
+        "text": "1. Januar 2025",
+        "type": "DATE"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,191 @@
+{
+  "name": "train-en-0050",
+  "description": "Three documents: complaint of a cook to the Arbeitsinspektorat, its reply and the employer's statement on rest times, Gastro, English translation. Written by hand, all data is fictional.",
+  "documents": [
+    "To the Arbeitsinspektorat des Kantons Luzern\n\nI work as a cook at Wirtshaus zur Reussbrücke in Kriens. In the last 6 weeks I had 3 weeks with 7 working days and never 11 hours of rest between the evening and morning shift. I attach my roster. Please do something, I am exhausted.\n\nTrần Quốc Huy, Gerliswilstrasse 88, 6020 Emmenbrücke, 15.10.2024",
+    "Dear Mr Trần,\n\nWe confirm receipt of your report of 15.10.2024. We will carry out an inspection of the business. For data protection reasons we will not mention your name. Reference: AI-LU-2024-0932.\n\nArbeitsinspektorat des Kantons Luzern, Sabrina Felder",
+    "Statement of Reussbrücke Gastro GmbH, 02.12.2024\n\nThe seven-day weeks were due to the illness of two employees and are an exception. From January 2025 the roster will respect the rest periods. The overtime will be paid with the December salary, CHF 1,870 for the kitchen staff concerned.\n\nMarco Wigger, managing partner"
+  ],
+  "expected": [
+    {
+      "text": "Arbeitsinspektorat des Kantons Luzern",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "Wirtshaus zur Reussbrücke",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Kriens",
+      "type": "CITY"
+    },
+    {
+      "text": "Trần Quốc Huy",
+      "type": "PERSON"
+    },
+    {
+      "text": "Gerliswilstrasse 88",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "6020",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Emmenbrücke",
+      "type": "CITY"
+    },
+    {
+      "text": "15.10.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Trần",
+      "type": "PERSON"
+    },
+    {
+      "text": "AI-LU-2024-0932",
+      "type": "CASE_NUMBER"
+    },
+    {
+      "text": "Sabrina Felder",
+      "type": "PERSON"
+    },
+    {
+      "text": "Reussbrücke Gastro GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "02.12.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "January 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 1,870",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Marco Wigger",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 7,
+        "end": 44,
+        "text": "Arbeitsinspektorat des Kantons Luzern",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 66,
+        "end": 91,
+        "text": "Wirtshaus zur Reussbrücke",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 95,
+        "end": 101,
+        "text": "Kriens",
+        "type": "CITY"
+      },
+      {
+        "start": 281,
+        "end": 294,
+        "text": "Trần Quốc Huy",
+        "type": "PERSON"
+      },
+      {
+        "start": 296,
+        "end": 315,
+        "text": "Gerliswilstrasse 88",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 317,
+        "end": 321,
+        "text": "6020",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 322,
+        "end": 333,
+        "text": "Emmenbrücke",
+        "type": "CITY"
+      },
+      {
+        "start": 335,
+        "end": 345,
+        "text": "15.10.2024",
+        "type": "DATE"
+      }
+    ],
+    [
+      {
+        "start": 8,
+        "end": 12,
+        "text": "Trần",
+        "type": "PERSON"
+      },
+      {
+        "start": 52,
+        "end": 62,
+        "text": "15.10.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 183,
+        "end": 198,
+        "text": "AI-LU-2024-0932",
+        "type": "CASE_NUMBER"
+      },
+      {
+        "start": 201,
+        "end": 238,
+        "text": "Arbeitsinspektorat des Kantons Luzern",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 240,
+        "end": 254,
+        "text": "Sabrina Felder",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 13,
+        "end": 36,
+        "text": "Reussbrücke Gastro GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 38,
+        "end": 48,
+        "text": "02.12.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 138,
+        "end": 150,
+        "text": "January 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 245,
+        "end": 254,
+        "text": "CHF 1,870",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 289,
+        "end": 301,
+        "text": "Marco Wigger",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

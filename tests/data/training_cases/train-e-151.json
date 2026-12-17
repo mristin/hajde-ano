@@ -1,0 +1,230 @@
+{
+  "name": "train-e-151",
+  "description": "Spa hotel claims a 'service flat' ends with the job of a Bolivian housekeeper, tenants' association reply and hotel letter, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "Grand Resort Taminaschlucht – Taminaschlucht Hotel AG\nPersonalabteilung\n\nBad Ragaz, 2. April 2026\n\nFrau Carla Siles Vargas\nPersonalhaus, Bahnhofstrasse 27, 7310 Bad Ragaz\n\nDienstwohnung\n\nSehr geehrte Frau Siles\n\nMit dem Ende Ihres Arbeitsverhältnisses am 30. April 2026 endet auch das Recht zur Benützung der Dienstwohnung. Wir bitten Sie, das Studio bis zu diesem Datum zu räumen und die Schlüssel bei Frau Franziska Kalberer abzugeben.\n\nFreundliche Grüsse\nRalph Eggenberger, HR Director",
+    "Mieterinnen- und Mieterverband Sarganserland-Werdenberg\nan Taminaschlucht Hotel AG, Herrn Ralph Eggenberger\n\nSargans, 9. April 2026\n\nSehr geehrter Herr Eggenberger\n\nFrau Siles Vargas bewohnt das Studio seit Juni 2022 zusammen mit ihrem Lebenspartner, Herrn Marco Gantenbein, der nicht bei Ihnen angestellt ist. Für das Studio wird seit 2022 ein separater Mietzins von CHF 980.– bezahlt; es handelt sich nicht um eine Dienstwohnung im Sinne des Gesetzes, die nur zur Erfüllung der Arbeit überlassen wäre. Das Mietverhältnis kann nur mit amtlichem Formular und unter Einhaltung der Kündigungsfrist beendet werden. Ihr Schreiben vom 2. April 2026 entfaltet keine Wirkung.\n\nFreundliche Grüsse\nAndrea Bärtsch"
+  ],
+  "expected": [
+    {
+      "text": "Grand Resort Taminaschlucht",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Taminaschlucht Hotel AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Bad Ragaz",
+      "type": "CITY"
+    },
+    {
+      "text": "2. April 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Carla Siles Vargas",
+      "type": "PERSON"
+    },
+    {
+      "text": "Bahnhofstrasse 27",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "7310",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Siles",
+      "type": "PERSON"
+    },
+    {
+      "text": "30. April 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Franziska Kalberer",
+      "type": "PERSON"
+    },
+    {
+      "text": "Ralph Eggenberger",
+      "type": "PERSON"
+    },
+    {
+      "text": "Mieterinnen- und Mieterverband Sarganserland-Werdenberg",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Sargans",
+      "type": "CITY"
+    },
+    {
+      "text": "9. April 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Eggenberger",
+      "type": "PERSON"
+    },
+    {
+      "text": "Siles Vargas",
+      "type": "PERSON"
+    },
+    {
+      "text": "Juni 2022",
+      "type": "DATE"
+    },
+    {
+      "text": "Marco Gantenbein",
+      "type": "PERSON"
+    },
+    {
+      "text": "CHF 980.–",
+      "type": "AMOUNT"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 27,
+        "text": "Grand Resort Taminaschlucht",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 30,
+        "end": 53,
+        "text": "Taminaschlucht Hotel AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 73,
+        "end": 82,
+        "text": "Bad Ragaz",
+        "type": "CITY"
+      },
+      {
+        "start": 84,
+        "end": 97,
+        "text": "2. April 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 104,
+        "end": 122,
+        "text": "Carla Siles Vargas",
+        "type": "PERSON"
+      },
+      {
+        "start": 137,
+        "end": 154,
+        "text": "Bahnhofstrasse 27",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 156,
+        "end": 160,
+        "text": "7310",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 161,
+        "end": 170,
+        "text": "Bad Ragaz",
+        "type": "CITY"
+      },
+      {
+        "start": 205,
+        "end": 210,
+        "text": "Siles",
+        "type": "PERSON"
+      },
+      {
+        "start": 255,
+        "end": 269,
+        "text": "30. April 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 408,
+        "end": 426,
+        "text": "Franziska Kalberer",
+        "type": "PERSON"
+      },
+      {
+        "start": 458,
+        "end": 475,
+        "text": "Ralph Eggenberger",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 0,
+        "end": 55,
+        "text": "Mieterinnen- und Mieterverband Sarganserland-Werdenberg",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 59,
+        "end": 82,
+        "text": "Taminaschlucht Hotel AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 90,
+        "end": 107,
+        "text": "Ralph Eggenberger",
+        "type": "PERSON"
+      },
+      {
+        "start": 109,
+        "end": 116,
+        "text": "Sargans",
+        "type": "CITY"
+      },
+      {
+        "start": 118,
+        "end": 131,
+        "text": "9. April 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 152,
+        "end": 163,
+        "text": "Eggenberger",
+        "type": "PERSON"
+      },
+      {
+        "start": 170,
+        "end": 182,
+        "text": "Siles Vargas",
+        "type": "PERSON"
+      },
+      {
+        "start": 207,
+        "end": 216,
+        "text": "Juni 2022",
+        "type": "DATE"
+      },
+      {
+        "start": 257,
+        "end": 273,
+        "text": "Marco Gantenbein",
+        "type": "PERSON"
+      },
+      {
+        "start": 368,
+        "end": 377,
+        "text": "CHF 980.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 630,
+        "end": 643,
+        "text": "2. April 2026",
+        "type": "DATE"
+      }
+    ]
+  ]
+}

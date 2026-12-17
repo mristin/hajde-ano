@@ -1,0 +1,53 @@
+{
+  "name": "train-h-066",
+  "description": "Very short French SMS from cleaner to colleague about keys of a municipal building, French. Written by hand, all data is fictional.",
+  "documents": [
+    "Salut Graziella, j'ai laissé les clés de la salle communale de Marly chez Mme Aeby, elle habite au 14. Demain c'est toi qui ouvres à 6h. Bisous, Fernanda"
+  ],
+  "expected": [
+    {
+      "text": "Graziella",
+      "type": "PERSON"
+    },
+    {
+      "text": "Marly",
+      "type": "CITY"
+    },
+    {
+      "text": "Aeby",
+      "type": "PERSON"
+    },
+    {
+      "text": "Fernanda",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 6,
+        "end": 15,
+        "text": "Graziella",
+        "type": "PERSON"
+      },
+      {
+        "start": 63,
+        "end": 68,
+        "text": "Marly",
+        "type": "CITY"
+      },
+      {
+        "start": 78,
+        "end": 82,
+        "text": "Aeby",
+        "type": "PERSON"
+      },
+      {
+        "start": 145,
+        "end": 153,
+        "text": "Fernanda",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

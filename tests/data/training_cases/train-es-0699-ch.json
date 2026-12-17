@@ -1,0 +1,123 @@
+{
+  "name": "train-es-0699-ch",
+  "description": "Short e-mail from a tenant asking about the end-of-lease cleaning and early move-out with a replacement tenant, tenancy, Spanish. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "Asunto: salir antes del contrato\n\nHola Sr. Baumberger:\nencontré un trabajo en Ginebra y quiero dejar el estudio de Kasernenstrasse 22 en Thun para el 31.05.2025, aunque el plazo normal es el 30.09.2025. Tengo una inquilina de reemplazo solvente, la Sra. Antonella Pérsico, que puede firmar desde el 01.06.2025 al mismo alquiler (CHF 1'040.–). ¿La pueden aceptar para que yo quede libre?\nGracias,\nRigoberto Salcedo Ibanez\n+41 78 650 33 17"
+  ],
+  "expected": [
+    {
+      "text": "Baumberger",
+      "type": "PERSON"
+    },
+    {
+      "text": "Ginebra",
+      "type": "CITY"
+    },
+    {
+      "text": "Kasernenstrasse 22",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "Thun",
+      "type": "CITY"
+    },
+    {
+      "text": "31.05.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "30.09.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Antonella Pérsico",
+      "type": "PERSON"
+    },
+    {
+      "text": "01.06.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 1'040.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Rigoberto Salcedo Ibanez",
+      "type": "PERSON"
+    },
+    {
+      "text": "+41 78 650 33 17",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 43,
+        "end": 53,
+        "text": "Baumberger",
+        "type": "PERSON"
+      },
+      {
+        "start": 78,
+        "end": 85,
+        "text": "Ginebra",
+        "type": "CITY"
+      },
+      {
+        "start": 115,
+        "end": 133,
+        "text": "Kasernenstrasse 22",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 137,
+        "end": 141,
+        "text": "Thun",
+        "type": "CITY"
+      },
+      {
+        "start": 150,
+        "end": 160,
+        "text": "31.05.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 191,
+        "end": 201,
+        "text": "30.09.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 254,
+        "end": 271,
+        "text": "Antonella Pérsico",
+        "type": "PERSON"
+      },
+      {
+        "start": 299,
+        "end": 309,
+        "text": "01.06.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 329,
+        "end": 340,
+        "text": "CHF 1'040.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 396,
+        "end": 420,
+        "text": "Rigoberto Salcedo Ibanez",
+        "type": "PERSON"
+      },
+      {
+        "start": 421,
+        "end": 437,
+        "text": "+41 78 650 33 17",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

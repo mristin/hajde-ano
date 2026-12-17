@@ -1,0 +1,63 @@
+{
+  "name": "train-o-006",
+  "description": "Short SMS from employer demanding keys of staff room back, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "Hoi Joana, heute ist dein letzter Tag. Schlüssel vom Zimmer bitte bis 18 Uhr bei Sabrina an der Bar abgeben, sonst ziehe ich Fr. 200.- vom Schlusslohn ab. Gruss Reto, Pinte Rössli Oberhofen"
+  ],
+  "expected": [
+    {
+      "text": "Joana",
+      "type": "PERSON"
+    },
+    {
+      "text": "Sabrina",
+      "type": "PERSON"
+    },
+    {
+      "text": "Fr. 200.-",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Reto",
+      "type": "PERSON"
+    },
+    {
+      "text": "Pinte Rössli Oberhofen",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 4,
+        "end": 9,
+        "text": "Joana",
+        "type": "PERSON"
+      },
+      {
+        "start": 81,
+        "end": 88,
+        "text": "Sabrina",
+        "type": "PERSON"
+      },
+      {
+        "start": 125,
+        "end": 134,
+        "text": "Fr. 200.-",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 161,
+        "end": 165,
+        "text": "Reto",
+        "type": "PERSON"
+      },
+      {
+        "start": 167,
+        "end": 189,
+        "text": "Pinte Rössli Oberhofen",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

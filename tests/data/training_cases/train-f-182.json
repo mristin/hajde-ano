@@ -1,0 +1,93 @@
+{
+  "name": "train-f-182",
+  "description": "Short e-mail of a Swiss-German student working a summer season at a Ticino lido kiosk about tip pooling, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "Hallo zusammen\n\nIch heisse Lea-Sophie Brändli und arbeite diesen Sommer am Kiosk vom Lido San Nazzaro (Betreiberin: Lido Gambarogno Sagl). Der Chef, Signor Bassi, nimmt jeden Abend das ganze Trinkgeld aus der Kasse und sagt, das sei für «spese generali». Ist das erlaubt? Wir sind vier Leute, das sind sicher Fr. 200.- pro Woche.\n\nIch bin bis 31.08. dort, danach wieder in Bern.\n\nLiebe Grüsse\nLea-Sophie"
+  ],
+  "expected": [
+    {
+      "text": "Lea-Sophie Brändli",
+      "type": "PERSON"
+    },
+    {
+      "text": "Lido San Nazzaro",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Lido Gambarogno Sagl",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Bassi",
+      "type": "PERSON"
+    },
+    {
+      "text": "Fr. 200.-",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "31.08.",
+      "type": "DATE"
+    },
+    {
+      "text": "Bern",
+      "type": "CITY"
+    },
+    {
+      "text": "Lea-Sophie",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 27,
+        "end": 45,
+        "text": "Lea-Sophie Brändli",
+        "type": "PERSON"
+      },
+      {
+        "start": 85,
+        "end": 101,
+        "text": "Lido San Nazzaro",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 116,
+        "end": 136,
+        "text": "Lido Gambarogno Sagl",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 156,
+        "end": 161,
+        "text": "Bassi",
+        "type": "PERSON"
+      },
+      {
+        "start": 309,
+        "end": 318,
+        "text": "Fr. 200.-",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 343,
+        "end": 349,
+        "text": "31.08.",
+        "type": "DATE"
+      },
+      {
+        "start": 373,
+        "end": 377,
+        "text": "Bern",
+        "type": "CITY"
+      },
+      {
+        "start": 393,
+        "end": 403,
+        "text": "Lea-Sophie",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

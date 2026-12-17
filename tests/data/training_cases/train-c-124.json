@@ -1,0 +1,170 @@
+{
+  "name": "train-c-124",
+  "description": "Cleaning company wants mother and still-employed daughter out of their shared staff room, Reinigung, Mietschutz. Written by hand, all data is fictional.",
+  "documents": [
+    "Chat mit dem Arbeitgeber (übersetzt von der Tochter):\n\nRolf Valär: Frau Hrytsenko, wie gesagt endet Ihr Vertrag am 31. März. Das Zimmer brauchen wir für die Sommersaison-Leute, also bitte Sie und Ihre Tochter bis 31. März raus.\nLiudmyla Hrytsenko: Herr Valär, meine Tochter Daryna arbeitet weiter bei Ihnen, ihr Vertrag geht bis Oktober. Warum muss sie auch raus?\nRolf Valär: Das Zimmer ist ein Doppelzimmer, ich kann es nicht halb vermieten. Daryna kann ins Mehrbettzimmer im Haus B.\nDaryna Hrytsenko: Dann ich bezahle 650 Franken wie jetzt für Bett in 4er Zimmer?? Nein danke.",
+    "Notiz: Arbeitgeberin Davos Clean & Care AG, Davos Platz. Mutter Liudmyla (Vertrag bis 31.3.2026), Tochter Daryna (unbefristet). Das Zimmer gehört zum Arbeitsvertrag der Tochter; sie hat Anspruch auf eine gleichwertige Unterkunft zum gleichen Abzug. Mutter: angemessene Frist nach Vertragsende, Ausreise geplant am 12.4.2026."
+  ],
+  "expected": [
+    {
+      "text": "Rolf Valär",
+      "type": "PERSON"
+    },
+    {
+      "text": "Hrytsenko",
+      "type": "PERSON"
+    },
+    {
+      "text": "31. März",
+      "type": "DATE"
+    },
+    {
+      "text": "Liudmyla Hrytsenko",
+      "type": "PERSON"
+    },
+    {
+      "text": "Valär",
+      "type": "PERSON"
+    },
+    {
+      "text": "Daryna",
+      "type": "PERSON"
+    },
+    {
+      "text": "Daryna Hrytsenko",
+      "type": "PERSON"
+    },
+    {
+      "text": "650 Franken",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Davos Clean & Care AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Davos Platz",
+      "type": "CITY"
+    },
+    {
+      "text": "Liudmyla",
+      "type": "PERSON"
+    },
+    {
+      "text": "31.3.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "12.4.2026",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 55,
+        "end": 65,
+        "text": "Rolf Valär",
+        "type": "PERSON"
+      },
+      {
+        "start": 72,
+        "end": 81,
+        "text": "Hrytsenko",
+        "type": "PERSON"
+      },
+      {
+        "start": 115,
+        "end": 123,
+        "text": "31. März",
+        "type": "DATE"
+      },
+      {
+        "start": 213,
+        "end": 221,
+        "text": "31. März",
+        "type": "DATE"
+      },
+      {
+        "start": 228,
+        "end": 246,
+        "text": "Liudmyla Hrytsenko",
+        "type": "PERSON"
+      },
+      {
+        "start": 253,
+        "end": 258,
+        "text": "Valär",
+        "type": "PERSON"
+      },
+      {
+        "start": 274,
+        "end": 280,
+        "text": "Daryna",
+        "type": "PERSON"
+      },
+      {
+        "start": 364,
+        "end": 374,
+        "text": "Rolf Valär",
+        "type": "PERSON"
+      },
+      {
+        "start": 443,
+        "end": 449,
+        "text": "Daryna",
+        "type": "PERSON"
+      },
+      {
+        "start": 485,
+        "end": 501,
+        "text": "Daryna Hrytsenko",
+        "type": "PERSON"
+      },
+      {
+        "start": 520,
+        "end": 531,
+        "text": "650 Franken",
+        "type": "AMOUNT"
+      }
+    ],
+    [
+      {
+        "start": 21,
+        "end": 42,
+        "text": "Davos Clean & Care AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 44,
+        "end": 55,
+        "text": "Davos Platz",
+        "type": "CITY"
+      },
+      {
+        "start": 64,
+        "end": 72,
+        "text": "Liudmyla",
+        "type": "PERSON"
+      },
+      {
+        "start": 86,
+        "end": 95,
+        "text": "31.3.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 106,
+        "end": 112,
+        "text": "Daryna",
+        "type": "PERSON"
+      },
+      {
+        "start": 314,
+        "end": 323,
+        "text": "12.4.2026",
+        "type": "DATE"
+      }
+    ]
+  ]
+}

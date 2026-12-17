@@ -1,0 +1,235 @@
+{
+  "name": "test-es-458",
+  "description": "Lawyer letter demanding final pay before going to labour court, Gastro, Spanish translation for the client. Written by hand, all data is fictional.",
+  "documents": [
+    "Bufete Rüegsegger & Partner\nSpitalgasse 9, 3011 Berna\n\nA: Gasthof Zum Goldenen Hirschen\nSr. Peter Zbinden\nDorfstrasse 3\n3132 Riggisberg\n\nBerna, 5 de noviembre de 2024\n\nAsunto: Sra. Gladys Paucar Huamán – saldo final\n\nEstimado Sr. Zbinden:\n\nRepresentamos a la Sra. Gladys Paucar Huamán, camarera en su establecimiento del 1 de abril al 30 de septiembre de 2024 (contrato de temporada). Según nuestro cálculo le adeudan:\n– salario de septiembre: CHF 3'820.–\n– vacaciones no disfrutadas: CHF 1'148.40\n– suplemento por trabajo nocturno: CHF 392.–\n\nLe rogamos ingresar CHF 5'360.40 a más tardar el 20.11.2024. En caso contrario presentaremos la demanda ante el Regionalgericht Bern-Mittelland sin más aviso.\n\nAtentamente,\nlic. iur. Fabienne Rüegsegger"
+  ],
+  "expected": [
+    {
+      "text": "Rüegsegger & Partner",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Spitalgasse 9",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "3011",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Berna",
+      "type": "CITY"
+    },
+    {
+      "text": "Gasthof Zum Goldenen Hirschen",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Peter Zbinden",
+      "type": "PERSON"
+    },
+    {
+      "text": "Dorfstrasse 3",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "3132",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Riggisberg",
+      "type": "CITY"
+    },
+    {
+      "text": "5 de noviembre de 2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Gladys Paucar Huamán",
+      "type": "PERSON"
+    },
+    {
+      "text": "Zbinden",
+      "type": "PERSON"
+    },
+    {
+      "text": "1 de abril",
+      "type": "DATE"
+    },
+    {
+      "text": "30 de septiembre de 2024",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 3'820.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 1'148.40",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 392.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 5'360.40",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "20.11.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Regionalgericht Bern-Mittelland",
+      "type": "COURT"
+    },
+    {
+      "text": "Fabienne Rüegsegger",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 7,
+        "end": 27,
+        "text": "Rüegsegger & Partner",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 28,
+        "end": 41,
+        "text": "Spitalgasse 9",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 43,
+        "end": 47,
+        "text": "3011",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 48,
+        "end": 53,
+        "text": "Berna",
+        "type": "CITY"
+      },
+      {
+        "start": 58,
+        "end": 87,
+        "text": "Gasthof Zum Goldenen Hirschen",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 92,
+        "end": 105,
+        "text": "Peter Zbinden",
+        "type": "PERSON"
+      },
+      {
+        "start": 106,
+        "end": 119,
+        "text": "Dorfstrasse 3",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 120,
+        "end": 124,
+        "text": "3132",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 125,
+        "end": 135,
+        "text": "Riggisberg",
+        "type": "CITY"
+      },
+      {
+        "start": 137,
+        "end": 142,
+        "text": "Berna",
+        "type": "CITY"
+      },
+      {
+        "start": 144,
+        "end": 166,
+        "text": "5 de noviembre de 2024",
+        "type": "DATE"
+      },
+      {
+        "start": 181,
+        "end": 201,
+        "text": "Gladys Paucar Huamán",
+        "type": "PERSON"
+      },
+      {
+        "start": 230,
+        "end": 237,
+        "text": "Zbinden",
+        "type": "PERSON"
+      },
+      {
+        "start": 264,
+        "end": 284,
+        "text": "Gladys Paucar Huamán",
+        "type": "PERSON"
+      },
+      {
+        "start": 321,
+        "end": 331,
+        "text": "1 de abril",
+        "type": "DATE"
+      },
+      {
+        "start": 335,
+        "end": 359,
+        "text": "30 de septiembre de 2024",
+        "type": "DATE"
+      },
+      {
+        "start": 444,
+        "end": 455,
+        "text": "CHF 3'820.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 485,
+        "end": 497,
+        "text": "CHF 1'148.40",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 533,
+        "end": 542,
+        "text": "CHF 392.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 564,
+        "end": 576,
+        "text": "CHF 5'360.40",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 593,
+        "end": 603,
+        "text": "20.11.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 656,
+        "end": 687,
+        "text": "Regionalgericht Bern-Mittelland",
+        "type": "COURT"
+      },
+      {
+        "start": 727,
+        "end": 746,
+        "text": "Fabienne Rüegsegger",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "name": "train-f-065",
+  "description": "French chat between two waiters of a pizzeria in Moutier about tips kept by the owner, French, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "Yanis: t as vu les pourboires de samedi? le patron a tout pris\nLéa Monnerat: oui!! 260 balles dans la boîte et il nous donne 20 chacun\nYanis: il dit que c pour la casse et les nappes\nLéa Monnerat: n importe quoi. a la Trattoria Birsa ils partagent tout entre le service\nYanis: je vais demander a Syna a Delémont ce qu on peut faire\nLéa Monnerat: ok mais sans dire mon nom stp, Gianni il sait qu on parle\nYanis: t inquiete. on se voit jeudi au service"
+  ],
+  "expected": [
+    {
+      "text": "Yanis",
+      "type": "PERSON"
+    },
+    {
+      "text": "Léa Monnerat",
+      "type": "PERSON"
+    },
+    {
+      "text": "Trattoria Birsa",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Syna",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Delémont",
+      "type": "CITY"
+    },
+    {
+      "text": "Gianni",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 5,
+        "text": "Yanis",
+        "type": "PERSON"
+      },
+      {
+        "start": 63,
+        "end": 75,
+        "text": "Léa Monnerat",
+        "type": "PERSON"
+      },
+      {
+        "start": 135,
+        "end": 140,
+        "text": "Yanis",
+        "type": "PERSON"
+      },
+      {
+        "start": 183,
+        "end": 195,
+        "text": "Léa Monnerat",
+        "type": "PERSON"
+      },
+      {
+        "start": 218,
+        "end": 233,
+        "text": "Trattoria Birsa",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 270,
+        "end": 275,
+        "text": "Yanis",
+        "type": "PERSON"
+      },
+      {
+        "start": 296,
+        "end": 300,
+        "text": "Syna",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 303,
+        "end": 311,
+        "text": "Delémont",
+        "type": "CITY"
+      },
+      {
+        "start": 332,
+        "end": 344,
+        "text": "Léa Monnerat",
+        "type": "PERSON"
+      },
+      {
+        "start": 377,
+        "end": 383,
+        "text": "Gianni",
+        "type": "PERSON"
+      },
+      {
+        "start": 404,
+        "end": 409,
+        "text": "Yanis",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

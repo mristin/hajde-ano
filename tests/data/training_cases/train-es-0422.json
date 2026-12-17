@@ -1,0 +1,99 @@
+{
+  "name": "train-es-0422",
+  "description": "Short e-mail asking SVA about AHV contribution gaps of a cleaner, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Para: ik-auszug@svazurich.ch\nAsunto: Extracto de cuenta individual\n\nBuenos días, soy Renata Iturriaga Olmos, nacida el 30.05.1979, n.º AVS 756.3127.9054.61. Trabajé en limpieza para Sauberfee Gebäudeservice AG en Uster desde 2019. Quisiera pedir el extracto de mi cuenta individual porque creo que la empresa no pagó mis cotizaciones de 2022. Mi dirección: Florastrasse 8, 8610 Uster.\nGracias."
+  ],
+  "expected": [
+    {
+      "text": "ik-auszug@svazurich.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "Renata Iturriaga Olmos",
+      "type": "PERSON"
+    },
+    {
+      "text": "30.05.1979",
+      "type": "DATE_OF_BIRTH"
+    },
+    {
+      "text": "756.3127.9054.61",
+      "type": "SOCIAL_SECURITY_NUMBER"
+    },
+    {
+      "text": "Sauberfee Gebäudeservice AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Uster",
+      "type": "CITY"
+    },
+    {
+      "text": "Florastrasse 8",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "8610",
+      "type": "POSTAL_CODE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 6,
+        "end": 28,
+        "text": "ik-auszug@svazurich.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 85,
+        "end": 107,
+        "text": "Renata Iturriaga Olmos",
+        "type": "PERSON"
+      },
+      {
+        "start": 119,
+        "end": 129,
+        "text": "30.05.1979",
+        "type": "DATE_OF_BIRTH"
+      },
+      {
+        "start": 139,
+        "end": 155,
+        "text": "756.3127.9054.61",
+        "type": "SOCIAL_SECURITY_NUMBER"
+      },
+      {
+        "start": 182,
+        "end": 209,
+        "text": "Sauberfee Gebäudeservice AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 213,
+        "end": 218,
+        "text": "Uster",
+        "type": "CITY"
+      },
+      {
+        "start": 357,
+        "end": 371,
+        "text": "Florastrasse 8",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 373,
+        "end": 377,
+        "text": "8610",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 378,
+        "end": 383,
+        "text": "Uster",
+        "type": "CITY"
+      }
+    ]
+  ]
+}

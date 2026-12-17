@@ -1,0 +1,153 @@
+{
+  "name": "test-es-051",
+  "description": "Travel time between client sites not paid, cleaner, Reinigung, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Nota de asesoría – Unia Región Berna, 14.05.2024\n\nViene la Sra. Mariela Chicaiza Toapanta, ecuatoriana, permiso B, limpiadora en Aarewisch Facility Services AG desde el 1 de septiembre de 2022. Trabaja por las tardes en tres oficinas distintas: una en Ostermundigen, otra en Muri bei Bern y la última en la Laupenstrasse 38 de Berna.\n\nSegún ella, la empresa solo paga el tiempo que pasa dentro de cada oficina. El trayecto entre los edificios (unos 25 minutos cada vez, en bus) no aparece en las hojas de horas. Calcula que pierde unas 40 horas al mes. Su jefa de equipo, la Sra. Doris Wyssbrod, le dijo que «así es en todo el sector».\n\nLe explicamos que según el CCT de limpieza para la Suiza alemana el tiempo de desplazamiento entre clientes es tiempo de trabajo. Le pedimos que anote cada día las horas de salida y llegada.\n\nPróxima cita: 4 de junio de 2024. Teléfono de la Sra. Chicaiza: 078 341 66 20."
+  ],
+  "expected": [
+    {
+      "text": "Unia Región Berna",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "14.05.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Mariela Chicaiza Toapanta",
+      "type": "PERSON"
+    },
+    {
+      "text": "ecuatoriana",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Aarewisch Facility Services AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "1 de septiembre de 2022",
+      "type": "DATE"
+    },
+    {
+      "text": "Ostermundigen",
+      "type": "CITY"
+    },
+    {
+      "text": "Muri bei Bern",
+      "type": "CITY"
+    },
+    {
+      "text": "Laupenstrasse 38",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "Berna",
+      "type": "CITY"
+    },
+    {
+      "text": "Doris Wyssbrod",
+      "type": "PERSON"
+    },
+    {
+      "text": "4 de junio de 2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Chicaiza",
+      "type": "PERSON"
+    },
+    {
+      "text": "078 341 66 20",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 19,
+        "end": 36,
+        "text": "Unia Región Berna",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 38,
+        "end": 48,
+        "text": "14.05.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 64,
+        "end": 89,
+        "text": "Mariela Chicaiza Toapanta",
+        "type": "PERSON"
+      },
+      {
+        "start": 91,
+        "end": 102,
+        "text": "ecuatoriana",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 129,
+        "end": 159,
+        "text": "Aarewisch Facility Services AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 169,
+        "end": 192,
+        "text": "1 de septiembre de 2022",
+        "type": "DATE"
+      },
+      {
+        "start": 252,
+        "end": 265,
+        "text": "Ostermundigen",
+        "type": "CITY"
+      },
+      {
+        "start": 275,
+        "end": 288,
+        "text": "Muri bei Bern",
+        "type": "CITY"
+      },
+      {
+        "start": 307,
+        "end": 323,
+        "text": "Laupenstrasse 38",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 327,
+        "end": 332,
+        "text": "Berna",
+        "type": "CITY"
+      },
+      {
+        "start": 580,
+        "end": 594,
+        "text": "Doris Wyssbrod",
+        "type": "PERSON"
+      },
+      {
+        "start": 843,
+        "end": 861,
+        "text": "4 de junio de 2024",
+        "type": "DATE"
+      },
+      {
+        "start": 883,
+        "end": 891,
+        "text": "Chicaiza",
+        "type": "PERSON"
+      },
+      {
+        "start": 893,
+        "end": 906,
+        "text": "078 341 66 20",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

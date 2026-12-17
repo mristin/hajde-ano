@@ -1,0 +1,216 @@
+{
+  "name": "train-f-185",
+  "description": "Landlord letter to a seasonal worker who rented privately in Andermatt via the employer, Gastro, plus union reply. Written by hand, all data is fictional.",
+  "documents": [
+    "Gotthard Ferienwohnungen GmbH\nGotthardstrasse 77\n6490 Andermatt\n\nHerr\nMihai Vlăduțoiu\nGotthardstrasse 77, Wohnung 3\n6490 Andermatt\n\nAndermatt, 2. April 2025\n\nBeendigung Untermiete\n\nSehr geehrter Herr Vlăduțoiu\n\nDie Wohnung wurde Ihnen von Ihrem Arbeitgeber, dem Restaurant Gemsstock Gourmet, für die Dauer der Wintersaison untervermietet. Da Ihr Arbeitsverhältnis am 13.04.2025 endet, bitten wir Sie, die Wohnung bis 15.04.2025 geräumt und gereinigt zu übergeben.\n\nFreundliche Grüsse\nThomas Regli",
+    "Unia Zentralschweiz, Sektion Uri, 08.04.2025: Herr Vlăduțoiu hat einen schriftlichen Untermietvertrag bis 31.05.2025 mit Mietzins CHF 980.–. Die Kündigung per 15.04. ist nicht gültig. Antwort an Herr Regli geht heute raus."
+  ],
+  "expected": [
+    {
+      "text": "Gotthard Ferienwohnungen GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Gotthardstrasse 77",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "6490",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Andermatt",
+      "type": "CITY"
+    },
+    {
+      "text": "Mihai Vlăduțoiu",
+      "type": "PERSON"
+    },
+    {
+      "text": "2. April 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Vlăduțoiu",
+      "type": "PERSON"
+    },
+    {
+      "text": "Restaurant Gemsstock Gourmet",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "13.04.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "15.04.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Thomas Regli",
+      "type": "PERSON"
+    },
+    {
+      "text": "Unia Zentralschweiz",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "08.04.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "31.05.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 980.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "15.04.",
+      "type": "DATE"
+    },
+    {
+      "text": "Regli",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 29,
+        "text": "Gotthard Ferienwohnungen GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 30,
+        "end": 48,
+        "text": "Gotthardstrasse 77",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 49,
+        "end": 53,
+        "text": "6490",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 54,
+        "end": 63,
+        "text": "Andermatt",
+        "type": "CITY"
+      },
+      {
+        "start": 70,
+        "end": 85,
+        "text": "Mihai Vlăduțoiu",
+        "type": "PERSON"
+      },
+      {
+        "start": 86,
+        "end": 104,
+        "text": "Gotthardstrasse 77",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 116,
+        "end": 120,
+        "text": "6490",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 121,
+        "end": 130,
+        "text": "Andermatt",
+        "type": "CITY"
+      },
+      {
+        "start": 132,
+        "end": 141,
+        "text": "Andermatt",
+        "type": "CITY"
+      },
+      {
+        "start": 143,
+        "end": 156,
+        "text": "2. April 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 200,
+        "end": 209,
+        "text": "Vlăduțoiu",
+        "type": "PERSON"
+      },
+      {
+        "start": 262,
+        "end": 290,
+        "text": "Restaurant Gemsstock Gourmet",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 367,
+        "end": 377,
+        "text": "13.04.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 417,
+        "end": 427,
+        "text": "15.04.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 484,
+        "end": 496,
+        "text": "Thomas Regli",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 0,
+        "end": 19,
+        "text": "Unia Zentralschweiz",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 34,
+        "end": 44,
+        "text": "08.04.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 51,
+        "end": 60,
+        "text": "Vlăduțoiu",
+        "type": "PERSON"
+      },
+      {
+        "start": 106,
+        "end": 116,
+        "text": "31.05.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 130,
+        "end": 139,
+        "text": "CHF 980.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 159,
+        "end": 165,
+        "text": "15.04.",
+        "type": "DATE"
+      },
+      {
+        "start": 200,
+        "end": 205,
+        "text": "Regli",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,135 @@
+{
+  "name": "train-h-062",
+  "description": "Cleaner of a primary school in Bulle writes to her employer in imperfect French about a dismissal during pregnancy, French. Written by hand, all data is fictional.",
+  "documents": [
+    "Bulle le 11 septembre 2025\n\nMadame Clerc\n\nJe suis Ardita Berisha Hoti, je fais le nettoyage à l'école primaire de la Condémine depuis 4 ans. Hier vous m'avez donné la lettre de licenciement. Mais je suis enceinte de 3 mois, j'ai dit à M. Pasquier au téléphone le 2 septembre, il sait. Ma gynécologue dit c'est pas permis de licencier maintenant.\n\nAussi dans la lettre il est écrit que j'ai encore 600 frs de avance à rendre, mais j'ai déjà rendu en juillet avec le salaire.\n\nJe veux continuer travailler. Merci de répondre.\n\nArdita Berisha Hoti\nRue de Gruyères 29, 1630 Bulle\n077 251 64 09"
+  ],
+  "expected": [
+    {
+      "text": "Bulle",
+      "type": "CITY"
+    },
+    {
+      "text": "11 septembre 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Clerc",
+      "type": "PERSON"
+    },
+    {
+      "text": "Ardita Berisha Hoti",
+      "type": "PERSON"
+    },
+    {
+      "text": "école primaire de la Condémine",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Pasquier",
+      "type": "PERSON"
+    },
+    {
+      "text": "2 septembre",
+      "type": "DATE"
+    },
+    {
+      "text": "600 frs",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Rue de Gruyères 29",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "1630",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "077 251 64 09",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 5,
+        "text": "Bulle",
+        "type": "CITY"
+      },
+      {
+        "start": 9,
+        "end": 26,
+        "text": "11 septembre 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 35,
+        "end": 40,
+        "text": "Clerc",
+        "type": "PERSON"
+      },
+      {
+        "start": 50,
+        "end": 69,
+        "text": "Ardita Berisha Hoti",
+        "type": "PERSON"
+      },
+      {
+        "start": 96,
+        "end": 126,
+        "text": "école primaire de la Condémine",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 238,
+        "end": 246,
+        "text": "Pasquier",
+        "type": "PERSON"
+      },
+      {
+        "start": 263,
+        "end": 274,
+        "text": "2 septembre",
+        "type": "DATE"
+      },
+      {
+        "start": 397,
+        "end": 404,
+        "text": "600 frs",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 525,
+        "end": 544,
+        "text": "Ardita Berisha Hoti",
+        "type": "PERSON"
+      },
+      {
+        "start": 545,
+        "end": 563,
+        "text": "Rue de Gruyères 29",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 565,
+        "end": 569,
+        "text": "1630",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 570,
+        "end": 575,
+        "text": "Bulle",
+        "type": "CITY"
+      },
+      {
+        "start": 576,
+        "end": 589,
+        "text": "077 251 64 09",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

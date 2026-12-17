@@ -1,0 +1,73 @@
+{
+  "name": "train-l-085",
+  "description": "SMS from a hotel owner in Grächen to an Albanian-speaking seasonal worker, with the worker's Albanian reply, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "Hotel Hannigalp, 16:02: Agron, morgen nicht kommen. Saison für dich fertig. Lohn kommt Ende Monat. Zimmer bis Samstag leer machen. Lorenz Williner\nAgron Krasniqi-Berisha, 16:20: pse? une kam kontrate deri 20 prill. Ich habe Vertrag bis 20. April!!"
+  ],
+  "expected": [
+    {
+      "text": "Hotel Hannigalp",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Agron",
+      "type": "PERSON"
+    },
+    {
+      "text": "Lorenz Williner",
+      "type": "PERSON"
+    },
+    {
+      "text": "Agron Krasniqi-Berisha",
+      "type": "PERSON"
+    },
+    {
+      "text": "20 prill",
+      "type": "DATE"
+    },
+    {
+      "text": "20. April",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 15,
+        "text": "Hotel Hannigalp",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 24,
+        "end": 29,
+        "text": "Agron",
+        "type": "PERSON"
+      },
+      {
+        "start": 131,
+        "end": 146,
+        "text": "Lorenz Williner",
+        "type": "PERSON"
+      },
+      {
+        "start": 147,
+        "end": 169,
+        "text": "Agron Krasniqi-Berisha",
+        "type": "PERSON"
+      },
+      {
+        "start": 205,
+        "end": 213,
+        "text": "20 prill",
+        "type": "DATE"
+      },
+      {
+        "start": 236,
+        "end": 245,
+        "text": "20. April",
+        "type": "DATE"
+      }
+    ]
+  ]
+}

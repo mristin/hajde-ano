@@ -1,0 +1,63 @@
+{
+  "name": "test-en-493",
+  "description": "SMS from a warehouse worker after a labour court hearing, Logistik, English. Written by hand, all data is fictional.",
+  "documents": [
+    "Mr Zürcher!! The judge at Arbeitsgericht Uster said Logipark Volketswil must pay me CHF 4,120. Thank you so much for everything. Kofi"
+  ],
+  "expected": [
+    {
+      "text": "Zürcher",
+      "type": "PERSON"
+    },
+    {
+      "text": "Arbeitsgericht Uster",
+      "type": "COURT"
+    },
+    {
+      "text": "Logipark Volketswil",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "CHF 4,120",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Kofi",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 3,
+        "end": 10,
+        "text": "Zürcher",
+        "type": "PERSON"
+      },
+      {
+        "start": 26,
+        "end": 46,
+        "text": "Arbeitsgericht Uster",
+        "type": "COURT"
+      },
+      {
+        "start": 52,
+        "end": 71,
+        "text": "Logipark Volketswil",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 84,
+        "end": 93,
+        "text": "CHF 4,120",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 129,
+        "end": 133,
+        "text": "Kofi",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

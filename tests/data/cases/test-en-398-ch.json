@@ -1,0 +1,99 @@
+{
+  "name": "test-en-398-ch",
+  "description": "Ecuadorian agency worker complains anonymously about 14-hour days in a fruit packing hall, e-mail to the authority, harvest, English. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "Subject: complaint packing station Saxon\n\nGood morning,\n\nI want to make a complaint about Fruits du Rhône Coopérative in Saxon. I work in the packing hall since 7 July 2025 through the agency Rhône Intérim Fruitier Sàrl. We work from 6:00 to 20:00 in the high season, with 30 minutes break only, and there is no record of hours, the chief Mr Joris Fumeaux writes \"forfait\" on the sheet.\n\nI am from Ecuador, my name is Mayra Alejandra Chicaiza Tituana, phone 079 221 87 30. I don't want my name given to the employer.\n\nThank you"
+  ],
+  "expected": [
+    {
+      "text": "Fruits du Rhône Coopérative",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Saxon",
+      "type": "CITY"
+    },
+    {
+      "text": "7 July 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Rhône Intérim Fruitier Sàrl",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Joris Fumeaux",
+      "type": "PERSON"
+    },
+    {
+      "text": "Ecuador",
+      "type": "COUNTRY"
+    },
+    {
+      "text": "Mayra Alejandra Chicaiza Tituana",
+      "type": "PERSON"
+    },
+    {
+      "text": "079 221 87 30",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 35,
+        "end": 40,
+        "text": "Saxon",
+        "type": "CITY"
+      },
+      {
+        "start": 90,
+        "end": 117,
+        "text": "Fruits du Rhône Coopérative",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 121,
+        "end": 126,
+        "text": "Saxon",
+        "type": "CITY"
+      },
+      {
+        "start": 161,
+        "end": 172,
+        "text": "7 July 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 192,
+        "end": 219,
+        "text": "Rhône Intérim Fruitier Sàrl",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 342,
+        "end": 355,
+        "text": "Joris Fumeaux",
+        "type": "PERSON"
+      },
+      {
+        "start": 398,
+        "end": 405,
+        "text": "Ecuador",
+        "type": "COUNTRY"
+      },
+      {
+        "start": 418,
+        "end": 450,
+        "text": "Mayra Alejandra Chicaiza Tituana",
+        "type": "PERSON"
+      },
+      {
+        "start": 458,
+        "end": 471,
+        "text": "079 221 87 30",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

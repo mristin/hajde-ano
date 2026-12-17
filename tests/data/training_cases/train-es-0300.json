@@ -1,0 +1,143 @@
+{
+  "name": "train-es-0300",
+  "description": "Spanish worker's e-mail asking about notice period in last year before retirement, Gastro, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "De: m.carmen.villanueva@sunrise.ch\nPara: info@hispanos-aargau.ch\nFecha: 22/09/2025\n\nBuenas tardes:\n\nMe llamo María del Carmen Villanueva Toledo, soy española (de Lugo), tengo 63 años y trabajo desde 1998 en la cocina del Altersheim Lindenhof en Wohlen, que lleva la empresa Freiamt Kochservice AG. Ayer el nuevo director, el Sr. Severin Hächler, me entregó el despido para el 31 de marzo de 2026 \"por reestructuración\".\n\nDespués de 27 años de trabajo y a dos años de la jubilación, ¿no tienen que tratarme de otra manera? Una compañera me dijo que en estos casos el despido puede ser abusivo si no hablan antes con una. Mi teléfono es el 056 622 31 09.\n\nMuchas gracias,\nMari Carmen"
+  ],
+  "expected": [
+    {
+      "text": "m.carmen.villanueva@sunrise.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "info@hispanos-aargau.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "22/09/2025",
+      "type": "DATE"
+    },
+    {
+      "text": "María del Carmen Villanueva Toledo",
+      "type": "PERSON"
+    },
+    {
+      "text": "española",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Lugo",
+      "type": "CITY"
+    },
+    {
+      "text": "Altersheim Lindenhof",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Wohlen",
+      "type": "CITY"
+    },
+    {
+      "text": "Freiamt Kochservice AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Severin Hächler",
+      "type": "PERSON"
+    },
+    {
+      "text": "31 de marzo de 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "056 622 31 09",
+      "type": "PHONE"
+    },
+    {
+      "text": "Mari Carmen",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 4,
+        "end": 34,
+        "text": "m.carmen.villanueva@sunrise.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 41,
+        "end": 64,
+        "text": "info@hispanos-aargau.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 72,
+        "end": 82,
+        "text": "22/09/2025",
+        "type": "DATE"
+      },
+      {
+        "start": 109,
+        "end": 143,
+        "text": "María del Carmen Villanueva Toledo",
+        "type": "PERSON"
+      },
+      {
+        "start": 149,
+        "end": 157,
+        "text": "española",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 162,
+        "end": 166,
+        "text": "Lugo",
+        "type": "CITY"
+      },
+      {
+        "start": 221,
+        "end": 241,
+        "text": "Altersheim Lindenhof",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 245,
+        "end": 251,
+        "text": "Wohlen",
+        "type": "CITY"
+      },
+      {
+        "start": 274,
+        "end": 296,
+        "text": "Freiamt Kochservice AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 329,
+        "end": 344,
+        "text": "Severin Hächler",
+        "type": "PERSON"
+      },
+      {
+        "start": 376,
+        "end": 395,
+        "text": "31 de marzo de 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 638,
+        "end": 651,
+        "text": "056 622 31 09",
+        "type": "PHONE"
+      },
+      {
+        "start": 670,
+        "end": 681,
+        "text": "Mari Carmen",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,227 @@
+{
+  "name": "train-es-0882-ch",
+  "description": "Three documents: claim letter, employer reply and client chat about unpaid Sunday work in a strawberry greenhouse, agriculture, Spanish. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "Muy Sr. Aebischer:\n\nEn nombre de la Sra. Leidy Johana Ospina, empleada en sus invernaderos de fresas de Erdbeerhof Galmiz AG, Murtenstrasse 88, 3285 Galmiz, le reclamamos el suplemento por trabajo dominical de 11 domingos entre el 6 de abril y el 15 de junio de 2025, en total CHF 1'386.–.\n\nAtentamente,\nNicolas Bravo Iturra, Unia Fribourg\nFribourg, 23.06.2025",
+    "Sr. Bravo, en la agricultura no hay suplemento dominical obligatorio. La Sra. Ospina recibió días libres compensatorios. Fritz Aebischer",
+    "[30/06 08:15] Leidy: Nicolas eso de los días libres es mentira, solo tuve 2 días libres en todo ese tiempo\n[30/06 08:16] Nicolas: Ok Leidy, tienes el calendario? lo revisamos"
+  ],
+  "expected": [
+    {
+      "text": "Aebischer",
+      "type": "PERSON"
+    },
+    {
+      "text": "Leidy Johana Ospina",
+      "type": "PERSON"
+    },
+    {
+      "text": "Erdbeerhof Galmiz AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Murtenstrasse 88",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "3285",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Galmiz",
+      "type": "CITY"
+    },
+    {
+      "text": "6 de abril",
+      "type": "DATE"
+    },
+    {
+      "text": "15 de junio de 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 1'386.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Nicolas Bravo Iturra",
+      "type": "PERSON"
+    },
+    {
+      "text": "Unia Fribourg",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Fribourg",
+      "type": "CITY"
+    },
+    {
+      "text": "23.06.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Bravo",
+      "type": "PERSON"
+    },
+    {
+      "text": "Ospina",
+      "type": "PERSON"
+    },
+    {
+      "text": "Fritz Aebischer",
+      "type": "PERSON"
+    },
+    {
+      "text": "30/06",
+      "type": "DATE"
+    },
+    {
+      "text": "Leidy",
+      "type": "PERSON"
+    },
+    {
+      "text": "Nicolas",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 8,
+        "end": 17,
+        "text": "Aebischer",
+        "type": "PERSON"
+      },
+      {
+        "start": 41,
+        "end": 60,
+        "text": "Leidy Johana Ospina",
+        "type": "PERSON"
+      },
+      {
+        "start": 104,
+        "end": 124,
+        "text": "Erdbeerhof Galmiz AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 126,
+        "end": 142,
+        "text": "Murtenstrasse 88",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 144,
+        "end": 148,
+        "text": "3285",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 149,
+        "end": 155,
+        "text": "Galmiz",
+        "type": "CITY"
+      },
+      {
+        "start": 231,
+        "end": 241,
+        "text": "6 de abril",
+        "type": "DATE"
+      },
+      {
+        "start": 247,
+        "end": 266,
+        "text": "15 de junio de 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 277,
+        "end": 288,
+        "text": "CHF 1'386.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 304,
+        "end": 324,
+        "text": "Nicolas Bravo Iturra",
+        "type": "PERSON"
+      },
+      {
+        "start": 326,
+        "end": 339,
+        "text": "Unia Fribourg",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 340,
+        "end": 348,
+        "text": "Fribourg",
+        "type": "CITY"
+      },
+      {
+        "start": 350,
+        "end": 360,
+        "text": "23.06.2025",
+        "type": "DATE"
+      }
+    ],
+    [
+      {
+        "start": 4,
+        "end": 9,
+        "text": "Bravo",
+        "type": "PERSON"
+      },
+      {
+        "start": 78,
+        "end": 84,
+        "text": "Ospina",
+        "type": "PERSON"
+      },
+      {
+        "start": 121,
+        "end": 136,
+        "text": "Fritz Aebischer",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 1,
+        "end": 6,
+        "text": "30/06",
+        "type": "DATE"
+      },
+      {
+        "start": 14,
+        "end": 19,
+        "text": "Leidy",
+        "type": "PERSON"
+      },
+      {
+        "start": 21,
+        "end": 28,
+        "text": "Nicolas",
+        "type": "PERSON"
+      },
+      {
+        "start": 108,
+        "end": 113,
+        "text": "30/06",
+        "type": "DATE"
+      },
+      {
+        "start": 121,
+        "end": 128,
+        "text": "Nicolas",
+        "type": "PERSON"
+      },
+      {
+        "start": 133,
+        "end": 138,
+        "text": "Leidy",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

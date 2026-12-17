@@ -1,0 +1,93 @@
+{
+  "name": "test-es-440",
+  "description": "Voice message transcript from a Uruguayan driver about withholding tax, logistics, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Audio transcrito, 11/06/2025:\n\"Buenas, habla Gonzalo, Gonzalo Pereyra Techera, el chofer de Kuriertempo. Le quería preguntar: me descuentan el impuesto en la fuente, la Quellensteuer, desde enero, casi 400 francos por mes, y yo ya tengo el permiso C desde marzo. ¿Me lo tienen que devolver? Ya le dije a la señora Brändli de la oficina y me dijo que pregunte en la Steuerverwaltung Luzern. Mi celular es el 079 281 73 06, gracias.\""
+  ],
+  "expected": [
+    {
+      "text": "11/06/2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Gonzalo",
+      "type": "PERSON"
+    },
+    {
+      "text": "Gonzalo Pereyra Techera",
+      "type": "PERSON"
+    },
+    {
+      "text": "Kuriertempo",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "400 francos",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Brändli",
+      "type": "PERSON"
+    },
+    {
+      "text": "Steuerverwaltung Luzern",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "079 281 73 06",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 18,
+        "end": 28,
+        "text": "11/06/2025",
+        "type": "DATE"
+      },
+      {
+        "start": 45,
+        "end": 52,
+        "text": "Gonzalo",
+        "type": "PERSON"
+      },
+      {
+        "start": 54,
+        "end": 77,
+        "text": "Gonzalo Pereyra Techera",
+        "type": "PERSON"
+      },
+      {
+        "start": 92,
+        "end": 103,
+        "text": "Kuriertempo",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 202,
+        "end": 213,
+        "text": "400 francos",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 314,
+        "end": 321,
+        "text": "Brändli",
+        "type": "PERSON"
+      },
+      {
+        "start": 365,
+        "end": 388,
+        "text": "Steuerverwaltung Luzern",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 407,
+        "end": 420,
+        "text": "079 281 73 06",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

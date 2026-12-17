@@ -1,0 +1,143 @@
+{
+  "name": "test-es-445",
+  "description": "Agency worker misclassified as self-employed on a delivery platform, social insurance, Spanish advice note. Written by hand, all data is fictional.",
+  "documents": [
+    "Nota de asesoría – Unia Vaud, secrétariat de Renens, 24/07/2024\n\nEl Sr. Maximiliano Ojeda Brizuela, argentino con pasaporte español, reparte comidas en bicicleta para Vélopresto Livraisons Sàrl. La empresa lo trata como independiente: no le paga vacaciones, ni AVS, ni seguro de accidentes. Tiene que usar la app, lleva la chaqueta de la empresa y recibe turnos fijos.\n\nEl 02.07.2024 tuvo una caída en la Avenue d'Ouchy y estuvo dos semanas sin poder trabajar, sin ningún ingreso. Se le aconseja pedir a la Caisse cantonale vaudoise de compensation AVS una decisión sobre su estatus y declarar el accidente a la Suva. Ingreso medio: CHF 3'100.– al mes.\n\nContacto: maxi.ojeda@outlook.es"
+  ],
+  "expected": [
+    {
+      "text": "Unia Vaud",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Renens",
+      "type": "CITY"
+    },
+    {
+      "text": "24/07/2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Maximiliano Ojeda Brizuela",
+      "type": "PERSON"
+    },
+    {
+      "text": "argentino",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "español",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Vélopresto Livraisons Sàrl",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "02.07.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Avenue d'Ouchy",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "Caisse cantonale vaudoise de compensation AVS",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "Suva",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "CHF 3'100.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "maxi.ojeda@outlook.es",
+      "type": "EMAIL"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 19,
+        "end": 28,
+        "text": "Unia Vaud",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 45,
+        "end": 51,
+        "text": "Renens",
+        "type": "CITY"
+      },
+      {
+        "start": 53,
+        "end": 63,
+        "text": "24/07/2024",
+        "type": "DATE"
+      },
+      {
+        "start": 72,
+        "end": 98,
+        "text": "Maximiliano Ojeda Brizuela",
+        "type": "PERSON"
+      },
+      {
+        "start": 100,
+        "end": 109,
+        "text": "argentino",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 124,
+        "end": 131,
+        "text": "español",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 167,
+        "end": 193,
+        "text": "Vélopresto Livraisons Sàrl",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 373,
+        "end": 383,
+        "text": "02.07.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 405,
+        "end": 419,
+        "text": "Avenue d'Ouchy",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 507,
+        "end": 552,
+        "text": "Caisse cantonale vaudoise de compensation AVS",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 612,
+        "end": 616,
+        "text": "Suva",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 633,
+        "end": 644,
+        "text": "CHF 3'100.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 664,
+        "end": 685,
+        "text": "maxi.ojeda@outlook.es",
+        "type": "EMAIL"
+      }
+    ]
+  ]
+}

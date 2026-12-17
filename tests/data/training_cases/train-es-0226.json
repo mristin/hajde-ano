@@ -1,0 +1,53 @@
+{
+  "name": "train-es-0226",
+  "description": "Very short chat about taking a sick note to the temp agency, Logistik, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "- Nelly, ya llevaste el certificado a la agencia?\n- si, a Flexipers Temporär AG en Olten, me dijo la chica Jasmin que el taggeld lo paga el seguro desde el dia 3\n- ok bien, guarda copia"
+  ],
+  "expected": [
+    {
+      "text": "Nelly",
+      "type": "PERSON"
+    },
+    {
+      "text": "Flexipers Temporär AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Olten",
+      "type": "CITY"
+    },
+    {
+      "text": "Jasmin",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 2,
+        "end": 7,
+        "text": "Nelly",
+        "type": "PERSON"
+      },
+      {
+        "start": 58,
+        "end": 79,
+        "text": "Flexipers Temporär AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 83,
+        "end": 88,
+        "text": "Olten",
+        "type": "CITY"
+      },
+      {
+        "start": 107,
+        "end": 113,
+        "text": "Jasmin",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

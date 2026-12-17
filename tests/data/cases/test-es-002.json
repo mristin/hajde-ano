@@ -1,0 +1,143 @@
+{
+  "name": "test-es-002",
+  "description": "WhatsApp chat about missing November wage of a waitress, Gastro, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "[29/11/2024 22:14] Yuleisy: hola Doña Mercedes perdón la hora, el patrón del Café Rösti-Eck todavía no me pagó octubre\n[29/11/2024 22:15] Yuleisy: dice que la caja estuvo mal y que ya veremos\n[29/11/2024 22:31] Mercedes Abreu: Hola Yuleisy, eso no es legal. Cuánto te debe?\n[29/11/2024 22:33] Yuleisy: como 3100 francos neto\n[29/11/2024 22:34] Mercedes Abreu: Mañana te llamo, mándame el contrato y la última nómina al correo m.abreu@misioncatolica-olten.ch\n[29/11/2024 22:35] Yuleisy: gracias de corazón 🙏"
+  ],
+  "expected": [
+    {
+      "text": "29/11/2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Yuleisy",
+      "type": "PERSON"
+    },
+    {
+      "text": "Mercedes",
+      "type": "PERSON"
+    },
+    {
+      "text": "Café Rösti-Eck",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Mercedes Abreu",
+      "type": "PERSON"
+    },
+    {
+      "text": "3100 francos",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "m.abreu@misioncatolica-olten.ch",
+      "type": "EMAIL"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 1,
+        "end": 11,
+        "text": "29/11/2024",
+        "type": "DATE"
+      },
+      {
+        "start": 19,
+        "end": 26,
+        "text": "Yuleisy",
+        "type": "PERSON"
+      },
+      {
+        "start": 38,
+        "end": 46,
+        "text": "Mercedes",
+        "type": "PERSON"
+      },
+      {
+        "start": 77,
+        "end": 91,
+        "text": "Café Rösti-Eck",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 120,
+        "end": 130,
+        "text": "29/11/2024",
+        "type": "DATE"
+      },
+      {
+        "start": 138,
+        "end": 145,
+        "text": "Yuleisy",
+        "type": "PERSON"
+      },
+      {
+        "start": 193,
+        "end": 203,
+        "text": "29/11/2024",
+        "type": "DATE"
+      },
+      {
+        "start": 211,
+        "end": 225,
+        "text": "Mercedes Abreu",
+        "type": "PERSON"
+      },
+      {
+        "start": 232,
+        "end": 239,
+        "text": "Yuleisy",
+        "type": "PERSON"
+      },
+      {
+        "start": 275,
+        "end": 285,
+        "text": "29/11/2024",
+        "type": "DATE"
+      },
+      {
+        "start": 293,
+        "end": 300,
+        "text": "Yuleisy",
+        "type": "PERSON"
+      },
+      {
+        "start": 307,
+        "end": 319,
+        "text": "3100 francos",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 326,
+        "end": 336,
+        "text": "29/11/2024",
+        "type": "DATE"
+      },
+      {
+        "start": 344,
+        "end": 358,
+        "text": "Mercedes Abreu",
+        "type": "PERSON"
+      },
+      {
+        "start": 426,
+        "end": 457,
+        "text": "m.abreu@misioncatolica-olten.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 459,
+        "end": 469,
+        "text": "29/11/2024",
+        "type": "DATE"
+      },
+      {
+        "start": 477,
+        "end": 484,
+        "text": "Yuleisy",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

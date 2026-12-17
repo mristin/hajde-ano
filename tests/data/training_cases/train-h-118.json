@@ -1,0 +1,53 @@
+{
+  "name": "train-h-118",
+  "description": "Letter of a house cleaner in Nyon asking her employer to declare her retroactively, French. Written by hand, all data is fictional.",
+  "documents": [
+    "Madame,\n\nje suis Nadia Bensalem, je fais le ménage chez vous à Nyon depuis deux ans le mardi et le vendredi. Vous m'avez dit que vous allez me déclarer avec les chèques emploi mais je vois sur mon extrait AVS qu'il n'y a rien. J'ai besoin que ce soit déclaré pour mon renouvellement de permis B. Je demande que vous fassiez la déclaration rétroactive depuis le 1er février 2024. Sinon je dois aller voir le syndicat.\n\nAvec mes salutations\nNadia"
+  ],
+  "expected": [
+    {
+      "text": "Nadia Bensalem",
+      "type": "PERSON"
+    },
+    {
+      "text": "Nyon",
+      "type": "CITY"
+    },
+    {
+      "text": "1er février 2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Nadia",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 17,
+        "end": 31,
+        "text": "Nadia Bensalem",
+        "type": "PERSON"
+      },
+      {
+        "start": 63,
+        "end": 67,
+        "text": "Nyon",
+        "type": "CITY"
+      },
+      {
+        "start": 361,
+        "end": 377,
+        "text": "1er février 2024",
+        "type": "DATE"
+      },
+      {
+        "start": 439,
+        "end": 444,
+        "text": "Nadia",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

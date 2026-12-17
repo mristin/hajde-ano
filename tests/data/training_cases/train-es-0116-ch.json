@@ -1,0 +1,159 @@
+{
+  "name": "train-es-0116-ch",
+  "description": "Form-style intake sheet for a parcel sorter, Logistik, Spanish. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "FORMULARIO DE PRIMERA CONSULTA\nServicio Jurídico Obrero, Neuchâtel\n\nNombre y apellidos: Jairo Hernan Sepulveda\nFecha de nacimiento: 02.12.1991\nNacionalidad: venezolana\nDirección: Rue des Parcs 88, 2000 Neuchâtel\nTeléfono: 078 233 50 19\nPermiso: L, n.º L-NE-0093315\nEmpleador: TriColis Neuchâtel SA, clasificación nocturna\nInicio: 05.08.2024\nMotivo de consulta: le pagan 20 horas por semana aunque trabaja 32; el contrato dice \"horas según necesidad\". Último salario: CHF 1'610.–\nAtendido por: Ophélie Vuithier, 16.12.2024"
+  ],
+  "expected": [
+    {
+      "text": "Servicio Jurídico Obrero",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Neuchâtel",
+      "type": "CITY"
+    },
+    {
+      "text": "Jairo Hernan Sepulveda",
+      "type": "PERSON"
+    },
+    {
+      "text": "02.12.1991",
+      "type": "DATE_OF_BIRTH"
+    },
+    {
+      "text": "venezolana",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Rue des Parcs 88",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "2000",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "078 233 50 19",
+      "type": "PHONE"
+    },
+    {
+      "text": "L-NE-0093315",
+      "type": "PERMIT_NUMBER"
+    },
+    {
+      "text": "TriColis Neuchâtel SA",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "05.08.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 1'610.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Ophélie Vuithier",
+      "type": "PERSON"
+    },
+    {
+      "text": "16.12.2024",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 31,
+        "end": 55,
+        "text": "Servicio Jurídico Obrero",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 57,
+        "end": 66,
+        "text": "Neuchâtel",
+        "type": "CITY"
+      },
+      {
+        "start": 88,
+        "end": 110,
+        "text": "Jairo Hernan Sepulveda",
+        "type": "PERSON"
+      },
+      {
+        "start": 132,
+        "end": 142,
+        "text": "02.12.1991",
+        "type": "DATE_OF_BIRTH"
+      },
+      {
+        "start": 157,
+        "end": 167,
+        "text": "venezolana",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 179,
+        "end": 195,
+        "text": "Rue des Parcs 88",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 197,
+        "end": 201,
+        "text": "2000",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 202,
+        "end": 211,
+        "text": "Neuchâtel",
+        "type": "CITY"
+      },
+      {
+        "start": 222,
+        "end": 235,
+        "text": "078 233 50 19",
+        "type": "PHONE"
+      },
+      {
+        "start": 252,
+        "end": 264,
+        "text": "L-NE-0093315",
+        "type": "PERMIT_NUMBER"
+      },
+      {
+        "start": 276,
+        "end": 297,
+        "text": "TriColis Neuchâtel SA",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 330,
+        "end": 340,
+        "text": "05.08.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 467,
+        "end": 478,
+        "text": "CHF 1'610.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 493,
+        "end": 509,
+        "text": "Ophélie Vuithier",
+        "type": "PERSON"
+      },
+      {
+        "start": 511,
+        "end": 521,
+        "text": "16.12.2024",
+        "type": "DATE"
+      }
+    ]
+  ]
+}

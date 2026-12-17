@@ -1,0 +1,119 @@
+{
+  "name": "train-n-040",
+  "description": "Cleaner dismissed while incapacitated after a non-work accident, imperfect German letter, Reinigung. Written by hand, all data is fictional.",
+  "documents": [
+    "Sehr geehrte Damen und Herren von Sauberwelt AG\n\nIch bin Krisztina Varga-Szabó, ich arbeite bei Ihnen seit 4 Jahren in Pflegeheim Sonnmatt Reinigung. Am 08.03.2026 ich bin mit Ski gefallen, Knie kaputt, Operation. Ich habe Arztzeugnis geschickt bis 30.04.2026.\n\nJetzt ich bekomme Kündigung vom 20.03.2026. Ich denke, das ist nicht korrekt, weil ich bin krank. Bitte Sie nehmen Kündigung zurück.\n\nMit freundlichen Grüssen\nKrisztina Varga-Szabó\nWinterthurerstrasse 47\n8610 Uster\nPersonal-Nr. 77-41205"
+  ],
+  "expected": [
+    {
+      "text": "Sauberwelt AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Krisztina Varga-Szabó",
+      "type": "PERSON"
+    },
+    {
+      "text": "Pflegeheim Sonnmatt",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "08.03.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "30.04.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "20.03.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Winterthurerstrasse 47",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "8610",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Uster",
+      "type": "CITY"
+    },
+    {
+      "text": "77-41205",
+      "type": "CUSTOMER_NUMBER"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 34,
+        "end": 47,
+        "text": "Sauberwelt AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 57,
+        "end": 78,
+        "text": "Krisztina Varga-Szabó",
+        "type": "PERSON"
+      },
+      {
+        "start": 119,
+        "end": 138,
+        "text": "Pflegeheim Sonnmatt",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 153,
+        "end": 163,
+        "text": "08.03.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 249,
+        "end": 259,
+        "text": "30.04.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 294,
+        "end": 304,
+        "text": "20.03.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 421,
+        "end": 442,
+        "text": "Krisztina Varga-Szabó",
+        "type": "PERSON"
+      },
+      {
+        "start": 443,
+        "end": 465,
+        "text": "Winterthurerstrasse 47",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 466,
+        "end": 470,
+        "text": "8610",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 471,
+        "end": 476,
+        "text": "Uster",
+        "type": "CITY"
+      },
+      {
+        "start": 490,
+        "end": 498,
+        "text": "77-41205",
+        "type": "CUSTOMER_NUMBER"
+      }
+    ]
+  ]
+}

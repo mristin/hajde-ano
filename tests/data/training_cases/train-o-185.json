@@ -1,0 +1,116 @@
+{
+  "name": "train-o-185",
+  "description": "English e-mail by a Filipino au-pair-type cleaner in Geneva asking for help, with French staff note. Written by hand, all data is fictional.",
+  "documents": [
+    "Hello, my name is Rhea Mae Catacutan, I work as a housekeeper for the Al-Mansouri family in Vésenaz since 14 February 2025. They pay me CHF 1'500 cash per month and I work every day from 7am to 10pm. I sleep in the laundry room. My legitimation card is with the employer. Please help me, I can only call when they are out. +41 78 330 61 92",
+    "Note CCSI, 2.10.2025: employeurs diplomates? Vérifier statut carte de légitimation auprès de la Mission. Orienter vers le Bureau de l'amiable compositeur (BAC)."
+  ],
+  "expected": [
+    {
+      "text": "Rhea Mae Catacutan",
+      "type": "PERSON"
+    },
+    {
+      "text": "Al-Mansouri",
+      "type": "FAMILY"
+    },
+    {
+      "text": "Vésenaz",
+      "type": "CITY"
+    },
+    {
+      "text": "14 February 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 1'500",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "+41 78 330 61 92",
+      "type": "PHONE"
+    },
+    {
+      "text": "CCSI",
+      "type": "ORG_ABBREVIATION"
+    },
+    {
+      "text": "2.10.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Bureau de l'amiable compositeur",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "BAC",
+      "type": "ORG_ABBREVIATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 18,
+        "end": 36,
+        "text": "Rhea Mae Catacutan",
+        "type": "PERSON"
+      },
+      {
+        "start": 70,
+        "end": 81,
+        "text": "Al-Mansouri",
+        "type": "FAMILY"
+      },
+      {
+        "start": 92,
+        "end": 99,
+        "text": "Vésenaz",
+        "type": "CITY"
+      },
+      {
+        "start": 106,
+        "end": 122,
+        "text": "14 February 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 136,
+        "end": 145,
+        "text": "CHF 1'500",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 323,
+        "end": 339,
+        "text": "+41 78 330 61 92",
+        "type": "PHONE"
+      }
+    ],
+    [
+      {
+        "start": 5,
+        "end": 9,
+        "text": "CCSI",
+        "type": "ORG_ABBREVIATION"
+      },
+      {
+        "start": 11,
+        "end": 20,
+        "text": "2.10.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 122,
+        "end": 153,
+        "text": "Bureau de l'amiable compositeur",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 155,
+        "end": 158,
+        "text": "BAC",
+        "type": "ORG_ABBREVIATION"
+      }
+    ]
+  ]
+}

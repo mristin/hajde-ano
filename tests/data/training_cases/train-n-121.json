@@ -1,0 +1,163 @@
+{
+  "name": "train-n-121",
+  "description": "Intake form: deposit for a room in a company house withheld for unbilled heating costs, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "Anmeldeformular Rechtsberatung – Gewerkschaft Syna Olten\n\nName, Vorname: Bajraktari, Liridon\nGeburtsdatum: 14.02.1991\nAHV-Nr.: 756.4471.2093.58\nAdresse: Tannwaldstrasse 77, 4600 Olten\nTelefon: 076 209 83 41\nArbeitgeber: Jurafuss Transporte AG, Hägendorf\n\nAnliegen (vom Ratsuchenden ausgefüllt): Ich hatte Zimmer in Haus von Firma, bin ausgezogen 31.10.2025. Firma gibt Kaution CHF 700 nicht zurück, sagt Heizkosten noch offen. Ich habe nie Abrechnung gesehen.\n\nTermin: 11.11.2025, 16.30 Uhr, bei Herrn Marcel Studer"
+  ],
+  "expected": [
+    {
+      "text": "Syna Olten",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Bajraktari",
+      "type": "PERSON"
+    },
+    {
+      "text": "Liridon",
+      "type": "PERSON"
+    },
+    {
+      "text": "14.02.1991",
+      "type": "DATE_OF_BIRTH"
+    },
+    {
+      "text": "756.4471.2093.58",
+      "type": "SOCIAL_SECURITY_NUMBER"
+    },
+    {
+      "text": "Tannwaldstrasse 77",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "4600",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Olten",
+      "type": "CITY"
+    },
+    {
+      "text": "076 209 83 41",
+      "type": "PHONE"
+    },
+    {
+      "text": "Jurafuss Transporte AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Hägendorf",
+      "type": "CITY"
+    },
+    {
+      "text": "31.10.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 700",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "11.11.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Marcel Studer",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 46,
+        "end": 56,
+        "text": "Syna Olten",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 73,
+        "end": 83,
+        "text": "Bajraktari",
+        "type": "PERSON"
+      },
+      {
+        "start": 85,
+        "end": 92,
+        "text": "Liridon",
+        "type": "PERSON"
+      },
+      {
+        "start": 107,
+        "end": 117,
+        "text": "14.02.1991",
+        "type": "DATE_OF_BIRTH"
+      },
+      {
+        "start": 127,
+        "end": 143,
+        "text": "756.4471.2093.58",
+        "type": "SOCIAL_SECURITY_NUMBER"
+      },
+      {
+        "start": 153,
+        "end": 171,
+        "text": "Tannwaldstrasse 77",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 173,
+        "end": 177,
+        "text": "4600",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 178,
+        "end": 183,
+        "text": "Olten",
+        "type": "CITY"
+      },
+      {
+        "start": 193,
+        "end": 206,
+        "text": "076 209 83 41",
+        "type": "PHONE"
+      },
+      {
+        "start": 220,
+        "end": 242,
+        "text": "Jurafuss Transporte AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 244,
+        "end": 253,
+        "text": "Hägendorf",
+        "type": "CITY"
+      },
+      {
+        "start": 346,
+        "end": 356,
+        "text": "31.10.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 377,
+        "end": 384,
+        "text": "CHF 700",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 469,
+        "end": 479,
+        "text": "11.11.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 502,
+        "end": 515,
+        "text": "Marcel Studer",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

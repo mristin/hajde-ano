@@ -1,0 +1,148 @@
+{
+  "name": "test-es-228",
+  "description": "Couple of caretakers in a building, wife injured, service flat and sick pay, two documents, Reinigung, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Nota de asesoría – ASLOCA Vaud / permanencia en español, 03/03/2025\n\nLos esposos Lucumí, colombianos, son conserjes del inmueble de la Avenue de Morges 112 en Lausana desde 2019. El contrato de conserjería con la administración Régie Montbenon SA incluye el piso de cuatro habitaciones en la planta baja (alquiler reducido: CHF 950.– al mes).\n\nEl 10/01/2025 la Sra. se cayó en las escaleras heladas al sacar los contenedores y se fracturó la cadera. La régie les escribió que, si la limpieza no se hace «correctamente», rescindirá el contrato de conserjería y con él el piso.\n\nExplicamos que la conserjería durante la baja la puede hacer provisionalmente el marido con acuerdo de la régie, y que la rescisión del piso debe hacerse con el formulario oficial. Pediremos además el número de siniestro de la aseguradora de accidentes.",
+    "Correo de Régie Montbenon SA, 12/03/2025:\n«Nous prenons note que M. Lucumí assure seul le service jusqu'à nouvel avis. La caisse accidents de la régie est la Bâloise Assurances, sinistre 7-2025-04419.»"
+  ],
+  "expected": [
+    {
+      "text": "ASLOCA Vaud",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "03/03/2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Lucumí",
+      "type": "FAMILY"
+    },
+    {
+      "text": "colombianos",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Avenue de Morges 112",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "Lausana",
+      "type": "CITY"
+    },
+    {
+      "text": "Régie Montbenon SA",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "CHF 950.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "10/01/2025",
+      "type": "DATE"
+    },
+    {
+      "text": "12/03/2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Bâloise Assurances",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "7-2025-04419",
+      "type": "CASE_NUMBER"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 19,
+        "end": 30,
+        "text": "ASLOCA Vaud",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 57,
+        "end": 67,
+        "text": "03/03/2025",
+        "type": "DATE"
+      },
+      {
+        "start": 81,
+        "end": 87,
+        "text": "Lucumí",
+        "type": "FAMILY"
+      },
+      {
+        "start": 89,
+        "end": 100,
+        "text": "colombianos",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 135,
+        "end": 155,
+        "text": "Avenue de Morges 112",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 159,
+        "end": 166,
+        "text": "Lausana",
+        "type": "CITY"
+      },
+      {
+        "start": 228,
+        "end": 246,
+        "text": "Régie Montbenon SA",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 324,
+        "end": 333,
+        "text": "CHF 950.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 347,
+        "end": 357,
+        "text": "10/01/2025",
+        "type": "DATE"
+      }
+    ],
+    [
+      {
+        "start": 10,
+        "end": 28,
+        "text": "Régie Montbenon SA",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 30,
+        "end": 40,
+        "text": "12/03/2025",
+        "type": "DATE"
+      },
+      {
+        "start": 68,
+        "end": 74,
+        "text": "Lucumí",
+        "type": "FAMILY"
+      },
+      {
+        "start": 158,
+        "end": 176,
+        "text": "Bâloise Assurances",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 187,
+        "end": 199,
+        "text": "7-2025-04419",
+        "type": "CASE_NUMBER"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "name": "test-en-386",
+  "description": "Cape Verdean construction-site cleaner has her fixed hours cut by text message, chat with union, cleaning, English. Written by hand, all data is fictional.",
+  "documents": [
+    "Hi Fabienne, Edna here (Baureinigung). Today Clean & Build Services GmbH send me message: from Monday only 20 hours not 42. My contract says 42 hours fix. Can they do this? I send you contract photo. Edna Fortes Varela, 078 309 47 12",
+    "Hi Edna, no, a fixed 42-hour contract cannot be cut by a message. Write to them that you offer your full working time, I'll send you a text you can copy. Keep going to work as usual. Fabienne Gerber-Odermatt, Unia Zentralschweiz"
+  ],
+  "expected": [
+    {
+      "text": "Fabienne",
+      "type": "PERSON"
+    },
+    {
+      "text": "Edna",
+      "type": "PERSON"
+    },
+    {
+      "text": "Clean & Build Services GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Edna Fortes Varela",
+      "type": "PERSON"
+    },
+    {
+      "text": "078 309 47 12",
+      "type": "PHONE"
+    },
+    {
+      "text": "Fabienne Gerber-Odermatt",
+      "type": "PERSON"
+    },
+    {
+      "text": "Unia Zentralschweiz",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 3,
+        "end": 11,
+        "text": "Fabienne",
+        "type": "PERSON"
+      },
+      {
+        "start": 13,
+        "end": 17,
+        "text": "Edna",
+        "type": "PERSON"
+      },
+      {
+        "start": 45,
+        "end": 72,
+        "text": "Clean & Build Services GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 200,
+        "end": 218,
+        "text": "Edna Fortes Varela",
+        "type": "PERSON"
+      },
+      {
+        "start": 220,
+        "end": 233,
+        "text": "078 309 47 12",
+        "type": "PHONE"
+      }
+    ],
+    [
+      {
+        "start": 3,
+        "end": 7,
+        "text": "Edna",
+        "type": "PERSON"
+      },
+      {
+        "start": 183,
+        "end": 207,
+        "text": "Fabienne Gerber-Odermatt",
+        "type": "PERSON"
+      },
+      {
+        "start": 209,
+        "end": 228,
+        "text": "Unia Zentralschweiz",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

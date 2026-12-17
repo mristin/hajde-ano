@@ -1,0 +1,206 @@
+{
+  "name": "train-es-0189",
+  "description": "Letter of a vineyard-restaurant employer to a married couple about rent increase for their service house, with reply, two documents, Spanish, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "Domaine & Auberge du Clos-Rouge\nChemin des Vignes 14\n1096 Cully\n\nA los esposos Tumbaco\nChemin des Vignes 16, 1096 Cully\n\nCully, 15 de enero de 2025\n\nEstimados señores:\n\nDebido al aumento de los costes de energía, a partir del 1 de marzo de 2025 el alquiler de la casita que ocupan pasa de CHF 1'200.– a CHF 1'450.– mensuales. Lo descontaremos como siempre del salario.\n\nAtentamente,\nJean-Daniel Chevalley",
+    "Cully, 22 de enero de 2025\n\nSr. Chevalley:\n\nNo aceptamos el aumento. Un aumento de alquiler debe comunicarse con el formulario oficial y con al menos tres meses de antelación más diez días. Además, la casita no tiene aislamiento y ya pagamos mucha calefacción. Hemos consultado con la ASLOCA Vaud.\n\nSaludos,\nNorma y Washington Tumbaco"
+  ],
+  "expected": [
+    {
+      "text": "Domaine & Auberge du Clos-Rouge",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Chemin des Vignes 14",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "1096",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Cully",
+      "type": "CITY"
+    },
+    {
+      "text": "Tumbaco",
+      "type": "FAMILY"
+    },
+    {
+      "text": "Chemin des Vignes 16",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "15 de enero de 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "1 de marzo de 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 1'200.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 1'450.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Jean-Daniel Chevalley",
+      "type": "PERSON"
+    },
+    {
+      "text": "22 de enero de 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Chevalley",
+      "type": "PERSON"
+    },
+    {
+      "text": "ASLOCA Vaud",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Norma",
+      "type": "PERSON"
+    },
+    {
+      "text": "Washington",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 31,
+        "text": "Domaine & Auberge du Clos-Rouge",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 32,
+        "end": 52,
+        "text": "Chemin des Vignes 14",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 53,
+        "end": 57,
+        "text": "1096",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 58,
+        "end": 63,
+        "text": "Cully",
+        "type": "CITY"
+      },
+      {
+        "start": 79,
+        "end": 86,
+        "text": "Tumbaco",
+        "type": "FAMILY"
+      },
+      {
+        "start": 87,
+        "end": 107,
+        "text": "Chemin des Vignes 16",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 109,
+        "end": 113,
+        "text": "1096",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 114,
+        "end": 119,
+        "text": "Cully",
+        "type": "CITY"
+      },
+      {
+        "start": 121,
+        "end": 126,
+        "text": "Cully",
+        "type": "CITY"
+      },
+      {
+        "start": 128,
+        "end": 147,
+        "text": "15 de enero de 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 226,
+        "end": 244,
+        "text": "1 de marzo de 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 289,
+        "end": 300,
+        "text": "CHF 1'200.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 303,
+        "end": 314,
+        "text": "CHF 1'450.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 383,
+        "end": 404,
+        "text": "Jean-Daniel Chevalley",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 0,
+        "end": 5,
+        "text": "Cully",
+        "type": "CITY"
+      },
+      {
+        "start": 7,
+        "end": 26,
+        "text": "22 de enero de 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 32,
+        "end": 41,
+        "text": "Chevalley",
+        "type": "PERSON"
+      },
+      {
+        "start": 285,
+        "end": 296,
+        "text": "ASLOCA Vaud",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 308,
+        "end": 313,
+        "text": "Norma",
+        "type": "PERSON"
+      },
+      {
+        "start": 316,
+        "end": 326,
+        "text": "Washington",
+        "type": "PERSON"
+      },
+      {
+        "start": 327,
+        "end": 334,
+        "text": "Tumbaco",
+        "type": "FAMILY"
+      }
+    ]
+  ]
+}

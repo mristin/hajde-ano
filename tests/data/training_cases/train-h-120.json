@@ -1,0 +1,63 @@
+{
+  "name": "train-h-120",
+  "description": "English SMS of a domestic cleaner to an expatriate employer in Geneva. Written by hand, all data is fictional.",
+  "documents": [
+    "Hi Ms Nakashima-Reyes, this is Pilar. I finished cleaning the flat in Petit-Saconnex but the keys for the cellar are missing, I left everything with the concierge M. Ramadani. Also please remember you still owe me for November, CHF 1'150. I need it before the 20th for my rent. Thank you!"
+  ],
+  "expected": [
+    {
+      "text": "Nakashima-Reyes",
+      "type": "PERSON"
+    },
+    {
+      "text": "Pilar",
+      "type": "PERSON"
+    },
+    {
+      "text": "Petit-Saconnex",
+      "type": "CITY"
+    },
+    {
+      "text": "Ramadani",
+      "type": "PERSON"
+    },
+    {
+      "text": "CHF 1'150",
+      "type": "AMOUNT"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 6,
+        "end": 21,
+        "text": "Nakashima-Reyes",
+        "type": "PERSON"
+      },
+      {
+        "start": 31,
+        "end": 36,
+        "text": "Pilar",
+        "type": "PERSON"
+      },
+      {
+        "start": 70,
+        "end": 84,
+        "text": "Petit-Saconnex",
+        "type": "CITY"
+      },
+      {
+        "start": 166,
+        "end": 174,
+        "text": "Ramadani",
+        "type": "PERSON"
+      },
+      {
+        "start": 228,
+        "end": 237,
+        "text": "CHF 1'150",
+        "type": "AMOUNT"
+      }
+    ]
+  ]
+}

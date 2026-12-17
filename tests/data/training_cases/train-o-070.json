@@ -1,0 +1,184 @@
+{
+  "name": "train-o-070",
+  "description": "Debt-collection order for unpaid utility charges of a former staff flat and the worker's objection note, Reinigung. Written by hand, all data is fictional.",
+  "documents": [
+    "Betreibungsamt Region Emmental\nZahlungsbefehl Nr. 24-085531\n\nGläubigerin: Emmental Clean Service AG, Bernstrasse 19, 3400 Burgdorf\nSchuldnerin: Rosângela Pimentel Barbosa, Kirchbergstrasse 5, 3400 Burgdorf\n\nForderung: CHF 1'386.40 nebst Zins zu 5 % seit 01.10.2024\nForderungsgrund: Nebenkostenabrechnung Personalwohnung 2023/2024\n\nBurgdorf, 21.11.2024",
+    "Notiz Beratungsstelle, 26.11.2024: Frau Pimentel Barbosa hat am 25.11. Rechtsvorschlag erhoben. Sie hat bis Juli in der Personalwohnung gewohnt, Nebenkosten-Akonto Fr. 180.– wurde jeden Monat vom Lohn abgezogen. Abrechnung nennt Gesamtkosten der Liegenschaft, keine Aufteilung. Firma soll Belege vorlegen."
+  ],
+  "expected": [
+    {
+      "text": "Betreibungsamt Region Emmental",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "24-085531",
+      "type": "DEBT_COLLECTION_REF"
+    },
+    {
+      "text": "Emmental Clean Service AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Bernstrasse 19",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "3400",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Burgdorf",
+      "type": "CITY"
+    },
+    {
+      "text": "Rosângela Pimentel Barbosa",
+      "type": "PERSON"
+    },
+    {
+      "text": "Kirchbergstrasse 5",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "CHF 1'386.40",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "01.10.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "21.11.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "26.11.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Pimentel Barbosa",
+      "type": "PERSON"
+    },
+    {
+      "text": "25.11.",
+      "type": "DATE"
+    },
+    {
+      "text": "Fr. 180.–",
+      "type": "AMOUNT"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 30,
+        "text": "Betreibungsamt Region Emmental",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 50,
+        "end": 59,
+        "text": "24-085531",
+        "type": "DEBT_COLLECTION_REF"
+      },
+      {
+        "start": 74,
+        "end": 99,
+        "text": "Emmental Clean Service AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 101,
+        "end": 115,
+        "text": "Bernstrasse 19",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 117,
+        "end": 121,
+        "text": "3400",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 122,
+        "end": 130,
+        "text": "Burgdorf",
+        "type": "CITY"
+      },
+      {
+        "start": 144,
+        "end": 170,
+        "text": "Rosângela Pimentel Barbosa",
+        "type": "PERSON"
+      },
+      {
+        "start": 172,
+        "end": 190,
+        "text": "Kirchbergstrasse 5",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 192,
+        "end": 196,
+        "text": "3400",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 197,
+        "end": 205,
+        "text": "Burgdorf",
+        "type": "CITY"
+      },
+      {
+        "start": 218,
+        "end": 230,
+        "text": "CHF 1'386.40",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 254,
+        "end": 264,
+        "text": "01.10.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 331,
+        "end": 339,
+        "text": "Burgdorf",
+        "type": "CITY"
+      },
+      {
+        "start": 341,
+        "end": 351,
+        "text": "21.11.2024",
+        "type": "DATE"
+      }
+    ],
+    [
+      {
+        "start": 23,
+        "end": 33,
+        "text": "26.11.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 40,
+        "end": 56,
+        "text": "Pimentel Barbosa",
+        "type": "PERSON"
+      },
+      {
+        "start": 64,
+        "end": 70,
+        "text": "25.11.",
+        "type": "DATE"
+      },
+      {
+        "start": 164,
+        "end": 173,
+        "text": "Fr. 180.–",
+        "type": "AMOUNT"
+      }
+    ]
+  ]
+}

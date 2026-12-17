@@ -1,0 +1,178 @@
+{
+  "name": "test-es-435",
+  "description": "Supplementary benefits for a retired cleaner, Spanish note plus office reply, two documents. Written by hand, all data is fictional.",
+  "documents": [
+    "Nota de asesoría – Pro Senectute Kanton Zug, 05.03.2025\n\nLa Sra. Encarnación Lavín Somoza, gallega, 66 años, limpió durante 31 años oficinas en Zug para la empresa Zuger Reinigungsdienst Hess AG. Su renta AVS es de CHF 1'612.– al mes, la de la caja de pensiones de CHF 340.–. Paga CHF 1'480.– de alquiler en Baar.\n\nNo sabía que puede pedir prestaciones complementarias (Ergänzungsleistungen). Hoy llenamos la solicitud para la Ausgleichskasse Zug. Cuenta para el pago: CH05 0078 7000 0552 1943 8.",
+    "Sehr geehrte Frau Lavín Somoza\n\nWir bestätigen den Eingang Ihres Gesuchs um Ergänzungsleistungen vom 05.03.2025. Für die Prüfung benötigen wir noch die Steuerveranlagung und den aktuellen Mietvertrag. Bitte reichen Sie die Unterlagen bis 04.04.2025 ein.\n\nAusgleichskasse Zug\nAbteilung Ergänzungsleistungen\nGeschäfts-Nr. EL-ZG-2025-1167"
+  ],
+  "expected": [
+    {
+      "text": "Pro Senectute Kanton Zug",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "05.03.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Encarnación Lavín Somoza",
+      "type": "PERSON"
+    },
+    {
+      "text": "gallega",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Zug",
+      "type": "CITY"
+    },
+    {
+      "text": "Zuger Reinigungsdienst Hess AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "CHF 1'612.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 340.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 1'480.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Baar",
+      "type": "CITY"
+    },
+    {
+      "text": "Ausgleichskasse Zug",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "CH05 0078 7000 0552 1943 8",
+      "type": "IBAN"
+    },
+    {
+      "text": "Lavín Somoza",
+      "type": "PERSON"
+    },
+    {
+      "text": "04.04.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "EL-ZG-2025-1167",
+      "type": "CASE_NUMBER"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 19,
+        "end": 43,
+        "text": "Pro Senectute Kanton Zug",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 45,
+        "end": 55,
+        "text": "05.03.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 65,
+        "end": 89,
+        "text": "Encarnación Lavín Somoza",
+        "type": "PERSON"
+      },
+      {
+        "start": 91,
+        "end": 98,
+        "text": "gallega",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 144,
+        "end": 147,
+        "text": "Zug",
+        "type": "CITY"
+      },
+      {
+        "start": 164,
+        "end": 194,
+        "text": "Zuger Reinigungsdienst Hess AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 215,
+        "end": 226,
+        "text": "CHF 1'612.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 265,
+        "end": 274,
+        "text": "CHF 340.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 281,
+        "end": 292,
+        "text": "CHF 1'480.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 308,
+        "end": 312,
+        "text": "Baar",
+        "type": "CITY"
+      },
+      {
+        "start": 427,
+        "end": 446,
+        "text": "Ausgleichskasse Zug",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 469,
+        "end": 495,
+        "text": "CH05 0078 7000 0552 1943 8",
+        "type": "IBAN"
+      }
+    ],
+    [
+      {
+        "start": 18,
+        "end": 30,
+        "text": "Lavín Somoza",
+        "type": "PERSON"
+      },
+      {
+        "start": 101,
+        "end": 111,
+        "text": "05.03.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 238,
+        "end": 248,
+        "text": "04.04.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 255,
+        "end": 274,
+        "text": "Ausgleichskasse Zug",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 320,
+        "end": 335,
+        "text": "EL-ZG-2025-1167",
+        "type": "CASE_NUMBER"
+      }
+    ]
+  ]
+}

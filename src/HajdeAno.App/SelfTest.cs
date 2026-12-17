@@ -1,49 +1,35 @@
 using HajdeAno.Core;
-using HajdeAno.Llm;
+using HajdeAno.Core.Llm;
+using HajdeAno.Ner;
 
 namespace HajdeAno.App;
 
 /// <summary>
-/// Headless self-test of a published build: loads a model with the bundled native
-/// libraries and runs the full pipeline on a fixed synthetic sentence. Used by CI to verify
-/// that the self-contained executable works; prints no private data.
+/// Headless self-test of a published build: runs the full pipeline with the bundled model on
+/// a fixed synthetic sentence, using the bundled native libraries. Used by CI to verify that the self-contained executable works; prints no
+/// private data.
 /// </summary>
 internal static class SelfTest
 {
     private const string SyntheticText =
         "Anna Müller wohnt an der Bahnhofstrasse 12, 8001 Zürich. Tel. 079 123 45 67.";
 
-    public static async Task<int> RunAsync(string[] args)
+    public static async Task<int> RunAsync()
     {
-        if (args.Length < 1)
-        {
-            Console.Error.WriteLine("Usage: HajdeAno --self-test MODEL.gguf [--no-template]");
-            return 2;
-        }
-
         try
         {
-            using var extractor = await LlamaEntityExtractor.LoadAsync(
-                new LlamaOptions
+            using (var ner = NerEntityExtractor.Load())
+            {
+                var result = await RunPipelineAsync(ner);
+                if (!result.Detections.Any(d => d.Category == Category.Person))
                 {
-                    ModelPath = args[0],
-                    ContextSize = 2048,
-                    MaxOutputTokens = 128,
-                    UseChatTemplate = !args.Contains("--no-template"),
+                    Console.Error.WriteLine("Self-test FAILED: the bundled model found no person.");
+                    return 1;
                 }
-            );
-            var anonymizer = new Anonymizer(extractor, new AnonymizationOptions());
-            var result = await anonymizer.AnalyzeAsync(
-                SyntheticText,
-                new CaseDictionary(),
-                null,
-                CancellationToken.None
-            );
-            Console.WriteLine(
-                $"Self-test OK: {result.Detections.Count} detection(s), "
-                    + $"LLM chunks: {result.FirstPassStats?.Chunks ?? 0}"
-            );
-            Console.WriteLine(result.AnonymizedText);
+
+                Report("bundled model", result);
+            }
+
             return 0;
         }
         catch (Exception e)
@@ -51,5 +37,22 @@ internal static class SelfTest
             Console.Error.WriteLine($"Self-test FAILED: {e}");
             return 1;
         }
+    }
+
+    private static Task<AnalysisResult> RunPipelineAsync(IEntityExtractor extractor) =>
+        new Anonymizer(extractor, new AnonymizationOptions()).AnalyzeAsync(
+            SyntheticText,
+            new CaseDictionary(),
+            null,
+            CancellationToken.None
+        );
+
+    private static void Report(string model, AnalysisResult result)
+    {
+        Console.WriteLine(
+            $"Self-test OK ({model}): {result.Detections.Count} detection(s), "
+                + $"model chunks: {result.FirstPassStats?.Chunks ?? 0}"
+        );
+        Console.WriteLine(result.AnonymizedText);
     }
 }

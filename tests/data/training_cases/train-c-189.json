@@ -1,0 +1,73 @@
+{
+  "name": "train-c-189",
+  "description": "Night porter charged a meal flat rate although the kitchen is closed during his shifts, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "Boa tarde! Ich bin Ricardo Faustino, Nachtportier im Hotel Thermalquelle in Leukerbad. Jeden Monat sie ziehen ab Fr. 490 für Essen. Aber ich arbeite Nacht 23–7, Küche ist zu, ich esse nie dort! Ich habe gesagt zu Frau Grichting, sie sagt «ist Pauschale für alle». Auch kein freier Tag seit 9 Tagen. Kann man das? Mein Vertrag ist von Leuk Thermal Hotels AG. Obrigado"
+  ],
+  "expected": [
+    {
+      "text": "Ricardo Faustino",
+      "type": "PERSON"
+    },
+    {
+      "text": "Hotel Thermalquelle",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Leukerbad",
+      "type": "CITY"
+    },
+    {
+      "text": "Fr. 490",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Grichting",
+      "type": "PERSON"
+    },
+    {
+      "text": "Leuk Thermal Hotels AG",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 19,
+        "end": 35,
+        "text": "Ricardo Faustino",
+        "type": "PERSON"
+      },
+      {
+        "start": 53,
+        "end": 72,
+        "text": "Hotel Thermalquelle",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 76,
+        "end": 85,
+        "text": "Leukerbad",
+        "type": "CITY"
+      },
+      {
+        "start": 113,
+        "end": 120,
+        "text": "Fr. 490",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 218,
+        "end": 227,
+        "text": "Grichting",
+        "type": "PERSON"
+      },
+      {
+        "start": 334,
+        "end": 356,
+        "text": "Leuk Thermal Hotels AG",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

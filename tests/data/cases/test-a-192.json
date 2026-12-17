@@ -1,0 +1,103 @@
+{
+  "name": "test-a-192",
+  "description": "Husband writes that his wife leads a cleaning team but is still paid as a basic cleaner, Reinigung. Written by hand, all data is fictional.",
+  "documents": [
+    "Betreff: Lohn meiner Frau\n\nGrüezi Frau Allenspach\n\nMeine Frau, Monika Zollinger, arbeitet seit fünf Jahren bei der Thurgauer Hauswartung & Reinigung AG (THR) in Kreuzlingen. Seit März 2025 führt sie ein Team von sechs Personen: Sie teilt die Leute ein, kontrolliert die Objekte und arbeitet neue Mitarbeitende ein.\n\nAuf der Lohnabrechnung steht aber weiterhin «Reinigungsmitarbeiterin» und ein Stundenlohn von CHF 22.50. Der Chef, Herr Hansruedi Signer, sagt, eine Beförderung sei «nicht budgetiert».\n\nIst das mit dem GAV vereinbar? Meine Frau möchte nicht selber schreiben, weil sie Angst hat, das Team zu verlieren.\n\nFreundliche Grüsse\nThomas Zollinger"
+  ],
+  "expected": [
+    {
+      "text": "Allenspach",
+      "type": "PERSON"
+    },
+    {
+      "text": "Monika Zollinger",
+      "type": "PERSON"
+    },
+    {
+      "text": "Thurgauer Hauswartung & Reinigung AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "THR",
+      "type": "ORG_ABBREVIATION"
+    },
+    {
+      "text": "Kreuzlingen",
+      "type": "CITY"
+    },
+    {
+      "text": "März 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 22.50",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Hansruedi Signer",
+      "type": "PERSON"
+    },
+    {
+      "text": "Thomas Zollinger",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 39,
+        "end": 49,
+        "text": "Allenspach",
+        "type": "PERSON"
+      },
+      {
+        "start": 63,
+        "end": 79,
+        "text": "Monika Zollinger",
+        "type": "PERSON"
+      },
+      {
+        "start": 115,
+        "end": 151,
+        "text": "Thurgauer Hauswartung & Reinigung AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 153,
+        "end": 156,
+        "text": "THR",
+        "type": "ORG_ABBREVIATION"
+      },
+      {
+        "start": 161,
+        "end": 172,
+        "text": "Kreuzlingen",
+        "type": "CITY"
+      },
+      {
+        "start": 179,
+        "end": 188,
+        "text": "März 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 410,
+        "end": 419,
+        "text": "CHF 22.50",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 436,
+        "end": 452,
+        "text": "Hansruedi Signer",
+        "type": "PERSON"
+      },
+      {
+        "start": 638,
+        "end": 654,
+        "text": "Thomas Zollinger",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

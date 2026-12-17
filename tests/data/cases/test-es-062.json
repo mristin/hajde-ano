@@ -1,0 +1,83 @@
+{
+  "name": "test-es-062",
+  "description": "Cleaner dismissed after asking for written hours, short e-mail, Reinigung, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Asunto: despido\n\nBuenas tardes, me llamo Héctor Manrique y trabajo de limpiador para Fulgor Reinigung GmbH en Winterthur. Ayer, 9 de julio, pedí por escrito la lista de mis horas de junio porque en la nómina faltaban 14. Hoy el encargado, Sr. Gashi-Bajrami, me ha dado la carta de despido para el 31 de agosto. ¿Esto es legal? Puedo pasar el lunes.\n\nhector.manrique88@gmx.ch"
+  ],
+  "expected": [
+    {
+      "text": "Héctor Manrique",
+      "type": "PERSON"
+    },
+    {
+      "text": "Fulgor Reinigung GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Winterthur",
+      "type": "CITY"
+    },
+    {
+      "text": "9 de julio",
+      "type": "DATE"
+    },
+    {
+      "text": "Gashi-Bajrami",
+      "type": "PERSON"
+    },
+    {
+      "text": "31 de agosto",
+      "type": "DATE"
+    },
+    {
+      "text": "hector.manrique88@gmx.ch",
+      "type": "EMAIL"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 41,
+        "end": 56,
+        "text": "Héctor Manrique",
+        "type": "PERSON"
+      },
+      {
+        "start": 85,
+        "end": 106,
+        "text": "Fulgor Reinigung GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 110,
+        "end": 120,
+        "text": "Winterthur",
+        "type": "CITY"
+      },
+      {
+        "start": 128,
+        "end": 138,
+        "text": "9 de julio",
+        "type": "DATE"
+      },
+      {
+        "start": 243,
+        "end": 256,
+        "text": "Gashi-Bajrami",
+        "type": "PERSON"
+      },
+      {
+        "start": 297,
+        "end": 309,
+        "text": "31 de agosto",
+        "type": "DATE"
+      },
+      {
+        "start": 350,
+        "end": 374,
+        "text": "hector.manrique88@gmx.ch",
+        "type": "EMAIL"
+      }
+    ]
+  ]
+}

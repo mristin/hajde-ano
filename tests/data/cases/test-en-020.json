@@ -1,0 +1,93 @@
+{
+  "name": "test-en-020",
+  "description": "Housekeeper's handwritten-style statement of hours and missing pay, Gastro, imperfect English. Written by hand, all data is fictional.",
+  "documents": [
+    "My statement – Nimmi Wickramasinghe, room attendant, Hotel Eden am See, Spiez\n\nI start every day 7:00 but card I can only stamp at 8:00 because supervisor Mrs Hählen say so. I finish 16:30 most days, sometimes 18:00 when big groups. From June to September 2024 is about 1 hour every day not paid. Also in July they pay 22 rooms per day but I make 28 rooms.\n\nI live in staff house Seestrasse 7, room 4, they take 450 CHF for it.\n\nSigned 02.10.2024, Nimmi W."
+  ],
+  "expected": [
+    {
+      "text": "Nimmi Wickramasinghe",
+      "type": "PERSON"
+    },
+    {
+      "text": "Hotel Eden am See",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Spiez",
+      "type": "CITY"
+    },
+    {
+      "text": "Hählen",
+      "type": "PERSON"
+    },
+    {
+      "text": "Seestrasse 7",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "450 CHF",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "02.10.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Nimmi W.",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 15,
+        "end": 35,
+        "text": "Nimmi Wickramasinghe",
+        "type": "PERSON"
+      },
+      {
+        "start": 53,
+        "end": 70,
+        "text": "Hotel Eden am See",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 72,
+        "end": 77,
+        "text": "Spiez",
+        "type": "CITY"
+      },
+      {
+        "start": 159,
+        "end": 165,
+        "text": "Hählen",
+        "type": "PERSON"
+      },
+      {
+        "start": 380,
+        "end": 392,
+        "text": "Seestrasse 7",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 412,
+        "end": 419,
+        "text": "450 CHF",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 436,
+        "end": 446,
+        "text": "02.10.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 448,
+        "end": 456,
+        "text": "Nimmi W.",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

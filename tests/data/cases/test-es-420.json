@@ -1,0 +1,133 @@
+{
+  "name": "test-es-420",
+  "description": "Unemployment fund refuses benefits citing temp contract ended by worker, logistics, Spanish translation of decision. Written by hand, all data is fictional.",
+  "documents": [
+    "Traducción de la decisión (Verfügung)\n\nÖffentliche Arbeitslosenkasse des Kantons Solothurn\nDecisión n.º ALK-SO-2025-04172 del 18 de febrero de 2025\n\nAsegurado: Sr. Darwin Yépez Coronel, nacido el 02/08/1993, Bielstrasse 102, 4500 Solothurn\n\nSe suspende el derecho a la indemnización durante 31 días de control, porque el asegurado rechazó el 06.01.2025 una misión temporal adecuada ofrecida por la agencia Jura Staffing AG como preparador de pedidos en Gerlafingen.\n\nRecurso: dentro de 30 días ante el Versicherungsgericht des Kantons Solothurn.\n\nNota manuscrita del asegurado al margen: «la mision era de noche y no tengo carro, no hay bus a las 4 am»"
+  ],
+  "expected": [
+    {
+      "text": "Öffentliche Arbeitslosenkasse des Kantons Solothurn",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "ALK-SO-2025-04172",
+      "type": "CASE_NUMBER"
+    },
+    {
+      "text": "18 de febrero de 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Darwin Yépez Coronel",
+      "type": "PERSON"
+    },
+    {
+      "text": "02/08/1993",
+      "type": "DATE_OF_BIRTH"
+    },
+    {
+      "text": "Bielstrasse 102",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "4500",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Solothurn",
+      "type": "CITY"
+    },
+    {
+      "text": "06.01.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Jura Staffing AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Gerlafingen",
+      "type": "CITY"
+    },
+    {
+      "text": "Versicherungsgericht des Kantons Solothurn",
+      "type": "COURT"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 39,
+        "end": 90,
+        "text": "Öffentliche Arbeitslosenkasse des Kantons Solothurn",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 104,
+        "end": 121,
+        "text": "ALK-SO-2025-04172",
+        "type": "CASE_NUMBER"
+      },
+      {
+        "start": 126,
+        "end": 147,
+        "text": "18 de febrero de 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 164,
+        "end": 184,
+        "text": "Darwin Yépez Coronel",
+        "type": "PERSON"
+      },
+      {
+        "start": 196,
+        "end": 206,
+        "text": "02/08/1993",
+        "type": "DATE_OF_BIRTH"
+      },
+      {
+        "start": 208,
+        "end": 223,
+        "text": "Bielstrasse 102",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 225,
+        "end": 229,
+        "text": "4500",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 230,
+        "end": 239,
+        "text": "Solothurn",
+        "type": "CITY"
+      },
+      {
+        "start": 342,
+        "end": 352,
+        "text": "06.01.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 406,
+        "end": 422,
+        "text": "Jura Staffing AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 453,
+        "end": 464,
+        "text": "Gerlafingen",
+        "type": "CITY"
+      },
+      {
+        "start": 502,
+        "end": 544,
+        "text": "Versicherungsgericht des Kantons Solothurn",
+        "type": "COURT"
+      }
+    ]
+  ]
+}

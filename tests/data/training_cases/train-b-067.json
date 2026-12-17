@@ -1,0 +1,197 @@
+{
+  "name": "train-b-067",
+  "description": "Pro-rata 13th salary refused by HR citing an internal regulation, e-mail exchange and union note, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "Von: florian.becker@example.de\nAn: hr@bfs-schoenbuehl.example.ch\nDatum: 12.12.2026\nBetreff: 13. Monatslohn 2026\n\nHallo Frau Lüscher\n\nIm Arbeitsvertrag steht ein 13. Monatslohn, auszahlbar mit dem Novemberlohn. Auf meiner Abrechnung November fehlt er. Ich bin seit 1. Juni 2026 bei der Bern Fulfillment Services AG, also stehen mir mindestens 7/12 zu, rund CHF 2'680.–.\n\nGruss\nFlorian Becker\nLagerist, Personalnummer 20-7731",
+    "Von: hr@bfs-schoenbuehl.example.ch\n\nGuten Tag Herr Becker\n\nGemäss Personalreglement der BFS besteht der Anspruch auf den 13. Monatslohn erst nach einem vollen Kalenderjahr. Für 2026 haben Sie somit keinen Anspruch.\n\nFreundliche Grüsse\nJacqueline Lüscher, HR Business Partner",
+    "Notiz Unia Bern, 15.12.2026: Der Arbeitsvertrag geht dem Reglement vor, Pro-rata-Anspruch klar. Herr Becker möchte, dass wir schreiben. Brief bis 18.12. an die BFS in Schönbühl."
+  ],
+  "expected": [
+    {
+      "text": "florian.becker@example.de",
+      "type": "EMAIL"
+    },
+    {
+      "text": "hr@bfs-schoenbuehl.example.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "12.12.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Lüscher",
+      "type": "PERSON"
+    },
+    {
+      "text": "1. Juni 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Bern Fulfillment Services AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "CHF 2'680.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Florian Becker",
+      "type": "PERSON"
+    },
+    {
+      "text": "20-7731",
+      "type": "CUSTOMER_NUMBER"
+    },
+    {
+      "text": "Becker",
+      "type": "PERSON"
+    },
+    {
+      "text": "BFS",
+      "type": "ORG_ABBREVIATION"
+    },
+    {
+      "text": "Jacqueline Lüscher",
+      "type": "PERSON"
+    },
+    {
+      "text": "Unia Bern",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "15.12.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "18.12.",
+      "type": "DATE"
+    },
+    {
+      "text": "Schönbühl",
+      "type": "CITY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 5,
+        "end": 30,
+        "text": "florian.becker@example.de",
+        "type": "EMAIL"
+      },
+      {
+        "start": 35,
+        "end": 64,
+        "text": "hr@bfs-schoenbuehl.example.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 72,
+        "end": 82,
+        "text": "12.12.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 124,
+        "end": 131,
+        "text": "Lüscher",
+        "type": "PERSON"
+      },
+      {
+        "start": 264,
+        "end": 276,
+        "text": "1. Juni 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 285,
+        "end": 313,
+        "text": "Bern Fulfillment Services AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 356,
+        "end": 367,
+        "text": "CHF 2'680.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 376,
+        "end": 390,
+        "text": "Florian Becker",
+        "type": "PERSON"
+      },
+      {
+        "start": 416,
+        "end": 423,
+        "text": "20-7731",
+        "type": "CUSTOMER_NUMBER"
+      }
+    ],
+    [
+      {
+        "start": 5,
+        "end": 34,
+        "text": "hr@bfs-schoenbuehl.example.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 51,
+        "end": 57,
+        "text": "Becker",
+        "type": "PERSON"
+      },
+      {
+        "start": 88,
+        "end": 91,
+        "text": "BFS",
+        "type": "ORG_ABBREVIATION"
+      },
+      {
+        "start": 235,
+        "end": 253,
+        "text": "Jacqueline Lüscher",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 6,
+        "end": 15,
+        "text": "Unia Bern",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 17,
+        "end": 27,
+        "text": "15.12.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 101,
+        "end": 107,
+        "text": "Becker",
+        "type": "PERSON"
+      },
+      {
+        "start": 146,
+        "end": 152,
+        "text": "18.12.",
+        "type": "DATE"
+      },
+      {
+        "start": 160,
+        "end": 163,
+        "text": "BFS",
+        "type": "ORG_ABBREVIATION"
+      },
+      {
+        "start": 167,
+        "end": 176,
+        "text": "Schönbühl",
+        "type": "CITY"
+      }
+    ]
+  ]
+}

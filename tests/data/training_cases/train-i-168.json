@@ -1,0 +1,87 @@
+{
+  "name": "train-i-168",
+  "description": "Short WhatsApp from agency dispatcher demanding weekend work at a laundry, Reinigung. Written by hand, all data is fictional.",
+  "documents": [
+    "Michi (Optima Personal): Hallo Grazyna, morgen Samstag 6–14 Uhr Wäscherei Blütenweiss in Dietlikon, sonst kann ich dir nächste Woche nichts geben. Bitte bis 18h bestätigen.\nGrazyna: Michi ich habe gesagt ich arbeite nicht am wochenende wegen mein sohn\nMichi (Optima Personal): Dann muss ich jemand anderes nehmen, sorry."
+  ],
+  "expected": [
+    {
+      "text": "Michi",
+      "type": "PERSON"
+    },
+    {
+      "text": "Optima Personal",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Grazyna",
+      "type": "PERSON"
+    },
+    {
+      "text": "Wäscherei Blütenweiss",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Dietlikon",
+      "type": "CITY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 5,
+        "text": "Michi",
+        "type": "PERSON"
+      },
+      {
+        "start": 7,
+        "end": 22,
+        "text": "Optima Personal",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 31,
+        "end": 38,
+        "text": "Grazyna",
+        "type": "PERSON"
+      },
+      {
+        "start": 64,
+        "end": 85,
+        "text": "Wäscherei Blütenweiss",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 89,
+        "end": 98,
+        "text": "Dietlikon",
+        "type": "CITY"
+      },
+      {
+        "start": 173,
+        "end": 180,
+        "text": "Grazyna",
+        "type": "PERSON"
+      },
+      {
+        "start": 182,
+        "end": 187,
+        "text": "Michi",
+        "type": "PERSON"
+      },
+      {
+        "start": 252,
+        "end": 257,
+        "text": "Michi",
+        "type": "PERSON"
+      },
+      {
+        "start": 259,
+        "end": 274,
+        "text": "Optima Personal",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

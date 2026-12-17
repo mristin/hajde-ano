@@ -1,0 +1,149 @@
+{
+  "name": "train-en-0167",
+  "description": "Form for appointment at tenants' advice service, courier with company room, Logistik, English. Written by hand, all data is fictional.",
+  "documents": [
+    "ASLOCA Genève – appointment request (English form)\n\nName: Bohdan Yaremchuk\nDate of birth: 14/11/1993\nNationality: Ukrainian\nPermit: S, no. S-0092 4471\nAddress: Rue de Carouge 61, 1205 Genève\nPhone: +41 77 519 08 32\nEmployer / landlord: Rapido Coursiers Sàrl\nRent: CHF 700 (room in shared flat, deducted from salary)\nProblem: \"Employer says I must leave the room on 15/06/2025 because I stop work. I have no other place. Is this legal?\"\nAppointment given: 4 June 2025, 14:30"
+  ],
+  "expected": [
+    {
+      "text": "ASLOCA",
+      "type": "ORG_ABBREVIATION"
+    },
+    {
+      "text": "Bohdan Yaremchuk",
+      "type": "PERSON"
+    },
+    {
+      "text": "14/11/1993",
+      "type": "DATE_OF_BIRTH"
+    },
+    {
+      "text": "Ukrainian",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "S-0092 4471",
+      "type": "PERMIT_NUMBER"
+    },
+    {
+      "text": "Rue de Carouge 61",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "1205",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "+41 77 519 08 32",
+      "type": "PHONE"
+    },
+    {
+      "text": "Rapido Coursiers Sàrl",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "CHF 700",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "15/06/2025",
+      "type": "DATE"
+    },
+    {
+      "text": "4 June 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Genève",
+      "type": "CITY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 6,
+        "text": "ASLOCA",
+        "type": "ORG_ABBREVIATION"
+      },
+      {
+        "start": 7,
+        "end": 13,
+        "text": "Genève",
+        "type": "CITY"
+      },
+      {
+        "start": 58,
+        "end": 74,
+        "text": "Bohdan Yaremchuk",
+        "type": "PERSON"
+      },
+      {
+        "start": 90,
+        "end": 100,
+        "text": "14/11/1993",
+        "type": "DATE_OF_BIRTH"
+      },
+      {
+        "start": 114,
+        "end": 123,
+        "text": "Ukrainian",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 139,
+        "end": 150,
+        "text": "S-0092 4471",
+        "type": "PERMIT_NUMBER"
+      },
+      {
+        "start": 160,
+        "end": 177,
+        "text": "Rue de Carouge 61",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 179,
+        "end": 183,
+        "text": "1205",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 184,
+        "end": 190,
+        "text": "Genève",
+        "type": "CITY"
+      },
+      {
+        "start": 198,
+        "end": 214,
+        "text": "+41 77 519 08 32",
+        "type": "PHONE"
+      },
+      {
+        "start": 236,
+        "end": 257,
+        "text": "Rapido Coursiers Sàrl",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 264,
+        "end": 271,
+        "text": "CHF 700",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 365,
+        "end": 375,
+        "text": "15/06/2025",
+        "type": "DATE"
+      },
+      {
+        "start": 455,
+        "end": 466,
+        "text": "4 June 2025",
+        "type": "DATE"
+      }
+    ]
+  ]
+}

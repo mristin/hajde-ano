@@ -1,0 +1,209 @@
+{
+  "name": "train-a-023",
+  "description": "Debt collection against restaurant for outstanding wages, objection by employer, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "Verlauf Lohnforderung Ganeshan Thurairajah gegen Seeterrasse Kreuzlingen GmbH\n\n31.05.2024 – Austritt nach 3 Jahren als Koch. Offen: Lohn Mai, Ferienguthaben 9 Tage, total CHF 6'112.30.\n18.06.2024 – Mahnung per Einschreiben an die Geschäftsführerin Frau Sabine Zehnder. Keine Antwort.\n09.07.2024 – Betreibungsbegehren beim Betreibungsamt Kreuzlingen eingereicht.\n22.07.2024 – Zahlungsbefehl Nr. 24-031876 wird der Seeterrasse zugestellt.\n24.07.2024 – Zehnder erhebt Rechtsvorschlag, ohne Begründung.\n05.08.2024 – Telefon mit Zehnder: Sie behauptet, Ganeshan habe «Lebensmittel mitgenommen» und schulde ihr selbst Geld. Belege dafür hat sie nicht.\n\nNächster Schritt: Schlichtungsgesuch beim Friedensrichteramt Kreuzlingen, Streitwert unter CHF 30'000, also kostenlos. Herr Thurairajah ist inzwischen bei einem Caterer in Amriswil angestellt und kann nur am Montag zu Terminen."
+  ],
+  "expected": [
+    {
+      "text": "Ganeshan Thurairajah",
+      "type": "PERSON"
+    },
+    {
+      "text": "Seeterrasse Kreuzlingen GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "31.05.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 6'112.30",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "18.06.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Sabine Zehnder",
+      "type": "PERSON"
+    },
+    {
+      "text": "09.07.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Betreibungsamt Kreuzlingen",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "22.07.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "24-031876",
+      "type": "DEBT_COLLECTION_REF"
+    },
+    {
+      "text": "Seeterrasse",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "24.07.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Zehnder",
+      "type": "PERSON"
+    },
+    {
+      "text": "05.08.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Ganeshan",
+      "type": "PERSON"
+    },
+    {
+      "text": "Friedensrichteramt Kreuzlingen",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "CHF 30'000",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Thurairajah",
+      "type": "PERSON"
+    },
+    {
+      "text": "Amriswil",
+      "type": "CITY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 22,
+        "end": 42,
+        "text": "Ganeshan Thurairajah",
+        "type": "PERSON"
+      },
+      {
+        "start": 49,
+        "end": 77,
+        "text": "Seeterrasse Kreuzlingen GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 79,
+        "end": 89,
+        "text": "31.05.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 171,
+        "end": 183,
+        "text": "CHF 6'112.30",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 185,
+        "end": 195,
+        "text": "18.06.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 253,
+        "end": 267,
+        "text": "Sabine Zehnder",
+        "type": "PERSON"
+      },
+      {
+        "start": 284,
+        "end": 294,
+        "text": "09.07.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 322,
+        "end": 348,
+        "text": "Betreibungsamt Kreuzlingen",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 362,
+        "end": 372,
+        "text": "22.07.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 394,
+        "end": 403,
+        "text": "24-031876",
+        "type": "DEBT_COLLECTION_REF"
+      },
+      {
+        "start": 413,
+        "end": 424,
+        "text": "Seeterrasse",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 437,
+        "end": 447,
+        "text": "24.07.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 450,
+        "end": 457,
+        "text": "Zehnder",
+        "type": "PERSON"
+      },
+      {
+        "start": 499,
+        "end": 509,
+        "text": "05.08.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 524,
+        "end": 531,
+        "text": "Zehnder",
+        "type": "PERSON"
+      },
+      {
+        "start": 548,
+        "end": 556,
+        "text": "Ganeshan",
+        "type": "PERSON"
+      },
+      {
+        "start": 689,
+        "end": 719,
+        "text": "Friedensrichteramt Kreuzlingen",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 738,
+        "end": 748,
+        "text": "CHF 30'000",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 771,
+        "end": 782,
+        "text": "Thurairajah",
+        "type": "PERSON"
+      },
+      {
+        "start": 819,
+        "end": 827,
+        "text": "Amriswil",
+        "type": "CITY"
+      }
+    ]
+  ]
+}

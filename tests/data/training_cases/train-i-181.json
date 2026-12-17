@@ -1,0 +1,175 @@
+{
+  "name": "train-i-181",
+  "description": "Three documents: temp worker's message, agency reply, union note about a trial day not paid in a restaurant kitchen, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "Hallo Herr Wenger, ich habe am Samstag 7.2. den ganzen Tag im Restaurant Zur Alten Mühle in Langenthal gearbeitet, Probetag hat die Agentur gesagt, von 9 bis 22 Uhr. Jetzt sagt das Restaurant sie nehmen mich nicht und Lohn gibt es keinen. Ist das normal? Gruss Sadia Rahimi",
+    "Sehr geehrte Frau Rahimi\n\nEin Schnuppertag ist bei uns unentgeltlich, das stand in der Einladung. Die Zukunft Personal Oberaargau AG hat mit Ihnen keinen Einsatzvertrag abgeschlossen.\n\nFreundliche Grüsse\nAndrea Wenger",
+    "Notiz Unia Oberaargau, 12.02.2026, Beraterin Jasmin Kohler: 13 Stunden voll in der Küche gearbeitet, Gäste bedient = Arbeitsleistung, kein Schnuppern. Lohn nach GAV Personalverleih bzw. L-GAV geschuldet, ca. CHF 300.–. Frau Rahimi (afghanisch, Ausweis F) will sich wehren. Brief an Zukunft Personal mit Frist 27.02.2026."
+  ],
+  "expected": [
+    {
+      "text": "Wenger",
+      "type": "PERSON"
+    },
+    {
+      "text": "7.2.",
+      "type": "DATE"
+    },
+    {
+      "text": "Restaurant Zur Alten Mühle",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Langenthal",
+      "type": "CITY"
+    },
+    {
+      "text": "Sadia Rahimi",
+      "type": "PERSON"
+    },
+    {
+      "text": "Rahimi",
+      "type": "PERSON"
+    },
+    {
+      "text": "Zukunft Personal Oberaargau AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Andrea Wenger",
+      "type": "PERSON"
+    },
+    {
+      "text": "Unia Oberaargau",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "12.02.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Jasmin Kohler",
+      "type": "PERSON"
+    },
+    {
+      "text": "CHF 300.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "afghanisch",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Zukunft Personal",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "27.02.2026",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 11,
+        "end": 17,
+        "text": "Wenger",
+        "type": "PERSON"
+      },
+      {
+        "start": 39,
+        "end": 43,
+        "text": "7.2.",
+        "type": "DATE"
+      },
+      {
+        "start": 62,
+        "end": 88,
+        "text": "Restaurant Zur Alten Mühle",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 92,
+        "end": 102,
+        "text": "Langenthal",
+        "type": "CITY"
+      },
+      {
+        "start": 261,
+        "end": 273,
+        "text": "Sadia Rahimi",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 18,
+        "end": 24,
+        "text": "Rahimi",
+        "type": "PERSON"
+      },
+      {
+        "start": 102,
+        "end": 132,
+        "text": "Zukunft Personal Oberaargau AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 204,
+        "end": 217,
+        "text": "Andrea Wenger",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 6,
+        "end": 21,
+        "text": "Unia Oberaargau",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 23,
+        "end": 33,
+        "text": "12.02.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 45,
+        "end": 58,
+        "text": "Jasmin Kohler",
+        "type": "PERSON"
+      },
+      {
+        "start": 208,
+        "end": 217,
+        "text": "CHF 300.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 224,
+        "end": 230,
+        "text": "Rahimi",
+        "type": "PERSON"
+      },
+      {
+        "start": 232,
+        "end": 242,
+        "text": "afghanisch",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 282,
+        "end": 298,
+        "text": "Zukunft Personal",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 309,
+        "end": 319,
+        "text": "27.02.2026",
+        "type": "DATE"
+      }
+    ]
+  ]
+}

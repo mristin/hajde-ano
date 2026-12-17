@@ -1,0 +1,192 @@
+{
+  "name": "train-j-036",
+  "description": "Notice of seizure with file note of the counselling centre, Logistik; two documents. Written by hand, all data is fictional.",
+  "documents": [
+    "Betreibungsamt Hinwil\nPfändungsankündigung\n\nSchuldner: Herr Zoran Ilić, Bahnhofstrasse 61, 8340 Hinwil\nBetreibung Nr. 25-12077, Gläubigerin: Leasing Ost AG, Forderung CHF 11'260.40\n\nDie Pfändung wird am Donnerstag, 22. Januar 2026, 09.00 Uhr, im Amtslokal vollzogen. Sie haben persönlich zu erscheinen und Ihre Lohnausweise, Mietvertrag und Krankenkassenpolice mitzubringen.\n\nHinwil, 07.01.2026",
+    "Notiz Schuldenberatung Zürcher Oberland, 12.01.2026: Herr Ilić (Chauffeur bei Bachtel Transporte AG) war heute da. Leasing Auto nach Unfall Totalschaden, Restschuld. Mit ihm Budget erstellt: Nettolohn CHF 5'120.–, Miete CHF 1'480.–, zwei Kinder. Rät ihm, zur Pfändung zu gehen und Unterhalt für die Kinder belegen. Begleitung durch Frau Melanie Spörri angeboten."
+  ],
+  "expected": [
+    {
+      "text": "Betreibungsamt Hinwil",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "Zoran Ilić",
+      "type": "PERSON"
+    },
+    {
+      "text": "Bahnhofstrasse 61",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "8340",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Hinwil",
+      "type": "CITY"
+    },
+    {
+      "text": "25-12077",
+      "type": "DEBT_COLLECTION_REF"
+    },
+    {
+      "text": "Leasing Ost AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "CHF 11'260.40",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "22. Januar 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "07.01.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Schuldenberatung Zürcher Oberland",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "12.01.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Ilić",
+      "type": "PERSON"
+    },
+    {
+      "text": "Bachtel Transporte AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "CHF 5'120.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 1'480.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Melanie Spörri",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 21,
+        "text": "Betreibungsamt Hinwil",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 60,
+        "end": 70,
+        "text": "Zoran Ilić",
+        "type": "PERSON"
+      },
+      {
+        "start": 72,
+        "end": 89,
+        "text": "Bahnhofstrasse 61",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 91,
+        "end": 95,
+        "text": "8340",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 96,
+        "end": 102,
+        "text": "Hinwil",
+        "type": "CITY"
+      },
+      {
+        "start": 118,
+        "end": 126,
+        "text": "25-12077",
+        "type": "DEBT_COLLECTION_REF"
+      },
+      {
+        "start": 141,
+        "end": 155,
+        "text": "Leasing Ost AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 167,
+        "end": 180,
+        "text": "CHF 11'260.40",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 215,
+        "end": 230,
+        "text": "22. Januar 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 376,
+        "end": 382,
+        "text": "Hinwil",
+        "type": "CITY"
+      },
+      {
+        "start": 384,
+        "end": 394,
+        "text": "07.01.2026",
+        "type": "DATE"
+      }
+    ],
+    [
+      {
+        "start": 6,
+        "end": 39,
+        "text": "Schuldenberatung Zürcher Oberland",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 41,
+        "end": 51,
+        "text": "12.01.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 58,
+        "end": 62,
+        "text": "Ilić",
+        "type": "PERSON"
+      },
+      {
+        "start": 78,
+        "end": 99,
+        "text": "Bachtel Transporte AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 201,
+        "end": 212,
+        "text": "CHF 5'120.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 220,
+        "end": 231,
+        "text": "CHF 1'480.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 337,
+        "end": 351,
+        "text": "Melanie Spörri",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "name": "test-e-128",
+  "description": "Truck driver charged for overweight fines imposed on the company, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "Sehr geehrter Herr Tanner\n\nIch bin Chauffeur bei der Kieswerk & Transporte Sarganserland AG in Mels. Am 12.2.2026 und 3.3.2026 hat die Polizei meinen Lastwagen gewogen, er war überladen. Geladen hat aber der Radlader im Kieswerk, nicht ich, und der Disponent, Herr Erich Bless, hat gesagt „passt schon, fahr“. Jetzt hat die Firma die zwei Bussen von zusammen Fr. 1'180.– von meinem Lohn abgezogen. Auf der Lohnabrechnung steht „Bussen Fahrer“.\n\nIch bin aus dem Iran und seit 2010 in der Schweiz, ich will keine Probleme, aber das ist nicht gerecht.\n\nFreundliche Grüsse\nAli Reza Mohammadi\nmohammadi.ar@example.com"
+  ],
+  "expected": [
+    {
+      "text": "Tanner",
+      "type": "PERSON"
+    },
+    {
+      "text": "Kieswerk & Transporte Sarganserland AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Mels",
+      "type": "CITY"
+    },
+    {
+      "text": "12.2.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "3.3.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Erich Bless",
+      "type": "PERSON"
+    },
+    {
+      "text": "Fr. 1'180.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Iran",
+      "type": "COUNTRY"
+    },
+    {
+      "text": "Schweiz",
+      "type": "COUNTRY"
+    },
+    {
+      "text": "Ali Reza Mohammadi",
+      "type": "PERSON"
+    },
+    {
+      "text": "mohammadi.ar@example.com",
+      "type": "EMAIL"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 19,
+        "end": 25,
+        "text": "Tanner",
+        "type": "PERSON"
+      },
+      {
+        "start": 53,
+        "end": 91,
+        "text": "Kieswerk & Transporte Sarganserland AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 95,
+        "end": 99,
+        "text": "Mels",
+        "type": "CITY"
+      },
+      {
+        "start": 104,
+        "end": 113,
+        "text": "12.2.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 118,
+        "end": 126,
+        "text": "3.3.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 265,
+        "end": 276,
+        "text": "Erich Bless",
+        "type": "PERSON"
+      },
+      {
+        "start": 359,
+        "end": 370,
+        "text": "Fr. 1'180.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 461,
+        "end": 465,
+        "text": "Iran",
+        "type": "COUNTRY"
+      },
+      {
+        "start": 487,
+        "end": 494,
+        "text": "Schweiz",
+        "type": "COUNTRY"
+      },
+      {
+        "start": 569,
+        "end": 587,
+        "text": "Ali Reza Mohammadi",
+        "type": "PERSON"
+      },
+      {
+        "start": 588,
+        "end": 612,
+        "text": "mohammadi.ar@example.com",
+        "type": "EMAIL"
+      }
+    ]
+  ]
+}

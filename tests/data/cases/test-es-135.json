@@ -1,0 +1,123 @@
+{
+  "name": "test-es-135",
+  "description": "Advice note on a pregnant warehouse worker moved to heavy lifting, Spanish, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "Nota de consulta – Centro de la Mujer Migrante, Zúrich, 10.04.2025\n\nLa Sra. Dayana Cevallos Murillo, venezolana, embarazada de 5 meses, trabaja en el almacén de devoluciones de Retourenwerk Glattbrugg AG. Su jefa, la Sra. Petra Schoch, la ha pasado del puesto de control de calidad a la descarga de cajas de hasta 15 kg.\n\nSegún la ordenanza de protección de la maternidad, eso no está permitido. La Sra. Cevallos tiene un certificado médico del 02.04.2025.\n\nSe envía carta a la empresa y copia al Arbeitsinspektorat del Cantón de Zúrich. Teléfono: 079 840 13 57."
+  ],
+  "expected": [
+    {
+      "text": "Centro de la Mujer Migrante",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Zúrich",
+      "type": "CITY"
+    },
+    {
+      "text": "10.04.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Dayana Cevallos Murillo",
+      "type": "PERSON"
+    },
+    {
+      "text": "venezolana",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Retourenwerk Glattbrugg AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Petra Schoch",
+      "type": "PERSON"
+    },
+    {
+      "text": "Cevallos",
+      "type": "PERSON"
+    },
+    {
+      "text": "02.04.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Arbeitsinspektorat del Cantón de Zúrich",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "079 840 13 57",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 19,
+        "end": 46,
+        "text": "Centro de la Mujer Migrante",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 48,
+        "end": 54,
+        "text": "Zúrich",
+        "type": "CITY"
+      },
+      {
+        "start": 56,
+        "end": 66,
+        "text": "10.04.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 76,
+        "end": 99,
+        "text": "Dayana Cevallos Murillo",
+        "type": "PERSON"
+      },
+      {
+        "start": 101,
+        "end": 111,
+        "text": "venezolana",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 177,
+        "end": 203,
+        "text": "Retourenwerk Glattbrugg AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 222,
+        "end": 234,
+        "text": "Petra Schoch",
+        "type": "PERSON"
+      },
+      {
+        "start": 404,
+        "end": 412,
+        "text": "Cevallos",
+        "type": "PERSON"
+      },
+      {
+        "start": 445,
+        "end": 455,
+        "text": "02.04.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 497,
+        "end": 536,
+        "text": "Arbeitsinspektorat del Cantón de Zúrich",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 548,
+        "end": 561,
+        "text": "079 840 13 57",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

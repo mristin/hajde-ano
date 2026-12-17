@@ -1,0 +1,43 @@
+{
+  "name": "test-c-140",
+  "description": "Cleaner told she is self-employed though the boss makes her schedule, Reinigung, Rapperswil. Written by hand, all data is fictional.",
+  "documents": [
+    "SMS 21:05: Hola, aquí Yamile, trabajo limpieza para Zürichsee Sauber GmbH in Rapperswil. Chef sagt ich bin „selbständig“ und muss AHV selber zahlen, aber er macht mein plan und gibt material. Was ist richtig?"
+  ],
+  "expected": [
+    {
+      "text": "Yamile",
+      "type": "PERSON"
+    },
+    {
+      "text": "Zürichsee Sauber GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Rapperswil",
+      "type": "CITY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 22,
+        "end": 28,
+        "text": "Yamile",
+        "type": "PERSON"
+      },
+      {
+        "start": 52,
+        "end": 73,
+        "text": "Zürichsee Sauber GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 77,
+        "end": 87,
+        "text": "Rapperswil",
+        "type": "CITY"
+      }
+    ]
+  ]
+}

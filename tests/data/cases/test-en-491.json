@@ -1,0 +1,189 @@
+{
+  "name": "test-en-491",
+  "description": "Three documents on a disputed final salary: employee e-mail, employer reply and union note, cleaning, English. Written by hand, all data is fictional.",
+  "documents": [
+    "From: ifeoma.nwachukwu@gmx.ch\nTo: office@nitidoservizi.ch\nDate: 3 February 2026\n\nDear Mr Pedrazzini,\nmy last salary for January is not on my account. You said I will get it with the holiday days, 6 days. Please pay CHF 3,480 as agreed.\nIfeoma Nwachukwu",
+    "Dear Ms Nwachukwu,\nYou left without returning the keys of two client buildings. We had to change locks for CHF 1,200, which we deduct. The rest follows.\nNitido Servizi Sagl, M. Pedrazzini",
+    "Syna Mendrisio, note 10.02.2026: Ifeoma returned the keys on 30 January, receipt signed by the site manager Ms Crivelli. Deduction not allowed. Send demand, deadline 24.02.2026, then conciliation in Mendrisio."
+  ],
+  "expected": [
+    {
+      "text": "ifeoma.nwachukwu@gmx.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "office@nitidoservizi.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "3 February 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Pedrazzini",
+      "type": "PERSON"
+    },
+    {
+      "text": "CHF 3,480",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Ifeoma Nwachukwu",
+      "type": "PERSON"
+    },
+    {
+      "text": "Nwachukwu",
+      "type": "PERSON"
+    },
+    {
+      "text": "CHF 1,200",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Nitido Servizi Sagl",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "M. Pedrazzini",
+      "type": "PERSON"
+    },
+    {
+      "text": "Syna Mendrisio",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "10.02.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Ifeoma",
+      "type": "PERSON"
+    },
+    {
+      "text": "30 January",
+      "type": "DATE"
+    },
+    {
+      "text": "Crivelli",
+      "type": "PERSON"
+    },
+    {
+      "text": "24.02.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Mendrisio",
+      "type": "CITY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 6,
+        "end": 29,
+        "text": "ifeoma.nwachukwu@gmx.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 34,
+        "end": 57,
+        "text": "office@nitidoservizi.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 64,
+        "end": 79,
+        "text": "3 February 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 89,
+        "end": 99,
+        "text": "Pedrazzini",
+        "type": "PERSON"
+      },
+      {
+        "start": 215,
+        "end": 224,
+        "text": "CHF 3,480",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 236,
+        "end": 252,
+        "text": "Ifeoma Nwachukwu",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 8,
+        "end": 17,
+        "text": "Nwachukwu",
+        "type": "PERSON"
+      },
+      {
+        "start": 107,
+        "end": 116,
+        "text": "CHF 1,200",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 153,
+        "end": 172,
+        "text": "Nitido Servizi Sagl",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 174,
+        "end": 187,
+        "text": "M. Pedrazzini",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 0,
+        "end": 14,
+        "text": "Syna Mendrisio",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 21,
+        "end": 31,
+        "text": "10.02.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 33,
+        "end": 39,
+        "text": "Ifeoma",
+        "type": "PERSON"
+      },
+      {
+        "start": 61,
+        "end": 71,
+        "text": "30 January",
+        "type": "DATE"
+      },
+      {
+        "start": 111,
+        "end": 119,
+        "text": "Crivelli",
+        "type": "PERSON"
+      },
+      {
+        "start": 166,
+        "end": 176,
+        "text": "24.02.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 199,
+        "end": 208,
+        "text": "Mendrisio",
+        "type": "CITY"
+      }
+    ]
+  ]
+}

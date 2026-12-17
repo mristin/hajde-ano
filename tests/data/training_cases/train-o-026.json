@@ -1,0 +1,125 @@
+{
+  "name": "train-o-026",
+  "description": "French SMS exchange between cleaner and supervisor about leaving the company flat, Reinigung. Written by hand, all data is fictional.",
+  "documents": [
+    "Fabrice (Net'Arve): Salut Adja, rappel: l'appart de la Rue des Moraines doit être libre le 30.9, le nouveau gars arrive le 1.10\nAdja: Fabrice je trouve rien, les régies veulent fiche de salaire et j'ai plus de travail\nFabrice (Net'Arve): c'est pas moi qui décide, voir avec Mme Burnier au bureau\nAdja: j'ai appelé l'ASLOCA, ils disent il faut une formule officielle\nFabrice (Net'Arve): ok je transmets"
+  ],
+  "expected": [
+    {
+      "text": "Fabrice",
+      "type": "PERSON"
+    },
+    {
+      "text": "Net'Arve",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Adja",
+      "type": "PERSON"
+    },
+    {
+      "text": "30.9",
+      "type": "DATE"
+    },
+    {
+      "text": "1.10",
+      "type": "DATE"
+    },
+    {
+      "text": "Burnier",
+      "type": "PERSON"
+    },
+    {
+      "text": "ASLOCA",
+      "type": "ORG_ABBREVIATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 7,
+        "text": "Fabrice",
+        "type": "PERSON"
+      },
+      {
+        "start": 9,
+        "end": 17,
+        "text": "Net'Arve",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 26,
+        "end": 30,
+        "text": "Adja",
+        "type": "PERSON"
+      },
+      {
+        "start": 91,
+        "end": 95,
+        "text": "30.9",
+        "type": "DATE"
+      },
+      {
+        "start": 123,
+        "end": 127,
+        "text": "1.10",
+        "type": "DATE"
+      },
+      {
+        "start": 128,
+        "end": 132,
+        "text": "Adja",
+        "type": "PERSON"
+      },
+      {
+        "start": 134,
+        "end": 141,
+        "text": "Fabrice",
+        "type": "PERSON"
+      },
+      {
+        "start": 218,
+        "end": 225,
+        "text": "Fabrice",
+        "type": "PERSON"
+      },
+      {
+        "start": 227,
+        "end": 235,
+        "text": "Net'Arve",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 278,
+        "end": 285,
+        "text": "Burnier",
+        "type": "PERSON"
+      },
+      {
+        "start": 296,
+        "end": 300,
+        "text": "Adja",
+        "type": "PERSON"
+      },
+      {
+        "start": 316,
+        "end": 322,
+        "text": "ASLOCA",
+        "type": "ORG_ABBREVIATION"
+      },
+      {
+        "start": 366,
+        "end": 373,
+        "text": "Fabrice",
+        "type": "PERSON"
+      },
+      {
+        "start": 375,
+        "end": 383,
+        "text": "Net'Arve",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

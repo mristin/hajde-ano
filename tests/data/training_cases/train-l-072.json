@@ -1,0 +1,154 @@
+{
+  "name": "train-l-072",
+  "description": "E-mail exchange between a Brazilian seasonal receptionist and hotel HR in Arosa about holiday pay, Gastro, two documents. Written by hand, all data is fictional.",
+  "documents": [
+    "Von: Rayane Albuquerque Pimentel <rayane.pimentel@outlook.com>\nAn: hr@waldhaus-arosa.ch\nDatum: 14.04.2025\nBetreff: Ferienguthaben Wintersaison\n\nGuten Tag Frau Hunger\n\nMeine Saison an der Rezeption endet am 21.04.2025. Laut meiner Zeiterfassung habe ich noch 9 Ferientage, die ich nicht beziehen konnte. Ich bitte Sie, diese mit dem Schlusslohn auszuzahlen (ca. CHF 1'420.–).\n\nAusserdem bitte ich um ein Arbeitszeugnis.\n\nFreundliche Grüsse\nRayane Albuquerque Pimentel",
+    "Von: Gabriela Hunger <hr@waldhaus-arosa.ch>\nDatum: 15.04.2025\n\nLiebe Rayane\n\nDie Ferien sind im Saisonlohn bereits mit 8.33 % enthalten, siehe Vertrag Ziff. 6. Eine zusätzliche Auszahlung ist daher nicht möglich. Das Zeugnis schicken wir Ihnen nach Saisonende an Ihre Adresse in Florianópolis.\n\nHerzliche Grüsse\nGabriela Hunger, HR Waldhaus Arosa Hotelbetriebs AG"
+  ],
+  "expected": [
+    {
+      "text": "Rayane Albuquerque Pimentel",
+      "type": "PERSON"
+    },
+    {
+      "text": "rayane.pimentel@outlook.com",
+      "type": "EMAIL"
+    },
+    {
+      "text": "hr@waldhaus-arosa.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "14.04.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Hunger",
+      "type": "PERSON"
+    },
+    {
+      "text": "21.04.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 1'420.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Gabriela Hunger",
+      "type": "PERSON"
+    },
+    {
+      "text": "15.04.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Rayane",
+      "type": "PERSON"
+    },
+    {
+      "text": "Florianópolis",
+      "type": "CITY"
+    },
+    {
+      "text": "Waldhaus Arosa Hotelbetriebs AG",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 5,
+        "end": 32,
+        "text": "Rayane Albuquerque Pimentel",
+        "type": "PERSON"
+      },
+      {
+        "start": 34,
+        "end": 61,
+        "text": "rayane.pimentel@outlook.com",
+        "type": "EMAIL"
+      },
+      {
+        "start": 67,
+        "end": 87,
+        "text": "hr@waldhaus-arosa.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 95,
+        "end": 105,
+        "text": "14.04.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 159,
+        "end": 165,
+        "text": "Hunger",
+        "type": "PERSON"
+      },
+      {
+        "start": 206,
+        "end": 216,
+        "text": "21.04.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 361,
+        "end": 372,
+        "text": "CHF 1'420.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 439,
+        "end": 466,
+        "text": "Rayane Albuquerque Pimentel",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 5,
+        "end": 20,
+        "text": "Gabriela Hunger",
+        "type": "PERSON"
+      },
+      {
+        "start": 22,
+        "end": 42,
+        "text": "hr@waldhaus-arosa.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 51,
+        "end": 61,
+        "text": "15.04.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 69,
+        "end": 75,
+        "text": "Rayane",
+        "type": "PERSON"
+      },
+      {
+        "start": 279,
+        "end": 292,
+        "text": "Florianópolis",
+        "type": "CITY"
+      },
+      {
+        "start": 312,
+        "end": 327,
+        "text": "Gabriela Hunger",
+        "type": "PERSON"
+      },
+      {
+        "start": 332,
+        "end": 363,
+        "text": "Waldhaus Arosa Hotelbetriebs AG",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,241 @@
+{
+  "name": "train-es-0031",
+  "description": "Three documents: claim, hotel reply and union note on unpaid 13th salary and overtime of a night porter, Gastro, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Zúrich, 03.03.2025\n\nHotel Bellerive am Zürichberg\nZürichberg Hotel Betriebs AG\nSra. Nadja Furrer, RR.HH.\nOrellistrasse 40\n8044 Zúrich\n\nReclamación – Sr. Osvaldo Lugones Ferré\n\nEstimada Sra. Furrer:\n\nEl Sr. Lugones trabajó como portero de noche hasta el 31.01.2025. Le reclamamos el 13.º salario proporcional de 2024, CHF 4'480.–, y 52 horas extra no pagadas, CHF 1'716.–. Plazo: 24.03.2025.\n\nSaludos\nClaudia Wälti, Unia Zürich",
+    "Sra. Wälti, el 13.º salario está incluido en el salario por hora según el contrato. Las horas extra no fueron ordenadas por la dirección. Saludos, N. Furrer",
+    "Nota Wälti, 26.03.2025: en el contrato de Osvaldo figura salario mensual, no por hora; la inclusión del 13.º no vale. Las horas extra las pidió por WhatsApp el jefe de recepción, Sr. Lorenz Huwiler (capturas en el expediente). Preparar solicitud de conciliación."
+  ],
+  "expected": [
+    {
+      "text": "Zúrich",
+      "type": "CITY"
+    },
+    {
+      "text": "03.03.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Hotel Bellerive am Zürichberg",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Zürichberg Hotel Betriebs AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Nadja Furrer",
+      "type": "PERSON"
+    },
+    {
+      "text": "Orellistrasse 40",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "8044",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Osvaldo Lugones Ferré",
+      "type": "PERSON"
+    },
+    {
+      "text": "Furrer",
+      "type": "PERSON"
+    },
+    {
+      "text": "Lugones",
+      "type": "PERSON"
+    },
+    {
+      "text": "31.01.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 4'480.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 1'716.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "24.03.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Claudia Wälti",
+      "type": "PERSON"
+    },
+    {
+      "text": "Unia Zürich",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Wälti",
+      "type": "PERSON"
+    },
+    {
+      "text": "N. Furrer",
+      "type": "PERSON"
+    },
+    {
+      "text": "26.03.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Osvaldo",
+      "type": "PERSON"
+    },
+    {
+      "text": "Lorenz Huwiler",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 6,
+        "text": "Zúrich",
+        "type": "CITY"
+      },
+      {
+        "start": 8,
+        "end": 18,
+        "text": "03.03.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 20,
+        "end": 49,
+        "text": "Hotel Bellerive am Zürichberg",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 50,
+        "end": 78,
+        "text": "Zürichberg Hotel Betriebs AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 84,
+        "end": 96,
+        "text": "Nadja Furrer",
+        "type": "PERSON"
+      },
+      {
+        "start": 105,
+        "end": 121,
+        "text": "Orellistrasse 40",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 122,
+        "end": 126,
+        "text": "8044",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 127,
+        "end": 133,
+        "text": "Zúrich",
+        "type": "CITY"
+      },
+      {
+        "start": 153,
+        "end": 174,
+        "text": "Osvaldo Lugones Ferré",
+        "type": "PERSON"
+      },
+      {
+        "start": 190,
+        "end": 196,
+        "text": "Furrer",
+        "type": "PERSON"
+      },
+      {
+        "start": 206,
+        "end": 213,
+        "text": "Lugones",
+        "type": "PERSON"
+      },
+      {
+        "start": 253,
+        "end": 263,
+        "text": "31.01.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 317,
+        "end": 328,
+        "text": "CHF 4'480.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 359,
+        "end": 370,
+        "text": "CHF 1'716.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 379,
+        "end": 389,
+        "text": "24.03.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 400,
+        "end": 413,
+        "text": "Claudia Wälti",
+        "type": "PERSON"
+      },
+      {
+        "start": 415,
+        "end": 426,
+        "text": "Unia Zürich",
+        "type": "ORGANIZATION"
+      }
+    ],
+    [
+      {
+        "start": 5,
+        "end": 10,
+        "text": "Wälti",
+        "type": "PERSON"
+      },
+      {
+        "start": 147,
+        "end": 156,
+        "text": "N. Furrer",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 5,
+        "end": 10,
+        "text": "Wälti",
+        "type": "PERSON"
+      },
+      {
+        "start": 12,
+        "end": 22,
+        "text": "26.03.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 42,
+        "end": 49,
+        "text": "Osvaldo",
+        "type": "PERSON"
+      },
+      {
+        "start": 183,
+        "end": 197,
+        "text": "Lorenz Huwiler",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

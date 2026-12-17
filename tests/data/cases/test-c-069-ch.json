@@ -1,0 +1,83 @@
+{
+  "name": "test-c-069-ch",
+  "description": "Flat monthly breakage fee deducted from kitchen and service staff, Gastro, Emmen. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "Ferenc Gulyas, ungarischer Koch im Bistro Gersag in Emmen, meldet, dass ihm und dem ganzen Service seit April 2026 jeden Monat ein „Bruchgeld“ von CHF 60.– abgezogen wird, egal ob etwas kaputtgeht oder nicht. Die Inhaberin, Frau Nadja Kaeslin, sagt, das sei „in der Gastronomie überall so“."
+  ],
+  "expected": [
+    {
+      "text": "Ferenc Gulyas",
+      "type": "PERSON"
+    },
+    {
+      "text": "ungarischer",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Bistro Gersag",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Emmen",
+      "type": "CITY"
+    },
+    {
+      "text": "April 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 60.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Nadja Kaeslin",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 13,
+        "text": "Ferenc Gulyas",
+        "type": "PERSON"
+      },
+      {
+        "start": 15,
+        "end": 26,
+        "text": "ungarischer",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 35,
+        "end": 48,
+        "text": "Bistro Gersag",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 52,
+        "end": 57,
+        "text": "Emmen",
+        "type": "CITY"
+      },
+      {
+        "start": 104,
+        "end": 114,
+        "text": "April 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 147,
+        "end": 155,
+        "text": "CHF 60.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 229,
+        "end": 242,
+        "text": "Nadja Kaeslin",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

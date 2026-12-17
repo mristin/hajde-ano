@@ -1,0 +1,119 @@
+{
+  "name": "train-en-0952",
+  "description": "WhatsApp chat about a wage seizure notice, cleaning, English. Written by hand, all data is fictional.",
+  "documents": [
+    "[08:12] Joy: hi Ms Brändli sorry to disturb, my boss say the Betreibungsamt Winterthur will take money from my salary now??\n[08:13] Joy: he show me a paper Lohnpfändung, CHF 900 every month\n[08:20] Ms Brändli: Good morning Joy. Don't panic. The office must leave you the Existenzminimum. Can you send me a photo of the paper?\n[08:31] Joy: [photo] reference 25-04471\n[08:35] Ms Brändli: Thanks. They calculated without your rent of CHF 1,350 at Tösstalstrasse 88. We can ask them to correct it. Come to the office on Thursday 10:00, bring the lease.\n[08:36] Joy: ok thank you so much, God bless"
+  ],
+  "expected": [
+    {
+      "text": "Joy",
+      "type": "PERSON"
+    },
+    {
+      "text": "Brändli",
+      "type": "PERSON"
+    },
+    {
+      "text": "Betreibungsamt Winterthur",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "CHF 900",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "25-04471",
+      "type": "DEBT_COLLECTION_REF"
+    },
+    {
+      "text": "CHF 1,350",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Tösstalstrasse 88",
+      "type": "ADDRESS"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 8,
+        "end": 11,
+        "text": "Joy",
+        "type": "PERSON"
+      },
+      {
+        "start": 19,
+        "end": 26,
+        "text": "Brändli",
+        "type": "PERSON"
+      },
+      {
+        "start": 61,
+        "end": 86,
+        "text": "Betreibungsamt Winterthur",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 132,
+        "end": 135,
+        "text": "Joy",
+        "type": "PERSON"
+      },
+      {
+        "start": 170,
+        "end": 177,
+        "text": "CHF 900",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 201,
+        "end": 208,
+        "text": "Brändli",
+        "type": "PERSON"
+      },
+      {
+        "start": 223,
+        "end": 226,
+        "text": "Joy",
+        "type": "PERSON"
+      },
+      {
+        "start": 334,
+        "end": 337,
+        "text": "Joy",
+        "type": "PERSON"
+      },
+      {
+        "start": 357,
+        "end": 365,
+        "text": "25-04471",
+        "type": "DEBT_COLLECTION_REF"
+      },
+      {
+        "start": 377,
+        "end": 384,
+        "text": "Brändli",
+        "type": "PERSON"
+      },
+      {
+        "start": 431,
+        "end": 440,
+        "text": "CHF 1,350",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 444,
+        "end": 461,
+        "text": "Tösstalstrasse 88",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 557,
+        "end": 560,
+        "text": "Joy",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

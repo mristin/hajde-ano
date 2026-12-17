@@ -1,0 +1,119 @@
+{
+  "name": "train-d-049",
+  "description": "Five unpaid trial days at a brasserie, refugee's e-mail, Gastro, Lausanne. Written by hand, all data is fictional.",
+  "documents": [
+    "De: Hamid Karimi <h.karimi@example.net>\nÀ: conseil@example.ch\nObjet: jours d'essai non payés\n\nBonjour,\n\nJ'ai travaillé cinq jours « à l'essai », du 3 mars au 7 mars 2025, à la Brasserie des Trois Rois, Place de la Riponne 2, à Lausanne, de 10h à 23h. Le gérant, M. Stéphane Pahud, m'a dit ensuite que je ne convenais pas et qu'un essai n'est jamais payé. Est-ce vrai? Je suis réfugié afghan et c'était mon premier emploi ici.\n\nMerci,\nHamid Karimi"
+  ],
+  "expected": [
+    {
+      "text": "Hamid Karimi",
+      "type": "PERSON"
+    },
+    {
+      "text": "h.karimi@example.net",
+      "type": "EMAIL"
+    },
+    {
+      "text": "conseil@example.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "3 mars",
+      "type": "DATE"
+    },
+    {
+      "text": "7 mars 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Brasserie des Trois Rois",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Place de la Riponne 2",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "Lausanne",
+      "type": "CITY"
+    },
+    {
+      "text": "Stéphane Pahud",
+      "type": "PERSON"
+    },
+    {
+      "text": "afghan",
+      "type": "NATIONALITY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 4,
+        "end": 16,
+        "text": "Hamid Karimi",
+        "type": "PERSON"
+      },
+      {
+        "start": 18,
+        "end": 38,
+        "text": "h.karimi@example.net",
+        "type": "EMAIL"
+      },
+      {
+        "start": 43,
+        "end": 61,
+        "text": "conseil@example.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 148,
+        "end": 154,
+        "text": "3 mars",
+        "type": "DATE"
+      },
+      {
+        "start": 158,
+        "end": 169,
+        "text": "7 mars 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 176,
+        "end": 200,
+        "text": "Brasserie des Trois Rois",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 202,
+        "end": 223,
+        "text": "Place de la Riponne 2",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 227,
+        "end": 235,
+        "text": "Lausanne",
+        "type": "CITY"
+      },
+      {
+        "start": 265,
+        "end": 279,
+        "text": "Stéphane Pahud",
+        "type": "PERSON"
+      },
+      {
+        "start": 384,
+        "end": 390,
+        "text": "afghan",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 434,
+        "end": 446,
+        "text": "Hamid Karimi",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

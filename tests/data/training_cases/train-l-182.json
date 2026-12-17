@@ -1,0 +1,119 @@
+{
+  "name": "train-l-182",
+  "description": "French WhatsApp messages of Moroccan cleaner to a friend about employer, Lausanne. Written by hand, all data is fictional.",
+  "documents": [
+    "[22/03/2025 08:14] Khadija: salam Nora, la dame de Lutry madame Chappuis elle veut plus me payer les heures du repassage, elle dit c est compris dans le ménage\n[22/03/2025 08:15] Khadija: avant c etait 4h a 25 frs maintenant elle paie 3h seulement\n[22/03/2025 08:21] Nora: faut aller au syndicat ma soeur, unia lausanne place de la riponne, ils sont gentils\n[22/03/2025 08:22] Khadija: j ai peur elle me renvoie, j ai que 3 maisons"
+  ],
+  "expected": [
+    {
+      "text": "22/03/2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Khadija",
+      "type": "PERSON"
+    },
+    {
+      "text": "Nora",
+      "type": "PERSON"
+    },
+    {
+      "text": "Lutry",
+      "type": "CITY"
+    },
+    {
+      "text": "Chappuis",
+      "type": "PERSON"
+    },
+    {
+      "text": "25 frs",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "unia lausanne",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 1,
+        "end": 11,
+        "text": "22/03/2025",
+        "type": "DATE"
+      },
+      {
+        "start": 19,
+        "end": 26,
+        "text": "Khadija",
+        "type": "PERSON"
+      },
+      {
+        "start": 34,
+        "end": 38,
+        "text": "Nora",
+        "type": "PERSON"
+      },
+      {
+        "start": 51,
+        "end": 56,
+        "text": "Lutry",
+        "type": "CITY"
+      },
+      {
+        "start": 64,
+        "end": 72,
+        "text": "Chappuis",
+        "type": "PERSON"
+      },
+      {
+        "start": 161,
+        "end": 171,
+        "text": "22/03/2025",
+        "type": "DATE"
+      },
+      {
+        "start": 179,
+        "end": 186,
+        "text": "Khadija",
+        "type": "PERSON"
+      },
+      {
+        "start": 207,
+        "end": 213,
+        "text": "25 frs",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 249,
+        "end": 259,
+        "text": "22/03/2025",
+        "type": "DATE"
+      },
+      {
+        "start": 267,
+        "end": 271,
+        "text": "Nora",
+        "type": "PERSON"
+      },
+      {
+        "start": 306,
+        "end": 319,
+        "text": "unia lausanne",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 359,
+        "end": 369,
+        "text": "22/03/2025",
+        "type": "DATE"
+      },
+      {
+        "start": 377,
+        "end": 384,
+        "text": "Khadija",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

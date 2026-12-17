@@ -1,0 +1,73 @@
+{
+  "name": "test-d-048",
+  "description": "Cook paid in cash without payslips, Gastro, Montreux. Written by hand, all data is fictional.",
+  "documents": [
+    "M. Lobsang Gyatso, cuisinier au restaurant « Le Jardin de Lhassa » à Montreux, est payé en liquide, CHF 3'000.– par mois pour six jours sur sept, sans aucune fiche de salaire. Le propriétaire, M. Patrick Despland, lui assure que les cotisations « sont payées au forfait ». Demande d'extrait de compte AVS envoyée le 12.11.2026."
+  ],
+  "expected": [
+    {
+      "text": "Lobsang Gyatso",
+      "type": "PERSON"
+    },
+    {
+      "text": "Le Jardin de Lhassa",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Montreux",
+      "type": "CITY"
+    },
+    {
+      "text": "CHF 3'000.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Patrick Despland",
+      "type": "PERSON"
+    },
+    {
+      "text": "12.11.2026",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 3,
+        "end": 17,
+        "text": "Lobsang Gyatso",
+        "type": "PERSON"
+      },
+      {
+        "start": 45,
+        "end": 64,
+        "text": "Le Jardin de Lhassa",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 69,
+        "end": 77,
+        "text": "Montreux",
+        "type": "CITY"
+      },
+      {
+        "start": 100,
+        "end": 111,
+        "text": "CHF 3'000.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 196,
+        "end": 212,
+        "text": "Patrick Despland",
+        "type": "PERSON"
+      },
+      {
+        "start": 316,
+        "end": 326,
+        "text": "12.11.2026",
+        "type": "DATE"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "name": "train-g-011",
+  "description": "French e-mail of a cross-border commuter from Mulhouse, warehouse in Muttenz, wage below minimum, French. Written by hand, all data is fictional.",
+  "documents": [
+    "De : nadia.belkacem.68@orange.fr\nÀ : info@unia-bale.example.ch\nObjet : salaire trop bas\nDate : 7 avril 2025\n\nBonjour,\n\nJe travaille depuis le 3 février 2025 comme préparatrice de commandes chez Birsmatt Lagerlogistik AG à Muttenz. J'habite à Mulhouse et je viens en train tous les jours. Mon contrat dit 21 francs de l'heure. Une collègue m'a dit que c'est en dessous du minimum de la CCT et du salaire minimum de Bâle-Ville, mais l'entrepôt est à Bâle-Campagne, je ne comprends pas ce qui s'applique.\n\nMa cheffe d'équipe, Mme Esther Rüegsegger, dit que je suis encore «en période d'essai» et que le salaire augmentera après. Est-ce que je peux venir à votre permanence ?\n\nMerci beaucoup,\nNadia Belkacem\n+33 7 81 29 64 05"
+  ],
+  "expected": [
+    {
+      "text": "nadia.belkacem.68@orange.fr",
+      "type": "EMAIL"
+    },
+    {
+      "text": "info@unia-bale.example.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "7 avril 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "3 février 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Birsmatt Lagerlogistik AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Muttenz",
+      "type": "CITY"
+    },
+    {
+      "text": "Mulhouse",
+      "type": "CITY"
+    },
+    {
+      "text": "21 francs",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Esther Rüegsegger",
+      "type": "PERSON"
+    },
+    {
+      "text": "Nadia Belkacem",
+      "type": "PERSON"
+    },
+    {
+      "text": "+33 7 81 29 64 05",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 5,
+        "end": 32,
+        "text": "nadia.belkacem.68@orange.fr",
+        "type": "EMAIL"
+      },
+      {
+        "start": 37,
+        "end": 62,
+        "text": "info@unia-bale.example.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 95,
+        "end": 107,
+        "text": "7 avril 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 142,
+        "end": 156,
+        "text": "3 février 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 194,
+        "end": 219,
+        "text": "Birsmatt Lagerlogistik AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 222,
+        "end": 229,
+        "text": "Muttenz",
+        "type": "CITY"
+      },
+      {
+        "start": 242,
+        "end": 250,
+        "text": "Mulhouse",
+        "type": "CITY"
+      },
+      {
+        "start": 304,
+        "end": 313,
+        "text": "21 francs",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 527,
+        "end": 544,
+        "text": "Esther Rüegsegger",
+        "type": "PERSON"
+      },
+      {
+        "start": 689,
+        "end": 703,
+        "text": "Nadia Belkacem",
+        "type": "PERSON"
+      },
+      {
+        "start": 704,
+        "end": 721,
+        "text": "+33 7 81 29 64 05",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

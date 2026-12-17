@@ -1,0 +1,155 @@
+{
+  "name": "test-es-036-ch",
+  "description": "E-mail from a counsellor about a family's flat tied to a restaurant job being cancelled, Gastro tenancy, Spanish. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "De: Begona Etxeberria <b.etxeberria@mieterverband-sg.ch>\nPara: familia.yupanqui@bluewin.ch\nFecha: 03.04.2025\nAsunto: su piso en la Wassergasse\n\nEstimada familia Yupanqui:\n\nHe revisado la carta del Restaurant Gallusbrunnen del 28 de marzo. El restaurante rescinde a la vez el contrato de trabajo del Sr. Yupanqui y el piso de la Wassergasse 21, 9000 St. Gallen, para el 30 de abril.\n\nEsta rescisión del piso no es válida: no se usó el formulario oficial del cantón y no se respetó el plazo de tres meses. Pueden seguir viviendo en el piso y pagar el alquiler de CHF 1'470.– como siempre.\n\nPropongo que impugnemos la rescisión ante la Schlichtungsstelle für Mietverhältnisse St. Gallen para estar seguros. El plazo es de 30 días.\n\nSaludos cordiales,\nBegona Etxeberria"
+  ],
+  "expected": [
+    {
+      "text": "Begona Etxeberria",
+      "type": "PERSON"
+    },
+    {
+      "text": "b.etxeberria@mieterverband-sg.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "familia.yupanqui@bluewin.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "03.04.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Yupanqui",
+      "type": "FAMILY"
+    },
+    {
+      "text": "Restaurant Gallusbrunnen",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "28 de marzo",
+      "type": "DATE"
+    },
+    {
+      "text": "Wassergasse 21",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "9000",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "St. Gallen",
+      "type": "CITY"
+    },
+    {
+      "text": "30 de abril",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 1'470.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Schlichtungsstelle für Mietverhältnisse St. Gallen",
+      "type": "GOVERNMENT_AGENCY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 4,
+        "end": 21,
+        "text": "Begona Etxeberria",
+        "type": "PERSON"
+      },
+      {
+        "start": 23,
+        "end": 55,
+        "text": "b.etxeberria@mieterverband-sg.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 63,
+        "end": 90,
+        "text": "familia.yupanqui@bluewin.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 98,
+        "end": 108,
+        "text": "03.04.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 161,
+        "end": 169,
+        "text": "Yupanqui",
+        "type": "FAMILY"
+      },
+      {
+        "start": 197,
+        "end": 221,
+        "text": "Restaurant Gallusbrunnen",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 226,
+        "end": 237,
+        "text": "28 de marzo",
+        "type": "DATE"
+      },
+      {
+        "start": 303,
+        "end": 311,
+        "text": "Yupanqui",
+        "type": "FAMILY"
+      },
+      {
+        "start": 328,
+        "end": 342,
+        "text": "Wassergasse 21",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 344,
+        "end": 348,
+        "text": "9000",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 349,
+        "end": 359,
+        "text": "St. Gallen",
+        "type": "CITY"
+      },
+      {
+        "start": 369,
+        "end": 380,
+        "text": "30 de abril",
+        "type": "DATE"
+      },
+      {
+        "start": 561,
+        "end": 572,
+        "text": "CHF 1'470.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 633,
+        "end": 683,
+        "text": "Schlichtungsstelle für Mietverhältnisse St. Gallen",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 748,
+        "end": 765,
+        "text": "Begona Etxeberria",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

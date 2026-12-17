@@ -1,0 +1,173 @@
+{
+  "name": "test-es-101",
+  "description": "Warehouse picker paid below minimum wage via temp agency, advice note in Spanish, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "Nota de asesoría – Unia Argovia, 4 de febrero de 2025\n\nAcude el Sr. Wilmer Andrés Cuenca Tapia, de nacionalidad ecuatoriana, permiso B. Trabaja desde el 15.09.2024 como preparador de pedidos (picker) en el almacén de Hochregal Suhrtal AG en Schöftland, pero su contrato es con la agencia temporal Prontowork Personal GmbH de Aarau.\n\nCobra CHF 19.80 por hora, aunque el convenio colectivo de trabajo temporal prevé más para su categoría. Además, la agencia le descuenta CHF 45.– al mes por el chaleco y los zapatos de seguridad. Turnos de noche sin suplemento.\n\nSu supervisora en el almacén es la Sra. Lorena Imhof-Strebel. El Sr. Cuenca no quiere que se contacte a Imhof-Strebel todavía.\n\nPróxima cita: 18.02.2025. Traer nóminas de septiembre a enero.\nTel. 078 614 22 90"
+  ],
+  "expected": [
+    {
+      "text": "Unia Argovia",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "4 de febrero de 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Wilmer Andrés Cuenca Tapia",
+      "type": "PERSON"
+    },
+    {
+      "text": "ecuatoriana",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "15.09.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Hochregal Suhrtal AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Schöftland",
+      "type": "CITY"
+    },
+    {
+      "text": "Prontowork Personal GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Aarau",
+      "type": "CITY"
+    },
+    {
+      "text": "CHF 19.80",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 45.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Lorena Imhof-Strebel",
+      "type": "PERSON"
+    },
+    {
+      "text": "Cuenca",
+      "type": "PERSON"
+    },
+    {
+      "text": "Imhof-Strebel",
+      "type": "PERSON"
+    },
+    {
+      "text": "18.02.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "078 614 22 90",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 19,
+        "end": 31,
+        "text": "Unia Argovia",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 33,
+        "end": 53,
+        "text": "4 de febrero de 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 68,
+        "end": 94,
+        "text": "Wilmer Andrés Cuenca Tapia",
+        "type": "PERSON"
+      },
+      {
+        "start": 112,
+        "end": 123,
+        "text": "ecuatoriana",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 153,
+        "end": 163,
+        "text": "15.09.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 217,
+        "end": 237,
+        "text": "Hochregal Suhrtal AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 241,
+        "end": 251,
+        "text": "Schöftland",
+        "type": "CITY"
+      },
+      {
+        "start": 297,
+        "end": 321,
+        "text": "Prontowork Personal GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 325,
+        "end": 330,
+        "text": "Aarau",
+        "type": "CITY"
+      },
+      {
+        "start": 339,
+        "end": 348,
+        "text": "CHF 19.80",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 469,
+        "end": 477,
+        "text": "CHF 45.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 601,
+        "end": 621,
+        "text": "Lorena Imhof-Strebel",
+        "type": "PERSON"
+      },
+      {
+        "start": 630,
+        "end": 636,
+        "text": "Cuenca",
+        "type": "PERSON"
+      },
+      {
+        "start": 665,
+        "end": 678,
+        "text": "Imhof-Strebel",
+        "type": "PERSON"
+      },
+      {
+        "start": 703,
+        "end": 713,
+        "text": "18.02.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 757,
+        "end": 770,
+        "text": "078 614 22 90",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

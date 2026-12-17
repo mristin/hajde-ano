@@ -1,0 +1,123 @@
+{
+  "name": "test-es-310",
+  "description": "E-mail from home-care agency rejecting claim of a carer, care work, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "De: rrhh@altea-seniorenbetreuung.ch\nPara: Sra. Carmen Julia Ledesma\nFecha: 06.06.2024\nAsunto: Su reclamación del 28 de mayo\n\nEstimada Sra. Ledesma:\n\nhemos revisado su reclamación. Según nuestro contrato marco, las pausas durante la estancia en casa de la clienta (Sra. Verena Böni, Rapperswil-Jona) no se consideran tiempo de trabajo. Por eso no podemos pagarle los CHF 2.950 que solicita.\n\nLe recordamos que la manutención y el alojamiento en casa de la clienta se descuentan según el NAV con CHF 990 mensuales.\n\nAtentamente,\nMichael Gubler\nAltea Seniorenbetreuung AG"
+  ],
+  "expected": [
+    {
+      "text": "rrhh@altea-seniorenbetreuung.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "Carmen Julia Ledesma",
+      "type": "PERSON"
+    },
+    {
+      "text": "06.06.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "28 de mayo",
+      "type": "DATE"
+    },
+    {
+      "text": "Ledesma",
+      "type": "PERSON"
+    },
+    {
+      "text": "Verena Böni",
+      "type": "PERSON"
+    },
+    {
+      "text": "Rapperswil-Jona",
+      "type": "CITY"
+    },
+    {
+      "text": "CHF 2.950",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 990",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Michael Gubler",
+      "type": "PERSON"
+    },
+    {
+      "text": "Altea Seniorenbetreuung AG",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 4,
+        "end": 35,
+        "text": "rrhh@altea-seniorenbetreuung.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 47,
+        "end": 67,
+        "text": "Carmen Julia Ledesma",
+        "type": "PERSON"
+      },
+      {
+        "start": 75,
+        "end": 85,
+        "text": "06.06.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 113,
+        "end": 123,
+        "text": "28 de mayo",
+        "type": "DATE"
+      },
+      {
+        "start": 139,
+        "end": 146,
+        "text": "Ledesma",
+        "type": "PERSON"
+      },
+      {
+        "start": 269,
+        "end": 280,
+        "text": "Verena Böni",
+        "type": "PERSON"
+      },
+      {
+        "start": 282,
+        "end": 297,
+        "text": "Rapperswil-Jona",
+        "type": "CITY"
+      },
+      {
+        "start": 366,
+        "end": 375,
+        "text": "CHF 2.950",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 494,
+        "end": 501,
+        "text": "CHF 990",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 527,
+        "end": 541,
+        "text": "Michael Gubler",
+        "type": "PERSON"
+      },
+      {
+        "start": 542,
+        "end": 568,
+        "text": "Altea Seniorenbetreuung AG",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

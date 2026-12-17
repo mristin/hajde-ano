@@ -1,0 +1,53 @@
+{
+  "name": "test-en-205",
+  "description": "Short SMS from a courier after a bike fall, Logistik, English. Written by hand, all data is fictional.",
+  "documents": [
+    "Hi its Tendai. fell with the cargo bike on Langstrasse this morning, knee very swollen. dispatcher at Velorapid says just finish the tour. what do i do? 076 330 81 47"
+  ],
+  "expected": [
+    {
+      "text": "Tendai",
+      "type": "PERSON"
+    },
+    {
+      "text": "Langstrasse",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "Velorapid",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "076 330 81 47",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 7,
+        "end": 13,
+        "text": "Tendai",
+        "type": "PERSON"
+      },
+      {
+        "start": 43,
+        "end": 54,
+        "text": "Langstrasse",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 102,
+        "end": 111,
+        "text": "Velorapid",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 153,
+        "end": 166,
+        "text": "076 330 81 47",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "name": "test-en-177",
+  "description": "Reply of a cleaning company refusing to repair a leaking roof in a staff flat, English, Reinigung. Written by hand, all data is fictional.",
+  "documents": [
+    "Dear Mr Mwangi\n\nWe received your letter of 12 March 2026 about water coming through the ceiling of the flat at Weidstrasse 9 in Wil.\n\nThe flat was given to you at a reduced price of CHF 800 as a benefit of your employment, and you accepted it in the condition it was. We do not plan any work on the roof before the summer.\n\nPlease put a bucket under the leak.\n\nRegards\nClean Ostschweiz AG\nPatrick Hollenstein"
+  ],
+  "expected": [
+    {
+      "text": "Mwangi",
+      "type": "PERSON"
+    },
+    {
+      "text": "12 March 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Weidstrasse 9",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "Wil",
+      "type": "CITY"
+    },
+    {
+      "text": "CHF 800",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Clean Ostschweiz AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Patrick Hollenstein",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 8,
+        "end": 14,
+        "text": "Mwangi",
+        "type": "PERSON"
+      },
+      {
+        "start": 43,
+        "end": 56,
+        "text": "12 March 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 111,
+        "end": 124,
+        "text": "Weidstrasse 9",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 128,
+        "end": 131,
+        "text": "Wil",
+        "type": "CITY"
+      },
+      {
+        "start": 182,
+        "end": 189,
+        "text": "CHF 800",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 369,
+        "end": 388,
+        "text": "Clean Ostschweiz AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 389,
+        "end": 408,
+        "text": "Patrick Hollenstein",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

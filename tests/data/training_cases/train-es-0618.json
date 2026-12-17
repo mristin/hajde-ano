@@ -1,0 +1,119 @@
+{
+  "name": "train-es-0618",
+  "description": "Complaint to labour inspectorate about delivery riders' working hours, Logistik, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Al Amt für Wirtschaft und Arbeit del cantón de Zúrich, Arbeitsinspektorat\n\nDenuncia\n\nNosotros, repartidores de la empresa Velocena Food Delivery AG (Albisriederstrasse 199, 8047 Zúrich), queremos denunciar que la empresa nos hace trabajar turnos de hasta 12 horas sin pausa pagada, también en domingos, y que muchos estamos registrados como «autónomos» aunque recibimos órdenes del supervisor, Sr. Marco Tschudin, por un grupo de WhatsApp.\n\nEl 23.02.2025 un compañero se desmayó en la calle por el calor de la cocina de reparto y la empresa no llamó a nadie.\n\nPodemos dar más información. Contacto: Sr. Franklin Ibarra Lozano, 076 455 03 91.\n\nZúrich, 2 de marzo de 2025"
+  ],
+  "expected": [
+    {
+      "text": "Amt für Wirtschaft und Arbeit del cantón de Zúrich",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "Zúrich",
+      "type": "CITY"
+    },
+    {
+      "text": "Velocena Food Delivery AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Albisriederstrasse 199",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "8047",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Marco Tschudin",
+      "type": "PERSON"
+    },
+    {
+      "text": "23.02.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Franklin Ibarra Lozano",
+      "type": "PERSON"
+    },
+    {
+      "text": "076 455 03 91",
+      "type": "PHONE"
+    },
+    {
+      "text": "2 de marzo de 2025",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 3,
+        "end": 53,
+        "text": "Amt für Wirtschaft und Arbeit del cantón de Zúrich",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 122,
+        "end": 147,
+        "text": "Velocena Food Delivery AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 149,
+        "end": 171,
+        "text": "Albisriederstrasse 199",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 173,
+        "end": 177,
+        "text": "8047",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 178,
+        "end": 184,
+        "text": "Zúrich",
+        "type": "CITY"
+      },
+      {
+        "start": 398,
+        "end": 412,
+        "text": "Marco Tschudin",
+        "type": "PERSON"
+      },
+      {
+        "start": 444,
+        "end": 454,
+        "text": "23.02.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 603,
+        "end": 625,
+        "text": "Franklin Ibarra Lozano",
+        "type": "PERSON"
+      },
+      {
+        "start": 627,
+        "end": 640,
+        "text": "076 455 03 91",
+        "type": "PHONE"
+      },
+      {
+        "start": 643,
+        "end": 649,
+        "text": "Zúrich",
+        "type": "CITY"
+      },
+      {
+        "start": 651,
+        "end": 669,
+        "text": "2 de marzo de 2025",
+        "type": "DATE"
+      }
+    ]
+  ]
+}

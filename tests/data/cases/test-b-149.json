@@ -1,0 +1,73 @@
+{
+  "name": "test-b-149",
+  "description": "Kitchen helper's last wage cut for a 'missing' knife set, SMS to a union secretary, Gastro, Ostermundigen. Written by hand, all data is fictional.",
+  "documents": [
+    "SMS 28.02.26, 16:10 – Hallo Herr Tschannen, hier Vojislav Perović. Chef vom Bistro Rüti hat letzte Lohn 350 Fr weniger gegeben für Messer-Set das fehlt. Ich habe nie genommen, alle Köche benutzen. Soll ich unterschreiben die Austrittspapiere? Danke Vojo"
+  ],
+  "expected": [
+    {
+      "text": "28.02.26",
+      "type": "DATE"
+    },
+    {
+      "text": "Tschannen",
+      "type": "PERSON"
+    },
+    {
+      "text": "Vojislav Perović",
+      "type": "PERSON"
+    },
+    {
+      "text": "Bistro Rüti",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "350 Fr",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Vojo",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 4,
+        "end": 12,
+        "text": "28.02.26",
+        "type": "DATE"
+      },
+      {
+        "start": 33,
+        "end": 42,
+        "text": "Tschannen",
+        "type": "PERSON"
+      },
+      {
+        "start": 49,
+        "end": 65,
+        "text": "Vojislav Perović",
+        "type": "PERSON"
+      },
+      {
+        "start": 76,
+        "end": 87,
+        "text": "Bistro Rüti",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 104,
+        "end": 110,
+        "text": "350 Fr",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 249,
+        "end": 253,
+        "text": "Vojo",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

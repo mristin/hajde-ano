@@ -1,0 +1,107 @@
+{
+  "name": "train-en-0395",
+  "description": "Chat between a seasonal waitress and her manager about unpaid trial days at a lake restaurant, Gastro, English. Written by hand, all data is fictional.",
+  "documents": [
+    "Amara: Hi Mr Odermatt, I worked the 3 trial days 10.–12.5. at Seerestaurant Buochserhorn but got nothing paid. Is it coming with the May salary?\nOdermatt: Trial days are unpaid, that's normal in our business.\nAmara: The union told me trial work must be paid if I really serve guests. I served the terrace alone on Sunday.\nOdermatt: Ok I check with Mrs Barmettler from accounting. Max 300 francs.\nAmara: Thank you. It was 27 hours. — Amara Diallo-Keita"
+  ],
+  "expected": [
+    {
+      "text": "Amara",
+      "type": "PERSON"
+    },
+    {
+      "text": "Odermatt",
+      "type": "PERSON"
+    },
+    {
+      "text": "10.–12.5.",
+      "type": "DATE"
+    },
+    {
+      "text": "Seerestaurant Buochserhorn",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Barmettler",
+      "type": "PERSON"
+    },
+    {
+      "text": "300 francs",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Amara Diallo-Keita",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 5,
+        "text": "Amara",
+        "type": "PERSON"
+      },
+      {
+        "start": 13,
+        "end": 21,
+        "text": "Odermatt",
+        "type": "PERSON"
+      },
+      {
+        "start": 49,
+        "end": 58,
+        "text": "10.–12.5.",
+        "type": "DATE"
+      },
+      {
+        "start": 62,
+        "end": 88,
+        "text": "Seerestaurant Buochserhorn",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 145,
+        "end": 153,
+        "text": "Odermatt",
+        "type": "PERSON"
+      },
+      {
+        "start": 209,
+        "end": 214,
+        "text": "Amara",
+        "type": "PERSON"
+      },
+      {
+        "start": 322,
+        "end": 330,
+        "text": "Odermatt",
+        "type": "PERSON"
+      },
+      {
+        "start": 352,
+        "end": 362,
+        "text": "Barmettler",
+        "type": "PERSON"
+      },
+      {
+        "start": 384,
+        "end": 394,
+        "text": "300 francs",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 396,
+        "end": 401,
+        "text": "Amara",
+        "type": "PERSON"
+      },
+      {
+        "start": 433,
+        "end": 451,
+        "text": "Amara Diallo-Keita",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

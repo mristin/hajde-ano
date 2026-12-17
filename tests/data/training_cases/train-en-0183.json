@@ -1,0 +1,53 @@
+{
+  "name": "train-en-0183",
+  "description": "Text message from Nigerian warehouse worker asking about notice of shared company flat, Logistik, English. Written by hand, all data is fictional.",
+  "documents": [
+    "Good morning sir, this is Chidozie from the meeting Tuesday. Logiflow Schweiz gave me paper today, I must leave the flat in Spreitenbach by 30.11. Paper is not the form you show us, just letter with logo. What I do now? I send photo on whatsapp."
+  ],
+  "expected": [
+    {
+      "text": "Chidozie",
+      "type": "PERSON"
+    },
+    {
+      "text": "Logiflow Schweiz",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Spreitenbach",
+      "type": "CITY"
+    },
+    {
+      "text": "30.11.",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 26,
+        "end": 34,
+        "text": "Chidozie",
+        "type": "PERSON"
+      },
+      {
+        "start": 61,
+        "end": 77,
+        "text": "Logiflow Schweiz",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 124,
+        "end": 136,
+        "text": "Spreitenbach",
+        "type": "CITY"
+      },
+      {
+        "start": 140,
+        "end": 146,
+        "text": "30.11.",
+        "type": "DATE"
+      }
+    ]
+  ]
+}

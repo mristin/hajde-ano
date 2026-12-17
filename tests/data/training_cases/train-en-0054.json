@@ -1,0 +1,112 @@
+{
+  "name": "train-en-0054",
+  "description": "SMS about Sunday cleaning without surcharge and reply of union, Reinigung, English. Written by hand, all data is fictional.",
+  "documents": [
+    "hi Kwame here. boss from Sauber Express says no extra money for sunday cleaning at Coop Wil, 6 hours on 19.10. is that legal?? pls call me 079 284 61 07",
+    "Hi Kwame, Sunday work needs a surcharge under the GAV unless it is your normal working day by contract. Bring your payslip for October to our office at Unterstrasse 22 on Thursday afternoon. Regards, Selin Aydemir, Unia St. Gallen"
+  ],
+  "expected": [
+    {
+      "text": "Kwame",
+      "type": "PERSON"
+    },
+    {
+      "text": "Sauber Express",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Coop",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Wil",
+      "type": "CITY"
+    },
+    {
+      "text": "19.10.",
+      "type": "DATE"
+    },
+    {
+      "text": "079 284 61 07",
+      "type": "PHONE"
+    },
+    {
+      "text": "Unterstrasse 22",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "Selin Aydemir",
+      "type": "PERSON"
+    },
+    {
+      "text": "Unia St. Gallen",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 3,
+        "end": 8,
+        "text": "Kwame",
+        "type": "PERSON"
+      },
+      {
+        "start": 25,
+        "end": 39,
+        "text": "Sauber Express",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 83,
+        "end": 87,
+        "text": "Coop",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 88,
+        "end": 91,
+        "text": "Wil",
+        "type": "CITY"
+      },
+      {
+        "start": 104,
+        "end": 110,
+        "text": "19.10.",
+        "type": "DATE"
+      },
+      {
+        "start": 139,
+        "end": 152,
+        "text": "079 284 61 07",
+        "type": "PHONE"
+      }
+    ],
+    [
+      {
+        "start": 3,
+        "end": 8,
+        "text": "Kwame",
+        "type": "PERSON"
+      },
+      {
+        "start": 152,
+        "end": 167,
+        "text": "Unterstrasse 22",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 200,
+        "end": 213,
+        "text": "Selin Aydemir",
+        "type": "PERSON"
+      },
+      {
+        "start": 215,
+        "end": 230,
+        "text": "Unia St. Gallen",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

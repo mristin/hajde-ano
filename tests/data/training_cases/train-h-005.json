@@ -1,0 +1,149 @@
+{
+  "name": "train-h-005",
+  "description": "E-mail in French by a Senegalese night cleaner in Zurich about cancelled shifts, French, Reinigung. Written by hand, all data is fictional.",
+  "documents": [
+    "De: aminata.ndiaye88@gmail.com\nÀ: sekretariat.reinigung@unia.ch\nObjet: problème travail nettoyage nuit\nDate: 15.01.2026\n\nBonjour Monsieur Keller,\n\nJe suis Aminata Ndiaye, nous avons parlé au téléphone mardi. Je travaille la nuit pour Lumentis Bürodienste GmbH dans les bureaux d'une banque à la Löwenstrasse à Zurich. Mon contrat dit 25 heures par semaine mais depuis le 1er décembre 2025 la cheffe, Mme Vesna Kojić, me donne seulement 8 ou 10 heures. Elle dit que le client a réduit le contrat.\n\nAvec ça je gagne moins de 900 francs par mois et je ne peux pas payer mon loyer à Schlieren. Est-ce que je peux demander le salaire pour les 25 heures?\n\nJe vous envoie en pièce jointe le contrat et les fiches de salaire de novembre et décembre.\n\nMerci beaucoup\nAminata Ndiaye\n076 391 58 04"
+  ],
+  "expected": [
+    {
+      "text": "aminata.ndiaye88@gmail.com",
+      "type": "EMAIL"
+    },
+    {
+      "text": "sekretariat.reinigung@unia.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "15.01.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Keller",
+      "type": "PERSON"
+    },
+    {
+      "text": "Aminata Ndiaye",
+      "type": "PERSON"
+    },
+    {
+      "text": "Lumentis Bürodienste GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Löwenstrasse",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "Zurich",
+      "type": "CITY"
+    },
+    {
+      "text": "1er décembre 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Vesna Kojić",
+      "type": "PERSON"
+    },
+    {
+      "text": "900 francs",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Schlieren",
+      "type": "CITY"
+    },
+    {
+      "text": "076 391 58 04",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 4,
+        "end": 30,
+        "text": "aminata.ndiaye88@gmail.com",
+        "type": "EMAIL"
+      },
+      {
+        "start": 34,
+        "end": 63,
+        "text": "sekretariat.reinigung@unia.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 109,
+        "end": 119,
+        "text": "15.01.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 138,
+        "end": 144,
+        "text": "Keller",
+        "type": "PERSON"
+      },
+      {
+        "start": 155,
+        "end": 169,
+        "text": "Aminata Ndiaye",
+        "type": "PERSON"
+      },
+      {
+        "start": 234,
+        "end": 259,
+        "text": "Lumentis Bürodienste GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 295,
+        "end": 307,
+        "text": "Löwenstrasse",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 310,
+        "end": 316,
+        "text": "Zurich",
+        "type": "CITY"
+      },
+      {
+        "start": 371,
+        "end": 388,
+        "text": "1er décembre 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 404,
+        "end": 415,
+        "text": "Vesna Kojić",
+        "type": "PERSON"
+      },
+      {
+        "start": 523,
+        "end": 533,
+        "text": "900 francs",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 579,
+        "end": 588,
+        "text": "Schlieren",
+        "type": "CITY"
+      },
+      {
+        "start": 758,
+        "end": 772,
+        "text": "Aminata Ndiaye",
+        "type": "PERSON"
+      },
+      {
+        "start": 773,
+        "end": 786,
+        "text": "076 391 58 04",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

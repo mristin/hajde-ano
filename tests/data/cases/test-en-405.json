@@ -1,0 +1,73 @@
+{
+  "name": "test-en-405",
+  "description": "Voice message transcript, worker without AHV contributions paid by cleaning firm, English. Written by hand, all data is fictional.",
+  "documents": [
+    "[Voice message, transcribed by counsellor, 2 min 10 s]\n\nYes hello, it's Kwabena, Kwabena Owusu-Boateng, I was in your office last month. So I got the paper from the Ausgleichskasse, the extract from my account, and for 2023 there is nothing, zero. But I worked the whole year for Sparkle Office Services in Lausanne, every evening, they always took the AHV off my salary, I have the payslips. The boss there, Monsieur Delacrétaz, he says it's the accountant's problem. Please call me back, 076 330 81 47, after six is better. Thank you."
+  ],
+  "expected": [
+    {
+      "text": "Kwabena",
+      "type": "PERSON"
+    },
+    {
+      "text": "Kwabena Owusu-Boateng",
+      "type": "PERSON"
+    },
+    {
+      "text": "Sparkle Office Services",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Lausanne",
+      "type": "CITY"
+    },
+    {
+      "text": "Delacrétaz",
+      "type": "PERSON"
+    },
+    {
+      "text": "076 330 81 47",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 72,
+        "end": 79,
+        "text": "Kwabena",
+        "type": "PERSON"
+      },
+      {
+        "start": 81,
+        "end": 102,
+        "text": "Kwabena Owusu-Boateng",
+        "type": "PERSON"
+      },
+      {
+        "start": 280,
+        "end": 303,
+        "text": "Sparkle Office Services",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 307,
+        "end": 315,
+        "text": "Lausanne",
+        "type": "CITY"
+      },
+      {
+        "start": 418,
+        "end": 428,
+        "text": "Delacrétaz",
+        "type": "PERSON"
+      },
+      {
+        "start": 490,
+        "end": 503,
+        "text": "076 330 81 47",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

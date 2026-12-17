@@ -1,0 +1,63 @@
+{
+  "name": "train-g-157-ch",
+  "description": "Short SMS from a delivery driver to the counselling centre, Logistik. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "Guten Tag Herr Odermatt, hier Bogdan Wisniewski. Firma Nidwaldner Express hat Lohn Oktober immer noch nicht bezahlt, schon 9. November. Was soll ich machen? Gruss Bogdan"
+  ],
+  "expected": [
+    {
+      "text": "Odermatt",
+      "type": "PERSON"
+    },
+    {
+      "text": "Bogdan Wisniewski",
+      "type": "PERSON"
+    },
+    {
+      "text": "Nidwaldner Express",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "9. November",
+      "type": "DATE"
+    },
+    {
+      "text": "Bogdan",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 15,
+        "end": 23,
+        "text": "Odermatt",
+        "type": "PERSON"
+      },
+      {
+        "start": 30,
+        "end": 47,
+        "text": "Bogdan Wisniewski",
+        "type": "PERSON"
+      },
+      {
+        "start": 55,
+        "end": 73,
+        "text": "Nidwaldner Express",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 123,
+        "end": 134,
+        "text": "9. November",
+        "type": "DATE"
+      },
+      {
+        "start": 163,
+        "end": 169,
+        "text": "Bogdan",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

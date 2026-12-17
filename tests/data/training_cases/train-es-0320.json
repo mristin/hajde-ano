@@ -1,0 +1,132 @@
+{
+  "name": "train-es-0320",
+  "description": "Unemployment insurance question of a former nanny, e-mail exchange, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Hola Sra. Kälin-Arnold,\n\nle escribo porque la Arbeitslosenkasse Unia me pide una Arbeitgeberbescheinigung de mi trabajo con la familia Zgraggen en Altdorf. Trabajé allí como niñera desde el 01.09.2022 hasta el 31.01.2025. La señora Zgraggen no me contesta los mensajes.\n\n¿Qué puedo hacer? Mi número de asegurada es 756.9031.6627.14.\n\nGracias,\nLiliana Bermeo",
+    "Estimada Liliana: si la empleadora no entrega el formulario, la caja de desempleo puede pedírselo directamente. Mándame su dirección y lo escribimos juntas. Saludos, Gabriela Kälin-Arnold, Unia Uri"
+  ],
+  "expected": [
+    {
+      "text": "Kälin-Arnold",
+      "type": "PERSON"
+    },
+    {
+      "text": "Arbeitslosenkasse Unia",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Zgraggen",
+      "type": "PERSON"
+    },
+    {
+      "text": "Altdorf",
+      "type": "CITY"
+    },
+    {
+      "text": "01.09.2022",
+      "type": "DATE"
+    },
+    {
+      "text": "31.01.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "756.9031.6627.14",
+      "type": "SOCIAL_SECURITY_NUMBER"
+    },
+    {
+      "text": "Liliana Bermeo",
+      "type": "PERSON"
+    },
+    {
+      "text": "Liliana",
+      "type": "PERSON"
+    },
+    {
+      "text": "Gabriela Kälin-Arnold",
+      "type": "PERSON"
+    },
+    {
+      "text": "Unia Uri",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 10,
+        "end": 22,
+        "text": "Kälin-Arnold",
+        "type": "PERSON"
+      },
+      {
+        "start": 46,
+        "end": 68,
+        "text": "Arbeitslosenkasse Unia",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 135,
+        "end": 143,
+        "text": "Zgraggen",
+        "type": "PERSON"
+      },
+      {
+        "start": 147,
+        "end": 154,
+        "text": "Altdorf",
+        "type": "CITY"
+      },
+      {
+        "start": 190,
+        "end": 200,
+        "text": "01.09.2022",
+        "type": "DATE"
+      },
+      {
+        "start": 210,
+        "end": 220,
+        "text": "31.01.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 232,
+        "end": 240,
+        "text": "Zgraggen",
+        "type": "PERSON"
+      },
+      {
+        "start": 315,
+        "end": 331,
+        "text": "756.9031.6627.14",
+        "type": "SOCIAL_SECURITY_NUMBER"
+      },
+      {
+        "start": 343,
+        "end": 357,
+        "text": "Liliana Bermeo",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 9,
+        "end": 16,
+        "text": "Liliana",
+        "type": "PERSON"
+      },
+      {
+        "start": 166,
+        "end": 187,
+        "text": "Gabriela Kälin-Arnold",
+        "type": "PERSON"
+      },
+      {
+        "start": 189,
+        "end": 197,
+        "text": "Unia Uri",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,129 @@
+{
+  "name": "train-o-166",
+  "description": "Italian WhatsApp exchange of a waitress in a grotto near Lugano, Gastro, FAMILY. Written by hand, all data is fictional.",
+  "documents": [
+    "Giada: ciao Fabio, scusa il disturbo, sono Giada Rusconi, quella del grotto\nGiada: i coniugi Mombelli mi hanno detto che da settembre non mi pagano più le domeniche perché sono \"stagionale\"\nFabio Sindacato: Ciao Giada. Hai un contratto scritto?\nGiada: si, dice 100% fino al 31.10.2025, CHF 3'800 al mese\nFabio Sindacato: Allora devono pagare tutto fino al 31.10. Passa venerdì 14 alle 17 in Via Canonica 3, porta contratto e buste paga\nGiada: ok grazie mille!!"
+  ],
+  "expected": [
+    {
+      "text": "Giada",
+      "type": "PERSON"
+    },
+    {
+      "text": "Fabio",
+      "type": "PERSON"
+    },
+    {
+      "text": "Giada Rusconi",
+      "type": "PERSON"
+    },
+    {
+      "text": "Mombelli",
+      "type": "FAMILY"
+    },
+    {
+      "text": "31.10.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 3'800",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "31.10.",
+      "type": "DATE"
+    },
+    {
+      "text": "Via Canonica 3",
+      "type": "ADDRESS"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 5,
+        "text": "Giada",
+        "type": "PERSON"
+      },
+      {
+        "start": 12,
+        "end": 17,
+        "text": "Fabio",
+        "type": "PERSON"
+      },
+      {
+        "start": 43,
+        "end": 56,
+        "text": "Giada Rusconi",
+        "type": "PERSON"
+      },
+      {
+        "start": 76,
+        "end": 81,
+        "text": "Giada",
+        "type": "PERSON"
+      },
+      {
+        "start": 93,
+        "end": 101,
+        "text": "Mombelli",
+        "type": "FAMILY"
+      },
+      {
+        "start": 190,
+        "end": 195,
+        "text": "Fabio",
+        "type": "PERSON"
+      },
+      {
+        "start": 212,
+        "end": 217,
+        "text": "Giada",
+        "type": "PERSON"
+      },
+      {
+        "start": 245,
+        "end": 250,
+        "text": "Giada",
+        "type": "PERSON"
+      },
+      {
+        "start": 274,
+        "end": 284,
+        "text": "31.10.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 286,
+        "end": 295,
+        "text": "CHF 3'800",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 304,
+        "end": 309,
+        "text": "Fabio",
+        "type": "PERSON"
+      },
+      {
+        "start": 356,
+        "end": 362,
+        "text": "31.10.",
+        "type": "DATE"
+      },
+      {
+        "start": 391,
+        "end": 405,
+        "text": "Via Canonica 3",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 436,
+        "end": 441,
+        "text": "Giada",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

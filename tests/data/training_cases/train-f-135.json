@@ -1,0 +1,113 @@
+{
+  "name": "train-f-135",
+  "description": "Email in French from a Spanish chef asking about a non-competition clause, Lausanne, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "Objet: clause de non-concurrence\n\nBonjour Maître Bovet,\n\nJe suis chef de cuisine au restaurant L'Ardoise de Montbenon (Montbenon Gastronomie SA) depuis 2019. J'ai trouvé un nouveau poste à La Table d'Olympe à Pully, qui commence le 1er mars 2026. Mon contrat actuel contient une clause: interdiction de travailler dans un restaurant à moins de 20 km pendant deux ans, sinon peine conventionnelle de CHF 30'000.–.\n\nMon patron, M. Guillaume Dériaz, dit qu'il va me poursuivre si je pars. Est-ce que cette clause est valable pour un cuisinier? Je n'ai jamais eu accès à la clientèle.\n\nMerci d'avance,\nIñigo Etxeberria Larrañaga\n079 263 70 41"
+  ],
+  "expected": [
+    {
+      "text": "Bovet",
+      "type": "PERSON"
+    },
+    {
+      "text": "L'Ardoise de Montbenon",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Montbenon Gastronomie SA",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "La Table d'Olympe",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Pully",
+      "type": "CITY"
+    },
+    {
+      "text": "1er mars 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 30'000.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Guillaume Dériaz",
+      "type": "PERSON"
+    },
+    {
+      "text": "Iñigo Etxeberria Larrañaga",
+      "type": "PERSON"
+    },
+    {
+      "text": "079 263 70 41",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 49,
+        "end": 54,
+        "text": "Bovet",
+        "type": "PERSON"
+      },
+      {
+        "start": 95,
+        "end": 117,
+        "text": "L'Ardoise de Montbenon",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 119,
+        "end": 143,
+        "text": "Montbenon Gastronomie SA",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 189,
+        "end": 206,
+        "text": "La Table d'Olympe",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 209,
+        "end": 214,
+        "text": "Pully",
+        "type": "CITY"
+      },
+      {
+        "start": 232,
+        "end": 245,
+        "text": "1er mars 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 399,
+        "end": 411,
+        "text": "CHF 30'000.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 429,
+        "end": 445,
+        "text": "Guillaume Dériaz",
+        "type": "PERSON"
+      },
+      {
+        "start": 598,
+        "end": 624,
+        "text": "Iñigo Etxeberria Larrañaga",
+        "type": "PERSON"
+      },
+      {
+        "start": 625,
+        "end": 638,
+        "text": "079 263 70 41",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

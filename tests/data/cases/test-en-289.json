@@ -1,0 +1,63 @@
+{
+  "name": "test-en-289",
+  "description": "Brief WhatsApp from a Senegalese chef about being fired the day after a sick note, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "[22/01/2025 21:13] Babacar Sène-Thiaw: Good evening Mr Ferreira, today the patron of L'Escale Fribourg say me I am fired. Yesterday I bring the paper from Dr. Aebischer, sick for one week. He say the paper is fake. What I do now?"
+  ],
+  "expected": [
+    {
+      "text": "22/01/2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Babacar Sène-Thiaw",
+      "type": "PERSON"
+    },
+    {
+      "text": "Ferreira",
+      "type": "PERSON"
+    },
+    {
+      "text": "L'Escale Fribourg",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Aebischer",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 1,
+        "end": 11,
+        "text": "22/01/2025",
+        "type": "DATE"
+      },
+      {
+        "start": 19,
+        "end": 37,
+        "text": "Babacar Sène-Thiaw",
+        "type": "PERSON"
+      },
+      {
+        "start": 55,
+        "end": 63,
+        "text": "Ferreira",
+        "type": "PERSON"
+      },
+      {
+        "start": 85,
+        "end": 102,
+        "text": "L'Escale Fribourg",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 159,
+        "end": 168,
+        "text": "Aebischer",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

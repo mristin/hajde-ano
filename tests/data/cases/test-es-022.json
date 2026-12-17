@@ -1,0 +1,106 @@
+{
+  "name": "test-es-022",
+  "description": "E-mail exchange about unpaid trial days in a hotel restaurant, Gastro, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Asunto: días de prueba\n\nHola Sr. Vonlanthen:\n\nEl 6 y 7 de septiembre hice dos días de prueba en la cocina del Hotel Murtensee Panorama, de 10 a 22 horas. Al final me dijeron que no me contratan. Nadie me pagó nada. Creo que me corresponden al menos CHF 380.– por las 24 horas.\n\nSaludos\nYesenia Barrionuevo\n079 822 04 17",
+    "Respuesta del Sr. Elmar Vonlanthen, 12.09.2024:\n\nSra. Barrionuevo, los días de prueba son habituales y no se pagan. Le deseamos suerte."
+  ],
+  "expected": [
+    {
+      "text": "Vonlanthen",
+      "type": "PERSON"
+    },
+    {
+      "text": "6 y 7 de septiembre",
+      "type": "DATE"
+    },
+    {
+      "text": "Hotel Murtensee Panorama",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "CHF 380.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Yesenia Barrionuevo",
+      "type": "PERSON"
+    },
+    {
+      "text": "079 822 04 17",
+      "type": "PHONE"
+    },
+    {
+      "text": "Elmar Vonlanthen",
+      "type": "PERSON"
+    },
+    {
+      "text": "12.09.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Barrionuevo",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 33,
+        "end": 43,
+        "text": "Vonlanthen",
+        "type": "PERSON"
+      },
+      {
+        "start": 49,
+        "end": 68,
+        "text": "6 y 7 de septiembre",
+        "type": "DATE"
+      },
+      {
+        "start": 110,
+        "end": 134,
+        "text": "Hotel Murtensee Panorama",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 249,
+        "end": 258,
+        "text": "CHF 380.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 286,
+        "end": 305,
+        "text": "Yesenia Barrionuevo",
+        "type": "PERSON"
+      },
+      {
+        "start": 306,
+        "end": 319,
+        "text": "079 822 04 17",
+        "type": "PHONE"
+      }
+    ],
+    [
+      {
+        "start": 18,
+        "end": 34,
+        "text": "Elmar Vonlanthen",
+        "type": "PERSON"
+      },
+      {
+        "start": 36,
+        "end": 46,
+        "text": "12.09.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 54,
+        "end": 65,
+        "text": "Barrionuevo",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

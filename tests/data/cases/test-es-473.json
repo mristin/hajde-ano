@@ -1,0 +1,139 @@
+{
+  "name": "test-es-473",
+  "description": "Advice note on a family whose wages were garnished and whose staff flat rent was doubled, Gastro, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Punto de Encuentro Latino Chur\nNota de consulta del 13.11.2024 (en español)\n\nAcude la familia Tixe Llumiquinga: padre cocinero, madre camarera de pisos, ambos en el Hotel Calanda Flims. Viven en un apartamento del hotel en Via Nova 8, 7017 Flims.\n\n1) Desde octubre la Betreibungsamt Imboden embarga CHF 640.– al mes del salario del padre por una deuda antigua de la caja de enfermedad. Los Tixe Llumiquinga no saben si se ha tenido en cuenta que la madre está embarazada.\n2) A la vez, el hotel subió el alquiler del apartamento de CHF 900.– a CHF 1'750.– «por precios de temporada», sin formulario oficial.\n\nPasos: pedir a la Betreibungsamt el nuevo cálculo del mínimo vital; contestar al hotel que la subida es nula sin formulario; si insisten, Schlichtungsbehörde. Próxima cita 27.11.2024."
+  ],
+  "expected": [
+    {
+      "text": "Punto de Encuentro Latino Chur",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "13.11.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Tixe Llumiquinga",
+      "type": "FAMILY"
+    },
+    {
+      "text": "Hotel Calanda Flims",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Via Nova 8",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "7017",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Flims",
+      "type": "CITY"
+    },
+    {
+      "text": "Betreibungsamt Imboden",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "CHF 640.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 900.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 1'750.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "27.11.2024",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 30,
+        "text": "Punto de Encuentro Latino Chur",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 52,
+        "end": 62,
+        "text": "13.11.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 94,
+        "end": 110,
+        "text": "Tixe Llumiquinga",
+        "type": "FAMILY"
+      },
+      {
+        "start": 165,
+        "end": 184,
+        "text": "Hotel Calanda Flims",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 223,
+        "end": 233,
+        "text": "Via Nova 8",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 235,
+        "end": 239,
+        "text": "7017",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 240,
+        "end": 245,
+        "text": "Flims",
+        "type": "CITY"
+      },
+      {
+        "start": 268,
+        "end": 290,
+        "text": "Betreibungsamt Imboden",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 299,
+        "end": 308,
+        "text": "CHF 640.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 390,
+        "end": 406,
+        "text": "Tixe Llumiquinga",
+        "type": "FAMILY"
+      },
+      {
+        "start": 531,
+        "end": 540,
+        "text": "CHF 900.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 543,
+        "end": 554,
+        "text": "CHF 1'750.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 780,
+        "end": 790,
+        "text": "27.11.2024",
+        "type": "DATE"
+      }
+    ]
+  ]
+}

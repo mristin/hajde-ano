@@ -1,0 +1,215 @@
+{
+  "name": "test-b-039",
+  "description": "Temp agency fails to register a warehouse worker's sickness with the daily allowance insurer, reminder letter, Logistik, Muttenz. Written by hand, all data is fictional.",
+  "documents": [
+    "Mahnung\n\nJobbridge Personal AG\nFiliale Muttenz\nz. H. Herrn Dario Cattaneo\nHofackerstrasse 3\n4132 Muttenz\n\nPratteln, 24. November 2026\n\nKrankentaggeld Herr Yemane Ghebrehiwet, AHV-Nr. 756.2208.9145.31\n\nSehr geehrter Herr Cattaneo\n\nHerr Ghebrehiwet war über Ihre Firma seit Februar 2026 im Lager der Rheinport Logistics AG in Birsfelden eingesetzt. Seit dem 8. September 2026 ist er wegen einer Lungenentzündung mit anschliessender Erschöpfung arbeitsunfähig; die Arztzeugnisse haben Sie laufend erhalten.\n\nNach dem GAV Personalverleih sind Sie verpflichtet, den Fall Ihrer Krankentaggeldversicherung zu melden. Herr Ghebrehiwet hat bis heute weder Taggeld noch Lohnfortzahlung erhalten. Am Telefon wurde ihm gesagt, sein Einsatz sei «sowieso beendet».\n\nWir ersuchen Sie, uns bis zum 4. Dezember 2026 die Schadenmeldung und die Schadennummer der Versicherung zuzustellen und die ausstehenden Taggelder von bisher rund CHF 6'900.– auszuzahlen.\n\nFreundliche Grüsse\nSIT Nordwestschweiz\nBeatrice Wyss-Thommen"
+  ],
+  "expected": [
+    {
+      "text": "Jobbridge Personal AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Muttenz",
+      "type": "CITY"
+    },
+    {
+      "text": "Dario Cattaneo",
+      "type": "PERSON"
+    },
+    {
+      "text": "Hofackerstrasse 3",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "4132",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Pratteln",
+      "type": "CITY"
+    },
+    {
+      "text": "24. November 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Yemane Ghebrehiwet",
+      "type": "PERSON"
+    },
+    {
+      "text": "756.2208.9145.31",
+      "type": "SOCIAL_SECURITY_NUMBER"
+    },
+    {
+      "text": "Cattaneo",
+      "type": "PERSON"
+    },
+    {
+      "text": "Ghebrehiwet",
+      "type": "PERSON"
+    },
+    {
+      "text": "Februar 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Rheinport Logistics AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Birsfelden",
+      "type": "CITY"
+    },
+    {
+      "text": "8. September 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "4. Dezember 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 6'900.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "SIT Nordwestschweiz",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Beatrice Wyss-Thommen",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 9,
+        "end": 30,
+        "text": "Jobbridge Personal AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 39,
+        "end": 46,
+        "text": "Muttenz",
+        "type": "CITY"
+      },
+      {
+        "start": 59,
+        "end": 73,
+        "text": "Dario Cattaneo",
+        "type": "PERSON"
+      },
+      {
+        "start": 74,
+        "end": 91,
+        "text": "Hofackerstrasse 3",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 92,
+        "end": 96,
+        "text": "4132",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 97,
+        "end": 104,
+        "text": "Muttenz",
+        "type": "CITY"
+      },
+      {
+        "start": 106,
+        "end": 114,
+        "text": "Pratteln",
+        "type": "CITY"
+      },
+      {
+        "start": 116,
+        "end": 133,
+        "text": "24. November 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 155,
+        "end": 173,
+        "text": "Yemane Ghebrehiwet",
+        "type": "PERSON"
+      },
+      {
+        "start": 183,
+        "end": 199,
+        "text": "756.2208.9145.31",
+        "type": "SOCIAL_SECURITY_NUMBER"
+      },
+      {
+        "start": 220,
+        "end": 228,
+        "text": "Cattaneo",
+        "type": "PERSON"
+      },
+      {
+        "start": 235,
+        "end": 246,
+        "text": "Ghebrehiwet",
+        "type": "PERSON"
+      },
+      {
+        "start": 272,
+        "end": 284,
+        "text": "Februar 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 298,
+        "end": 320,
+        "text": "Rheinport Logistics AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 324,
+        "end": 334,
+        "text": "Birsfelden",
+        "type": "CITY"
+      },
+      {
+        "start": 356,
+        "end": 373,
+        "text": "8. September 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 615,
+        "end": 626,
+        "text": "Ghebrehiwet",
+        "type": "PERSON"
+      },
+      {
+        "start": 782,
+        "end": 798,
+        "text": "4. Dezember 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 916,
+        "end": 927,
+        "text": "CHF 6'900.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 961,
+        "end": 980,
+        "text": "SIT Nordwestschweiz",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 981,
+        "end": 1002,
+        "text": "Beatrice Wyss-Thommen",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

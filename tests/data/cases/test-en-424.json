@@ -1,0 +1,179 @@
+{
+  "name": "test-en-424",
+  "description": "Debt collection by health insurer against temp worker, payment plan request, English letter. Written by hand, all data is fictional.",
+  "documents": [
+    "Betreibungsamt Bern-Mittelland\nDienststelle Mitte\nPoststrasse 25\n3071 Ostermundigen\n\nOstermundigen, 2 June 2025\n\nDebt collection no. 25-118374, creditor: Assura-Basis SA\n\nDear Sir or Madam,\n\nI received the payment order for CHF 2,946.60 for unpaid health insurance premiums. I do not contest the debt. Since January I work only through a temporary agency, Interimpuls AG, and my income changes every month, between CHF 1,800 and CHF 3,400.\n\nI ask you to allow payment in instalments of CHF 250 per month.\n\nYours faithfully\nAbena Sarpong\nWankdorffeldstrasse 98, 3014 Bern"
+  ],
+  "expected": [
+    {
+      "text": "Betreibungsamt Bern-Mittelland",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "Poststrasse 25",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "3071",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Ostermundigen",
+      "type": "CITY"
+    },
+    {
+      "text": "2 June 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "25-118374",
+      "type": "DEBT_COLLECTION_REF"
+    },
+    {
+      "text": "Assura-Basis SA",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "CHF 2,946.60",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Interimpuls AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "CHF 1,800",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 3,400",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 250",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Abena Sarpong",
+      "type": "PERSON"
+    },
+    {
+      "text": "Wankdorffeldstrasse 98",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "3014",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Bern",
+      "type": "CITY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 30,
+        "text": "Betreibungsamt Bern-Mittelland",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 50,
+        "end": 64,
+        "text": "Poststrasse 25",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 65,
+        "end": 69,
+        "text": "3071",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 70,
+        "end": 83,
+        "text": "Ostermundigen",
+        "type": "CITY"
+      },
+      {
+        "start": 85,
+        "end": 98,
+        "text": "Ostermundigen",
+        "type": "CITY"
+      },
+      {
+        "start": 100,
+        "end": 111,
+        "text": "2 June 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 133,
+        "end": 142,
+        "text": "25-118374",
+        "type": "DEBT_COLLECTION_REF"
+      },
+      {
+        "start": 154,
+        "end": 169,
+        "text": "Assura-Basis SA",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 224,
+        "end": 236,
+        "text": "CHF 2,946.60",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 356,
+        "end": 370,
+        "text": "Interimpuls AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 415,
+        "end": 424,
+        "text": "CHF 1,800",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 429,
+        "end": 438,
+        "text": "CHF 3,400",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 486,
+        "end": 493,
+        "text": "CHF 250",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 523,
+        "end": 536,
+        "text": "Abena Sarpong",
+        "type": "PERSON"
+      },
+      {
+        "start": 537,
+        "end": 559,
+        "text": "Wankdorffeldstrasse 98",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 561,
+        "end": 565,
+        "text": "3014",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 566,
+        "end": 570,
+        "text": "Bern",
+        "type": "CITY"
+      }
+    ]
+  ]
+}

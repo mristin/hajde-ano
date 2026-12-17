@@ -1,0 +1,101 @@
+{
+  "name": "train-m-131",
+  "description": "French WhatsApp chat of a Portuguese cleaner with a union secretary about hours cut by the supervisor, Reinigung, French with errors. Written by hand, all data is fictional.",
+  "documents": [
+    "[04.09.25 18:02] Cleidson: bonsoir madame Perrenoud, le chef il a changer mes heures sur la feuille, moi j'ai écrit 9h lundi et il a mis 7h\n[04.09.25 18:03] Cleidson: c'est la troisième fois ce mois, chez Nettoyages du Littoral Sàrl c'est toujours comme ça\n[04.09.25 18:20] Carole Perrenoud: Bonsoir M. Amaral Bastos, gardez bien une copie de chaque feuille avant de la rendre. Vous avez des photos?\n[04.09.25 18:22] Cleidson: oui j'ai photo de tout depuis juin\n[04.09.25 18:23] Carole Perrenoud: Parfait. Venez à la permanence de Neuchâtel mardi 9 septembre à 17h."
+  ],
+  "expected": [
+    {
+      "text": "Cleidson",
+      "type": "PERSON"
+    },
+    {
+      "text": "Perrenoud",
+      "type": "PERSON"
+    },
+    {
+      "text": "Nettoyages du Littoral Sàrl",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Carole Perrenoud",
+      "type": "PERSON"
+    },
+    {
+      "text": "Amaral Bastos",
+      "type": "PERSON"
+    },
+    {
+      "text": "Neuchâtel",
+      "type": "CITY"
+    },
+    {
+      "text": "9 septembre",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 17,
+        "end": 25,
+        "text": "Cleidson",
+        "type": "PERSON"
+      },
+      {
+        "start": 42,
+        "end": 51,
+        "text": "Perrenoud",
+        "type": "PERSON"
+      },
+      {
+        "start": 157,
+        "end": 165,
+        "text": "Cleidson",
+        "type": "PERSON"
+      },
+      {
+        "start": 205,
+        "end": 232,
+        "text": "Nettoyages du Littoral Sàrl",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 274,
+        "end": 290,
+        "text": "Carole Perrenoud",
+        "type": "PERSON"
+      },
+      {
+        "start": 303,
+        "end": 316,
+        "text": "Amaral Bastos",
+        "type": "PERSON"
+      },
+      {
+        "start": 417,
+        "end": 425,
+        "text": "Cleidson",
+        "type": "PERSON"
+      },
+      {
+        "start": 479,
+        "end": 495,
+        "text": "Carole Perrenoud",
+        "type": "PERSON"
+      },
+      {
+        "start": 531,
+        "end": 540,
+        "text": "Neuchâtel",
+        "type": "CITY"
+      },
+      {
+        "start": 547,
+        "end": 558,
+        "text": "9 septembre",
+        "type": "DATE"
+      }
+    ]
+  ]
+}

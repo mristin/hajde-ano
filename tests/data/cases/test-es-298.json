@@ -1,0 +1,127 @@
+{
+  "name": "test-es-298",
+  "description": "WhatsApp group of kitchen staff after mass dismissal, Gastro, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Grupo «Cocina Zum Sternen» 💬\n\nLeidy: chicos a todos nos llegó la carta?? a mi sí, despido para el 31 de enero\nJhon F.: a mi también. dice cierre del restaurante por renovación\nRosario: a mi igual, pero yo tengo 11 años ahí, mi preaviso es de 3 meses no de 2\nLeidy: y la Patri que está de baja por embarazo??\nRosario: a ella no se lo pueden dar, le dije que llame a Syna Schaffhausen\nJhon F.: el señor Wäckerlin dice que si firmamos el papel nos da 1000 francos a cada uno\nRosario: NADIE FIRMA nada hasta el martes que vamos al sindicato"
+  ],
+  "expected": [
+    {
+      "text": "Zum Sternen",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Leidy",
+      "type": "PERSON"
+    },
+    {
+      "text": "31 de enero",
+      "type": "DATE"
+    },
+    {
+      "text": "Jhon F.",
+      "type": "PERSON"
+    },
+    {
+      "text": "Rosario",
+      "type": "PERSON"
+    },
+    {
+      "text": "Patri",
+      "type": "PERSON"
+    },
+    {
+      "text": "Syna Schaffhausen",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Wäckerlin",
+      "type": "PERSON"
+    },
+    {
+      "text": "1000 francos",
+      "type": "AMOUNT"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 14,
+        "end": 25,
+        "text": "Zum Sternen",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 30,
+        "end": 35,
+        "text": "Leidy",
+        "type": "PERSON"
+      },
+      {
+        "start": 98,
+        "end": 109,
+        "text": "31 de enero",
+        "type": "DATE"
+      },
+      {
+        "start": 110,
+        "end": 117,
+        "text": "Jhon F.",
+        "type": "PERSON"
+      },
+      {
+        "start": 176,
+        "end": 183,
+        "text": "Rosario",
+        "type": "PERSON"
+      },
+      {
+        "start": 258,
+        "end": 263,
+        "text": "Leidy",
+        "type": "PERSON"
+      },
+      {
+        "start": 270,
+        "end": 275,
+        "text": "Patri",
+        "type": "PERSON"
+      },
+      {
+        "start": 308,
+        "end": 315,
+        "text": "Rosario",
+        "type": "PERSON"
+      },
+      {
+        "start": 365,
+        "end": 382,
+        "text": "Syna Schaffhausen",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 383,
+        "end": 390,
+        "text": "Jhon F.",
+        "type": "PERSON"
+      },
+      {
+        "start": 401,
+        "end": 410,
+        "text": "Wäckerlin",
+        "type": "PERSON"
+      },
+      {
+        "start": 448,
+        "end": 460,
+        "text": "1000 francos",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 472,
+        "end": 479,
+        "text": "Rosario",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

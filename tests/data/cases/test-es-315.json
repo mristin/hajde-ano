@@ -1,0 +1,103 @@
+{
+  "name": "test-es-315",
+  "description": "Unemployment fund decision on a former nanny translated to Spanish, domestic work and social insurance, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Traducción no oficial\n\nArbeitslosenkasse des Kantons Basel-Landschaft\nN.º de asegurada: ALK-BL-552019\n\nDecisión del 14 de marzo de 2025\n\nSra. Gabriela Saavedra Mondragón, Rheinstrasse 88, 4410 Liestal\n\nSe le suspende el derecho a la indemnización durante 12 días porque, según la empleadora (Sra. Nadja Strub, Sissach), usted renunció a su puesto de niñera sin tener otro trabajo asegurado.\n\nPuede presentar oposición por escrito dentro de 30 días."
+  ],
+  "expected": [
+    {
+      "text": "Arbeitslosenkasse des Kantons Basel-Landschaft",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "ALK-BL-552019",
+      "type": "CUSTOMER_NUMBER"
+    },
+    {
+      "text": "14 de marzo de 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Gabriela Saavedra Mondragón",
+      "type": "PERSON"
+    },
+    {
+      "text": "Rheinstrasse 88",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "4410",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Liestal",
+      "type": "CITY"
+    },
+    {
+      "text": "Nadja Strub",
+      "type": "PERSON"
+    },
+    {
+      "text": "Sissach",
+      "type": "CITY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 23,
+        "end": 69,
+        "text": "Arbeitslosenkasse des Kantons Basel-Landschaft",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 88,
+        "end": 101,
+        "text": "ALK-BL-552019",
+        "type": "CUSTOMER_NUMBER"
+      },
+      {
+        "start": 116,
+        "end": 135,
+        "text": "14 de marzo de 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 142,
+        "end": 169,
+        "text": "Gabriela Saavedra Mondragón",
+        "type": "PERSON"
+      },
+      {
+        "start": 171,
+        "end": 186,
+        "text": "Rheinstrasse 88",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 188,
+        "end": 192,
+        "text": "4410",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 193,
+        "end": 200,
+        "text": "Liestal",
+        "type": "CITY"
+      },
+      {
+        "start": 297,
+        "end": 308,
+        "text": "Nadja Strub",
+        "type": "PERSON"
+      },
+      {
+        "start": 310,
+        "end": 317,
+        "text": "Sissach",
+        "type": "CITY"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,163 @@
+{
+  "name": "test-es-219-ch",
+  "description": "Form for meeting with employer on return to work after knee surgery, Gastro, Spanish. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "FORMULARIO – PLAN DE REINCORPORACIÓN\n\nEmpleado/a: Nicolas Ferreyra Gaitan\nN.º de personal: MV-08812\nPuesto: cocinero de partida\nEmpleador: Mövenblick Gastronomie AG, Restaurant Seeterrasse, Rorschach\nSuperior: Sr. Patrick Eugster\nFecha del accidente: 30.01.2025 (rotura de menisco, operado el 12.02.2025)\nAseguradora: Suva St. Gallen\n\nGrado de trabajo previsto:\n– desde 07.04.2025: 50 %, sin turnos de más de 5 horas\n– desde 05.05.2025: 75 %\n– desde 02.06.2025: 100 % (a confirmar por el médico)\n\nObservaciones: el empleado necesita un taburete en el pase. El Sr. Eugster lo acepta.\n\nFirmas: N. Ferreyra / P. Eugster"
+  ],
+  "expected": [
+    {
+      "text": "Nicolas Ferreyra Gaitan",
+      "type": "PERSON"
+    },
+    {
+      "text": "MV-08812",
+      "type": "CUSTOMER_NUMBER"
+    },
+    {
+      "text": "Mövenblick Gastronomie AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Restaurant Seeterrasse",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Rorschach",
+      "type": "CITY"
+    },
+    {
+      "text": "Patrick Eugster",
+      "type": "PERSON"
+    },
+    {
+      "text": "30.01.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "12.02.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Suva St. Gallen",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "07.04.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "05.05.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "02.06.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Eugster",
+      "type": "PERSON"
+    },
+    {
+      "text": "N. Ferreyra",
+      "type": "PERSON"
+    },
+    {
+      "text": "P. Eugster",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 50,
+        "end": 73,
+        "text": "Nicolas Ferreyra Gaitan",
+        "type": "PERSON"
+      },
+      {
+        "start": 91,
+        "end": 99,
+        "text": "MV-08812",
+        "type": "CUSTOMER_NUMBER"
+      },
+      {
+        "start": 139,
+        "end": 164,
+        "text": "Mövenblick Gastronomie AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 166,
+        "end": 188,
+        "text": "Restaurant Seeterrasse",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 190,
+        "end": 199,
+        "text": "Rorschach",
+        "type": "CITY"
+      },
+      {
+        "start": 214,
+        "end": 229,
+        "text": "Patrick Eugster",
+        "type": "PERSON"
+      },
+      {
+        "start": 251,
+        "end": 261,
+        "text": "30.01.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 293,
+        "end": 303,
+        "text": "12.02.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 318,
+        "end": 333,
+        "text": "Suva St. Gallen",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 370,
+        "end": 380,
+        "text": "07.04.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 425,
+        "end": 435,
+        "text": "05.05.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 450,
+        "end": 460,
+        "text": "02.06.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 564,
+        "end": 571,
+        "text": "Eugster",
+        "type": "PERSON"
+      },
+      {
+        "start": 592,
+        "end": 603,
+        "text": "N. Ferreyra",
+        "type": "PERSON"
+      },
+      {
+        "start": 606,
+        "end": 616,
+        "text": "P. Eugster",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

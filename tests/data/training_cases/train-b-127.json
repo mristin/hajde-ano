@@ -1,0 +1,289 @@
+{
+  "name": "train-b-127",
+  "description": "Waitress dismissed after starting to wear a headscarf, objection, employer's lawyer reply and note, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "MLaw Selina Erni, Advokatin\nClaragraben 70, 4058 Basel\n\nEinschreiben\nMorgenrot Café GmbH\nHerrn Philipp Tanner\nSpalenberg 12\n4051 Basel\n\nBasel, 13. Oktober 2026\n\nEinsprache gegen die Kündigung von Frau Hodan Warsame\n\nSehr geehrter Herr Tanner\n\nFrau Hodan Warsame, somalische Staatsangehörige, arbeitet seit Mai 2024 als Servicemitarbeiterin im Café Morgenrot. Seit sie im August 2026 begonnen hat, bei der Arbeit ein Kopftuch zu tragen, hat sich Ihr Verhalten ihr gegenüber verändert. Am 15. September 2026 haben Sie ihr gesagt, das Kopftuch «passe nicht zum Konzept». Am 29. September 2026 folgte die Kündigung per 30. November 2026.\n\nEine Kündigung wegen der Religionsausübung ist missbräuchlich, sofern die Arbeit dadurch nicht beeinträchtigt wird. Namens meiner Mandantin erhebe ich Einsprache.\n\nFreundliche Grüsse\nSelina Erni",
+    "Dr. Konrad Ruch, Advokat\n\nSehr geehrte Frau Kollegin\n\nDie Kündigung erfolgte wegen eines Umsatzrückgangs; das Café hat seit Juli 2026 die Öffnungszeiten reduziert. Mit dem Kopftuch hat sie nichts zu tun. Mein Mandant bestreitet die zitierte Aussage.\n\nKonrad Ruch",
+    "Notiz S. Erni: Arbeitskollegin Sina Moll war am 15.9. dabei und bestätigt die Aussage. Die Stelle wurde am 6.10.2026 auf einer Jobplattform ausgeschrieben («Servicemitarbeiter/in 80 %, gepflegtes Erscheinungsbild»)."
+  ],
+  "expected": [
+    {
+      "text": "Selina Erni",
+      "type": "PERSON"
+    },
+    {
+      "text": "Claragraben 70",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "4058",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Basel",
+      "type": "CITY"
+    },
+    {
+      "text": "Morgenrot Café GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Philipp Tanner",
+      "type": "PERSON"
+    },
+    {
+      "text": "Spalenberg 12",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "4051",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "13. Oktober 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Hodan Warsame",
+      "type": "PERSON"
+    },
+    {
+      "text": "Tanner",
+      "type": "PERSON"
+    },
+    {
+      "text": "somalische",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Mai 2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Café Morgenrot",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "August 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "15. September 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "29. September 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "30. November 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Konrad Ruch",
+      "type": "PERSON"
+    },
+    {
+      "text": "Juli 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "S. Erni",
+      "type": "PERSON"
+    },
+    {
+      "text": "Sina Moll",
+      "type": "PERSON"
+    },
+    {
+      "text": "15.9.",
+      "type": "DATE"
+    },
+    {
+      "text": "6.10.2026",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 5,
+        "end": 16,
+        "text": "Selina Erni",
+        "type": "PERSON"
+      },
+      {
+        "start": 28,
+        "end": 42,
+        "text": "Claragraben 70",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 44,
+        "end": 48,
+        "text": "4058",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 49,
+        "end": 54,
+        "text": "Basel",
+        "type": "CITY"
+      },
+      {
+        "start": 69,
+        "end": 88,
+        "text": "Morgenrot Café GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 95,
+        "end": 109,
+        "text": "Philipp Tanner",
+        "type": "PERSON"
+      },
+      {
+        "start": 110,
+        "end": 123,
+        "text": "Spalenberg 12",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 124,
+        "end": 128,
+        "text": "4051",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 129,
+        "end": 134,
+        "text": "Basel",
+        "type": "CITY"
+      },
+      {
+        "start": 136,
+        "end": 141,
+        "text": "Basel",
+        "type": "CITY"
+      },
+      {
+        "start": 143,
+        "end": 159,
+        "text": "13. Oktober 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 201,
+        "end": 214,
+        "text": "Hodan Warsame",
+        "type": "PERSON"
+      },
+      {
+        "start": 235,
+        "end": 241,
+        "text": "Tanner",
+        "type": "PERSON"
+      },
+      {
+        "start": 248,
+        "end": 261,
+        "text": "Hodan Warsame",
+        "type": "PERSON"
+      },
+      {
+        "start": 263,
+        "end": 273,
+        "text": "somalische",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 306,
+        "end": 314,
+        "text": "Mai 2024",
+        "type": "DATE"
+      },
+      {
+        "start": 343,
+        "end": 357,
+        "text": "Café Morgenrot",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 371,
+        "end": 382,
+        "text": "August 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 487,
+        "end": 505,
+        "text": "15. September 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 571,
+        "end": 589,
+        "text": "29. September 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 615,
+        "end": 632,
+        "text": "30. November 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 818,
+        "end": 829,
+        "text": "Selina Erni",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 4,
+        "end": 15,
+        "text": "Konrad Ruch",
+        "type": "PERSON"
+      },
+      {
+        "start": 124,
+        "end": 133,
+        "text": "Juli 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 251,
+        "end": 262,
+        "text": "Konrad Ruch",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 6,
+        "end": 13,
+        "text": "S. Erni",
+        "type": "PERSON"
+      },
+      {
+        "start": 31,
+        "end": 40,
+        "text": "Sina Moll",
+        "type": "PERSON"
+      },
+      {
+        "start": 48,
+        "end": 53,
+        "text": "15.9.",
+        "type": "DATE"
+      },
+      {
+        "start": 107,
+        "end": 116,
+        "text": "6.10.2026",
+        "type": "DATE"
+      }
+    ]
+  ]
+}

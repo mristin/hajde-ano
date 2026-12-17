@@ -1,0 +1,97 @@
+{
+  "name": "test-en-465",
+  "description": "Chat between a delivery driver and a friend about a payment order, Logistik, informal English. Written by hand, all data is fictional.",
+  "documents": [
+    "Emeka: bro the betreibungsamt sent me paper again\nChidi: for what this time\nEmeka: Swift Last Mile GmbH say i owe them 1800 chf for the scanner and uniform 😡\nChidi: dont pay. go to unia monday, ask for that lady frau zogg\nEmeka: ok. i have 10 days right?\nChidi: yes 10 days for rechtsvorschlag. do it fast"
+  ],
+  "expected": [
+    {
+      "text": "Emeka",
+      "type": "PERSON"
+    },
+    {
+      "text": "Chidi",
+      "type": "PERSON"
+    },
+    {
+      "text": "Swift Last Mile GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "1800 chf",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "unia",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "zogg",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 5,
+        "text": "Emeka",
+        "type": "PERSON"
+      },
+      {
+        "start": 50,
+        "end": 55,
+        "text": "Chidi",
+        "type": "PERSON"
+      },
+      {
+        "start": 76,
+        "end": 81,
+        "text": "Emeka",
+        "type": "PERSON"
+      },
+      {
+        "start": 83,
+        "end": 103,
+        "text": "Swift Last Mile GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 119,
+        "end": 127,
+        "text": "1800 chf",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 158,
+        "end": 163,
+        "text": "Chidi",
+        "type": "PERSON"
+      },
+      {
+        "start": 181,
+        "end": 185,
+        "text": "unia",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 217,
+        "end": 221,
+        "text": "zogg",
+        "type": "PERSON"
+      },
+      {
+        "start": 222,
+        "end": 227,
+        "text": "Emeka",
+        "type": "PERSON"
+      },
+      {
+        "start": 255,
+        "end": 260,
+        "text": "Chidi",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,133 @@
+{
+  "name": "train-g-002",
+  "description": "WhatsApp chat of a parcel courier with his dispatcher about a deducted damage, Logistik, imperfect German. Written by hand, all data is fictional.",
+  "documents": [
+    "[07:12] Kemal: guten morgen marcel, warum habe ich 250 franken minus auf lohn??\n[07:15] Marcel Brodbeck: Morgen. Das ist der Schaden am Spiegel vom Sprinter, Tour 14 Allschwil.\n[07:16] Kemal: aber spiegel war schon kaput als ich auto bekommen, ich habe foto gemacht am 3.10.\n[07:21] Marcel Brodbeck: Musst du mit Frau Gysin im Büro klären, ich mach nur Touren.\n[07:22] Kemal: ich habe 2 mal angerufen 061 482 70 15 niemand antwortet\n[07:40] Marcel Brodbeck: Schreib eine Mail an lohn@paketblitz-basel.ch\n[07:41] Kemal: ok danke. ich gehe auch zu gewerkschaft"
+  ],
+  "expected": [
+    {
+      "text": "Kemal",
+      "type": "PERSON"
+    },
+    {
+      "text": "Marcel Brodbeck",
+      "type": "PERSON"
+    },
+    {
+      "text": "250 franken",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Allschwil",
+      "type": "CITY"
+    },
+    {
+      "text": "3.10.",
+      "type": "DATE"
+    },
+    {
+      "text": "Gysin",
+      "type": "PERSON"
+    },
+    {
+      "text": "061 482 70 15",
+      "type": "PHONE"
+    },
+    {
+      "text": "lohn@paketblitz-basel.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "marcel",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 8,
+        "end": 13,
+        "text": "Kemal",
+        "type": "PERSON"
+      },
+      {
+        "start": 28,
+        "end": 34,
+        "text": "marcel",
+        "type": "PERSON"
+      },
+      {
+        "start": 51,
+        "end": 62,
+        "text": "250 franken",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 88,
+        "end": 103,
+        "text": "Marcel Brodbeck",
+        "type": "PERSON"
+      },
+      {
+        "start": 166,
+        "end": 175,
+        "text": "Allschwil",
+        "type": "CITY"
+      },
+      {
+        "start": 185,
+        "end": 190,
+        "text": "Kemal",
+        "type": "PERSON"
+      },
+      {
+        "start": 269,
+        "end": 274,
+        "text": "3.10.",
+        "type": "DATE"
+      },
+      {
+        "start": 283,
+        "end": 298,
+        "text": "Marcel Brodbeck",
+        "type": "PERSON"
+      },
+      {
+        "start": 318,
+        "end": 323,
+        "text": "Gysin",
+        "type": "PERSON"
+      },
+      {
+        "start": 369,
+        "end": 374,
+        "text": "Kemal",
+        "type": "PERSON"
+      },
+      {
+        "start": 401,
+        "end": 414,
+        "text": "061 482 70 15",
+        "type": "PHONE"
+      },
+      {
+        "start": 441,
+        "end": 456,
+        "text": "Marcel Brodbeck",
+        "type": "PERSON"
+      },
+      {
+        "start": 479,
+        "end": 503,
+        "text": "lohn@paketblitz-basel.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 512,
+        "end": 517,
+        "text": "Kemal",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

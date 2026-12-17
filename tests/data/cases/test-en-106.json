@@ -1,0 +1,113 @@
+{
+  "name": "test-en-106",
+  "description": "E-mail of a temp worker to the agency about missing holiday pay after a sorting centre assignment, Logistik, English. Written by hand, all data is fictional.",
+  "documents": [
+    "Subject: holiday money not paid\n\nDear team of Jobwerk Thurgau AG,\n\nI am Gurpreet Singh Dhillon, I was working through your agency at the sorting centre of PaketBlitz Schweiz AG in Frauenfeld from 06/05/2024 to 20/12/2024. In my final payslip there is no holiday compensation, but my contract says 8.33% on top of the hourly wage. My calculation is around CHF 2'105.–.\n\nAlso the AHV number on the payslip is wrong, the correct one is 756.4471.9032.51.\n\nPlease answer me to this email or call +41 77 503 18 46.\n\nRegards\nGurpreet"
+  ],
+  "expected": [
+    {
+      "text": "Jobwerk Thurgau AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Gurpreet Singh Dhillon",
+      "type": "PERSON"
+    },
+    {
+      "text": "PaketBlitz Schweiz AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Frauenfeld",
+      "type": "CITY"
+    },
+    {
+      "text": "06/05/2024",
+      "type": "DATE"
+    },
+    {
+      "text": "20/12/2024",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 2'105.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "756.4471.9032.51",
+      "type": "SOCIAL_SECURITY_NUMBER"
+    },
+    {
+      "text": "+41 77 503 18 46",
+      "type": "PHONE"
+    },
+    {
+      "text": "Gurpreet",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 46,
+        "end": 64,
+        "text": "Jobwerk Thurgau AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 72,
+        "end": 94,
+        "text": "Gurpreet Singh Dhillon",
+        "type": "PERSON"
+      },
+      {
+        "start": 155,
+        "end": 176,
+        "text": "PaketBlitz Schweiz AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 180,
+        "end": 190,
+        "text": "Frauenfeld",
+        "type": "CITY"
+      },
+      {
+        "start": 196,
+        "end": 206,
+        "text": "06/05/2024",
+        "type": "DATE"
+      },
+      {
+        "start": 210,
+        "end": 220,
+        "text": "20/12/2024",
+        "type": "DATE"
+      },
+      {
+        "start": 355,
+        "end": 366,
+        "text": "CHF 2'105.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 433,
+        "end": 449,
+        "text": "756.4471.9032.51",
+        "type": "SOCIAL_SECURITY_NUMBER"
+      },
+      {
+        "start": 491,
+        "end": 507,
+        "text": "+41 77 503 18 46",
+        "type": "PHONE"
+      },
+      {
+        "start": 518,
+        "end": 526,
+        "text": "Gurpreet",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

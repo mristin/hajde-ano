@@ -1,0 +1,73 @@
+{
+  "name": "train-es-0768",
+  "description": "Short WhatsApp message from a delivery driver about a fine as retaliation, Logistik, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "[05.03.25, 18:20] Brayan Quintero: don Ramiro buenas tardes, despues de firmar la carta colectiva por las pausas, la empresa me descontó CHF 180 por \"daños a la furgoneta\" que yo no hice. Solo a mi y al Kevin que tambien firmó. Le mando la foto del Lohnabrechnung de Swift Paket Zug"
+  ],
+  "expected": [
+    {
+      "text": "05.03.25",
+      "type": "DATE"
+    },
+    {
+      "text": "Brayan Quintero",
+      "type": "PERSON"
+    },
+    {
+      "text": "Ramiro",
+      "type": "PERSON"
+    },
+    {
+      "text": "CHF 180",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Kevin",
+      "type": "PERSON"
+    },
+    {
+      "text": "Swift Paket Zug",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 1,
+        "end": 9,
+        "text": "05.03.25",
+        "type": "DATE"
+      },
+      {
+        "start": 18,
+        "end": 33,
+        "text": "Brayan Quintero",
+        "type": "PERSON"
+      },
+      {
+        "start": 39,
+        "end": 45,
+        "text": "Ramiro",
+        "type": "PERSON"
+      },
+      {
+        "start": 137,
+        "end": 144,
+        "text": "CHF 180",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 203,
+        "end": 208,
+        "text": "Kevin",
+        "type": "PERSON"
+      },
+      {
+        "start": 267,
+        "end": 282,
+        "text": "Swift Paket Zug",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

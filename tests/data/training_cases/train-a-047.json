@@ -1,0 +1,83 @@
+{
+  "name": "train-a-047",
+  "description": "Courier charged for furniture rental in company room after leaving, Mietschutz, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "Telefonnotiz 03.06.2025, MV Thurgau: Kirushanth Sritharan, bis April Kurier bei der Thurexpress GmbH in Frauenfeld, hat dort ein möbliertes Firmenzimmer bewohnt. Jetzt kommt eine Rechnung über CHF 1'260.– «Möbelmiete 2023–2025», obwohl die Möbel im Zimmerpreis von Fr. 650 inbegriffen waren. Rechnung schicken lassen, Bestreitung vorbereiten."
+  ],
+  "expected": [
+    {
+      "text": "03.06.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "MV Thurgau",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Kirushanth Sritharan",
+      "type": "PERSON"
+    },
+    {
+      "text": "Thurexpress GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Frauenfeld",
+      "type": "CITY"
+    },
+    {
+      "text": "CHF 1'260.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Fr. 650",
+      "type": "AMOUNT"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 13,
+        "end": 23,
+        "text": "03.06.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 25,
+        "end": 35,
+        "text": "MV Thurgau",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 37,
+        "end": 57,
+        "text": "Kirushanth Sritharan",
+        "type": "PERSON"
+      },
+      {
+        "start": 84,
+        "end": 100,
+        "text": "Thurexpress GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 104,
+        "end": 114,
+        "text": "Frauenfeld",
+        "type": "CITY"
+      },
+      {
+        "start": 193,
+        "end": 204,
+        "text": "CHF 1'260.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 265,
+        "end": 272,
+        "text": "Fr. 650",
+        "type": "AMOUNT"
+      }
+    ]
+  ]
+}

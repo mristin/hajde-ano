@@ -1,0 +1,203 @@
+{
+  "name": "train-i-114",
+  "description": "Insurer letter reducing daily allowance by 50 % for intoxication at a staff party accident, and union note, Gastro, three documents. Written by hand, all data is fictional.",
+  "documents": [
+    "Bergkristall Versicherungen AG\nUnfallleistungen\n\nHerrn Nuno Carvalho Mendes\nc/o Hotel Allalinblick Saas-Fee\n3906 Saas-Fee\n\nSchaden-Nr. 7.204.889.31 – Unfall vom 21.12.2025\n\nSehr geehrter Herr Carvalho Mendes\n\nGemäss Polizeirapport wiesen Sie zum Unfallzeitpunkt eine Blutalkoholkonzentration von 1,9 Promille auf. Gestützt auf Art. 37 Abs. 2 UVG kürzen wir die Taggeldleistungen um 50 %.\n\nFreundliche Grüsse\nBergkristall Versicherungen, Tanja Imboden",
+    "Notiz Unia Oberwallis, 15.01.2026: Herr Carvalho Mendes stürzte auf dem Rückweg vom Personalfest der Hotelleitung, das die Arbeitgeberin organisiert und bezahlt hat (offene Bar). Er fragt, ob die Kürzung rechtens ist. Kürzung bei Nichtberufsunfall grundsätzlich möglich, aber prüfen, ob Berufsunfall (Fest als Teil der Arbeit?). Akten bei Bergkristall Versicherungen anfordern.",
+    "SMS an Nuno, 15.01.2026: Hallo Nuno, bitte bring am Dienstag 20.1. die Einladung zum Personalfest mit. Gruss, Hildegard (Unia)"
+  ],
+  "expected": [
+    {
+      "text": "Bergkristall Versicherungen AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Nuno Carvalho Mendes",
+      "type": "PERSON"
+    },
+    {
+      "text": "Hotel Allalinblick Saas-Fee",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "3906",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Saas-Fee",
+      "type": "CITY"
+    },
+    {
+      "text": "7.204.889.31",
+      "type": "CASE_NUMBER"
+    },
+    {
+      "text": "21.12.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Carvalho Mendes",
+      "type": "PERSON"
+    },
+    {
+      "text": "Bergkristall Versicherungen",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Tanja Imboden",
+      "type": "PERSON"
+    },
+    {
+      "text": "Unia Oberwallis",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "15.01.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Nuno",
+      "type": "PERSON"
+    },
+    {
+      "text": "20.1.",
+      "type": "DATE"
+    },
+    {
+      "text": "Hildegard",
+      "type": "PERSON"
+    },
+    {
+      "text": "Unia",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 30,
+        "text": "Bergkristall Versicherungen AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 55,
+        "end": 75,
+        "text": "Nuno Carvalho Mendes",
+        "type": "PERSON"
+      },
+      {
+        "start": 80,
+        "end": 107,
+        "text": "Hotel Allalinblick Saas-Fee",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 108,
+        "end": 112,
+        "text": "3906",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 113,
+        "end": 121,
+        "text": "Saas-Fee",
+        "type": "CITY"
+      },
+      {
+        "start": 135,
+        "end": 147,
+        "text": "7.204.889.31",
+        "type": "CASE_NUMBER"
+      },
+      {
+        "start": 161,
+        "end": 171,
+        "text": "21.12.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 192,
+        "end": 207,
+        "text": "Carvalho Mendes",
+        "type": "PERSON"
+      },
+      {
+        "start": 408,
+        "end": 435,
+        "text": "Bergkristall Versicherungen",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 437,
+        "end": 450,
+        "text": "Tanja Imboden",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 6,
+        "end": 21,
+        "text": "Unia Oberwallis",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 23,
+        "end": 33,
+        "text": "15.01.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 40,
+        "end": 55,
+        "text": "Carvalho Mendes",
+        "type": "PERSON"
+      },
+      {
+        "start": 339,
+        "end": 366,
+        "text": "Bergkristall Versicherungen",
+        "type": "ORGANIZATION"
+      }
+    ],
+    [
+      {
+        "start": 7,
+        "end": 11,
+        "text": "Nuno",
+        "type": "PERSON"
+      },
+      {
+        "start": 13,
+        "end": 23,
+        "text": "15.01.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 31,
+        "end": 35,
+        "text": "Nuno",
+        "type": "PERSON"
+      },
+      {
+        "start": 61,
+        "end": 66,
+        "text": "20.1.",
+        "type": "DATE"
+      },
+      {
+        "start": 110,
+        "end": 119,
+        "text": "Hildegard",
+        "type": "PERSON"
+      },
+      {
+        "start": 121,
+        "end": 125,
+        "text": "Unia",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

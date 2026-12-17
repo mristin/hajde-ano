@@ -1,0 +1,147 @@
+{
+  "name": "train-es-0943",
+  "description": "Chat between hotel worker and union about suspension days from unemployment fund after own resignation, gastronomy, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "[09:12] Nerea G.: Buenos días, la Arbeitslosenkasse me manda una carta con 31 Einstelltage!! Porque dicen que yo misma dejé el trabajo en el Hotel Bellaval Arosa. Pero el jefe me gritaba todos los días y me hacía trabajar 12 horas sin pagar las extras.\n[09:40] Unia Chur – Ramiro: Hola Nerea. 31 días es culpa grave. Si tú renunciaste porque no se podía seguir, eso se puede justificar. ¿Tienes pruebas? Mensajes, planillas de horas, testigos, certificado médico?\n[09:44] Nerea G.: tengo los planes de turnos y fotos del reloj. Y el médico Dr. Flurin Casutt me dio baja por estrés en agosto.\n[09:51] Unia Chur – Ramiro: Perfecto. Hay 30 días para la Einsprache, la carta es del 02.10.2024. Mándame todo a ramiro.b@unia-gr.ch o pasa el jueves. Ponemos también tu número de asegurada 756.3318.6042.71.\n[09:52] Nerea G.: gracias!! Nerea Goikoetxea Larrañaga, por si necesitas el nombre completo"
+  ],
+  "expected": [
+    {
+      "text": "Nerea G.",
+      "type": "PERSON"
+    },
+    {
+      "text": "Arbeitslosenkasse",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "Hotel Bellaval Arosa",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Unia Chur",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Ramiro",
+      "type": "PERSON"
+    },
+    {
+      "text": "Nerea",
+      "type": "PERSON"
+    },
+    {
+      "text": "Flurin Casutt",
+      "type": "PERSON"
+    },
+    {
+      "text": "02.10.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "ramiro.b@unia-gr.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "756.3318.6042.71",
+      "type": "SOCIAL_SECURITY_NUMBER"
+    },
+    {
+      "text": "Nerea Goikoetxea Larrañaga",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 8,
+        "end": 16,
+        "text": "Nerea G.",
+        "type": "PERSON"
+      },
+      {
+        "start": 34,
+        "end": 51,
+        "text": "Arbeitslosenkasse",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 141,
+        "end": 161,
+        "text": "Hotel Bellaval Arosa",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 261,
+        "end": 270,
+        "text": "Unia Chur",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 273,
+        "end": 279,
+        "text": "Ramiro",
+        "type": "PERSON"
+      },
+      {
+        "start": 286,
+        "end": 291,
+        "text": "Nerea",
+        "type": "PERSON"
+      },
+      {
+        "start": 472,
+        "end": 480,
+        "text": "Nerea G.",
+        "type": "PERSON"
+      },
+      {
+        "start": 544,
+        "end": 557,
+        "text": "Flurin Casutt",
+        "type": "PERSON"
+      },
+      {
+        "start": 600,
+        "end": 609,
+        "text": "Unia Chur",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 612,
+        "end": 618,
+        "text": "Ramiro",
+        "type": "PERSON"
+      },
+      {
+        "start": 678,
+        "end": 688,
+        "text": "02.10.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 705,
+        "end": 724,
+        "text": "ramiro.b@unia-gr.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 782,
+        "end": 798,
+        "text": "756.3318.6042.71",
+        "type": "SOCIAL_SECURITY_NUMBER"
+      },
+      {
+        "start": 808,
+        "end": 816,
+        "text": "Nerea G.",
+        "type": "PERSON"
+      },
+      {
+        "start": 828,
+        "end": 854,
+        "text": "Nerea Goikoetxea Larrañaga",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,344 @@
+{
+  "name": "test-b-180",
+  "description": "Overtime claim for a cleaning team leader, union reminder, employer lawyer's denial, follow-up and settlement note, Reinigung, Pratteln. Written by hand, all data is fictional.",
+  "documents": [
+    "Unia Nordwestschweiz\n\nEinschreiben\nRheinsauber Facility AG\nFrau Daniela Gutzwiller\nRoutenstrasse 9\n4133 Pratteln\n\nBasel, 6. Juli 2026\n\nForderung Frau Mirela Jakšić\n\nSehr geehrte Frau Gutzwiller\n\nUnser Mitglied Mirela Jakšić, Vorarbeiterin in Ihrer Equipe für Industriereinigung, hat in den Monaten Januar bis Mai 2026 gemäss beiliegender Aufstellung 174 Überstunden geleistet, die von Ihren Objektleitern gegengezeichnet wurden. Wir fordern Sie auf, diese mit 25 % Zuschlag, total CHF 5'394.–, bis 31. Juli 2026 auszubezahlen.\n\nFreundliche Grüsse\nGian-Luca Vögtli",
+    "Advokatur Rhyblick\nMLaw Fabienne Senn\n\nBasel, 22. Juli 2026\n\nSehr geehrter Herr Vögtli\n\nMeine Mandantin bestreitet die Forderung. Frau Jakšić ist Vorarbeiterin und hat damit eine höhere leitende Tätigkeit inne; Überstunden sind mit dem Lohn abgegolten. Zudem hat sie die Stunden selbst und ohne Anordnung geleistet.\n\nFreundliche Grüsse\nF. Senn",
+    "Antwort G.-L. Vögtli, 29.07.2026: Eine Vorarbeiterin mit CHF 4'650.– Monatslohn, die selbst mitputzt, ist keine höhere leitende Angestellte. Die Stunden wurden vom Objektleiter Herrn Kevin Thüring jeweils visiert, also zumindest genehmigt. Wir halten an der Forderung fest und reichen andernfalls ein Schlichtungsgesuch ein.",
+    "Notiz 14.9.2026: Vergleich am Telefon mit RA Senn: Rheinsauber zahlt CHF 4'300.– brutto per Saldo bis 30.9. Mirela (Kroatin) ist einverstanden, sie will nicht vor Gericht."
+  ],
+  "expected": [
+    {
+      "text": "Unia Nordwestschweiz",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Rheinsauber Facility AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Daniela Gutzwiller",
+      "type": "PERSON"
+    },
+    {
+      "text": "Routenstrasse 9",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "4133",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Pratteln",
+      "type": "CITY"
+    },
+    {
+      "text": "Basel",
+      "type": "CITY"
+    },
+    {
+      "text": "6. Juli 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Mirela Jakšić",
+      "type": "PERSON"
+    },
+    {
+      "text": "Gutzwiller",
+      "type": "PERSON"
+    },
+    {
+      "text": "Mai 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 5'394.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "31. Juli 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Gian-Luca Vögtli",
+      "type": "PERSON"
+    },
+    {
+      "text": "Advokatur Rhyblick",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Fabienne Senn",
+      "type": "PERSON"
+    },
+    {
+      "text": "22. Juli 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Vögtli",
+      "type": "PERSON"
+    },
+    {
+      "text": "Jakšić",
+      "type": "PERSON"
+    },
+    {
+      "text": "F. Senn",
+      "type": "PERSON"
+    },
+    {
+      "text": "G.-L. Vögtli",
+      "type": "PERSON"
+    },
+    {
+      "text": "29.07.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 4'650.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Kevin Thüring",
+      "type": "PERSON"
+    },
+    {
+      "text": "14.9.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Senn",
+      "type": "PERSON"
+    },
+    {
+      "text": "Rheinsauber",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "CHF 4'300.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "30.9.",
+      "type": "DATE"
+    },
+    {
+      "text": "Mirela",
+      "type": "PERSON"
+    },
+    {
+      "text": "Kroatin",
+      "type": "NATIONALITY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 20,
+        "text": "Unia Nordwestschweiz",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 35,
+        "end": 58,
+        "text": "Rheinsauber Facility AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 64,
+        "end": 82,
+        "text": "Daniela Gutzwiller",
+        "type": "PERSON"
+      },
+      {
+        "start": 83,
+        "end": 98,
+        "text": "Routenstrasse 9",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 99,
+        "end": 103,
+        "text": "4133",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 104,
+        "end": 112,
+        "text": "Pratteln",
+        "type": "CITY"
+      },
+      {
+        "start": 114,
+        "end": 119,
+        "text": "Basel",
+        "type": "CITY"
+      },
+      {
+        "start": 121,
+        "end": 133,
+        "text": "6. Juli 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 150,
+        "end": 163,
+        "text": "Mirela Jakšić",
+        "type": "PERSON"
+      },
+      {
+        "start": 183,
+        "end": 193,
+        "text": "Gutzwiller",
+        "type": "PERSON"
+      },
+      {
+        "start": 210,
+        "end": 223,
+        "text": "Mirela Jakšić",
+        "type": "PERSON"
+      },
+      {
+        "start": 309,
+        "end": 317,
+        "text": "Mai 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 481,
+        "end": 492,
+        "text": "CHF 5'394.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 498,
+        "end": 511,
+        "text": "31. Juli 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 547,
+        "end": 563,
+        "text": "Gian-Luca Vögtli",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 0,
+        "end": 18,
+        "text": "Advokatur Rhyblick",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 24,
+        "end": 37,
+        "text": "Fabienne Senn",
+        "type": "PERSON"
+      },
+      {
+        "start": 39,
+        "end": 44,
+        "text": "Basel",
+        "type": "CITY"
+      },
+      {
+        "start": 46,
+        "end": 59,
+        "text": "22. Juli 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 80,
+        "end": 86,
+        "text": "Vögtli",
+        "type": "PERSON"
+      },
+      {
+        "start": 135,
+        "end": 141,
+        "text": "Jakšić",
+        "type": "PERSON"
+      },
+      {
+        "start": 336,
+        "end": 343,
+        "text": "F. Senn",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 8,
+        "end": 20,
+        "text": "G.-L. Vögtli",
+        "type": "PERSON"
+      },
+      {
+        "start": 22,
+        "end": 32,
+        "text": "29.07.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 57,
+        "end": 68,
+        "text": "CHF 4'650.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 183,
+        "end": 196,
+        "text": "Kevin Thüring",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 6,
+        "end": 15,
+        "text": "14.9.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 45,
+        "end": 49,
+        "text": "Senn",
+        "type": "PERSON"
+      },
+      {
+        "start": 51,
+        "end": 62,
+        "text": "Rheinsauber",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 69,
+        "end": 80,
+        "text": "CHF 4'300.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 102,
+        "end": 107,
+        "text": "30.9.",
+        "type": "DATE"
+      },
+      {
+        "start": 108,
+        "end": 114,
+        "text": "Mirela",
+        "type": "PERSON"
+      },
+      {
+        "start": 116,
+        "end": 123,
+        "text": "Kroatin",
+        "type": "NATIONALITY"
+      }
+    ]
+  ]
+}

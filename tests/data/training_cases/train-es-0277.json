@@ -1,0 +1,83 @@
+{
+  "name": "train-es-0277",
+  "description": "WhatsApp from couple about both being dismissed from hotel and staff rooms, Gastro, Spanish with mistakes. Written by hand, all data is fictional.",
+  "documents": [
+    "hola buenas noches, somos los Echeverry, nos dio su numero la señora de la mision en Interlaken. mi esposo y yo trabajamos en el Hotel Jungfraublick Superior, el en el bar y yo en la limpieza de habitaciones. hoy 14 de octubre el gerente nos dijo que la temporada se acaba y que el 31 de octubre tenemos que salir de la habitacion de personal. pero nuestro contrato dice indefinido no por temporada!! tenemos un niño en la escuela de Matten. que podemos hacer?? gracias. Luz Dary"
+  ],
+  "expected": [
+    {
+      "text": "Echeverry",
+      "type": "FAMILY"
+    },
+    {
+      "text": "Interlaken",
+      "type": "CITY"
+    },
+    {
+      "text": "Hotel Jungfraublick Superior",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "14 de octubre",
+      "type": "DATE"
+    },
+    {
+      "text": "31 de octubre",
+      "type": "DATE"
+    },
+    {
+      "text": "Matten",
+      "type": "CITY"
+    },
+    {
+      "text": "Luz Dary",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 30,
+        "end": 39,
+        "text": "Echeverry",
+        "type": "FAMILY"
+      },
+      {
+        "start": 85,
+        "end": 95,
+        "text": "Interlaken",
+        "type": "CITY"
+      },
+      {
+        "start": 129,
+        "end": 157,
+        "text": "Hotel Jungfraublick Superior",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 213,
+        "end": 226,
+        "text": "14 de octubre",
+        "type": "DATE"
+      },
+      {
+        "start": 282,
+        "end": 295,
+        "text": "31 de octubre",
+        "type": "DATE"
+      },
+      {
+        "start": 434,
+        "end": 440,
+        "text": "Matten",
+        "type": "CITY"
+      },
+      {
+        "start": 471,
+        "end": 479,
+        "text": "Luz Dary",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

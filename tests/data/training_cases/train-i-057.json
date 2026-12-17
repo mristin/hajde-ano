@@ -1,0 +1,93 @@
+{
+  "name": "train-i-057",
+  "description": "Short e-mail of a delivery driver asking about the deposit for a flat rented through the employer, French, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "De: mehmet.yildirim.88@bluewin.ch\nÀ: info@asloca-sion.ch\nObjet: garantie appartement\nDate: 3 juin 2025\n\nBonjour,\nj'étais chauffeur chez Transports Valrhône SA à Conthey jusqu'à fin avril. L'appartement à Vétroz était loué par eux et ils ont pris CHF 2'400.– de garantie sur mes trois premiers salaires, pas sur un compte bloqué. Maintenant ils disent que ça couvre les \"dégâts\" mais j'ai rien cassé. Est-ce légal?\nMerci\nMehmet Yıldırım"
+  ],
+  "expected": [
+    {
+      "text": "mehmet.yildirim.88@bluewin.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "info@asloca-sion.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "3 juin 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Transports Valrhône SA",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Conthey",
+      "type": "CITY"
+    },
+    {
+      "text": "Vétroz",
+      "type": "CITY"
+    },
+    {
+      "text": "CHF 2'400.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Mehmet Yıldırım",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 4,
+        "end": 33,
+        "text": "mehmet.yildirim.88@bluewin.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 37,
+        "end": 56,
+        "text": "info@asloca-sion.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 91,
+        "end": 102,
+        "text": "3 juin 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 136,
+        "end": 158,
+        "text": "Transports Valrhône SA",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 161,
+        "end": 168,
+        "text": "Conthey",
+        "type": "CITY"
+      },
+      {
+        "start": 204,
+        "end": 210,
+        "text": "Vétroz",
+        "type": "CITY"
+      },
+      {
+        "start": 246,
+        "end": 257,
+        "text": "CHF 2'400.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 420,
+        "end": 435,
+        "text": "Mehmet Yıldırım",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,133 @@
+{
+  "name": "test-d-038-ch",
+  "description": "Night and Sunday supplements missing for a clinic night cleaner, worker's own message in French, Reinigung, Montreux. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "Bonjour Madame Rochat,\nje m'appelle Ammar Darwish, je suis syrien, j'habite à Vevey. Je travail depuis mars 2025 comme nettoyeur de nuit pour la société ProHygia Riviera SA, à la Clinique des Narcisses à Montreux. On travail de 22h à 6h, mais sur la fiche de salaire il n'y a jamais le supplément de nuit. Mon chef M. Bruno Tache dit que c'est déjà dans le salaire de 23.50 francs de l'heure. Aussi pour les dimanches rien. Je voudrais savoir si c'est juste. J'ai tous les plannings dans mon téléphone. Je suis membre chez vous depuis cet été, numéro de membre 4410-2297.\nMerci beaucoup\nAmmar"
+  ],
+  "expected": [
+    {
+      "text": "Rochat",
+      "type": "PERSON"
+    },
+    {
+      "text": "Ammar Darwish",
+      "type": "PERSON"
+    },
+    {
+      "text": "syrien",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Vevey",
+      "type": "CITY"
+    },
+    {
+      "text": "mars 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "ProHygia Riviera SA",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Clinique des Narcisses",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Montreux",
+      "type": "CITY"
+    },
+    {
+      "text": "Bruno Tache",
+      "type": "PERSON"
+    },
+    {
+      "text": "23.50 francs",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "4410-2297",
+      "type": "CUSTOMER_NUMBER"
+    },
+    {
+      "text": "Ammar",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 15,
+        "end": 21,
+        "text": "Rochat",
+        "type": "PERSON"
+      },
+      {
+        "start": 36,
+        "end": 49,
+        "text": "Ammar Darwish",
+        "type": "PERSON"
+      },
+      {
+        "start": 59,
+        "end": 65,
+        "text": "syrien",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 78,
+        "end": 83,
+        "text": "Vevey",
+        "type": "CITY"
+      },
+      {
+        "start": 103,
+        "end": 112,
+        "text": "mars 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 153,
+        "end": 172,
+        "text": "ProHygia Riviera SA",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 179,
+        "end": 201,
+        "text": "Clinique des Narcisses",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 204,
+        "end": 212,
+        "text": "Montreux",
+        "type": "CITY"
+      },
+      {
+        "start": 318,
+        "end": 329,
+        "text": "Bruno Tache",
+        "type": "PERSON"
+      },
+      {
+        "start": 368,
+        "end": 380,
+        "text": "23.50 francs",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 561,
+        "end": 570,
+        "text": "4410-2297",
+        "type": "CUSTOMER_NUMBER"
+      },
+      {
+        "start": 587,
+        "end": 592,
+        "text": "Ammar",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

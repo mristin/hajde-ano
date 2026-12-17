@@ -1,0 +1,143 @@
+{
+  "name": "test-es-180",
+  "description": "Phone note on family reunification blocked by a too small studio rented from the employer, bakery, Gastro, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Nota telefónica, 05.11.2024 – Migrationsamt des Kantons Zürich\n\nHablé con la Sra. Nadja Frischknecht (sección reagrupación familiar) sobre la solicitud de la familia Chicaiza, expediente ZH-FN-2024-33871. Problema: el padre vive en el estudio de 24 m² que le alquila su empleador, Bäckerei-Konditorei Hürlimann AG, en Seestrasse 302, 8810 Horgen. Para reagrupar a la esposa y a los dos hijos, la autoridad exige una vivienda adecuada. El empleador había prometido un apartamento de tres habitaciones para el 1 de enero de 2025, pero todavía no hay contrato.\n\nPlazo para presentar el contrato de alquiler: 15.12.2024. Llamar al empleador (Sr. Hürlimann, 044 725 18 60)."
+  ],
+  "expected": [
+    {
+      "text": "05.11.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Migrationsamt des Kantons Zürich",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "Nadja Frischknecht",
+      "type": "PERSON"
+    },
+    {
+      "text": "Chicaiza",
+      "type": "FAMILY"
+    },
+    {
+      "text": "ZH-FN-2024-33871",
+      "type": "CASE_NUMBER"
+    },
+    {
+      "text": "Bäckerei-Konditorei Hürlimann AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Seestrasse 302",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "8810",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Horgen",
+      "type": "CITY"
+    },
+    {
+      "text": "1 de enero de 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "15.12.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Hürlimann",
+      "type": "PERSON"
+    },
+    {
+      "text": "044 725 18 60",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 17,
+        "end": 27,
+        "text": "05.11.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 30,
+        "end": 62,
+        "text": "Migrationsamt des Kantons Zürich",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 82,
+        "end": 100,
+        "text": "Nadja Frischknecht",
+        "type": "PERSON"
+      },
+      {
+        "start": 166,
+        "end": 174,
+        "text": "Chicaiza",
+        "type": "FAMILY"
+      },
+      {
+        "start": 187,
+        "end": 203,
+        "text": "ZH-FN-2024-33871",
+        "type": "CASE_NUMBER"
+      },
+      {
+        "start": 281,
+        "end": 313,
+        "text": "Bäckerei-Konditorei Hürlimann AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 318,
+        "end": 332,
+        "text": "Seestrasse 302",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 334,
+        "end": 338,
+        "text": "8810",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 339,
+        "end": 345,
+        "text": "Horgen",
+        "type": "CITY"
+      },
+      {
+        "start": 508,
+        "end": 526,
+        "text": "1 de enero de 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 605,
+        "end": 615,
+        "text": "15.12.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 642,
+        "end": 651,
+        "text": "Hürlimann",
+        "type": "PERSON"
+      },
+      {
+        "start": 653,
+        "end": 666,
+        "text": "044 725 18 60",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "name": "train-es-0180",
+  "description": "Short employer notice in Spanish ending the use of a staff room at the end of the probation period, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "Ristorante Al Porticciolo, Ascona – 28.02.2025\n\nSr. Cristian Peña Valencia:\n\nLe comunicamos que su contrato de trabajo termina durante el período de prueba el 07.03.2025. La habitación en Via Borgo 17 se le deja hasta el 31.03.2025. Le devolveremos la caución de CHF 300.– tras la entrega de la llave.\n\nMarco Bianchetti-Fumagalli"
+  ],
+  "expected": [
+    {
+      "text": "Ristorante Al Porticciolo",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Ascona",
+      "type": "CITY"
+    },
+    {
+      "text": "28.02.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Cristian Peña Valencia",
+      "type": "PERSON"
+    },
+    {
+      "text": "07.03.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Via Borgo 17",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "31.03.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 300.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Marco Bianchetti-Fumagalli",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 25,
+        "text": "Ristorante Al Porticciolo",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 27,
+        "end": 33,
+        "text": "Ascona",
+        "type": "CITY"
+      },
+      {
+        "start": 36,
+        "end": 46,
+        "text": "28.02.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 52,
+        "end": 74,
+        "text": "Cristian Peña Valencia",
+        "type": "PERSON"
+      },
+      {
+        "start": 159,
+        "end": 169,
+        "text": "07.03.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 188,
+        "end": 200,
+        "text": "Via Borgo 17",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 221,
+        "end": 231,
+        "text": "31.03.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 263,
+        "end": 272,
+        "text": "CHF 300.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 303,
+        "end": 329,
+        "text": "Marco Bianchetti-Fumagalli",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "name": "train-j-003",
+  "description": "WhatsApp messages of a kitchen worker about a payment order, imperfect German, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "[14:02] Tenzin: hallo frau keller, ich habe heute gelb papier bekommen vom betreibungsamt dietikon. steht zahlungsbefehl 1'870 franken von restaurant goldener anker\n[14:03] Tenzin: aber die schulden mir noch lohn nicht ich ihnen!!\n[14:05] Tenzin: nummer ist 31087455\n[14:20] Ursina Keller: Hallo Tenzin, wichtig: unterschreib nichts beim Chef. Wir machen Rechtsvorschlag. Kannst du morgen um 9 ins Büro kommen?\n[14:21] Tenzin: ja ok danke viel mal"
+  ],
+  "expected": [
+    {
+      "text": "Tenzin",
+      "type": "PERSON"
+    },
+    {
+      "text": "keller",
+      "type": "PERSON"
+    },
+    {
+      "text": "betreibungsamt dietikon",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "1'870 franken",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "restaurant goldener anker",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "31087455",
+      "type": "DEBT_COLLECTION_REF"
+    },
+    {
+      "text": "Ursina Keller",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 8,
+        "end": 14,
+        "text": "Tenzin",
+        "type": "PERSON"
+      },
+      {
+        "start": 27,
+        "end": 33,
+        "text": "keller",
+        "type": "PERSON"
+      },
+      {
+        "start": 75,
+        "end": 98,
+        "text": "betreibungsamt dietikon",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 121,
+        "end": 134,
+        "text": "1'870 franken",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 139,
+        "end": 164,
+        "text": "restaurant goldener anker",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 173,
+        "end": 179,
+        "text": "Tenzin",
+        "type": "PERSON"
+      },
+      {
+        "start": 239,
+        "end": 245,
+        "text": "Tenzin",
+        "type": "PERSON"
+      },
+      {
+        "start": 258,
+        "end": 266,
+        "text": "31087455",
+        "type": "DEBT_COLLECTION_REF"
+      },
+      {
+        "start": 275,
+        "end": 288,
+        "text": "Ursina Keller",
+        "type": "PERSON"
+      },
+      {
+        "start": 296,
+        "end": 302,
+        "text": "Tenzin",
+        "type": "PERSON"
+      },
+      {
+        "start": 419,
+        "end": 425,
+        "text": "Tenzin",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

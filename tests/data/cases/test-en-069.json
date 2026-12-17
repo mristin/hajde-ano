@@ -1,0 +1,83 @@
+{
+  "name": "test-en-069",
+  "description": "Short SMS from supervisor cancelling shifts without pay, English, Reinigung. Written by hand, all data is fictional.",
+  "documents": [
+    "From Kleenstar Dienstleistungen: Dear Mihaela, the customer Bossard Logistik cancelled the cleaning for 23.12. – 3.1. No work, no pay in this period. Next shift 6.1. at 17:30. Greetings, Horvat"
+  ],
+  "expected": [
+    {
+      "text": "Kleenstar Dienstleistungen",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Mihaela",
+      "type": "PERSON"
+    },
+    {
+      "text": "Bossard Logistik",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "23.12.",
+      "type": "DATE"
+    },
+    {
+      "text": "3.1.",
+      "type": "DATE"
+    },
+    {
+      "text": "6.1.",
+      "type": "DATE"
+    },
+    {
+      "text": "Horvat",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 5,
+        "end": 31,
+        "text": "Kleenstar Dienstleistungen",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 38,
+        "end": 45,
+        "text": "Mihaela",
+        "type": "PERSON"
+      },
+      {
+        "start": 60,
+        "end": 76,
+        "text": "Bossard Logistik",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 104,
+        "end": 110,
+        "text": "23.12.",
+        "type": "DATE"
+      },
+      {
+        "start": 113,
+        "end": 117,
+        "text": "3.1.",
+        "type": "DATE"
+      },
+      {
+        "start": 161,
+        "end": 165,
+        "text": "6.1.",
+        "type": "DATE"
+      },
+      {
+        "start": 187,
+        "end": 193,
+        "text": "Horvat",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,175 @@
+{
+  "name": "test-es-178",
+  "description": "E-mail about a water leak in a service flat, the employer's reply and a counsellor's note, Reinigung, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Asunto: fuga de agua en el baño – Tösstalstrasse 210, 8405 Winterthur\n\nBuenas tardes Sr. Keller-Bodmer, desde el 2 de marzo cae agua del techo del baño, del piso de arriba. Ya puse un balde pero el techo se está hinchando. ¿Cuándo viene alguien?\nGénesis Mendoza, tel. 076 845 30 21",
+    "Hola Génesis, el problema es del vecino, no nuestro. Hable con él directamente.\nGruss, Urs Keller-Bodmer, Vitrea Hauswartung AG",
+    "Nota 18.03.2025: Vitrea es la arrendadora de la vivienda (contrato del 1.10.2023, alquiler CHF 1'290.–), por lo tanto responsable de reparar aunque la causa esté en otro piso. Enviar carta con plazo y aviso de reducción del alquiler. Génesis teme perder el trabajo si reclama: explicarle la protección contra el despido de represalia. — M. Wyss"
+  ],
+  "expected": [
+    {
+      "text": "Tösstalstrasse 210",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "8405",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Winterthur",
+      "type": "CITY"
+    },
+    {
+      "text": "Keller-Bodmer",
+      "type": "PERSON"
+    },
+    {
+      "text": "2 de marzo",
+      "type": "DATE"
+    },
+    {
+      "text": "Génesis Mendoza",
+      "type": "PERSON"
+    },
+    {
+      "text": "076 845 30 21",
+      "type": "PHONE"
+    },
+    {
+      "text": "Génesis",
+      "type": "PERSON"
+    },
+    {
+      "text": "Urs Keller-Bodmer",
+      "type": "PERSON"
+    },
+    {
+      "text": "Vitrea Hauswartung AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "18.03.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Vitrea",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "1.10.2023",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 1'290.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "M. Wyss",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 34,
+        "end": 52,
+        "text": "Tösstalstrasse 210",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 54,
+        "end": 58,
+        "text": "8405",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 59,
+        "end": 69,
+        "text": "Winterthur",
+        "type": "CITY"
+      },
+      {
+        "start": 89,
+        "end": 102,
+        "text": "Keller-Bodmer",
+        "type": "PERSON"
+      },
+      {
+        "start": 113,
+        "end": 123,
+        "text": "2 de marzo",
+        "type": "DATE"
+      },
+      {
+        "start": 246,
+        "end": 261,
+        "text": "Génesis Mendoza",
+        "type": "PERSON"
+      },
+      {
+        "start": 268,
+        "end": 281,
+        "text": "076 845 30 21",
+        "type": "PHONE"
+      }
+    ],
+    [
+      {
+        "start": 5,
+        "end": 12,
+        "text": "Génesis",
+        "type": "PERSON"
+      },
+      {
+        "start": 87,
+        "end": 104,
+        "text": "Urs Keller-Bodmer",
+        "type": "PERSON"
+      },
+      {
+        "start": 106,
+        "end": 127,
+        "text": "Vitrea Hauswartung AG",
+        "type": "ORGANIZATION"
+      }
+    ],
+    [
+      {
+        "start": 5,
+        "end": 15,
+        "text": "18.03.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 17,
+        "end": 23,
+        "text": "Vitrea",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 71,
+        "end": 80,
+        "text": "1.10.2023",
+        "type": "DATE"
+      },
+      {
+        "start": 91,
+        "end": 102,
+        "text": "CHF 1'290.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 234,
+        "end": 241,
+        "text": "Génesis",
+        "type": "PERSON"
+      },
+      {
+        "start": 337,
+        "end": 344,
+        "text": "M. Wyss",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

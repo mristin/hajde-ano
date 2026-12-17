@@ -1,0 +1,208 @@
+{
+  "name": "train-i-110-ch",
+  "description": "Doctor's certificate for a cleaner, disputed by the employer who demands a trust doctor examination, plus employer letter, Reinigung. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "ARZTZEUGNIS\n\nPraxis am Bahnhof, Dr. med. Thomas Gwerder, Allgemeine Innere Medizin FMH\nBahnhofplatz 2, 6410 Goldau\n\nPatientin: Frau Ayten Yildirim, geb. 03.12.1979\n\nDie Patientin ist aus Krankheitsgründen vom 14.04.2025 bis voraussichtlich 04.05.2025 zu 100 % arbeitsunfähig. Nächste Konsultation am 02.05.2025.\n\nGoldau, 14.04.2025",
+    "Sehr geehrte Frau Yildirim\n\nWir anerkennen das Zeugnis von Dr. Gwerder nicht, da Sie am 12.04.2025 beim Einkaufen in Schwyz gesehen wurden. Wir verlangen eine Untersuchung bei unserem Vertrauensarzt, Dr. Reto Inglin, am 23.04.2025. Bis dahin stellen wir die Lohnzahlung ein.\n\nGlasklar Innerschweiz AG\nMonika Betschart, Personal"
+  ],
+  "expected": [
+    {
+      "text": "Praxis am Bahnhof",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Thomas Gwerder",
+      "type": "PERSON"
+    },
+    {
+      "text": "Bahnhofplatz 2",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "6410",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Goldau",
+      "type": "CITY"
+    },
+    {
+      "text": "Ayten Yildirim",
+      "type": "PERSON"
+    },
+    {
+      "text": "03.12.1979",
+      "type": "DATE_OF_BIRTH"
+    },
+    {
+      "text": "14.04.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "04.05.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "02.05.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Yildirim",
+      "type": "PERSON"
+    },
+    {
+      "text": "Gwerder",
+      "type": "PERSON"
+    },
+    {
+      "text": "12.04.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Schwyz",
+      "type": "CITY"
+    },
+    {
+      "text": "Reto Inglin",
+      "type": "PERSON"
+    },
+    {
+      "text": "23.04.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Glasklar Innerschweiz AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Monika Betschart",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 13,
+        "end": 30,
+        "text": "Praxis am Bahnhof",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 41,
+        "end": 55,
+        "text": "Thomas Gwerder",
+        "type": "PERSON"
+      },
+      {
+        "start": 87,
+        "end": 101,
+        "text": "Bahnhofplatz 2",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 103,
+        "end": 107,
+        "text": "6410",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 108,
+        "end": 114,
+        "text": "Goldau",
+        "type": "CITY"
+      },
+      {
+        "start": 132,
+        "end": 146,
+        "text": "Ayten Yildirim",
+        "type": "PERSON"
+      },
+      {
+        "start": 153,
+        "end": 163,
+        "text": "03.12.1979",
+        "type": "DATE_OF_BIRTH"
+      },
+      {
+        "start": 209,
+        "end": 219,
+        "text": "14.04.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 240,
+        "end": 250,
+        "text": "04.05.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 300,
+        "end": 310,
+        "text": "02.05.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 313,
+        "end": 319,
+        "text": "Goldau",
+        "type": "CITY"
+      },
+      {
+        "start": 321,
+        "end": 331,
+        "text": "14.04.2025",
+        "type": "DATE"
+      }
+    ],
+    [
+      {
+        "start": 18,
+        "end": 26,
+        "text": "Yildirim",
+        "type": "PERSON"
+      },
+      {
+        "start": 63,
+        "end": 70,
+        "text": "Gwerder",
+        "type": "PERSON"
+      },
+      {
+        "start": 88,
+        "end": 98,
+        "text": "12.04.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 117,
+        "end": 123,
+        "text": "Schwyz",
+        "type": "CITY"
+      },
+      {
+        "start": 204,
+        "end": 215,
+        "text": "Reto Inglin",
+        "type": "PERSON"
+      },
+      {
+        "start": 220,
+        "end": 230,
+        "text": "23.04.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 276,
+        "end": 300,
+        "text": "Glasklar Innerschweiz AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 301,
+        "end": 317,
+        "text": "Monika Betschart",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

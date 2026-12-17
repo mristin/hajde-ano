@@ -1,0 +1,166 @@
+{
+  "name": "train-h-090",
+  "description": "Bilingual employment contract excerpt for hotel housekeeping in Biel and union comment, two documents, German and French. Written by hand, all data is fictional.",
+  "documents": [
+    "Arbeitsvertrag / Contrat de travail\n\nArbeitgeberin / Employeur: Hotel Bielerhof Residence AG, Zentralstrasse 34, 2502 Biel/Bienne\nArbeitnehmerin / Employée: Sunita Gurung, geb. / née le 22.03.1991\nFunktion / Fonction: Zimmermädchen / femme de chambre\nBeginn / Début: 01.04.2025\nLohn / Salaire: CHF 3'550.– brutto / brut x 12\nArbeitszeit / Horaire: nach Bedarf / selon les besoins\nKost und Logis / Repas et logement: Abzug / déduction CHF 900.– pro Monat / par mois",
+    "Kommentar Unia Biel-Seeland, 24.04.2025 (I. Moser): Kein 13. Monatslohn vorgesehen, verstösst gegen L-GAV. «Nach Bedarf» ist keine gültige Arbeitszeitregelung. Abzug Kost und Logis übersteigt die Ansätze. Frau Gurung wohnt im Personalhaus in Nidau. Gespräch mit Hoteldirektorin Frau Delphine Rérat verlangen."
+  ],
+  "expected": [
+    {
+      "text": "Hotel Bielerhof Residence AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Zentralstrasse 34",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "2502",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Biel/Bienne",
+      "type": "CITY"
+    },
+    {
+      "text": "Sunita Gurung",
+      "type": "PERSON"
+    },
+    {
+      "text": "22.03.1991",
+      "type": "DATE_OF_BIRTH"
+    },
+    {
+      "text": "01.04.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 3'550.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 900.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Unia Biel-Seeland",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "24.04.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "I. Moser",
+      "type": "PERSON"
+    },
+    {
+      "text": "Gurung",
+      "type": "PERSON"
+    },
+    {
+      "text": "Nidau",
+      "type": "CITY"
+    },
+    {
+      "text": "Delphine Rérat",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 64,
+        "end": 92,
+        "text": "Hotel Bielerhof Residence AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 94,
+        "end": 111,
+        "text": "Zentralstrasse 34",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 113,
+        "end": 117,
+        "text": "2502",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 118,
+        "end": 129,
+        "text": "Biel/Bienne",
+        "type": "CITY"
+      },
+      {
+        "start": 157,
+        "end": 170,
+        "text": "Sunita Gurung",
+        "type": "PERSON"
+      },
+      {
+        "start": 186,
+        "end": 196,
+        "text": "22.03.1991",
+        "type": "DATE_OF_BIRTH"
+      },
+      {
+        "start": 267,
+        "end": 277,
+        "text": "01.04.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 294,
+        "end": 305,
+        "text": "CHF 3'550.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 434,
+        "end": 443,
+        "text": "CHF 900.–",
+        "type": "AMOUNT"
+      }
+    ],
+    [
+      {
+        "start": 10,
+        "end": 27,
+        "text": "Unia Biel-Seeland",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 29,
+        "end": 39,
+        "text": "24.04.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 41,
+        "end": 49,
+        "text": "I. Moser",
+        "type": "PERSON"
+      },
+      {
+        "start": 210,
+        "end": 216,
+        "text": "Gurung",
+        "type": "PERSON"
+      },
+      {
+        "start": 242,
+        "end": 247,
+        "text": "Nidau",
+        "type": "CITY"
+      },
+      {
+        "start": 283,
+        "end": 297,
+        "text": "Delphine Rérat",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

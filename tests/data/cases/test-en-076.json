@@ -1,0 +1,152 @@
+{
+  "name": "test-en-076",
+  "description": "Cleaning company dismisses cleaner after she asks for surcharges, letter and counsellor note, English, Reinigung. Written by hand, all data is fictional.",
+  "documents": [
+    "Dear Ms Hakimi\n\nWe hereby terminate your employment contract with effect from 31 May 2024, observing the notice period of one month. The reason is the loss of the client contract at Bahnhof Wil.\n\nOutstanding holiday must be taken during the notice period.\n\nYours sincerely\nRoger Eugster\nPerfekta Reinigungsdienst AG, Toggenburgerstrasse 41, 9500 Wil\n\nWil, 26 April 2024",
+    "Counsellor note, 2 May 2024: Ms Zarghuna Hakimi (Afghan, permit F) received the notice above one week after she asked Mr Eugster in writing for the night supplement for her shifts at the station (22:00–02:00). Colleagues on the same contract were moved to other sites. Possibly a retaliatory dismissal. Objection to the termination must be filed in writing before the end of the notice period."
+  ],
+  "expected": [
+    {
+      "text": "Hakimi",
+      "type": "PERSON"
+    },
+    {
+      "text": "31 May 2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Bahnhof Wil",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Roger Eugster",
+      "type": "PERSON"
+    },
+    {
+      "text": "Perfekta Reinigungsdienst AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Toggenburgerstrasse 41",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "9500",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Wil",
+      "type": "CITY"
+    },
+    {
+      "text": "26 April 2024",
+      "type": "DATE"
+    },
+    {
+      "text": "2 May 2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Zarghuna Hakimi",
+      "type": "PERSON"
+    },
+    {
+      "text": "Afghan",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Eugster",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 8,
+        "end": 14,
+        "text": "Hakimi",
+        "type": "PERSON"
+      },
+      {
+        "start": 78,
+        "end": 89,
+        "text": "31 May 2024",
+        "type": "DATE"
+      },
+      {
+        "start": 182,
+        "end": 193,
+        "text": "Bahnhof Wil",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 273,
+        "end": 286,
+        "text": "Roger Eugster",
+        "type": "PERSON"
+      },
+      {
+        "start": 287,
+        "end": 315,
+        "text": "Perfekta Reinigungsdienst AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 317,
+        "end": 339,
+        "text": "Toggenburgerstrasse 41",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 341,
+        "end": 345,
+        "text": "9500",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 346,
+        "end": 349,
+        "text": "Wil",
+        "type": "CITY"
+      },
+      {
+        "start": 351,
+        "end": 354,
+        "text": "Wil",
+        "type": "CITY"
+      },
+      {
+        "start": 356,
+        "end": 369,
+        "text": "26 April 2024",
+        "type": "DATE"
+      }
+    ],
+    [
+      {
+        "start": 17,
+        "end": 27,
+        "text": "2 May 2024",
+        "type": "DATE"
+      },
+      {
+        "start": 32,
+        "end": 47,
+        "text": "Zarghuna Hakimi",
+        "type": "PERSON"
+      },
+      {
+        "start": 49,
+        "end": 55,
+        "text": "Afghan",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 121,
+        "end": 128,
+        "text": "Eugster",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

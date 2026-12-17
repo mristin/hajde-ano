@@ -1,0 +1,59 @@
+{
+  "name": "train-g-039",
+  "description": "Very short chat between union secretary and a colleague about a strike meeting at a parcel hub. Written by hand, all data is fictional.",
+  "documents": [
+    "Lea: Versammlung bei Paketwerk Dornach morgen 05.45 vor Tor 2, kommst du?\nGion: ja, ich bring flyer. Hat Herr Ammann von der GL schon reagiert?\nLea: nope. Frist war gestern."
+  ],
+  "expected": [
+    {
+      "text": "Lea",
+      "type": "PERSON"
+    },
+    {
+      "text": "Paketwerk Dornach",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Gion",
+      "type": "PERSON"
+    },
+    {
+      "text": "Ammann",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 3,
+        "text": "Lea",
+        "type": "PERSON"
+      },
+      {
+        "start": 21,
+        "end": 38,
+        "text": "Paketwerk Dornach",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 74,
+        "end": 78,
+        "text": "Gion",
+        "type": "PERSON"
+      },
+      {
+        "start": 110,
+        "end": 116,
+        "text": "Ammann",
+        "type": "PERSON"
+      },
+      {
+        "start": 144,
+        "end": 147,
+        "text": "Lea",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "name": "train-e-120",
+  "description": "Temp agency rents beds to parcel hub workers and throws one out after a sick day, worker's own message, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "guten tag ich heisse Ammar Sulaiman aus Syrien. ich arbeite paket zentrum in Härkingen mit firma Personalpool Gäu AG. die firma gibt uns bett in haus in Egerkingen, Mühlegasse 14, 6 personen in 3 zimmer, jeder zahlt 520. ich war krank 2 tag mit arzt zeugnis und herr Flury von Personalpool hat gesagt ich muss bis freitag raus aus haus und keine arbeit mehr. ich habe keine andere wohnung. bitte helfen. meine nummer 076 129 54 38"
+  ],
+  "expected": [
+    {
+      "text": "Ammar Sulaiman",
+      "type": "PERSON"
+    },
+    {
+      "text": "Syrien",
+      "type": "COUNTRY"
+    },
+    {
+      "text": "Härkingen",
+      "type": "CITY"
+    },
+    {
+      "text": "Personalpool Gäu AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Egerkingen",
+      "type": "CITY"
+    },
+    {
+      "text": "Mühlegasse 14",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "Flury",
+      "type": "PERSON"
+    },
+    {
+      "text": "Personalpool",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "076 129 54 38",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 21,
+        "end": 35,
+        "text": "Ammar Sulaiman",
+        "type": "PERSON"
+      },
+      {
+        "start": 40,
+        "end": 46,
+        "text": "Syrien",
+        "type": "COUNTRY"
+      },
+      {
+        "start": 77,
+        "end": 86,
+        "text": "Härkingen",
+        "type": "CITY"
+      },
+      {
+        "start": 97,
+        "end": 116,
+        "text": "Personalpool Gäu AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 153,
+        "end": 163,
+        "text": "Egerkingen",
+        "type": "CITY"
+      },
+      {
+        "start": 165,
+        "end": 178,
+        "text": "Mühlegasse 14",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 267,
+        "end": 272,
+        "text": "Flury",
+        "type": "PERSON"
+      },
+      {
+        "start": 277,
+        "end": 289,
+        "text": "Personalpool",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 417,
+        "end": 430,
+        "text": "076 129 54 38",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

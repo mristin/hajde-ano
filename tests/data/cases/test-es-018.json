@@ -1,0 +1,199 @@
+{
+  "name": "test-es-018",
+  "description": "Lawyer letter claiming night and Sunday supplements for a hotel night porter, Gastro, Spanish translation. Written by hand, all data is fictional.",
+  "documents": [
+    "Bufete Keller Rüttimann Abogados\nPilatusstrasse 22, 6003 Luzern\n\nTraducción para el cliente\n\nPalace Reuss Hotel AG\nDirección de Recursos Humanos\nHaldenstrasse 9\n6006 Luzern\n\nLucerna, 24 de octubre de 2024\n\nNuestro cliente: Sr. Héctor Manuel Galeano Ruiz, nacido el 17.06.1979, AHV 756.4410.2296.35\n\nSeñoras y señores:\n\nNuestro cliente trabajó como portero de noche del 1 de enero de 2022 al 31 de agosto de 2024. Durante todo ese tiempo no recibió el suplemento de tiempo del 10 % por trabajo nocturno, ni el suplemento por domingos.\n\nCalculamos el importe pendiente en CHF 8'964.70 más intereses. Les pedimos el pago hasta el 15 de noviembre de 2024; de lo contrario presentaremos demanda ante el Arbeitsgericht Luzern.\n\nAtentamente,\nlic. iur. Simone Rüttimann"
+  ],
+  "expected": [
+    {
+      "text": "Keller Rüttimann Abogados",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Pilatusstrasse 22",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "6003",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Luzern",
+      "type": "CITY"
+    },
+    {
+      "text": "Palace Reuss Hotel AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Haldenstrasse 9",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "6006",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Lucerna",
+      "type": "CITY"
+    },
+    {
+      "text": "24 de octubre de 2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Héctor Manuel Galeano Ruiz",
+      "type": "PERSON"
+    },
+    {
+      "text": "17.06.1979",
+      "type": "DATE_OF_BIRTH"
+    },
+    {
+      "text": "756.4410.2296.35",
+      "type": "SOCIAL_SECURITY_NUMBER"
+    },
+    {
+      "text": "1 de enero de 2022",
+      "type": "DATE"
+    },
+    {
+      "text": "31 de agosto de 2024",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 8'964.70",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "15 de noviembre de 2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Arbeitsgericht Luzern",
+      "type": "COURT"
+    },
+    {
+      "text": "Simone Rüttimann",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 7,
+        "end": 32,
+        "text": "Keller Rüttimann Abogados",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 33,
+        "end": 50,
+        "text": "Pilatusstrasse 22",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 52,
+        "end": 56,
+        "text": "6003",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 57,
+        "end": 63,
+        "text": "Luzern",
+        "type": "CITY"
+      },
+      {
+        "start": 93,
+        "end": 114,
+        "text": "Palace Reuss Hotel AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 145,
+        "end": 160,
+        "text": "Haldenstrasse 9",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 161,
+        "end": 165,
+        "text": "6006",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 166,
+        "end": 172,
+        "text": "Luzern",
+        "type": "CITY"
+      },
+      {
+        "start": 174,
+        "end": 181,
+        "text": "Lucerna",
+        "type": "CITY"
+      },
+      {
+        "start": 183,
+        "end": 204,
+        "text": "24 de octubre de 2024",
+        "type": "DATE"
+      },
+      {
+        "start": 227,
+        "end": 253,
+        "text": "Héctor Manuel Galeano Ruiz",
+        "type": "PERSON"
+      },
+      {
+        "start": 265,
+        "end": 275,
+        "text": "17.06.1979",
+        "type": "DATE_OF_BIRTH"
+      },
+      {
+        "start": 281,
+        "end": 297,
+        "text": "756.4410.2296.35",
+        "type": "SOCIAL_SECURITY_NUMBER"
+      },
+      {
+        "start": 369,
+        "end": 387,
+        "text": "1 de enero de 2022",
+        "type": "DATE"
+      },
+      {
+        "start": 391,
+        "end": 411,
+        "text": "31 de agosto de 2024",
+        "type": "DATE"
+      },
+      {
+        "start": 570,
+        "end": 582,
+        "text": "CHF 8'964.70",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 627,
+        "end": 650,
+        "text": "15 de noviembre de 2024",
+        "type": "DATE"
+      },
+      {
+        "start": 698,
+        "end": 719,
+        "text": "Arbeitsgericht Luzern",
+        "type": "COURT"
+      },
+      {
+        "start": 745,
+        "end": 761,
+        "text": "Simone Rüttimann",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

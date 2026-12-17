@@ -1,0 +1,53 @@
+{
+  "name": "test-es-099",
+  "description": "Very short SMS, cleaner reports colleague's injury, Reinigung, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Sra. Ochsner, la Yesenia se corto con un vidrio en la oficina de Pfäffikon, la lleve al hospital. Hoy no terminamos el edificio. Javier"
+  ],
+  "expected": [
+    {
+      "text": "Ochsner",
+      "type": "PERSON"
+    },
+    {
+      "text": "Yesenia",
+      "type": "PERSON"
+    },
+    {
+      "text": "Pfäffikon",
+      "type": "CITY"
+    },
+    {
+      "text": "Javier",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 5,
+        "end": 12,
+        "text": "Ochsner",
+        "type": "PERSON"
+      },
+      {
+        "start": 17,
+        "end": 24,
+        "text": "Yesenia",
+        "type": "PERSON"
+      },
+      {
+        "start": 65,
+        "end": 74,
+        "text": "Pfäffikon",
+        "type": "CITY"
+      },
+      {
+        "start": 129,
+        "end": 135,
+        "text": "Javier",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

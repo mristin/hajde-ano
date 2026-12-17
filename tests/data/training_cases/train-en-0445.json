@@ -1,0 +1,122 @@
+{
+  "name": "train-en-0445",
+  "description": "Staffing agency e-mail cancelling a worker's assignment after a permit check, plus counsellor reply, English. Written by hand, all data is fictional.",
+  "documents": [
+    "From: dispo@quickhands-personal.ch\nTo: Mohammed Rafiq Chaudhry\nDate: 21.10.2024\n\nDear Mr Chaudhry\n\nDuring our routine check we noticed that your residence permit shows \"Erwerbstätigkeit nur mit Bewilligung\". We are therefore not able to continue your assignment at Hotel Rigiblick Arth from tomorrow. Please return your key card.\n\nQuickHands Personal GmbH, Arth",
+    "Dear Mr Chaudhry, as discussed: your F permit allows work after notification, not a separate approval, since 2019. The agency only has to notify the Amt für Arbeit des Kantons Schwyz. I will send QuickHands the relevant information today. Regards, Lukas Schuler-Inglin"
+  ],
+  "expected": [
+    {
+      "text": "dispo@quickhands-personal.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "Mohammed Rafiq Chaudhry",
+      "type": "PERSON"
+    },
+    {
+      "text": "21.10.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Chaudhry",
+      "type": "PERSON"
+    },
+    {
+      "text": "Hotel Rigiblick Arth",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "QuickHands Personal GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Arth",
+      "type": "CITY"
+    },
+    {
+      "text": "Amt für Arbeit des Kantons Schwyz",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "QuickHands",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Lukas Schuler-Inglin",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 6,
+        "end": 34,
+        "text": "dispo@quickhands-personal.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 39,
+        "end": 62,
+        "text": "Mohammed Rafiq Chaudhry",
+        "type": "PERSON"
+      },
+      {
+        "start": 69,
+        "end": 79,
+        "text": "21.10.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 89,
+        "end": 97,
+        "text": "Chaudhry",
+        "type": "PERSON"
+      },
+      {
+        "start": 265,
+        "end": 285,
+        "text": "Hotel Rigiblick Arth",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 331,
+        "end": 355,
+        "text": "QuickHands Personal GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 357,
+        "end": 361,
+        "text": "Arth",
+        "type": "CITY"
+      }
+    ],
+    [
+      {
+        "start": 8,
+        "end": 16,
+        "text": "Chaudhry",
+        "type": "PERSON"
+      },
+      {
+        "start": 149,
+        "end": 182,
+        "text": "Amt für Arbeit des Kantons Schwyz",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 196,
+        "end": 206,
+        "text": "QuickHands",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 248,
+        "end": 268,
+        "text": "Lukas Schuler-Inglin",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

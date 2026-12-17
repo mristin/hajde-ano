@@ -1,0 +1,186 @@
+{
+  "name": "train-g-117",
+  "description": "Unemployment insurance form excerpt and note about a laid-off warehouse worker in Geneva, French, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "Demande d'indemnité de chômage – extrait\n\nNom, prénom: KHALIL, Rami\nDate de naissance: 03.05.1991\nN° AVS: 756.4471.2093.58\nAdresse: rue de Lyon 102, 1203 Genève\nNationalité: syrienne, permis B\nDernier employeur: Distrilac SA, Plan-les-Ouates\nFonction: préparateur de commandes\nFin des rapports de travail: 30.06.2025\nMotif: résiliation par l'employeur (restructuration)\nCaisse choisie: Caisse cantonale genevoise de chômage",
+    "Note du conseiller ORP, 08.07.2025: l'employeur n'a pas encore rempli l'attestation. M. Khalil signale aussi que Distrilac ne lui a pas payé les vacances non prises (11 jours, env. CHF 1'930.–). Orienté vers le syndicat SIT."
+  ],
+  "expected": [
+    {
+      "text": "KHALIL",
+      "type": "PERSON"
+    },
+    {
+      "text": "Rami",
+      "type": "PERSON"
+    },
+    {
+      "text": "03.05.1991",
+      "type": "DATE_OF_BIRTH"
+    },
+    {
+      "text": "756.4471.2093.58",
+      "type": "SOCIAL_SECURITY_NUMBER"
+    },
+    {
+      "text": "rue de Lyon 102",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "1203",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Genève",
+      "type": "CITY"
+    },
+    {
+      "text": "syrienne",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Distrilac SA",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Plan-les-Ouates",
+      "type": "CITY"
+    },
+    {
+      "text": "30.06.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Caisse cantonale genevoise de chômage",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "08.07.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Khalil",
+      "type": "PERSON"
+    },
+    {
+      "text": "Distrilac",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "CHF 1'930.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "SIT",
+      "type": "ORG_ABBREVIATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 55,
+        "end": 61,
+        "text": "KHALIL",
+        "type": "PERSON"
+      },
+      {
+        "start": 63,
+        "end": 67,
+        "text": "Rami",
+        "type": "PERSON"
+      },
+      {
+        "start": 87,
+        "end": 97,
+        "text": "03.05.1991",
+        "type": "DATE_OF_BIRTH"
+      },
+      {
+        "start": 106,
+        "end": 122,
+        "text": "756.4471.2093.58",
+        "type": "SOCIAL_SECURITY_NUMBER"
+      },
+      {
+        "start": 132,
+        "end": 147,
+        "text": "rue de Lyon 102",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 149,
+        "end": 153,
+        "text": "1203",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 154,
+        "end": 160,
+        "text": "Genève",
+        "type": "CITY"
+      },
+      {
+        "start": 174,
+        "end": 182,
+        "text": "syrienne",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 212,
+        "end": 224,
+        "text": "Distrilac SA",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 226,
+        "end": 241,
+        "text": "Plan-les-Ouates",
+        "type": "CITY"
+      },
+      {
+        "start": 306,
+        "end": 316,
+        "text": "30.06.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 386,
+        "end": 423,
+        "text": "Caisse cantonale genevoise de chômage",
+        "type": "GOVERNMENT_AGENCY"
+      }
+    ],
+    [
+      {
+        "start": 24,
+        "end": 34,
+        "text": "08.07.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 88,
+        "end": 94,
+        "text": "Khalil",
+        "type": "PERSON"
+      },
+      {
+        "start": 113,
+        "end": 122,
+        "text": "Distrilac",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 181,
+        "end": 192,
+        "text": "CHF 1'930.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 220,
+        "end": 223,
+        "text": "SIT",
+        "type": "ORG_ABBREVIATION"
+      }
+    ]
+  ]
+}

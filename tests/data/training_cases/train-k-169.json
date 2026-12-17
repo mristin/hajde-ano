@@ -1,0 +1,95 @@
+{
+  "name": "train-k-169",
+  "description": "WhatsApp of a minor apprentice logistician threatened with termination after sick leave, Logistik, French. Written by hand, all data is fictional.",
+  "documents": [
+    "WhatsApp Unia Neuchâtel, 30.09.2025\n\nLucas: bonjour, je suis apprenti logisticien chez TransJura Distribution SA a Marin. mon patron m'a dit que si je rate encore un jour il casse mon contrat d'apprentissage. j'étais malade 2 jours avec certificat. il peut faire ça??\nUnia: Bonjour Lucas, non, une maladie avec certificat médical n'est pas un motif. Pouvez-vous passer à la permanence jeudi? Votre nom complet svp.\nLucas: Lucas Tschanz-Moreira, 17 ans. jeudi ok après 17h"
+  ],
+  "expected": [
+    {
+      "text": "Unia Neuchâtel",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Unia",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "30.09.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Lucas",
+      "type": "PERSON"
+    },
+    {
+      "text": "TransJura Distribution SA",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Marin",
+      "type": "CITY"
+    },
+    {
+      "text": "Lucas Tschanz-Moreira",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 9,
+        "end": 23,
+        "text": "Unia Neuchâtel",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 25,
+        "end": 35,
+        "text": "30.09.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 37,
+        "end": 42,
+        "text": "Lucas",
+        "type": "PERSON"
+      },
+      {
+        "start": 87,
+        "end": 112,
+        "text": "TransJura Distribution SA",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 115,
+        "end": 120,
+        "text": "Marin",
+        "type": "CITY"
+      },
+      {
+        "start": 268,
+        "end": 272,
+        "text": "Unia",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 282,
+        "end": 287,
+        "text": "Lucas",
+        "type": "PERSON"
+      },
+      {
+        "start": 415,
+        "end": 420,
+        "text": "Lucas",
+        "type": "PERSON"
+      },
+      {
+        "start": 422,
+        "end": 443,
+        "text": "Lucas Tschanz-Moreira",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

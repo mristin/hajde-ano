@@ -1,0 +1,73 @@
+{
+  "name": "test-en-199",
+  "description": "Short e-mail: waitress asks when she must leave staff room after resigning, English, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "Hi Marco,\n\nI handed in my resignation at Trattoria Il Ponte today, last day is 31 July 2026. Do I have to leave the room in Via Nassa at the same time, or can I stay until 15 August? I am looking for a flat in Lugano but it is hard.\n\nThanks, Grace Achieng"
+  ],
+  "expected": [
+    {
+      "text": "Marco",
+      "type": "PERSON"
+    },
+    {
+      "text": "Trattoria Il Ponte",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "31 July 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "15 August",
+      "type": "DATE"
+    },
+    {
+      "text": "Lugano",
+      "type": "CITY"
+    },
+    {
+      "text": "Grace Achieng",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 3,
+        "end": 8,
+        "text": "Marco",
+        "type": "PERSON"
+      },
+      {
+        "start": 41,
+        "end": 59,
+        "text": "Trattoria Il Ponte",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 79,
+        "end": 91,
+        "text": "31 July 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 172,
+        "end": 181,
+        "text": "15 August",
+        "type": "DATE"
+      },
+      {
+        "start": 210,
+        "end": 216,
+        "text": "Lugano",
+        "type": "CITY"
+      },
+      {
+        "start": 242,
+        "end": 255,
+        "text": "Grace Achieng",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

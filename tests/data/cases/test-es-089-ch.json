@@ -1,0 +1,103 @@
+{
+  "name": "test-es-089-ch",
+  "description": "Window cleaner on high building, danger surcharge and safety equipment, Reinigung, Spanish. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "Hola, soy Diego Armando Choque. Trabajo limpiando fachadas de vidrio para Höhenblick Fassadenreinigung AG en Zúrich-Oerlikon. Nos mandan a hacer el edificio de 14 pisos de la Thurgauerstrasse con arnés viejo y sin la formación que pide la Suva. Nuestro capataz, el Sr. Mirsad Hodzic, dice que si no subimos nos manda a casa sin cobrar ese día. En el contrato pone que hay un suplemento por trabajo en altura de CHF 3.– por hora, pero nunca lo he visto en la nómina desde que empecé el 15 de abril. ¿Qué puedo hacer? diego.choque.ch@outlook.com"
+  ],
+  "expected": [
+    {
+      "text": "Diego Armando Choque",
+      "type": "PERSON"
+    },
+    {
+      "text": "Höhenblick Fassadenreinigung AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Zúrich-Oerlikon",
+      "type": "CITY"
+    },
+    {
+      "text": "Thurgauerstrasse",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "Suva",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Mirsad Hodzic",
+      "type": "PERSON"
+    },
+    {
+      "text": "CHF 3.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "15 de abril",
+      "type": "DATE"
+    },
+    {
+      "text": "diego.choque.ch@outlook.com",
+      "type": "EMAIL"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 10,
+        "end": 30,
+        "text": "Diego Armando Choque",
+        "type": "PERSON"
+      },
+      {
+        "start": 74,
+        "end": 105,
+        "text": "Höhenblick Fassadenreinigung AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 109,
+        "end": 124,
+        "text": "Zúrich-Oerlikon",
+        "type": "CITY"
+      },
+      {
+        "start": 175,
+        "end": 191,
+        "text": "Thurgauerstrasse",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 239,
+        "end": 243,
+        "text": "Suva",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 269,
+        "end": 282,
+        "text": "Mirsad Hodzic",
+        "type": "PERSON"
+      },
+      {
+        "start": 411,
+        "end": 418,
+        "text": "CHF 3.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 485,
+        "end": 496,
+        "text": "15 de abril",
+        "type": "DATE"
+      },
+      {
+        "start": 516,
+        "end": 543,
+        "text": "diego.choque.ch@outlook.com",
+        "type": "EMAIL"
+      }
+    ]
+  ]
+}

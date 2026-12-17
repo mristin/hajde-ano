@@ -1,0 +1,123 @@
+{
+  "name": "train-f-174",
+  "description": "Self-written letter in imperfect German by a Bulgarian couple working at a mountain inn, asking for help with housing and pay, Gastro, Graubünden. Written by hand, all data is fictional.",
+  "documents": [
+    "Sehr geehrte Damen und Herren von Unia\n\nWir sind Familie Zhelyazkova, ich Desislava und mein Mann Kaloyan Zhelyazkov, aus Bulgarien. Wir arbeiten seit Juni im Berggasthaus Alp Grüm, ich Service und Zimmer, er Küche. Vertrag bis 19. Oktober.\n\nChef Herr Jenal hat gesagt, wir bekommen zusammen 7'000 Franken. Aber auf der Abrechnung steht für mich nur 2'900 und für mein Mann 3'300, und dann noch Abzug Zimmer 2 x 450. Das Zimmer ist im Keller, keine Heizung, im September schon sehr kalt.\n\nWir können nur am Abend telefonieren, bitte schreiben Sie: desi.zhelyazkova88@abv.bg\n\nVielen Dank\nDesislava Zhelyazkova"
+  ],
+  "expected": [
+    {
+      "text": "Unia",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Zhelyazkova",
+      "type": "FAMILY"
+    },
+    {
+      "text": "Desislava",
+      "type": "PERSON"
+    },
+    {
+      "text": "Kaloyan Zhelyazkov",
+      "type": "PERSON"
+    },
+    {
+      "text": "Bulgarien",
+      "type": "COUNTRY"
+    },
+    {
+      "text": "Berggasthaus Alp Grüm",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "19. Oktober",
+      "type": "DATE"
+    },
+    {
+      "text": "Jenal",
+      "type": "PERSON"
+    },
+    {
+      "text": "7'000 Franken",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "desi.zhelyazkova88@abv.bg",
+      "type": "EMAIL"
+    },
+    {
+      "text": "Desislava Zhelyazkova",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 34,
+        "end": 38,
+        "text": "Unia",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 57,
+        "end": 68,
+        "text": "Zhelyazkova",
+        "type": "FAMILY"
+      },
+      {
+        "start": 74,
+        "end": 83,
+        "text": "Desislava",
+        "type": "PERSON"
+      },
+      {
+        "start": 98,
+        "end": 116,
+        "text": "Kaloyan Zhelyazkov",
+        "type": "PERSON"
+      },
+      {
+        "start": 122,
+        "end": 131,
+        "text": "Bulgarien",
+        "type": "COUNTRY"
+      },
+      {
+        "start": 159,
+        "end": 180,
+        "text": "Berggasthaus Alp Grüm",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 228,
+        "end": 239,
+        "text": "19. Oktober",
+        "type": "DATE"
+      },
+      {
+        "start": 252,
+        "end": 257,
+        "text": "Jenal",
+        "type": "PERSON"
+      },
+      {
+        "start": 292,
+        "end": 305,
+        "text": "7'000 Franken",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 548,
+        "end": 573,
+        "text": "desi.zhelyazkova88@abv.bg",
+        "type": "EMAIL"
+      },
+      {
+        "start": 587,
+        "end": 608,
+        "text": "Desislava Zhelyazkova",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

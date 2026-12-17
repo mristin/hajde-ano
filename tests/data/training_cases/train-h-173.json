@@ -1,0 +1,125 @@
+{
+  "name": "train-h-173",
+  "description": "Handwritten-style letter in imperfect German by a Kurdish cleaner asking for help with dismissal, Reinigung. Written by hand, all data is fictional.",
+  "documents": [
+    "Sehr geherte Damen und Herren\n\nMein name ist Rojda Kaplan, ich wohne in Kreuzlingen, Hauptstrasse 61. Ich arbeite bei Firma Seepark Clean Team GmbH, putze Laden von Aldi und Lidl in Kreuzlingen und Tägerwilen. Am 3.3.2025 Chef Herr Ruckstuhl sagt ich bin entlassen weil ich zu langsam. Aber ich bin krank seit 2 Woche, ich habe Arzt zeugnis. Er sagt Zeugnis egal.\n\nIch habe auch noch Ferien 9 Tage nicht genommen. Bitte helfen Sie mir, ich verstehe nicht gut die Papier.\n\nDanke viel mal\nRojda Kaplan\nTel 078 245 60 13"
+  ],
+  "expected": [
+    {
+      "text": "Rojda Kaplan",
+      "type": "PERSON"
+    },
+    {
+      "text": "Kreuzlingen",
+      "type": "CITY"
+    },
+    {
+      "text": "Hauptstrasse 61",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "Seepark Clean Team GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Aldi",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Lidl",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Tägerwilen",
+      "type": "CITY"
+    },
+    {
+      "text": "3.3.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Ruckstuhl",
+      "type": "PERSON"
+    },
+    {
+      "text": "078 245 60 13",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 45,
+        "end": 57,
+        "text": "Rojda Kaplan",
+        "type": "PERSON"
+      },
+      {
+        "start": 72,
+        "end": 83,
+        "text": "Kreuzlingen",
+        "type": "CITY"
+      },
+      {
+        "start": 85,
+        "end": 100,
+        "text": "Hauptstrasse 61",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 124,
+        "end": 147,
+        "text": "Seepark Clean Team GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 165,
+        "end": 169,
+        "text": "Aldi",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 174,
+        "end": 178,
+        "text": "Lidl",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 182,
+        "end": 193,
+        "text": "Kreuzlingen",
+        "type": "CITY"
+      },
+      {
+        "start": 198,
+        "end": 208,
+        "text": "Tägerwilen",
+        "type": "CITY"
+      },
+      {
+        "start": 213,
+        "end": 221,
+        "text": "3.3.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 232,
+        "end": 241,
+        "text": "Ruckstuhl",
+        "type": "PERSON"
+      },
+      {
+        "start": 487,
+        "end": 499,
+        "text": "Rojda Kaplan",
+        "type": "PERSON"
+      },
+      {
+        "start": 504,
+        "end": 517,
+        "text": "078 245 60 13",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

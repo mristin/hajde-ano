@@ -1,0 +1,83 @@
+{
+  "name": "train-es-0427",
+  "description": "SMS from agency recruiter offering mission and asking for permit copy, cleaning, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Hola Sra. Pacheco, aquí Jasmin de Clean-Staff Zug. Tenemos misión limpieza hospital Baar desde el lunes 03.11, 06:00-14:30, CHF 26.80/h. Por favor mande foto del permiso (ambos lados) a jobs@cleanstaff-zug.ch hasta mañana. Saludos"
+  ],
+  "expected": [
+    {
+      "text": "Pacheco",
+      "type": "PERSON"
+    },
+    {
+      "text": "Jasmin",
+      "type": "PERSON"
+    },
+    {
+      "text": "Clean-Staff Zug",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Baar",
+      "type": "CITY"
+    },
+    {
+      "text": "03.11",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 26.80",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "jobs@cleanstaff-zug.ch",
+      "type": "EMAIL"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 10,
+        "end": 17,
+        "text": "Pacheco",
+        "type": "PERSON"
+      },
+      {
+        "start": 24,
+        "end": 30,
+        "text": "Jasmin",
+        "type": "PERSON"
+      },
+      {
+        "start": 34,
+        "end": 49,
+        "text": "Clean-Staff Zug",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 84,
+        "end": 88,
+        "text": "Baar",
+        "type": "CITY"
+      },
+      {
+        "start": 104,
+        "end": 109,
+        "text": "03.11",
+        "type": "DATE"
+      },
+      {
+        "start": 124,
+        "end": 133,
+        "text": "CHF 26.80",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 186,
+        "end": 208,
+        "text": "jobs@cleanstaff-zug.ch",
+        "type": "EMAIL"
+      }
+    ]
+  ]
+}

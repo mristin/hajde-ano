@@ -1,0 +1,53 @@
+{
+  "name": "train-es-0813",
+  "description": "Very short WhatsApp, care home aide told to sign resignation, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Anabel: me quieren hacer firmar una Kündigung que yo misma pido 😡 en el Pflegeheim Rosengarten dicen que si no firmo me echan igual\nVíctor (Syna): NO firmes nada. Mañana 9h te llamo"
+  ],
+  "expected": [
+    {
+      "text": "Anabel",
+      "type": "PERSON"
+    },
+    {
+      "text": "Pflegeheim Rosengarten",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Víctor",
+      "type": "PERSON"
+    },
+    {
+      "text": "Syna",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 6,
+        "text": "Anabel",
+        "type": "PERSON"
+      },
+      {
+        "start": 72,
+        "end": 94,
+        "text": "Pflegeheim Rosengarten",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 132,
+        "end": 138,
+        "text": "Víctor",
+        "type": "PERSON"
+      },
+      {
+        "start": 140,
+        "end": 144,
+        "text": "Syna",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

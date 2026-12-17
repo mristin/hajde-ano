@@ -1,0 +1,83 @@
+{
+  "name": "test-a-198",
+  "description": "Owner deducts an inflated 'card fee' from waitress's card tips, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "Frau Anastasiia Hrytsenko (Ukrainerin, Status S), Serviceangestellte im Gasthaus Hirschengraben in Frauenfeld: Bei Trinkgeld per Karte zieht der Inhaber, Herr Remo Fehr, pauschal 5 % «Kartengebühr» ab, obwohl die tatsächliche Gebühr bei rund 1,5 % liegt. Im Februar 2026 waren das CHF 38.60."
+  ],
+  "expected": [
+    {
+      "text": "Anastasiia Hrytsenko",
+      "type": "PERSON"
+    },
+    {
+      "text": "Ukrainerin",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Gasthaus Hirschengraben",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Frauenfeld",
+      "type": "CITY"
+    },
+    {
+      "text": "Remo Fehr",
+      "type": "PERSON"
+    },
+    {
+      "text": "Februar 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 38.60",
+      "type": "AMOUNT"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 5,
+        "end": 25,
+        "text": "Anastasiia Hrytsenko",
+        "type": "PERSON"
+      },
+      {
+        "start": 27,
+        "end": 37,
+        "text": "Ukrainerin",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 72,
+        "end": 95,
+        "text": "Gasthaus Hirschengraben",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 99,
+        "end": 109,
+        "text": "Frauenfeld",
+        "type": "CITY"
+      },
+      {
+        "start": 159,
+        "end": 168,
+        "text": "Remo Fehr",
+        "type": "PERSON"
+      },
+      {
+        "start": 258,
+        "end": 270,
+        "text": "Februar 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 281,
+        "end": 290,
+        "text": "CHF 38.60",
+        "type": "AMOUNT"
+      }
+    ]
+  ]
+}

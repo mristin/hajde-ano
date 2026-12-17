@@ -1,0 +1,111 @@
+{
+  "name": "test-es-419",
+  "description": "Couple of seasonal workers in a hotel, rooms withdrawn after permit expiry, Spanish chat with couple surname. Written by hand, all data is fictional.",
+  "documents": [
+    "Grupo WhatsApp \"Asesoría Samedan\"\n\n[18:02] Lic. Paola Riera: Buenas tardes. Hablé hoy con el hotel por los esposos Villacrés. El Sr. Caflisch dice que como el permiso termina el 15.04 tienen que dejar la habitación el mismo día.\n[18:05] Paola Riera: Pero el contrato de trabajo dura hasta el 20.04 y les deben las vacaciones, unos CHF 1'420.– por persona.\n[18:06] Paola Riera: Les escribo a los Villacrés por privado. Quien los conozca, que les diga que no firmen el \"Saldoquittung\" del Hotel Chesa Margna Silvaplana."
+  ],
+  "expected": [
+    {
+      "text": "Samedan",
+      "type": "CITY"
+    },
+    {
+      "text": "Paola Riera",
+      "type": "PERSON"
+    },
+    {
+      "text": "Villacrés",
+      "type": "FAMILY"
+    },
+    {
+      "text": "Caflisch",
+      "type": "PERSON"
+    },
+    {
+      "text": "15.04",
+      "type": "DATE"
+    },
+    {
+      "text": "20.04",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 1'420.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Hotel Chesa Margna Silvaplana",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 25,
+        "end": 32,
+        "text": "Samedan",
+        "type": "CITY"
+      },
+      {
+        "start": 48,
+        "end": 59,
+        "text": "Paola Riera",
+        "type": "PERSON"
+      },
+      {
+        "start": 115,
+        "end": 124,
+        "text": "Villacrés",
+        "type": "FAMILY"
+      },
+      {
+        "start": 133,
+        "end": 141,
+        "text": "Caflisch",
+        "type": "PERSON"
+      },
+      {
+        "start": 178,
+        "end": 183,
+        "text": "15.04",
+        "type": "DATE"
+      },
+      {
+        "start": 237,
+        "end": 248,
+        "text": "Paola Riera",
+        "type": "PERSON"
+      },
+      {
+        "start": 292,
+        "end": 297,
+        "text": "20.04",
+        "type": "DATE"
+      },
+      {
+        "start": 331,
+        "end": 342,
+        "text": "CHF 1'420.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 364,
+        "end": 375,
+        "text": "Paola Riera",
+        "type": "PERSON"
+      },
+      {
+        "start": 395,
+        "end": 404,
+        "text": "Villacrés",
+        "type": "FAMILY"
+      },
+      {
+        "start": 487,
+        "end": 516,
+        "text": "Hotel Chesa Margna Silvaplana",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,233 @@
+{
+  "name": "train-es-0281-ch",
+  "description": "Three documents: dismissal during illness, union letter, employer reply withdrawing it, cleaning, Spanish. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "Glanzpunkt Reinigungen AG, Zürcherstrasse 140, 9000 St. Gallen\n\nSra. Xiomara Beltran, St. Gallen, 05.05.2025\n\nLe comunicamos el fin de su relación laboral al 30.06.2025 por razones económicas.\nAndreas Hug, gerente",
+    "Unia Sekretariat St. Gallen, 09.05.2025\n\nSr. Hug: La Sra. Beltran está incapacitada desde el 28.04.2025 (fractura de muñeca, certificado del Dr. Tobias Rimensberger). Su despido del 05.05.2025 es nulo según el art. 336c CO. Le pedimos confirmarlo por escrito antes del 20.05.2025.\nYolanda Ferrin Castano",
+    "Glanzpunkt Reinigungen AG, 16.05.2025\n\nSra. Ferrin: Tomamos nota. Retiramos el despido. La Sra. Beltran sigue empleada y recibirá el 80 % del salario a través del seguro de indemnización diaria.\nA. Hug"
+  ],
+  "expected": [
+    {
+      "text": "Glanzpunkt Reinigungen AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Zürcherstrasse 140",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "9000",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "St. Gallen",
+      "type": "CITY"
+    },
+    {
+      "text": "Xiomara Beltran",
+      "type": "PERSON"
+    },
+    {
+      "text": "05.05.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "30.06.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Andreas Hug",
+      "type": "PERSON"
+    },
+    {
+      "text": "Unia Sekretariat St. Gallen",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "09.05.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Hug",
+      "type": "PERSON"
+    },
+    {
+      "text": "Beltran",
+      "type": "PERSON"
+    },
+    {
+      "text": "28.04.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Tobias Rimensberger",
+      "type": "PERSON"
+    },
+    {
+      "text": "20.05.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Yolanda Ferrin Castano",
+      "type": "PERSON"
+    },
+    {
+      "text": "16.05.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Ferrin",
+      "type": "PERSON"
+    },
+    {
+      "text": "A. Hug",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 25,
+        "text": "Glanzpunkt Reinigungen AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 27,
+        "end": 45,
+        "text": "Zürcherstrasse 140",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 47,
+        "end": 51,
+        "text": "9000",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 52,
+        "end": 62,
+        "text": "St. Gallen",
+        "type": "CITY"
+      },
+      {
+        "start": 69,
+        "end": 84,
+        "text": "Xiomara Beltran",
+        "type": "PERSON"
+      },
+      {
+        "start": 86,
+        "end": 96,
+        "text": "St. Gallen",
+        "type": "CITY"
+      },
+      {
+        "start": 98,
+        "end": 108,
+        "text": "05.05.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 158,
+        "end": 168,
+        "text": "30.06.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 193,
+        "end": 204,
+        "text": "Andreas Hug",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 0,
+        "end": 27,
+        "text": "Unia Sekretariat St. Gallen",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 29,
+        "end": 39,
+        "text": "09.05.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 45,
+        "end": 48,
+        "text": "Hug",
+        "type": "PERSON"
+      },
+      {
+        "start": 58,
+        "end": 65,
+        "text": "Beltran",
+        "type": "PERSON"
+      },
+      {
+        "start": 93,
+        "end": 103,
+        "text": "28.04.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 145,
+        "end": 164,
+        "text": "Tobias Rimensberger",
+        "type": "PERSON"
+      },
+      {
+        "start": 182,
+        "end": 192,
+        "text": "05.05.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 269,
+        "end": 279,
+        "text": "20.05.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 281,
+        "end": 303,
+        "text": "Yolanda Ferrin Castano",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 0,
+        "end": 25,
+        "text": "Glanzpunkt Reinigungen AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 27,
+        "end": 37,
+        "text": "16.05.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 44,
+        "end": 50,
+        "text": "Ferrin",
+        "type": "PERSON"
+      },
+      {
+        "start": 96,
+        "end": 103,
+        "text": "Beltran",
+        "type": "PERSON"
+      },
+      {
+        "start": 195,
+        "end": 201,
+        "text": "A. Hug",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

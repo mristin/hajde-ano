@@ -1,0 +1,83 @@
+{
+  "name": "train-en-0535-ch",
+  "description": "SMS from a cook told to take unpaid leave in the low season, Gastro. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "Hello Mrs Sutter, Miguel here (Restaurant Rheinfall Terrasse, Neuhausen). Boss says from 6 jan to 7 feb restaurant closed and we must take unpaid leave or our holidays. I have only 4 days holiday left. Is this ok? Miguel Angel Paredes Quispe"
+  ],
+  "expected": [
+    {
+      "text": "Sutter",
+      "type": "PERSON"
+    },
+    {
+      "text": "Miguel",
+      "type": "PERSON"
+    },
+    {
+      "text": "Restaurant Rheinfall Terrasse",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Neuhausen",
+      "type": "CITY"
+    },
+    {
+      "text": "6 jan",
+      "type": "DATE"
+    },
+    {
+      "text": "7 feb",
+      "type": "DATE"
+    },
+    {
+      "text": "Miguel Angel Paredes Quispe",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 10,
+        "end": 16,
+        "text": "Sutter",
+        "type": "PERSON"
+      },
+      {
+        "start": 18,
+        "end": 24,
+        "text": "Miguel",
+        "type": "PERSON"
+      },
+      {
+        "start": 31,
+        "end": 60,
+        "text": "Restaurant Rheinfall Terrasse",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 62,
+        "end": 71,
+        "text": "Neuhausen",
+        "type": "CITY"
+      },
+      {
+        "start": 89,
+        "end": 94,
+        "text": "6 jan",
+        "type": "DATE"
+      },
+      {
+        "start": 98,
+        "end": 103,
+        "text": "7 feb",
+        "type": "DATE"
+      },
+      {
+        "start": 214,
+        "end": 241,
+        "text": "Miguel Angel Paredes Quispe",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,146 @@
+{
+  "name": "train-h-200",
+  "description": "Two documents: cleaner's notice of overtime claim and union follow-up, warehouse and retail cleaning near Aarau, Reinigung. Written by hand, all data is fictional.",
+  "documents": [
+    "Liebe Frau Ammeter\n\nIch schreibe Ihnen wegen meiner Überstunden. Von Januar bis Juni habe ich für die Brilliant Clean Mittelland AG jeden Samstag zusätzlich das Lager vom Möbelhaus in Oftringen geputzt, total 104 Stunden. Herr Gashaj, mein Objektleiter, hat gesagt, das wird kompensiert, aber es ist nie passiert. Jetzt hat er mir gekündigt per Ende September.\n\nGrüsse\nVesna Radovanović",
+    "Gesprächsnotiz Unia Aargau, 15.07.2025, M. Ammeter\n\nFrau Radovanović bringt handschriftliche Liste der Samstagseinsätze, ergänzt durch Fotos des Einsatzplans. Bei Stundenlohn von CHF 21.70 und 25 % Zuschlag ergibt sich eine Forderung von rund CHF 2'821.–. Kompensation während Kündigungsfrist nur mit ihrem Einverständnis. Geltendmachung an Brilliant Clean bis 25.07.2025."
+  ],
+  "expected": [
+    {
+      "text": "Ammeter",
+      "type": "PERSON"
+    },
+    {
+      "text": "Brilliant Clean Mittelland AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Oftringen",
+      "type": "CITY"
+    },
+    {
+      "text": "Gashaj",
+      "type": "PERSON"
+    },
+    {
+      "text": "Vesna Radovanović",
+      "type": "PERSON"
+    },
+    {
+      "text": "Unia Aargau",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "15.07.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "M. Ammeter",
+      "type": "PERSON"
+    },
+    {
+      "text": "Radovanović",
+      "type": "PERSON"
+    },
+    {
+      "text": "CHF 21.70",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 2'821.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Brilliant Clean",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "25.07.2025",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 11,
+        "end": 18,
+        "text": "Ammeter",
+        "type": "PERSON"
+      },
+      {
+        "start": 102,
+        "end": 131,
+        "text": "Brilliant Clean Mittelland AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 184,
+        "end": 193,
+        "text": "Oftringen",
+        "type": "CITY"
+      },
+      {
+        "start": 227,
+        "end": 233,
+        "text": "Gashaj",
+        "type": "PERSON"
+      },
+      {
+        "start": 369,
+        "end": 386,
+        "text": "Vesna Radovanović",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 15,
+        "end": 26,
+        "text": "Unia Aargau",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 28,
+        "end": 38,
+        "text": "15.07.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 40,
+        "end": 50,
+        "text": "M. Ammeter",
+        "type": "PERSON"
+      },
+      {
+        "start": 57,
+        "end": 68,
+        "text": "Radovanović",
+        "type": "PERSON"
+      },
+      {
+        "start": 179,
+        "end": 188,
+        "text": "CHF 21.70",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 243,
+        "end": 254,
+        "text": "CHF 2'821.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 341,
+        "end": 356,
+        "text": "Brilliant Clean",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 361,
+        "end": 371,
+        "text": "25.07.2025",
+        "type": "DATE"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "name": "train-i-071-ch",
+  "description": "SMS exchange between a kebab shop owner and his employee about the room upstairs, French, Gastro. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "Patron Kebab: Serkan demain tu laisses la clé de la chambre sur le comptoir, mon cousin arrive de Gaziantep\nSerkan: abi j'ai payé novembre déjà 450 fr\nPatron Kebab: je te rends 200 et c'est fini\nSerkan: non je reste jusqu'à fin du mois, j'ai demandé à l'ASLOCA Bulle\nPatron Kebab: alors cherche aussi un autre travail Serkan Dogru"
+  ],
+  "expected": [
+    {
+      "text": "Serkan",
+      "type": "PERSON"
+    },
+    {
+      "text": "Gaziantep",
+      "type": "CITY"
+    },
+    {
+      "text": "450 fr",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "ASLOCA Bulle",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Serkan Dogru",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 14,
+        "end": 20,
+        "text": "Serkan",
+        "type": "PERSON"
+      },
+      {
+        "start": 98,
+        "end": 107,
+        "text": "Gaziantep",
+        "type": "CITY"
+      },
+      {
+        "start": 108,
+        "end": 114,
+        "text": "Serkan",
+        "type": "PERSON"
+      },
+      {
+        "start": 144,
+        "end": 150,
+        "text": "450 fr",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 195,
+        "end": 201,
+        "text": "Serkan",
+        "type": "PERSON"
+      },
+      {
+        "start": 254,
+        "end": 266,
+        "text": "ASLOCA Bulle",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 318,
+        "end": 330,
+        "text": "Serkan Dogru",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

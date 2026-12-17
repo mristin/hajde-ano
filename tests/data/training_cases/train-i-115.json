@@ -1,0 +1,63 @@
+{
+  "name": "train-i-115",
+  "description": "Short e-mail from a courier asking the union about unemployment insurance after a fake self-employment arrangement, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "Betreff: Arbeitslos aber RAV sagt selbständig??\n\nGuten Tag\n\nIch habe 2 Jahre für Kurierblitz Basel GmbH Pakete gefahren, mit eigenem Auto, aber die Touren und Zeiten hat immer Herr Spühler bestimmt. Jetzt hat er mich ohne Grund gestoppt. Das RAV Basel-Stadt sagt, ich war selbständig und bekomme kein Arbeitslosengeld. Aber ich habe nie eigene Kunden gehabt.\n\nWas kann ich machen?\n\nMfg\nYohannes Tesfamariam\nTel. 076 905 31 77"
+  ],
+  "expected": [
+    {
+      "text": "Kurierblitz Basel GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Spühler",
+      "type": "PERSON"
+    },
+    {
+      "text": "RAV Basel-Stadt",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "Yohannes Tesfamariam",
+      "type": "PERSON"
+    },
+    {
+      "text": "076 905 31 77",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 81,
+        "end": 103,
+        "text": "Kurierblitz Basel GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 181,
+        "end": 188,
+        "text": "Spühler",
+        "type": "PERSON"
+      },
+      {
+        "start": 242,
+        "end": 257,
+        "text": "RAV Basel-Stadt",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 386,
+        "end": 406,
+        "text": "Yohannes Tesfamariam",
+        "type": "PERSON"
+      },
+      {
+        "start": 412,
+        "end": 425,
+        "text": "076 905 31 77",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

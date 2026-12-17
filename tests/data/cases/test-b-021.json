@@ -1,0 +1,201 @@
+{
+  "name": "test-b-021",
+  "description": "Cleaner told to leave a company room within three days after resigning, tenants' association letter, Reinigung/Mietschutz, Steffisburg/Thun. Written by hand, all data is fictional.",
+  "documents": [
+    "Mieterinnen- und Mieterverband Bern\nRegionalstelle Thun\n\nEinschreiben\nPerfekta Hauswartung GmbH\nFrau Monika Zwahlen\nGlockentalstrasse 12\n3612 Steffisburg\n\nThun, 28. September 2026\n\nZimmer im Haus Bernstrasse 88, Mieterin Frau Senait Woldemichael\n\nSehr geehrte Frau Zwahlen\n\nFrau Woldemichael hat ihre Stelle bei Ihnen auf Ende Oktober 2026 gekündigt. Am 25. September haben Sie ihr mündlich erklärt, sie müsse das Zimmer «bis Montag» räumen, und ihr einen Zettel mit dem Text «Schlüssel abgeben 28.9.» unter der Tür durchgeschoben.\n\nFrau Woldemichael bezahlt für das Zimmer einen separat vereinbarten Mietzins von Fr. 650.– pro Monat. Damit besteht ein Mietverhältnis, das unabhängig vom Arbeitsvertrag mit dem amtlich genehmigten Formular und mit einer Frist von mindestens drei Monaten auf einen ortsüblichen Termin gekündigt werden muss. Ihr Zettel ist keine gültige Kündigung.\n\nFrau Woldemichael wird das Zimmer bis auf Weiteres bewohnen und die Miete pünktlich bezahlen. Wir bitten Sie, jede Kontaktaufnahme in dieser Sache über uns laufen zu lassen.\n\nFreundliche Grüsse\nKatrin Spring, Rechtsberaterin"
+  ],
+  "expected": [
+    {
+      "text": "Mieterinnen- und Mieterverband Bern",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Thun",
+      "type": "CITY"
+    },
+    {
+      "text": "Perfekta Hauswartung GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Monika Zwahlen",
+      "type": "PERSON"
+    },
+    {
+      "text": "Glockentalstrasse 12",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "3612",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Steffisburg",
+      "type": "CITY"
+    },
+    {
+      "text": "28. September 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Bernstrasse 88",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "Senait Woldemichael",
+      "type": "PERSON"
+    },
+    {
+      "text": "Zwahlen",
+      "type": "PERSON"
+    },
+    {
+      "text": "Woldemichael",
+      "type": "PERSON"
+    },
+    {
+      "text": "Oktober 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "25. September",
+      "type": "DATE"
+    },
+    {
+      "text": "28.9.",
+      "type": "DATE"
+    },
+    {
+      "text": "Fr. 650.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Katrin Spring",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 35,
+        "text": "Mieterinnen- und Mieterverband Bern",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 51,
+        "end": 55,
+        "text": "Thun",
+        "type": "CITY"
+      },
+      {
+        "start": 70,
+        "end": 95,
+        "text": "Perfekta Hauswartung GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 101,
+        "end": 115,
+        "text": "Monika Zwahlen",
+        "type": "PERSON"
+      },
+      {
+        "start": 116,
+        "end": 136,
+        "text": "Glockentalstrasse 12",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 137,
+        "end": 141,
+        "text": "3612",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 142,
+        "end": 153,
+        "text": "Steffisburg",
+        "type": "CITY"
+      },
+      {
+        "start": 155,
+        "end": 159,
+        "text": "Thun",
+        "type": "CITY"
+      },
+      {
+        "start": 161,
+        "end": 179,
+        "text": "28. September 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 196,
+        "end": 210,
+        "text": "Bernstrasse 88",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 226,
+        "end": 245,
+        "text": "Senait Woldemichael",
+        "type": "PERSON"
+      },
+      {
+        "start": 265,
+        "end": 272,
+        "text": "Zwahlen",
+        "type": "PERSON"
+      },
+      {
+        "start": 279,
+        "end": 291,
+        "text": "Woldemichael",
+        "type": "PERSON"
+      },
+      {
+        "start": 327,
+        "end": 339,
+        "text": "Oktober 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 354,
+        "end": 367,
+        "text": "25. September",
+        "type": "DATE"
+      },
+      {
+        "start": 495,
+        "end": 500,
+        "text": "28.9.",
+        "type": "DATE"
+      },
+      {
+        "start": 538,
+        "end": 550,
+        "text": "Woldemichael",
+        "type": "PERSON"
+      },
+      {
+        "start": 614,
+        "end": 623,
+        "text": "Fr. 650.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 887,
+        "end": 899,
+        "text": "Woldemichael",
+        "type": "PERSON"
+      },
+      {
+        "start": 1076,
+        "end": 1089,
+        "text": "Katrin Spring",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

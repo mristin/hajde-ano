@@ -1,0 +1,152 @@
+{
+  "name": "train-m-198",
+  "description": "Holiday request refused in high season, then HR declares last year's holidays forfeited, form and letter, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "FERIENGESUCH\n\nName: Trần Thu Hằng\nAbteilung: Wareneingang Tiefkühl\nGewünschte Ferien: 21.07.2025 – 08.08.2025\nEingereicht am: 12.03.2025\n\nEntscheid: abgelehnt\nBegründung: Hochsaison, Ferien im Januar nehmen\nVisum Teamleiter: P. Bachmann",
+    "Frigolog Kühllogistik AG\nPersonaldienst\n5742 Kölliken\n\nKölliken, 3. April 2025\n\nSehr geehrte Frau Trần\n\nGemäss unserem Personalreglement verfallen Ferientage des Vorjahres, die nicht bis 31. März bezogen werden. Ihr Restguthaben von 9 Tagen aus dem Jahr 2024 ist deshalb per 31.03.2025 verfallen.\n\nFreundliche Grüsse\nSimone Gautschi, Personaldienst"
+  ],
+  "expected": [
+    {
+      "text": "Trần Thu Hằng",
+      "type": "PERSON"
+    },
+    {
+      "text": "21.07.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "08.08.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "12.03.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "P. Bachmann",
+      "type": "PERSON"
+    },
+    {
+      "text": "Frigolog Kühllogistik AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "5742",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Kölliken",
+      "type": "CITY"
+    },
+    {
+      "text": "3. April 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Trần",
+      "type": "PERSON"
+    },
+    {
+      "text": "31. März",
+      "type": "DATE"
+    },
+    {
+      "text": "31.03.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Simone Gautschi",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 20,
+        "end": 33,
+        "text": "Trần Thu Hằng",
+        "type": "PERSON"
+      },
+      {
+        "start": 86,
+        "end": 96,
+        "text": "21.07.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 99,
+        "end": 109,
+        "text": "08.08.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 126,
+        "end": 136,
+        "text": "12.03.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 225,
+        "end": 236,
+        "text": "P. Bachmann",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 0,
+        "end": 24,
+        "text": "Frigolog Kühllogistik AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 40,
+        "end": 44,
+        "text": "5742",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 45,
+        "end": 53,
+        "text": "Kölliken",
+        "type": "CITY"
+      },
+      {
+        "start": 55,
+        "end": 63,
+        "text": "Kölliken",
+        "type": "CITY"
+      },
+      {
+        "start": 65,
+        "end": 78,
+        "text": "3. April 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 98,
+        "end": 102,
+        "text": "Trần",
+        "type": "PERSON"
+      },
+      {
+        "start": 187,
+        "end": 195,
+        "text": "31. März",
+        "type": "DATE"
+      },
+      {
+        "start": 275,
+        "end": 285,
+        "text": "31.03.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 317,
+        "end": 332,
+        "text": "Simone Gautschi",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

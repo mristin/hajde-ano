@@ -1,0 +1,113 @@
+{
+  "name": "train-f-178",
+  "description": "Italian-influenced German e-mail of a Ticino hotel manager rejecting overtime claim of a receptionist, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "Betreff: Ihre Forderung vom 03.09.2025\n\nGentile Signora Lindqvist\n\nIch habe Ihre Mail an die Direktion von Hotel Bellavista Brissago gelesen. Sie schreiben, Sie haben 96 Überstunden gemacht in der Saison. Bei uns die Rezeption ist von 7 bis 23 Uhr besetzt und Sie waren eingeteilt immer 8,5 Stunden, das zeigt der Dienstplan. Wenn Sie länger bleiben, das war Ihre Entscheidung, nicht unsere Anordnung.\n\nDie CHF 2'880.– bezahlen wir nicht. Gerne wir stellen Ihnen ein gutes Zeugnis aus.\n\nCordiali saluti\nGiorgio Mondada\nVicedirettore\nBellavista Brissago SA, Via Leoncavallo 2, 6614 Brissago\nTel. 091 793 14 55"
+  ],
+  "expected": [
+    {
+      "text": "03.09.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Lindqvist",
+      "type": "PERSON"
+    },
+    {
+      "text": "Hotel Bellavista Brissago",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "CHF 2'880.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Giorgio Mondada",
+      "type": "PERSON"
+    },
+    {
+      "text": "Bellavista Brissago SA",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Via Leoncavallo 2",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "6614",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Brissago",
+      "type": "CITY"
+    },
+    {
+      "text": "091 793 14 55",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 28,
+        "end": 38,
+        "text": "03.09.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 56,
+        "end": 65,
+        "text": "Lindqvist",
+        "type": "PERSON"
+      },
+      {
+        "start": 107,
+        "end": 132,
+        "text": "Hotel Bellavista Brissago",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 407,
+        "end": 418,
+        "text": "CHF 2'880.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 503,
+        "end": 518,
+        "text": "Giorgio Mondada",
+        "type": "PERSON"
+      },
+      {
+        "start": 533,
+        "end": 555,
+        "text": "Bellavista Brissago SA",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 557,
+        "end": 574,
+        "text": "Via Leoncavallo 2",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 576,
+        "end": 580,
+        "text": "6614",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 581,
+        "end": 589,
+        "text": "Brissago",
+        "type": "CITY"
+      },
+      {
+        "start": 595,
+        "end": 608,
+        "text": "091 793 14 55",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

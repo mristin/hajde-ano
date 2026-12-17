@@ -1,0 +1,258 @@
+{
+  "name": "train-k-166",
+  "description": "Vocational training office threatens to withdraw a restaurant's training permit, owner replies by e-mail, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "Departement Bildung, Kultur und Sport\nAbteilung Berufsbildung und Mittelschule\nBachstrasse 15, 5001 Aarau\n\nRistorante Il Gabbiano\nHerr Rocco Vitiello\nHauptstrasse 41\n5200 Brugg\n\nAarau, 10. Oktober 2025\nGeschäftsnummer BBM-2025-1187\n\nAufsicht Lehrverhältnis Leutrime Zeqiri, Köchin EBA\n\nSehr geehrter Herr Vitiello\n\nAnlässlich des Betriebsbesuchs vom 2. Oktober 2025 wurde festgestellt, dass seit dem Weggang des Küchenchefs keine Person mit der nötigen Qualifikation als Berufsbildner im Betrieb tätig ist. Wir fordern Sie auf, bis 15. November 2025 eine qualifizierte Fachperson zu benennen. Andernfalls müssen wir die Bildungsbewilligung entziehen und Frau Zeqiri bei der Suche nach einem neuen Lehrbetrieb unterstützen.\n\nFreundliche Grüsse\nDaniela Wernli, Berufsinspektorin",
+    "Guten Tag Frau Wernli\nIch habe einen neuen Koch, Herr Ennio Caruso, er hat 20 Jahre Erfahrung aber kein Diplom aus der Schweiz, nur aus Italien. Reicht das? Leutrime ist sehr gut, ich will sie nicht verlieren.\nSaluti, Rocco Vitiello"
+  ],
+  "expected": [
+    {
+      "text": "Departement Bildung, Kultur und Sport",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "Abteilung Berufsbildung und Mittelschule",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "Bachstrasse 15",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "5001",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Aarau",
+      "type": "CITY"
+    },
+    {
+      "text": "Ristorante Il Gabbiano",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Rocco Vitiello",
+      "type": "PERSON"
+    },
+    {
+      "text": "Hauptstrasse 41",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "5200",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Brugg",
+      "type": "CITY"
+    },
+    {
+      "text": "10. Oktober 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "BBM-2025-1187",
+      "type": "CASE_NUMBER"
+    },
+    {
+      "text": "Leutrime Zeqiri",
+      "type": "PERSON"
+    },
+    {
+      "text": "Vitiello",
+      "type": "PERSON"
+    },
+    {
+      "text": "2. Oktober 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "15. November 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Zeqiri",
+      "type": "PERSON"
+    },
+    {
+      "text": "Daniela Wernli",
+      "type": "PERSON"
+    },
+    {
+      "text": "Wernli",
+      "type": "PERSON"
+    },
+    {
+      "text": "Ennio Caruso",
+      "type": "PERSON"
+    },
+    {
+      "text": "Schweiz",
+      "type": "COUNTRY"
+    },
+    {
+      "text": "Italien",
+      "type": "COUNTRY"
+    },
+    {
+      "text": "Leutrime",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 37,
+        "text": "Departement Bildung, Kultur und Sport",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 38,
+        "end": 78,
+        "text": "Abteilung Berufsbildung und Mittelschule",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 79,
+        "end": 93,
+        "text": "Bachstrasse 15",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 95,
+        "end": 99,
+        "text": "5001",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 100,
+        "end": 105,
+        "text": "Aarau",
+        "type": "CITY"
+      },
+      {
+        "start": 107,
+        "end": 129,
+        "text": "Ristorante Il Gabbiano",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 135,
+        "end": 149,
+        "text": "Rocco Vitiello",
+        "type": "PERSON"
+      },
+      {
+        "start": 150,
+        "end": 165,
+        "text": "Hauptstrasse 41",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 166,
+        "end": 170,
+        "text": "5200",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 171,
+        "end": 176,
+        "text": "Brugg",
+        "type": "CITY"
+      },
+      {
+        "start": 178,
+        "end": 183,
+        "text": "Aarau",
+        "type": "CITY"
+      },
+      {
+        "start": 185,
+        "end": 201,
+        "text": "10. Oktober 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 218,
+        "end": 231,
+        "text": "BBM-2025-1187",
+        "type": "CASE_NUMBER"
+      },
+      {
+        "start": 257,
+        "end": 272,
+        "text": "Leutrime Zeqiri",
+        "type": "PERSON"
+      },
+      {
+        "start": 305,
+        "end": 313,
+        "text": "Vitiello",
+        "type": "PERSON"
+      },
+      {
+        "start": 350,
+        "end": 365,
+        "text": "2. Oktober 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 532,
+        "end": 549,
+        "text": "15. November 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 659,
+        "end": 665,
+        "text": "Zeqiri",
+        "type": "PERSON"
+      },
+      {
+        "start": 743,
+        "end": 757,
+        "text": "Daniela Wernli",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 15,
+        "end": 21,
+        "text": "Wernli",
+        "type": "PERSON"
+      },
+      {
+        "start": 54,
+        "end": 66,
+        "text": "Ennio Caruso",
+        "type": "PERSON"
+      },
+      {
+        "start": 119,
+        "end": 126,
+        "text": "Schweiz",
+        "type": "COUNTRY"
+      },
+      {
+        "start": 136,
+        "end": 143,
+        "text": "Italien",
+        "type": "COUNTRY"
+      },
+      {
+        "start": 157,
+        "end": 165,
+        "text": "Leutrime",
+        "type": "PERSON"
+      },
+      {
+        "start": 218,
+        "end": 232,
+        "text": "Rocco Vitiello",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

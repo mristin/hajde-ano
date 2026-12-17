@@ -1,0 +1,149 @@
+{
+  "name": "train-o-010",
+  "description": "E-mail from hotel HR setting move-out date for staff room, couple employed, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "Von: hr@seehof-brunnen.ch\nAn: kanyarat.s@gmx.ch\nDatum: 09.10.2024\nBetreff: Auszug Personalunterkunft\n\nGuten Tag Frau Srisuk, guten Tag Herr Phommachan\n\nWie besprochen enden Ihre Arbeitsverhältnisse im Hotel Seehof Brunnen am 31.10.2024. Die Doppelzimmer-Unterkunft im Personalhaus Gersauerstrasse 8 ist bis spätestens 02.11.2024, 10 Uhr, besenrein zu übergeben. Für die Endreinigung verrechnen wir pauschal CHF 150.00 und die Kaution von CHF 500.00 wird nach Abnahme auf Ihr Konto CH56 0483 5012 7719 3300 0 überwiesen.\n\nFreundliche Grüsse\nDaniela Gwerder\nHR Hotel Seehof Brunnen"
+  ],
+  "expected": [
+    {
+      "text": "hr@seehof-brunnen.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "kanyarat.s@gmx.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "09.10.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Srisuk",
+      "type": "PERSON"
+    },
+    {
+      "text": "Phommachan",
+      "type": "PERSON"
+    },
+    {
+      "text": "Hotel Seehof Brunnen",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "31.10.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Gersauerstrasse 8",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "02.11.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 150.00",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 500.00",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CH56 0483 5012 7719 3300 0",
+      "type": "IBAN"
+    },
+    {
+      "text": "Daniela Gwerder",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 5,
+        "end": 25,
+        "text": "hr@seehof-brunnen.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 30,
+        "end": 47,
+        "text": "kanyarat.s@gmx.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 55,
+        "end": 65,
+        "text": "09.10.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 117,
+        "end": 123,
+        "text": "Srisuk",
+        "type": "PERSON"
+      },
+      {
+        "start": 140,
+        "end": 150,
+        "text": "Phommachan",
+        "type": "PERSON"
+      },
+      {
+        "start": 201,
+        "end": 221,
+        "text": "Hotel Seehof Brunnen",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 225,
+        "end": 235,
+        "text": "31.10.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 281,
+        "end": 298,
+        "text": "Gersauerstrasse 8",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 318,
+        "end": 328,
+        "text": "02.11.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 407,
+        "end": 417,
+        "text": "CHF 150.00",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 438,
+        "end": 448,
+        "text": "CHF 500.00",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 481,
+        "end": 507,
+        "text": "CH56 0483 5012 7719 3300 0",
+        "type": "IBAN"
+      },
+      {
+        "start": 540,
+        "end": 555,
+        "text": "Daniela Gwerder",
+        "type": "PERSON"
+      },
+      {
+        "start": 559,
+        "end": 579,
+        "text": "Hotel Seehof Brunnen",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

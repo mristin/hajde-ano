@@ -1,0 +1,210 @@
+{
+  "name": "train-h-012",
+  "description": "Night cleaner reports sickness by e-mail, HR threatens dismissal, two e-mails, Reinigung, imperfect German. Written by hand, all data is fictional.",
+  "documents": [
+    "Von: Gabriela Munteanu <gabi.munteanu@bluewin.ch>\nAn: personal@sauberstern.ch\nDatum: 08.09.2025\nBetreff: Krank\n\nGuten Tag Frau Vögeli\nIch bin krank seit Samstag, Rücken, kann nicht arbeiten in Nacht bei Versicherung Gebäude Pfingstweidstrasse. Arzt Zeugnis ist dabei bis 21.09.2025. Ich habe schon angerufen Objektleiter Herr Pfister aber er nimmt nicht ab.\nFreundliche Grüsse\nGabriela Munteanu\nPersonalnummer 40217",
+    "Von: Sabine Vögeli <personal@sauberstern.ch>\nAn: Gabriela Munteanu\nDatum: 09.09.2025\nBetreff: AW: Krank\n\nSehr geehrte Frau Munteanu\n\nKrankmeldungen sind gemäss Personalreglement bis spätestens 17.00 Uhr telefonisch beim Objektleiter zu machen. Da Sie dies nicht getan haben, gilt die Absenz vom 6.9. als unentschuldigt und wird nicht vergütet. Im Wiederholungsfall müssen wir das Arbeitsverhältnis auflösen.\n\nFreundliche Grüsse\nSabine Vögeli\nHR, Sauberstern Reinigungen AG, Badenerstrasse 549, 8048 Zürich"
+  ],
+  "expected": [
+    {
+      "text": "Gabriela Munteanu",
+      "type": "PERSON"
+    },
+    {
+      "text": "gabi.munteanu@bluewin.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "personal@sauberstern.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "08.09.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Vögeli",
+      "type": "PERSON"
+    },
+    {
+      "text": "Pfingstweidstrasse",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "21.09.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Pfister",
+      "type": "PERSON"
+    },
+    {
+      "text": "40217",
+      "type": "CUSTOMER_NUMBER"
+    },
+    {
+      "text": "Sabine Vögeli",
+      "type": "PERSON"
+    },
+    {
+      "text": "09.09.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Munteanu",
+      "type": "PERSON"
+    },
+    {
+      "text": "6.9.",
+      "type": "DATE"
+    },
+    {
+      "text": "Sauberstern Reinigungen AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Badenerstrasse 549",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "8048",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Zürich",
+      "type": "CITY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 5,
+        "end": 22,
+        "text": "Gabriela Munteanu",
+        "type": "PERSON"
+      },
+      {
+        "start": 24,
+        "end": 48,
+        "text": "gabi.munteanu@bluewin.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 54,
+        "end": 77,
+        "text": "personal@sauberstern.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 85,
+        "end": 95,
+        "text": "08.09.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 127,
+        "end": 133,
+        "text": "Vögeli",
+        "type": "PERSON"
+      },
+      {
+        "start": 224,
+        "end": 242,
+        "text": "Pfingstweidstrasse",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 271,
+        "end": 281,
+        "text": "21.09.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 326,
+        "end": 333,
+        "text": "Pfister",
+        "type": "PERSON"
+      },
+      {
+        "start": 377,
+        "end": 394,
+        "text": "Gabriela Munteanu",
+        "type": "PERSON"
+      },
+      {
+        "start": 410,
+        "end": 415,
+        "text": "40217",
+        "type": "CUSTOMER_NUMBER"
+      }
+    ],
+    [
+      {
+        "start": 5,
+        "end": 18,
+        "text": "Sabine Vögeli",
+        "type": "PERSON"
+      },
+      {
+        "start": 20,
+        "end": 43,
+        "text": "personal@sauberstern.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 49,
+        "end": 66,
+        "text": "Gabriela Munteanu",
+        "type": "PERSON"
+      },
+      {
+        "start": 74,
+        "end": 84,
+        "text": "09.09.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 123,
+        "end": 131,
+        "text": "Munteanu",
+        "type": "PERSON"
+      },
+      {
+        "start": 295,
+        "end": 299,
+        "text": "6.9.",
+        "type": "DATE"
+      },
+      {
+        "start": 428,
+        "end": 441,
+        "text": "Sabine Vögeli",
+        "type": "PERSON"
+      },
+      {
+        "start": 446,
+        "end": 472,
+        "text": "Sauberstern Reinigungen AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 474,
+        "end": 492,
+        "text": "Badenerstrasse 549",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 494,
+        "end": 498,
+        "text": "8048",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 499,
+        "end": 505,
+        "text": "Zürich",
+        "type": "CITY"
+      }
+    ]
+  ]
+}

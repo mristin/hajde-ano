@@ -1,0 +1,196 @@
+{
+  "name": "train-c-200",
+  "description": "Restaurant raises the rent of a shared staff room by half in mid-season without the official form, Gastro, Mietschutz. Written by hand, all data is fictional.",
+  "documents": [
+    "Paradiso, 1° luglio 2025\n\nGentile signora Hurtado Ospino,\na partire dal 1° agosto 2025 la pigione della camera in Riva Paradiso 30 sarà di CHF 780.– invece di CHF 520.–, a causa dell'aumento dei costi dell'energia. L'importo sarà trattenuto dal salario come finora.\n\nCordiali saluti\nLido Paradiso Gastro SA\nMarisa Pellandini, amministrazione",
+    "Notiz 8.7.2025: Frau Yuliana Hurtado Ospino (Kolumbien), Kellnerin im Ristorante Lido Paradiso. Erhöhung um 50 % ohne amtliches Formular und mitten in der Mietdauer → nichtig (Art. 269d OR). Frau Hurtado teilt das Zimmer mit Frau Giulia Stoppa (Italien), die dasselbe Schreiben erhalten hat; beide wollen gemeinsam vorgehen. Kontakt Klientin: yuli.hurtado@example.co, +41 78 301 76 54."
+  ],
+  "expected": [
+    {
+      "text": "Paradiso",
+      "type": "CITY"
+    },
+    {
+      "text": "1° luglio 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Hurtado Ospino",
+      "type": "PERSON"
+    },
+    {
+      "text": "1° agosto 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Riva Paradiso 30",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "CHF 780.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 520.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Lido Paradiso Gastro SA",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Marisa Pellandini",
+      "type": "PERSON"
+    },
+    {
+      "text": "8.7.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Yuliana Hurtado Ospino",
+      "type": "PERSON"
+    },
+    {
+      "text": "Kolumbien",
+      "type": "COUNTRY"
+    },
+    {
+      "text": "Ristorante Lido Paradiso",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Hurtado",
+      "type": "PERSON"
+    },
+    {
+      "text": "Giulia Stoppa",
+      "type": "PERSON"
+    },
+    {
+      "text": "Italien",
+      "type": "COUNTRY"
+    },
+    {
+      "text": "yuli.hurtado@example.co",
+      "type": "EMAIL"
+    },
+    {
+      "text": "+41 78 301 76 54",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 8,
+        "text": "Paradiso",
+        "type": "CITY"
+      },
+      {
+        "start": 10,
+        "end": 24,
+        "text": "1° luglio 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 42,
+        "end": 56,
+        "text": "Hurtado Ospino",
+        "type": "PERSON"
+      },
+      {
+        "start": 72,
+        "end": 86,
+        "text": "1° agosto 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 114,
+        "end": 130,
+        "text": "Riva Paradiso 30",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 139,
+        "end": 148,
+        "text": "CHF 780.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 159,
+        "end": 168,
+        "text": "CHF 520.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 283,
+        "end": 306,
+        "text": "Lido Paradiso Gastro SA",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 307,
+        "end": 324,
+        "text": "Marisa Pellandini",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 6,
+        "end": 14,
+        "text": "8.7.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 21,
+        "end": 43,
+        "text": "Yuliana Hurtado Ospino",
+        "type": "PERSON"
+      },
+      {
+        "start": 45,
+        "end": 54,
+        "text": "Kolumbien",
+        "type": "COUNTRY"
+      },
+      {
+        "start": 70,
+        "end": 94,
+        "text": "Ristorante Lido Paradiso",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 196,
+        "end": 203,
+        "text": "Hurtado",
+        "type": "PERSON"
+      },
+      {
+        "start": 230,
+        "end": 243,
+        "text": "Giulia Stoppa",
+        "type": "PERSON"
+      },
+      {
+        "start": 245,
+        "end": 252,
+        "text": "Italien",
+        "type": "COUNTRY"
+      },
+      {
+        "start": 343,
+        "end": 366,
+        "text": "yuli.hurtado@example.co",
+        "type": "EMAIL"
+      },
+      {
+        "start": 368,
+        "end": 384,
+        "text": "+41 78 301 76 54",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

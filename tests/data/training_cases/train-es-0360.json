@@ -1,0 +1,166 @@
+{
+  "name": "train-es-0360",
+  "description": "Employer reply and union note on deductions for tools and work boots, Spanish translation, construction. Written by hand, all data is fictional.",
+  "documents": [
+    "Traducción del alemán\n\nSr. Ferreiro:\n\nEl Sr. Pastrana recibió al inicio herramientas y botas de seguridad por valor de Fr. 640.– que no devolvió al terminar. Por eso descontamos ese importe del último salario. Además faltó sin justificar el 12.12.2024.\n\nSaludos cordiales\nValentin Muheim\nMuheim Holzbau GmbH, Erstfeld",
+    "Nota T. Ferreiro, 07.01.2025: Andrés Pastrana Ruiz dice que dejó todo en el contenedor de la obra en Schattdorf, el compañero Néstor lo vio. Las botas las pagó él mismo en Landi. El 12.12. tenía certificado médico. Reclamar los CHF 640.– y pedir copia del inventario."
+  ],
+  "expected": [
+    {
+      "text": "Ferreiro",
+      "type": "PERSON"
+    },
+    {
+      "text": "Pastrana",
+      "type": "PERSON"
+    },
+    {
+      "text": "Fr. 640.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "12.12.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Valentin Muheim",
+      "type": "PERSON"
+    },
+    {
+      "text": "Muheim Holzbau GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Erstfeld",
+      "type": "CITY"
+    },
+    {
+      "text": "T. Ferreiro",
+      "type": "PERSON"
+    },
+    {
+      "text": "07.01.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Andrés Pastrana Ruiz",
+      "type": "PERSON"
+    },
+    {
+      "text": "Schattdorf",
+      "type": "CITY"
+    },
+    {
+      "text": "Néstor",
+      "type": "PERSON"
+    },
+    {
+      "text": "Landi",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "12.12.",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 640.–",
+      "type": "AMOUNT"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 27,
+        "end": 35,
+        "text": "Ferreiro",
+        "type": "PERSON"
+      },
+      {
+        "start": 45,
+        "end": 53,
+        "text": "Pastrana",
+        "type": "PERSON"
+      },
+      {
+        "start": 119,
+        "end": 128,
+        "text": "Fr. 640.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 241,
+        "end": 251,
+        "text": "12.12.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 272,
+        "end": 287,
+        "text": "Valentin Muheim",
+        "type": "PERSON"
+      },
+      {
+        "start": 288,
+        "end": 307,
+        "text": "Muheim Holzbau GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 309,
+        "end": 317,
+        "text": "Erstfeld",
+        "type": "CITY"
+      }
+    ],
+    [
+      {
+        "start": 5,
+        "end": 16,
+        "text": "T. Ferreiro",
+        "type": "PERSON"
+      },
+      {
+        "start": 18,
+        "end": 28,
+        "text": "07.01.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 30,
+        "end": 50,
+        "text": "Andrés Pastrana Ruiz",
+        "type": "PERSON"
+      },
+      {
+        "start": 101,
+        "end": 111,
+        "text": "Schattdorf",
+        "type": "CITY"
+      },
+      {
+        "start": 126,
+        "end": 132,
+        "text": "Néstor",
+        "type": "PERSON"
+      },
+      {
+        "start": 172,
+        "end": 177,
+        "text": "Landi",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 182,
+        "end": 188,
+        "text": "12.12.",
+        "type": "DATE"
+      },
+      {
+        "start": 228,
+        "end": 237,
+        "text": "CHF 640.–",
+        "type": "AMOUNT"
+      }
+    ]
+  ]
+}

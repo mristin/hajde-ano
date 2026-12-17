@@ -1,0 +1,164 @@
+{
+  "name": "train-j-164",
+  "description": "Interim reference (Zwischenzeugnis) request and employer refusal by e-mail, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "Von: Wiktoria Zielińska <w.zielinska84@bluewin.ch>\nAn: hr@paketpunkt-ostschweiz.ch\nDatum: 3. März 2026\nBetreff: Zwischenzeugnis\n\nSehr geehrte Frau Egloff\n\nIch arbeite seit dem 1. Juni 2021 als Teamleiterin im Paketzentrum Gossau. Da sich meine Funktion mit der Reorganisation per 1. April 2026 ändert, bitte ich Sie um ein Zwischenzeugnis.\n\nFreundliche Grüsse\nWiktoria Zielińska\nPersonalnummer 40-7731",
+    "Von: Sandra Egloff <hr@paketpunkt-ostschweiz.ch>\nDatum: 5. März 2026\n\nGuten Tag Frau Zielińska\n\nZwischenzeugnisse stellen wir nur bei einem Vorgesetztenwechsel aus. Die Reorganisation betrifft Ihre Stelle nicht wesentlich. Wir bitten um Verständnis.\n\nFreundliche Grüsse\nSandra Egloff, HR PaketPunkt Ostschweiz AG"
+  ],
+  "expected": [
+    {
+      "text": "Wiktoria Zielińska",
+      "type": "PERSON"
+    },
+    {
+      "text": "w.zielinska84@bluewin.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "hr@paketpunkt-ostschweiz.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "3. März 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Egloff",
+      "type": "PERSON"
+    },
+    {
+      "text": "1. Juni 2021",
+      "type": "DATE"
+    },
+    {
+      "text": "Gossau",
+      "type": "CITY"
+    },
+    {
+      "text": "1. April 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "40-7731",
+      "type": "CUSTOMER_NUMBER"
+    },
+    {
+      "text": "Sandra Egloff",
+      "type": "PERSON"
+    },
+    {
+      "text": "5. März 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Zielińska",
+      "type": "PERSON"
+    },
+    {
+      "text": "PaketPunkt Ostschweiz AG",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 5,
+        "end": 23,
+        "text": "Wiktoria Zielińska",
+        "type": "PERSON"
+      },
+      {
+        "start": 25,
+        "end": 49,
+        "text": "w.zielinska84@bluewin.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 55,
+        "end": 82,
+        "text": "hr@paketpunkt-ostschweiz.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 90,
+        "end": 102,
+        "text": "3. März 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 147,
+        "end": 153,
+        "text": "Egloff",
+        "type": "PERSON"
+      },
+      {
+        "start": 176,
+        "end": 188,
+        "text": "1. Juni 2021",
+        "type": "DATE"
+      },
+      {
+        "start": 222,
+        "end": 228,
+        "text": "Gossau",
+        "type": "CITY"
+      },
+      {
+        "start": 280,
+        "end": 293,
+        "text": "1. April 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 360,
+        "end": 378,
+        "text": "Wiktoria Zielińska",
+        "type": "PERSON"
+      },
+      {
+        "start": 394,
+        "end": 401,
+        "text": "40-7731",
+        "type": "CUSTOMER_NUMBER"
+      }
+    ],
+    [
+      {
+        "start": 5,
+        "end": 18,
+        "text": "Sandra Egloff",
+        "type": "PERSON"
+      },
+      {
+        "start": 20,
+        "end": 47,
+        "text": "hr@paketpunkt-ostschweiz.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 56,
+        "end": 68,
+        "text": "5. März 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 85,
+        "end": 94,
+        "text": "Zielińska",
+        "type": "PERSON"
+      },
+      {
+        "start": 270,
+        "end": 283,
+        "text": "Sandra Egloff",
+        "type": "PERSON"
+      },
+      {
+        "start": 288,
+        "end": 312,
+        "text": "PaketPunkt Ostschweiz AG",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

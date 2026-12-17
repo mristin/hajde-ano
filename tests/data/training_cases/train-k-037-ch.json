@@ -1,0 +1,181 @@
+{
+  "name": "train-k-037-ch",
+  "description": "Family-run inn dismisses a waitress by WhatsApp after a sick note, advice note and union letter, three documents, Gastro. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "WhatsApp, 02.10.2025, 21:17:\n«Liebe Nermina, wir haben dein Arztzeugnis bekommen. Leider können wir uns eine Aushilfe und deinen Lohn nicht gleichzeitig leisten. Wir lösen den Vertrag deshalb per sofort auf. Bitte bring den Schlüssel zurück. Familie Tschanz, Gasthof Linde Oberbipp»",
+    "Beratungsnotiz Unia Oberaargau, 06.10.2025: Frau Nermina Hadzic, Serviceangestellte seit 2019, krank seit 29.09.2025 (Knieoperation geplant). Fristlose Kündigung ohne wichtigen Grund und zudem während der Sperrfrist. Forderung: Lohn bis zum Ablauf der ordentlichen Kündigungsfrist nach der Sperrfrist, Entschädigung prüfen. Monatslohn CHF 4'150.– inkl. Anteil 13. Monatslohn.",
+    "Einschreiben\nGasthof Linde\nDorfstrasse 21\n4538 Oberbipp\n\nSehr geehrte Damen und Herren\n\nFrau Hadzic bestreitet die fristlose Auflösung vom 02.10.2025 und bietet ihre Arbeitsleistung ausdrücklich an, sobald sie wieder arbeitsfähig ist. Wir fordern Sie auf, ihr den Lohn weiter auszurichten.\n\nFreundliche Grüsse\nUnia Oberaargau, Jonas Zaugg"
+  ],
+  "expected": [
+    {
+      "text": "02.10.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Nermina",
+      "type": "PERSON"
+    },
+    {
+      "text": "Tschanz",
+      "type": "FAMILY"
+    },
+    {
+      "text": "Gasthof Linde Oberbipp",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Unia Oberaargau",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "06.10.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Nermina Hadzic",
+      "type": "PERSON"
+    },
+    {
+      "text": "29.09.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 4'150.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Gasthof Linde",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Dorfstrasse 21",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "4538",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Oberbipp",
+      "type": "CITY"
+    },
+    {
+      "text": "Hadzic",
+      "type": "PERSON"
+    },
+    {
+      "text": "Jonas Zaugg",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 10,
+        "end": 20,
+        "text": "02.10.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 36,
+        "end": 43,
+        "text": "Nermina",
+        "type": "PERSON"
+      },
+      {
+        "start": 250,
+        "end": 257,
+        "text": "Tschanz",
+        "type": "FAMILY"
+      },
+      {
+        "start": 259,
+        "end": 281,
+        "text": "Gasthof Linde Oberbipp",
+        "type": "ORGANIZATION"
+      }
+    ],
+    [
+      {
+        "start": 15,
+        "end": 30,
+        "text": "Unia Oberaargau",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 32,
+        "end": 42,
+        "text": "06.10.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 49,
+        "end": 63,
+        "text": "Nermina Hadzic",
+        "type": "PERSON"
+      },
+      {
+        "start": 106,
+        "end": 116,
+        "text": "29.09.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 335,
+        "end": 346,
+        "text": "CHF 4'150.–",
+        "type": "AMOUNT"
+      }
+    ],
+    [
+      {
+        "start": 13,
+        "end": 26,
+        "text": "Gasthof Linde",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 27,
+        "end": 41,
+        "text": "Dorfstrasse 21",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 42,
+        "end": 46,
+        "text": "4538",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 47,
+        "end": 55,
+        "text": "Oberbipp",
+        "type": "CITY"
+      },
+      {
+        "start": 93,
+        "end": 99,
+        "text": "Hadzic",
+        "type": "PERSON"
+      },
+      {
+        "start": 139,
+        "end": 149,
+        "text": "02.10.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 310,
+        "end": 325,
+        "text": "Unia Oberaargau",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 327,
+        "end": 338,
+        "text": "Jonas Zaugg",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

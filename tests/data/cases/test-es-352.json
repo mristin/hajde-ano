@@ -1,0 +1,195 @@
+{
+  "name": "test-es-352",
+  "description": "WhatsApp chat about unpaid harvest wages, grape harvest, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "[23.09.24 19:12] Yesenia: hola don Arturo soy yesenia la de la vendimia en Salgesch\n[23.09.24 19:13] Yesenia: el señor del domaine dice q nos paga el sabado pero ya van 2 semanas\n[23.09.24 19:15] Arturo Benavides: Hola Yesenia. Cuánto le deben? y como se llama el domaine?\n[23.09.24 19:20] Yesenia: Domaine des Trois Ceps, el patron es un tal Valentin Mathier. me deben 1340 francos, a mi prima Dayana igual\n[23.09.24 19:22] Arturo Benavides: Tienen algo por escrito? contrato, mensajes?\n[23.09.24 19:23] Yesenia: solo mensajes con el\n[23.09.24 19:25] Arturo Benavides: Guárdelos todos. Mañana la llamo desde la oficina de Syna en Visp."
+  ],
+  "expected": [
+    {
+      "text": "Yesenia",
+      "type": "PERSON"
+    },
+    {
+      "text": "Arturo",
+      "type": "PERSON"
+    },
+    {
+      "text": "Salgesch",
+      "type": "CITY"
+    },
+    {
+      "text": "Arturo Benavides",
+      "type": "PERSON"
+    },
+    {
+      "text": "Domaine des Trois Ceps",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Valentin Mathier",
+      "type": "PERSON"
+    },
+    {
+      "text": "1340 francos",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Dayana",
+      "type": "PERSON"
+    },
+    {
+      "text": "Syna",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Visp",
+      "type": "CITY"
+    },
+    {
+      "text": "23.09.24",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 1,
+        "end": 9,
+        "text": "23.09.24",
+        "type": "DATE"
+      },
+      {
+        "start": 17,
+        "end": 24,
+        "text": "Yesenia",
+        "type": "PERSON"
+      },
+      {
+        "start": 35,
+        "end": 41,
+        "text": "Arturo",
+        "type": "PERSON"
+      },
+      {
+        "start": 75,
+        "end": 83,
+        "text": "Salgesch",
+        "type": "CITY"
+      },
+      {
+        "start": 85,
+        "end": 93,
+        "text": "23.09.24",
+        "type": "DATE"
+      },
+      {
+        "start": 101,
+        "end": 108,
+        "text": "Yesenia",
+        "type": "PERSON"
+      },
+      {
+        "start": 180,
+        "end": 188,
+        "text": "23.09.24",
+        "type": "DATE"
+      },
+      {
+        "start": 196,
+        "end": 212,
+        "text": "Arturo Benavides",
+        "type": "PERSON"
+      },
+      {
+        "start": 219,
+        "end": 226,
+        "text": "Yesenia",
+        "type": "PERSON"
+      },
+      {
+        "start": 274,
+        "end": 282,
+        "text": "23.09.24",
+        "type": "DATE"
+      },
+      {
+        "start": 290,
+        "end": 297,
+        "text": "Yesenia",
+        "type": "PERSON"
+      },
+      {
+        "start": 299,
+        "end": 321,
+        "text": "Domaine des Trois Ceps",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 343,
+        "end": 359,
+        "text": "Valentin Mathier",
+        "type": "PERSON"
+      },
+      {
+        "start": 370,
+        "end": 382,
+        "text": "1340 francos",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 395,
+        "end": 401,
+        "text": "Dayana",
+        "type": "PERSON"
+      },
+      {
+        "start": 409,
+        "end": 417,
+        "text": "23.09.24",
+        "type": "DATE"
+      },
+      {
+        "start": 425,
+        "end": 441,
+        "text": "Arturo Benavides",
+        "type": "PERSON"
+      },
+      {
+        "start": 489,
+        "end": 497,
+        "text": "23.09.24",
+        "type": "DATE"
+      },
+      {
+        "start": 505,
+        "end": 512,
+        "text": "Yesenia",
+        "type": "PERSON"
+      },
+      {
+        "start": 536,
+        "end": 544,
+        "text": "23.09.24",
+        "type": "DATE"
+      },
+      {
+        "start": 552,
+        "end": 568,
+        "text": "Arturo Benavides",
+        "type": "PERSON"
+      },
+      {
+        "start": 623,
+        "end": 627,
+        "text": "Syna",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 631,
+        "end": 635,
+        "text": "Visp",
+        "type": "CITY"
+      }
+    ]
+  ]
+}

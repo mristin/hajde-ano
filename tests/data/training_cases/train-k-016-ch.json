@@ -1,0 +1,103 @@
+{
+  "name": "train-k-016-ch",
+  "description": "Short SMS: window cleaner fell from ladder and asks boss to report to Suva, Reinigung. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "SMS vom 28.01.2026, weitergeleitet von Herrn Ionut Balan (Glasklar Gebäudeservice GmbH):\n\n«Guten Morgen Herr Rochat, hier Ionut. Gestern Abend bin ich bei der Treuhand Stalder von der Leiter gefallen (Fenster). Notfall in Burgdorf, Rippe gebrochen. Zeugnis 3 Wochen. Bitte Suva melden. Bringe Zeugnis morgen. 076 207 58 14»"
+  ],
+  "expected": [
+    {
+      "text": "28.01.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Ionut Balan",
+      "type": "PERSON"
+    },
+    {
+      "text": "Glasklar Gebäudeservice GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Rochat",
+      "type": "PERSON"
+    },
+    {
+      "text": "Ionut",
+      "type": "PERSON"
+    },
+    {
+      "text": "Treuhand Stalder",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Burgdorf",
+      "type": "CITY"
+    },
+    {
+      "text": "Suva",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "076 207 58 14",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 8,
+        "end": 18,
+        "text": "28.01.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 45,
+        "end": 56,
+        "text": "Ionut Balan",
+        "type": "PERSON"
+      },
+      {
+        "start": 58,
+        "end": 86,
+        "text": "Glasklar Gebäudeservice GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 109,
+        "end": 115,
+        "text": "Rochat",
+        "type": "PERSON"
+      },
+      {
+        "start": 122,
+        "end": 127,
+        "text": "Ionut",
+        "type": "PERSON"
+      },
+      {
+        "start": 159,
+        "end": 175,
+        "text": "Treuhand Stalder",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 222,
+        "end": 230,
+        "text": "Burgdorf",
+        "type": "CITY"
+      },
+      {
+        "start": 273,
+        "end": 277,
+        "text": "Suva",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 309,
+        "end": 322,
+        "text": "076 207 58 14",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

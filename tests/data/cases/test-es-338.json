@@ -1,0 +1,163 @@
+{
+  "name": "test-es-338",
+  "description": "Home-care agency claims back advance from departing carer, debt collection, care work, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Notas de la Misión Católica Hispana de Lyss, 16.09.2024\n\nCliente: Sra. Mirta Godoy Sanabria, paraguaya, cuidadora en Lyss.\nEmpleadora: Seeland Home Assist GmbH, Zentralstrasse 49, 2502 Biel/Bienne.\n\nLa empresa le dio en marzo un anticipo de CHF 2'000.– para el depósito de su piso. Al renunciar en julio le descontaron todo del último salario, de modo que no cobró nada en julio. Además le envió un comando de pago del Betreibungsamt Seeland, Dienststelle Biel/Bienne (Betreibung Nr. 41 228 905) por otros CHF 640.– de «gastos de formación».\n\nLa Sra. Godoy hizo oposición (Rechtsvorschlag) el 12.09.2024. Revisar contrato: ¿hay cláusula de reembolso de formación por escrito?"
+  ],
+  "expected": [
+    {
+      "text": "Misión Católica Hispana de Lyss",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "16.09.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Mirta Godoy Sanabria",
+      "type": "PERSON"
+    },
+    {
+      "text": "paraguaya",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Lyss",
+      "type": "CITY"
+    },
+    {
+      "text": "Seeland Home Assist GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Zentralstrasse 49",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "2502",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Biel/Bienne",
+      "type": "CITY"
+    },
+    {
+      "text": "CHF 2'000.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Betreibungsamt Seeland, Dienststelle Biel/Bienne",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "41 228 905",
+      "type": "DEBT_COLLECTION_REF"
+    },
+    {
+      "text": "CHF 640.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Godoy",
+      "type": "PERSON"
+    },
+    {
+      "text": "12.09.2024",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 12,
+        "end": 43,
+        "text": "Misión Católica Hispana de Lyss",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 45,
+        "end": 55,
+        "text": "16.09.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 71,
+        "end": 91,
+        "text": "Mirta Godoy Sanabria",
+        "type": "PERSON"
+      },
+      {
+        "start": 93,
+        "end": 102,
+        "text": "paraguaya",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 117,
+        "end": 121,
+        "text": "Lyss",
+        "type": "CITY"
+      },
+      {
+        "start": 135,
+        "end": 159,
+        "text": "Seeland Home Assist GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 161,
+        "end": 178,
+        "text": "Zentralstrasse 49",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 180,
+        "end": 184,
+        "text": "2502",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 185,
+        "end": 196,
+        "text": "Biel/Bienne",
+        "type": "CITY"
+      },
+      {
+        "start": 241,
+        "end": 252,
+        "text": "CHF 2'000.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 419,
+        "end": 467,
+        "text": "Betreibungsamt Seeland, Dienststelle Biel/Bienne",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 484,
+        "end": 494,
+        "text": "41 228 905",
+        "type": "DEBT_COLLECTION_REF"
+      },
+      {
+        "start": 506,
+        "end": 515,
+        "text": "CHF 640.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 551,
+        "end": 556,
+        "text": "Godoy",
+        "type": "PERSON"
+      },
+      {
+        "start": 593,
+        "end": 603,
+        "text": "12.09.2024",
+        "type": "DATE"
+      }
+    ]
+  ]
+}

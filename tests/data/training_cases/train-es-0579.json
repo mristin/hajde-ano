@@ -1,0 +1,139 @@
+{
+  "name": "train-es-0579",
+  "description": "Hospital cleaner claims sick pay after insurer refuses, letter in Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Carta del Sr. Fidel Cachimuel (redactada con ayuda de la Misión Hispana de Winterthur)\n\nA: Assura Krankentaggeld, Departamento de prestaciones\nRef. siniestro: KT-88130-24\n\nWinterthur, 10 de enero de 2025\n\nMuy señores míos:\n\ntrabajo como limpiador en el Spital Wülflingen por medio de la empresa Reinova Services AG. Estoy de baja desde el 4 de noviembre de 2024 por una hernia discal, con certificado médico del Dr. Matthias Brechbühl. Ustedes rechazaron el pago de las indemnizaciones diarias diciendo que la enfermedad existía antes del contrato.\n\nEso no es cierto: nunca tuve problemas de espalda antes de empezar el 1 de agosto de 2024. Les pido revisar la decisión y pagarme el 80 % del salario, CHF 3'016.– al mes, desde el día 31.\n\nAtentamente,\nFidel Cachimuel"
+  ],
+  "expected": [
+    {
+      "text": "Fidel Cachimuel",
+      "type": "PERSON"
+    },
+    {
+      "text": "Misión Hispana de Winterthur",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Assura",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "KT-88130-24",
+      "type": "CASE_NUMBER"
+    },
+    {
+      "text": "Winterthur",
+      "type": "CITY"
+    },
+    {
+      "text": "10 de enero de 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Spital Wülflingen",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Reinova Services AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "4 de noviembre de 2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Matthias Brechbühl",
+      "type": "PERSON"
+    },
+    {
+      "text": "1 de agosto de 2024",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 3'016.–",
+      "type": "AMOUNT"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 14,
+        "end": 29,
+        "text": "Fidel Cachimuel",
+        "type": "PERSON"
+      },
+      {
+        "start": 57,
+        "end": 85,
+        "text": "Misión Hispana de Winterthur",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 91,
+        "end": 97,
+        "text": "Assura",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 159,
+        "end": 170,
+        "text": "KT-88130-24",
+        "type": "CASE_NUMBER"
+      },
+      {
+        "start": 172,
+        "end": 182,
+        "text": "Winterthur",
+        "type": "CITY"
+      },
+      {
+        "start": 184,
+        "end": 203,
+        "text": "10 de enero de 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 253,
+        "end": 270,
+        "text": "Spital Wülflingen",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 295,
+        "end": 314,
+        "text": "Reinova Services AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 339,
+        "end": 361,
+        "text": "4 de noviembre de 2024",
+        "type": "DATE"
+      },
+      {
+        "start": 416,
+        "end": 434,
+        "text": "Matthias Brechbühl",
+        "type": "PERSON"
+      },
+      {
+        "start": 620,
+        "end": 639,
+        "text": "1 de agosto de 2024",
+        "type": "DATE"
+      },
+      {
+        "start": 701,
+        "end": 712,
+        "text": "CHF 3'016.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 752,
+        "end": 767,
+        "text": "Fidel Cachimuel",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

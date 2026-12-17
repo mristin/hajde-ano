@@ -1,0 +1,191 @@
+{
+  "name": "train-es-0421",
+  "description": "Three documents: temp worker complaint, agency reply, union note on excessive placement fee, Gastro, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Zermatt, 02/02/2025\n\nA quien corresponda en Alpine Hospitality Recruiting GmbH:\n\nMe llamo Iratxe Goikoetxea Zubia y trabajo como camarera en el Hotel Gornergrat Lodge desde el 15/12/2024. Ustedes me descontaron CHF 650 como «tasa de colocación» de mi primer sueldo. Esto no estaba en el contrato. Pido la devolución.\n\nIratxe Goikoetxea",
+    "Estimada Sra. Goikoetxea:\n\nLa tasa cubre la gestión de su permiso L y el alojamiento de los primeros días. Usted firmó nuestras condiciones generales.\n\nSaludos,\nFabienne Imesch\nAlpine Hospitality Recruiting GmbH, Visp",
+    "Nota Unia Oberwallis, 11/02/2025 (Pirmin Zurbriggen-Lauber): según la ley sobre la colocación (LSE) la agencia no puede cobrar nada al trabajador por la colocación. Exigir los CHF 650 por carta certificada; si no pagan, avisar al Amt für Arbeitsmarkt Wallis."
+  ],
+  "expected": [
+    {
+      "text": "Zermatt",
+      "type": "CITY"
+    },
+    {
+      "text": "02/02/2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Alpine Hospitality Recruiting GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Iratxe Goikoetxea Zubia",
+      "type": "PERSON"
+    },
+    {
+      "text": "Hotel Gornergrat Lodge",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "15/12/2024",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 650",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Iratxe Goikoetxea",
+      "type": "PERSON"
+    },
+    {
+      "text": "Goikoetxea",
+      "type": "PERSON"
+    },
+    {
+      "text": "Fabienne Imesch",
+      "type": "PERSON"
+    },
+    {
+      "text": "Visp",
+      "type": "CITY"
+    },
+    {
+      "text": "Unia Oberwallis",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "11/02/2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Pirmin Zurbriggen-Lauber",
+      "type": "PERSON"
+    },
+    {
+      "text": "LSE",
+      "type": "ORG_ABBREVIATION"
+    },
+    {
+      "text": "Amt für Arbeitsmarkt Wallis",
+      "type": "GOVERNMENT_AGENCY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 7,
+        "text": "Zermatt",
+        "type": "CITY"
+      },
+      {
+        "start": 9,
+        "end": 19,
+        "text": "02/02/2025",
+        "type": "DATE"
+      },
+      {
+        "start": 44,
+        "end": 78,
+        "text": "Alpine Hospitality Recruiting GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 90,
+        "end": 113,
+        "text": "Iratxe Goikoetxea Zubia",
+        "type": "PERSON"
+      },
+      {
+        "start": 144,
+        "end": 166,
+        "text": "Hotel Gornergrat Lodge",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 176,
+        "end": 186,
+        "text": "15/12/2024",
+        "type": "DATE"
+      },
+      {
+        "start": 211,
+        "end": 218,
+        "text": "CHF 650",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 318,
+        "end": 335,
+        "text": "Iratxe Goikoetxea",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 14,
+        "end": 24,
+        "text": "Goikoetxea",
+        "type": "PERSON"
+      },
+      {
+        "start": 161,
+        "end": 176,
+        "text": "Fabienne Imesch",
+        "type": "PERSON"
+      },
+      {
+        "start": 177,
+        "end": 211,
+        "text": "Alpine Hospitality Recruiting GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 213,
+        "end": 217,
+        "text": "Visp",
+        "type": "CITY"
+      }
+    ],
+    [
+      {
+        "start": 5,
+        "end": 20,
+        "text": "Unia Oberwallis",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 22,
+        "end": 32,
+        "text": "11/02/2025",
+        "type": "DATE"
+      },
+      {
+        "start": 34,
+        "end": 58,
+        "text": "Pirmin Zurbriggen-Lauber",
+        "type": "PERSON"
+      },
+      {
+        "start": 95,
+        "end": 98,
+        "text": "LSE",
+        "type": "ORG_ABBREVIATION"
+      },
+      {
+        "start": 176,
+        "end": 183,
+        "text": "CHF 650",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 230,
+        "end": 257,
+        "text": "Amt für Arbeitsmarkt Wallis",
+        "type": "GOVERNMENT_AGENCY"
+      }
+    ]
+  ]
+}

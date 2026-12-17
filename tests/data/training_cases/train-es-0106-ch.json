@@ -1,0 +1,63 @@
+{
+  "name": "train-es-0106-ch",
+  "description": "Short SMS from a delivery driver to his dispatcher, Logistik, Spanish. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "Hola Dario, soy Kevin Ortiz. Hoy no puedo hacer la ruta Wil–Gossau, tengo fiebre, mañana traigo el certificado del médico. Lo siento. 077 450 12 36"
+  ],
+  "expected": [
+    {
+      "text": "Dario",
+      "type": "PERSON"
+    },
+    {
+      "text": "Kevin Ortiz",
+      "type": "PERSON"
+    },
+    {
+      "text": "Wil",
+      "type": "CITY"
+    },
+    {
+      "text": "Gossau",
+      "type": "CITY"
+    },
+    {
+      "text": "077 450 12 36",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 5,
+        "end": 10,
+        "text": "Dario",
+        "type": "PERSON"
+      },
+      {
+        "start": 16,
+        "end": 27,
+        "text": "Kevin Ortiz",
+        "type": "PERSON"
+      },
+      {
+        "start": 56,
+        "end": 59,
+        "text": "Wil",
+        "type": "CITY"
+      },
+      {
+        "start": 60,
+        "end": 66,
+        "text": "Gossau",
+        "type": "CITY"
+      },
+      {
+        "start": 134,
+        "end": 147,
+        "text": "077 450 12 36",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "name": "test-a-153",
+  "description": "Driver who resigned is threatened with a two-year non-compete and a contractual penalty, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "Von: Manuel Häberli <m.haeberli@example.ch>\nAn: Rechtsberatung\nBetreff: Konkurrenzverbot\n\nGuten Tag\n\nIch bin seit sechs Jahren Chauffeur bei der Glattal Kühllogistik AG in Uster. Ich habe per 31.01.2026 gekündigt und fange danach bei einer anderen Firma in Volketswil an (den Namen nenne ich lieber noch nicht).\n\nMein Chef, Herr Patrick Isenring, sagt jetzt, ich hätte ein Konkurrenzverbot unterschrieben: zwei Jahre, ganzer Kanton Zürich, Konventionalstrafe CHF 20'000. Ich habe aber keinen Kontakt mit Kunden und keine Kundenlisten, ich fahre nur die Touren, die mir die Disposition gibt.\n\nGilt das?\n\nGruss\nManuel Häberli"
+  ],
+  "expected": [
+    {
+      "text": "Manuel Häberli",
+      "type": "PERSON"
+    },
+    {
+      "text": "m.haeberli@example.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "Glattal Kühllogistik AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Uster",
+      "type": "CITY"
+    },
+    {
+      "text": "31.01.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Volketswil",
+      "type": "CITY"
+    },
+    {
+      "text": "Patrick Isenring",
+      "type": "PERSON"
+    },
+    {
+      "text": "CHF 20'000",
+      "type": "AMOUNT"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 5,
+        "end": 19,
+        "text": "Manuel Häberli",
+        "type": "PERSON"
+      },
+      {
+        "start": 21,
+        "end": 42,
+        "text": "m.haeberli@example.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 145,
+        "end": 168,
+        "text": "Glattal Kühllogistik AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 172,
+        "end": 177,
+        "text": "Uster",
+        "type": "CITY"
+      },
+      {
+        "start": 192,
+        "end": 202,
+        "text": "31.01.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 257,
+        "end": 267,
+        "text": "Volketswil",
+        "type": "CITY"
+      },
+      {
+        "start": 329,
+        "end": 345,
+        "text": "Patrick Isenring",
+        "type": "PERSON"
+      },
+      {
+        "start": 459,
+        "end": 469,
+        "text": "CHF 20'000",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 609,
+        "end": 623,
+        "text": "Manuel Häberli",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

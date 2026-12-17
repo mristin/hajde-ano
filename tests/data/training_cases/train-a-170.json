@@ -1,0 +1,73 @@
+{
+  "name": "train-a-170",
+  "description": "Tip jar used to pay for broken glasses, two sentences, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "Laut Anruf von Svenja Kälin (Service, Bar Rheinufer Diessenhofen, 09.02.2026) nimmt die Chefin, Frau Gisela Meier-Brunner, aus der gemeinsamen Trinkgeldkasse jeden Monat Geld für zerbrochene Gläser, im Januar Fr. 85.–. Trinkgeld gehört dem Personal, Abzug für Bruch nur bei Verschulden; schriftliche Info an Frau Kälin geschickt."
+  ],
+  "expected": [
+    {
+      "text": "Svenja Kälin",
+      "type": "PERSON"
+    },
+    {
+      "text": "Bar Rheinufer Diessenhofen",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "09.02.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Gisela Meier-Brunner",
+      "type": "PERSON"
+    },
+    {
+      "text": "Fr. 85.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Kälin",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 15,
+        "end": 27,
+        "text": "Svenja Kälin",
+        "type": "PERSON"
+      },
+      {
+        "start": 38,
+        "end": 64,
+        "text": "Bar Rheinufer Diessenhofen",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 66,
+        "end": 76,
+        "text": "09.02.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 101,
+        "end": 121,
+        "text": "Gisela Meier-Brunner",
+        "type": "PERSON"
+      },
+      {
+        "start": 209,
+        "end": 217,
+        "text": "Fr. 85.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 313,
+        "end": 318,
+        "text": "Kälin",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

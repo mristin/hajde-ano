@@ -1,0 +1,128 @@
+{
+  "name": "train-es-0810-ch",
+  "description": "Nanny in private household asks about holidays, e-mail exchange with employer, Spanish and German mix. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "De: mariajose.villca@bluewin.ch\nPara: s.hafner-roth@gmx.ch\nFecha: 04.06.2024\nAsunto: vacaciones verano\n\nHola Sabine, quería preguntar por mis vacaciones. Llevo con ustedes desde septiembre y no he tenido ningún día libre pagado. En el Normalarbeitsvertrag dice 4 semanas. Me gustaría ir a Cochabamba del 15 de julio al 9 de agosto. Saludos, Maria José",
+    "Hallo Maria José, wir dachten, die Ferien sind im Stundenlohn (CHF 28.–) schon drin. Wir sprechen am Wochenende mit Thomas darüber. LG Sabine"
+  ],
+  "expected": [
+    {
+      "text": "mariajose.villca@bluewin.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "s.hafner-roth@gmx.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "04.06.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Sabine",
+      "type": "PERSON"
+    },
+    {
+      "text": "Cochabamba",
+      "type": "CITY"
+    },
+    {
+      "text": "15 de julio",
+      "type": "DATE"
+    },
+    {
+      "text": "9 de agosto",
+      "type": "DATE"
+    },
+    {
+      "text": "Maria José",
+      "type": "PERSON"
+    },
+    {
+      "text": "CHF 28.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Thomas",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 4,
+        "end": 31,
+        "text": "mariajose.villca@bluewin.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 38,
+        "end": 58,
+        "text": "s.hafner-roth@gmx.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 66,
+        "end": 76,
+        "text": "04.06.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 109,
+        "end": 115,
+        "text": "Sabine",
+        "type": "PERSON"
+      },
+      {
+        "start": 289,
+        "end": 299,
+        "text": "Cochabamba",
+        "type": "CITY"
+      },
+      {
+        "start": 304,
+        "end": 315,
+        "text": "15 de julio",
+        "type": "DATE"
+      },
+      {
+        "start": 319,
+        "end": 330,
+        "text": "9 de agosto",
+        "type": "DATE"
+      },
+      {
+        "start": 341,
+        "end": 351,
+        "text": "Maria José",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 6,
+        "end": 16,
+        "text": "Maria José",
+        "type": "PERSON"
+      },
+      {
+        "start": 63,
+        "end": 71,
+        "text": "CHF 28.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 116,
+        "end": 122,
+        "text": "Thomas",
+        "type": "PERSON"
+      },
+      {
+        "start": 135,
+        "end": 141,
+        "text": "Sabine",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

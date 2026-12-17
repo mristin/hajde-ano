@@ -1,0 +1,136 @@
+{
+  "name": "train-n-190-ch",
+  "description": "Employee's complaint and HR reply about broken heating in shared flat, two documents, Reinigung. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "Hallo Frau Wenger\n\nIn der Wohnung Hertensteinstrasse 4 in Wil, wo ich mit Agnieszka und Zuzana wohne (alle drei bei euch angestellt), geht die Heizung seit 5 Tagen nicht. Es ist sehr kalt, wir kochen Wasser für Waschen. Bitte schnell Handwerker. Und wir wollen weniger zahlen für diesen Monat.\n\nDanke, Marta Wisniewska-Bak\nMitarbeiterin Objekt Spital, Personalnummer 30418",
+    "Liebe Frau Wisniewska-Bak\n\nDanke für die Meldung. Der Heizungsinstallateur Fröhlich Haustechnik kommt morgen, 28.11.2024, zwischen 8 und 12 Uhr. Wegen der Miete kläre ich mit der Geschäftsleitung ab und melde mich.\n\nFreundliche Grüsse\nNicole Wenger\nHR, Fürstenland Reinigungen AG"
+  ],
+  "expected": [
+    {
+      "text": "Wenger",
+      "type": "PERSON"
+    },
+    {
+      "text": "Hertensteinstrasse 4",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "Wil",
+      "type": "CITY"
+    },
+    {
+      "text": "Agnieszka",
+      "type": "PERSON"
+    },
+    {
+      "text": "Zuzana",
+      "type": "PERSON"
+    },
+    {
+      "text": "Marta Wisniewska-Bak",
+      "type": "PERSON"
+    },
+    {
+      "text": "30418",
+      "type": "CUSTOMER_NUMBER"
+    },
+    {
+      "text": "Wisniewska-Bak",
+      "type": "PERSON"
+    },
+    {
+      "text": "Fröhlich Haustechnik",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "28.11.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Nicole Wenger",
+      "type": "PERSON"
+    },
+    {
+      "text": "Fürstenland Reinigungen AG",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 11,
+        "end": 17,
+        "text": "Wenger",
+        "type": "PERSON"
+      },
+      {
+        "start": 34,
+        "end": 54,
+        "text": "Hertensteinstrasse 4",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 58,
+        "end": 61,
+        "text": "Wil",
+        "type": "CITY"
+      },
+      {
+        "start": 74,
+        "end": 83,
+        "text": "Agnieszka",
+        "type": "PERSON"
+      },
+      {
+        "start": 88,
+        "end": 94,
+        "text": "Zuzana",
+        "type": "PERSON"
+      },
+      {
+        "start": 302,
+        "end": 322,
+        "text": "Marta Wisniewska-Bak",
+        "type": "PERSON"
+      },
+      {
+        "start": 367,
+        "end": 372,
+        "text": "30418",
+        "type": "CUSTOMER_NUMBER"
+      }
+    ],
+    [
+      {
+        "start": 11,
+        "end": 25,
+        "text": "Wisniewska-Bak",
+        "type": "PERSON"
+      },
+      {
+        "start": 75,
+        "end": 95,
+        "text": "Fröhlich Haustechnik",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 110,
+        "end": 120,
+        "text": "28.11.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 235,
+        "end": 248,
+        "text": "Nicole Wenger",
+        "type": "PERSON"
+      },
+      {
+        "start": 253,
+        "end": 279,
+        "text": "Fürstenland Reinigungen AG",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

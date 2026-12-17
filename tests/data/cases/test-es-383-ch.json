@@ -1,0 +1,187 @@
+{
+  "name": "test-es-383-ch",
+  "description": "Formwork carpenter denied 13th salary, Spanish advice note, employer reply and counsellor note, construction, three documents. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "Ficha – Unia Region Fribourg, 12.02.2025\n\nSr. Alcides Pomaquero Guaman, ecuatoriano, encofrador en Coffrages Sarine SA, Givisiez, desde el 03.04.2023. No recibió el 13.º salario de 2024 (CHF 5'480.– brutos). El empleador dice que solo se paga si se trabaja todo el año, y el Sr. Pomaquero estuvo de baja por accidente seis semanas.\n\nSe envía carta de reclamación.",
+    "Givisiez, le 20 février 2025\n\nMonsieur,\nLe 13e salaire est réduit au prorata des absences, comme prévu par notre règlement interne. Nous verserons CHF 4'847.– au lieu de CHF 5'480.–.\nSalutations\nStéphane Chammartin, Coffrages Sarine SA",
+    "Nota 25.02.2025 (A. Vonlanthen): según la CN, las ausencias por accidente no reducen el 13.º salario durante el periodo de pago del salario. Reclamar la diferencia de CHF 633.–."
+  ],
+  "expected": [
+    {
+      "text": "Unia Region Fribourg",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "12.02.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Alcides Pomaquero Guaman",
+      "type": "PERSON"
+    },
+    {
+      "text": "ecuatoriano",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Coffrages Sarine SA",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Givisiez",
+      "type": "CITY"
+    },
+    {
+      "text": "03.04.2023",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 5'480.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Pomaquero",
+      "type": "PERSON"
+    },
+    {
+      "text": "20 février 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 4'847.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Stéphane Chammartin",
+      "type": "PERSON"
+    },
+    {
+      "text": "25.02.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "A. Vonlanthen",
+      "type": "PERSON"
+    },
+    {
+      "text": "CHF 633.–",
+      "type": "AMOUNT"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 8,
+        "end": 28,
+        "text": "Unia Region Fribourg",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 30,
+        "end": 40,
+        "text": "12.02.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 46,
+        "end": 70,
+        "text": "Alcides Pomaquero Guaman",
+        "type": "PERSON"
+      },
+      {
+        "start": 72,
+        "end": 83,
+        "text": "ecuatoriano",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 99,
+        "end": 118,
+        "text": "Coffrages Sarine SA",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 120,
+        "end": 128,
+        "text": "Givisiez",
+        "type": "CITY"
+      },
+      {
+        "start": 139,
+        "end": 149,
+        "text": "03.04.2023",
+        "type": "DATE"
+      },
+      {
+        "start": 187,
+        "end": 198,
+        "text": "CHF 5'480.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 279,
+        "end": 288,
+        "text": "Pomaquero",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 0,
+        "end": 8,
+        "text": "Givisiez",
+        "type": "CITY"
+      },
+      {
+        "start": 13,
+        "end": 28,
+        "text": "20 février 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 147,
+        "end": 158,
+        "text": "CHF 4'847.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 170,
+        "end": 181,
+        "text": "CHF 5'480.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 195,
+        "end": 214,
+        "text": "Stéphane Chammartin",
+        "type": "PERSON"
+      },
+      {
+        "start": 216,
+        "end": 235,
+        "text": "Coffrages Sarine SA",
+        "type": "ORGANIZATION"
+      }
+    ],
+    [
+      {
+        "start": 5,
+        "end": 15,
+        "text": "25.02.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 17,
+        "end": 30,
+        "text": "A. Vonlanthen",
+        "type": "PERSON"
+      },
+      {
+        "start": 167,
+        "end": 176,
+        "text": "CHF 633.–",
+        "type": "AMOUNT"
+      }
+    ]
+  ]
+}

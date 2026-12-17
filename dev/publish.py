@@ -8,7 +8,7 @@ Produces, in the output directory:
 * ``HajdeAno-<version>-osx-arm64.zip`` (and ``osx-x64``): zipped ``Hajde Ano.app`` bundle,
 * ``HajdeAno-<version>-linux-x64.tar.gz``: portable folder.
 
-The model weights are *not* included; see the README for download instructions.
+The detection model (``ner/``) is included, so nothing needs to be downloaded.
 """
 
 import argparse
@@ -32,29 +32,6 @@ EXE_NAME = "HajdeAno"
 BUNDLE_ID = "ch.ristin.hajde-ano"
 
 RIDS = ["win-x64", "win-arm64", "osx-arm64", "osx-x64", "linux-x64"]
-
-MODELS_README = """\
-Put the GGUF model files into this folder, for example:
-
-    Qwen3-8B-Q4_K_M.gguf   (~5.0 GB, default, recommended for 16 GB RAM)
-    https://huggingface.co/Qwen/Qwen3-8B-GGUF/resolve/main/Qwen3-8B-Q4_K_M.gguf
-
-    Qwen3-4B-Q4_K_M.gguf   (~2.5 GB, faster alternative for slower computers)
-    https://huggingface.co/Qwen/Qwen3-4B-GGUF/resolve/main/Qwen3-4B-Q4_K_M.gguf
-
-The application never downloads anything by itself. You can also select a model
-anywhere on disk in Settings.
-"""
-
-#: On macOS, the models must not go into the app bundle, as changing the bundle breaks
-#: its signature. The application also searches ~/.config/HajdeAno/models (the
-#: application data folder of .NET on macOS).
-MODELS_README_MACOS = MODELS_README.replace(
-    "Put the GGUF model files into this folder, for example:",
-    "Do not put the models into this folder: changing Hajde Ano.app breaks its\n"
-    "signature. Put the GGUF model files into ~/.config/HajdeAno/models/ instead,\n"
-    "for example:",
-)
 
 
 def native_rid() -> str:
@@ -103,25 +80,19 @@ def dotnet_publish(
         cwd=repo_root,
     )
 
-    # NOTE: The llama.cpp libraries of LLamaSharp are content files, not native assets,
-    # and therefore stay next to the executable in runtimes/<rid>/native/. LLamaSharp
-    # loads them from there; this is the "distribute alongside" option of DESIGN.md.
-    natives = target / "runtimes"
-    if not natives.exists():
-        raise RuntimeError(f"Expected the native llama.cpp libraries in {natives}")
+    model = target / "ner" / "model.onnx"
+    if not model.exists() or model.stat().st_size < 1_000_000:
+        raise RuntimeError(
+            f"Expected the bundled model in {model}; is Git LFS installed (git lfs pull)?"
+        )
 
     for pdb in target.rglob("*.pdb"):
         pdb.unlink()
 
 
-def add_docs(
-    repo_root: pathlib.Path, folder: pathlib.Path, models_readme: str = MODELS_README
-) -> None:
-    """Add license and model instructions."""
+def add_docs(repo_root: pathlib.Path, folder: pathlib.Path) -> None:
+    """Add the license."""
     shutil.copy(repo_root / "LICENSE", folder / "LICENSE.txt")
-    models = folder / "models"
-    models.mkdir(exist_ok=True)
-    (models / "README.txt").write_text(models_readme, encoding="utf-8")
 
 
 def zip_folder(source: pathlib.Path, archive: pathlib.Path) -> None:
@@ -178,16 +149,17 @@ def package_macos(
     resources = contents / "Resources"
     resources.mkdir(parents=True)
 
-    # The executable and the llama.cpp libraries (runtimes/) live in MacOS/ so that
-    # LLamaSharp finds them next to the executable.
-    shutil.copytree(publish_dir, macos)
+    # The executable lives in MacOS/. The model is data and goes to Resources/, where the
+    # application looks for it as well.
+    shutil.copytree(publish_dir, macos, ignore=shutil.ignore_patterns("ner"))
+    shutil.copytree(publish_dir / "ner", resources / "ner")
     exe = macos / EXE_NAME
     exe.chmod(0o755)
 
     shutil.copy(
         repo_root / "dev" / "assets" / "hajde-ano.icns", resources / "hajde-ano.icns"
     )
-    add_docs(repo_root, resources, MODELS_README_MACOS)
+    add_docs(repo_root, resources)
 
     short_version = version.split("-")[0]
     info = {
@@ -259,9 +231,10 @@ def main() -> int:
     )
     parser.add_argument(
         "--self-test",
+        action="store_true",
         help=(
             "After publishing for this machine, run the published executable "
-            "on this GGUF model to verify native library loading"
+            "with the bundled model to verify native library loading"
         ),
     )
     args = parser.parse_args()
@@ -276,15 +249,7 @@ def main() -> int:
 
         if args.self_test and rid == native_rid():
             exe = publish_dir / (EXE_NAME + (".exe" if rid.startswith("win") else ""))
-            run(
-                [str(exe), "--self-test", str(pathlib.Path(args.self_test).resolve())]
-                + (
-                    ["--no-template"]
-                    if "stories" in pathlib.Path(args.self_test).name
-                    else []
-                ),
-                cwd=out,
-            )
+            run([str(exe), "--self-test"], cwd=out)
 
         if rid.startswith("osx"):
             archive = package_macos(repo_root, publish_dir, rid, version, out)

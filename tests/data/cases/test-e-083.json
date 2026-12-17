@@ -1,0 +1,73 @@
+{
+  "name": "test-e-083",
+  "description": "Short complaint about a cleaning boss whose surname is a common word, Reinigung. Written by hand, all data is fictional.",
+  "documents": [
+    "Frau Monika Gerber-Zahnd ruft an: Sie reinigt seit elf Jahren für die Zwahlen Reinigungen AG in Wohlen die Büros einer Versicherung, und Herr Thomas Zwahlen hat ihr heute mitgeteilt, sie habe ab nächstem Monat „frei“ bis auf Weiteres, ohne Lohn, weil der Kunde weniger bestelle. Sie fragt, ob Zwahlen das darf; Termin am 22.1.2026 vereinbart."
+  ],
+  "expected": [
+    {
+      "text": "Monika Gerber-Zahnd",
+      "type": "PERSON"
+    },
+    {
+      "text": "Zwahlen Reinigungen AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Wohlen",
+      "type": "CITY"
+    },
+    {
+      "text": "Thomas Zwahlen",
+      "type": "PERSON"
+    },
+    {
+      "text": "Zwahlen",
+      "type": "PERSON"
+    },
+    {
+      "text": "22.1.2026",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 5,
+        "end": 24,
+        "text": "Monika Gerber-Zahnd",
+        "type": "PERSON"
+      },
+      {
+        "start": 70,
+        "end": 92,
+        "text": "Zwahlen Reinigungen AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 96,
+        "end": 102,
+        "text": "Wohlen",
+        "type": "CITY"
+      },
+      {
+        "start": 142,
+        "end": 156,
+        "text": "Thomas Zwahlen",
+        "type": "PERSON"
+      },
+      {
+        "start": 293,
+        "end": 300,
+        "text": "Zwahlen",
+        "type": "PERSON"
+      },
+      {
+        "start": 321,
+        "end": 330,
+        "text": "22.1.2026",
+        "type": "DATE"
+      }
+    ]
+  ]
+}

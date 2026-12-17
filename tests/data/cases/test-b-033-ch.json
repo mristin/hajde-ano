@@ -1,0 +1,260 @@
+{
+  "name": "test-b-033-ch",
+  "description": "Inflated utility charges for a cleaner's company flat, employer lawyer's letter and tenants' association follow-up, Reinigung/Mietschutz, Langenthal. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "Kanzlei Hug Aebi Rechtsanwälte\nlic. iur. Martin Aebi\nSt. Urbanstrasse 9, 4900 Langenthal\n\nMieterinnen- und Mieterverband Oberaargau\nFrau Doris Kämpf\n\nLangenthal, 2. Oktober 2026\n\nNebenkostenabrechnung Wohnung Eisenbahnstrasse 31, Mieterin Frau Hevi Demir\n\nSehr geehrte Frau Kämpf\n\nWir vertreten die Oberaargauer Reinigungsdienst AG (ORD). Die beanstandete Nebenkostenabrechnung 2025/26 mit einer Nachforderung von CHF 1'486.70 ist korrekt. Die hohen Heizkosten sind darauf zurückzuführen, dass Frau Demir die Wohnung mit ihren drei Kindern auch tagsüber bewohnt. Die ORD hält an der Nachforderung fest und wird diese wie vertraglich vereinbart in Raten von CHF 150.– vom Lohn abziehen.\n\nMit freundlichen Grüssen\nM. Aebi",
+    "Interne Notiz D. Kämpf, 9.10.2026\nAbrechnung angeschaut: Verwaltungshonorar 12 % und «Reserve Unterhalt» Fr. 380.– sind keine zulässigen Nebenkosten, weil sie im Mietvertrag nicht ausgeschieden sind. Heizkostenverteilung nach Wohnfläche, nicht nach Verbrauch – Argument mit den Kindern ist also irrelevant. Lohnabzug für Nebenkosten ohne schriftliche Zustimmung von Frau Demir nicht zulässig. Hevi hat Angst, die ORD kündige ihr. Antwortschreiben an Aebi entwerfen, Belegeinsicht verlangen."
+  ],
+  "expected": [
+    {
+      "text": "Hug Aebi Rechtsanwälte",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Martin Aebi",
+      "type": "PERSON"
+    },
+    {
+      "text": "St. Urbanstrasse 9",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "4900",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Langenthal",
+      "type": "CITY"
+    },
+    {
+      "text": "Mieterinnen- und Mieterverband Oberaargau",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Doris Kämpf",
+      "type": "PERSON"
+    },
+    {
+      "text": "2. Oktober 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Eisenbahnstrasse 31",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "Hevi Demir",
+      "type": "PERSON"
+    },
+    {
+      "text": "Kämpf",
+      "type": "PERSON"
+    },
+    {
+      "text": "Oberaargauer Reinigungsdienst AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "ORD",
+      "type": "ORG_ABBREVIATION"
+    },
+    {
+      "text": "CHF 1'486.70",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Demir",
+      "type": "PERSON"
+    },
+    {
+      "text": "CHF 150.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "M. Aebi",
+      "type": "PERSON"
+    },
+    {
+      "text": "D. Kämpf",
+      "type": "PERSON"
+    },
+    {
+      "text": "9.10.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Fr. 380.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Hevi",
+      "type": "PERSON"
+    },
+    {
+      "text": "Aebi",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 8,
+        "end": 30,
+        "text": "Hug Aebi Rechtsanwälte",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 41,
+        "end": 52,
+        "text": "Martin Aebi",
+        "type": "PERSON"
+      },
+      {
+        "start": 53,
+        "end": 71,
+        "text": "St. Urbanstrasse 9",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 73,
+        "end": 77,
+        "text": "4900",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 78,
+        "end": 88,
+        "text": "Langenthal",
+        "type": "CITY"
+      },
+      {
+        "start": 90,
+        "end": 131,
+        "text": "Mieterinnen- und Mieterverband Oberaargau",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 137,
+        "end": 148,
+        "text": "Doris Kämpf",
+        "type": "PERSON"
+      },
+      {
+        "start": 150,
+        "end": 160,
+        "text": "Langenthal",
+        "type": "CITY"
+      },
+      {
+        "start": 162,
+        "end": 177,
+        "text": "2. Oktober 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 209,
+        "end": 228,
+        "text": "Eisenbahnstrasse 31",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 244,
+        "end": 254,
+        "text": "Hevi Demir",
+        "type": "PERSON"
+      },
+      {
+        "start": 274,
+        "end": 279,
+        "text": "Kämpf",
+        "type": "PERSON"
+      },
+      {
+        "start": 299,
+        "end": 331,
+        "text": "Oberaargauer Reinigungsdienst AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 333,
+        "end": 336,
+        "text": "ORD",
+        "type": "ORG_ABBREVIATION"
+      },
+      {
+        "start": 414,
+        "end": 426,
+        "text": "CHF 1'486.70",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 499,
+        "end": 504,
+        "text": "Demir",
+        "type": "PERSON"
+      },
+      {
+        "start": 567,
+        "end": 570,
+        "text": "ORD",
+        "type": "ORG_ABBREVIATION"
+      },
+      {
+        "start": 657,
+        "end": 666,
+        "text": "CHF 150.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 712,
+        "end": 719,
+        "text": "M. Aebi",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 14,
+        "end": 22,
+        "text": "D. Kämpf",
+        "type": "PERSON"
+      },
+      {
+        "start": 24,
+        "end": 33,
+        "text": "9.10.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 105,
+        "end": 114,
+        "text": "Fr. 380.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 371,
+        "end": 376,
+        "text": "Demir",
+        "type": "PERSON"
+      },
+      {
+        "start": 393,
+        "end": 397,
+        "text": "Hevi",
+        "type": "PERSON"
+      },
+      {
+        "start": 413,
+        "end": 416,
+        "text": "ORD",
+        "type": "ORG_ABBREVIATION"
+      },
+      {
+        "start": 450,
+        "end": 454,
+        "text": "Aebi",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

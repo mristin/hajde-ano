@@ -1,0 +1,103 @@
+{
+  "name": "test-es-457-ch",
+  "description": "Transcribed voice message about a salary garnishment by the debt collection office, cleaning, Spanish. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "Mensaje de voz transcrito (02:41), de Mayra Lissette Benitez, 19/09/2024:\n\n«Hola, buenas, soy Mayra, la de la limpieza en el hospital, la que trabaja para Clinclean Services SA. Mire, este mes me pagaron solo 2100 francos en vez de 3400, y en la nómina pone \"Lohnpfändung Betreibungsamt Basel-Stadt\". Yo no sabía nada, nadie me avisó. Tengo dos niños y el alquiler son 1450 francos. ¿Eso lo pueden hacer así? Mi número es el 076 338 05 19. Gracias, perdone.»\n\nNota: pedir el Pfändungsurkunde y revisar el mínimo vital (Existenzminimum). Cita 24/09/2024."
+  ],
+  "expected": [
+    {
+      "text": "Mayra Lissette Benitez",
+      "type": "PERSON"
+    },
+    {
+      "text": "19/09/2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Mayra",
+      "type": "PERSON"
+    },
+    {
+      "text": "Clinclean Services SA",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "2100 francos",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Betreibungsamt Basel-Stadt",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "1450 francos",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "076 338 05 19",
+      "type": "PHONE"
+    },
+    {
+      "text": "24/09/2024",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 38,
+        "end": 60,
+        "text": "Mayra Lissette Benitez",
+        "type": "PERSON"
+      },
+      {
+        "start": 62,
+        "end": 72,
+        "text": "19/09/2024",
+        "type": "DATE"
+      },
+      {
+        "start": 94,
+        "end": 99,
+        "text": "Mayra",
+        "type": "PERSON"
+      },
+      {
+        "start": 155,
+        "end": 176,
+        "text": "Clinclean Services SA",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 209,
+        "end": 221,
+        "text": "2100 francos",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 272,
+        "end": 298,
+        "text": "Betreibungsamt Basel-Stadt",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 369,
+        "end": 381,
+        "text": "1450 francos",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 425,
+        "end": 438,
+        "text": "076 338 05 19",
+        "type": "PHONE"
+      },
+      {
+        "start": 542,
+        "end": 552,
+        "text": "24/09/2024",
+        "type": "DATE"
+      }
+    ]
+  ]
+}

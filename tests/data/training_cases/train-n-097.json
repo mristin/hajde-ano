@@ -1,0 +1,63 @@
+{
+  "name": "train-n-097",
+  "description": "SMS asking an employer for an employer's certificate for unemployment insurance, Gastro, French. Written by hand, all data is fictional.",
+  "documents": [
+    "Bonjour M. Fournier, c'est Samira Ouali. La caisse de chômage à Sion me demande l'attestation de l'employeur et les fiches de salaire de juillet à septembre. Pouvez-vous les envoyer avant le 5 novembre ? Sinon je ne touche rien ce mois. Merci. Samira"
+  ],
+  "expected": [
+    {
+      "text": "Fournier",
+      "type": "PERSON"
+    },
+    {
+      "text": "Samira Ouali",
+      "type": "PERSON"
+    },
+    {
+      "text": "Sion",
+      "type": "CITY"
+    },
+    {
+      "text": "5 novembre",
+      "type": "DATE"
+    },
+    {
+      "text": "Samira",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 11,
+        "end": 19,
+        "text": "Fournier",
+        "type": "PERSON"
+      },
+      {
+        "start": 27,
+        "end": 39,
+        "text": "Samira Ouali",
+        "type": "PERSON"
+      },
+      {
+        "start": 64,
+        "end": 68,
+        "text": "Sion",
+        "type": "CITY"
+      },
+      {
+        "start": 191,
+        "end": 201,
+        "text": "5 novembre",
+        "type": "DATE"
+      },
+      {
+        "start": 244,
+        "end": 250,
+        "text": "Samira",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

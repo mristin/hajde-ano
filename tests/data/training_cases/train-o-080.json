@@ -1,0 +1,149 @@
+{
+  "name": "train-o-080",
+  "description": "Three documents: rent increase notice for an employer sublet, the worker's objection, and the counsellor's assessment, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "Mitteilung an alle Bewohner der Personalwohnungen Dorfstrasse 8 und 10, Pontresina\n\nAb 1. Dezember 2024 beträgt die Miete pro Zimmer neu CHF 850.– (bisher CHF 700.–). Grund: höhere Energiepreise. Der Betrag wird wie bisher vom Lohn abgezogen.\n\nHotel Bernina Palace AG, Direktion, 21.10.2024",
+    "Sehr geehrte Direktion\n\nIch bin mit der Erhöhung nicht einverstanden. Ich habe nie ein offizielles Formular bekommen. Ich bitte um die Abrechnung der Energiekosten.\n\nMit freundlichen Grüssen\nKalinda Perera, Zimmer 4, Dorfstrasse 10",
+    "Einschätzung Unia Engadin, 05.11.2024 (G. Pinggera): Mietzinserhöhung ohne amtliches Formular ist nichtig. Frau Perera kann die alte Miete weiter bezahlen. Für die Nebenkosten müsste der Vermieter die tatsächlichen Kosten belegen. Allen Bewohnern Infoblatt verteilen."
+  ],
+  "expected": [
+    {
+      "text": "Dorfstrasse 8",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "Dorfstrasse 10",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "Pontresina",
+      "type": "CITY"
+    },
+    {
+      "text": "1. Dezember 2024",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 850.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 700.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Hotel Bernina Palace AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "21.10.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Kalinda Perera",
+      "type": "PERSON"
+    },
+    {
+      "text": "Unia Engadin",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "05.11.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "G. Pinggera",
+      "type": "PERSON"
+    },
+    {
+      "text": "Perera",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 50,
+        "end": 63,
+        "text": "Dorfstrasse 8",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 72,
+        "end": 82,
+        "text": "Pontresina",
+        "type": "CITY"
+      },
+      {
+        "start": 87,
+        "end": 103,
+        "text": "1. Dezember 2024",
+        "type": "DATE"
+      },
+      {
+        "start": 137,
+        "end": 146,
+        "text": "CHF 850.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 155,
+        "end": 164,
+        "text": "CHF 700.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 244,
+        "end": 267,
+        "text": "Hotel Bernina Palace AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 280,
+        "end": 290,
+        "text": "21.10.2024",
+        "type": "DATE"
+      }
+    ],
+    [
+      {
+        "start": 191,
+        "end": 205,
+        "text": "Kalinda Perera",
+        "type": "PERSON"
+      },
+      {
+        "start": 217,
+        "end": 231,
+        "text": "Dorfstrasse 10",
+        "type": "ADDRESS"
+      }
+    ],
+    [
+      {
+        "start": 13,
+        "end": 25,
+        "text": "Unia Engadin",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 27,
+        "end": 37,
+        "text": "05.11.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 39,
+        "end": 50,
+        "text": "G. Pinggera",
+        "type": "PERSON"
+      },
+      {
+        "start": 112,
+        "end": 118,
+        "text": "Perera",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

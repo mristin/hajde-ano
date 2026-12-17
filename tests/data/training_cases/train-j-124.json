@@ -1,0 +1,109 @@
+{
+  "name": "train-j-124",
+  "description": "SMS in broken German with misspelled names from a seasonal hotel worker about end of season, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "SMS vom 03.04.2026, Absender Valon Haxhimusa, 076 913 58 24\n\ngrüsi frau caduf, hier valon von Hotel Piz Danis Lenzerheide. Saison fertig 12.4., chef herr Casutt sagt ich muss zimmer am gleichen tag lehr machen und letzte lohn kommt erst im juni. Und 13. Lohn gibt er nicht für Saison sagt er. Was stimmt? danke valon"
+  ],
+  "expected": [
+    {
+      "text": "03.04.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Valon Haxhimusa",
+      "type": "PERSON"
+    },
+    {
+      "text": "076 913 58 24",
+      "type": "PHONE"
+    },
+    {
+      "text": "caduf",
+      "type": "PERSON"
+    },
+    {
+      "text": "valon",
+      "type": "PERSON"
+    },
+    {
+      "text": "Hotel Piz Danis",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Lenzerheide",
+      "type": "CITY"
+    },
+    {
+      "text": "12.4.",
+      "type": "DATE"
+    },
+    {
+      "text": "Casutt",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 8,
+        "end": 18,
+        "text": "03.04.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 29,
+        "end": 44,
+        "text": "Valon Haxhimusa",
+        "type": "PERSON"
+      },
+      {
+        "start": 46,
+        "end": 59,
+        "text": "076 913 58 24",
+        "type": "PHONE"
+      },
+      {
+        "start": 72,
+        "end": 77,
+        "text": "caduf",
+        "type": "PERSON"
+      },
+      {
+        "start": 84,
+        "end": 89,
+        "text": "valon",
+        "type": "PERSON"
+      },
+      {
+        "start": 94,
+        "end": 109,
+        "text": "Hotel Piz Danis",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 110,
+        "end": 121,
+        "text": "Lenzerheide",
+        "type": "CITY"
+      },
+      {
+        "start": 137,
+        "end": 142,
+        "text": "12.4.",
+        "type": "DATE"
+      },
+      {
+        "start": 154,
+        "end": 160,
+        "text": "Casutt",
+        "type": "PERSON"
+      },
+      {
+        "start": 311,
+        "end": 316,
+        "text": "valon",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

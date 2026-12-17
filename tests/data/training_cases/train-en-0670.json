@@ -1,0 +1,73 @@
+{
+  "name": "train-en-0670",
+  "description": "Two-line SMS reminder about flat inspection for defects, English. Written by hand, all data is fictional.",
+  "documents": [
+    "Reminder from Wohnwerk Verwaltung AG: inspection of your flat at Neugasse 5, Zug, regarding the reported water damage on 08.10.2024 at 10:00. Technician: Mr Bühlmann. Questions: 041 712 30 60."
+  ],
+  "expected": [
+    {
+      "text": "Wohnwerk Verwaltung AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Neugasse 5",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "Zug",
+      "type": "CITY"
+    },
+    {
+      "text": "08.10.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Bühlmann",
+      "type": "PERSON"
+    },
+    {
+      "text": "041 712 30 60",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 14,
+        "end": 36,
+        "text": "Wohnwerk Verwaltung AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 65,
+        "end": 75,
+        "text": "Neugasse 5",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 77,
+        "end": 80,
+        "text": "Zug",
+        "type": "CITY"
+      },
+      {
+        "start": 121,
+        "end": 131,
+        "text": "08.10.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 157,
+        "end": 165,
+        "text": "Bühlmann",
+        "type": "PERSON"
+      },
+      {
+        "start": 178,
+        "end": 191,
+        "text": "041 712 30 60",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

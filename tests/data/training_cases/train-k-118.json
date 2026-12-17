@@ -1,0 +1,205 @@
+{
+  "name": "train-k-118",
+  "description": "Three documents: worker's e-mail, HR reply and union file note on anti-Muslim remarks by a restaurant manager, French. Written by hand, all data is fictional.",
+  "documents": [
+    "De: karim.ouazzani@gmx.ch\nÀ: rh@groupe-lavaux-gourmet.ch\nDate: 11.02.2025\n\nBonjour,\n\nJe travaille comme commis de cuisine au Restaurant Le Vieux Pressoir à Cully. Pendant le ramadan l'an dernier, le gérant M. Olivier Chappuis m'a dit devant tout le monde «tu vas pas nous faire un attentat si tu as faim». Depuis il m'appelle «Ben Laden». Cette semaine il a mis du porc dans mon repas du personnel sans me le dire et il a rigolé.\n\nJe demande que cela s'arrête.\nKarim Ouazzani",
+    "Monsieur Ouazzani,\n\nNous avons bien reçu votre message. M. Chappuis conteste fermement ces propos et parle de plaisanteries mal comprises. Nous vous proposons un entretien le 20 février 2025 à 10h au siège, Route de Lavaux 220, Lutry.\n\nCordialement\nStéphanie Gilliéron, RH, Groupe Lavaux Gourmet SA",
+    "Note Unia Vaud, 18.02.2025, Mme Fanny Cuendet: accompagner M. Ouazzani à l'entretien. Témoin des propos: Mme Inês Moura, serveuse. Rappeler art. 328 CO et 261bis CP."
+  ],
+  "expected": [
+    {
+      "text": "karim.ouazzani@gmx.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "rh@groupe-lavaux-gourmet.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "11.02.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Restaurant Le Vieux Pressoir",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Cully",
+      "type": "CITY"
+    },
+    {
+      "text": "Olivier Chappuis",
+      "type": "PERSON"
+    },
+    {
+      "text": "Karim Ouazzani",
+      "type": "PERSON"
+    },
+    {
+      "text": "Ouazzani",
+      "type": "PERSON"
+    },
+    {
+      "text": "Chappuis",
+      "type": "PERSON"
+    },
+    {
+      "text": "20 février 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Route de Lavaux 220",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "Lutry",
+      "type": "CITY"
+    },
+    {
+      "text": "Stéphanie Gilliéron",
+      "type": "PERSON"
+    },
+    {
+      "text": "Groupe Lavaux Gourmet SA",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Unia Vaud",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "18.02.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Fanny Cuendet",
+      "type": "PERSON"
+    },
+    {
+      "text": "Inês Moura",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 4,
+        "end": 25,
+        "text": "karim.ouazzani@gmx.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 29,
+        "end": 56,
+        "text": "rh@groupe-lavaux-gourmet.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 63,
+        "end": 73,
+        "text": "11.02.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 125,
+        "end": 153,
+        "text": "Restaurant Le Vieux Pressoir",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 156,
+        "end": 161,
+        "text": "Cully",
+        "type": "CITY"
+      },
+      {
+        "start": 209,
+        "end": 225,
+        "text": "Olivier Chappuis",
+        "type": "PERSON"
+      },
+      {
+        "start": 461,
+        "end": 475,
+        "text": "Karim Ouazzani",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 9,
+        "end": 17,
+        "text": "Ouazzani",
+        "type": "PERSON"
+      },
+      {
+        "start": 59,
+        "end": 67,
+        "text": "Chappuis",
+        "type": "PERSON"
+      },
+      {
+        "start": 175,
+        "end": 190,
+        "text": "20 février 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 207,
+        "end": 226,
+        "text": "Route de Lavaux 220",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 228,
+        "end": 233,
+        "text": "Lutry",
+        "type": "CITY"
+      },
+      {
+        "start": 249,
+        "end": 268,
+        "text": "Stéphanie Gilliéron",
+        "type": "PERSON"
+      },
+      {
+        "start": 274,
+        "end": 298,
+        "text": "Groupe Lavaux Gourmet SA",
+        "type": "ORGANIZATION"
+      }
+    ],
+    [
+      {
+        "start": 5,
+        "end": 14,
+        "text": "Unia Vaud",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 16,
+        "end": 26,
+        "text": "18.02.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 32,
+        "end": 45,
+        "text": "Fanny Cuendet",
+        "type": "PERSON"
+      },
+      {
+        "start": 62,
+        "end": 70,
+        "text": "Ouazzani",
+        "type": "PERSON"
+      },
+      {
+        "start": 109,
+        "end": 119,
+        "text": "Inês Moura",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

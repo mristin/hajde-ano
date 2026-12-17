@@ -1,0 +1,43 @@
+{
+  "name": "train-f-098",
+  "description": "Very short SMS in Bernese dialect from an innkeeper in Eggiwil cancelling a waitress's shifts, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "Sali Jelena, bruuche di die Wuche nid, isch nüt los im Kreuz Eggiwil. Lohn gits nume für d Stunde wo gschaffet hesch. Gruess Fritz"
+  ],
+  "expected": [
+    {
+      "text": "Jelena",
+      "type": "PERSON"
+    },
+    {
+      "text": "Kreuz Eggiwil",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Fritz",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 5,
+        "end": 11,
+        "text": "Jelena",
+        "type": "PERSON"
+      },
+      {
+        "start": 55,
+        "end": 68,
+        "text": "Kreuz Eggiwil",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 125,
+        "end": 130,
+        "text": "Fritz",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "name": "train-e-072",
+  "description": "Sickness benefit claim never forwarded for a dispatcher with burnout, two-sentence note, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "Herr Stefan Leuenberger, Disponent bei der Emmental Transport AG in Burgdorf, ist seit dem 6.1.2026 krankgeschrieben, doch die Firma hat seine Arbeitsunfähigkeit nicht der Visana gemeldet und zahlt seit Februar nichts mehr. Personalchefin Erika Gfeller sagt, er solle «halt selber schauen»."
+  ],
+  "expected": [
+    {
+      "text": "Stefan Leuenberger",
+      "type": "PERSON"
+    },
+    {
+      "text": "Emmental Transport AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Burgdorf",
+      "type": "CITY"
+    },
+    {
+      "text": "6.1.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Visana",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Erika Gfeller",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 5,
+        "end": 23,
+        "text": "Stefan Leuenberger",
+        "type": "PERSON"
+      },
+      {
+        "start": 43,
+        "end": 64,
+        "text": "Emmental Transport AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 68,
+        "end": 76,
+        "text": "Burgdorf",
+        "type": "CITY"
+      },
+      {
+        "start": 91,
+        "end": 99,
+        "text": "6.1.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 172,
+        "end": 178,
+        "text": "Visana",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 239,
+        "end": 252,
+        "text": "Erika Gfeller",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

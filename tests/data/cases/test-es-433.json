@@ -1,0 +1,73 @@
+{
+  "name": "test-es-433",
+  "description": "Short WhatsApp asking about AHV refund on leaving Switzerland, gastro, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "hola señor Andreoli soy Mirtha la que trabajaba en el Café Bellavista en Locarno. me vuelvo a Paraguay en agosto. puedo pedir que me devuelvan la plata del AVS? mi numero es 756.2259.8401.37"
+  ],
+  "expected": [
+    {
+      "text": "Andreoli",
+      "type": "PERSON"
+    },
+    {
+      "text": "Mirtha",
+      "type": "PERSON"
+    },
+    {
+      "text": "Café Bellavista",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Locarno",
+      "type": "CITY"
+    },
+    {
+      "text": "Paraguay",
+      "type": "COUNTRY"
+    },
+    {
+      "text": "756.2259.8401.37",
+      "type": "SOCIAL_SECURITY_NUMBER"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 11,
+        "end": 19,
+        "text": "Andreoli",
+        "type": "PERSON"
+      },
+      {
+        "start": 24,
+        "end": 30,
+        "text": "Mirtha",
+        "type": "PERSON"
+      },
+      {
+        "start": 54,
+        "end": 69,
+        "text": "Café Bellavista",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 73,
+        "end": 80,
+        "text": "Locarno",
+        "type": "CITY"
+      },
+      {
+        "start": 94,
+        "end": 102,
+        "text": "Paraguay",
+        "type": "COUNTRY"
+      },
+      {
+        "start": 174,
+        "end": 190,
+        "text": "756.2259.8401.37",
+        "type": "SOCIAL_SECURITY_NUMBER"
+      }
+    ]
+  ]
+}

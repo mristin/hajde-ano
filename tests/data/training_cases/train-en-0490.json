@@ -1,0 +1,83 @@
+{
+  "name": "train-en-0490",
+  "description": "Text message from a dishwasher's employer threatening debt collection, and the worker's forwarded question, Gastro, English. Written by hand, all data is fictional.",
+  "documents": [
+    "Forwarded message from Mr Ueli Schwarzenbach-Rüfenacht (+41 79 331 07 52):\n\"Sajid, you left without notice on Saturday. You owe me one month salary as penalty, CHF 3,100. If not paid by 15.08 I go to Betreibungsamt. Landgasthof Hirschen Brütten\"\n\nSajid Hussain Malik: Hello, is this true? I left because he did not pay July and he shouted at me in front of guests. I have 2 witnesses. What can he do?"
+  ],
+  "expected": [
+    {
+      "text": "Ueli Schwarzenbach-Rüfenacht",
+      "type": "PERSON"
+    },
+    {
+      "text": "+41 79 331 07 52",
+      "type": "PHONE"
+    },
+    {
+      "text": "Sajid",
+      "type": "PERSON"
+    },
+    {
+      "text": "CHF 3,100",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "15.08",
+      "type": "DATE"
+    },
+    {
+      "text": "Landgasthof Hirschen Brütten",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Sajid Hussain Malik",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 26,
+        "end": 54,
+        "text": "Ueli Schwarzenbach-Rüfenacht",
+        "type": "PERSON"
+      },
+      {
+        "start": 56,
+        "end": 72,
+        "text": "+41 79 331 07 52",
+        "type": "PHONE"
+      },
+      {
+        "start": 76,
+        "end": 81,
+        "text": "Sajid",
+        "type": "PERSON"
+      },
+      {
+        "start": 160,
+        "end": 169,
+        "text": "CHF 3,100",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 186,
+        "end": 191,
+        "text": "15.08",
+        "type": "DATE"
+      },
+      {
+        "start": 216,
+        "end": 244,
+        "text": "Landgasthof Hirschen Brütten",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 247,
+        "end": 266,
+        "text": "Sajid Hussain Malik",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

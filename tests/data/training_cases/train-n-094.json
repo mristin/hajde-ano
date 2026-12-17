@@ -1,0 +1,163 @@
+{
+  "name": "train-n-094",
+  "description": "Seasonal waiter asks hotel-owning family for final pay and reference, letter, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "Pedro Henrique Lacerda\nc/o Personalhaus\nDorfstrasse 31\n3818 Grindelwald\n\nAn Familie Thalmann\nHotel Alpenrose\n3818 Grindelwald\n\nGrindelwald, 22. April 2025\n\nSchlussabrechnung und Arbeitszeugnis\n\nLiebe Familie Thalmann\n\nDie Wintersaison ist am 13. April zu Ende gegangen. Leider habe ich die Schlussabrechnung mit den Ferientagen und dem anteiligen 13. Monatslohn noch nicht bekommen. Ausserdem bitte ich Sie um ein Arbeitszeugnis für die Saison.\n\nIm März wurden mir CHF 150.– für ein Tablett mit Gläsern abgezogen, das mir ein Gast aus der Hand gestossen hat. Ich bitte Sie, diesen Betrag ebenfalls zurückzuzahlen.\n\nIch reise am 30. April nach Portugal. Bitte überweisen Sie auf PT50 0035 0697 0001 2345 6782 1.\n\nMit freundlichen Grüssen\nPedro Henrique Lacerda"
+  ],
+  "expected": [
+    {
+      "text": "Pedro Henrique Lacerda",
+      "type": "PERSON"
+    },
+    {
+      "text": "Dorfstrasse 31",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "3818",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Grindelwald",
+      "type": "CITY"
+    },
+    {
+      "text": "Thalmann",
+      "type": "FAMILY"
+    },
+    {
+      "text": "Hotel Alpenrose",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "22. April 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "13. April",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 150.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "30. April",
+      "type": "DATE"
+    },
+    {
+      "text": "Portugal",
+      "type": "COUNTRY"
+    },
+    {
+      "text": "PT50 0035 0697 0001 2345 6782 1",
+      "type": "IBAN"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 22,
+        "text": "Pedro Henrique Lacerda",
+        "type": "PERSON"
+      },
+      {
+        "start": 40,
+        "end": 54,
+        "text": "Dorfstrasse 31",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 55,
+        "end": 59,
+        "text": "3818",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 60,
+        "end": 71,
+        "text": "Grindelwald",
+        "type": "CITY"
+      },
+      {
+        "start": 84,
+        "end": 92,
+        "text": "Thalmann",
+        "type": "FAMILY"
+      },
+      {
+        "start": 93,
+        "end": 108,
+        "text": "Hotel Alpenrose",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 109,
+        "end": 113,
+        "text": "3818",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 114,
+        "end": 125,
+        "text": "Grindelwald",
+        "type": "CITY"
+      },
+      {
+        "start": 127,
+        "end": 138,
+        "text": "Grindelwald",
+        "type": "CITY"
+      },
+      {
+        "start": 140,
+        "end": 154,
+        "text": "22. April 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 208,
+        "end": 216,
+        "text": "Thalmann",
+        "type": "FAMILY"
+      },
+      {
+        "start": 242,
+        "end": 251,
+        "text": "13. April",
+        "type": "DATE"
+      },
+      {
+        "start": 465,
+        "end": 474,
+        "text": "CHF 150.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 628,
+        "end": 637,
+        "text": "30. April",
+        "type": "DATE"
+      },
+      {
+        "start": 643,
+        "end": 651,
+        "text": "Portugal",
+        "type": "COUNTRY"
+      },
+      {
+        "start": 678,
+        "end": 709,
+        "text": "PT50 0035 0697 0001 2345 6782 1",
+        "type": "IBAN"
+      },
+      {
+        "start": 737,
+        "end": 759,
+        "text": "Pedro Henrique Lacerda",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

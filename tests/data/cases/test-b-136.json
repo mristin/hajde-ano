@@ -1,0 +1,93 @@
+{
+  "name": "test-b-136",
+  "description": "Employer-landlord shows the flat to new tenants without notice after the cleaner gave notice, short note, Reinigung/Mietschutz, Langenthal. Written by hand, all data is fictional.",
+  "documents": [
+    "Telefonnotiz MV Oberaargau, 3.6.2026: Frau Heidrun Lamprecht (Deutsche, Reinigerin bei der Glanzlicht Oberaargau GmbH) hat die Wohnung an der Bleienbachstrasse 51 auf Ende September gekündigt. Seither kommt Chef und Vermieter Roland Bösiger-Wyss mit seinem Schlüssel und Interessenten in die Wohnung, auch wenn sie nicht zu Hause ist, zuletzt am Pfingstmontag. Auskunft gegeben: Besichtigungen nur nach Anmeldung mit angemessener Frist (ca. 48 Std.), nicht ohne ihre Anwesenheit. Vorlage Schreiben per Mail an heidrun.l@example.de."
+  ],
+  "expected": [
+    {
+      "text": "MV Oberaargau",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "3.6.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Heidrun Lamprecht",
+      "type": "PERSON"
+    },
+    {
+      "text": "Deutsche",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Glanzlicht Oberaargau GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Bleienbachstrasse 51",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "Roland Bösiger-Wyss",
+      "type": "PERSON"
+    },
+    {
+      "text": "heidrun.l@example.de",
+      "type": "EMAIL"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 13,
+        "end": 26,
+        "text": "MV Oberaargau",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 28,
+        "end": 36,
+        "text": "3.6.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 43,
+        "end": 60,
+        "text": "Heidrun Lamprecht",
+        "type": "PERSON"
+      },
+      {
+        "start": 62,
+        "end": 70,
+        "text": "Deutsche",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 91,
+        "end": 117,
+        "text": "Glanzlicht Oberaargau GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 142,
+        "end": 162,
+        "text": "Bleienbachstrasse 51",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 226,
+        "end": 245,
+        "text": "Roland Bösiger-Wyss",
+        "type": "PERSON"
+      },
+      {
+        "start": 510,
+        "end": 530,
+        "text": "heidrun.l@example.de",
+        "type": "EMAIL"
+      }
+    ]
+  ]
+}

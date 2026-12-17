@@ -1,0 +1,118 @@
+{
+  "name": "train-o-200",
+  "description": "French short e-mail from an employer of a snack bar announcing wage cuts, with worker's reply, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "De: Kebab Express Plainpalais <contact@kebabexpress-pp.example.ch>\nÀ: Hamza Yousefi\nDate: 1er octobre 2025\n\nHamza, à partir d'aujourd'hui ton salaire passe à CHF 3'500.– parce que le chiffre d'affaires baisse. Si tu n'es pas d'accord, tu peux chercher ailleurs.\nErdal",
+    "Bonjour Erdal, je ne suis pas d'accord. Mon contrat dit CHF 4'150.– et tu dois respecter le délai de congé. Je continue à travailler normalement. Hamza Yousefi, 1.10.2025"
+  ],
+  "expected": [
+    {
+      "text": "Kebab Express Plainpalais",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "contact@kebabexpress-pp.example.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "Hamza Yousefi",
+      "type": "PERSON"
+    },
+    {
+      "text": "1er octobre 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Hamza",
+      "type": "PERSON"
+    },
+    {
+      "text": "CHF 3'500.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Erdal",
+      "type": "PERSON"
+    },
+    {
+      "text": "CHF 4'150.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "1.10.2025",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 4,
+        "end": 29,
+        "text": "Kebab Express Plainpalais",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 31,
+        "end": 65,
+        "text": "contact@kebabexpress-pp.example.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 70,
+        "end": 83,
+        "text": "Hamza Yousefi",
+        "type": "PERSON"
+      },
+      {
+        "start": 90,
+        "end": 106,
+        "text": "1er octobre 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 108,
+        "end": 113,
+        "text": "Hamza",
+        "type": "PERSON"
+      },
+      {
+        "start": 158,
+        "end": 169,
+        "text": "CHF 3'500.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 262,
+        "end": 267,
+        "text": "Erdal",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 8,
+        "end": 13,
+        "text": "Erdal",
+        "type": "PERSON"
+      },
+      {
+        "start": 56,
+        "end": 67,
+        "text": "CHF 4'150.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 146,
+        "end": 159,
+        "text": "Hamza Yousefi",
+        "type": "PERSON"
+      },
+      {
+        "start": 161,
+        "end": 170,
+        "text": "1.10.2025",
+        "type": "DATE"
+      }
+    ]
+  ]
+}

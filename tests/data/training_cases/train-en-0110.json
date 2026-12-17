@@ -1,0 +1,83 @@
+{
+  "name": "train-en-0110",
+  "description": "Short e-mail of a British temp worker asking about holiday pay, Logistik, temporary work, English. Written by hand, all data is fictional.",
+  "documents": [
+    "Hi Corinne,\n\nquick question – I've been temping through Arbeitsbrücke Personal AG at the retail distribution hub in Suhr since 3 February. My hourly rate on the payslip is CHF 27.15 'incl. holiday 8.33 %', but the agency never shows the holiday part separately. Is that allowed? I'd like to take a week off in August.\n\nCheers,\nOliver Pennington-Hale\nopenningtonhale@protonmail.com"
+  ],
+  "expected": [
+    {
+      "text": "Corinne",
+      "type": "PERSON"
+    },
+    {
+      "text": "Arbeitsbrücke Personal AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Suhr",
+      "type": "CITY"
+    },
+    {
+      "text": "3 February",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 27.15",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Oliver Pennington-Hale",
+      "type": "PERSON"
+    },
+    {
+      "text": "openningtonhale@protonmail.com",
+      "type": "EMAIL"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 3,
+        "end": 10,
+        "text": "Corinne",
+        "type": "PERSON"
+      },
+      {
+        "start": 56,
+        "end": 81,
+        "text": "Arbeitsbrücke Personal AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 116,
+        "end": 120,
+        "text": "Suhr",
+        "type": "CITY"
+      },
+      {
+        "start": 127,
+        "end": 137,
+        "text": "3 February",
+        "type": "DATE"
+      },
+      {
+        "start": 172,
+        "end": 181,
+        "text": "CHF 27.15",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 327,
+        "end": 349,
+        "text": "Oliver Pennington-Hale",
+        "type": "PERSON"
+      },
+      {
+        "start": 350,
+        "end": 380,
+        "text": "openningtonhale@protonmail.com",
+        "type": "EMAIL"
+      }
+    ]
+  ]
+}

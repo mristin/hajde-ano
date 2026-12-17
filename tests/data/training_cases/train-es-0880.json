@@ -1,0 +1,53 @@
+{
+  "name": "train-es-0880",
+  "description": "Very short SMS from a vineyard worker cancelling an appointment, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Buenas Sra. Gauthier, no puedo ir mañana 14/09 a la cita, el patrón de Vins Rochemousse nos hace vendimiar el domingo también. Puedo el martes? Adolfo Yupanqui"
+  ],
+  "expected": [
+    {
+      "text": "Gauthier",
+      "type": "PERSON"
+    },
+    {
+      "text": "14/09",
+      "type": "DATE"
+    },
+    {
+      "text": "Vins Rochemousse",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Adolfo Yupanqui",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 12,
+        "end": 20,
+        "text": "Gauthier",
+        "type": "PERSON"
+      },
+      {
+        "start": 41,
+        "end": 46,
+        "text": "14/09",
+        "type": "DATE"
+      },
+      {
+        "start": 71,
+        "end": 87,
+        "text": "Vins Rochemousse",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 144,
+        "end": 159,
+        "text": "Adolfo Yupanqui",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

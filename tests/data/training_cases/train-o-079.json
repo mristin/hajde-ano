@@ -1,0 +1,213 @@
+{
+  "name": "train-o-079",
+  "description": "Wage slip excerpt with rent, parking and utility deductions, annotated by a counsellor, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "Lohnabrechnung November 2024\nAlpentrans Linth AG, Ziegelbrückstrasse 12, 8866 Ziegelbrücke\nMitarbeiter: Rrahman Krasniqi, Pers.-Nr. 7731, AHV-Nr. 756.4410.2297.36\n\nGrundlohn 182 Std. à CHF 23.50 = CHF 4'277.00\n./. AHV/IV/EO/ALV CHF 273.75\n./. Miete Zimmer Niederurnen CHF 720.00\n./. Nebenkosten CHF 120.00\n./. Parkplatz CHF 80.00\n./. Möbelmiete CHF 50.00\nAuszahlung CHF 2'943.25\nIBAN CH38 0077 3000 5524 9183 6\n\nHandnotiz Beraterin (R. Landolt, 04.12.2024): Möbelmiete und Parkplatz nie vereinbart, Herr Krasniqi hat kein Auto!"
+  ],
+  "expected": [
+    {
+      "text": "Alpentrans Linth AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Ziegelbrückstrasse 12",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "8866",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Ziegelbrücke",
+      "type": "CITY"
+    },
+    {
+      "text": "Rrahman Krasniqi",
+      "type": "PERSON"
+    },
+    {
+      "text": "7731",
+      "type": "CUSTOMER_NUMBER"
+    },
+    {
+      "text": "756.4410.2297.36",
+      "type": "SOCIAL_SECURITY_NUMBER"
+    },
+    {
+      "text": "CHF 23.50",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 4'277.00",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 273.75",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Niederurnen",
+      "type": "CITY"
+    },
+    {
+      "text": "CHF 720.00",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 120.00",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 80.00",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 50.00",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 2'943.25",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CH38 0077 3000 5524 9183 6",
+      "type": "IBAN"
+    },
+    {
+      "text": "R. Landolt",
+      "type": "PERSON"
+    },
+    {
+      "text": "04.12.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Krasniqi",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 29,
+        "end": 48,
+        "text": "Alpentrans Linth AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 50,
+        "end": 71,
+        "text": "Ziegelbrückstrasse 12",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 73,
+        "end": 77,
+        "text": "8866",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 78,
+        "end": 90,
+        "text": "Ziegelbrücke",
+        "type": "CITY"
+      },
+      {
+        "start": 104,
+        "end": 120,
+        "text": "Rrahman Krasniqi",
+        "type": "PERSON"
+      },
+      {
+        "start": 132,
+        "end": 136,
+        "text": "7731",
+        "type": "CUSTOMER_NUMBER"
+      },
+      {
+        "start": 146,
+        "end": 162,
+        "text": "756.4410.2297.36",
+        "type": "SOCIAL_SECURITY_NUMBER"
+      },
+      {
+        "start": 185,
+        "end": 194,
+        "text": "CHF 23.50",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 197,
+        "end": 209,
+        "text": "CHF 4'277.00",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 228,
+        "end": 238,
+        "text": "CHF 273.75",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 256,
+        "end": 267,
+        "text": "Niederurnen",
+        "type": "CITY"
+      },
+      {
+        "start": 268,
+        "end": 278,
+        "text": "CHF 720.00",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 295,
+        "end": 305,
+        "text": "CHF 120.00",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 320,
+        "end": 329,
+        "text": "CHF 80.00",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 345,
+        "end": 354,
+        "text": "CHF 50.00",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 366,
+        "end": 378,
+        "text": "CHF 2'943.25",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 384,
+        "end": 410,
+        "text": "CH38 0077 3000 5524 9183 6",
+        "type": "IBAN"
+      },
+      {
+        "start": 433,
+        "end": 443,
+        "text": "R. Landolt",
+        "type": "PERSON"
+      },
+      {
+        "start": 445,
+        "end": 455,
+        "text": "04.12.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 504,
+        "end": 512,
+        "text": "Krasniqi",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

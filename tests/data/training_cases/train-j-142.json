@@ -1,0 +1,85 @@
+{
+  "name": "train-j-142",
+  "description": "SMS of a dishwasher sent home without pay when the restaurant is quiet, imperfect French, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "SMS remis par M. Kirushanth Sivapalan, plongeur au Relais des Rangiers, Delémont, le 3 mars 2026. Transmis à Unia Transjurane.\n\nVen. 22:30 – Patron Marchand: Demain pas besoin de toi. Lundi aussi.\nVen. 22:41 – Moi: monsieur Marchand pourquoi? planning dit samedi dimanche lundi. contrat 100%\nSam. 09:12 – Patron Marchand: le restaurant est vide, je paye pas pour rien\nSam. 09:20 – Moi: je suis venu tous les jours depuis 4 ans. je veux mon salaire complet svp 🙏"
+  ],
+  "expected": [
+    {
+      "text": "Kirushanth Sivapalan",
+      "type": "PERSON"
+    },
+    {
+      "text": "Relais des Rangiers",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Delémont",
+      "type": "CITY"
+    },
+    {
+      "text": "3 mars 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Unia Transjurane",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Marchand",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 17,
+        "end": 37,
+        "text": "Kirushanth Sivapalan",
+        "type": "PERSON"
+      },
+      {
+        "start": 51,
+        "end": 70,
+        "text": "Relais des Rangiers",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 72,
+        "end": 80,
+        "text": "Delémont",
+        "type": "CITY"
+      },
+      {
+        "start": 85,
+        "end": 96,
+        "text": "3 mars 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 109,
+        "end": 125,
+        "text": "Unia Transjurane",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 148,
+        "end": 156,
+        "text": "Marchand",
+        "type": "PERSON"
+      },
+      {
+        "start": 224,
+        "end": 232,
+        "text": "Marchand",
+        "type": "PERSON"
+      },
+      {
+        "start": 312,
+        "end": 320,
+        "text": "Marchand",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

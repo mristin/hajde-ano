@@ -1,0 +1,115 @@
+{
+  "name": "train-n-166",
+  "description": "Email from tenant association about family evicted threat after rent deposit, Reinigung. Written by hand, all data is fictional.",
+  "documents": [
+    "Von: m.heggli@mieterverband-sg.ch\nAn: info@sauberpunkt-ost.ch\nDatum: 30.01.2025\nBetreff: Ihre Kündigungsandrohung gegenüber Familie Haxhiu\n\nSehr geehrter Herr Tanner\n\nFamilie Haxhiu hat den Mietzins für Januar zu Recht bei der Schlichtungsstelle für Miet- und Pachtverhältnisse St. Gallen hinterlegt, nachdem die Heizung seit Wochen defekt war und Sie trotz Fristansetzung nichts unternommen haben.\n\nIhre Ankündigung, das Arbeitsverhältnis von Frau Haxhiu bei der Sauberpunkt Ost GmbH zu beenden und gleichzeitig die Wohnung an der Rorschacher Strasse 233 zu kündigen, betrachten wir als Rachekündigung. Eine solche ist nach Art. 271a OR anfechtbar.\n\nWir empfehlen Ihnen dringend, die Heizung reparieren zu lassen.\n\nMit freundlichen Grüssen\nMartina Heggli, Rechtsberatung"
+  ],
+  "expected": [
+    {
+      "text": "m.heggli@mieterverband-sg.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "info@sauberpunkt-ost.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "30.01.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Haxhiu",
+      "type": "FAMILY"
+    },
+    {
+      "text": "Tanner",
+      "type": "PERSON"
+    },
+    {
+      "text": "Schlichtungsstelle für Miet- und Pachtverhältnisse St. Gallen",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "Sauberpunkt Ost GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Rorschacher Strasse 233",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "Martina Heggli",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 5,
+        "end": 33,
+        "text": "m.heggli@mieterverband-sg.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 38,
+        "end": 61,
+        "text": "info@sauberpunkt-ost.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 69,
+        "end": 79,
+        "text": "30.01.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 132,
+        "end": 138,
+        "text": "Haxhiu",
+        "type": "FAMILY"
+      },
+      {
+        "start": 159,
+        "end": 165,
+        "text": "Tanner",
+        "type": "PERSON"
+      },
+      {
+        "start": 175,
+        "end": 181,
+        "text": "Haxhiu",
+        "type": "FAMILY"
+      },
+      {
+        "start": 227,
+        "end": 288,
+        "text": "Schlichtungsstelle für Miet- und Pachtverhältnisse St. Gallen",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 449,
+        "end": 455,
+        "text": "Haxhiu",
+        "type": "FAMILY"
+      },
+      {
+        "start": 464,
+        "end": 484,
+        "text": "Sauberpunkt Ost GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 532,
+        "end": 555,
+        "text": "Rorschacher Strasse 233",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 741,
+        "end": 755,
+        "text": "Martina Heggli",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

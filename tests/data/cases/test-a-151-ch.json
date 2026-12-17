@@ -1,0 +1,213 @@
+{
+  "name": "test-a-151-ch",
+  "description": "Unilateral 10 % wage cut announced by letter, waiter objects and is then dismissed, Gastro. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "Kurpark Gastronomie AG\nRestaurant Parkblick, Baden\n\nHerrn Milos Stankovic\n\nBaden, 24.09.2025\n\nLohnanpassung\n\nSehr geehrter Herr Stankovic\n\nAufgrund der schwierigen wirtschaftlichen Lage wird Ihr Monatslohn ab 1. Oktober 2025 von CHF 4'650 auf CHF 4'185 brutto reduziert. Wir danken für Ihr Verständnis.\n\nFreundliche Grüsse\nAndreas Hunold, Geschäftsführer",
+    "Sehr geehrter Herr Hunold\n\nIch bin mit der Lohnkürzung nicht einverstanden. Eine einseitige Reduktion ist nur über eine Änderungskündigung unter Einhaltung der Kündigungsfrist möglich. Ich arbeite weiterhin zu den bisherigen Bedingungen.\n\nFreundliche Grüsse\nMilos Stankovic",
+    "Notiz 20.10.2025: Oktoberlohn trotzdem mit CHF 4'185 ausbezahlt. Bei zwei Monaten Kündigungsfrist wäre eine Änderung frühestens per 01.12.2025 möglich, Differenz Oktober und November also CHF 930. Am 15.10. erhielt Herr Stankovic (serbischer Staatsangehöriger, seit fünf Jahren im Parkblick) die Kündigung. Rachekündigung prüfen."
+  ],
+  "expected": [
+    {
+      "text": "Kurpark Gastronomie AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Restaurant Parkblick",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Baden",
+      "type": "CITY"
+    },
+    {
+      "text": "Milos Stankovic",
+      "type": "PERSON"
+    },
+    {
+      "text": "24.09.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Stankovic",
+      "type": "PERSON"
+    },
+    {
+      "text": "1. Oktober 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 4'650",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 4'185",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Andreas Hunold",
+      "type": "PERSON"
+    },
+    {
+      "text": "Hunold",
+      "type": "PERSON"
+    },
+    {
+      "text": "20.10.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "01.12.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 930",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "15.10.",
+      "type": "DATE"
+    },
+    {
+      "text": "serbischer",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Parkblick",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 22,
+        "text": "Kurpark Gastronomie AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 23,
+        "end": 43,
+        "text": "Restaurant Parkblick",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 45,
+        "end": 50,
+        "text": "Baden",
+        "type": "CITY"
+      },
+      {
+        "start": 58,
+        "end": 73,
+        "text": "Milos Stankovic",
+        "type": "PERSON"
+      },
+      {
+        "start": 75,
+        "end": 80,
+        "text": "Baden",
+        "type": "CITY"
+      },
+      {
+        "start": 82,
+        "end": 92,
+        "text": "24.09.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 128,
+        "end": 137,
+        "text": "Stankovic",
+        "type": "PERSON"
+      },
+      {
+        "start": 209,
+        "end": 224,
+        "text": "1. Oktober 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 229,
+        "end": 238,
+        "text": "CHF 4'650",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 243,
+        "end": 252,
+        "text": "CHF 4'185",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 323,
+        "end": 337,
+        "text": "Andreas Hunold",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 19,
+        "end": 25,
+        "text": "Hunold",
+        "type": "PERSON"
+      },
+      {
+        "start": 258,
+        "end": 273,
+        "text": "Milos Stankovic",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 6,
+        "end": 16,
+        "text": "20.10.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 43,
+        "end": 52,
+        "text": "CHF 4'185",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 132,
+        "end": 142,
+        "text": "01.12.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 188,
+        "end": 195,
+        "text": "CHF 930",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 200,
+        "end": 206,
+        "text": "15.10.",
+        "type": "DATE"
+      },
+      {
+        "start": 220,
+        "end": 229,
+        "text": "Stankovic",
+        "type": "PERSON"
+      },
+      {
+        "start": 231,
+        "end": 241,
+        "text": "serbischer",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 281,
+        "end": 290,
+        "text": "Parkblick",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

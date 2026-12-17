@@ -1,0 +1,172 @@
+{
+  "name": "test-en-273",
+  "description": "Employer's letter justifying summary dismissal for theft and union reply, Gastro. Two documents. Written by hand, all data is fictional.",
+  "documents": [
+    "Kaffeehaus Wiedikon GmbH, Birmensdorferstrasse 155, 8003 Zürich\n\n12 August 2024\n\nTo Mr Rajinder Pal Singh Gill\n\nSummary dismissal\n\nOn 10 August 2024 our camera recorded you taking CHF 200 from the cash register at the end of your shift. We therefore terminate your employment with immediate effect. We reserve the right to file a criminal complaint and to set off the amount against your outstanding wage.\n\nLuca Fontana, managing partner",
+    "Unia Zürich-Schaffhausen\n\n16 August 2024\n\nDear Mr Fontana,\n\nWe act for Mr Gill. He took the CHF 200 from the register to pay the cash delivery from Bäckerei Schnyder at your express instruction, as he did several times before, and he put the receipt in the drawer. We ask you to check the drawer and to withdraw the dismissal. A set-off against the wage is only permitted up to the part of the wage that can be seized.\n\nKind regards\nCéline Moser-Rohner"
+  ],
+  "expected": [
+    {
+      "text": "Kaffeehaus Wiedikon GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Birmensdorferstrasse 155",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "8003",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Zürich",
+      "type": "CITY"
+    },
+    {
+      "text": "12 August 2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Rajinder Pal Singh Gill",
+      "type": "PERSON"
+    },
+    {
+      "text": "10 August 2024",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 200",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Luca Fontana",
+      "type": "PERSON"
+    },
+    {
+      "text": "Unia Zürich-Schaffhausen",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "16 August 2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Fontana",
+      "type": "PERSON"
+    },
+    {
+      "text": "Gill",
+      "type": "PERSON"
+    },
+    {
+      "text": "Bäckerei Schnyder",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Céline Moser-Rohner",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 24,
+        "text": "Kaffeehaus Wiedikon GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 26,
+        "end": 50,
+        "text": "Birmensdorferstrasse 155",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 52,
+        "end": 56,
+        "text": "8003",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 57,
+        "end": 63,
+        "text": "Zürich",
+        "type": "CITY"
+      },
+      {
+        "start": 65,
+        "end": 79,
+        "text": "12 August 2024",
+        "type": "DATE"
+      },
+      {
+        "start": 87,
+        "end": 110,
+        "text": "Rajinder Pal Singh Gill",
+        "type": "PERSON"
+      },
+      {
+        "start": 134,
+        "end": 148,
+        "text": "10 August 2024",
+        "type": "DATE"
+      },
+      {
+        "start": 180,
+        "end": 187,
+        "text": "CHF 200",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 407,
+        "end": 419,
+        "text": "Luca Fontana",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 0,
+        "end": 24,
+        "text": "Unia Zürich-Schaffhausen",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 26,
+        "end": 40,
+        "text": "16 August 2024",
+        "type": "DATE"
+      },
+      {
+        "start": 50,
+        "end": 57,
+        "text": "Fontana",
+        "type": "PERSON"
+      },
+      {
+        "start": 74,
+        "end": 78,
+        "text": "Gill",
+        "type": "PERSON"
+      },
+      {
+        "start": 92,
+        "end": 99,
+        "text": "CHF 200",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 148,
+        "end": 165,
+        "text": "Bäckerei Schnyder",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 433,
+        "end": 452,
+        "text": "Céline Moser-Rohner",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

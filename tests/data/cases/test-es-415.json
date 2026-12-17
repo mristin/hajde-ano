@@ -1,0 +1,83 @@
+{
+  "name": "test-es-415",
+  "description": "Short e-mail from an Argentine cook asking whether he may change employer on an L permit, gastro, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Hola Martina,\n\nte escribo por lo del permiso. Tengo permiso L hasta el 30/11/2025 por el Hotel Waldhaus Flims, pero el chef me maltrata y me ofrecieron trabajo en el Restaurant Crap Sogn Gion en Laax. ¿Puedo cambiar así no más o tengo que avisar al Amt für Migration und Zivilrecht Graubünden?\n\nAbrazo,\nFacundo Lescano Ibarra"
+  ],
+  "expected": [
+    {
+      "text": "Martina",
+      "type": "PERSON"
+    },
+    {
+      "text": "30/11/2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Hotel Waldhaus Flims",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Restaurant Crap Sogn Gion",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Laax",
+      "type": "CITY"
+    },
+    {
+      "text": "Amt für Migration und Zivilrecht Graubünden",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "Facundo Lescano Ibarra",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 5,
+        "end": 12,
+        "text": "Martina",
+        "type": "PERSON"
+      },
+      {
+        "start": 71,
+        "end": 81,
+        "text": "30/11/2025",
+        "type": "DATE"
+      },
+      {
+        "start": 89,
+        "end": 109,
+        "text": "Hotel Waldhaus Flims",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 166,
+        "end": 191,
+        "text": "Restaurant Crap Sogn Gion",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 195,
+        "end": 199,
+        "text": "Laax",
+        "type": "CITY"
+      },
+      {
+        "start": 249,
+        "end": 292,
+        "text": "Amt für Migration und Zivilrecht Graubünden",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 303,
+        "end": 325,
+        "text": "Facundo Lescano Ibarra",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

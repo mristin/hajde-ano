@@ -1,0 +1,83 @@
+{
+  "name": "train-i-149",
+  "description": "Phone note: restaurant cook on sick leave receives dismissal and is told daily allowance ends, very short, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "Tel. 02.04.2026 – Herr Vinicius Prado (Koch, Ristorante Bellavista, Arbon). Seit 10.03. krank, gestern Kündigung erhalten. Chef Herr Ilg sagt, Taggeld hört mit Kündigung auf. Falsch – Sperrfrist, und Taggeld läuft bis 720 Tage. Termin 07.04., 15 Uhr."
+  ],
+  "expected": [
+    {
+      "text": "02.04.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Vinicius Prado",
+      "type": "PERSON"
+    },
+    {
+      "text": "Ristorante Bellavista",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Arbon",
+      "type": "CITY"
+    },
+    {
+      "text": "10.03.",
+      "type": "DATE"
+    },
+    {
+      "text": "Ilg",
+      "type": "PERSON"
+    },
+    {
+      "text": "07.04.",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 5,
+        "end": 15,
+        "text": "02.04.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 23,
+        "end": 37,
+        "text": "Vinicius Prado",
+        "type": "PERSON"
+      },
+      {
+        "start": 45,
+        "end": 66,
+        "text": "Ristorante Bellavista",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 68,
+        "end": 73,
+        "text": "Arbon",
+        "type": "CITY"
+      },
+      {
+        "start": 81,
+        "end": 87,
+        "text": "10.03.",
+        "type": "DATE"
+      },
+      {
+        "start": 133,
+        "end": 136,
+        "text": "Ilg",
+        "type": "PERSON"
+      },
+      {
+        "start": 235,
+        "end": 241,
+        "text": "07.04.",
+        "type": "DATE"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,194 @@
+{
+  "name": "test-e-167-ch",
+  "description": "Sous-chef's work certificate omits his real role; e-mail asking for correction, Gastro. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "Auszug aus dem Arbeitszeugnis vom 31. Juli 2026, ausgestellt von der Seerose Gastronomie AG, Meisterschwanden:\n„Herr Darko Stojcevski war vom 1. April 2022 bis 31. Juli 2026 als Koch in unserem Betrieb tätig. Er erledigte die ihm übertragenen Arbeiten zu unserer Zufriedenheit. Wir wünschen ihm für die Zukunft alles Gute.“\nUnterschrift: Ruth Eichenberger, Geschäftsführerin",
+    "Von: Darko Stojcevski\nAn: r.eichenberger@example-seerose.ch\nDatum: 8. August 2026\n\nSehr geehrte Frau Eichenberger\n\nIch war seit Februar 2024 Sous-Chef, das steht auch im Nachtrag zum Arbeitsvertrag vom 1.2.2024 und auf allen Lohnabrechnungen. Ich habe die Lehrlinge Noah Meier und Elif Demir ausgebildet und die Küche geführt, wenn Herr Gerber in den Ferien war. Davon steht nichts im Zeugnis. Bitte korrigieren Sie das Zeugnis. Ich brauche es für die Bewerbung im Spital Muri.\n\nFreundliche Grüsse\nDarko Stojcevski\n076 512 77 30"
+  ],
+  "expected": [
+    {
+      "text": "31. Juli 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Seerose Gastronomie AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Meisterschwanden",
+      "type": "CITY"
+    },
+    {
+      "text": "Darko Stojcevski",
+      "type": "PERSON"
+    },
+    {
+      "text": "1. April 2022",
+      "type": "DATE"
+    },
+    {
+      "text": "Ruth Eichenberger",
+      "type": "PERSON"
+    },
+    {
+      "text": "r.eichenberger@example-seerose.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "8. August 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Eichenberger",
+      "type": "PERSON"
+    },
+    {
+      "text": "Februar 2024",
+      "type": "DATE"
+    },
+    {
+      "text": "1.2.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Noah Meier",
+      "type": "PERSON"
+    },
+    {
+      "text": "Elif Demir",
+      "type": "PERSON"
+    },
+    {
+      "text": "Gerber",
+      "type": "PERSON"
+    },
+    {
+      "text": "Spital Muri",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "076 512 77 30",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 34,
+        "end": 47,
+        "text": "31. Juli 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 69,
+        "end": 91,
+        "text": "Seerose Gastronomie AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 93,
+        "end": 109,
+        "text": "Meisterschwanden",
+        "type": "CITY"
+      },
+      {
+        "start": 117,
+        "end": 133,
+        "text": "Darko Stojcevski",
+        "type": "PERSON"
+      },
+      {
+        "start": 142,
+        "end": 155,
+        "text": "1. April 2022",
+        "type": "DATE"
+      },
+      {
+        "start": 160,
+        "end": 173,
+        "text": "31. Juli 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 338,
+        "end": 355,
+        "text": "Ruth Eichenberger",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 5,
+        "end": 21,
+        "text": "Darko Stojcevski",
+        "type": "PERSON"
+      },
+      {
+        "start": 26,
+        "end": 59,
+        "text": "r.eichenberger@example-seerose.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 67,
+        "end": 81,
+        "text": "8. August 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 101,
+        "end": 113,
+        "text": "Eichenberger",
+        "type": "PERSON"
+      },
+      {
+        "start": 128,
+        "end": 140,
+        "text": "Februar 2024",
+        "type": "DATE"
+      },
+      {
+        "start": 202,
+        "end": 210,
+        "text": "1.2.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 266,
+        "end": 276,
+        "text": "Noah Meier",
+        "type": "PERSON"
+      },
+      {
+        "start": 281,
+        "end": 291,
+        "text": "Elif Demir",
+        "type": "PERSON"
+      },
+      {
+        "start": 337,
+        "end": 343,
+        "text": "Gerber",
+        "type": "PERSON"
+      },
+      {
+        "start": 465,
+        "end": 476,
+        "text": "Spital Muri",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 498,
+        "end": 514,
+        "text": "Darko Stojcevski",
+        "type": "PERSON"
+      },
+      {
+        "start": 515,
+        "end": 528,
+        "text": "076 512 77 30",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

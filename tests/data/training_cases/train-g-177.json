@@ -1,0 +1,97 @@
+{
+  "name": "train-g-177",
+  "description": "SMS between a dispatcher and a taxi driver in Luzern about a deposit not returned, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "Ahmad: Herr Bättig, ich habe Taxi am Montag zurückgebracht. Wann bekomme ich Depot Fr. 1'000 zurück?\nBättig: Es fehlt der Schlüssel für die Kasse und Kratzer hinten. Ich rechne ab.\nAhmad: Schlüssel habe ich Frau Kiser gegeben. Kratzer war schon, ich habe Foto vom 2. Juni.\nBättig: Ich schaue. Bis Ende Monat.\nAhmad: Bitte schriftlich. Ahmad Al-Khatib"
+  ],
+  "expected": [
+    {
+      "text": "Ahmad",
+      "type": "PERSON"
+    },
+    {
+      "text": "Bättig",
+      "type": "PERSON"
+    },
+    {
+      "text": "Fr. 1'000",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Kiser",
+      "type": "PERSON"
+    },
+    {
+      "text": "2. Juni",
+      "type": "DATE"
+    },
+    {
+      "text": "Ahmad Al-Khatib",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 5,
+        "text": "Ahmad",
+        "type": "PERSON"
+      },
+      {
+        "start": 12,
+        "end": 18,
+        "text": "Bättig",
+        "type": "PERSON"
+      },
+      {
+        "start": 83,
+        "end": 92,
+        "text": "Fr. 1'000",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 101,
+        "end": 107,
+        "text": "Bättig",
+        "type": "PERSON"
+      },
+      {
+        "start": 181,
+        "end": 186,
+        "text": "Ahmad",
+        "type": "PERSON"
+      },
+      {
+        "start": 212,
+        "end": 217,
+        "text": "Kiser",
+        "type": "PERSON"
+      },
+      {
+        "start": 264,
+        "end": 271,
+        "text": "2. Juni",
+        "type": "DATE"
+      },
+      {
+        "start": 273,
+        "end": 279,
+        "text": "Bättig",
+        "type": "PERSON"
+      },
+      {
+        "start": 309,
+        "end": 314,
+        "text": "Ahmad",
+        "type": "PERSON"
+      },
+      {
+        "start": 335,
+        "end": 350,
+        "text": "Ahmad Al-Khatib",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

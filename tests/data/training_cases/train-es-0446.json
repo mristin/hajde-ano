@@ -1,0 +1,73 @@
+{
+  "name": "train-es-0446",
+  "description": "SMS reminder from a migration office appointment service, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Recordatorio: Sr. Harold Quiñónez, su cita para datos biométricos en el Migrationsamt Basel-Stadt es el 14.01.2026 a las 10:20, Spiegelgasse 6. Traiga pasaporte y CHF 22.– en efectivo. Ref. BS-BIO-778104."
+  ],
+  "expected": [
+    {
+      "text": "Harold Quiñónez",
+      "type": "PERSON"
+    },
+    {
+      "text": "Migrationsamt Basel-Stadt",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "14.01.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Spiegelgasse 6",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "CHF 22.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "BS-BIO-778104",
+      "type": "CASE_NUMBER"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 18,
+        "end": 33,
+        "text": "Harold Quiñónez",
+        "type": "PERSON"
+      },
+      {
+        "start": 72,
+        "end": 97,
+        "text": "Migrationsamt Basel-Stadt",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 104,
+        "end": 114,
+        "text": "14.01.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 128,
+        "end": 142,
+        "text": "Spiegelgasse 6",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 163,
+        "end": 171,
+        "text": "CHF 22.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 190,
+        "end": 203,
+        "text": "BS-BIO-778104",
+        "type": "CASE_NUMBER"
+      }
+    ]
+  ]
+}

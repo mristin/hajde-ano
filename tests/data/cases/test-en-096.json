@@ -1,0 +1,92 @@
+{
+  "name": "test-en-096",
+  "description": "SMS of expat employers cancelling household cleaning over the holidays and the cleaner's reply about pay, two documents, English, Reinigung. Written by hand, all data is fictional.",
+  "documents": [
+    "Hi Luzia, sorry but we're away 22.12. to 5.1., so no cleaning those weeks. We'll pay you when we're back. Keys with the neighbour, Mrs Odermatt. Merry Xmas! – Hannelore & Piet",
+    "Hi, thank you. But my contract says I'm paid also when you are away, it is CHF 300 for the 2 weeks. Can you please pay on time like always? Luzia"
+  ],
+  "expected": [
+    {
+      "text": "Luzia",
+      "type": "PERSON"
+    },
+    {
+      "text": "22.12.",
+      "type": "DATE"
+    },
+    {
+      "text": "5.1.",
+      "type": "DATE"
+    },
+    {
+      "text": "Odermatt",
+      "type": "PERSON"
+    },
+    {
+      "text": "Hannelore",
+      "type": "PERSON"
+    },
+    {
+      "text": "Piet",
+      "type": "PERSON"
+    },
+    {
+      "text": "CHF 300",
+      "type": "AMOUNT"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 3,
+        "end": 8,
+        "text": "Luzia",
+        "type": "PERSON"
+      },
+      {
+        "start": 31,
+        "end": 37,
+        "text": "22.12.",
+        "type": "DATE"
+      },
+      {
+        "start": 41,
+        "end": 45,
+        "text": "5.1.",
+        "type": "DATE"
+      },
+      {
+        "start": 135,
+        "end": 143,
+        "text": "Odermatt",
+        "type": "PERSON"
+      },
+      {
+        "start": 159,
+        "end": 168,
+        "text": "Hannelore",
+        "type": "PERSON"
+      },
+      {
+        "start": 171,
+        "end": 175,
+        "text": "Piet",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 75,
+        "end": 82,
+        "text": "CHF 300",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 140,
+        "end": 145,
+        "text": "Luzia",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "name": "train-en-0212",
+  "description": "Family of hotel employees, son's illness, mother denied unpaid leave, Gastro, English chat, family. Written by hand, all data is fictional.",
+  "documents": [
+    "Chat with Unia hotline, 22/11/2025\n\nUser: good afternoon, I write for the Macaraeg family. My mother Imelda and my father both work at Hotel Bellevue Brunnen, she in laundry he in kitchen. My little brother is in hospital in Schwyz since tuesday. Mother asked for some days off to be with him but the housekeeping manager Mrs Inderbitzin said no, and if she stays home it is 'unexcused absence'.\nAgent: I'm sorry to hear that. Parents have a right to up to 3 days paid leave per case to care for a sick child, and for a seriously ill child there is a special care leave of up to 14 weeks paid via the Ausgleichskasse. How old is your brother?\nUser: 9\nAgent: Then your mother can ask for this. Please give us her phone number so our colleague can call her.\nUser: 079 551 24 70, she speaks english and tagalog"
+  ],
+  "expected": [
+    {
+      "text": "22/11/2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Macaraeg",
+      "type": "FAMILY"
+    },
+    {
+      "text": "Imelda",
+      "type": "PERSON"
+    },
+    {
+      "text": "Hotel Bellevue Brunnen",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Schwyz",
+      "type": "CITY"
+    },
+    {
+      "text": "Inderbitzin",
+      "type": "PERSON"
+    },
+    {
+      "text": "079 551 24 70",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 24,
+        "end": 34,
+        "text": "22/11/2025",
+        "type": "DATE"
+      },
+      {
+        "start": 74,
+        "end": 82,
+        "text": "Macaraeg",
+        "type": "FAMILY"
+      },
+      {
+        "start": 101,
+        "end": 107,
+        "text": "Imelda",
+        "type": "PERSON"
+      },
+      {
+        "start": 135,
+        "end": 157,
+        "text": "Hotel Bellevue Brunnen",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 225,
+        "end": 231,
+        "text": "Schwyz",
+        "type": "CITY"
+      },
+      {
+        "start": 326,
+        "end": 337,
+        "text": "Inderbitzin",
+        "type": "PERSON"
+      },
+      {
+        "start": 762,
+        "end": 775,
+        "text": "079 551 24 70",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,158 @@
+{
+  "name": "train-h-169",
+  "description": "Two documents: certificate request by a Filipino cleaner and evasive employer reply, retail cleaning in Aargau, Reinigung. Written by hand, all data is fictional.",
+  "documents": [
+    "Zofingen, 7. Januar 2026\n\nSehr geehrter Herr Lüscher\n\nIch habe vom 15. März 2021 bis 30. November 2025 bei der Firma Sauberwerk Wiggertal AG gearbeitet, zuletzt als Vorarbeiterin für die Reinigung der Läden im Einkaufszentrum Rothrist. Bis heute habe ich kein Arbeitszeugnis erhalten, obwohl ich zweimal telefonisch gefragt habe.\n\nIch bitte Sie, mir bis 31. Januar 2026 ein vollständiges Arbeitszeugnis zuzustellen.\n\nFreundliche Grüsse\nRowena Macaraeg Bautista\nHintere Hauptgasse 6, 4800 Zofingen",
+    "Grüezi Frau Bautista\n\nIhr Zeugnis ist in Bearbeitung. Wegen Personalengpass in der Administration kann es noch etwas dauern. Eine Arbeitsbestätigung können wir sofort schicken.\n\nGruss\nMartin Lüscher\nSauberwerk Wiggertal AG"
+  ],
+  "expected": [
+    {
+      "text": "Zofingen",
+      "type": "CITY"
+    },
+    {
+      "text": "7. Januar 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Lüscher",
+      "type": "PERSON"
+    },
+    {
+      "text": "15. März 2021",
+      "type": "DATE"
+    },
+    {
+      "text": "30. November 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Sauberwerk Wiggertal AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Rothrist",
+      "type": "CITY"
+    },
+    {
+      "text": "31. Januar 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Rowena Macaraeg Bautista",
+      "type": "PERSON"
+    },
+    {
+      "text": "Hintere Hauptgasse 6",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "4800",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Bautista",
+      "type": "PERSON"
+    },
+    {
+      "text": "Martin Lüscher",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 8,
+        "text": "Zofingen",
+        "type": "CITY"
+      },
+      {
+        "start": 10,
+        "end": 24,
+        "text": "7. Januar 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 45,
+        "end": 52,
+        "text": "Lüscher",
+        "type": "PERSON"
+      },
+      {
+        "start": 67,
+        "end": 80,
+        "text": "15. März 2021",
+        "type": "DATE"
+      },
+      {
+        "start": 85,
+        "end": 102,
+        "text": "30. November 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 117,
+        "end": 140,
+        "text": "Sauberwerk Wiggertal AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 226,
+        "end": 234,
+        "text": "Rothrist",
+        "type": "CITY"
+      },
+      {
+        "start": 354,
+        "end": 369,
+        "text": "31. Januar 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 436,
+        "end": 460,
+        "text": "Rowena Macaraeg Bautista",
+        "type": "PERSON"
+      },
+      {
+        "start": 461,
+        "end": 481,
+        "text": "Hintere Hauptgasse 6",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 483,
+        "end": 487,
+        "text": "4800",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 488,
+        "end": 496,
+        "text": "Zofingen",
+        "type": "CITY"
+      }
+    ],
+    [
+      {
+        "start": 12,
+        "end": 20,
+        "text": "Bautista",
+        "type": "PERSON"
+      },
+      {
+        "start": 184,
+        "end": 198,
+        "text": "Martin Lüscher",
+        "type": "PERSON"
+      },
+      {
+        "start": 199,
+        "end": 222,
+        "text": "Sauberwerk Wiggertal AG",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

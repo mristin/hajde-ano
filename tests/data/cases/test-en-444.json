@@ -1,0 +1,188 @@
+{
+  "name": "test-en-444",
+  "description": "Employer and agency blame each other for unpaid Suva premium after accident, two English letters, construction cleaning. Written by hand, all data is fictional.",
+  "documents": [
+    "Dear Mr Rasmussen,\n\nOur member Mr Ikechukwu Nnamdi was injured on 2 July 2025 while cleaning windows at the new school building in Wädenswil. He was placed by your agency, Nordic Workforce Switzerland GmbH, with Fensterglanz Zimmerberg AG. Suva has informed him that it cannot pay any daily allowance because no accident report has been filed by the employer.\n\nAs the employer under staff leasing law, you must file the report without delay. Please confirm by 25 July 2025.\n\nKind regards\nNina Zollinger, Unia Zürich-Schaffhausen",
+    "Dear Ms Zollinger,\n\nThe client company, Fensterglanz Zimmerberg AG, never told us about an accident. We heard about it from Mr Nnamdi only on 18 July. We filed the report today, 21 July 2025, Suva claim no. 34.11920.25.2.\n\nBest regards\nHenrik Rasmussen"
+  ],
+  "expected": [
+    {
+      "text": "Rasmussen",
+      "type": "PERSON"
+    },
+    {
+      "text": "Ikechukwu Nnamdi",
+      "type": "PERSON"
+    },
+    {
+      "text": "2 July 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Wädenswil",
+      "type": "CITY"
+    },
+    {
+      "text": "Nordic Workforce Switzerland GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Fensterglanz Zimmerberg AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Suva",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "25 July 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Nina Zollinger",
+      "type": "PERSON"
+    },
+    {
+      "text": "Unia Zürich-Schaffhausen",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Zollinger",
+      "type": "PERSON"
+    },
+    {
+      "text": "Nnamdi",
+      "type": "PERSON"
+    },
+    {
+      "text": "18 July",
+      "type": "DATE"
+    },
+    {
+      "text": "21 July 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "34.11920.25.2",
+      "type": "CASE_NUMBER"
+    },
+    {
+      "text": "Henrik Rasmussen",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 8,
+        "end": 17,
+        "text": "Rasmussen",
+        "type": "PERSON"
+      },
+      {
+        "start": 34,
+        "end": 50,
+        "text": "Ikechukwu Nnamdi",
+        "type": "PERSON"
+      },
+      {
+        "start": 66,
+        "end": 77,
+        "text": "2 July 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 131,
+        "end": 140,
+        "text": "Wädenswil",
+        "type": "CITY"
+      },
+      {
+        "start": 172,
+        "end": 205,
+        "text": "Nordic Workforce Switzerland GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 212,
+        "end": 238,
+        "text": "Fensterglanz Zimmerberg AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 240,
+        "end": 244,
+        "text": "Suva",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 460,
+        "end": 472,
+        "text": "25 July 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 488,
+        "end": 502,
+        "text": "Nina Zollinger",
+        "type": "PERSON"
+      },
+      {
+        "start": 504,
+        "end": 528,
+        "text": "Unia Zürich-Schaffhausen",
+        "type": "ORGANIZATION"
+      }
+    ],
+    [
+      {
+        "start": 8,
+        "end": 17,
+        "text": "Zollinger",
+        "type": "PERSON"
+      },
+      {
+        "start": 40,
+        "end": 66,
+        "text": "Fensterglanz Zimmerberg AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 127,
+        "end": 133,
+        "text": "Nnamdi",
+        "type": "PERSON"
+      },
+      {
+        "start": 142,
+        "end": 149,
+        "text": "18 July",
+        "type": "DATE"
+      },
+      {
+        "start": 178,
+        "end": 190,
+        "text": "21 July 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 192,
+        "end": 196,
+        "text": "Suva",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 207,
+        "end": 220,
+        "text": "34.11920.25.2",
+        "type": "CASE_NUMBER"
+      },
+      {
+        "start": 236,
+        "end": 252,
+        "text": "Henrik Rasmussen",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

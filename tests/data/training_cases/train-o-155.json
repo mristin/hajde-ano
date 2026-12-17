@@ -1,0 +1,53 @@
+{
+  "name": "train-o-155",
+  "description": "Short SMS from a dishwasher about a missing payslip, French. Written by hand, all data is fictional.",
+  "documents": [
+    "Bonjour M. Rochat c'est Kidane. Toujours pas reçu fiche de salaire octobre ni l'argent. Le patron du Café des Halles dit la banque est lente. On est le 12.11. Je fais quoi?"
+  ],
+  "expected": [
+    {
+      "text": "Rochat",
+      "type": "PERSON"
+    },
+    {
+      "text": "Kidane",
+      "type": "PERSON"
+    },
+    {
+      "text": "Café des Halles",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "12.11.",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 11,
+        "end": 17,
+        "text": "Rochat",
+        "type": "PERSON"
+      },
+      {
+        "start": 24,
+        "end": 30,
+        "text": "Kidane",
+        "type": "PERSON"
+      },
+      {
+        "start": 101,
+        "end": 116,
+        "text": "Café des Halles",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 152,
+        "end": 158,
+        "text": "12.11.",
+        "type": "DATE"
+      }
+    ]
+  ]
+}

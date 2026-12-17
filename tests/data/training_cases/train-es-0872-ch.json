@@ -1,0 +1,122 @@
+{
+  "name": "train-es-0872-ch",
+  "description": "Lift attendant asks about his winter contract being shortened because of lack of snow, short e-mail with answer, ski resort, Spanish. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "Hola Sr. Bianchi, la empresa Sportbahnen Wildstrubel AG me escribió el 08.01.2025 que mi contrato de temporada termina antes, el 15 de febrero y no el 13 de abril, porque no hay nieve. ¿Pueden hacer eso? Gracias, Oscar Leiva Saavedra",
+    "Estimado Sr. Leiva: si su contrato es de duración determinada hasta el 13 de abril, la empresa no puede acortarlo unilateralmente. Tiene derecho al salario hasta esa fecha (unos CHF 9'600.–) aunque no haya trabajo. Venga con el contrato a Syna Brig el martes. Saludos, Fabrizio Bianchi"
+  ],
+  "expected": [
+    {
+      "text": "Bianchi",
+      "type": "PERSON"
+    },
+    {
+      "text": "Sportbahnen Wildstrubel AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "08.01.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "15 de febrero",
+      "type": "DATE"
+    },
+    {
+      "text": "13 de abril",
+      "type": "DATE"
+    },
+    {
+      "text": "Oscar Leiva Saavedra",
+      "type": "PERSON"
+    },
+    {
+      "text": "Leiva",
+      "type": "PERSON"
+    },
+    {
+      "text": "CHF 9'600.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Syna Brig",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Fabrizio Bianchi",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 9,
+        "end": 16,
+        "text": "Bianchi",
+        "type": "PERSON"
+      },
+      {
+        "start": 29,
+        "end": 55,
+        "text": "Sportbahnen Wildstrubel AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 71,
+        "end": 81,
+        "text": "08.01.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 129,
+        "end": 142,
+        "text": "15 de febrero",
+        "type": "DATE"
+      },
+      {
+        "start": 151,
+        "end": 162,
+        "text": "13 de abril",
+        "type": "DATE"
+      },
+      {
+        "start": 213,
+        "end": 233,
+        "text": "Oscar Leiva Saavedra",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 13,
+        "end": 18,
+        "text": "Leiva",
+        "type": "PERSON"
+      },
+      {
+        "start": 71,
+        "end": 82,
+        "text": "13 de abril",
+        "type": "DATE"
+      },
+      {
+        "start": 178,
+        "end": 189,
+        "text": "CHF 9'600.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 239,
+        "end": 248,
+        "text": "Syna Brig",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 269,
+        "end": 285,
+        "text": "Fabrizio Bianchi",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

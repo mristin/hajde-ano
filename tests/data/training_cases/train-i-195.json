@@ -1,0 +1,53 @@
+{
+  "name": "train-i-195",
+  "description": "Very short SMS from Albanian-speaking temp worker to counsellor about missing payslip, Reinigung. Written by hand, all data is fictional.",
+  "documents": [
+    "Pershendetje Zonja Bühler, jam Arta Hoxhaj. Agentur Primeflex hat noch kein Lohn gezahlt für Januar, 3 Wochen im Spital in Uster putzen. Was soll ich machen? Faleminderit"
+  ],
+  "expected": [
+    {
+      "text": "Bühler",
+      "type": "PERSON"
+    },
+    {
+      "text": "Arta Hoxhaj",
+      "type": "PERSON"
+    },
+    {
+      "text": "Primeflex",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Uster",
+      "type": "CITY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 19,
+        "end": 25,
+        "text": "Bühler",
+        "type": "PERSON"
+      },
+      {
+        "start": 31,
+        "end": 42,
+        "text": "Arta Hoxhaj",
+        "type": "PERSON"
+      },
+      {
+        "start": 52,
+        "end": 61,
+        "text": "Primeflex",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 123,
+        "end": 128,
+        "text": "Uster",
+        "type": "CITY"
+      }
+    ]
+  ]
+}

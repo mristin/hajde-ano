@@ -1,0 +1,83 @@
+{
+  "name": "train-d-063",
+  "description": "Card tips kept by the bar manager, two sentences, Gastro, Lausanne. Written by hand, all data is fictional.",
+  "documents": [
+    "Les serveurs du Bar Le Flon Rouge, à Lausanne, ne voient plus les pourboires payés par carte depuis janvier 2025: le gérant, M. Yves Rossier, les garde « pour les frais de terminal ». M. Yacine Merabet, algérien, estime avoir perdu environ CHF 1'100.– en trois mois."
+  ],
+  "expected": [
+    {
+      "text": "Bar Le Flon Rouge",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Lausanne",
+      "type": "CITY"
+    },
+    {
+      "text": "janvier 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Yves Rossier",
+      "type": "PERSON"
+    },
+    {
+      "text": "Yacine Merabet",
+      "type": "PERSON"
+    },
+    {
+      "text": "algérien",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "CHF 1'100.–",
+      "type": "AMOUNT"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 16,
+        "end": 33,
+        "text": "Bar Le Flon Rouge",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 37,
+        "end": 45,
+        "text": "Lausanne",
+        "type": "CITY"
+      },
+      {
+        "start": 100,
+        "end": 112,
+        "text": "janvier 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 128,
+        "end": 140,
+        "text": "Yves Rossier",
+        "type": "PERSON"
+      },
+      {
+        "start": 187,
+        "end": 201,
+        "text": "Yacine Merabet",
+        "type": "PERSON"
+      },
+      {
+        "start": 203,
+        "end": 211,
+        "text": "algérien",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 240,
+        "end": 251,
+        "text": "CHF 1'100.–",
+        "type": "AMOUNT"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "name": "train-en-0829",
+  "description": "Undeclared cleaner, employer refuses to pay last month and denies employment, two documents, private household, English. Written by hand, all data is fictional.",
+  "documents": [
+    "Dear Mr Lüthi,\n\nI cleaned your house in Herrliberg every Wednesday and Friday from April 2023 until 15 November 2024, 5 hours each time, for CHF 30 per hour. For October and November you did not pay me, this is CHF 1,800. I have photos of the keys and messages from your wife about the work.\n\nPlease pay to my account CH72 0839 0034 9915 2001 6 within 10 days.\n\nRegards,\nVasantha Rajendran",
+    "Ms Rajendran,\n\nYou were never employed by us. You helped occasionally as a favour and were paid generously. I will not pay anything, and if you continue to contact my wife I will consult my lawyer.\n\nM. Lüthi"
+  ],
+  "expected": [
+    {
+      "text": "Lüthi",
+      "type": "PERSON"
+    },
+    {
+      "text": "Herrliberg",
+      "type": "CITY"
+    },
+    {
+      "text": "April 2023",
+      "type": "DATE"
+    },
+    {
+      "text": "15 November 2024",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 30",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 1,800",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CH72 0839 0034 9915 2001 6",
+      "type": "IBAN"
+    },
+    {
+      "text": "Vasantha Rajendran",
+      "type": "PERSON"
+    },
+    {
+      "text": "Rajendran",
+      "type": "PERSON"
+    },
+    {
+      "text": "M. Lüthi",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 8,
+        "end": 13,
+        "text": "Lüthi",
+        "type": "PERSON"
+      },
+      {
+        "start": 40,
+        "end": 50,
+        "text": "Herrliberg",
+        "type": "CITY"
+      },
+      {
+        "start": 83,
+        "end": 93,
+        "text": "April 2023",
+        "type": "DATE"
+      },
+      {
+        "start": 100,
+        "end": 116,
+        "text": "15 November 2024",
+        "type": "DATE"
+      },
+      {
+        "start": 141,
+        "end": 147,
+        "text": "CHF 30",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 211,
+        "end": 220,
+        "text": "CHF 1,800",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 318,
+        "end": 344,
+        "text": "CH72 0839 0034 9915 2001 6",
+        "type": "IBAN"
+      },
+      {
+        "start": 371,
+        "end": 389,
+        "text": "Vasantha Rajendran",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 3,
+        "end": 12,
+        "text": "Rajendran",
+        "type": "PERSON"
+      },
+      {
+        "start": 199,
+        "end": 207,
+        "text": "M. Lüthi",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

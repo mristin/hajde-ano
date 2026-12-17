@@ -1,0 +1,103 @@
+{
+  "name": "train-en-0437",
+  "description": "SMS exchange with an agency recruiter about a night shift and pay, Logistik, English. Written by hand, all data is fictional.",
+  "documents": [
+    "Recruiter (Jana, Workforce Plus Dietikon): Hi Tendai, can you do night shift tmrw 22:00-06:00 at the hub in Spreitenbach? CHF 26/h\nTendai: night supplement included?\nJana: its included in the 26\nTendai: last time you said same and then payslip showed 23.40 + nothing\nJana: i will check w/ payroll, pls confirm by 4pm\nTendai: ok but i want it in writing by mail: tendai.moyo.zw@outlook.com"
+  ],
+  "expected": [
+    {
+      "text": "Jana",
+      "type": "PERSON"
+    },
+    {
+      "text": "Workforce Plus Dietikon",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Tendai",
+      "type": "PERSON"
+    },
+    {
+      "text": "Spreitenbach",
+      "type": "CITY"
+    },
+    {
+      "text": "CHF 26",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "tendai.moyo.zw@outlook.com",
+      "type": "EMAIL"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 11,
+        "end": 15,
+        "text": "Jana",
+        "type": "PERSON"
+      },
+      {
+        "start": 17,
+        "end": 40,
+        "text": "Workforce Plus Dietikon",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 46,
+        "end": 52,
+        "text": "Tendai",
+        "type": "PERSON"
+      },
+      {
+        "start": 108,
+        "end": 120,
+        "text": "Spreitenbach",
+        "type": "CITY"
+      },
+      {
+        "start": 122,
+        "end": 128,
+        "text": "CHF 26",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 131,
+        "end": 137,
+        "text": "Tendai",
+        "type": "PERSON"
+      },
+      {
+        "start": 166,
+        "end": 170,
+        "text": "Jana",
+        "type": "PERSON"
+      },
+      {
+        "start": 195,
+        "end": 201,
+        "text": "Tendai",
+        "type": "PERSON"
+      },
+      {
+        "start": 267,
+        "end": 271,
+        "text": "Jana",
+        "type": "PERSON"
+      },
+      {
+        "start": 317,
+        "end": 323,
+        "text": "Tendai",
+        "type": "PERSON"
+      },
+      {
+        "start": 362,
+        "end": 388,
+        "text": "tendai.moyo.zw@outlook.com",
+        "type": "EMAIL"
+      }
+    ]
+  ]
+}

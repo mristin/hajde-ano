@@ -1,0 +1,204 @@
+{
+  "name": "train-i-188",
+  "description": "Unemployment fund letter questioning a temp worker's claim after assignment ended, and counsellor note, Reinigung. Written by hand, all data is fictional.",
+  "documents": [
+    "Arbeitslosenkasse des Kantons Bern\nLagerhausweg 10, 3018 Bern\n\nFrau\nThushanthi Ganeshalingam\nSchwarzenburgstrasse 52\n3007 Bern\n\nBern, 28.01.2026\nVersicherten-Nr. 756.2287.6643.18\n\nSehr geehrte Frau Ganeshalingam\n\nIhre Arbeitgeberin, die Mittelland Temporärdienste AG, gibt an, Sie hätten einen Folgeeinsatz bei der Klarwerk Gebäudepflege AG abgelehnt. Bitte nehmen Sie bis 11.02.2026 dazu Stellung. Andernfalls prüfen wir eine Einstellung in der Anspruchsberechtigung.\n\nFreundliche Grüsse\nSachbearbeitung, B. Ammann",
+    "Notiz Beratung, 02.02.2026: Folgeeinsatz war Nachtarbeit in Biel, 1 Std. Weg, Frau Ganeshalingam hat zwei Kinder unter 6, das hat sie der Agentur per Mail am 19.01. erklärt. Stellungnahme mit Mail als Beilage vorbereitet."
+  ],
+  "expected": [
+    {
+      "text": "Arbeitslosenkasse des Kantons Bern",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "Lagerhausweg 10",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "3018",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Bern",
+      "type": "CITY"
+    },
+    {
+      "text": "Thushanthi Ganeshalingam",
+      "type": "PERSON"
+    },
+    {
+      "text": "Schwarzenburgstrasse 52",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "3007",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "28.01.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "756.2287.6643.18",
+      "type": "SOCIAL_SECURITY_NUMBER"
+    },
+    {
+      "text": "Ganeshalingam",
+      "type": "PERSON"
+    },
+    {
+      "text": "Mittelland Temporärdienste AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Klarwerk Gebäudepflege AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "11.02.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "B. Ammann",
+      "type": "PERSON"
+    },
+    {
+      "text": "02.02.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Biel",
+      "type": "CITY"
+    },
+    {
+      "text": "19.01.",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 34,
+        "text": "Arbeitslosenkasse des Kantons Bern",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 35,
+        "end": 50,
+        "text": "Lagerhausweg 10",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 52,
+        "end": 56,
+        "text": "3018",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 57,
+        "end": 61,
+        "text": "Bern",
+        "type": "CITY"
+      },
+      {
+        "start": 68,
+        "end": 92,
+        "text": "Thushanthi Ganeshalingam",
+        "type": "PERSON"
+      },
+      {
+        "start": 93,
+        "end": 116,
+        "text": "Schwarzenburgstrasse 52",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 117,
+        "end": 121,
+        "text": "3007",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 122,
+        "end": 126,
+        "text": "Bern",
+        "type": "CITY"
+      },
+      {
+        "start": 128,
+        "end": 132,
+        "text": "Bern",
+        "type": "CITY"
+      },
+      {
+        "start": 134,
+        "end": 144,
+        "text": "28.01.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 162,
+        "end": 178,
+        "text": "756.2287.6643.18",
+        "type": "SOCIAL_SECURITY_NUMBER"
+      },
+      {
+        "start": 198,
+        "end": 211,
+        "text": "Ganeshalingam",
+        "type": "PERSON"
+      },
+      {
+        "start": 237,
+        "end": 266,
+        "text": "Mittelland Temporärdienste AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 315,
+        "end": 340,
+        "text": "Klarwerk Gebäudepflege AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 373,
+        "end": 383,
+        "text": "11.02.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 506,
+        "end": 515,
+        "text": "B. Ammann",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 16,
+        "end": 26,
+        "text": "02.02.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 60,
+        "end": 64,
+        "text": "Biel",
+        "type": "CITY"
+      },
+      {
+        "start": 83,
+        "end": 96,
+        "text": "Ganeshalingam",
+        "type": "PERSON"
+      },
+      {
+        "start": 158,
+        "end": 164,
+        "text": "19.01.",
+        "type": "DATE"
+      }
+    ]
+  ]
+}

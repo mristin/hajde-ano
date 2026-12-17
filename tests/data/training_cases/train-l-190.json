@@ -1,0 +1,123 @@
+{
+  "name": "train-l-190",
+  "description": "Bulgarian cleaner, wage paid to boyfriend's account, file note. Written by hand, all data is fictional.",
+  "documents": [
+    "Aktennotiz 14.04.2025 / Fall AN250388\n\nFrau Radostina Velichkova (bulgarisch, Ausweis L) putzt seit Januar bei Herrn Urs Gisiger in Solothurn, Hauptgasse 51. Der Lohn wird nicht ihr, sondern auf ein Konto ihres früheren Partners überwiesen (IBAN CH93 0483 5098 7766 1000 2), weil sie bei der Anstellung noch kein eigenes Konto hatte. Seit der Trennung erhält sie kein Geld mehr. Ausstehend: CHF 1'860.–.\n\nHerr Gisiger war am Telefon kooperativ und überweist ab Mai auf ihr neues Konto bei der Baloise Bank. Die ausstehenden Beträge muss sie beim Ex-Partner zurückfordern; ev. Betreibung."
+  ],
+  "expected": [
+    {
+      "text": "14.04.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "AN250388",
+      "type": "CASE_NUMBER"
+    },
+    {
+      "text": "Radostina Velichkova",
+      "type": "PERSON"
+    },
+    {
+      "text": "bulgarisch",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Urs Gisiger",
+      "type": "PERSON"
+    },
+    {
+      "text": "Solothurn",
+      "type": "CITY"
+    },
+    {
+      "text": "Hauptgasse 51",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "CH93 0483 5098 7766 1000 2",
+      "type": "IBAN"
+    },
+    {
+      "text": "CHF 1'860.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Gisiger",
+      "type": "PERSON"
+    },
+    {
+      "text": "Baloise Bank",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 11,
+        "end": 21,
+        "text": "14.04.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 29,
+        "end": 37,
+        "text": "AN250388",
+        "type": "CASE_NUMBER"
+      },
+      {
+        "start": 44,
+        "end": 64,
+        "text": "Radostina Velichkova",
+        "type": "PERSON"
+      },
+      {
+        "start": 66,
+        "end": 76,
+        "text": "bulgarisch",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 117,
+        "end": 128,
+        "text": "Urs Gisiger",
+        "type": "PERSON"
+      },
+      {
+        "start": 132,
+        "end": 141,
+        "text": "Solothurn",
+        "type": "CITY"
+      },
+      {
+        "start": 143,
+        "end": 156,
+        "text": "Hauptgasse 51",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 246,
+        "end": 272,
+        "text": "CH93 0483 5098 7766 1000 2",
+        "type": "IBAN"
+      },
+      {
+        "start": 391,
+        "end": 402,
+        "text": "CHF 1'860.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 410,
+        "end": 417,
+        "text": "Gisiger",
+        "type": "PERSON"
+      },
+      {
+        "start": 493,
+        "end": 505,
+        "text": "Baloise Bank",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

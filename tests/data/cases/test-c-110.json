@@ -1,0 +1,156 @@
+{
+  "name": "test-c-110",
+  "description": "Guaranteed hours cancelled at short notice and not paid, hotel cleaning, Reinigung, Engelberg. Written by hand, all data is fictional.",
+  "documents": [
+    "[02.02.26 06:10] Disposition Glanzalp: Morgen. Einsatz Hotel heute gestrichen, Gäste-Absage. Du hast frei.\n[02.02.26 06:12] Ruth: ok pero se paga? ich bin schon im bus\n[02.02.26 06:30] Disposition Glanzalp: Nur gearbeitete Stunden werden bezahlt.\n[02.02.26 06:31] Ruth: esto es la 4. vez en enero!!",
+    "Notiz, 5.2.2026: Ruth Esther Mercedes Paulino, dominikanische Staatsangehörige, Stundenlohn bei der Glanzalp Reinigungen GmbH in Engelberg. Vertraglich sind 32 Stunden pro Woche garantiert. Im Januar 2026 wurden vier Einsätze zu je 6 Stunden kurzfristig gestrichen. Die Arbeitgeberin trägt das Risiko der Absage: Lohn geschuldet, 24 Std. × CHF 23.60 = CHF 566.40."
+  ],
+  "expected": [
+    {
+      "text": "02.02.26",
+      "type": "DATE"
+    },
+    {
+      "text": "Glanzalp",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Ruth",
+      "type": "PERSON"
+    },
+    {
+      "text": "5.2.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Ruth Esther Mercedes Paulino",
+      "type": "PERSON"
+    },
+    {
+      "text": "dominikanische",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Glanzalp Reinigungen GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Engelberg",
+      "type": "CITY"
+    },
+    {
+      "text": "Januar 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 23.60",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 566.40",
+      "type": "AMOUNT"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 1,
+        "end": 9,
+        "text": "02.02.26",
+        "type": "DATE"
+      },
+      {
+        "start": 29,
+        "end": 37,
+        "text": "Glanzalp",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 108,
+        "end": 116,
+        "text": "02.02.26",
+        "type": "DATE"
+      },
+      {
+        "start": 124,
+        "end": 128,
+        "text": "Ruth",
+        "type": "PERSON"
+      },
+      {
+        "start": 169,
+        "end": 177,
+        "text": "02.02.26",
+        "type": "DATE"
+      },
+      {
+        "start": 197,
+        "end": 205,
+        "text": "Glanzalp",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 248,
+        "end": 256,
+        "text": "02.02.26",
+        "type": "DATE"
+      },
+      {
+        "start": 264,
+        "end": 268,
+        "text": "Ruth",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 7,
+        "end": 15,
+        "text": "5.2.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 17,
+        "end": 45,
+        "text": "Ruth Esther Mercedes Paulino",
+        "type": "PERSON"
+      },
+      {
+        "start": 47,
+        "end": 61,
+        "text": "dominikanische",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 100,
+        "end": 125,
+        "text": "Glanzalp Reinigungen GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 129,
+        "end": 138,
+        "text": "Engelberg",
+        "type": "CITY"
+      },
+      {
+        "start": 193,
+        "end": 204,
+        "text": "Januar 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 340,
+        "end": 349,
+        "text": "CHF 23.60",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 352,
+        "end": 362,
+        "text": "CHF 566.40",
+        "type": "AMOUNT"
+      }
+    ]
+  ]
+}

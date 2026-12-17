@@ -1,0 +1,112 @@
+{
+  "name": "train-en-0654",
+  "description": "SMS from landlord about unauthorised sublet, kitchen worker, English. Written by hand, all data is fictional.",
+  "documents": [
+    "From +41 79 604 18 52, 03/06/2025 18:47:\nMr Kariuki, neighbours tell me a young man lives in your room since May. Subletting without my written consent is forbidden (art. 262 CO). Either he leaves by 15/06/2025 or I terminate your lease. Regards, B. Zwahlen",
+    "Reply 03/06/2025 19:30:\nDear Mrs Zwahlen, he is my cousin Wanjiru's son, he stays 3 weeks only for his exam in Thun, he does not pay me. It is a visit, not a sublet. Sorry I did not tell you. Daniel Kariuki"
+  ],
+  "expected": [
+    {
+      "text": "+41 79 604 18 52",
+      "type": "PHONE"
+    },
+    {
+      "text": "03/06/2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Kariuki",
+      "type": "PERSON"
+    },
+    {
+      "text": "15/06/2025",
+      "type": "DATE"
+    },
+    {
+      "text": "B. Zwahlen",
+      "type": "PERSON"
+    },
+    {
+      "text": "Zwahlen",
+      "type": "PERSON"
+    },
+    {
+      "text": "Wanjiru",
+      "type": "PERSON"
+    },
+    {
+      "text": "Thun",
+      "type": "CITY"
+    },
+    {
+      "text": "Daniel Kariuki",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 5,
+        "end": 21,
+        "text": "+41 79 604 18 52",
+        "type": "PHONE"
+      },
+      {
+        "start": 23,
+        "end": 33,
+        "text": "03/06/2025",
+        "type": "DATE"
+      },
+      {
+        "start": 44,
+        "end": 51,
+        "text": "Kariuki",
+        "type": "PERSON"
+      },
+      {
+        "start": 200,
+        "end": 210,
+        "text": "15/06/2025",
+        "type": "DATE"
+      },
+      {
+        "start": 247,
+        "end": 257,
+        "text": "B. Zwahlen",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 6,
+        "end": 16,
+        "text": "03/06/2025",
+        "type": "DATE"
+      },
+      {
+        "start": 33,
+        "end": 40,
+        "text": "Zwahlen",
+        "type": "PERSON"
+      },
+      {
+        "start": 58,
+        "end": 65,
+        "text": "Wanjiru",
+        "type": "PERSON"
+      },
+      {
+        "start": 111,
+        "end": 115,
+        "text": "Thun",
+        "type": "CITY"
+      },
+      {
+        "start": 192,
+        "end": 206,
+        "text": "Daniel Kariuki",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

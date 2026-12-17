@@ -1,0 +1,53 @@
+{
+  "name": "train-a-055",
+  "description": "Cook waits months for work reference, two-sentence note, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "Reto Kägi, Koch, wartet seit seinem Austritt aus dem Restaurant Schützenhaus Bülach am 31.08.2024 auf das Arbeitszeugnis. Zweite Aufforderung an die Schützenhaus Gastro GmbH geht heute raus, Frist 14 Tage."
+  ],
+  "expected": [
+    {
+      "text": "Reto Kägi",
+      "type": "PERSON"
+    },
+    {
+      "text": "Restaurant Schützenhaus Bülach",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "31.08.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Schützenhaus Gastro GmbH",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 9,
+        "text": "Reto Kägi",
+        "type": "PERSON"
+      },
+      {
+        "start": 53,
+        "end": 83,
+        "text": "Restaurant Schützenhaus Bülach",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 87,
+        "end": 97,
+        "text": "31.08.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 149,
+        "end": 173,
+        "text": "Schützenhaus Gastro GmbH",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

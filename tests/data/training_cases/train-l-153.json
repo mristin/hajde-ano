@@ -1,0 +1,101 @@
+{
+  "name": "train-l-153",
+  "description": "WhatsApp chat between nanny and employer about unpaid overtime. Written by hand, all data is fictional.",
+  "documents": [
+    "[18.11.24, 21:47] Corinna Stähelin: Hoi Marisol, chasch du morn scho am 6i cho? Mir händ früeh Flug\n[18.11.24, 21:52] Marisol: guten abend frau stähelin. ja ich komme. aber bitte die extra stunden diese mal bezahlen, letzte monat 14 stunden nicht bezahlt\n[18.11.24, 22:05] Corinna Stähelin: Das händ mir doch bsproche, das isch mit em 13. abgolte\n[18.11.24, 22:09] Marisol: nein, 13. lohn ist andere sache. meine kollegin sagt es gibt NAV und überstunden muss man zahlen\n[18.11.24, 22:31] Corinna Stähelin: Mir redet morn. Bitte jetz nöd so es Theater."
+  ],
+  "expected": [
+    {
+      "text": "18.11.24",
+      "type": "DATE"
+    },
+    {
+      "text": "Corinna Stähelin",
+      "type": "PERSON"
+    },
+    {
+      "text": "Marisol",
+      "type": "PERSON"
+    },
+    {
+      "text": "stähelin",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 1,
+        "end": 9,
+        "text": "18.11.24",
+        "type": "DATE"
+      },
+      {
+        "start": 18,
+        "end": 34,
+        "text": "Corinna Stähelin",
+        "type": "PERSON"
+      },
+      {
+        "start": 40,
+        "end": 47,
+        "text": "Marisol",
+        "type": "PERSON"
+      },
+      {
+        "start": 101,
+        "end": 109,
+        "text": "18.11.24",
+        "type": "DATE"
+      },
+      {
+        "start": 118,
+        "end": 125,
+        "text": "Marisol",
+        "type": "PERSON"
+      },
+      {
+        "start": 144,
+        "end": 152,
+        "text": "stähelin",
+        "type": "PERSON"
+      },
+      {
+        "start": 256,
+        "end": 264,
+        "text": "18.11.24",
+        "type": "DATE"
+      },
+      {
+        "start": 273,
+        "end": 289,
+        "text": "Corinna Stähelin",
+        "type": "PERSON"
+      },
+      {
+        "start": 348,
+        "end": 356,
+        "text": "18.11.24",
+        "type": "DATE"
+      },
+      {
+        "start": 365,
+        "end": 372,
+        "text": "Marisol",
+        "type": "PERSON"
+      },
+      {
+        "start": 472,
+        "end": 480,
+        "text": "18.11.24",
+        "type": "DATE"
+      },
+      {
+        "start": 489,
+        "end": 505,
+        "text": "Corinna Stähelin",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

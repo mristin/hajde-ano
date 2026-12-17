@@ -1,0 +1,147 @@
+{
+  "name": "train-g-132",
+  "description": "German-speaking driver in Valais describes illegal deductions in a chat with a union in German, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "Chat Unia-App, 09.10.2025\n\nRoman K.: Grüezi, ich bin Chauffeur bei Rhonetal Transporte AG in Gampel. Der Chef zieht mir jeden Monat 300 Franken ab für Bussen, die gar nicht meine sind\nUnia: Guten Tag Herr K., haben Sie die Bussen schriftlich?\nRoman K.: nein, er sagt nur «Radar Leuk» und zieht ab\nUnia: Bitte bringen Sie die Lohnabrechnungen seit Januar mit. Termin Donnerstag 16.10. in Visp möglich?\nRoman K.: ja passt. Roman Kalbermatter, 079 287 40 66"
+  ],
+  "expected": [
+    {
+      "text": "09.10.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Roman K.",
+      "type": "PERSON"
+    },
+    {
+      "text": "Rhonetal Transporte AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Gampel",
+      "type": "CITY"
+    },
+    {
+      "text": "300 Franken",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Unia",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Leuk",
+      "type": "CITY"
+    },
+    {
+      "text": "16.10.",
+      "type": "DATE"
+    },
+    {
+      "text": "Visp",
+      "type": "CITY"
+    },
+    {
+      "text": "Roman Kalbermatter",
+      "type": "PERSON"
+    },
+    {
+      "text": "079 287 40 66",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 5,
+        "end": 9,
+        "text": "Unia",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 15,
+        "end": 25,
+        "text": "09.10.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 27,
+        "end": 35,
+        "text": "Roman K.",
+        "type": "PERSON"
+      },
+      {
+        "start": 67,
+        "end": 89,
+        "text": "Rhonetal Transporte AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 93,
+        "end": 99,
+        "text": "Gampel",
+        "type": "CITY"
+      },
+      {
+        "start": 132,
+        "end": 143,
+        "text": "300 Franken",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 184,
+        "end": 188,
+        "text": "Unia",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 243,
+        "end": 251,
+        "text": "Roman K.",
+        "type": "PERSON"
+      },
+      {
+        "start": 278,
+        "end": 282,
+        "text": "Leuk",
+        "type": "CITY"
+      },
+      {
+        "start": 297,
+        "end": 301,
+        "text": "Unia",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 377,
+        "end": 383,
+        "text": "16.10.",
+        "type": "DATE"
+      },
+      {
+        "start": 387,
+        "end": 391,
+        "text": "Visp",
+        "type": "CITY"
+      },
+      {
+        "start": 401,
+        "end": 409,
+        "text": "Roman K.",
+        "type": "PERSON"
+      },
+      {
+        "start": 421,
+        "end": 439,
+        "text": "Roman Kalbermatter",
+        "type": "PERSON"
+      },
+      {
+        "start": 441,
+        "end": 454,
+        "text": "079 287 40 66",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

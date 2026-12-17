@@ -1,0 +1,43 @@
+{
+  "name": "train-en-0117",
+  "description": "Very short SMS from a parcel driver about a dismissal by phone, Logistik, English. Written by hand, all data is fictional.",
+  "documents": [
+    "Mrs Gerber, Kofi here. Expresso Paket fired me on phone today, say no work from tomorrow. I am 2 years there. Can they do that?"
+  ],
+  "expected": [
+    {
+      "text": "Gerber",
+      "type": "PERSON"
+    },
+    {
+      "text": "Kofi",
+      "type": "PERSON"
+    },
+    {
+      "text": "Expresso Paket",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 4,
+        "end": 10,
+        "text": "Gerber",
+        "type": "PERSON"
+      },
+      {
+        "start": 12,
+        "end": 16,
+        "text": "Kofi",
+        "type": "PERSON"
+      },
+      {
+        "start": 23,
+        "end": 37,
+        "text": "Expresso Paket",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

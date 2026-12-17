@@ -1,0 +1,101 @@
+{
+  "name": "train-j-146",
+  "description": "Temp agency SMS ending an assignment and worker reply about night premium, broken German, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "SMS von Flexstaff Personal AG, 25.07.2025, 15:02\nLieber Mitarbeiter Nr. 40817, Ihr Einsatz bei Lagerhaus Rotkreuz endet per 25.07.2025. Lohnabrechnung folgt. Bitte Badge an Filiale Luzern zurückgeben.\n\nAntwort 25.07.2025, 19:47\nhallo ich bin Mehari Tekle, nr 40817. Ich habe immer gearbeitet nachts, Nachtzuschlag nicht auf lohnabrechnung juni. Und Ferien geld? Bitte antwort. AHV 756.9031.4478.62 falls brauchen."
+  ],
+  "expected": [
+    {
+      "text": "Flexstaff Personal AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "25.07.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "40817",
+      "type": "CUSTOMER_NUMBER"
+    },
+    {
+      "text": "Lagerhaus Rotkreuz",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Luzern",
+      "type": "CITY"
+    },
+    {
+      "text": "Mehari Tekle",
+      "type": "PERSON"
+    },
+    {
+      "text": "756.9031.4478.62",
+      "type": "SOCIAL_SECURITY_NUMBER"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 8,
+        "end": 29,
+        "text": "Flexstaff Personal AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 31,
+        "end": 41,
+        "text": "25.07.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 72,
+        "end": 77,
+        "text": "40817",
+        "type": "CUSTOMER_NUMBER"
+      },
+      {
+        "start": 95,
+        "end": 113,
+        "text": "Lagerhaus Rotkreuz",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 124,
+        "end": 134,
+        "text": "25.07.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 181,
+        "end": 187,
+        "text": "Luzern",
+        "type": "CITY"
+      },
+      {
+        "start": 210,
+        "end": 220,
+        "text": "25.07.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 242,
+        "end": 254,
+        "text": "Mehari Tekle",
+        "type": "PERSON"
+      },
+      {
+        "start": 259,
+        "end": 264,
+        "text": "40817",
+        "type": "CUSTOMER_NUMBER"
+      },
+      {
+        "start": 381,
+        "end": 397,
+        "text": "756.9031.4478.62",
+        "type": "SOCIAL_SECURITY_NUMBER"
+      }
+    ]
+  ]
+}

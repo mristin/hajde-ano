@@ -1,0 +1,63 @@
+{
+  "name": "train-es-0614",
+  "description": "Short WhatsApp from moving helper about a missing day's pay, Logistik, Spanish with Swiss German words. Written by hand, all data is fictional.",
+  "documents": [
+    "hola marcela, el Chef de Zügelprofi Winterthur no me pagó el sábado 14.9 de la Züglete en Elgg, dice que no estaba en la lista 😡 fueron 9 horas, 225 franken. q hago?"
+  ],
+  "expected": [
+    {
+      "text": "marcela",
+      "type": "PERSON"
+    },
+    {
+      "text": "Zügelprofi Winterthur",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "14.9",
+      "type": "DATE"
+    },
+    {
+      "text": "Elgg",
+      "type": "CITY"
+    },
+    {
+      "text": "225 franken",
+      "type": "AMOUNT"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 5,
+        "end": 12,
+        "text": "marcela",
+        "type": "PERSON"
+      },
+      {
+        "start": 25,
+        "end": 46,
+        "text": "Zügelprofi Winterthur",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 68,
+        "end": 72,
+        "text": "14.9",
+        "type": "DATE"
+      },
+      {
+        "start": 90,
+        "end": 94,
+        "text": "Elgg",
+        "type": "CITY"
+      },
+      {
+        "start": 145,
+        "end": 156,
+        "text": "225 franken",
+        "type": "AMOUNT"
+      }
+    ]
+  ]
+}

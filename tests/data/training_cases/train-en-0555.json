@@ -1,0 +1,83 @@
+{
+  "name": "train-en-0555",
+  "description": "SMS from laundry worker about burn injury and Suva, laundry, English. Written by hand, all data is fictional.",
+  "documents": [
+    "Hi Mr Ochsner, this is Kwabena Asante from the laundry in Bülach. On 14.10 I burned my arm on the mangle, 2 weeks off. Wäscherei Glattal GmbH did not report to Suva, boss say use my own health insurance. Is this right?? My number 076 330 81 47"
+  ],
+  "expected": [
+    {
+      "text": "Ochsner",
+      "type": "PERSON"
+    },
+    {
+      "text": "Kwabena Asante",
+      "type": "PERSON"
+    },
+    {
+      "text": "Bülach",
+      "type": "CITY"
+    },
+    {
+      "text": "14.10",
+      "type": "DATE"
+    },
+    {
+      "text": "Wäscherei Glattal GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Suva",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "076 330 81 47",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 6,
+        "end": 13,
+        "text": "Ochsner",
+        "type": "PERSON"
+      },
+      {
+        "start": 23,
+        "end": 37,
+        "text": "Kwabena Asante",
+        "type": "PERSON"
+      },
+      {
+        "start": 58,
+        "end": 64,
+        "text": "Bülach",
+        "type": "CITY"
+      },
+      {
+        "start": 69,
+        "end": 74,
+        "text": "14.10",
+        "type": "DATE"
+      },
+      {
+        "start": 119,
+        "end": 141,
+        "text": "Wäscherei Glattal GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 160,
+        "end": 164,
+        "text": "Suva",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 230,
+        "end": 243,
+        "text": "076 330 81 47",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "name": "train-f-132",
+  "description": "Text message by a Swiss-German student working in a Valais buvette, German with French, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "Hoi Mami, dr Chef vo dr Buvette des Alpages z'Evolène, de Monsieur Gaudin, het hüt gseit, är zahlt mir nume 15 Franke pro Stund statt 22 wie abgmacht, wil ich «no lerne». Ha 9 Täg gschafft. Söll ich da blibe?? Lg Nina"
+  ],
+  "expected": [
+    {
+      "text": "Buvette des Alpages",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Evolène",
+      "type": "CITY"
+    },
+    {
+      "text": "Gaudin",
+      "type": "PERSON"
+    },
+    {
+      "text": "15 Franke",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Nina",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 24,
+        "end": 43,
+        "text": "Buvette des Alpages",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 46,
+        "end": 53,
+        "text": "Evolène",
+        "type": "CITY"
+      },
+      {
+        "start": 67,
+        "end": 73,
+        "text": "Gaudin",
+        "type": "PERSON"
+      },
+      {
+        "start": 108,
+        "end": 117,
+        "text": "15 Franke",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 213,
+        "end": 217,
+        "text": "Nina",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

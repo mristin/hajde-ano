@@ -1,0 +1,136 @@
+{
+  "name": "train-f-114-ch",
+  "description": "Employer certificate request and refusal in a Lausanne tea room, French, two documents, Gastro. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "Bonjour Madame Pittet,\n\nJ'ai terminé mon travail au tea-room Les Délices de Chauderon le 31 mars 2025. Malgré mes deux demandes orales, je n'ai toujours pas reçu mon certificat de travail. J'en ai besoin pour l'Office régional de placement de Lausanne, mon rendez-vous est le 6 mai 2025.\n\nMerci de me l'envoyer à mon adresse: Avenue d'Echallens 71, 1004 Lausanne.\n\nCordialement,\nMaribel Quispe Huaman",
+    "Madame Quispe,\n\nVous avez quitté votre poste sans respecter le délai de congé. Dans ces conditions je ne vois pas pourquoi je devrais vous rédiger un certificat élogieux. Je peux vous faire une attestation avec les dates, c'est tout.\n\nN. Pittet\nDélices de Chauderon Sàrl"
+  ],
+  "expected": [
+    {
+      "text": "Pittet",
+      "type": "PERSON"
+    },
+    {
+      "text": "Les Délices de Chauderon",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "31 mars 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Office régional de placement de Lausanne",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "6 mai 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Avenue d'Echallens 71",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "1004",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Lausanne",
+      "type": "CITY"
+    },
+    {
+      "text": "Maribel Quispe Huaman",
+      "type": "PERSON"
+    },
+    {
+      "text": "Quispe",
+      "type": "PERSON"
+    },
+    {
+      "text": "N. Pittet",
+      "type": "PERSON"
+    },
+    {
+      "text": "Délices de Chauderon Sàrl",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 15,
+        "end": 21,
+        "text": "Pittet",
+        "type": "PERSON"
+      },
+      {
+        "start": 61,
+        "end": 85,
+        "text": "Les Délices de Chauderon",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 89,
+        "end": 101,
+        "text": "31 mars 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 211,
+        "end": 251,
+        "text": "Office régional de placement de Lausanne",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 276,
+        "end": 286,
+        "text": "6 mai 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 326,
+        "end": 347,
+        "text": "Avenue d'Echallens 71",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 349,
+        "end": 353,
+        "text": "1004",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 354,
+        "end": 362,
+        "text": "Lausanne",
+        "type": "CITY"
+      },
+      {
+        "start": 379,
+        "end": 400,
+        "text": "Maribel Quispe Huaman",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 7,
+        "end": 13,
+        "text": "Quispe",
+        "type": "PERSON"
+      },
+      {
+        "start": 235,
+        "end": 244,
+        "text": "N. Pittet",
+        "type": "PERSON"
+      },
+      {
+        "start": 245,
+        "end": 270,
+        "text": "Délices de Chauderon Sàrl",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

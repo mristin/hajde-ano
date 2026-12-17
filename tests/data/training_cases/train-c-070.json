@@ -1,0 +1,187 @@
+{
+  "name": "train-c-070",
+  "description": "Waitress negotiates an instalment plan for two months of unpaid wages, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "Von: Natalia Horbenko\nAn: Hotel Vispa Garni, Herr Stefan Kuonen\n\nSehr geehrter Herr Kuonen, ich habe noch immer keinen Lohn für Juli und August 2025 bekommen, total CHF 7'180.– netto. Sie haben am Telefon gesagt, dass Sie zahlen, wenn die Bank den Kredit gibt. Ich brauche das Geld für die Miete. Bitte machen Sie einen Vorschlag bis Freitag, 12. September. Natalia Horbenko",
+    "Frau Horbenko, ich kann Ihnen anbieten: CHF 2'000.– sofort, danach monatlich CHF 1'000.– bis Ende Jahr. Mehr geht nicht. Ich weiss, dass das nicht schön ist. Freundliche Grüsse, Stefan Kuonen, Hotel Vispa Garni, Visp",
+    "Notiz Unia Oberwallis, 15.9.2025: Ratenvorschlag schriftlich bestätigen lassen mit Verfallklausel (bei Verzug ganzer Rest sofort fällig). Danach CHF 5'180.– Rest; letzte Rate wäre im Dezember 2025. Klientin einverstanden."
+  ],
+  "expected": [
+    {
+      "text": "Natalia Horbenko",
+      "type": "PERSON"
+    },
+    {
+      "text": "Hotel Vispa Garni",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Stefan Kuonen",
+      "type": "PERSON"
+    },
+    {
+      "text": "Kuonen",
+      "type": "PERSON"
+    },
+    {
+      "text": "August 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 7'180.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "12. September",
+      "type": "DATE"
+    },
+    {
+      "text": "Horbenko",
+      "type": "PERSON"
+    },
+    {
+      "text": "CHF 2'000.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 1'000.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Visp",
+      "type": "CITY"
+    },
+    {
+      "text": "Unia Oberwallis",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "15.9.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 5'180.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Dezember 2025",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 5,
+        "end": 21,
+        "text": "Natalia Horbenko",
+        "type": "PERSON"
+      },
+      {
+        "start": 26,
+        "end": 43,
+        "text": "Hotel Vispa Garni",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 50,
+        "end": 63,
+        "text": "Stefan Kuonen",
+        "type": "PERSON"
+      },
+      {
+        "start": 84,
+        "end": 90,
+        "text": "Kuonen",
+        "type": "PERSON"
+      },
+      {
+        "start": 137,
+        "end": 148,
+        "text": "August 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 165,
+        "end": 176,
+        "text": "CHF 7'180.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 343,
+        "end": 356,
+        "text": "12. September",
+        "type": "DATE"
+      },
+      {
+        "start": 358,
+        "end": 374,
+        "text": "Natalia Horbenko",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 5,
+        "end": 13,
+        "text": "Horbenko",
+        "type": "PERSON"
+      },
+      {
+        "start": 40,
+        "end": 51,
+        "text": "CHF 2'000.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 77,
+        "end": 88,
+        "text": "CHF 1'000.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 178,
+        "end": 191,
+        "text": "Stefan Kuonen",
+        "type": "PERSON"
+      },
+      {
+        "start": 193,
+        "end": 210,
+        "text": "Hotel Vispa Garni",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 212,
+        "end": 216,
+        "text": "Visp",
+        "type": "CITY"
+      }
+    ],
+    [
+      {
+        "start": 6,
+        "end": 21,
+        "text": "Unia Oberwallis",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 23,
+        "end": 32,
+        "text": "15.9.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 145,
+        "end": 156,
+        "text": "CHF 5'180.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 183,
+        "end": 196,
+        "text": "Dezember 2025",
+        "type": "DATE"
+      }
+    ]
+  ]
+}

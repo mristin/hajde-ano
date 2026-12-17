@@ -1,0 +1,93 @@
+{
+  "name": "train-en-0834",
+  "description": "Hospital kitchen dishwasher, reference letter request, short e-mail, hospital auxiliary staff, English. Written by hand, all data is fictional.",
+  "documents": [
+    "Hello Mrs Odermatt,\n\nmy last day at Kantonsspital Nidwalden kitchen was 31.05.2025. Until today I did not receive my work certificate. I need it for applications. Please send it to Mondo Ndlovu, Engelbergstrasse 15, 6370 Stans.\n\nThank you\nMondo"
+  ],
+  "expected": [
+    {
+      "text": "Odermatt",
+      "type": "PERSON"
+    },
+    {
+      "text": "Kantonsspital Nidwalden",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "31.05.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Mondo Ndlovu",
+      "type": "PERSON"
+    },
+    {
+      "text": "Engelbergstrasse 15",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "6370",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Stans",
+      "type": "CITY"
+    },
+    {
+      "text": "Mondo",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 10,
+        "end": 18,
+        "text": "Odermatt",
+        "type": "PERSON"
+      },
+      {
+        "start": 36,
+        "end": 59,
+        "text": "Kantonsspital Nidwalden",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 72,
+        "end": 82,
+        "text": "31.05.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 181,
+        "end": 193,
+        "text": "Mondo Ndlovu",
+        "type": "PERSON"
+      },
+      {
+        "start": 195,
+        "end": 214,
+        "text": "Engelbergstrasse 15",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 216,
+        "end": 220,
+        "text": "6370",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 221,
+        "end": 226,
+        "text": "Stans",
+        "type": "CITY"
+      },
+      {
+        "start": 239,
+        "end": 244,
+        "text": "Mondo",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

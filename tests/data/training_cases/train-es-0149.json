@@ -1,0 +1,123 @@
+{
+  "name": "train-es-0149",
+  "description": "WhatsApp exchange between a counsellor and a temp worker about a reference letter, Logistik, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "[10:14] Ruth (Unia Chur): Hola Darwin, ¿te llegó por fin el certificado de trabajo de Calanda Personal AG?\n[11:02] Darwin Cortez: si llego ayer pero dice solo q trabaje en el lager de Domat/Ems del 02.01.2024 al 15.11.2024, nada mas\n[11:03] Darwin Cortez: ni dice q era jefe de grupo\n[11:05] Ruth (Unia Chur): Entonces es una confirmación de trabajo, no un certificado completo. Puedes pedir el certificado completo con evaluación. Te mando un modelo de carta.\n[11:06] Darwin Cortez: gracias Ruth 🙏"
+  ],
+  "expected": [
+    {
+      "text": "Ruth",
+      "type": "PERSON"
+    },
+    {
+      "text": "Unia Chur",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Darwin",
+      "type": "PERSON"
+    },
+    {
+      "text": "Calanda Personal AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Darwin Cortez",
+      "type": "PERSON"
+    },
+    {
+      "text": "Domat/Ems",
+      "type": "CITY"
+    },
+    {
+      "text": "02.01.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "15.11.2024",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 8,
+        "end": 12,
+        "text": "Ruth",
+        "type": "PERSON"
+      },
+      {
+        "start": 14,
+        "end": 23,
+        "text": "Unia Chur",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 31,
+        "end": 37,
+        "text": "Darwin",
+        "type": "PERSON"
+      },
+      {
+        "start": 86,
+        "end": 105,
+        "text": "Calanda Personal AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 115,
+        "end": 128,
+        "text": "Darwin Cortez",
+        "type": "PERSON"
+      },
+      {
+        "start": 184,
+        "end": 193,
+        "text": "Domat/Ems",
+        "type": "CITY"
+      },
+      {
+        "start": 198,
+        "end": 208,
+        "text": "02.01.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 212,
+        "end": 222,
+        "text": "15.11.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 241,
+        "end": 254,
+        "text": "Darwin Cortez",
+        "type": "PERSON"
+      },
+      {
+        "start": 292,
+        "end": 296,
+        "text": "Ruth",
+        "type": "PERSON"
+      },
+      {
+        "start": 298,
+        "end": 307,
+        "text": "Unia Chur",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 469,
+        "end": 482,
+        "text": "Darwin Cortez",
+        "type": "PERSON"
+      },
+      {
+        "start": 492,
+        "end": 496,
+        "text": "Ruth",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

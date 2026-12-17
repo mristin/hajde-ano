@@ -1,0 +1,53 @@
+{
+  "name": "train-l-005",
+  "description": "Short SMS from a tiler about unpaid overtime. Written by hand, all data is fictional.",
+  "documents": [
+    "Grüezi Herr Odermatt, Plattenleger Sandro Mihaljević hier. Habe die Stunden Juli zusammengestellt: 214 Std, bezahlt nur 180. Firma Keramik Rigi GmbH sagt Überstunden sind im Lohn drin. Kann ich morgen um 17.00 vorbei kommen? 079 552 08 31"
+  ],
+  "expected": [
+    {
+      "text": "Odermatt",
+      "type": "PERSON"
+    },
+    {
+      "text": "Sandro Mihaljević",
+      "type": "PERSON"
+    },
+    {
+      "text": "Keramik Rigi GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "079 552 08 31",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 12,
+        "end": 20,
+        "text": "Odermatt",
+        "type": "PERSON"
+      },
+      {
+        "start": 35,
+        "end": 52,
+        "text": "Sandro Mihaljević",
+        "type": "PERSON"
+      },
+      {
+        "start": 131,
+        "end": 148,
+        "text": "Keramik Rigi GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 225,
+        "end": 238,
+        "text": "079 552 08 31",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

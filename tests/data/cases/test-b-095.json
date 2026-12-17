@@ -1,0 +1,183 @@
+{
+  "name": "test-b-095",
+  "description": "Cleaner dismissed by e-mail while on sick leave, e-mail exchange with HR, Reinigung, Langenthal. Written by hand, all data is fictional.",
+  "documents": [
+    "Von: hr@sauberzeit.example.ch\nAn: m.babic@example.com\nDatum: 2. Juni 2026\nBetreff: Kündigung\n\nSehr geehrte Frau Babić\n\nHiermit kündigen wir Ihr Arbeitsverhältnis mit der SauberZeit Oberaargau AG fristgerecht auf den 31. August 2026. Leider sehen wir aufgrund Ihrer wiederholten Abwesenheiten keine Grundlage mehr für eine Zusammenarbeit.\n\nFreundliche Grüsse\nNicole Wälchli, HR",
+    "Von: m.babic@example.com\nAn: hr@sauberzeit.example.ch\nDatum: 4. Juni 2026\n\nGuten Tag Frau Wälchli\nich bin seit 12. Mai krank geschrieben wegen Operation an der Schulter, das wissen Sie. Mein Sohn hat mir gesagt, dass man nicht kündigen darf wenn man krank ist. Ich arbeite seit 6 Jahren bei SauberZeit. Ich akzeptiere die Kündigung nicht.\nMarija Babić",
+    "Von: hr@sauberzeit.example.ch\nDatum: 5. Juni 2026\n\nSehr geehrte Frau Babić\nSie haben recht, die Kündigung ist während der Sperrfrist nichtig. Wir werden sie nach Ihrer Genesung allenfalls neu prüfen.\nN. Wälchli"
+  ],
+  "expected": [
+    {
+      "text": "hr@sauberzeit.example.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "m.babic@example.com",
+      "type": "EMAIL"
+    },
+    {
+      "text": "2. Juni 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Babić",
+      "type": "PERSON"
+    },
+    {
+      "text": "SauberZeit Oberaargau AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "31. August 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Nicole Wälchli",
+      "type": "PERSON"
+    },
+    {
+      "text": "4. Juni 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Wälchli",
+      "type": "PERSON"
+    },
+    {
+      "text": "12. Mai",
+      "type": "DATE"
+    },
+    {
+      "text": "SauberZeit",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Marija Babić",
+      "type": "PERSON"
+    },
+    {
+      "text": "5. Juni 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "N. Wälchli",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 5,
+        "end": 29,
+        "text": "hr@sauberzeit.example.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 34,
+        "end": 53,
+        "text": "m.babic@example.com",
+        "type": "EMAIL"
+      },
+      {
+        "start": 61,
+        "end": 73,
+        "text": "2. Juni 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 112,
+        "end": 117,
+        "text": "Babić",
+        "type": "PERSON"
+      },
+      {
+        "start": 170,
+        "end": 194,
+        "text": "SauberZeit Oberaargau AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 216,
+        "end": 231,
+        "text": "31. August 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 358,
+        "end": 372,
+        "text": "Nicole Wälchli",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 5,
+        "end": 24,
+        "text": "m.babic@example.com",
+        "type": "EMAIL"
+      },
+      {
+        "start": 29,
+        "end": 53,
+        "text": "hr@sauberzeit.example.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 61,
+        "end": 73,
+        "text": "4. Juni 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 90,
+        "end": 97,
+        "text": "Wälchli",
+        "type": "PERSON"
+      },
+      {
+        "start": 111,
+        "end": 118,
+        "text": "12. Mai",
+        "type": "DATE"
+      },
+      {
+        "start": 291,
+        "end": 301,
+        "text": "SauberZeit",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 339,
+        "end": 351,
+        "text": "Marija Babić",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 5,
+        "end": 29,
+        "text": "hr@sauberzeit.example.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 37,
+        "end": 49,
+        "text": "5. Juni 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 69,
+        "end": 74,
+        "text": "Babić",
+        "type": "PERSON"
+      },
+      {
+        "start": 200,
+        "end": 210,
+        "text": "N. Wälchli",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

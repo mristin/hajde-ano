@@ -1,0 +1,172 @@
+{
+  "name": "train-h-020",
+  "description": "Unemployment fund decision suspending benefits of a dismissed hospital cleaner, with union file note, Reinigung. Written by hand, all data is fictional.",
+  "documents": [
+    "Arbeitslosenkasse des Kantons Zürich\nBrunngasse 6, 8400 Winterthur\n\nVerfügung Nr. ALK-26-04417\n\nVersicherte Person: Ardita Mehmeti-Zeqiri\nAHV-Nr. 756.8102.6634.19\n\nWinterthur, 27. Januar 2026\n\nEinstellung in der Anspruchsberechtigung\n\nSie haben Ihre Stelle bei der Sanacura Reinigungsdienste AG selbst gekündigt, ohne eine neue Stelle zugesichert zu haben. Damit haben Sie Ihre Arbeitslosigkeit selbst verschuldet. Sie werden für 31 Tage in der Anspruchsberechtigung eingestellt.\n\nGegen diese Verfügung kann innert 30 Tagen Einsprache erhoben werden.",
+    "Notiz Syna, 03.02.2026, R. Caflisch: Frau Mehmeti-Zeqiri hat gekündigt, weil sie im Spital nach zwei Bandscheibenvorfällen weiterhin Betten schieben musste. Arztzeugnis vom 12.11.2025 bestätigt Unzumutbarkeit. Einsprache bis 26.02.2026 schreiben."
+  ],
+  "expected": [
+    {
+      "text": "Arbeitslosenkasse des Kantons Zürich",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "Brunngasse 6",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "8400",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Winterthur",
+      "type": "CITY"
+    },
+    {
+      "text": "ALK-26-04417",
+      "type": "CASE_NUMBER"
+    },
+    {
+      "text": "Ardita Mehmeti-Zeqiri",
+      "type": "PERSON"
+    },
+    {
+      "text": "756.8102.6634.19",
+      "type": "SOCIAL_SECURITY_NUMBER"
+    },
+    {
+      "text": "27. Januar 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Sanacura Reinigungsdienste AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Syna",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "03.02.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "R. Caflisch",
+      "type": "PERSON"
+    },
+    {
+      "text": "Mehmeti-Zeqiri",
+      "type": "PERSON"
+    },
+    {
+      "text": "12.11.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "26.02.2026",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 36,
+        "text": "Arbeitslosenkasse des Kantons Zürich",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 37,
+        "end": 49,
+        "text": "Brunngasse 6",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 51,
+        "end": 55,
+        "text": "8400",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 56,
+        "end": 66,
+        "text": "Winterthur",
+        "type": "CITY"
+      },
+      {
+        "start": 82,
+        "end": 94,
+        "text": "ALK-26-04417",
+        "type": "CASE_NUMBER"
+      },
+      {
+        "start": 116,
+        "end": 137,
+        "text": "Ardita Mehmeti-Zeqiri",
+        "type": "PERSON"
+      },
+      {
+        "start": 146,
+        "end": 162,
+        "text": "756.8102.6634.19",
+        "type": "SOCIAL_SECURITY_NUMBER"
+      },
+      {
+        "start": 164,
+        "end": 174,
+        "text": "Winterthur",
+        "type": "CITY"
+      },
+      {
+        "start": 176,
+        "end": 191,
+        "text": "27. Januar 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 265,
+        "end": 294,
+        "text": "Sanacura Reinigungsdienste AG",
+        "type": "ORGANIZATION"
+      }
+    ],
+    [
+      {
+        "start": 6,
+        "end": 10,
+        "text": "Syna",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 12,
+        "end": 22,
+        "text": "03.02.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 24,
+        "end": 35,
+        "text": "R. Caflisch",
+        "type": "PERSON"
+      },
+      {
+        "start": 42,
+        "end": 56,
+        "text": "Mehmeti-Zeqiri",
+        "type": "PERSON"
+      },
+      {
+        "start": 173,
+        "end": 183,
+        "text": "12.11.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 225,
+        "end": 235,
+        "text": "26.02.2026",
+        "type": "DATE"
+      }
+    ]
+  ]
+}

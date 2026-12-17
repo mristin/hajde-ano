@@ -1,5 +1,7 @@
 # Hajde Ano — Implementation Brief
 
+> This is the original brief. The application no longer uses Qwen3 or LLamaSharp: it detects private information with a small model trained for this task and bundled with the application (see [README.md](README.md) and [docs/benchmarks.md](docs/benchmarks.md)).
+
 ## Goal
 
 Build a completely offline desktop application that automatically anonymizes private case descriptions before they are sent to ChatGPT or other online AI services.

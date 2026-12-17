@@ -1,0 +1,167 @@
+{
+  "name": "train-es-0083",
+  "description": "Chat of a cleaner with her sister about being sent by her agency to a different company each day, Reinigung, Spanish with misspellings. Written by hand, all data is fictional.",
+  "documents": [
+    "[22/04/2025 21:03] Mildred: hoy otra vez me mandaron a otro sitio, a una fabrica en Frauenfeld, 2 horas de tren ida y vuelta desde Wil\n[22/04/2025 21:04] Carmen: y te pagan el tren?\n[22/04/2025 21:06] Mildred: no!! dicen que es mi problema. la de Temporal Clean Thurgau, la tal sra Hungerbüller, dice que el contrato dice \"lugar de trabajo variable\"\n[22/04/2025 21:07] Carmen: pero eso son como 15 francos al dia\n[22/04/2025 21:09] Mildred: 17.60. y las horas en el tren tampoco cuentan\n[22/04/2025 21:10] Carmen: pregunta a la gente de Syna en San Gallen, ayudaron a mi vecina"
+  ],
+  "expected": [
+    {
+      "text": "22/04/2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Mildred",
+      "type": "PERSON"
+    },
+    {
+      "text": "Frauenfeld",
+      "type": "CITY"
+    },
+    {
+      "text": "Wil",
+      "type": "CITY"
+    },
+    {
+      "text": "Carmen",
+      "type": "PERSON"
+    },
+    {
+      "text": "Temporal Clean Thurgau",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Hungerbüller",
+      "type": "PERSON"
+    },
+    {
+      "text": "15 francos",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Syna",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "San Gallen",
+      "type": "CITY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 1,
+        "end": 11,
+        "text": "22/04/2025",
+        "type": "DATE"
+      },
+      {
+        "start": 19,
+        "end": 26,
+        "text": "Mildred",
+        "type": "PERSON"
+      },
+      {
+        "start": 84,
+        "end": 94,
+        "text": "Frauenfeld",
+        "type": "CITY"
+      },
+      {
+        "start": 131,
+        "end": 134,
+        "text": "Wil",
+        "type": "CITY"
+      },
+      {
+        "start": 136,
+        "end": 146,
+        "text": "22/04/2025",
+        "type": "DATE"
+      },
+      {
+        "start": 154,
+        "end": 160,
+        "text": "Carmen",
+        "type": "PERSON"
+      },
+      {
+        "start": 183,
+        "end": 193,
+        "text": "22/04/2025",
+        "type": "DATE"
+      },
+      {
+        "start": 201,
+        "end": 208,
+        "text": "Mildred",
+        "type": "PERSON"
+      },
+      {
+        "start": 247,
+        "end": 269,
+        "text": "Temporal Clean Thurgau",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 282,
+        "end": 294,
+        "text": "Hungerbüller",
+        "type": "PERSON"
+      },
+      {
+        "start": 351,
+        "end": 361,
+        "text": "22/04/2025",
+        "type": "DATE"
+      },
+      {
+        "start": 369,
+        "end": 375,
+        "text": "Carmen",
+        "type": "PERSON"
+      },
+      {
+        "start": 395,
+        "end": 405,
+        "text": "15 francos",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 414,
+        "end": 424,
+        "text": "22/04/2025",
+        "type": "DATE"
+      },
+      {
+        "start": 432,
+        "end": 439,
+        "text": "Mildred",
+        "type": "PERSON"
+      },
+      {
+        "start": 488,
+        "end": 498,
+        "text": "22/04/2025",
+        "type": "DATE"
+      },
+      {
+        "start": 506,
+        "end": 512,
+        "text": "Carmen",
+        "type": "PERSON"
+      },
+      {
+        "start": 537,
+        "end": 541,
+        "text": "Syna",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 545,
+        "end": 555,
+        "text": "San Gallen",
+        "type": "CITY"
+      }
+    ]
+  ]
+}

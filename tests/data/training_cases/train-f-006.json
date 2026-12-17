@@ -1,0 +1,136 @@
+{
+  "name": "train-f-006",
+  "description": "E-mail from bartender about tips withheld and reply from bar manager, Zürich Langstrasse, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "Von: thiago.sobral.bar@gmx.ch\nAn: info@bar-neonkatze.ch\nDatum: 09.06.2025\nBetreff: Trinkgeld Mai\n\nHallo Patrizia\n\nIch habe gesehen, dass das Kartentrinkgeld von Mai wieder nicht verteilt wurde. Laut Kasse sind es über CHF 2'600.– für das ganze Team. Du hast gesagt, das Geld geht in die «Teamkasse» für Reparaturen. Das ist aber unser Geld, nicht für die neue Kaffeemaschine. Bitte verteile das bis Ende Monat, sonst gehe ich zur Gewerkschaft.\n\nGruss\nThiago Nascimento Sobral\nBar Neonkatze, Langstrasse 140",
+    "Hoi Thiago\n\nDas wurde so im Team besprochen, du warst an dem Abend halt nicht da. Die Kaffeemaschine braucht ihr alle. Wenn du nicht einverstanden bist, können wir am 16.06. reden, aber in diesem Ton nicht.\n\nPatrizia Ochsenbein\nGeschäftsführerin Neonkatze Betriebs GmbH"
+  ],
+  "expected": [
+    {
+      "text": "thiago.sobral.bar@gmx.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "info@bar-neonkatze.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "09.06.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Patrizia",
+      "type": "PERSON"
+    },
+    {
+      "text": "CHF 2'600.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Thiago Nascimento Sobral",
+      "type": "PERSON"
+    },
+    {
+      "text": "Bar Neonkatze",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Langstrasse 140",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "Thiago",
+      "type": "PERSON"
+    },
+    {
+      "text": "16.06.",
+      "type": "DATE"
+    },
+    {
+      "text": "Patrizia Ochsenbein",
+      "type": "PERSON"
+    },
+    {
+      "text": "Neonkatze Betriebs GmbH",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 5,
+        "end": 29,
+        "text": "thiago.sobral.bar@gmx.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 34,
+        "end": 55,
+        "text": "info@bar-neonkatze.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 63,
+        "end": 73,
+        "text": "09.06.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 104,
+        "end": 112,
+        "text": "Patrizia",
+        "type": "PERSON"
+      },
+      {
+        "start": 218,
+        "end": 229,
+        "text": "CHF 2'600.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 451,
+        "end": 475,
+        "text": "Thiago Nascimento Sobral",
+        "type": "PERSON"
+      },
+      {
+        "start": 476,
+        "end": 489,
+        "text": "Bar Neonkatze",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 491,
+        "end": 506,
+        "text": "Langstrasse 140",
+        "type": "ADDRESS"
+      }
+    ],
+    [
+      {
+        "start": 4,
+        "end": 10,
+        "text": "Thiago",
+        "type": "PERSON"
+      },
+      {
+        "start": 167,
+        "end": 173,
+        "text": "16.06.",
+        "type": "DATE"
+      },
+      {
+        "start": 208,
+        "end": 227,
+        "text": "Patrizia Ochsenbein",
+        "type": "PERSON"
+      },
+      {
+        "start": 246,
+        "end": 269,
+        "text": "Neonkatze Betriebs GmbH",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,257 @@
+{
+  "name": "test-es-481-ch",
+  "description": "Payment order, opposition and lifting request about a cleaning firm claiming back wages, three documents, cleaning, Spanish. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "ZAHLUNGSBEFEHL – traducción resumida\nBetreibungsamt Winterthur-Stadt, Betreibung Nr. 6024887\nAcreedor: Prisma Hauswartungen GmbH, Tösstalstrasse 55, 8400 Winterthur\nDeudora: Sra. Amparo Lucia Quintero, Schaffhauserstrasse 140, 8400 Winterthur\nImporte: CHF 3'420.– más 5 % desde el 1.4.2025\nTítulo: «salario pagado de más en enero–marzo de 2025»\nNotificado el 22.04.2025",
+    "Rechtsvorschlag erhoben – 28.04.2025 – A. Quintero (firmado en la ventanilla de la Betreibungsamt)",
+    "Carta de Prisma Hauswartungen GmbH al Bezirksgericht Winterthur, 16.06.2025 (traducción):\nSolicitamos el levantamiento provisional de la oposición (provisorische Rechtsöffnung). Adjuntamos la declaración firmada por la Sra. Quintero el 31.03.2025 en la que reconoce la deuda.\n\nNota de Felipe Arango (Caritas): Amparo firmó esa declaración en alemán sin entenderla, la jefa Sra. Brigitte Tanner le dijo que era «para las vacaciones». Preparar respuesta al tribunal antes del 30.06.2025."
+  ],
+  "expected": [
+    {
+      "text": "Betreibungsamt Winterthur-Stadt",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "6024887",
+      "type": "DEBT_COLLECTION_REF"
+    },
+    {
+      "text": "Prisma Hauswartungen GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Tösstalstrasse 55",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "8400",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Winterthur",
+      "type": "CITY"
+    },
+    {
+      "text": "Amparo Lucia Quintero",
+      "type": "PERSON"
+    },
+    {
+      "text": "Schaffhauserstrasse 140",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "CHF 3'420.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "1.4.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "22.04.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "28.04.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "A. Quintero",
+      "type": "PERSON"
+    },
+    {
+      "text": "Bezirksgericht Winterthur",
+      "type": "COURT"
+    },
+    {
+      "text": "16.06.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Quintero",
+      "type": "PERSON"
+    },
+    {
+      "text": "31.03.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Felipe Arango",
+      "type": "PERSON"
+    },
+    {
+      "text": "Caritas",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Amparo",
+      "type": "PERSON"
+    },
+    {
+      "text": "Brigitte Tanner",
+      "type": "PERSON"
+    },
+    {
+      "text": "30.06.2025",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 37,
+        "end": 68,
+        "text": "Betreibungsamt Winterthur-Stadt",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 85,
+        "end": 92,
+        "text": "6024887",
+        "type": "DEBT_COLLECTION_REF"
+      },
+      {
+        "start": 103,
+        "end": 128,
+        "text": "Prisma Hauswartungen GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 130,
+        "end": 147,
+        "text": "Tösstalstrasse 55",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 149,
+        "end": 153,
+        "text": "8400",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 154,
+        "end": 164,
+        "text": "Winterthur",
+        "type": "CITY"
+      },
+      {
+        "start": 179,
+        "end": 200,
+        "text": "Amparo Lucia Quintero",
+        "type": "PERSON"
+      },
+      {
+        "start": 202,
+        "end": 225,
+        "text": "Schaffhauserstrasse 140",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 227,
+        "end": 231,
+        "text": "8400",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 232,
+        "end": 242,
+        "text": "Winterthur",
+        "type": "CITY"
+      },
+      {
+        "start": 252,
+        "end": 263,
+        "text": "CHF 3'420.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 281,
+        "end": 289,
+        "text": "1.4.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 359,
+        "end": 369,
+        "text": "22.04.2025",
+        "type": "DATE"
+      }
+    ],
+    [
+      {
+        "start": 26,
+        "end": 36,
+        "text": "28.04.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 39,
+        "end": 50,
+        "text": "A. Quintero",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 9,
+        "end": 34,
+        "text": "Prisma Hauswartungen GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 38,
+        "end": 63,
+        "text": "Bezirksgericht Winterthur",
+        "type": "COURT"
+      },
+      {
+        "start": 65,
+        "end": 75,
+        "text": "16.06.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 224,
+        "end": 232,
+        "text": "Quintero",
+        "type": "PERSON"
+      },
+      {
+        "start": 236,
+        "end": 246,
+        "text": "31.03.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 285,
+        "end": 298,
+        "text": "Felipe Arango",
+        "type": "PERSON"
+      },
+      {
+        "start": 300,
+        "end": 307,
+        "text": "Caritas",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 310,
+        "end": 316,
+        "text": "Amparo",
+        "type": "PERSON"
+      },
+      {
+        "start": 378,
+        "end": 393,
+        "text": "Brigitte Tanner",
+        "type": "PERSON"
+      },
+      {
+        "start": 474,
+        "end": 484,
+        "text": "30.06.2025",
+        "type": "DATE"
+      }
+    ]
+  ]
+}

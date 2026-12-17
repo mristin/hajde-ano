@@ -1,0 +1,123 @@
+{
+  "name": "test-b-140",
+  "description": "Service charge collected from guests not passed on to the staff, short e-mail, Gastro, Bern-Bümpliz. Written by hand, all data is fictional.",
+  "documents": [
+    "Von: Katharina Schwaighofer\nAn: beratung@example-gastro.ch\nBetreff: Servicepauschale\n\nGuten Tag\nIch bin Kellnerin im Bankettsaal Bienzgut in Bümpliz (Betreiberin Bienzgut Events AG). Auf den Rechnungen für Hochzeiten und Firmenanlässe wird seit Anfang 2026 eine «Servicepauschale 5 %» verrechnet. Beim Personal kommt davon nichts an, laut Bankettchef Stefan Aellig ist das «für die Fixkosten». Bei einer Hochzeit mit Rechnung über CHF 18'400.– wären das immerhin CHF 920.–. Darf man das so machen? Ich bin Österreicherin und arbeite erst seit einem Jahr in der Schweiz.\nGrüsse, K. Schwaighofer"
+  ],
+  "expected": [
+    {
+      "text": "Katharina Schwaighofer",
+      "type": "PERSON"
+    },
+    {
+      "text": "beratung@example-gastro.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "Bankettsaal Bienzgut",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Bümpliz",
+      "type": "CITY"
+    },
+    {
+      "text": "Bienzgut Events AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Stefan Aellig",
+      "type": "PERSON"
+    },
+    {
+      "text": "CHF 18'400.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 920.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Österreicherin",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Schweiz",
+      "type": "COUNTRY"
+    },
+    {
+      "text": "K. Schwaighofer",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 5,
+        "end": 27,
+        "text": "Katharina Schwaighofer",
+        "type": "PERSON"
+      },
+      {
+        "start": 32,
+        "end": 58,
+        "text": "beratung@example-gastro.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 117,
+        "end": 137,
+        "text": "Bankettsaal Bienzgut",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 141,
+        "end": 148,
+        "text": "Bümpliz",
+        "type": "CITY"
+      },
+      {
+        "start": 162,
+        "end": 180,
+        "text": "Bienzgut Events AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 351,
+        "end": 364,
+        "text": "Stefan Aellig",
+        "type": "PERSON"
+      },
+      {
+        "start": 431,
+        "end": 443,
+        "text": "CHF 18'400.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 463,
+        "end": 472,
+        "text": "CHF 920.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 506,
+        "end": 520,
+        "text": "Österreicherin",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 561,
+        "end": 568,
+        "text": "Schweiz",
+        "type": "COUNTRY"
+      },
+      {
+        "start": 578,
+        "end": 593,
+        "text": "K. Schwaighofer",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

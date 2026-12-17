@@ -1,0 +1,63 @@
+{
+  "name": "train-es-0577",
+  "description": "Short email of laundry worker requesting work certificate, Spanish with German words. Written by hand, all data is fictional.",
+  "documents": [
+    "Hola Sr. Fankhauser,\n\nle pido por favor mi Arbeitszeugnis, porque terminé el 31.08.2025 en la Grosswäscherei Burgdorf y lo necesito para el nuevo trabajo. Hasta ahora solo me dieron una Arbeitsbestätigung de dos líneas.\n\nGracias,\nMaría Fernanda Quishpe\nTel. 076 334 81 90"
+  ],
+  "expected": [
+    {
+      "text": "Fankhauser",
+      "type": "PERSON"
+    },
+    {
+      "text": "31.08.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Grosswäscherei Burgdorf",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "María Fernanda Quishpe",
+      "type": "PERSON"
+    },
+    {
+      "text": "076 334 81 90",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 9,
+        "end": 19,
+        "text": "Fankhauser",
+        "type": "PERSON"
+      },
+      {
+        "start": 77,
+        "end": 87,
+        "text": "31.08.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 94,
+        "end": 117,
+        "text": "Grosswäscherei Burgdorf",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 230,
+        "end": 252,
+        "text": "María Fernanda Quishpe",
+        "type": "PERSON"
+      },
+      {
+        "start": 258,
+        "end": 271,
+        "text": "076 334 81 90",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

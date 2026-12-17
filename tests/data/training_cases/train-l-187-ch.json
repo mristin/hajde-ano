@@ -1,0 +1,203 @@
+{
+  "name": "train-l-187-ch",
+  "description": "Unemployment insurance problem of former domestic worker, wage never declared, letter to Arbeitslosenkasse. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "Arbeitslosenkasse des Kantons Bern\nLagerhausweg 10\n3018 Bern\n\nThun, 3. Juli 2025\n\nVersicherte: Nermina Halilovic, AHV-Nr. 756.2290.8813.06\nIhr Zeichen: ALK-BE 2025-118734\n\nEinsprache gegen die Verfügung vom 18. Juni 2025\n\nSehr geehrte Damen und Herren\n\nSie haben den Anspruch auf Arbeitslosenentschädigung verneint, weil im Individuellen Konto der Versicherten für 2023 und 2024 keine Beiträge eingetragen sind. Frau Halilovic war jedoch vom 1. Februar 2023 bis 30. April 2025 als Hausangestellte bei Frau Verena Aebersold-Grunder in Hilterfingen beschäftigt, zu einem Monatslohn von CHF 3'400.–. Die Arbeitgeberin hat die Beiträge nicht abgerechnet. Als Beweis legen wir Kontoauszüge der Spar- und Leihkasse Steffisburg mit den monatlichen Überweisungen bei.\n\nWir beantragen, die Beitragszeit anzuerkennen.\n\nFreundliche Grüsse\nMarc Wüthrich, Rechtsberatung Unia Berner Oberland"
+  ],
+  "expected": [
+    {
+      "text": "Arbeitslosenkasse des Kantons Bern",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "Lagerhausweg 10",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "3018",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Bern",
+      "type": "CITY"
+    },
+    {
+      "text": "Thun",
+      "type": "CITY"
+    },
+    {
+      "text": "3. Juli 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Nermina Halilovic",
+      "type": "PERSON"
+    },
+    {
+      "text": "756.2290.8813.06",
+      "type": "SOCIAL_SECURITY_NUMBER"
+    },
+    {
+      "text": "ALK-BE 2025-118734",
+      "type": "CASE_NUMBER"
+    },
+    {
+      "text": "18. Juni 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Halilovic",
+      "type": "PERSON"
+    },
+    {
+      "text": "1. Februar 2023",
+      "type": "DATE"
+    },
+    {
+      "text": "30. April 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Verena Aebersold-Grunder",
+      "type": "PERSON"
+    },
+    {
+      "text": "Hilterfingen",
+      "type": "CITY"
+    },
+    {
+      "text": "CHF 3'400.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Spar- und Leihkasse Steffisburg",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Marc Wüthrich",
+      "type": "PERSON"
+    },
+    {
+      "text": "Unia Berner Oberland",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 34,
+        "text": "Arbeitslosenkasse des Kantons Bern",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 35,
+        "end": 50,
+        "text": "Lagerhausweg 10",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 51,
+        "end": 55,
+        "text": "3018",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 56,
+        "end": 60,
+        "text": "Bern",
+        "type": "CITY"
+      },
+      {
+        "start": 62,
+        "end": 66,
+        "text": "Thun",
+        "type": "CITY"
+      },
+      {
+        "start": 68,
+        "end": 80,
+        "text": "3. Juli 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 95,
+        "end": 112,
+        "text": "Nermina Halilovic",
+        "type": "PERSON"
+      },
+      {
+        "start": 122,
+        "end": 138,
+        "text": "756.2290.8813.06",
+        "type": "SOCIAL_SECURITY_NUMBER"
+      },
+      {
+        "start": 152,
+        "end": 170,
+        "text": "ALK-BE 2025-118734",
+        "type": "CASE_NUMBER"
+      },
+      {
+        "start": 207,
+        "end": 220,
+        "text": "18. Juni 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 417,
+        "end": 426,
+        "text": "Halilovic",
+        "type": "PERSON"
+      },
+      {
+        "start": 442,
+        "end": 457,
+        "text": "1. Februar 2023",
+        "type": "DATE"
+      },
+      {
+        "start": 462,
+        "end": 476,
+        "text": "30. April 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 506,
+        "end": 530,
+        "text": "Verena Aebersold-Grunder",
+        "type": "PERSON"
+      },
+      {
+        "start": 534,
+        "end": 546,
+        "text": "Hilterfingen",
+        "type": "CITY"
+      },
+      {
+        "start": 584,
+        "end": 595,
+        "text": "CHF 3'400.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 689,
+        "end": 720,
+        "text": "Spar- und Leihkasse Steffisburg",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 828,
+        "end": 841,
+        "text": "Marc Wüthrich",
+        "type": "PERSON"
+      },
+      {
+        "start": 858,
+        "end": 878,
+        "text": "Unia Berner Oberland",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

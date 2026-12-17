@@ -1,0 +1,121 @@
+{
+  "name": "train-en-0552",
+  "description": "WhatsApp from office cleaner about shift cancelled without pay, cleaning, English. Written by hand, all data is fictional.",
+  "documents": [
+    "[07:42] Ruwan: good morning mam, its Ruwan Jayasekara. today again they say no work at the Bürohaus Lindenpark, client closed the floor. this is 3rd time in jan\n[07:43] Ruwan: Mr Kägi from Splendora says only pay when we clean. but my contract say 25 hour per week\n[07:51] Sabine (Syna): Hi Ruwan, thanks. Keep all the messages where they cancel. Please send me your contract and the January payslip. Can you come Thursday 23.01. at 17:30 to our office in Olten?\n[07:52] Ruwan: yes ok thank you mam"
+  ],
+  "expected": [
+    {
+      "text": "Ruwan",
+      "type": "PERSON"
+    },
+    {
+      "text": "Ruwan Jayasekara",
+      "type": "PERSON"
+    },
+    {
+      "text": "Bürohaus Lindenpark",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Kägi",
+      "type": "PERSON"
+    },
+    {
+      "text": "Splendora",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Sabine",
+      "type": "PERSON"
+    },
+    {
+      "text": "Syna",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "23.01.",
+      "type": "DATE"
+    },
+    {
+      "text": "Olten",
+      "type": "CITY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 8,
+        "end": 13,
+        "text": "Ruwan",
+        "type": "PERSON"
+      },
+      {
+        "start": 37,
+        "end": 53,
+        "text": "Ruwan Jayasekara",
+        "type": "PERSON"
+      },
+      {
+        "start": 91,
+        "end": 110,
+        "text": "Bürohaus Lindenpark",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 169,
+        "end": 174,
+        "text": "Ruwan",
+        "type": "PERSON"
+      },
+      {
+        "start": 179,
+        "end": 183,
+        "text": "Kägi",
+        "type": "PERSON"
+      },
+      {
+        "start": 189,
+        "end": 198,
+        "text": "Splendora",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 273,
+        "end": 279,
+        "text": "Sabine",
+        "type": "PERSON"
+      },
+      {
+        "start": 281,
+        "end": 285,
+        "text": "Syna",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 291,
+        "end": 296,
+        "text": "Ruwan",
+        "type": "PERSON"
+      },
+      {
+        "start": 423,
+        "end": 429,
+        "text": "23.01.",
+        "type": "DATE"
+      },
+      {
+        "start": 456,
+        "end": 461,
+        "text": "Olten",
+        "type": "CITY"
+      },
+      {
+        "start": 471,
+        "end": 476,
+        "text": "Ruwan",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,202 @@
+{
+  "name": "train-es-0208",
+  "description": "Advice note on dismissal during sick leave (protected period), Gastro, Spanish, with employer reply. Written by hand, all data is fictional.",
+  "documents": [
+    "Unia Ginebra – nota de expediente GE-25-0381\n\nFecha: 11 de abril de 2025\nAsesora: Inés Barbosa\n\nEl Sr. Jhonatan Paredes Lliguicota (ecuatoriano, permiso C) trabaja desde 2019 como friegaplatos en la Brasserie du Molard Sàrl, Rue du Rhône 31, 1204 Genève. Está de baja por depresión desde el 3 de marzo de 2025 (certificado de la Dra. Simone Pellet). El 28 de marzo recibió la carta de despido para el 31 de mayo.\n\nEn el sexto año de servicio el período de protección es de 90 días: el despido es nulo. Además el seguro de pérdida de ganancia por enfermedad solo le ha pagado CHF 1'120.– por marzo.\n\nCarta al empleador: nulidad del despido y pago completo.",
+    "Brasserie du Molard Sàrl\n\nMadame Barbosa,\n\nNous avons reçu votre courrier. Le licenciement a été envoyé par erreur pendant l'arrêt maladie, nous le retirons. Monsieur Paredes reste employé. Le complément de salaire de mars sera versé avec la paie d'avril.\n\nO. Chappuis, gérant"
+  ],
+  "expected": [
+    {
+      "text": "Unia Ginebra",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "GE-25-0381",
+      "type": "CASE_NUMBER"
+    },
+    {
+      "text": "11 de abril de 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Inés Barbosa",
+      "type": "PERSON"
+    },
+    {
+      "text": "Jhonatan Paredes Lliguicota",
+      "type": "PERSON"
+    },
+    {
+      "text": "ecuatoriano",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Brasserie du Molard Sàrl",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Rue du Rhône 31",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "1204",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Genève",
+      "type": "CITY"
+    },
+    {
+      "text": "3 de marzo de 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Simone Pellet",
+      "type": "PERSON"
+    },
+    {
+      "text": "28 de marzo",
+      "type": "DATE"
+    },
+    {
+      "text": "31 de mayo",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 1'120.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Barbosa",
+      "type": "PERSON"
+    },
+    {
+      "text": "Paredes",
+      "type": "PERSON"
+    },
+    {
+      "text": "O. Chappuis",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 12,
+        "text": "Unia Ginebra",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 34,
+        "end": 44,
+        "text": "GE-25-0381",
+        "type": "CASE_NUMBER"
+      },
+      {
+        "start": 53,
+        "end": 72,
+        "text": "11 de abril de 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 82,
+        "end": 94,
+        "text": "Inés Barbosa",
+        "type": "PERSON"
+      },
+      {
+        "start": 103,
+        "end": 130,
+        "text": "Jhonatan Paredes Lliguicota",
+        "type": "PERSON"
+      },
+      {
+        "start": 132,
+        "end": 143,
+        "text": "ecuatoriano",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 199,
+        "end": 223,
+        "text": "Brasserie du Molard Sàrl",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 225,
+        "end": 240,
+        "text": "Rue du Rhône 31",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 242,
+        "end": 246,
+        "text": "1204",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 247,
+        "end": 253,
+        "text": "Genève",
+        "type": "CITY"
+      },
+      {
+        "start": 291,
+        "end": 309,
+        "text": "3 de marzo de 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 334,
+        "end": 347,
+        "text": "Simone Pellet",
+        "type": "PERSON"
+      },
+      {
+        "start": 353,
+        "end": 364,
+        "text": "28 de marzo",
+        "type": "DATE"
+      },
+      {
+        "start": 401,
+        "end": 411,
+        "text": "31 de mayo",
+        "type": "DATE"
+      },
+      {
+        "start": 575,
+        "end": 586,
+        "text": "CHF 1'120.–",
+        "type": "AMOUNT"
+      }
+    ],
+    [
+      {
+        "start": 0,
+        "end": 24,
+        "text": "Brasserie du Molard Sàrl",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 33,
+        "end": 40,
+        "text": "Barbosa",
+        "type": "PERSON"
+      },
+      {
+        "start": 167,
+        "end": 174,
+        "text": "Paredes",
+        "type": "PERSON"
+      },
+      {
+        "start": 257,
+        "end": 268,
+        "text": "O. Chappuis",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

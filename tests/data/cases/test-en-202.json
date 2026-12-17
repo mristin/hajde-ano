@@ -1,0 +1,123 @@
+{
+  "name": "test-en-202",
+  "description": "WhatsApp from warehouse worker on sick leave asking about Krankentaggeld, Logistik, English. Written by hand, all data is fictional.",
+  "documents": [
+    "[09:14] Rhea: hi Mrs Tanner its Rhea Fernandes from the Dintikon warehouse\n[09:15] Rhea: i am sick since 2 weeks with my back, doctor gave certificate till 30.06.2025\n[09:15] Rhea: HR from Kargoline Distribution AG says after 30 days i get only 80% from the Krankentaggeld insurance. is that true??\n[09:17] Rhea: and they want me to come to talk with the case manager on 19.06. do i have to go\n[09:40] Mrs Tanner: Hi Rhea, yes 80% is normal for daily sickness allowance. You can go to the meeting, bring your certificate. Call me after: 044 551 20 18"
+  ],
+  "expected": [
+    {
+      "text": "Rhea",
+      "type": "PERSON"
+    },
+    {
+      "text": "Tanner",
+      "type": "PERSON"
+    },
+    {
+      "text": "Rhea Fernandes",
+      "type": "PERSON"
+    },
+    {
+      "text": "Dintikon",
+      "type": "CITY"
+    },
+    {
+      "text": "30.06.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Kargoline Distribution AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "19.06.",
+      "type": "DATE"
+    },
+    {
+      "text": "044 551 20 18",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 8,
+        "end": 12,
+        "text": "Rhea",
+        "type": "PERSON"
+      },
+      {
+        "start": 21,
+        "end": 27,
+        "text": "Tanner",
+        "type": "PERSON"
+      },
+      {
+        "start": 32,
+        "end": 46,
+        "text": "Rhea Fernandes",
+        "type": "PERSON"
+      },
+      {
+        "start": 56,
+        "end": 64,
+        "text": "Dintikon",
+        "type": "CITY"
+      },
+      {
+        "start": 83,
+        "end": 87,
+        "text": "Rhea",
+        "type": "PERSON"
+      },
+      {
+        "start": 156,
+        "end": 166,
+        "text": "30.06.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 175,
+        "end": 179,
+        "text": "Rhea",
+        "type": "PERSON"
+      },
+      {
+        "start": 189,
+        "end": 214,
+        "text": "Kargoline Distribution AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 307,
+        "end": 311,
+        "text": "Rhea",
+        "type": "PERSON"
+      },
+      {
+        "start": 371,
+        "end": 377,
+        "text": "19.06.",
+        "type": "DATE"
+      },
+      {
+        "start": 406,
+        "end": 412,
+        "text": "Tanner",
+        "type": "PERSON"
+      },
+      {
+        "start": 417,
+        "end": 421,
+        "text": "Rhea",
+        "type": "PERSON"
+      },
+      {
+        "start": 537,
+        "end": 550,
+        "text": "044 551 20 18",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

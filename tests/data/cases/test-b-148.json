@@ -1,0 +1,143 @@
+{
+  "name": "test-b-148",
+  "description": "Company flat tenant never receives a utility statement in three years, tenant's own letter, Logistik/Mietschutz, Pratteln. Written by hand, all data is fictional.",
+  "documents": [
+    "Florian Lindner\nAugsterheglistrasse 9\n4133 Pratteln\n\nEinschreiben\nRheintank Logistik AG\nLiegenschaftsverwaltung\nRheinstrasse 220\n4133 Pratteln\n\nPratteln, 4. Februar 2026\n\nNebenkostenabrechnungen 2023, 2024 und 2025\n\nSehr geehrte Damen und Herren\n\nIch arbeite seit 2022 als Tankwagenchauffeur bei Ihnen und miete die Werkswohnung an der Augsterheglistrasse 9. Neben dem Nettomietzins von CHF 1'120.– bezahle ich monatlich eine Akontozahlung für Heizung und Nebenkosten von CHF 260.–, die direkt vom Lohn abgezogen wird.\n\nEine Nebenkostenabrechnung habe ich in drei Jahren nie erhalten. Laut Mietvertrag muss jährlich per 30. Juni abgerechnet werden. Ich bitte Sie, mir die Abrechnungen 2023 bis 2025 bis 31. März 2026 zuzustellen und mir Einsicht in die Belege zu gewähren. Ein allfälliges Guthaben ist mir zurückzuerstatten.\n\nFreundliche Grüsse\nFlorian Lindner"
+  ],
+  "expected": [
+    {
+      "text": "Florian Lindner",
+      "type": "PERSON"
+    },
+    {
+      "text": "Augsterheglistrasse 9",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "4133",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Pratteln",
+      "type": "CITY"
+    },
+    {
+      "text": "Rheintank Logistik AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Rheinstrasse 220",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "4. Februar 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 1'120.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 260.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "31. März 2026",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 15,
+        "text": "Florian Lindner",
+        "type": "PERSON"
+      },
+      {
+        "start": 16,
+        "end": 37,
+        "text": "Augsterheglistrasse 9",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 38,
+        "end": 42,
+        "text": "4133",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 43,
+        "end": 51,
+        "text": "Pratteln",
+        "type": "CITY"
+      },
+      {
+        "start": 66,
+        "end": 87,
+        "text": "Rheintank Logistik AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 112,
+        "end": 128,
+        "text": "Rheinstrasse 220",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 129,
+        "end": 133,
+        "text": "4133",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 134,
+        "end": 142,
+        "text": "Pratteln",
+        "type": "CITY"
+      },
+      {
+        "start": 144,
+        "end": 152,
+        "text": "Pratteln",
+        "type": "CITY"
+      },
+      {
+        "start": 154,
+        "end": 169,
+        "text": "4. Februar 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 336,
+        "end": 357,
+        "text": "Augsterheglistrasse 9",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 387,
+        "end": 398,
+        "text": "CHF 1'120.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 472,
+        "end": 481,
+        "text": "CHF 260.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 703,
+        "end": 716,
+        "text": "31. März 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 845,
+        "end": 860,
+        "text": "Florian Lindner",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

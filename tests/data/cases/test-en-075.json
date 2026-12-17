@@ -1,0 +1,63 @@
+{
+  "name": "test-en-075",
+  "description": "Very short chat about a cleaning job via a temporary agency, English, Reinigung. Written by hand, all data is fictional.",
+  "documents": [
+    "hi Neha its Lorenzo from Flexwork Personal. tmrw cleaning at Roche bau 2, 6:00 to 10:00, CHF 24.50/h. ok?\n\nok but last week 4 hours missing on my slip!!"
+  ],
+  "expected": [
+    {
+      "text": "Neha",
+      "type": "PERSON"
+    },
+    {
+      "text": "Lorenzo",
+      "type": "PERSON"
+    },
+    {
+      "text": "Flexwork Personal",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Roche",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "CHF 24.50",
+      "type": "AMOUNT"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 3,
+        "end": 7,
+        "text": "Neha",
+        "type": "PERSON"
+      },
+      {
+        "start": 12,
+        "end": 19,
+        "text": "Lorenzo",
+        "type": "PERSON"
+      },
+      {
+        "start": 25,
+        "end": 42,
+        "text": "Flexwork Personal",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 61,
+        "end": 66,
+        "text": "Roche",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 89,
+        "end": 98,
+        "text": "CHF 24.50",
+        "type": "AMOUNT"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "name": "test-en-145",
+  "description": "Group chat of courier drivers about GPS tracking of breaks, Logistik, Graubünden, English. Written by hand, all data is fictional.",
+  "documents": [
+    "[TransAlpin drivers]\nAbdi: guys did you see the new message from dispatch? from monday GPS checks every stop and every break\nPrakash: yes and if you stop more than 10 min outside plan, deduction\nLerato: deduction of what? we already lose the lunch\nAbdi: Yvonne said its from the head office in Chur, not her idea\nPrakash: i will ask Unia, they cannot watch us all day like that\nLerato: ask them also about the toilet breaks, i'm serious"
+  ],
+  "expected": [
+    {
+      "text": "TransAlpin",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Abdi",
+      "type": "PERSON"
+    },
+    {
+      "text": "Prakash",
+      "type": "PERSON"
+    },
+    {
+      "text": "Lerato",
+      "type": "PERSON"
+    },
+    {
+      "text": "Yvonne",
+      "type": "PERSON"
+    },
+    {
+      "text": "Chur",
+      "type": "CITY"
+    },
+    {
+      "text": "Unia",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 1,
+        "end": 11,
+        "text": "TransAlpin",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 21,
+        "end": 25,
+        "text": "Abdi",
+        "type": "PERSON"
+      },
+      {
+        "start": 125,
+        "end": 132,
+        "text": "Prakash",
+        "type": "PERSON"
+      },
+      {
+        "start": 195,
+        "end": 201,
+        "text": "Lerato",
+        "type": "PERSON"
+      },
+      {
+        "start": 248,
+        "end": 252,
+        "text": "Abdi",
+        "type": "PERSON"
+      },
+      {
+        "start": 254,
+        "end": 260,
+        "text": "Yvonne",
+        "type": "PERSON"
+      },
+      {
+        "start": 294,
+        "end": 298,
+        "text": "Chur",
+        "type": "CITY"
+      },
+      {
+        "start": 313,
+        "end": 320,
+        "text": "Prakash",
+        "type": "PERSON"
+      },
+      {
+        "start": 333,
+        "end": 337,
+        "text": "Unia",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 378,
+        "end": 384,
+        "text": "Lerato",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

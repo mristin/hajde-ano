@@ -1,0 +1,194 @@
+{
+  "name": "test-c-012",
+  "description": "No sickness benefits for a temp warehouse worker, Logistik, Bellinzona. Written by hand, all data is fictional.",
+  "documents": [
+    "Betreff: Mio fratello Jhon Fredy – krank und kein Lohn\n\nGuten Tag\nMein Bruder Jhon Fredy Ospina Cardona arbeitet seit Juni 2025 als Kommissionierer im Magazin der Ticino Logistica Integrata SA in Bellinzona. Angestellt ist er über die Agentur Lavoro Rapido Sagl in Giubiasco. Seit 3. November ist er krank (Bandscheibe, Arztzeugnis von Dr. Pedrazzini). Die Agentur sagt, für Temporäre gibt es kein Krankentaggeld in den ersten Monaten, und hat ihm seit November nichts bezahlt. Auf der Lohnabrechnung Oktober steht aber „Abzug KTG 0.71%“. Ist das nicht eine Versicherung? Wir sind aus Kolumbien, er spricht nur Spanisch und ein bisschen Italienisch, darum schreibe ich.\nSaluti, Andrés Ospina\nandres.ospina.c@example.org",
+    "Annotazione Unia Ticino e Moesa, Bellinzona, 2.12.2025: Der GAV Personalverleih schreibt eine Krankentaggeldversicherung vor. Lavoro Rapido Sagl angerufen, la signora Moretti verspricht die Meldung an die Versicherung entro venerdì 5.12.2025. Fratello informato, Jhon Fredy soll alle Arztzeugnisse im Original behalten."
+  ],
+  "expected": [
+    {
+      "text": "Jhon Fredy",
+      "type": "PERSON"
+    },
+    {
+      "text": "Jhon Fredy Ospina Cardona",
+      "type": "PERSON"
+    },
+    {
+      "text": "Juni 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Ticino Logistica Integrata SA",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Bellinzona",
+      "type": "CITY"
+    },
+    {
+      "text": "Lavoro Rapido Sagl",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Giubiasco",
+      "type": "CITY"
+    },
+    {
+      "text": "3. November",
+      "type": "DATE"
+    },
+    {
+      "text": "Pedrazzini",
+      "type": "PERSON"
+    },
+    {
+      "text": "Kolumbien",
+      "type": "COUNTRY"
+    },
+    {
+      "text": "Andrés Ospina",
+      "type": "PERSON"
+    },
+    {
+      "text": "andres.ospina.c@example.org",
+      "type": "EMAIL"
+    },
+    {
+      "text": "Unia Ticino e Moesa",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "2.12.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Moretti",
+      "type": "PERSON"
+    },
+    {
+      "text": "5.12.2025",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 22,
+        "end": 32,
+        "text": "Jhon Fredy",
+        "type": "PERSON"
+      },
+      {
+        "start": 78,
+        "end": 103,
+        "text": "Jhon Fredy Ospina Cardona",
+        "type": "PERSON"
+      },
+      {
+        "start": 118,
+        "end": 127,
+        "text": "Juni 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 163,
+        "end": 192,
+        "text": "Ticino Logistica Integrata SA",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 196,
+        "end": 206,
+        "text": "Bellinzona",
+        "type": "CITY"
+      },
+      {
+        "start": 243,
+        "end": 261,
+        "text": "Lavoro Rapido Sagl",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 265,
+        "end": 274,
+        "text": "Giubiasco",
+        "type": "CITY"
+      },
+      {
+        "start": 281,
+        "end": 292,
+        "text": "3. November",
+        "type": "DATE"
+      },
+      {
+        "start": 340,
+        "end": 350,
+        "text": "Pedrazzini",
+        "type": "PERSON"
+      },
+      {
+        "start": 585,
+        "end": 594,
+        "text": "Kolumbien",
+        "type": "COUNTRY"
+      },
+      {
+        "start": 678,
+        "end": 691,
+        "text": "Andrés Ospina",
+        "type": "PERSON"
+      },
+      {
+        "start": 692,
+        "end": 719,
+        "text": "andres.ospina.c@example.org",
+        "type": "EMAIL"
+      }
+    ],
+    [
+      {
+        "start": 12,
+        "end": 31,
+        "text": "Unia Ticino e Moesa",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 33,
+        "end": 43,
+        "text": "Bellinzona",
+        "type": "CITY"
+      },
+      {
+        "start": 45,
+        "end": 54,
+        "text": "2.12.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 126,
+        "end": 144,
+        "text": "Lavoro Rapido Sagl",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 167,
+        "end": 174,
+        "text": "Moretti",
+        "type": "PERSON"
+      },
+      {
+        "start": 232,
+        "end": 241,
+        "text": "5.12.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 263,
+        "end": 273,
+        "text": "Jhon Fredy",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

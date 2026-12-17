@@ -1,0 +1,73 @@
+{
+  "name": "test-en-396",
+  "description": "Mountain hotel tells a Nigerian seasonal worker when to leave the staff room and when the final salary comes, SMS, Gastro, English. Written by hand, all data is fictional.",
+  "documents": [
+    "Hi Funmilayo, your last day is 12 April. Please empty the room by 13 April 10:00 and return the key to Mr Brawand. Final salary on 25 April. Thank you for the season! Hotel Lütschental Alpina"
+  ],
+  "expected": [
+    {
+      "text": "Funmilayo",
+      "type": "PERSON"
+    },
+    {
+      "text": "12 April",
+      "type": "DATE"
+    },
+    {
+      "text": "13 April",
+      "type": "DATE"
+    },
+    {
+      "text": "Brawand",
+      "type": "PERSON"
+    },
+    {
+      "text": "25 April",
+      "type": "DATE"
+    },
+    {
+      "text": "Hotel Lütschental Alpina",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 3,
+        "end": 12,
+        "text": "Funmilayo",
+        "type": "PERSON"
+      },
+      {
+        "start": 31,
+        "end": 39,
+        "text": "12 April",
+        "type": "DATE"
+      },
+      {
+        "start": 66,
+        "end": 74,
+        "text": "13 April",
+        "type": "DATE"
+      },
+      {
+        "start": 106,
+        "end": 113,
+        "text": "Brawand",
+        "type": "PERSON"
+      },
+      {
+        "start": 131,
+        "end": 139,
+        "text": "25 April",
+        "type": "DATE"
+      },
+      {
+        "start": 167,
+        "end": 191,
+        "text": "Hotel Lütschental Alpina",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

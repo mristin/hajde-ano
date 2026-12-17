@@ -1,0 +1,189 @@
+{
+  "name": "test-es-368",
+  "description": "Form for unemployment insurance after end of season, Spanish help sheet filled for client, mountain hotel. Written by hand, all data is fictional.",
+  "documents": [
+    "Hoja de ayuda – Solicitud a la Arbeitslosenkasse des Kantons Bern\n(rellenada con la clienta el 25.04.2025 en el Centro de Información para Extranjeros, Thun)\n\nNombre: Gabriela Inés Ocampo Ríos\nFecha de nacimiento: 11.09.1991\nNacionalidad: argentina\nN.º AVS: 756.9031.4478.20\nDirección: Frutigenstrasse 52, 3600 Thun\nÚltimo empleador: Hotel Gemmi Lodge, Leukerbad Gastro AG\nPeriodo: 20.12.2024 – 13.04.2025, cocinera de temporada\nSalario mensual: CHF 4'650.–\nIBAN: CH27 0079 0016 5583 1294 7\nMotivo de fin: fin de contrato de temporada\n\nPendiente: certificado del empleador (Arbeitgeberbescheinigung) – la clienta lo pedirá al Sr. Lorenz Grichting."
+  ],
+  "expected": [
+    {
+      "text": "Arbeitslosenkasse des Kantons Bern",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "25.04.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Centro de Información para Extranjeros",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Thun",
+      "type": "CITY"
+    },
+    {
+      "text": "Gabriela Inés Ocampo Ríos",
+      "type": "PERSON"
+    },
+    {
+      "text": "11.09.1991",
+      "type": "DATE_OF_BIRTH"
+    },
+    {
+      "text": "argentina",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "756.9031.4478.20",
+      "type": "SOCIAL_SECURITY_NUMBER"
+    },
+    {
+      "text": "Frutigenstrasse 52",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "3600",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Hotel Gemmi Lodge",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Leukerbad Gastro AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "20.12.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "13.04.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 4'650.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CH27 0079 0016 5583 1294 7",
+      "type": "IBAN"
+    },
+    {
+      "text": "Lorenz Grichting",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 31,
+        "end": 65,
+        "text": "Arbeitslosenkasse des Kantons Bern",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 95,
+        "end": 105,
+        "text": "25.04.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 112,
+        "end": 150,
+        "text": "Centro de Información para Extranjeros",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 152,
+        "end": 156,
+        "text": "Thun",
+        "type": "CITY"
+      },
+      {
+        "start": 167,
+        "end": 192,
+        "text": "Gabriela Inés Ocampo Ríos",
+        "type": "PERSON"
+      },
+      {
+        "start": 214,
+        "end": 224,
+        "text": "11.09.1991",
+        "type": "DATE_OF_BIRTH"
+      },
+      {
+        "start": 239,
+        "end": 248,
+        "text": "argentina",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 258,
+        "end": 274,
+        "text": "756.9031.4478.20",
+        "type": "SOCIAL_SECURITY_NUMBER"
+      },
+      {
+        "start": 286,
+        "end": 304,
+        "text": "Frutigenstrasse 52",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 306,
+        "end": 310,
+        "text": "3600",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 311,
+        "end": 315,
+        "text": "Thun",
+        "type": "CITY"
+      },
+      {
+        "start": 334,
+        "end": 351,
+        "text": "Hotel Gemmi Lodge",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 353,
+        "end": 372,
+        "text": "Leukerbad Gastro AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 382,
+        "end": 392,
+        "text": "20.12.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 395,
+        "end": 405,
+        "text": "13.04.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 446,
+        "end": 457,
+        "text": "CHF 4'650.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 464,
+        "end": 490,
+        "text": "CH27 0079 0016 5583 1294 7",
+        "type": "IBAN"
+      },
+      {
+        "start": 630,
+        "end": 646,
+        "text": "Lorenz Grichting",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

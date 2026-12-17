@@ -1,0 +1,73 @@
+{
+  "name": "train-c-097",
+  "description": "Social security contributions deducted from an industrial cleaner but not paid in, Reinigung. Written by hand, all data is fictional.",
+  "documents": [
+    "Herr Freddy Coaquira (Bolivien) hat 2023 und 2024 für die Clean Industrie Oberwallis GmbH in Raron Produktionshallen gereinigt. Laut IK-Auszug vom 5.6.2025 fehlen sämtliche Beiträge für 2024, obwohl auf den Lohnabrechnungen monatlich AHV/IV/EO abgezogen wurde (insgesamt rund CHF 2'900.–). Meldung an die Ausgleichskasse ist erfolgt; eine Strafanzeige wird geprüft."
+  ],
+  "expected": [
+    {
+      "text": "Freddy Coaquira",
+      "type": "PERSON"
+    },
+    {
+      "text": "Bolivien",
+      "type": "COUNTRY"
+    },
+    {
+      "text": "Clean Industrie Oberwallis GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Raron",
+      "type": "CITY"
+    },
+    {
+      "text": "5.6.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 2'900.–",
+      "type": "AMOUNT"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 5,
+        "end": 20,
+        "text": "Freddy Coaquira",
+        "type": "PERSON"
+      },
+      {
+        "start": 22,
+        "end": 30,
+        "text": "Bolivien",
+        "type": "COUNTRY"
+      },
+      {
+        "start": 58,
+        "end": 89,
+        "text": "Clean Industrie Oberwallis GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 93,
+        "end": 98,
+        "text": "Raron",
+        "type": "CITY"
+      },
+      {
+        "start": 147,
+        "end": 155,
+        "text": "5.6.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 276,
+        "end": 287,
+        "text": "CHF 2'900.–",
+        "type": "AMOUNT"
+      }
+    ]
+  ]
+}

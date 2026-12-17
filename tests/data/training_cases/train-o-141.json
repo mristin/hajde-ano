@@ -1,0 +1,239 @@
+{
+  "name": "train-o-141",
+  "description": "Three documents: union letter, reply from a family-run cleaning company and file note, about a Kosovar husband and wife both cleaning a school, German. Written by hand, all data is fictional.",
+  "documents": [
+    "Unia Bern, Monbijoustrasse 61, 3007 Bern\n\nPutz-Team Gfeller GmbH\nz. Hd. Familie Gfeller\nWangenstrasse 18\n3018 Bern\n\nBern, 03.02.2026\n\nEheleute Rrahmani – Nachzahlung Nachtzuschläge\n\nSehr geehrte Damen und Herren\n\nDas Ehepaar Rrahmani reinigt seit August 2024 in Ihrem Auftrag das Schulhaus Steigerhubel, täglich von 4.30 bis 7.30 Uhr. Gemäss GAV Reinigungsbranche Deutschschweiz ist für Arbeit vor 6 Uhr ein Zuschlag geschuldet, der nie bezahlt wurde. Wir beziffern die Forderung auf CHF 2'870.– pro Person.\n\nFreundliche Grüsse\nDominik Schärer",
+    "Sehr geehrter Herr Schärer\nWir sind ein kleiner Familienbetrieb. Mein Sohn und ich putzen selber mit. Herr und Frau Rrahmani haben selber gewünscht, so früh zu arbeiten, damit sie am Tag noch eine zweite Stelle haben. Einen Zuschlag haben wir nie versprochen.\nMit freundlichen Grüssen\nHeidi Gfeller",
+    "Notiz D. Schärer 10.02.2026: Wunsch der Arbeitnehmenden hebt GAV-Zuschlag nicht auf. Telefon mit Herrn Rrahmani (Besnik): möchte zuerst Einigung, keine Klage. Vergleichsangebot 80 % vorschlagen."
+  ],
+  "expected": [
+    {
+      "text": "Unia Bern",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Monbijoustrasse 61",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "3007",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Bern",
+      "type": "CITY"
+    },
+    {
+      "text": "Putz-Team Gfeller GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Gfeller",
+      "type": "FAMILY"
+    },
+    {
+      "text": "Wangenstrasse 18",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "3018",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "03.02.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Rrahmani",
+      "type": "PERSON"
+    },
+    {
+      "text": "August 2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Schulhaus Steigerhubel",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "CHF 2'870.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Dominik Schärer",
+      "type": "PERSON"
+    },
+    {
+      "text": "Schärer",
+      "type": "PERSON"
+    },
+    {
+      "text": "Heidi Gfeller",
+      "type": "PERSON"
+    },
+    {
+      "text": "D. Schärer",
+      "type": "PERSON"
+    },
+    {
+      "text": "10.02.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Besnik",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 9,
+        "text": "Unia Bern",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 11,
+        "end": 29,
+        "text": "Monbijoustrasse 61",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 31,
+        "end": 35,
+        "text": "3007",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 36,
+        "end": 40,
+        "text": "Bern",
+        "type": "CITY"
+      },
+      {
+        "start": 42,
+        "end": 64,
+        "text": "Putz-Team Gfeller GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 80,
+        "end": 87,
+        "text": "Gfeller",
+        "type": "FAMILY"
+      },
+      {
+        "start": 88,
+        "end": 104,
+        "text": "Wangenstrasse 18",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 105,
+        "end": 109,
+        "text": "3018",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 110,
+        "end": 114,
+        "text": "Bern",
+        "type": "CITY"
+      },
+      {
+        "start": 116,
+        "end": 120,
+        "text": "Bern",
+        "type": "CITY"
+      },
+      {
+        "start": 122,
+        "end": 132,
+        "text": "03.02.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 143,
+        "end": 151,
+        "text": "Rrahmani",
+        "type": "PERSON"
+      },
+      {
+        "start": 225,
+        "end": 233,
+        "text": "Rrahmani",
+        "type": "PERSON"
+      },
+      {
+        "start": 247,
+        "end": 258,
+        "text": "August 2024",
+        "type": "DATE"
+      },
+      {
+        "start": 280,
+        "end": 302,
+        "text": "Schulhaus Steigerhubel",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 484,
+        "end": 495,
+        "text": "CHF 2'870.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 528,
+        "end": 543,
+        "text": "Dominik Schärer",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 19,
+        "end": 26,
+        "text": "Schärer",
+        "type": "PERSON"
+      },
+      {
+        "start": 116,
+        "end": 124,
+        "text": "Rrahmani",
+        "type": "PERSON"
+      },
+      {
+        "start": 285,
+        "end": 298,
+        "text": "Heidi Gfeller",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 6,
+        "end": 16,
+        "text": "D. Schärer",
+        "type": "PERSON"
+      },
+      {
+        "start": 17,
+        "end": 27,
+        "text": "10.02.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 103,
+        "end": 111,
+        "text": "Rrahmani",
+        "type": "PERSON"
+      },
+      {
+        "start": 113,
+        "end": 119,
+        "text": "Besnik",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

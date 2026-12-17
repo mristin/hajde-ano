@@ -1,0 +1,175 @@
+{
+  "name": "test-es-429",
+  "description": "Accident insurance dispute over a temp worker's back injury, logistics, Spanish lawyer letter. Written by hand, all data is fictional.",
+  "documents": [
+    "Bufete Zanetti & Partner\nVia Nassa 21, 6900 Lugano\n\nLugano, 20 de enero de 2025\n\nEstimado Sr. Nelson Guardado:\n\nhemos recibido la decisión de la Suva del 08.01.2025 (siniestro n.º 22.41187.24.6), según la cual su hernia lumbar no es consecuencia del accidente del 17.09.2024 en el almacén de Ticino Freight SA en Stabio, sino una enfermedad degenerativa. Por eso la Suva deja de pagar la indemnización diaria a partir del 31.01.2025.\n\nLe recomendamos presentar oposición (Einsprache) en un plazo de 30 días. Necesitamos el informe del radiólogo y los datos de la agencia Ticinolavoro SA, que le cedió al almacén.\n\nAtentamente,\nAvv. Chiara Zanetti"
+  ],
+  "expected": [
+    {
+      "text": "Zanetti & Partner",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Via Nassa 21",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "6900",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Lugano",
+      "type": "CITY"
+    },
+    {
+      "text": "20 de enero de 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Nelson Guardado",
+      "type": "PERSON"
+    },
+    {
+      "text": "Suva",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "08.01.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "22.41187.24.6",
+      "type": "CASE_NUMBER"
+    },
+    {
+      "text": "17.09.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Ticino Freight SA",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Stabio",
+      "type": "CITY"
+    },
+    {
+      "text": "31.01.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Ticinolavoro SA",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Chiara Zanetti",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 7,
+        "end": 24,
+        "text": "Zanetti & Partner",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 25,
+        "end": 37,
+        "text": "Via Nassa 21",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 39,
+        "end": 43,
+        "text": "6900",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 44,
+        "end": 50,
+        "text": "Lugano",
+        "type": "CITY"
+      },
+      {
+        "start": 52,
+        "end": 58,
+        "text": "Lugano",
+        "type": "CITY"
+      },
+      {
+        "start": 60,
+        "end": 79,
+        "text": "20 de enero de 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 94,
+        "end": 109,
+        "text": "Nelson Guardado",
+        "type": "PERSON"
+      },
+      {
+        "start": 145,
+        "end": 149,
+        "text": "Suva",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 154,
+        "end": 164,
+        "text": "08.01.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 180,
+        "end": 193,
+        "text": "22.41187.24.6",
+        "type": "CASE_NUMBER"
+      },
+      {
+        "start": 264,
+        "end": 274,
+        "text": "17.09.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 292,
+        "end": 309,
+        "text": "Ticino Freight SA",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 313,
+        "end": 319,
+        "text": "Stabio",
+        "type": "CITY"
+      },
+      {
+        "start": 366,
+        "end": 370,
+        "text": "Suva",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 422,
+        "end": 432,
+        "text": "31.01.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 571,
+        "end": 586,
+        "text": "Ticinolavoro SA",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 632,
+        "end": 646,
+        "text": "Chiara Zanetti",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

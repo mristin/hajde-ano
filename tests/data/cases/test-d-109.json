@@ -1,0 +1,156 @@
+{
+  "name": "test-d-109",
+  "description": "Van driver's payslips showing fewer hours than the delivery app records, e-mail in English, Logistik, Schlieren. Written by hand, all data is fictional.",
+  "documents": [
+    "From: Thiago Rezende <thiago.rez@example.com>\nTo: Unia Zürich-Schaffhausen\nSubject: driver – no break, no overtime\n\nHi, sorry my German is not good. I am Brazilian and I drive a van for Express Limmat Delivery GmbH in Schlieren since March 2026. Every day 11 or 12 hours, the app does not let me make a break, but the boss (Mr. Patrick Zbinden) writes 8.5 hours on the payslip and 30 min break. I have screenshots of the app with the GPS times. Last month the salary was CHF 4'050 gross. My colleague Wesley has the same problem. Can we come together to your office?\nThanks, Thiago",
+    "Antwort (kurz, auf Englisch und Deutsch): Termin am 9.12.2026, 18 Uhr, im Büro Zürich, mit Dolmetscherin für Portugiesisch. Bitte Screenshots und Lohnabrechnungen mitbringen. – Martina Hofstetter"
+  ],
+  "expected": [
+    {
+      "text": "Thiago Rezende",
+      "type": "PERSON"
+    },
+    {
+      "text": "thiago.rez@example.com",
+      "type": "EMAIL"
+    },
+    {
+      "text": "Unia Zürich-Schaffhausen",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Brazilian",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Express Limmat Delivery GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Schlieren",
+      "type": "CITY"
+    },
+    {
+      "text": "March 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Patrick Zbinden",
+      "type": "PERSON"
+    },
+    {
+      "text": "CHF 4'050",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Wesley",
+      "type": "PERSON"
+    },
+    {
+      "text": "Thiago",
+      "type": "PERSON"
+    },
+    {
+      "text": "9.12.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Zürich",
+      "type": "CITY"
+    },
+    {
+      "text": "Martina Hofstetter",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 6,
+        "end": 20,
+        "text": "Thiago Rezende",
+        "type": "PERSON"
+      },
+      {
+        "start": 22,
+        "end": 44,
+        "text": "thiago.rez@example.com",
+        "type": "EMAIL"
+      },
+      {
+        "start": 50,
+        "end": 74,
+        "text": "Unia Zürich-Schaffhausen",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 154,
+        "end": 163,
+        "text": "Brazilian",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 186,
+        "end": 214,
+        "text": "Express Limmat Delivery GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 218,
+        "end": 227,
+        "text": "Schlieren",
+        "type": "CITY"
+      },
+      {
+        "start": 234,
+        "end": 244,
+        "text": "March 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 328,
+        "end": 343,
+        "text": "Patrick Zbinden",
+        "type": "PERSON"
+      },
+      {
+        "start": 471,
+        "end": 480,
+        "text": "CHF 4'050",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 501,
+        "end": 507,
+        "text": "Wesley",
+        "type": "PERSON"
+      },
+      {
+        "start": 575,
+        "end": 581,
+        "text": "Thiago",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 52,
+        "end": 61,
+        "text": "9.12.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 79,
+        "end": 85,
+        "text": "Zürich",
+        "type": "CITY"
+      },
+      {
+        "start": 177,
+        "end": 195,
+        "text": "Martina Hofstetter",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

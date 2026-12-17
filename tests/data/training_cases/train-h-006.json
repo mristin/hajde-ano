@@ -1,0 +1,73 @@
+{
+  "name": "train-h-006",
+  "description": "Short SMS from a caretaker to his employer about overtime during snow, Hauswartung. Written by hand, all data is fictional.",
+  "documents": [
+    "Grüezi Herr Stäheli, ich habe am 3.1. und 4.1. je 6 Std Schnee geräumt an der Hohlstrasse, das ist nicht im Pauschal drin. Bitte Überstunden zahlen wie letztes Jahr CHF 38.- pro Std. Gruss Ilir Krasniqi"
+  ],
+  "expected": [
+    {
+      "text": "Stäheli",
+      "type": "PERSON"
+    },
+    {
+      "text": "3.1.",
+      "type": "DATE"
+    },
+    {
+      "text": "4.1.",
+      "type": "DATE"
+    },
+    {
+      "text": "Hohlstrasse",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "CHF 38.-",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Ilir Krasniqi",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 12,
+        "end": 19,
+        "text": "Stäheli",
+        "type": "PERSON"
+      },
+      {
+        "start": 33,
+        "end": 37,
+        "text": "3.1.",
+        "type": "DATE"
+      },
+      {
+        "start": 42,
+        "end": 46,
+        "text": "4.1.",
+        "type": "DATE"
+      },
+      {
+        "start": 78,
+        "end": 89,
+        "text": "Hohlstrasse",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 165,
+        "end": 173,
+        "text": "CHF 38.-",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 189,
+        "end": 202,
+        "text": "Ilir Krasniqi",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

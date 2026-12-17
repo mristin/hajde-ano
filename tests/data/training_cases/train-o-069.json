@@ -1,0 +1,117 @@
+{
+  "name": "train-o-069",
+  "description": "Chat between two colleagues about a couple who run the staff house and collect electricity money, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "Mehmet: hast du auch zettel bekommen von ehepaar Grünenfelder?\nAlba: ja 120 fr. für strom bis 30.6. sonst sie sagen wir müssen raus\nMehmet: ich hab schon 80 bezahlt im märz\nAlba: frag quittung!! die grünenfelder geben nie quittung\nMehmet: ich ruf morgen die frau von unia an, schäfer heisst sie glaub\nAlba: ok sag mir dann"
+  ],
+  "expected": [
+    {
+      "text": "Mehmet",
+      "type": "PERSON"
+    },
+    {
+      "text": "Grünenfelder",
+      "type": "FAMILY"
+    },
+    {
+      "text": "Alba",
+      "type": "PERSON"
+    },
+    {
+      "text": "120 fr.",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "30.6.",
+      "type": "DATE"
+    },
+    {
+      "text": "grünenfelder",
+      "type": "FAMILY"
+    },
+    {
+      "text": "unia",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "schäfer",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 6,
+        "text": "Mehmet",
+        "type": "PERSON"
+      },
+      {
+        "start": 49,
+        "end": 61,
+        "text": "Grünenfelder",
+        "type": "FAMILY"
+      },
+      {
+        "start": 63,
+        "end": 67,
+        "text": "Alba",
+        "type": "PERSON"
+      },
+      {
+        "start": 72,
+        "end": 79,
+        "text": "120 fr.",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 94,
+        "end": 99,
+        "text": "30.6.",
+        "type": "DATE"
+      },
+      {
+        "start": 132,
+        "end": 138,
+        "text": "Mehmet",
+        "type": "PERSON"
+      },
+      {
+        "start": 173,
+        "end": 177,
+        "text": "Alba",
+        "type": "PERSON"
+      },
+      {
+        "start": 199,
+        "end": 211,
+        "text": "grünenfelder",
+        "type": "FAMILY"
+      },
+      {
+        "start": 231,
+        "end": 237,
+        "text": "Mehmet",
+        "type": "PERSON"
+      },
+      {
+        "start": 267,
+        "end": 271,
+        "text": "unia",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 276,
+        "end": 283,
+        "text": "schäfer",
+        "type": "PERSON"
+      },
+      {
+        "start": 301,
+        "end": 305,
+        "text": "Alba",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

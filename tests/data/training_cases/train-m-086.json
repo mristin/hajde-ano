@@ -1,0 +1,63 @@
+{
+  "name": "train-m-086",
+  "description": "SMS d'un chef d'équipe à une nettoyeuse, remplacement de nuit à l'hôpital, French, Reinigung. Written by hand, all data is fictional.",
+  "documents": [
+    "Salut Rokia, tu peux faire ce soir 22h-6h à l'HFR Riaz? Lucie est malade. Je te mets le supplément de nuit promis. Merci! Yannick – Nett'Gruyère"
+  ],
+  "expected": [
+    {
+      "text": "Rokia",
+      "type": "PERSON"
+    },
+    {
+      "text": "HFR Riaz",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Lucie",
+      "type": "PERSON"
+    },
+    {
+      "text": "Yannick",
+      "type": "PERSON"
+    },
+    {
+      "text": "Nett'Gruyère",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 6,
+        "end": 11,
+        "text": "Rokia",
+        "type": "PERSON"
+      },
+      {
+        "start": 46,
+        "end": 54,
+        "text": "HFR Riaz",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 56,
+        "end": 61,
+        "text": "Lucie",
+        "type": "PERSON"
+      },
+      {
+        "start": 122,
+        "end": 129,
+        "text": "Yannick",
+        "type": "PERSON"
+      },
+      {
+        "start": 132,
+        "end": 144,
+        "text": "Nett'Gruyère",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

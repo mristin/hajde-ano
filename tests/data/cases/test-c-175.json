@@ -1,0 +1,159 @@
+{
+  "name": "test-c-175",
+  "description": "Company flat terminated with too short a notice after the tenant resigned his job, Logistik, Emmen. Written by hand, all data is fictional.",
+  "documents": [
+    "Telefonnotiz, Mieterinnen- und Mieterverband Luzern, 12.5.2025\nYevhen Kravchuk, Ukrainer, Lagerarbeiter bei der Emmenweid Logistik AG. Er hat die Stelle selbst per 31.5.2025 gekündigt, weil er in Zug eine neue Arbeit gefunden hat. Er wohnt in einer Firmenwohnung an der Sedelstrasse 12, 6020 Emmenbrücke, mit schriftlichem Mietvertrag, Miete CHF 1'340.–.\nAm 6.5.2025 erhielt er auf dem amtlichen Formular die Kündigung der Wohnung per 31.5.2025. Er möchte aber noch bis Ende Sommer bleiben, weil seine Tochter in Emmen die Schule beendet.\nAuskunft: Eine Kündigung mit zu kurzer Frist ist nicht ungültig, sie wirkt aber erst auf den nächsten zulässigen Termin, frühestens Ende August 2025. Er darf bis dahin bleiben und muss die Miete weiter bezahlen, ab Juni per Einzahlung statt Lohnabzug."
+  ],
+  "expected": [
+    {
+      "text": "Mieterinnen- und Mieterverband Luzern",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "12.5.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Yevhen Kravchuk",
+      "type": "PERSON"
+    },
+    {
+      "text": "Ukrainer",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Emmenweid Logistik AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "31.5.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Zug",
+      "type": "CITY"
+    },
+    {
+      "text": "Sedelstrasse 12",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "6020",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Emmenbrücke",
+      "type": "CITY"
+    },
+    {
+      "text": "CHF 1'340.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "6.5.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Emmen",
+      "type": "CITY"
+    },
+    {
+      "text": "August 2025",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 14,
+        "end": 51,
+        "text": "Mieterinnen- und Mieterverband Luzern",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 53,
+        "end": 62,
+        "text": "12.5.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 63,
+        "end": 78,
+        "text": "Yevhen Kravchuk",
+        "type": "PERSON"
+      },
+      {
+        "start": 80,
+        "end": 88,
+        "text": "Ukrainer",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 112,
+        "end": 133,
+        "text": "Emmenweid Logistik AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 164,
+        "end": 173,
+        "text": "31.5.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 196,
+        "end": 199,
+        "text": "Zug",
+        "type": "CITY"
+      },
+      {
+        "start": 270,
+        "end": 285,
+        "text": "Sedelstrasse 12",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 287,
+        "end": 291,
+        "text": "6020",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 292,
+        "end": 303,
+        "text": "Emmenbrücke",
+        "type": "CITY"
+      },
+      {
+        "start": 342,
+        "end": 353,
+        "text": "CHF 1'340.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 358,
+        "end": 366,
+        "text": "6.5.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 435,
+        "end": 444,
+        "text": "31.5.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 513,
+        "end": 518,
+        "text": "Emmen",
+        "type": "CITY"
+      },
+      {
+        "start": 676,
+        "end": 687,
+        "text": "August 2025",
+        "type": "DATE"
+      }
+    ]
+  ]
+}

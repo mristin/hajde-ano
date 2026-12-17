@@ -1,0 +1,91 @@
+{
+  "name": "train-j-040",
+  "description": "WhatsApp in German and Albanian between brothers about a payment order, cleaning job. Written by hand, all data is fictional.",
+  "documents": [
+    "Ilir: vlla, mora prap zahlungsbefehl, 950 fr nga Firma Lumturi Reinigung\nArdit: hä? per cka?\nIlir: thojn per uniform dhe chiave. un i kom kthy krejt me 15.11.\nArdit: bon rechtsvorschlag, shko te betreibungsamt bassersdorf neser. 10 dit ke vetem\nIlir: ok faleminderit"
+  ],
+  "expected": [
+    {
+      "text": "Ilir",
+      "type": "PERSON"
+    },
+    {
+      "text": "950 fr",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Lumturi Reinigung",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Ardit",
+      "type": "PERSON"
+    },
+    {
+      "text": "15.11.",
+      "type": "DATE"
+    },
+    {
+      "text": "betreibungsamt bassersdorf",
+      "type": "GOVERNMENT_AGENCY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 4,
+        "text": "Ilir",
+        "type": "PERSON"
+      },
+      {
+        "start": 38,
+        "end": 44,
+        "text": "950 fr",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 55,
+        "end": 72,
+        "text": "Lumturi Reinigung",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 73,
+        "end": 78,
+        "text": "Ardit",
+        "type": "PERSON"
+      },
+      {
+        "start": 93,
+        "end": 97,
+        "text": "Ilir",
+        "type": "PERSON"
+      },
+      {
+        "start": 152,
+        "end": 158,
+        "text": "15.11.",
+        "type": "DATE"
+      },
+      {
+        "start": 159,
+        "end": 164,
+        "text": "Ardit",
+        "type": "PERSON"
+      },
+      {
+        "start": 195,
+        "end": 221,
+        "text": "betreibungsamt bassersdorf",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 245,
+        "end": 249,
+        "text": "Ilir",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

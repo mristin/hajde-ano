@@ -1,0 +1,173 @@
+{
+  "name": "test-e-097-ch",
+  "description": "Union requests correction of a coded negative work certificate for a cook, Gastro. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "Unia Sektion Thurgau\n\nRestaurant Seegarten Romanshorn\nHerrn Markus Gnädinger\nHafenstrasse 3\n8590 Romanshorn\n\nAmriswil, 26. Januar 2026\n\nArbeitszeugnis Herr Borce Iliev\n\nSehr geehrter Herr Gnädinger\n\nHerr Iliev hat uns das Zeugnis vom 12. Januar 2026 vorgelegt. Darin stehen Formulierungen wie „Er bemühte sich, den Anforderungen gerecht zu werden“ und „Er war stets gesellig, besonders im Kreise der Kollegen“. Beide Sätze sind bekannte negative Codierungen. Zudem fehlt die Erwähnung seiner Funktion als Stellvertreter des Küchenchefs von April 2023 bis Oktober 2025, obwohl dies im Organigramm so aufgeführt war.\n\nWir ersuchen Sie, das Zeugnis gemäss beiliegendem Vorschlag bis 9. Februar 2026 zu berichtigen.\n\nFreundliche Grüsse\nDaniela Messmer"
+  ],
+  "expected": [
+    {
+      "text": "Unia Sektion Thurgau",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Restaurant Seegarten Romanshorn",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Markus Gnädinger",
+      "type": "PERSON"
+    },
+    {
+      "text": "Hafenstrasse 3",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "8590",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Romanshorn",
+      "type": "CITY"
+    },
+    {
+      "text": "Amriswil",
+      "type": "CITY"
+    },
+    {
+      "text": "26. Januar 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Borce Iliev",
+      "type": "PERSON"
+    },
+    {
+      "text": "Gnädinger",
+      "type": "PERSON"
+    },
+    {
+      "text": "Iliev",
+      "type": "PERSON"
+    },
+    {
+      "text": "12. Januar 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "April 2023",
+      "type": "DATE"
+    },
+    {
+      "text": "Oktober 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "9. Februar 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Daniela Messmer",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 20,
+        "text": "Unia Sektion Thurgau",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 22,
+        "end": 53,
+        "text": "Restaurant Seegarten Romanshorn",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 60,
+        "end": 76,
+        "text": "Markus Gnädinger",
+        "type": "PERSON"
+      },
+      {
+        "start": 77,
+        "end": 91,
+        "text": "Hafenstrasse 3",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 92,
+        "end": 96,
+        "text": "8590",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 97,
+        "end": 107,
+        "text": "Romanshorn",
+        "type": "CITY"
+      },
+      {
+        "start": 109,
+        "end": 117,
+        "text": "Amriswil",
+        "type": "CITY"
+      },
+      {
+        "start": 119,
+        "end": 134,
+        "text": "26. Januar 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 156,
+        "end": 167,
+        "text": "Borce Iliev",
+        "type": "PERSON"
+      },
+      {
+        "start": 188,
+        "end": 197,
+        "text": "Gnädinger",
+        "type": "PERSON"
+      },
+      {
+        "start": 204,
+        "end": 209,
+        "text": "Iliev",
+        "type": "PERSON"
+      },
+      {
+        "start": 234,
+        "end": 249,
+        "text": "12. Januar 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 540,
+        "end": 550,
+        "text": "April 2023",
+        "type": "DATE"
+      },
+      {
+        "start": 555,
+        "end": 567,
+        "text": "Oktober 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 680,
+        "end": 695,
+        "text": "9. Februar 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 732,
+        "end": 747,
+        "text": "Daniela Messmer",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

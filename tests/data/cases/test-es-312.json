@@ -1,0 +1,75 @@
+{
+  "name": "test-es-312",
+  "description": "Short chat between two carers about a new agency job offer, care work, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Nelly: amiga la agencia CareConnect Helvetia me ofrece un puesto en Thun con un señor con alzheimer\nNelly: pagan 3600 pero quieren q este disponible las 24h\nMaritza: ojo con esa agencia, a mi prima Yesenia le quedaron debiendo 2 meses\nMaritza: pide el contrato antes de viajar y q diga cuantas horas son"
+  ],
+  "expected": [
+    {
+      "text": "Nelly",
+      "type": "PERSON"
+    },
+    {
+      "text": "CareConnect Helvetia",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Thun",
+      "type": "CITY"
+    },
+    {
+      "text": "Maritza",
+      "type": "PERSON"
+    },
+    {
+      "text": "Yesenia",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 5,
+        "text": "Nelly",
+        "type": "PERSON"
+      },
+      {
+        "start": 24,
+        "end": 44,
+        "text": "CareConnect Helvetia",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 68,
+        "end": 72,
+        "text": "Thun",
+        "type": "CITY"
+      },
+      {
+        "start": 100,
+        "end": 105,
+        "text": "Nelly",
+        "type": "PERSON"
+      },
+      {
+        "start": 157,
+        "end": 164,
+        "text": "Maritza",
+        "type": "PERSON"
+      },
+      {
+        "start": 198,
+        "end": 205,
+        "text": "Yesenia",
+        "type": "PERSON"
+      },
+      {
+        "start": 235,
+        "end": 242,
+        "text": "Maritza",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

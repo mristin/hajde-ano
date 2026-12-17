@@ -1,0 +1,113 @@
+{
+  "name": "train-es-0218",
+  "description": "Voice message from a pizza delivery rider after a scooter crash, unregistered work, Gastro, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Audio de WhatsApp transcrito, 02.02.2025\n\n«Hola, Don Ramiro, soy el Kevin, el chico venezolano que le hizo la mudanza en diciembre. Mire, le llamo porque tuve un accidente con la moto repartiendo pizzas para Pizzeria Bella Napoli en Lugano, la de Via Cattori. Me pegó un carro en la rotonda. El dueño, el señor Gennaro, dice que como no tengo contrato escrito no es asunto suyo y que tampoco me paga los 600 francos de enero. ¿Usted conoce a alguien en el sindicato? Yo no tengo seguro, creo. Me duele la rodilla. Mi número nuevo es +41 77 512 83 09.»"
+  ],
+  "expected": [
+    {
+      "text": "02.02.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Ramiro",
+      "type": "PERSON"
+    },
+    {
+      "text": "Kevin",
+      "type": "PERSON"
+    },
+    {
+      "text": "venezolano",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Pizzeria Bella Napoli",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Lugano",
+      "type": "CITY"
+    },
+    {
+      "text": "Via Cattori",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "Gennaro",
+      "type": "PERSON"
+    },
+    {
+      "text": "600 francos",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "+41 77 512 83 09",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 30,
+        "end": 40,
+        "text": "02.02.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 53,
+        "end": 59,
+        "text": "Ramiro",
+        "type": "PERSON"
+      },
+      {
+        "start": 68,
+        "end": 73,
+        "text": "Kevin",
+        "type": "PERSON"
+      },
+      {
+        "start": 84,
+        "end": 94,
+        "text": "venezolano",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 208,
+        "end": 229,
+        "text": "Pizzeria Bella Napoli",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 233,
+        "end": 239,
+        "text": "Lugano",
+        "type": "CITY"
+      },
+      {
+        "start": 247,
+        "end": 258,
+        "text": "Via Cattori",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 311,
+        "end": 318,
+        "text": "Gennaro",
+        "type": "PERSON"
+      },
+      {
+        "start": 404,
+        "end": 415,
+        "text": "600 francos",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 533,
+        "end": 549,
+        "text": "+41 77 512 83 09",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

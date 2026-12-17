@@ -1,0 +1,73 @@
+{
+  "name": "test-es-133",
+  "description": "SMS of a temp worker about unpaid travel time between warehouses, Spanish, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "Hola Fabiola, soy Wendy (la de Ecuador). La agencia Jobpilot Rheintal nos manda de Altstätten a Widnau a mitad del turno y no paga el viaje. Son 40 min cada día. Mañana te llamo."
+  ],
+  "expected": [
+    {
+      "text": "Fabiola",
+      "type": "PERSON"
+    },
+    {
+      "text": "Wendy",
+      "type": "PERSON"
+    },
+    {
+      "text": "Ecuador",
+      "type": "COUNTRY"
+    },
+    {
+      "text": "Jobpilot Rheintal",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Altstätten",
+      "type": "CITY"
+    },
+    {
+      "text": "Widnau",
+      "type": "CITY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 5,
+        "end": 12,
+        "text": "Fabiola",
+        "type": "PERSON"
+      },
+      {
+        "start": 18,
+        "end": 23,
+        "text": "Wendy",
+        "type": "PERSON"
+      },
+      {
+        "start": 31,
+        "end": 38,
+        "text": "Ecuador",
+        "type": "COUNTRY"
+      },
+      {
+        "start": 52,
+        "end": 69,
+        "text": "Jobpilot Rheintal",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 83,
+        "end": 93,
+        "text": "Altstätten",
+        "type": "CITY"
+      },
+      {
+        "start": 96,
+        "end": 102,
+        "text": "Widnau",
+        "type": "CITY"
+      }
+    ]
+  ]
+}

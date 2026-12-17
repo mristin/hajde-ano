@@ -1,0 +1,264 @@
+{
+  "name": "test-d-007",
+  "description": "Hotel couple locked out of their staff room after immediate dismissal, Gastro and tenancy, Montreux. Written by hand, all data is fictional.",
+  "documents": [
+    "SMS de Luís Cardoso à sa sœur Filipa, 2 août 2026, 23h14 :\n« Filipa eles mudaram a fechadura do quarto. Estou na rua com a Joana e as malas. O Monsieur Dufaux diz que já não somos empregados do hotel. »",
+    "Note de la permanence ASLOCA Riviera, 3 août 2026\n\nM. Luís Cardoso et Mme Joana Cardoso Lemos, couple portugais, travaillaient tous deux à l'Hôtel Belle-Rive Montreux (Belle-Rive Hôtellerie SA), lui comme plongeur, elle comme femme de chambre. Ils logeaient depuis mai 2024 dans une chambre du personnel à la rue du Pont 5 bis, 1820 Montreux, pour laquelle CHF 690.– par mois étaient retenus sur chaque salaire (donc CHF 1'380.– pour 16 m² !).\n\nLe 31 juillet 2026, le directeur, M. Olivier Dufaux, leur a remis une résiliation des contrats de travail avec effet immédiat, sans motif écrit. Le surlendemain soir, la serrure de la chambre a été changée pendant leur absence ; leurs papiers et l'argent liquide (environ 900 francs) sont restés à l'intérieur.\n\nNous avons expliqué que le logement fait l'objet d'un bail et qu'une expulsion sans décision de l'autorité est illicite. Rendez-vous demain avec notre avocate, Me Anne-Claude Pittet. La famille Cardoso dort en attendant chez Filipa à Clarens."
+  ],
+  "expected": [
+    {
+      "text": "Luís Cardoso",
+      "type": "PERSON"
+    },
+    {
+      "text": "Filipa",
+      "type": "PERSON"
+    },
+    {
+      "text": "2 août 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Joana",
+      "type": "PERSON"
+    },
+    {
+      "text": "Dufaux",
+      "type": "PERSON"
+    },
+    {
+      "text": "ASLOCA Riviera",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "3 août 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Joana Cardoso Lemos",
+      "type": "PERSON"
+    },
+    {
+      "text": "portugais",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Hôtel Belle-Rive Montreux",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Belle-Rive Hôtellerie SA",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "mai 2024",
+      "type": "DATE"
+    },
+    {
+      "text": "rue du Pont 5 bis",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "1820",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Montreux",
+      "type": "CITY"
+    },
+    {
+      "text": "CHF 690.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 1'380.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "31 juillet 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Olivier Dufaux",
+      "type": "PERSON"
+    },
+    {
+      "text": "900 francs",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Anne-Claude Pittet",
+      "type": "PERSON"
+    },
+    {
+      "text": "Cardoso",
+      "type": "FAMILY"
+    },
+    {
+      "text": "Clarens",
+      "type": "CITY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 7,
+        "end": 19,
+        "text": "Luís Cardoso",
+        "type": "PERSON"
+      },
+      {
+        "start": 30,
+        "end": 36,
+        "text": "Filipa",
+        "type": "PERSON"
+      },
+      {
+        "start": 38,
+        "end": 49,
+        "text": "2 août 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 61,
+        "end": 67,
+        "text": "Filipa",
+        "type": "PERSON"
+      },
+      {
+        "start": 123,
+        "end": 128,
+        "text": "Joana",
+        "type": "PERSON"
+      },
+      {
+        "start": 152,
+        "end": 158,
+        "text": "Dufaux",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 22,
+        "end": 36,
+        "text": "ASLOCA Riviera",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 38,
+        "end": 49,
+        "text": "3 août 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 54,
+        "end": 66,
+        "text": "Luís Cardoso",
+        "type": "PERSON"
+      },
+      {
+        "start": 74,
+        "end": 93,
+        "text": "Joana Cardoso Lemos",
+        "type": "PERSON"
+      },
+      {
+        "start": 102,
+        "end": 111,
+        "text": "portugais",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 141,
+        "end": 166,
+        "text": "Hôtel Belle-Rive Montreux",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 168,
+        "end": 192,
+        "text": "Belle-Rive Hôtellerie SA",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 265,
+        "end": 273,
+        "text": "mai 2024",
+        "type": "DATE"
+      },
+      {
+        "start": 309,
+        "end": 326,
+        "text": "rue du Pont 5 bis",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 328,
+        "end": 332,
+        "text": "1820",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 333,
+        "end": 341,
+        "text": "Montreux",
+        "type": "CITY"
+      },
+      {
+        "start": 357,
+        "end": 366,
+        "text": "CHF 690.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 417,
+        "end": 428,
+        "text": "CHF 1'380.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 448,
+        "end": 463,
+        "text": "31 juillet 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 482,
+        "end": 496,
+        "text": "Olivier Dufaux",
+        "type": "PERSON"
+      },
+      {
+        "start": 717,
+        "end": 727,
+        "text": "900 francs",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 920,
+        "end": 938,
+        "text": "Anne-Claude Pittet",
+        "type": "PERSON"
+      },
+      {
+        "start": 951,
+        "end": 958,
+        "text": "Cardoso",
+        "type": "FAMILY"
+      },
+      {
+        "start": 982,
+        "end": 988,
+        "text": "Filipa",
+        "type": "PERSON"
+      },
+      {
+        "start": 991,
+        "end": 998,
+        "text": "Clarens",
+        "type": "CITY"
+      }
+    ]
+  ]
+}

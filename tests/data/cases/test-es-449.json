@@ -1,0 +1,133 @@
+{
+  "name": "test-es-449",
+  "description": "Employer delays registration with the compensation office, Bolivian kitchen worker, gastro, Spanish advice note. Written by hand, all data is fictional.",
+  "documents": [
+    "Nota de asesoría – Kirchliche Fachstelle Arbeit, Aarau, 09.12.2024\n\nLa Sra. Rosmery Vargas Llanque, boliviana, trabaja desde marzo como lavaplatos en el Restaurant Schützenmatt Zofingen (propietario: Sr. Dardan Shabani-Krasniqi). El patrón le descuenta cada mes un 6,4 % para AVS/AI/APG, pero en el extracto de la Ausgleichskasse Gastrosocial no aparece ninguna cotización a su nombre (n.º AVS 756.8833.0161.52).\n\nAdemás, su permiso B depende de este trabajo y el Amt für Migration und Integration Aargau pidió en noviembre una confirmación de empleo, que el patrón no firma.\n\nPasos: carta a la caja de compensación para que controle al empleador; carta al patrón con plazo al 20.12.2024; informar al MIKA de la situación."
+  ],
+  "expected": [
+    {
+      "text": "Kirchliche Fachstelle Arbeit",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Aarau",
+      "type": "CITY"
+    },
+    {
+      "text": "09.12.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Rosmery Vargas Llanque",
+      "type": "PERSON"
+    },
+    {
+      "text": "boliviana",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Restaurant Schützenmatt Zofingen",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Dardan Shabani-Krasniqi",
+      "type": "PERSON"
+    },
+    {
+      "text": "Ausgleichskasse Gastrosocial",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "756.8833.0161.52",
+      "type": "SOCIAL_SECURITY_NUMBER"
+    },
+    {
+      "text": "Amt für Migration und Integration Aargau",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "20.12.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "MIKA",
+      "type": "ORG_ABBREVIATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 19,
+        "end": 47,
+        "text": "Kirchliche Fachstelle Arbeit",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 49,
+        "end": 54,
+        "text": "Aarau",
+        "type": "CITY"
+      },
+      {
+        "start": 56,
+        "end": 66,
+        "text": "09.12.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 76,
+        "end": 98,
+        "text": "Rosmery Vargas Llanque",
+        "type": "PERSON"
+      },
+      {
+        "start": 100,
+        "end": 109,
+        "text": "boliviana",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 153,
+        "end": 185,
+        "text": "Restaurant Schützenmatt Zofingen",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 204,
+        "end": 227,
+        "text": "Dardan Shabani-Krasniqi",
+        "type": "PERSON"
+      },
+      {
+        "start": 314,
+        "end": 342,
+        "text": "Ausgleichskasse Gastrosocial",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 394,
+        "end": 410,
+        "text": "756.8833.0161.52",
+        "type": "SOCIAL_SECURITY_NUMBER"
+      },
+      {
+        "start": 464,
+        "end": 504,
+        "text": "Amt für Migration und Integration Aargau",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 677,
+        "end": 687,
+        "text": "20.12.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 701,
+        "end": 705,
+        "text": "MIKA",
+        "type": "ORG_ABBREVIATION"
+      }
+    ]
+  ]
+}

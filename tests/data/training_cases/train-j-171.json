@@ -1,0 +1,258 @@
+{
+  "name": "train-j-171",
+  "description": "Union demand letter for correct classification and back pay, cooks, Gastro, with employer reply. Written by hand, all data is fictional.",
+  "documents": [
+    "Unia Sektion Thun\nFrutigenstrasse 2, 3600 Thun\n\nGasthof zum Bären Spiez\nHerr Ueli Rubin-Kunz\nSeestrasse 44\n3700 Spiez\n\nThun, 27. Oktober 2025\n\nLohnstufe gemäss L-GAV – Herr Nimal Jayasuriya\n\nSehr geehrter Herr Rubin-Kunz\n\nHerr Nimal Jayasuriya verfügt über ein in Sri Lanka erworbenes Kochdiplom, das durch das SBFI als gleichwertig anerkannt wurde, und arbeitet seit 2. Mai 2024 als Koch in Ihrem Betrieb. Er wird jedoch in Lohnstufe I als Mitarbeiter ohne Berufslehre entlöhnt (CHF 3'666.– statt CHF 4'358.–).\n\nFür 18 Monate ergibt sich eine Differenz von CHF 12'456.– brutto, zuzüglich Anteil 13. Monatslohn. Wir fordern die Nachzahlung bis 28. November 2025.\n\nFreundliche Grüsse\nSabine Indermühle, Gewerkschaftssekretärin",
+    "Sehr geehrte Frau Indermühle\n\nHerr Jayasuriya hat uns das Anerkennungsschreiben erst am 3. Oktober 2025 vorgelegt. Ab diesem Datum zahlen wir selbstverständlich Stufe IIIa. Rückwirkend lehnen wir ab.\n\nFreundliche Grüsse\nU. Rubin"
+  ],
+  "expected": [
+    {
+      "text": "Unia Sektion Thun",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Frutigenstrasse 2",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "3600",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Thun",
+      "type": "CITY"
+    },
+    {
+      "text": "Gasthof zum Bären Spiez",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Ueli Rubin-Kunz",
+      "type": "PERSON"
+    },
+    {
+      "text": "Seestrasse 44",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "3700",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Spiez",
+      "type": "CITY"
+    },
+    {
+      "text": "27. Oktober 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Nimal Jayasuriya",
+      "type": "PERSON"
+    },
+    {
+      "text": "Rubin-Kunz",
+      "type": "PERSON"
+    },
+    {
+      "text": "Sri Lanka",
+      "type": "COUNTRY"
+    },
+    {
+      "text": "2. Mai 2024",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 3'666.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 4'358.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 12'456.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "28. November 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Sabine Indermühle",
+      "type": "PERSON"
+    },
+    {
+      "text": "Indermühle",
+      "type": "PERSON"
+    },
+    {
+      "text": "Jayasuriya",
+      "type": "PERSON"
+    },
+    {
+      "text": "3. Oktober 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "U. Rubin",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 17,
+        "text": "Unia Sektion Thun",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 18,
+        "end": 35,
+        "text": "Frutigenstrasse 2",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 37,
+        "end": 41,
+        "text": "3600",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 42,
+        "end": 46,
+        "text": "Thun",
+        "type": "CITY"
+      },
+      {
+        "start": 48,
+        "end": 71,
+        "text": "Gasthof zum Bären Spiez",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 77,
+        "end": 92,
+        "text": "Ueli Rubin-Kunz",
+        "type": "PERSON"
+      },
+      {
+        "start": 93,
+        "end": 106,
+        "text": "Seestrasse 44",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 107,
+        "end": 111,
+        "text": "3700",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 112,
+        "end": 117,
+        "text": "Spiez",
+        "type": "CITY"
+      },
+      {
+        "start": 119,
+        "end": 123,
+        "text": "Thun",
+        "type": "CITY"
+      },
+      {
+        "start": 125,
+        "end": 141,
+        "text": "27. Oktober 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 173,
+        "end": 189,
+        "text": "Nimal Jayasuriya",
+        "type": "PERSON"
+      },
+      {
+        "start": 210,
+        "end": 220,
+        "text": "Rubin-Kunz",
+        "type": "PERSON"
+      },
+      {
+        "start": 227,
+        "end": 243,
+        "text": "Nimal Jayasuriya",
+        "type": "PERSON"
+      },
+      {
+        "start": 264,
+        "end": 273,
+        "text": "Sri Lanka",
+        "type": "COUNTRY"
+      },
+      {
+        "start": 368,
+        "end": 379,
+        "text": "2. Mai 2024",
+        "type": "DATE"
+      },
+      {
+        "start": 480,
+        "end": 491,
+        "text": "CHF 3'666.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 498,
+        "end": 509,
+        "text": "CHF 4'358.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 558,
+        "end": 570,
+        "text": "CHF 12'456.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 644,
+        "end": 661,
+        "text": "28. November 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 683,
+        "end": 700,
+        "text": "Sabine Indermühle",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 18,
+        "end": 28,
+        "text": "Indermühle",
+        "type": "PERSON"
+      },
+      {
+        "start": 35,
+        "end": 45,
+        "text": "Jayasuriya",
+        "type": "PERSON"
+      },
+      {
+        "start": 88,
+        "end": 103,
+        "text": "3. Oktober 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 220,
+        "end": 228,
+        "text": "U. Rubin",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

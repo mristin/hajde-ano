@@ -1,0 +1,168 @@
+{
+  "name": "test-es-362-ch",
+  "description": "Temporary agency construction worker without accident insurance info, Spanish e-mail exchange, two documents. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "Asunto: accidente en la obra – Sr. Fabian Estupinan\n\nEstimados señores de Bautemp Personal AG:\n\nLes escribo en nombre del Sr. Fabian Estupinan, cedido por ustedes a la empresa Holzbau Gisler AG en Altdorf. El 06.05.2024 se cortó la mano con una sierra circular y está de baja desde entonces. Hasta hoy no ha recibido ninguna indemnización diaria ni el número de siniestro.\n\nLes ruego me indiquen el número de siniestro y la aseguradora.\n\nSaludos cordiales\nCarmen Julia Arbelaez\nCentro de Asesoría para Migrantes, Lucerna\n041 210 58 93",
+    "Sehr geehrte Frau Arbelaez\n\nDer Unfall wurde am 13.05.2024 der Suva gemeldet, Schadennummer 24.71933.0. Das Taggeld wird ab nächster Woche ausbezahlt.\n\nFreundliche Grüsse\nRamona Inderbitzin, Bautemp Personal AG"
+  ],
+  "expected": [
+    {
+      "text": "Fabian Estupinan",
+      "type": "PERSON"
+    },
+    {
+      "text": "Bautemp Personal AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Holzbau Gisler AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Altdorf",
+      "type": "CITY"
+    },
+    {
+      "text": "06.05.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Carmen Julia Arbelaez",
+      "type": "PERSON"
+    },
+    {
+      "text": "Centro de Asesoría para Migrantes",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Lucerna",
+      "type": "CITY"
+    },
+    {
+      "text": "041 210 58 93",
+      "type": "PHONE"
+    },
+    {
+      "text": "Arbelaez",
+      "type": "PERSON"
+    },
+    {
+      "text": "13.05.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Suva",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "24.71933.0",
+      "type": "CASE_NUMBER"
+    },
+    {
+      "text": "Ramona Inderbitzin",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 35,
+        "end": 51,
+        "text": "Fabian Estupinan",
+        "type": "PERSON"
+      },
+      {
+        "start": 74,
+        "end": 93,
+        "text": "Bautemp Personal AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 126,
+        "end": 142,
+        "text": "Fabian Estupinan",
+        "type": "PERSON"
+      },
+      {
+        "start": 176,
+        "end": 193,
+        "text": "Holzbau Gisler AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 197,
+        "end": 204,
+        "text": "Altdorf",
+        "type": "CITY"
+      },
+      {
+        "start": 209,
+        "end": 219,
+        "text": "06.05.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 456,
+        "end": 477,
+        "text": "Carmen Julia Arbelaez",
+        "type": "PERSON"
+      },
+      {
+        "start": 478,
+        "end": 511,
+        "text": "Centro de Asesoría para Migrantes",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 513,
+        "end": 520,
+        "text": "Lucerna",
+        "type": "CITY"
+      },
+      {
+        "start": 521,
+        "end": 534,
+        "text": "041 210 58 93",
+        "type": "PHONE"
+      }
+    ],
+    [
+      {
+        "start": 18,
+        "end": 26,
+        "text": "Arbelaez",
+        "type": "PERSON"
+      },
+      {
+        "start": 48,
+        "end": 58,
+        "text": "13.05.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 63,
+        "end": 67,
+        "text": "Suva",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 92,
+        "end": 102,
+        "text": "24.71933.0",
+        "type": "CASE_NUMBER"
+      },
+      {
+        "start": 171,
+        "end": 189,
+        "text": "Ramona Inderbitzin",
+        "type": "PERSON"
+      },
+      {
+        "start": 191,
+        "end": 210,
+        "text": "Bautemp Personal AG",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

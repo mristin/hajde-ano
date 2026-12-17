@@ -1,0 +1,83 @@
+{
+  "name": "train-k-163",
+  "description": "E-mail of a Ukrainian apprentice in imperfect German, pressured to sign a termination agreement, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "Betreff: Frage Lehre abbrechen\n\nGuten Tag Herr Wenger\n\nIch heisse Oleksandra Hnatiuk, ich mache Lehre Logistikerin EFZ bei Frischwaren Zentrallager Lyssach seit August. Meine Chefin Frau Zaugg schreit jeden Tag und sagt ich bin langsam weil Ausländerin. Am 17.11. sie hat mir Aufhebung von Lehrvertrag gegeben zum Unterschreiben, ich habe nicht unterschrieben. Muss ich? Wenn ich unterschreibe, bekomme ich Arbeitslosengeld? Ich habe Status S.\n\nDanke viel mal\nOleksandra\n+41 77 418 26 93"
+  ],
+  "expected": [
+    {
+      "text": "Wenger",
+      "type": "PERSON"
+    },
+    {
+      "text": "Oleksandra Hnatiuk",
+      "type": "PERSON"
+    },
+    {
+      "text": "Frischwaren Zentrallager Lyssach",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Zaugg",
+      "type": "PERSON"
+    },
+    {
+      "text": "17.11.",
+      "type": "DATE"
+    },
+    {
+      "text": "Oleksandra",
+      "type": "PERSON"
+    },
+    {
+      "text": "+41 77 418 26 93",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 47,
+        "end": 53,
+        "text": "Wenger",
+        "type": "PERSON"
+      },
+      {
+        "start": 66,
+        "end": 84,
+        "text": "Oleksandra Hnatiuk",
+        "type": "PERSON"
+      },
+      {
+        "start": 123,
+        "end": 155,
+        "text": "Frischwaren Zentrallager Lyssach",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 187,
+        "end": 192,
+        "text": "Zaugg",
+        "type": "PERSON"
+      },
+      {
+        "start": 257,
+        "end": 263,
+        "text": "17.11.",
+        "type": "DATE"
+      },
+      {
+        "start": 460,
+        "end": 470,
+        "text": "Oleksandra",
+        "type": "PERSON"
+      },
+      {
+        "start": 471,
+        "end": 487,
+        "text": "+41 77 418 26 93",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

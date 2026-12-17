@@ -1,0 +1,194 @@
+{
+  "name": "train-k-014",
+  "description": "Brasserie stops sick pay after three weeks claiming no insurance duty, union note on CCNT, French, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "Brasserie des Trois-Tilleuls\nGrand-Rue 14, 2000 Neuchâtel\n\nNeuchâtel, le 7 octobre 2025\n\nMonsieur Yassine Ouazzani\nRue des Parcs 63\n2000 Neuchâtel\n\nMonsieur,\n\nVous êtes en arrêt maladie depuis le 22 septembre. Comme vous avez commencé chez nous le 1er juillet 2025, vous n'avez droit qu'à trois semaines de salaire pour la première année de service. Nous cesserons donc tout paiement au 12 octobre. Nous n'avons pas d'assurance perte de gain, ce n'est pas obligatoire.\n\nSalutations\nPascal Jeanneret, gérant",
+    "Note Unia Neuchâtel, 9.10.2025: Faux. La CCNT oblige l'employeur à assurer une perte de gain maladie. Sans assurance, l'employeur doit verser lui-même les prestations prévues (80 % du salaire). M. Ouazzani gagne CHF 4'205.– bruts par mois. Écrire à Jeanneret, délai de 10 jours."
+  ],
+  "expected": [
+    {
+      "text": "Brasserie des Trois-Tilleuls",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Grand-Rue 14",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "2000",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Neuchâtel",
+      "type": "CITY"
+    },
+    {
+      "text": "7 octobre 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Yassine Ouazzani",
+      "type": "PERSON"
+    },
+    {
+      "text": "Rue des Parcs 63",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "22 septembre",
+      "type": "DATE"
+    },
+    {
+      "text": "1er juillet 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "12 octobre",
+      "type": "DATE"
+    },
+    {
+      "text": "Pascal Jeanneret",
+      "type": "PERSON"
+    },
+    {
+      "text": "Unia Neuchâtel",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "9.10.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Ouazzani",
+      "type": "PERSON"
+    },
+    {
+      "text": "CHF 4'205.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Jeanneret",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 28,
+        "text": "Brasserie des Trois-Tilleuls",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 29,
+        "end": 41,
+        "text": "Grand-Rue 14",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 43,
+        "end": 47,
+        "text": "2000",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 48,
+        "end": 57,
+        "text": "Neuchâtel",
+        "type": "CITY"
+      },
+      {
+        "start": 59,
+        "end": 68,
+        "text": "Neuchâtel",
+        "type": "CITY"
+      },
+      {
+        "start": 73,
+        "end": 87,
+        "text": "7 octobre 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 98,
+        "end": 114,
+        "text": "Yassine Ouazzani",
+        "type": "PERSON"
+      },
+      {
+        "start": 115,
+        "end": 131,
+        "text": "Rue des Parcs 63",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 132,
+        "end": 136,
+        "text": "2000",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 137,
+        "end": 146,
+        "text": "Neuchâtel",
+        "type": "CITY"
+      },
+      {
+        "start": 196,
+        "end": 208,
+        "text": "22 septembre",
+        "type": "DATE"
+      },
+      {
+        "start": 248,
+        "end": 264,
+        "text": "1er juillet 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 387,
+        "end": 397,
+        "text": "12 octobre",
+        "type": "DATE"
+      },
+      {
+        "start": 482,
+        "end": 498,
+        "text": "Pascal Jeanneret",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 5,
+        "end": 19,
+        "text": "Unia Neuchâtel",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 21,
+        "end": 30,
+        "text": "9.10.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 197,
+        "end": 205,
+        "text": "Ouazzani",
+        "type": "PERSON"
+      },
+      {
+        "start": 212,
+        "end": 223,
+        "text": "CHF 4'205.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 249,
+        "end": 258,
+        "text": "Jeanneret",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

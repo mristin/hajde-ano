@@ -1,0 +1,129 @@
+{
+  "name": "test-en-129",
+  "description": "E-mail of a former temp worker to the compensation office about missing AHV contributions, Logistik, English. Written by hand, all data is fictional.",
+  "documents": [
+    "To: Ausgleichskasse Zürich, contributions department\nSubject: Missing contributions in my individual account\n\nDear Sir or Madam,\n\nI worked through the temp agency Personalwerk Glatt GmbH as a warehouse worker from 1 March 2023 to 30 November 2023. My payslips show that AHV/IV/EO contributions of CHF 3,214.40 in total were deducted. However, the extract of my individual account that I received last week shows no contributions at all for that period.\n\nCould you please check whether the agency declared my wages and tell me what I need to do?\n\nMy details:\nAbdirahman Jama-Dirie, born 08.08.1990\nAHV no. 756.9022.1557.38\nSchaffhauserstrasse 402, 8152 Glattbrugg\n\nCopies of the payslips are attached.\n\nYours faithfully\nAbdirahman Jama-Dirie"
+  ],
+  "expected": [
+    {
+      "text": "Ausgleichskasse Zürich",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "Personalwerk Glatt GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "1 March 2023",
+      "type": "DATE"
+    },
+    {
+      "text": "30 November 2023",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 3,214.40",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Abdirahman Jama-Dirie",
+      "type": "PERSON"
+    },
+    {
+      "text": "08.08.1990",
+      "type": "DATE_OF_BIRTH"
+    },
+    {
+      "text": "756.9022.1557.38",
+      "type": "SOCIAL_SECURITY_NUMBER"
+    },
+    {
+      "text": "Schaffhauserstrasse 402",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "8152",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Glattbrugg",
+      "type": "CITY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 4,
+        "end": 26,
+        "text": "Ausgleichskasse Zürich",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 163,
+        "end": 186,
+        "text": "Personalwerk Glatt GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 214,
+        "end": 226,
+        "text": "1 March 2023",
+        "type": "DATE"
+      },
+      {
+        "start": 230,
+        "end": 246,
+        "text": "30 November 2023",
+        "type": "DATE"
+      },
+      {
+        "start": 297,
+        "end": 309,
+        "text": "CHF 3,214.40",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 558,
+        "end": 579,
+        "text": "Abdirahman Jama-Dirie",
+        "type": "PERSON"
+      },
+      {
+        "start": 586,
+        "end": 596,
+        "text": "08.08.1990",
+        "type": "DATE_OF_BIRTH"
+      },
+      {
+        "start": 605,
+        "end": 621,
+        "text": "756.9022.1557.38",
+        "type": "SOCIAL_SECURITY_NUMBER"
+      },
+      {
+        "start": 622,
+        "end": 645,
+        "text": "Schaffhauserstrasse 402",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 647,
+        "end": 651,
+        "text": "8152",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 652,
+        "end": 662,
+        "text": "Glattbrugg",
+        "type": "CITY"
+      },
+      {
+        "start": 719,
+        "end": 740,
+        "text": "Abdirahman Jama-Dirie",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

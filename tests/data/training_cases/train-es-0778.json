@@ -1,0 +1,83 @@
+{
+  "name": "train-es-0778",
+  "description": "Short e-mail of a receptionist asking about unequal bonus payments, Gastro, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Asunto: bono de fin de año\n\nHola Sr. Rüegg,\n\nen el Hotel Schwanenquai Rapperswil todos los recepcionistas recibieron un bono de CHF 1'000.– en diciembre, menos yo y la otra compañera extranjera, Thi Hoa. A nosotras nos dieron CHF 300.–. Nadie nos explicó por qué. ¿Me puede ayudar a preguntarlo?\n\nGracias, Valentina Eguiguren\n12.01.2025"
+  ],
+  "expected": [
+    {
+      "text": "Rüegg",
+      "type": "PERSON"
+    },
+    {
+      "text": "Hotel Schwanenquai Rapperswil",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "CHF 1'000.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Thi Hoa",
+      "type": "PERSON"
+    },
+    {
+      "text": "CHF 300.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Valentina Eguiguren",
+      "type": "PERSON"
+    },
+    {
+      "text": "12.01.2025",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 37,
+        "end": 42,
+        "text": "Rüegg",
+        "type": "PERSON"
+      },
+      {
+        "start": 51,
+        "end": 80,
+        "text": "Hotel Schwanenquai Rapperswil",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 128,
+        "end": 139,
+        "text": "CHF 1'000.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 195,
+        "end": 202,
+        "text": "Thi Hoa",
+        "type": "PERSON"
+      },
+      {
+        "start": 226,
+        "end": 235,
+        "text": "CHF 300.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 306,
+        "end": 325,
+        "text": "Valentina Eguiguren",
+        "type": "PERSON"
+      },
+      {
+        "start": 326,
+        "end": 336,
+        "text": "12.01.2025",
+        "type": "DATE"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "name": "test-es-296",
+  "description": "Short e-mail: employer extends notice period because of illness, Reinigung, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Estimada Sra. Olga Benavente:\n\nHemos recibido su nuevo certificado médico. Como usted enfermó durante el plazo de preaviso, este se suspende. Su contrato con Hausperle Zug GmbH termina por lo tanto el 30.09.2025 en lugar del 31.07.2025.\n\nSaludos cordiales\nSimone Iten-Schuler\nAdministración de personal"
+  ],
+  "expected": [
+    {
+      "text": "Olga Benavente",
+      "type": "PERSON"
+    },
+    {
+      "text": "Hausperle Zug GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "30.09.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "31.07.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Simone Iten-Schuler",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 14,
+        "end": 28,
+        "text": "Olga Benavente",
+        "type": "PERSON"
+      },
+      {
+        "start": 158,
+        "end": 176,
+        "text": "Hausperle Zug GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 201,
+        "end": 211,
+        "text": "30.09.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 225,
+        "end": 235,
+        "text": "31.07.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 256,
+        "end": 275,
+        "text": "Simone Iten-Schuler",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "name": "train-es-0314",
+  "description": "Short chat between two domestic workers about a payment by an employer couple, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Lore: amiga los Hürlimann te pagaron al fin?\nDeisy: siii ayer, 1200 francos pero faltan las 2 semanas de julio\nLore: dile a la señora de Solidar Hogar Zürich, la Sra Bösiger, ella sabe\nDeisy: ok mañana la llamo"
+  ],
+  "expected": [
+    {
+      "text": "Lore",
+      "type": "PERSON"
+    },
+    {
+      "text": "Hürlimann",
+      "type": "FAMILY"
+    },
+    {
+      "text": "Deisy",
+      "type": "PERSON"
+    },
+    {
+      "text": "1200 francos",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Solidar Hogar Zürich",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Bösiger",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 4,
+        "text": "Lore",
+        "type": "PERSON"
+      },
+      {
+        "start": 16,
+        "end": 25,
+        "text": "Hürlimann",
+        "type": "FAMILY"
+      },
+      {
+        "start": 45,
+        "end": 50,
+        "text": "Deisy",
+        "type": "PERSON"
+      },
+      {
+        "start": 63,
+        "end": 75,
+        "text": "1200 francos",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 111,
+        "end": 115,
+        "text": "Lore",
+        "type": "PERSON"
+      },
+      {
+        "start": 137,
+        "end": 157,
+        "text": "Solidar Hogar Zürich",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 166,
+        "end": 173,
+        "text": "Bösiger",
+        "type": "PERSON"
+      },
+      {
+        "start": 185,
+        "end": 190,
+        "text": "Deisy",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

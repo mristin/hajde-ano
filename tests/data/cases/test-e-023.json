@@ -1,0 +1,83 @@
+{
+  "name": "test-e-023",
+  "description": "Two-sentence note on fuel deductions from a van driver's wage, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "Klient Erion Shehu (Albanien, B-Ausweis) fährt seit Juni 2025 Lieferwagen für die Gebr. Wyss Kleintransporte GmbH in Burgdorf, die ihm jeden Monat pauschal „Treibstoffanteil Fr. 350.–“ vom Nettolohn abzieht. Der Abzug ist im Vertrag nicht vereinbart; wir verlangen die Rückzahlung von bisher Fr. 5'250.–."
+  ],
+  "expected": [
+    {
+      "text": "Erion Shehu",
+      "type": "PERSON"
+    },
+    {
+      "text": "Albanien",
+      "type": "COUNTRY"
+    },
+    {
+      "text": "Juni 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Gebr. Wyss Kleintransporte GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Burgdorf",
+      "type": "CITY"
+    },
+    {
+      "text": "Fr. 350.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Fr. 5'250.–",
+      "type": "AMOUNT"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 7,
+        "end": 18,
+        "text": "Erion Shehu",
+        "type": "PERSON"
+      },
+      {
+        "start": 20,
+        "end": 28,
+        "text": "Albanien",
+        "type": "COUNTRY"
+      },
+      {
+        "start": 52,
+        "end": 61,
+        "text": "Juni 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 82,
+        "end": 113,
+        "text": "Gebr. Wyss Kleintransporte GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 117,
+        "end": 125,
+        "text": "Burgdorf",
+        "type": "CITY"
+      },
+      {
+        "start": 174,
+        "end": 183,
+        "text": "Fr. 350.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 292,
+        "end": 303,
+        "text": "Fr. 5'250.–",
+        "type": "AMOUNT"
+      }
+    ]
+  ]
+}

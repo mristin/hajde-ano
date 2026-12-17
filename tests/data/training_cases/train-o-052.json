@@ -1,0 +1,131 @@
+{
+  "name": "train-o-052",
+  "description": "WhatsApp from a warehouse worker about a bed rented per person in an overcrowded flat, Logistik, imperfect German. Written by hand, all data is fictional.",
+  "documents": [
+    "[19.11.24, 21:47] Tomasz: guten abend frau schnyder, hier tomasz wiśniewski von lager in Pratteln\n[19.11.24, 21:48] Tomasz: wir sind jetzt 7 leute in wohnung von firma, 3 zimmer. jede bett kostet 550 franken, chef nimmt von lohn\n[19.11.24, 21:49] Tomasz: heute neue zwei polnische kollegen gekommen, schlafen auf matratze in küche und zahlen auch 550\n[19.11.24, 21:50] Tomasz: ist das erlaubt?? vermieter weiss nicht glaube ich\n[20.11.24, 08:12] Beatrice Schnyder: Guten Morgen Herr Wiśniewski, das ist sehr wahrscheinlich nicht in Ordnung. Können Sie am Freitag um 17 Uhr ins Büro der Syna in Liestal kommen? Bringen Sie bitte Lohnabrechnungen mit."
+  ],
+  "expected": [
+    {
+      "text": "Tomasz",
+      "type": "PERSON"
+    },
+    {
+      "text": "schnyder",
+      "type": "PERSON"
+    },
+    {
+      "text": "tomasz wiśniewski",
+      "type": "PERSON"
+    },
+    {
+      "text": "Pratteln",
+      "type": "CITY"
+    },
+    {
+      "text": "550 franken",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "polnische",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Beatrice Schnyder",
+      "type": "PERSON"
+    },
+    {
+      "text": "Wiśniewski",
+      "type": "PERSON"
+    },
+    {
+      "text": "Syna",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Liestal",
+      "type": "CITY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 18,
+        "end": 24,
+        "text": "Tomasz",
+        "type": "PERSON"
+      },
+      {
+        "start": 43,
+        "end": 51,
+        "text": "schnyder",
+        "type": "PERSON"
+      },
+      {
+        "start": 58,
+        "end": 75,
+        "text": "tomasz wiśniewski",
+        "type": "PERSON"
+      },
+      {
+        "start": 89,
+        "end": 97,
+        "text": "Pratteln",
+        "type": "CITY"
+      },
+      {
+        "start": 116,
+        "end": 122,
+        "text": "Tomasz",
+        "type": "PERSON"
+      },
+      {
+        "start": 196,
+        "end": 207,
+        "text": "550 franken",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 247,
+        "end": 253,
+        "text": "Tomasz",
+        "type": "PERSON"
+      },
+      {
+        "start": 271,
+        "end": 280,
+        "text": "polnische",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 369,
+        "end": 375,
+        "text": "Tomasz",
+        "type": "PERSON"
+      },
+      {
+        "start": 446,
+        "end": 463,
+        "text": "Beatrice Schnyder",
+        "type": "PERSON"
+      },
+      {
+        "start": 483,
+        "end": 493,
+        "text": "Wiśniewski",
+        "type": "PERSON"
+      },
+      {
+        "start": 586,
+        "end": 590,
+        "text": "Syna",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 594,
+        "end": 601,
+        "text": "Liestal",
+        "type": "CITY"
+      }
+    ]
+  ]
+}

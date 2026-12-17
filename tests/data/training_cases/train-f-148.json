@@ -1,0 +1,93 @@
+{
+  "name": "train-f-148",
+  "description": "Short email from a hotel HR in Geneva refusing a holiday request with threat, French, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "De: rh@hotel-quai-wilson-geneve.ch\nÀ: mehmet.yildirim.gva@gmail.com\nDate: 03.07.2025\n\nMonsieur Yıldırım,\n\nVos vacances du 14 juillet au 28 juillet sont refusées en raison de la haute saison. Si vous partez malgré tout, nous considérerons qu'il s'agit d'un abandon de poste.\n\nService RH – Hôtel Quai Wilson Genève\nOphélie Brodard"
+  ],
+  "expected": [
+    {
+      "text": "rh@hotel-quai-wilson-geneve.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "mehmet.yildirim.gva@gmail.com",
+      "type": "EMAIL"
+    },
+    {
+      "text": "03.07.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Yıldırım",
+      "type": "PERSON"
+    },
+    {
+      "text": "14 juillet",
+      "type": "DATE"
+    },
+    {
+      "text": "28 juillet",
+      "type": "DATE"
+    },
+    {
+      "text": "Hôtel Quai Wilson Genève",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Ophélie Brodard",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 4,
+        "end": 34,
+        "text": "rh@hotel-quai-wilson-geneve.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 38,
+        "end": 67,
+        "text": "mehmet.yildirim.gva@gmail.com",
+        "type": "EMAIL"
+      },
+      {
+        "start": 74,
+        "end": 84,
+        "text": "03.07.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 95,
+        "end": 103,
+        "text": "Yıldırım",
+        "type": "PERSON"
+      },
+      {
+        "start": 122,
+        "end": 132,
+        "text": "14 juillet",
+        "type": "DATE"
+      },
+      {
+        "start": 136,
+        "end": 146,
+        "text": "28 juillet",
+        "type": "DATE"
+      },
+      {
+        "start": 288,
+        "end": 312,
+        "text": "Hôtel Quai Wilson Genève",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 313,
+        "end": 328,
+        "text": "Ophélie Brodard",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,134 @@
+{
+  "name": "train-e-078",
+  "description": "Temp agency deducts safety shoes and a training fee from a warehouse worker, email exchange, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "Von: Byron Zambrano <byron.zambrano@example.com>\nAn: lohn@rheinjob.example.ch\nDatum: 6. Mai 2025\n\nGuten Tag, auf meiner Abrechnung April sind zwei Abzüge: «Sicherheitsschuhe 129.–» und «Staplerkurs 450.–». Die Schuhe musste ich im Lager der Klybeck Areal Logistik Partner AG tragen und den Kurs hat der Einsatzbetrieb verlangt. Warum muss ich das zahlen? Personalnummer 55-80217.\nByron Zambrano",
+    "Von: Lohnbüro RheinJob Personal AG <lohn@rheinjob.example.ch>\nAn: Byron Zambrano\nDatum: 7. Mai 2025\n\nGuten Tag Herr Zambrano\nGemäss Ziffer 9 Ihres Rahmenvertrags tragen Mitarbeitende die Kosten für persönliche Ausrüstung und Weiterbildung selbst. Der Staplerausweis ist Ihr persönliches Zertifikat. Die Abzüge sind korrekt.\nFreundliche Grüsse\nSarah Vögtli, Lohnbuchhaltung"
+  ],
+  "expected": [
+    {
+      "text": "Byron Zambrano",
+      "type": "PERSON"
+    },
+    {
+      "text": "byron.zambrano@example.com",
+      "type": "EMAIL"
+    },
+    {
+      "text": "lohn@rheinjob.example.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "6. Mai 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Klybeck Areal Logistik Partner AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "55-80217",
+      "type": "CUSTOMER_NUMBER"
+    },
+    {
+      "text": "RheinJob Personal AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "7. Mai 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Zambrano",
+      "type": "PERSON"
+    },
+    {
+      "text": "Sarah Vögtli",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 5,
+        "end": 19,
+        "text": "Byron Zambrano",
+        "type": "PERSON"
+      },
+      {
+        "start": 21,
+        "end": 47,
+        "text": "byron.zambrano@example.com",
+        "type": "EMAIL"
+      },
+      {
+        "start": 53,
+        "end": 77,
+        "text": "lohn@rheinjob.example.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 85,
+        "end": 96,
+        "text": "6. Mai 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 241,
+        "end": 274,
+        "text": "Klybeck Areal Logistik Partner AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 370,
+        "end": 378,
+        "text": "55-80217",
+        "type": "CUSTOMER_NUMBER"
+      },
+      {
+        "start": 380,
+        "end": 394,
+        "text": "Byron Zambrano",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 14,
+        "end": 34,
+        "text": "RheinJob Personal AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 36,
+        "end": 60,
+        "text": "lohn@rheinjob.example.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 66,
+        "end": 80,
+        "text": "Byron Zambrano",
+        "type": "PERSON"
+      },
+      {
+        "start": 88,
+        "end": 99,
+        "text": "7. Mai 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 116,
+        "end": 124,
+        "text": "Zambrano",
+        "type": "PERSON"
+      },
+      {
+        "start": 343,
+        "end": 355,
+        "text": "Sarah Vögtli",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

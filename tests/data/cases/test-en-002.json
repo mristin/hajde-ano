@@ -1,0 +1,129 @@
+{
+  "name": "test-en-002",
+  "description": "WhatsApp messages of a waitress asking her manager for unpaid wages, Gastro, English. Written by hand, all data is fictional.",
+  "documents": [
+    "[09.01.25, 21:14] Grace Wanjiru: hi Mr Bühlmann, still no salary for December on my account. rent is due tomorrow\n[09.01.25, 21:40] Toni Bühlmann: accountant is sick, next week\n[16.01.25, 10:02] Grace Wanjiru: its next week now. CHF 3,640 net missing. please\n[16.01.25, 18:55] Toni Bühlmann: Grace dont stress me, the restaurant had bad december\n[16.01.25, 19:01] Grace Wanjiru: that is not my problem sir, I worked every shift at Ristorante Fontanella. I will go to the union"
+  ],
+  "expected": [
+    {
+      "text": "09.01.25",
+      "type": "DATE"
+    },
+    {
+      "text": "Grace Wanjiru",
+      "type": "PERSON"
+    },
+    {
+      "text": "Bühlmann",
+      "type": "PERSON"
+    },
+    {
+      "text": "Toni Bühlmann",
+      "type": "PERSON"
+    },
+    {
+      "text": "16.01.25",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 3,640",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Grace",
+      "type": "PERSON"
+    },
+    {
+      "text": "Ristorante Fontanella",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 1,
+        "end": 9,
+        "text": "09.01.25",
+        "type": "DATE"
+      },
+      {
+        "start": 18,
+        "end": 31,
+        "text": "Grace Wanjiru",
+        "type": "PERSON"
+      },
+      {
+        "start": 39,
+        "end": 47,
+        "text": "Bühlmann",
+        "type": "PERSON"
+      },
+      {
+        "start": 115,
+        "end": 123,
+        "text": "09.01.25",
+        "type": "DATE"
+      },
+      {
+        "start": 132,
+        "end": 145,
+        "text": "Toni Bühlmann",
+        "type": "PERSON"
+      },
+      {
+        "start": 178,
+        "end": 186,
+        "text": "16.01.25",
+        "type": "DATE"
+      },
+      {
+        "start": 195,
+        "end": 208,
+        "text": "Grace Wanjiru",
+        "type": "PERSON"
+      },
+      {
+        "start": 229,
+        "end": 238,
+        "text": "CHF 3,640",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 260,
+        "end": 268,
+        "text": "16.01.25",
+        "type": "DATE"
+      },
+      {
+        "start": 277,
+        "end": 290,
+        "text": "Toni Bühlmann",
+        "type": "PERSON"
+      },
+      {
+        "start": 292,
+        "end": 297,
+        "text": "Grace",
+        "type": "PERSON"
+      },
+      {
+        "start": 347,
+        "end": 355,
+        "text": "16.01.25",
+        "type": "DATE"
+      },
+      {
+        "start": 364,
+        "end": 377,
+        "text": "Grace Wanjiru",
+        "type": "PERSON"
+      },
+      {
+        "start": 431,
+        "end": 452,
+        "text": "Ristorante Fontanella",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

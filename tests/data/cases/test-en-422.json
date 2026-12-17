@@ -1,0 +1,142 @@
+{
+  "name": "test-en-422",
+  "description": "Agency cancels assignment one day after start, worker claims notice period wages, English e-mail exchange, logistics. Written by hand, all data is fictional.",
+  "documents": [
+    "Dear Ms Pfenninger,\n\nI started on Monday 14 April at the warehouse of Coldchain Mittelland AG in Oftringen through your agency Staffinity AG. On Tuesday evening you called and said the client does not want me anymore. My contract says the notice period in the first three months is two working days. I was not paid for these two days. Please pay me the two days, 16 hours at CHF 26.80.\n\nRegards,\nSamuel Boateng-Ofori\nPersonnel no. 230-77814",
+    "Dear Mr Boateng-Ofori,\n\nThe notice period is respected if we inform you two days before. As the client stopped the assignment immediately, we offered you another assignment in Zofingen for Wednesday, which you refused. Therefore no wages are due.\n\nKind regards\nSilvia Pfenninger\nStaffinity AG, Aarau"
+  ],
+  "expected": [
+    {
+      "text": "Pfenninger",
+      "type": "PERSON"
+    },
+    {
+      "text": "14 April",
+      "type": "DATE"
+    },
+    {
+      "text": "Coldchain Mittelland AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Oftringen",
+      "type": "CITY"
+    },
+    {
+      "text": "Staffinity AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "CHF 26.80",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Samuel Boateng-Ofori",
+      "type": "PERSON"
+    },
+    {
+      "text": "230-77814",
+      "type": "CUSTOMER_NUMBER"
+    },
+    {
+      "text": "Boateng-Ofori",
+      "type": "PERSON"
+    },
+    {
+      "text": "Zofingen",
+      "type": "CITY"
+    },
+    {
+      "text": "Silvia Pfenninger",
+      "type": "PERSON"
+    },
+    {
+      "text": "Aarau",
+      "type": "CITY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 8,
+        "end": 18,
+        "text": "Pfenninger",
+        "type": "PERSON"
+      },
+      {
+        "start": 41,
+        "end": 49,
+        "text": "14 April",
+        "type": "DATE"
+      },
+      {
+        "start": 70,
+        "end": 93,
+        "text": "Coldchain Mittelland AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 97,
+        "end": 106,
+        "text": "Oftringen",
+        "type": "CITY"
+      },
+      {
+        "start": 127,
+        "end": 140,
+        "text": "Staffinity AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 375,
+        "end": 384,
+        "text": "CHF 26.80",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 396,
+        "end": 416,
+        "text": "Samuel Boateng-Ofori",
+        "type": "PERSON"
+      },
+      {
+        "start": 431,
+        "end": 440,
+        "text": "230-77814",
+        "type": "CUSTOMER_NUMBER"
+      }
+    ],
+    [
+      {
+        "start": 8,
+        "end": 21,
+        "text": "Boateng-Ofori",
+        "type": "PERSON"
+      },
+      {
+        "start": 176,
+        "end": 184,
+        "text": "Zofingen",
+        "type": "CITY"
+      },
+      {
+        "start": 261,
+        "end": 278,
+        "text": "Silvia Pfenninger",
+        "type": "PERSON"
+      },
+      {
+        "start": 279,
+        "end": 292,
+        "text": "Staffinity AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 294,
+        "end": 299,
+        "text": "Aarau",
+        "type": "CITY"
+      }
+    ]
+  ]
+}

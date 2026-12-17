@@ -1,0 +1,78 @@
+{
+  "name": "test-en-113",
+  "description": "Text messages between a warehouse boss and an on-call worker without minimum hours, Logistik, English. Written by hand, all data is fictional.",
+  "documents": [
+    "Morning Kwame, no work tomorrow and Friday, volume is down. Don't come to the hub in Oftringen. I'll text you Sunday for next week. – Sandro, Fürst Lagerlogistik",
+    "Sandro this is the 3rd week like this. Since 02.09. I had 11 hours. The contract says 60% not \"when we need you\". I cannot pay my rent. Kwame"
+  ],
+  "expected": [
+    {
+      "text": "Kwame",
+      "type": "PERSON"
+    },
+    {
+      "text": "Oftringen",
+      "type": "CITY"
+    },
+    {
+      "text": "Sandro",
+      "type": "PERSON"
+    },
+    {
+      "text": "Fürst Lagerlogistik",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "02.09.",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 8,
+        "end": 13,
+        "text": "Kwame",
+        "type": "PERSON"
+      },
+      {
+        "start": 85,
+        "end": 94,
+        "text": "Oftringen",
+        "type": "CITY"
+      },
+      {
+        "start": 134,
+        "end": 140,
+        "text": "Sandro",
+        "type": "PERSON"
+      },
+      {
+        "start": 142,
+        "end": 161,
+        "text": "Fürst Lagerlogistik",
+        "type": "ORGANIZATION"
+      }
+    ],
+    [
+      {
+        "start": 0,
+        "end": 6,
+        "text": "Sandro",
+        "type": "PERSON"
+      },
+      {
+        "start": 45,
+        "end": 51,
+        "text": "02.09.",
+        "type": "DATE"
+      },
+      {
+        "start": 136,
+        "end": 141,
+        "text": "Kwame",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

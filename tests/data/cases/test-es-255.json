@@ -1,0 +1,59 @@
+{
+  "name": "test-es-255",
+  "description": "Short SMS about notice period during probation, Gastro, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "De: Café Bellavista Locarno\nPara: Joaquín\n\nJoaquín, como hablamos, terminamos el período de prueba. Último día 19/04/2025 (7 días de preaviso). El salario final con las horas se paga a fin de mes. Saludos, Mirko Bernasconi"
+  ],
+  "expected": [
+    {
+      "text": "Café Bellavista Locarno",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Joaquín",
+      "type": "PERSON"
+    },
+    {
+      "text": "19/04/2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Mirko Bernasconi",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 4,
+        "end": 27,
+        "text": "Café Bellavista Locarno",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 34,
+        "end": 41,
+        "text": "Joaquín",
+        "type": "PERSON"
+      },
+      {
+        "start": 43,
+        "end": 50,
+        "text": "Joaquín",
+        "type": "PERSON"
+      },
+      {
+        "start": 111,
+        "end": 121,
+        "text": "19/04/2025",
+        "type": "DATE"
+      },
+      {
+        "start": 206,
+        "end": 222,
+        "text": "Mirko Bernasconi",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,219 @@
+{
+  "name": "test-es-421",
+  "description": "Temp agency ends assignment after pregnancy announcement, cleaning, Spanish, three documents. Written by hand, all data is fictional.",
+  "documents": [
+    "Hola Sra. Wyrsch, soy Dayana Ortiz. La agencia Proactiva Personaldienste me llamó hoy y me dijo que la misión en el hospital de Uster termina el viernes. Fue dos días después de que le dije a la jefa de equipo que estoy embarazada. Mi contrato decía hasta el 31.03.2025.",
+    "Nota de asesoría, Frauenzentrale Zürich, 21.01.2025, B. Wyrsch\nDayana Ortiz Sarmiento, dominicana, permiso B, limpiadora por Proactiva Personaldienste en el Spital Uster desde el 04.11.2024. Contrato de misión por tiempo determinado hasta el 31.03.2025. Embarazo en la 10.ª semana. La agencia termina la misión el 24.01.2025. En contratos temporales por tiempo determinado no hay protección contra el despido, pero hay que revisar si es realmente determinado y si la Ley de igualdad se aplica (despido discriminatorio). Pedir el contrato marco y el contrato de misión.",
+    "Sehr geehrte Frau Wyrsch\n\nDer Einsatz von Frau Ortiz wurde auf Wunsch des Einsatzbetriebs vorzeitig beendet, weil die Reinigung umorganisiert wird. Mit der Schwangerschaft hat dies nichts zu tun. Den Lohn bis 31.03.2025 von insgesamt CHF 6'870.– brutto werden wir selbstverständlich auszahlen.\n\nFreundliche Grüsse\nRoman Steffen\nProactiva Personaldienste AG, Filiale Uster"
+  ],
+  "expected": [
+    {
+      "text": "Wyrsch",
+      "type": "PERSON"
+    },
+    {
+      "text": "Dayana Ortiz",
+      "type": "PERSON"
+    },
+    {
+      "text": "Proactiva Personaldienste",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Uster",
+      "type": "CITY"
+    },
+    {
+      "text": "31.03.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Frauenzentrale Zürich",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "21.01.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "B. Wyrsch",
+      "type": "PERSON"
+    },
+    {
+      "text": "Dayana Ortiz Sarmiento",
+      "type": "PERSON"
+    },
+    {
+      "text": "dominicana",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Spital Uster",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "04.11.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "24.01.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Ortiz",
+      "type": "PERSON"
+    },
+    {
+      "text": "CHF 6'870.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Roman Steffen",
+      "type": "PERSON"
+    },
+    {
+      "text": "Proactiva Personaldienste AG",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 10,
+        "end": 16,
+        "text": "Wyrsch",
+        "type": "PERSON"
+      },
+      {
+        "start": 22,
+        "end": 34,
+        "text": "Dayana Ortiz",
+        "type": "PERSON"
+      },
+      {
+        "start": 47,
+        "end": 72,
+        "text": "Proactiva Personaldienste",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 128,
+        "end": 133,
+        "text": "Uster",
+        "type": "CITY"
+      },
+      {
+        "start": 259,
+        "end": 269,
+        "text": "31.03.2025",
+        "type": "DATE"
+      }
+    ],
+    [
+      {
+        "start": 18,
+        "end": 39,
+        "text": "Frauenzentrale Zürich",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 41,
+        "end": 51,
+        "text": "21.01.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 53,
+        "end": 62,
+        "text": "B. Wyrsch",
+        "type": "PERSON"
+      },
+      {
+        "start": 63,
+        "end": 85,
+        "text": "Dayana Ortiz Sarmiento",
+        "type": "PERSON"
+      },
+      {
+        "start": 87,
+        "end": 97,
+        "text": "dominicana",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 125,
+        "end": 150,
+        "text": "Proactiva Personaldienste",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 157,
+        "end": 169,
+        "text": "Spital Uster",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 179,
+        "end": 189,
+        "text": "04.11.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 242,
+        "end": 252,
+        "text": "31.03.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 314,
+        "end": 324,
+        "text": "24.01.2025",
+        "type": "DATE"
+      }
+    ],
+    [
+      {
+        "start": 18,
+        "end": 24,
+        "text": "Wyrsch",
+        "type": "PERSON"
+      },
+      {
+        "start": 47,
+        "end": 52,
+        "text": "Ortiz",
+        "type": "PERSON"
+      },
+      {
+        "start": 209,
+        "end": 219,
+        "text": "31.03.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 234,
+        "end": 245,
+        "text": "CHF 6'870.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 314,
+        "end": 327,
+        "text": "Roman Steffen",
+        "type": "PERSON"
+      },
+      {
+        "start": 328,
+        "end": 356,
+        "text": "Proactiva Personaldienste AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 366,
+        "end": 371,
+        "text": "Uster",
+        "type": "CITY"
+      }
+    ]
+  ]
+}

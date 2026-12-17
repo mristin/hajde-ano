@@ -1,0 +1,73 @@
+{
+  "name": "test-a-099",
+  "description": "Bike courier in a cooperative gets no paid holidays, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "Telefonnotiz 15.01.2026: Herr Simon Ammeter, Velokurier bei der Velokurier Nord Genossenschaft in Oerlikon, erhält seit zwei Jahren keine bezahlten Ferien, weil er als «Genossenschafter» gelte. Er hat aber einen Arbeitsvertrag mit einem Stundenlohn von CHF 25.50. Rückruf am Abend erwünscht: 079 615 03 47."
+  ],
+  "expected": [
+    {
+      "text": "15.01.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Simon Ammeter",
+      "type": "PERSON"
+    },
+    {
+      "text": "Velokurier Nord Genossenschaft",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Oerlikon",
+      "type": "CITY"
+    },
+    {
+      "text": "CHF 25.50",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "079 615 03 47",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 13,
+        "end": 23,
+        "text": "15.01.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 30,
+        "end": 43,
+        "text": "Simon Ammeter",
+        "type": "PERSON"
+      },
+      {
+        "start": 64,
+        "end": 94,
+        "text": "Velokurier Nord Genossenschaft",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 98,
+        "end": 106,
+        "text": "Oerlikon",
+        "type": "CITY"
+      },
+      {
+        "start": 253,
+        "end": 262,
+        "text": "CHF 25.50",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 292,
+        "end": 305,
+        "text": "079 615 03 47",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "name": "train-i-143",
+  "description": "Chat between a bar worker and a counsellor about a Krankenkasse daily allowance form the employer has not signed, Gastro, informal. Written by hand, all data is fictional.",
+  "documents": [
+    "mo 09:14 – Jade: hey sorry wieder ich 🙈 die taggeldversicherung will dass der chef das formular unterschreibt, er sagt er hat keine zeit\nmo 09:15 – Jade: ist jetzt schon 5 wochen\nmo 10:02 – Beratung Kontaktstelle Arbeit: Hallo Jade, wie heisst die Versicherung genau und der Betrieb?\nmo 10:05 – Jade: CSS und Bar Glühwurm in Aarau, chef ist der Yannick\nmo 10:06 – Jade: nachname Steinmann glaub\nmo 10:20 – Beratung Kontaktstelle Arbeit: Ok. Sie können das Formular auch selber an die CSS schicken mit dem Arztzeugnis und einem Satz, dass der Arbeitgeber nicht unterschreibt. Die Versicherung fragt dann selber nach. Ihre Vers.-Nr. steht auf der Karte, bitte mitschicken.\nmo 10:22 – Jade: ok danke 🙏 ist 86.442.913-0"
+  ],
+  "expected": [
+    {
+      "text": "Jade",
+      "type": "PERSON"
+    },
+    {
+      "text": "CSS",
+      "type": "ORG_ABBREVIATION"
+    },
+    {
+      "text": "Bar Glühwurm",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Aarau",
+      "type": "CITY"
+    },
+    {
+      "text": "Yannick",
+      "type": "PERSON"
+    },
+    {
+      "text": "Steinmann",
+      "type": "PERSON"
+    },
+    {
+      "text": "86.442.913-0",
+      "type": "CUSTOMER_NUMBER"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 11,
+        "end": 15,
+        "text": "Jade",
+        "type": "PERSON"
+      },
+      {
+        "start": 148,
+        "end": 152,
+        "text": "Jade",
+        "type": "PERSON"
+      },
+      {
+        "start": 227,
+        "end": 231,
+        "text": "Jade",
+        "type": "PERSON"
+      },
+      {
+        "start": 295,
+        "end": 299,
+        "text": "Jade",
+        "type": "PERSON"
+      },
+      {
+        "start": 301,
+        "end": 304,
+        "text": "CSS",
+        "type": "ORG_ABBREVIATION"
+      },
+      {
+        "start": 309,
+        "end": 321,
+        "text": "Bar Glühwurm",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 325,
+        "end": 330,
+        "text": "Aarau",
+        "type": "CITY"
+      },
+      {
+        "start": 345,
+        "end": 352,
+        "text": "Yannick",
+        "type": "PERSON"
+      },
+      {
+        "start": 364,
+        "end": 368,
+        "text": "Jade",
+        "type": "PERSON"
+      },
+      {
+        "start": 379,
+        "end": 388,
+        "text": "Steinmann",
+        "type": "PERSON"
+      },
+      {
+        "start": 484,
+        "end": 487,
+        "text": "CSS",
+        "type": "ORG_ABBREVIATION"
+      },
+      {
+        "start": 682,
+        "end": 686,
+        "text": "Jade",
+        "type": "PERSON"
+      },
+      {
+        "start": 703,
+        "end": 715,
+        "text": "86.442.913-0",
+        "type": "CUSTOMER_NUMBER"
+      }
+    ]
+  ]
+}

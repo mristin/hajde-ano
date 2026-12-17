@@ -1,0 +1,43 @@
+{
+  "name": "train-k-146",
+  "description": "Very short SMS from a waiter about the cook threatening him for being gay, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "Hallo Frau Imhof, Koch Bekir hat heute Messer gezeigt und gesagt \"nächstes Mal bist du dran, Schwuler\". Ich gehe morgen nicht arbeiten. Rafael"
+  ],
+  "expected": [
+    {
+      "text": "Imhof",
+      "type": "PERSON"
+    },
+    {
+      "text": "Bekir",
+      "type": "PERSON"
+    },
+    {
+      "text": "Rafael",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 11,
+        "end": 16,
+        "text": "Imhof",
+        "type": "PERSON"
+      },
+      {
+        "start": 23,
+        "end": 28,
+        "text": "Bekir",
+        "type": "PERSON"
+      },
+      {
+        "start": 136,
+        "end": 142,
+        "text": "Rafael",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,127 @@
+{
+  "name": "test-es-443",
+  "description": "Chat in broken Spanish about agency deducting housing and transport, construction. Written by hand, all data is fictional.",
+  "documents": [
+    "Brayan: profe ya me llego la lohnabrechnung de marzo\nBrayan: me sacaron 600 franco de vivienda y 180 franco de transporte, el bus de la agencia\nRafaela Gisler: Hola Brayan. ¿Cuánto le quedó neto?\nBrayan: 2150 francos no mas. la agencia es Alpbau Temporär de Chur\nRafaela Gisler: Mándeme foto de la nómina y del contrato. El transporte a la obra normalmente lo paga el empleador. Lo vemos el jueves 10.04 en la oficina de la Hohenbühlstrasse 4."
+  ],
+  "expected": [
+    {
+      "text": "Brayan",
+      "type": "PERSON"
+    },
+    {
+      "text": "600 franco",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "180 franco",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Rafaela Gisler",
+      "type": "PERSON"
+    },
+    {
+      "text": "2150 francos",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Alpbau Temporär",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Chur",
+      "type": "CITY"
+    },
+    {
+      "text": "10.04",
+      "type": "DATE"
+    },
+    {
+      "text": "Hohenbühlstrasse 4",
+      "type": "ADDRESS"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 6,
+        "text": "Brayan",
+        "type": "PERSON"
+      },
+      {
+        "start": 53,
+        "end": 59,
+        "text": "Brayan",
+        "type": "PERSON"
+      },
+      {
+        "start": 72,
+        "end": 82,
+        "text": "600 franco",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 97,
+        "end": 107,
+        "text": "180 franco",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 144,
+        "end": 158,
+        "text": "Rafaela Gisler",
+        "type": "PERSON"
+      },
+      {
+        "start": 165,
+        "end": 171,
+        "text": "Brayan",
+        "type": "PERSON"
+      },
+      {
+        "start": 196,
+        "end": 202,
+        "text": "Brayan",
+        "type": "PERSON"
+      },
+      {
+        "start": 204,
+        "end": 216,
+        "text": "2150 francos",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 239,
+        "end": 254,
+        "text": "Alpbau Temporär",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 258,
+        "end": 262,
+        "text": "Chur",
+        "type": "CITY"
+      },
+      {
+        "start": 263,
+        "end": 277,
+        "text": "Rafaela Gisler",
+        "type": "PERSON"
+      },
+      {
+        "start": 398,
+        "end": 403,
+        "text": "10.04",
+        "type": "DATE"
+      },
+      {
+        "start": 424,
+        "end": 442,
+        "text": "Hohenbühlstrasse 4",
+        "type": "ADDRESS"
+      }
+    ]
+  ]
+}

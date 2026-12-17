@@ -1,0 +1,93 @@
+{
+  "name": "test-es-282",
+  "description": "E-mail from worker to employer refusing to sign termination agreement during illness, Reinigung, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "De: milagros.cuenca1985@bluewin.ch\nPara: info@purissima-reinigung.ch\nAsunto: Acuerdo de terminación\n\nBuenos días Sr. Oberholzer:\n\nRecibí ayer el «acuerdo de terminación de mutuo acuerdo» con fecha 14/10/2024. No lo voy a firmar. Estoy enferma desde el 30 de septiembre y tengo certificado. Me aconsejaron en el sindicato que si firmo pierdo la protección y también podría tener problemas con la caja de desempleo.\n\nSi la empresa quiere terminar el contrato, tiene que respetar el plazo de preaviso después de mi enfermedad.\n\nSaludos,\nMilagros Cuenca Alvarado\nPurissima Reinigung GmbH, equipo Schlieren"
+  ],
+  "expected": [
+    {
+      "text": "milagros.cuenca1985@bluewin.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "info@purissima-reinigung.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "Oberholzer",
+      "type": "PERSON"
+    },
+    {
+      "text": "14/10/2024",
+      "type": "DATE"
+    },
+    {
+      "text": "30 de septiembre",
+      "type": "DATE"
+    },
+    {
+      "text": "Milagros Cuenca Alvarado",
+      "type": "PERSON"
+    },
+    {
+      "text": "Purissima Reinigung GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Schlieren",
+      "type": "CITY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 4,
+        "end": 34,
+        "text": "milagros.cuenca1985@bluewin.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 41,
+        "end": 68,
+        "text": "info@purissima-reinigung.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 117,
+        "end": 127,
+        "text": "Oberholzer",
+        "type": "PERSON"
+      },
+      {
+        "start": 197,
+        "end": 207,
+        "text": "14/10/2024",
+        "type": "DATE"
+      },
+      {
+        "start": 252,
+        "end": 268,
+        "text": "30 de septiembre",
+        "type": "DATE"
+      },
+      {
+        "start": 534,
+        "end": 558,
+        "text": "Milagros Cuenca Alvarado",
+        "type": "PERSON"
+      },
+      {
+        "start": 559,
+        "end": 583,
+        "text": "Purissima Reinigung GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 592,
+        "end": 601,
+        "text": "Schlieren",
+        "type": "CITY"
+      }
+    ]
+  ]
+}

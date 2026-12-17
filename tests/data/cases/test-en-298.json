@@ -1,0 +1,191 @@
+{
+  "name": "test-en-298",
+  "description": "Three documents: dismissal of a pregnant cook, her reply, and the employer's withdrawal, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "Gasthaus Säntisblick Herisau, Oberdorfstrasse 9, 9100 Herisau – 3 September 2024\n\nDear Ms Hadiza Musa,\n\nwe terminate your employment as cook with the notice period of one month to 31 October 2024.\n\nKind regards, Stefan Nef, owner",
+    "Hadiza Musa, Kasernenstrasse 22, 9100 Herisau – 6 September 2024\n\nDear Mr Nef,\n\nI am eleven weeks pregnant; please find attached the certificate of my doctor. According to Swiss law your notice is therefore void. I am ready to continue working.\n\nHadiza Musa",
+    "Gasthaus Säntisblick Herisau – 10 September 2024\n\nDear Ms Musa,\n\nwe acknowledge your letter and withdraw the notice of 3 September 2024. Your employment continues unchanged.\n\nStefan Nef"
+  ],
+  "expected": [
+    {
+      "text": "Gasthaus Säntisblick Herisau",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Oberdorfstrasse 9",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "9100",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Herisau",
+      "type": "CITY"
+    },
+    {
+      "text": "3 September 2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Hadiza Musa",
+      "type": "PERSON"
+    },
+    {
+      "text": "31 October 2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Stefan Nef",
+      "type": "PERSON"
+    },
+    {
+      "text": "Kasernenstrasse 22",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "6 September 2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Nef",
+      "type": "PERSON"
+    },
+    {
+      "text": "10 September 2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Musa",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 28,
+        "text": "Gasthaus Säntisblick Herisau",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 30,
+        "end": 47,
+        "text": "Oberdorfstrasse 9",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 49,
+        "end": 53,
+        "text": "9100",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 54,
+        "end": 61,
+        "text": "Herisau",
+        "type": "CITY"
+      },
+      {
+        "start": 64,
+        "end": 80,
+        "text": "3 September 2024",
+        "type": "DATE"
+      },
+      {
+        "start": 90,
+        "end": 101,
+        "text": "Hadiza Musa",
+        "type": "PERSON"
+      },
+      {
+        "start": 180,
+        "end": 195,
+        "text": "31 October 2024",
+        "type": "DATE"
+      },
+      {
+        "start": 212,
+        "end": 222,
+        "text": "Stefan Nef",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 0,
+        "end": 11,
+        "text": "Hadiza Musa",
+        "type": "PERSON"
+      },
+      {
+        "start": 13,
+        "end": 31,
+        "text": "Kasernenstrasse 22",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 33,
+        "end": 37,
+        "text": "9100",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 38,
+        "end": 45,
+        "text": "Herisau",
+        "type": "CITY"
+      },
+      {
+        "start": 48,
+        "end": 64,
+        "text": "6 September 2024",
+        "type": "DATE"
+      },
+      {
+        "start": 74,
+        "end": 77,
+        "text": "Nef",
+        "type": "PERSON"
+      },
+      {
+        "start": 246,
+        "end": 257,
+        "text": "Hadiza Musa",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 0,
+        "end": 28,
+        "text": "Gasthaus Säntisblick Herisau",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 31,
+        "end": 48,
+        "text": "10 September 2024",
+        "type": "DATE"
+      },
+      {
+        "start": 58,
+        "end": 62,
+        "text": "Musa",
+        "type": "PERSON"
+      },
+      {
+        "start": 119,
+        "end": 135,
+        "text": "3 September 2024",
+        "type": "DATE"
+      },
+      {
+        "start": 175,
+        "end": 185,
+        "text": "Stefan Nef",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,193 @@
+{
+  "name": "train-g-052",
+  "description": "WhatsApp chat of a food delivery rider in St. Gallen about deactivated account and missing pay. Written by hand, all data is fictional.",
+  "documents": [
+    "[12.02.25, 21:47] Kerem: hallo frau zollinger ich bin wieder blockiert in app von Lieferflink, seit gestern\n[12.02.25, 21:48] Kerem: sie sagen ich bin zu langsam aber es war schnee in rotmonten 😡\n[12.02.25, 21:52] Seraina Zollinger: Guten Abend Kerem, haben Sie eine Mail bekommen? Bitte schicken Sie mir einen Screenshot.\n[12.02.25, 21:55] Kerem: ja hier. und januar lohn fehlt noch Fr. 640.-\n[12.02.25, 21:56] Kerem: mein voller name für brief: Kerem Aydoğdu, Langgasse 61, 9008 St. Gallen\n[12.02.25, 22:01] Seraina Zollinger: Danke. Ich schreibe morgen an die Lieferflink GmbH. Gute Nacht!"
+  ],
+  "expected": [
+    {
+      "text": "12.02.25",
+      "type": "DATE"
+    },
+    {
+      "text": "Kerem",
+      "type": "PERSON"
+    },
+    {
+      "text": "zollinger",
+      "type": "PERSON"
+    },
+    {
+      "text": "Lieferflink",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "rotmonten",
+      "type": "CITY"
+    },
+    {
+      "text": "Seraina Zollinger",
+      "type": "PERSON"
+    },
+    {
+      "text": "Fr. 640.-",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Kerem Aydoğdu",
+      "type": "PERSON"
+    },
+    {
+      "text": "Langgasse 61",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "9008",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "St. Gallen",
+      "type": "CITY"
+    },
+    {
+      "text": "Lieferflink GmbH",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 1,
+        "end": 9,
+        "text": "12.02.25",
+        "type": "DATE"
+      },
+      {
+        "start": 18,
+        "end": 23,
+        "text": "Kerem",
+        "type": "PERSON"
+      },
+      {
+        "start": 36,
+        "end": 45,
+        "text": "zollinger",
+        "type": "PERSON"
+      },
+      {
+        "start": 82,
+        "end": 93,
+        "text": "Lieferflink",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 109,
+        "end": 117,
+        "text": "12.02.25",
+        "type": "DATE"
+      },
+      {
+        "start": 126,
+        "end": 131,
+        "text": "Kerem",
+        "type": "PERSON"
+      },
+      {
+        "start": 184,
+        "end": 193,
+        "text": "rotmonten",
+        "type": "CITY"
+      },
+      {
+        "start": 197,
+        "end": 205,
+        "text": "12.02.25",
+        "type": "DATE"
+      },
+      {
+        "start": 214,
+        "end": 231,
+        "text": "Seraina Zollinger",
+        "type": "PERSON"
+      },
+      {
+        "start": 245,
+        "end": 250,
+        "text": "Kerem",
+        "type": "PERSON"
+      },
+      {
+        "start": 324,
+        "end": 332,
+        "text": "12.02.25",
+        "type": "DATE"
+      },
+      {
+        "start": 341,
+        "end": 346,
+        "text": "Kerem",
+        "type": "PERSON"
+      },
+      {
+        "start": 384,
+        "end": 393,
+        "text": "Fr. 640.-",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 395,
+        "end": 403,
+        "text": "12.02.25",
+        "type": "DATE"
+      },
+      {
+        "start": 412,
+        "end": 417,
+        "text": "Kerem",
+        "type": "PERSON"
+      },
+      {
+        "start": 447,
+        "end": 460,
+        "text": "Kerem Aydoğdu",
+        "type": "PERSON"
+      },
+      {
+        "start": 462,
+        "end": 474,
+        "text": "Langgasse 61",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 476,
+        "end": 480,
+        "text": "9008",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 481,
+        "end": 491,
+        "text": "St. Gallen",
+        "type": "CITY"
+      },
+      {
+        "start": 493,
+        "end": 501,
+        "text": "12.02.25",
+        "type": "DATE"
+      },
+      {
+        "start": 510,
+        "end": 527,
+        "text": "Seraina Zollinger",
+        "type": "PERSON"
+      },
+      {
+        "start": 563,
+        "end": 579,
+        "text": "Lieferflink GmbH",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "name": "train-h-185",
+  "description": "Italian message from a cleaner in Glarus to his union, holiday not granted, Italian. Written by hand, all data is fictional.",
+  "documents": [
+    "Buongiorno signora Marti,\nsono Giuseppe Lo Presti, lavoro per la ditta Pulizie Tödi Sagl a Glarus, facciamo le pulizie nella casa anziani e negli uffici del comune. Ho chiesto le ferie dal 14 luglio al 1° agosto per andare in Calabria dalla mamma che è malata, ma il capo, signor Ruedi Elmer, dice di no perché manca personale. Ho ancora 18 giorni di ferie dall'anno scorso. Posso andare lo stesso? Grazie mille.\nGiuseppe, 079 812 66 05"
+  ],
+  "expected": [
+    {
+      "text": "Marti",
+      "type": "PERSON"
+    },
+    {
+      "text": "Giuseppe Lo Presti",
+      "type": "PERSON"
+    },
+    {
+      "text": "Pulizie Tödi Sagl",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Glarus",
+      "type": "CITY"
+    },
+    {
+      "text": "14 luglio",
+      "type": "DATE"
+    },
+    {
+      "text": "1° agosto",
+      "type": "DATE"
+    },
+    {
+      "text": "Ruedi Elmer",
+      "type": "PERSON"
+    },
+    {
+      "text": "Giuseppe",
+      "type": "PERSON"
+    },
+    {
+      "text": "079 812 66 05",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 19,
+        "end": 24,
+        "text": "Marti",
+        "type": "PERSON"
+      },
+      {
+        "start": 31,
+        "end": 49,
+        "text": "Giuseppe Lo Presti",
+        "type": "PERSON"
+      },
+      {
+        "start": 71,
+        "end": 88,
+        "text": "Pulizie Tödi Sagl",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 91,
+        "end": 97,
+        "text": "Glarus",
+        "type": "CITY"
+      },
+      {
+        "start": 189,
+        "end": 198,
+        "text": "14 luglio",
+        "type": "DATE"
+      },
+      {
+        "start": 202,
+        "end": 211,
+        "text": "1° agosto",
+        "type": "DATE"
+      },
+      {
+        "start": 280,
+        "end": 291,
+        "text": "Ruedi Elmer",
+        "type": "PERSON"
+      },
+      {
+        "start": 413,
+        "end": 421,
+        "text": "Giuseppe",
+        "type": "PERSON"
+      },
+      {
+        "start": 423,
+        "end": 436,
+        "text": "079 812 66 05",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,125 @@
+{
+  "name": "train-n-196",
+  "description": "E-mail from hotel housekeeper to union with list of defects in staff house, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "Von: Lucía Arévalo Ortega <lucia.arevalo.o@gmx.ch>\nAn: beratung@unia-ostschweiz.ch\nDatum: 04.11.2024\nBetreff: Personalhaus Hotel Säntisgruss\n\nGuten Tag\n\nWie am Telefon besprochen, hier die Liste der Probleme im Personalhaus vom Hotel Säntisgruss in Wildhaus (ich wohne Zimmer 5 seit 10.6.2024):\n\n1. Heizung nur 2 Stunden am Tag an, sonst kalt\n2. Schimmel in der Dusche im 1. Stock\n3. Zimmer 6 und 7: je drei Personen in Zimmer für zwei\n4. Waschmaschine kaputt seit August, wir müssen ins Dorf\n5. Kein Schloss an der Zimmertür\n\nWir zahlen CHF 560.– pro Monat. Die Gouvernante, Frau Heidi Looser, sagt, die Direktion weiss es.\n\nViele Grüsse\nLucía Arévalo Ortega\n079 288 54 31"
+  ],
+  "expected": [
+    {
+      "text": "Lucía Arévalo Ortega",
+      "type": "PERSON"
+    },
+    {
+      "text": "lucia.arevalo.o@gmx.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "beratung@unia-ostschweiz.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "04.11.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Hotel Säntisgruss",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Wildhaus",
+      "type": "CITY"
+    },
+    {
+      "text": "10.6.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 560.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Heidi Looser",
+      "type": "PERSON"
+    },
+    {
+      "text": "079 288 54 31",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 5,
+        "end": 25,
+        "text": "Lucía Arévalo Ortega",
+        "type": "PERSON"
+      },
+      {
+        "start": 27,
+        "end": 49,
+        "text": "lucia.arevalo.o@gmx.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 55,
+        "end": 82,
+        "text": "beratung@unia-ostschweiz.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 90,
+        "end": 100,
+        "text": "04.11.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 123,
+        "end": 140,
+        "text": "Hotel Säntisgruss",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 228,
+        "end": 245,
+        "text": "Hotel Säntisgruss",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 249,
+        "end": 257,
+        "text": "Wildhaus",
+        "type": "CITY"
+      },
+      {
+        "start": 283,
+        "end": 292,
+        "text": "10.6.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 538,
+        "end": 547,
+        "text": "CHF 560.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 581,
+        "end": 593,
+        "text": "Heidi Looser",
+        "type": "PERSON"
+      },
+      {
+        "start": 639,
+        "end": 659,
+        "text": "Lucía Arévalo Ortega",
+        "type": "PERSON"
+      },
+      {
+        "start": 660,
+        "end": 673,
+        "text": "079 288 54 31",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

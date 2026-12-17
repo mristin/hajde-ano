@@ -1,0 +1,232 @@
+{
+  "name": "test-d-122",
+  "description": "Transcribed payslip with unexplained deductions and wage below minimum, union comment, Reinigung, Rapperswil-Jona. Written by hand, all data is fictional.",
+  "documents": [
+    "Abschrift Lohnabrechnung Oktober 2026 (eingereicht von Frau Ayan Mohamud Dirie, Rapperswil-Jona)\n\nArbeitgeberin: Obersee Reinigungs-Team GmbH, Neue Jonastrasse 51, 8640 Rapperswil\nMitarbeiterin: Ayan Mohamud Dirie, Personal-Nr. 0417, AHV-Nr. 756.9021.4473.18\nStunden: 112.5 à Fr. 21.00 = Fr. 2'362.50\nFerienentschädigung: –\nAbzüge: AHV/IV/EO/ALV 6.4 %: Fr. 151.20; NBU: Fr. 32.10; ‚Berufskleidung‘: Fr. 60.00; ‚Schlüsselverlust‘: Fr. 150.00; ‚Akonto Wohnung‘: Fr. 400.00\nAuszahlung: Fr. 1'569.20 auf IBAN CH71 0078 1612 3456 7801 2",
+    "Kommentar Unia, M. Steiner: Kein Ferienzuschlag ausgewiesen; Stundenlohn unter dem GAV-Minimum; Abzug ‚Schlüsselverlust‘ ohne jeden Nachweis; ‚Akonto Wohnung‘ völlig unklar – Frau Dirie wohnt gar nicht in einer Wohnung der Arbeitgeberin! Abklären."
+  ],
+  "expected": [
+    {
+      "text": "Oktober 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Ayan Mohamud Dirie",
+      "type": "PERSON"
+    },
+    {
+      "text": "Rapperswil-Jona",
+      "type": "CITY"
+    },
+    {
+      "text": "Obersee Reinigungs-Team GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Neue Jonastrasse 51",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "8640",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Rapperswil",
+      "type": "CITY"
+    },
+    {
+      "text": "0417",
+      "type": "CUSTOMER_NUMBER"
+    },
+    {
+      "text": "756.9021.4473.18",
+      "type": "SOCIAL_SECURITY_NUMBER"
+    },
+    {
+      "text": "Fr. 21.00",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Fr. 2'362.50",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Fr. 151.20",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Fr. 32.10",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Fr. 60.00",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Fr. 150.00",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Fr. 400.00",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Fr. 1'569.20",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CH71 0078 1612 3456 7801 2",
+      "type": "IBAN"
+    },
+    {
+      "text": "Unia",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Steiner",
+      "type": "PERSON"
+    },
+    {
+      "text": "Dirie",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 25,
+        "end": 37,
+        "text": "Oktober 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 60,
+        "end": 78,
+        "text": "Ayan Mohamud Dirie",
+        "type": "PERSON"
+      },
+      {
+        "start": 80,
+        "end": 95,
+        "text": "Rapperswil-Jona",
+        "type": "CITY"
+      },
+      {
+        "start": 113,
+        "end": 141,
+        "text": "Obersee Reinigungs-Team GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 143,
+        "end": 162,
+        "text": "Neue Jonastrasse 51",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 164,
+        "end": 168,
+        "text": "8640",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 169,
+        "end": 179,
+        "text": "Rapperswil",
+        "type": "CITY"
+      },
+      {
+        "start": 195,
+        "end": 213,
+        "text": "Ayan Mohamud Dirie",
+        "type": "PERSON"
+      },
+      {
+        "start": 228,
+        "end": 232,
+        "text": "0417",
+        "type": "CUSTOMER_NUMBER"
+      },
+      {
+        "start": 242,
+        "end": 258,
+        "text": "756.9021.4473.18",
+        "type": "SOCIAL_SECURITY_NUMBER"
+      },
+      {
+        "start": 276,
+        "end": 285,
+        "text": "Fr. 21.00",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 288,
+        "end": 300,
+        "text": "Fr. 2'362.50",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 353,
+        "end": 363,
+        "text": "Fr. 151.20",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 370,
+        "end": 379,
+        "text": "Fr. 32.10",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 399,
+        "end": 408,
+        "text": "Fr. 60.00",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 430,
+        "end": 440,
+        "text": "Fr. 150.00",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 460,
+        "end": 470,
+        "text": "Fr. 400.00",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 483,
+        "end": 495,
+        "text": "Fr. 1'569.20",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 505,
+        "end": 531,
+        "text": "CH71 0078 1612 3456 7801 2",
+        "type": "IBAN"
+      }
+    ],
+    [
+      {
+        "start": 10,
+        "end": 14,
+        "text": "Unia",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 19,
+        "end": 26,
+        "text": "Steiner",
+        "type": "PERSON"
+      },
+      {
+        "start": 180,
+        "end": 185,
+        "text": "Dirie",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

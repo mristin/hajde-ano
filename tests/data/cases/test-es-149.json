@@ -1,0 +1,93 @@
+{
+  "name": "test-es-149",
+  "description": "Voice message transcript of a Peruvian warehouse worker about a reduced contract, Spanish, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "Transcripción, mensaje del 21/07/2025:\n\n\"Hola señorita Muriel, buenas. Soy Edith Villanueva, peruana, la del almacén de Spielwaren Express en Wil. Me hicieron firmar un papel que baja mi contrato del 100 al 60 por ciento desde agosto, y me dijeron que si no firmo me despiden. Yo firmé porque tenía miedo. Ahora gano como 2.400 francos y no me alcanza para el alquiler. ¿Se puede hacer algo? Llámeme al 078 233 70 19, por favor.\""
+  ],
+  "expected": [
+    {
+      "text": "21/07/2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Muriel",
+      "type": "PERSON"
+    },
+    {
+      "text": "Edith Villanueva",
+      "type": "PERSON"
+    },
+    {
+      "text": "peruana",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Spielwaren Express",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Wil",
+      "type": "CITY"
+    },
+    {
+      "text": "2.400 francos",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "078 233 70 19",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 27,
+        "end": 37,
+        "text": "21/07/2025",
+        "type": "DATE"
+      },
+      {
+        "start": 55,
+        "end": 61,
+        "text": "Muriel",
+        "type": "PERSON"
+      },
+      {
+        "start": 75,
+        "end": 91,
+        "text": "Edith Villanueva",
+        "type": "PERSON"
+      },
+      {
+        "start": 93,
+        "end": 100,
+        "text": "peruana",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 120,
+        "end": 138,
+        "text": "Spielwaren Express",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 142,
+        "end": 145,
+        "text": "Wil",
+        "type": "CITY"
+      },
+      {
+        "start": 322,
+        "end": 335,
+        "text": "2.400 francos",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 403,
+        "end": 416,
+        "text": "078 233 70 19",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

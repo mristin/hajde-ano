@@ -1,0 +1,63 @@
+{
+  "name": "train-i-043",
+  "description": "Short SMS from employer threatening to cut electricity in service flat, Reinigung. Written by hand, all data is fictional.",
+  "documents": [
+    "Von 079 551 90 12, 04.12.2025, 07:48:\nGordana wenn du heute wieder nicht kommst wegen «Rücken» stelle ich Strom in der Wohnung ab. Du wohnst dort weil du für mich putzt, vergiss das nicht. D. Schnyder, Putz-Express Schnyder"
+  ],
+  "expected": [
+    {
+      "text": "079 551 90 12",
+      "type": "PHONE"
+    },
+    {
+      "text": "04.12.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Gordana",
+      "type": "PERSON"
+    },
+    {
+      "text": "D. Schnyder",
+      "type": "PERSON"
+    },
+    {
+      "text": "Putz-Express Schnyder",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 4,
+        "end": 17,
+        "text": "079 551 90 12",
+        "type": "PHONE"
+      },
+      {
+        "start": 19,
+        "end": 29,
+        "text": "04.12.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 38,
+        "end": 45,
+        "text": "Gordana",
+        "type": "PERSON"
+      },
+      {
+        "start": 189,
+        "end": 200,
+        "text": "D. Schnyder",
+        "type": "PERSON"
+      },
+      {
+        "start": 202,
+        "end": 223,
+        "text": "Putz-Express Schnyder",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,133 @@
+{
+  "name": "test-es-252",
+  "description": "WhatsApp chat about dismissal during sick leave, cleaning, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "[08:12] Yesenia: hola señora Brändli, buenos días, me llego una carta de la empresa que me despiden 😢 y yo estoy con certificado medico hasta el 30 de septiembre\n[08:15] Silvia Brändli (Caritas): Hola Yesenia. ¿De qué fecha es la carta y cuándo te enfermaste?\n[08:17] Yesenia: enferma desde 2 de septiembre, la carta dice 9.9.2024, de Blitzblank Facility AG\n[08:20] Silvia Brändli (Caritas): Entonces la carta llegó durante el período de protección. En tu primer año de servicio son 30 días. El despido es nulo, no vale. Tienes que mandarles una carta. ¿Puedes venir el jueves a Luzern?\n[08:21] Yesenia: si puedo, gracias!!"
+  ],
+  "expected": [
+    {
+      "text": "Yesenia",
+      "type": "PERSON"
+    },
+    {
+      "text": "Brändli",
+      "type": "PERSON"
+    },
+    {
+      "text": "30 de septiembre",
+      "type": "DATE"
+    },
+    {
+      "text": "Silvia Brändli",
+      "type": "PERSON"
+    },
+    {
+      "text": "Caritas",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "2 de septiembre",
+      "type": "DATE"
+    },
+    {
+      "text": "9.9.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Blitzblank Facility AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Luzern",
+      "type": "CITY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 8,
+        "end": 15,
+        "text": "Yesenia",
+        "type": "PERSON"
+      },
+      {
+        "start": 29,
+        "end": 36,
+        "text": "Brändli",
+        "type": "PERSON"
+      },
+      {
+        "start": 145,
+        "end": 161,
+        "text": "30 de septiembre",
+        "type": "DATE"
+      },
+      {
+        "start": 170,
+        "end": 184,
+        "text": "Silvia Brändli",
+        "type": "PERSON"
+      },
+      {
+        "start": 186,
+        "end": 193,
+        "text": "Caritas",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 201,
+        "end": 208,
+        "text": "Yesenia",
+        "type": "PERSON"
+      },
+      {
+        "start": 268,
+        "end": 275,
+        "text": "Yesenia",
+        "type": "PERSON"
+      },
+      {
+        "start": 291,
+        "end": 306,
+        "text": "2 de septiembre",
+        "type": "DATE"
+      },
+      {
+        "start": 322,
+        "end": 330,
+        "text": "9.9.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 335,
+        "end": 357,
+        "text": "Blitzblank Facility AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 366,
+        "end": 380,
+        "text": "Silvia Brändli",
+        "type": "PERSON"
+      },
+      {
+        "start": 382,
+        "end": 389,
+        "text": "Caritas",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 579,
+        "end": 585,
+        "text": "Luzern",
+        "type": "CITY"
+      },
+      {
+        "start": 595,
+        "end": 602,
+        "text": "Yesenia",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

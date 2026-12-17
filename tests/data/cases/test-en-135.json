@@ -1,0 +1,117 @@
+{
+  "name": "test-en-135",
+  "description": "Chat between a temp agency and a worker about an illegal permit fee, Logistik, English. Written by hand, all data is fictional.",
+  "documents": [
+    "StaffBridge Zug: Dear Pooja, to start Monday at the warehouse in Rotkreuz we need CHF 250 for the permit administration. Cash at our office, Bahnhofplatz 3, Zug. Regards Mike\nPooja: Hi Mike, I asked at Unia, they say an agency is not allowed to charge workers for this.\nStaffBridge Zug: It is the rule for all new people. Otherwise we take the next candidate.\nPooja: Then please send me this rule in writing with the name of your company. I will not pay cash."
+  ],
+  "expected": [
+    {
+      "text": "StaffBridge Zug",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Pooja",
+      "type": "PERSON"
+    },
+    {
+      "text": "Rotkreuz",
+      "type": "CITY"
+    },
+    {
+      "text": "CHF 250",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Bahnhofplatz 3",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "Zug",
+      "type": "CITY"
+    },
+    {
+      "text": "Mike",
+      "type": "PERSON"
+    },
+    {
+      "text": "Unia",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 15,
+        "text": "StaffBridge Zug",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 22,
+        "end": 27,
+        "text": "Pooja",
+        "type": "PERSON"
+      },
+      {
+        "start": 65,
+        "end": 73,
+        "text": "Rotkreuz",
+        "type": "CITY"
+      },
+      {
+        "start": 82,
+        "end": 89,
+        "text": "CHF 250",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 141,
+        "end": 155,
+        "text": "Bahnhofplatz 3",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 157,
+        "end": 160,
+        "text": "Zug",
+        "type": "CITY"
+      },
+      {
+        "start": 170,
+        "end": 174,
+        "text": "Mike",
+        "type": "PERSON"
+      },
+      {
+        "start": 175,
+        "end": 180,
+        "text": "Pooja",
+        "type": "PERSON"
+      },
+      {
+        "start": 185,
+        "end": 189,
+        "text": "Mike",
+        "type": "PERSON"
+      },
+      {
+        "start": 202,
+        "end": 206,
+        "text": "Unia",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 270,
+        "end": 285,
+        "text": "StaffBridge Zug",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 360,
+        "end": 365,
+        "text": "Pooja",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

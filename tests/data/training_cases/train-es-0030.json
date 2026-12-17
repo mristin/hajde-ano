@@ -1,0 +1,83 @@
+{
+  "name": "train-es-0030",
+  "description": "E-mail of a kitchen assistant to a restaurant owner asking for overtime list, Gastro, Spanish with errors. Written by hand, all data is fictional.",
+  "documents": [
+    "Para: info@trattoria-sassello.ch\nAsunto: horas extras\n\nSeñor Bernasconi buenas\n\nle escribo porque nesecito la lista de mis horas del 2024. Yo trabaje casi todos los domingos y en la nomina nunca sale nada de horas extras. La señora Daniela de la oficina me dijo q hable con usted. Por favor mande la lista a este correo hasta el 15 de enero.\n\nGracias\nJairo Antonio Bermeo\nTrattoria Sassello, Lugano"
+  ],
+  "expected": [
+    {
+      "text": "info@trattoria-sassello.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "Bernasconi",
+      "type": "PERSON"
+    },
+    {
+      "text": "Daniela",
+      "type": "PERSON"
+    },
+    {
+      "text": "15 de enero",
+      "type": "DATE"
+    },
+    {
+      "text": "Jairo Antonio Bermeo",
+      "type": "PERSON"
+    },
+    {
+      "text": "Trattoria Sassello",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Lugano",
+      "type": "CITY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 6,
+        "end": 32,
+        "text": "info@trattoria-sassello.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 61,
+        "end": 71,
+        "text": "Bernasconi",
+        "type": "PERSON"
+      },
+      {
+        "start": 232,
+        "end": 239,
+        "text": "Daniela",
+        "type": "PERSON"
+      },
+      {
+        "start": 329,
+        "end": 340,
+        "text": "15 de enero",
+        "type": "DATE"
+      },
+      {
+        "start": 351,
+        "end": 371,
+        "text": "Jairo Antonio Bermeo",
+        "type": "PERSON"
+      },
+      {
+        "start": 372,
+        "end": 390,
+        "text": "Trattoria Sassello",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 392,
+        "end": 398,
+        "text": "Lugano",
+        "type": "CITY"
+      }
+    ]
+  ]
+}

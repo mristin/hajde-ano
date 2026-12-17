@@ -1,0 +1,83 @@
+{
+  "name": "train-es-0544",
+  "description": "Voice message transcript, cook paid less during split-shift weeks, Gastro, Spanish with German words. Written by hand, all data is fictional.",
+  "documents": [
+    "Mensaje de voz transcrito, 27/05/2025, de Fermín Echazú\n\n\"Buenas, Sra. Kuhn, soy Fermín, el cocinero del Seehof Arbon. Le cuento que este mes la Lohnabrechnung vino con 30 horas menos. El Chef, el señor Brunschwiler, dice que las horas del Zimmerstunde no cuentan, pero yo esos días tenía que estar con el Pikett por si llegaba un grupo. O sea que no podía irme. ¿Usted cree que eso se paga? Le mando fotos del Dienstplan. Mi correo es fermin.echazu@gmail.com. Gracias.\""
+  ],
+  "expected": [
+    {
+      "text": "27/05/2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Fermín Echazú",
+      "type": "PERSON"
+    },
+    {
+      "text": "Kuhn",
+      "type": "PERSON"
+    },
+    {
+      "text": "Fermín",
+      "type": "PERSON"
+    },
+    {
+      "text": "Seehof Arbon",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Brunschwiler",
+      "type": "PERSON"
+    },
+    {
+      "text": "fermin.echazu@gmail.com",
+      "type": "EMAIL"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 27,
+        "end": 37,
+        "text": "27/05/2025",
+        "type": "DATE"
+      },
+      {
+        "start": 42,
+        "end": 55,
+        "text": "Fermín Echazú",
+        "type": "PERSON"
+      },
+      {
+        "start": 71,
+        "end": 75,
+        "text": "Kuhn",
+        "type": "PERSON"
+      },
+      {
+        "start": 81,
+        "end": 87,
+        "text": "Fermín",
+        "type": "PERSON"
+      },
+      {
+        "start": 105,
+        "end": 117,
+        "text": "Seehof Arbon",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 203,
+        "end": 215,
+        "text": "Brunschwiler",
+        "type": "PERSON"
+      },
+      {
+        "start": 436,
+        "end": 459,
+        "text": "fermin.echazu@gmail.com",
+        "type": "EMAIL"
+      }
+    ]
+  ]
+}

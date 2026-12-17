@@ -1,0 +1,205 @@
+{
+  "name": "test-es-428",
+  "description": "Couple of cleaners hired via agency, staff housing in Valais, rent and deposit dispute, Spanish letter, couple surname. Written by hand, all data is fictional.",
+  "documents": [
+    "Sierre, 2 de diciembre de 2024\n\nSeñores\nValrhône Intérim SA\nAvenue Général-Guisan 30\n3960 Sierre\n\nSeñores:\n\nnosotros, los esposos Llumiquinga, trabajamos desde el 1 de julio hasta el 30 de noviembre de 2024 como limpiadores en el Hôtel des Bisses en Crans-Montana por medio de su agencia. Ustedes nos alquilaron un estudio en la Route de Sion 14 por CHF 1'100.– al mes y nos pidieron una garantía de CHF 2'200.– en efectivo.\n\nEntregamos el estudio limpio el 30.11.2024, el Sr. Clavien lo vio y no dijo nada. Hasta hoy no nos devolvieron la garantía. Les pedimos transferirla a la cuenta CH71 8080 8002 6619 4430 5 en un plazo de 10 días; si no, iremos a la Commission de conciliation en matière de baux à loyer.\n\nCon saludos,\nLlumiquinga\n076 318 90 44"
+  ],
+  "expected": [
+    {
+      "text": "Sierre",
+      "type": "CITY"
+    },
+    {
+      "text": "2 de diciembre de 2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Valrhône Intérim SA",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Avenue Général-Guisan 30",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "3960",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Llumiquinga",
+      "type": "FAMILY"
+    },
+    {
+      "text": "1 de julio",
+      "type": "DATE"
+    },
+    {
+      "text": "30 de noviembre de 2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Hôtel des Bisses",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Crans-Montana",
+      "type": "CITY"
+    },
+    {
+      "text": "Route de Sion 14",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "CHF 1'100.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 2'200.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "30.11.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Clavien",
+      "type": "PERSON"
+    },
+    {
+      "text": "CH71 8080 8002 6619 4430 5",
+      "type": "IBAN"
+    },
+    {
+      "text": "Commission de conciliation en matière de baux à loyer",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "076 318 90 44",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 6,
+        "text": "Sierre",
+        "type": "CITY"
+      },
+      {
+        "start": 8,
+        "end": 30,
+        "text": "2 de diciembre de 2024",
+        "type": "DATE"
+      },
+      {
+        "start": 40,
+        "end": 59,
+        "text": "Valrhône Intérim SA",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 60,
+        "end": 84,
+        "text": "Avenue Général-Guisan 30",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 85,
+        "end": 89,
+        "text": "3960",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 90,
+        "end": 96,
+        "text": "Sierre",
+        "type": "CITY"
+      },
+      {
+        "start": 130,
+        "end": 141,
+        "text": "Llumiquinga",
+        "type": "FAMILY"
+      },
+      {
+        "start": 163,
+        "end": 173,
+        "text": "1 de julio",
+        "type": "DATE"
+      },
+      {
+        "start": 183,
+        "end": 206,
+        "text": "30 de noviembre de 2024",
+        "type": "DATE"
+      },
+      {
+        "start": 230,
+        "end": 246,
+        "text": "Hôtel des Bisses",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 250,
+        "end": 263,
+        "text": "Crans-Montana",
+        "type": "CITY"
+      },
+      {
+        "start": 329,
+        "end": 345,
+        "text": "Route de Sion 14",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 350,
+        "end": 361,
+        "text": "CHF 1'100.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 400,
+        "end": 411,
+        "text": "CHF 2'200.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 458,
+        "end": 468,
+        "text": "30.11.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 477,
+        "end": 484,
+        "text": "Clavien",
+        "type": "PERSON"
+      },
+      {
+        "start": 587,
+        "end": 613,
+        "text": "CH71 8080 8002 6619 4430 5",
+        "type": "IBAN"
+      },
+      {
+        "start": 657,
+        "end": 710,
+        "text": "Commission de conciliation en matière de baux à loyer",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 726,
+        "end": 737,
+        "text": "Llumiquinga",
+        "type": "FAMILY"
+      },
+      {
+        "start": 738,
+        "end": 751,
+        "text": "076 318 90 44",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

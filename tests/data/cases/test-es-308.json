@@ -1,0 +1,169 @@
+{
+  "name": "test-es-308",
+  "description": "Conciliation request for unpaid overtime of a live-in carer placed by an agency, care work, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Solicitud de conciliación (traducción de trabajo)\n\nA la Schlichtungsbehörde für Arbeitsrecht des Bezirks Bülach\n\nDemandante: Sra. Inés Matamoros Fiallos, Dorfstrasse 3, 8180 Bülach\nDemandada: HomeCare Rhein GmbH, Industriestrasse 22, 8302 Kloten\n\nPretensión: pago de CHF 14'360.– brutos por horas de presencia no remuneradas.\n\nMotivación: La demandante trabajó del 01.05.2023 al 31.10.2024 como cuidadora interna con clientes asignados por la demandada. El contrato preveía 42 horas semanales; de hecho la demandante estaba presente día y noche, cinco días seguidos. La demandada no registraba el tiempo de trabajo.\n\nBülach, 12.12.2024\nPor la demandante: lic. iur. Pascal Tschudin, Advokatur Tschudin & Moser"
+  ],
+  "expected": [
+    {
+      "text": "Schlichtungsbehörde für Arbeitsrecht des Bezirks Bülach",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "Inés Matamoros Fiallos",
+      "type": "PERSON"
+    },
+    {
+      "text": "Dorfstrasse 3",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "8180",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Bülach",
+      "type": "CITY"
+    },
+    {
+      "text": "HomeCare Rhein GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Industriestrasse 22",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "8302",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Kloten",
+      "type": "CITY"
+    },
+    {
+      "text": "CHF 14'360.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "01.05.2023",
+      "type": "DATE"
+    },
+    {
+      "text": "31.10.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "12.12.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Pascal Tschudin",
+      "type": "PERSON"
+    },
+    {
+      "text": "Advokatur Tschudin & Moser",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 56,
+        "end": 111,
+        "text": "Schlichtungsbehörde für Arbeitsrecht des Bezirks Bülach",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 130,
+        "end": 152,
+        "text": "Inés Matamoros Fiallos",
+        "type": "PERSON"
+      },
+      {
+        "start": 154,
+        "end": 167,
+        "text": "Dorfstrasse 3",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 169,
+        "end": 173,
+        "text": "8180",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 174,
+        "end": 180,
+        "text": "Bülach",
+        "type": "CITY"
+      },
+      {
+        "start": 192,
+        "end": 211,
+        "text": "HomeCare Rhein GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 213,
+        "end": 232,
+        "text": "Industriestrasse 22",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 234,
+        "end": 238,
+        "text": "8302",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 239,
+        "end": 245,
+        "text": "Kloten",
+        "type": "CITY"
+      },
+      {
+        "start": 267,
+        "end": 279,
+        "text": "CHF 14'360.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 365,
+        "end": 375,
+        "text": "01.05.2023",
+        "type": "DATE"
+      },
+      {
+        "start": 379,
+        "end": 389,
+        "text": "31.10.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 617,
+        "end": 623,
+        "text": "Bülach",
+        "type": "CITY"
+      },
+      {
+        "start": 625,
+        "end": 635,
+        "text": "12.12.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 665,
+        "end": 680,
+        "text": "Pascal Tschudin",
+        "type": "PERSON"
+      },
+      {
+        "start": 682,
+        "end": 708,
+        "text": "Advokatur Tschudin & Moser",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

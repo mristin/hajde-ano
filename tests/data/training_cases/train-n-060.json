@@ -1,0 +1,161 @@
+{
+  "name": "train-n-060",
+  "description": "WhatsApp messages of a kitchen helper in imperfect German about missing payslips, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "[12.09.25, 22:14] Mohammad Rezaei: guten abend frau stöckli, ich habe wieder kein lohnzettel bekommen. 3 monat schon nicht\n[12.09.25, 22:15] Mohammad Rezaei: chef sagt geld kommt bar, aber ich brauche zettel für migrationsamt verlängern ausweis\n[13.09.25, 08:02] Esther Stöckli: Guten Morgen Herr Rezaei. Wie heisst das Restaurant genau?\n[13.09.25, 08:20] Mohammad Rezaei: pizzeria da Nello in Olten, chef ist Herr Cattaneo\n[13.09.25, 08:21] Mohammad Rezaei: vertrag ich habe nie gesehen\n[13.09.25, 08:25] Esther Stöckli: Bringen Sie am Dienstag alles mit, was Sie haben: Ausweis, Bankauszüge, Fotos vom Dienstplan. 10 Uhr bei uns."
+  ],
+  "expected": [
+    {
+      "text": "Mohammad Rezaei",
+      "type": "PERSON"
+    },
+    {
+      "text": "stöckli",
+      "type": "PERSON"
+    },
+    {
+      "text": "Esther Stöckli",
+      "type": "PERSON"
+    },
+    {
+      "text": "Rezaei",
+      "type": "PERSON"
+    },
+    {
+      "text": "pizzeria da Nello",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Olten",
+      "type": "CITY"
+    },
+    {
+      "text": "Cattaneo",
+      "type": "PERSON"
+    },
+    {
+      "text": "12.09.25",
+      "type": "DATE"
+    },
+    {
+      "text": "13.09.25",
+      "type": "DATE"
+    },
+    {
+      "text": "migrationsamt",
+      "type": "GOVERNMENT_AGENCY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 1,
+        "end": 9,
+        "text": "12.09.25",
+        "type": "DATE"
+      },
+      {
+        "start": 18,
+        "end": 33,
+        "text": "Mohammad Rezaei",
+        "type": "PERSON"
+      },
+      {
+        "start": 52,
+        "end": 59,
+        "text": "stöckli",
+        "type": "PERSON"
+      },
+      {
+        "start": 124,
+        "end": 132,
+        "text": "12.09.25",
+        "type": "DATE"
+      },
+      {
+        "start": 141,
+        "end": 156,
+        "text": "Mohammad Rezaei",
+        "type": "PERSON"
+      },
+      {
+        "start": 212,
+        "end": 225,
+        "text": "migrationsamt",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 246,
+        "end": 254,
+        "text": "13.09.25",
+        "type": "DATE"
+      },
+      {
+        "start": 263,
+        "end": 277,
+        "text": "Esther Stöckli",
+        "type": "PERSON"
+      },
+      {
+        "start": 297,
+        "end": 303,
+        "text": "Rezaei",
+        "type": "PERSON"
+      },
+      {
+        "start": 339,
+        "end": 347,
+        "text": "13.09.25",
+        "type": "DATE"
+      },
+      {
+        "start": 356,
+        "end": 371,
+        "text": "Mohammad Rezaei",
+        "type": "PERSON"
+      },
+      {
+        "start": 373,
+        "end": 390,
+        "text": "pizzeria da Nello",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 394,
+        "end": 399,
+        "text": "Olten",
+        "type": "CITY"
+      },
+      {
+        "start": 415,
+        "end": 423,
+        "text": "Cattaneo",
+        "type": "PERSON"
+      },
+      {
+        "start": 425,
+        "end": 433,
+        "text": "13.09.25",
+        "type": "DATE"
+      },
+      {
+        "start": 442,
+        "end": 457,
+        "text": "Mohammad Rezaei",
+        "type": "PERSON"
+      },
+      {
+        "start": 489,
+        "end": 497,
+        "text": "13.09.25",
+        "type": "DATE"
+      },
+      {
+        "start": 506,
+        "end": 520,
+        "text": "Esther Stöckli",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

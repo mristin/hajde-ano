@@ -1,0 +1,53 @@
+{
+  "name": "train-k-055-ch",
+  "description": "Short SMS from a chambermaid asking to start later because the Kita opens late, hotel housekeeping. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "Hallo Frau Gerber, hier ist Nermina. Kann ich am Montag erst um 9 kommen? Die Kita macht erst 7.30 auf und die Schicht beginnt um 6. Ich hole die Stunden am Samstag nach, wenn das geht. Tut mir leid!! Nermina Hadziosmanovic, Etage 3 Hotel Seeufer Brunnen"
+  ],
+  "expected": [
+    {
+      "text": "Gerber",
+      "type": "PERSON"
+    },
+    {
+      "text": "Nermina",
+      "type": "PERSON"
+    },
+    {
+      "text": "Nermina Hadziosmanovic",
+      "type": "PERSON"
+    },
+    {
+      "text": "Hotel Seeufer Brunnen",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 11,
+        "end": 17,
+        "text": "Gerber",
+        "type": "PERSON"
+      },
+      {
+        "start": 28,
+        "end": 35,
+        "text": "Nermina",
+        "type": "PERSON"
+      },
+      {
+        "start": 201,
+        "end": 223,
+        "text": "Nermina Hadziosmanovic",
+        "type": "PERSON"
+      },
+      {
+        "start": 233,
+        "end": 254,
+        "text": "Hotel Seeufer Brunnen",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

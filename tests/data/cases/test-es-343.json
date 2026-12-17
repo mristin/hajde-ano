@@ -1,0 +1,163 @@
+{
+  "name": "test-es-343",
+  "description": "Agency deducts uniform and phone costs from carers, union letter, care work, Spanish translation. Written by hand, all data is fictional.",
+  "documents": [
+    "Traducción para las afiliadas\n\nGewerkschaft VPOD Ostschweiz\nSan Galo, 21 de octubre de 2024\n\nA: Pflegeengel Daheim AG\nSr. Patrick Zogg, director\nSchützengasse 14\n9000 St. Gallen\n\nDescuentos ilegales en los salarios\n\nEstimado Sr. Zogg:\n\nvarias cuidadoras de su empresa, entre ellas la Sra. Fabiola Ninasivincha y la Sra. Esperanza Lluén Bances, nos han mostrado recibos de salario con descuentos mensuales de CHF 45 por «Dienstkleidung» y CHF 30 por «Diensthandy». Los gastos necesarios para el trabajo corren a cargo del empleador (art. 327a CO).\n\nLe pedimos devolver los descuentos de los últimos cinco años y suprimirlos a partir del salario de noviembre. Esperamos su respuesta hasta el 8 de noviembre de 2024.\n\nAtentamente,\nRoberta Inauen, secretaria sindical"
+  ],
+  "expected": [
+    {
+      "text": "Gewerkschaft VPOD Ostschweiz",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "San Galo",
+      "type": "CITY"
+    },
+    {
+      "text": "21 de octubre de 2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Pflegeengel Daheim AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Patrick Zogg",
+      "type": "PERSON"
+    },
+    {
+      "text": "Schützengasse 14",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "9000",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "St. Gallen",
+      "type": "CITY"
+    },
+    {
+      "text": "Zogg",
+      "type": "PERSON"
+    },
+    {
+      "text": "Fabiola Ninasivincha",
+      "type": "PERSON"
+    },
+    {
+      "text": "Esperanza Lluén Bances",
+      "type": "PERSON"
+    },
+    {
+      "text": "CHF 45",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 30",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "8 de noviembre de 2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Roberta Inauen",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 31,
+        "end": 59,
+        "text": "Gewerkschaft VPOD Ostschweiz",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 60,
+        "end": 68,
+        "text": "San Galo",
+        "type": "CITY"
+      },
+      {
+        "start": 70,
+        "end": 91,
+        "text": "21 de octubre de 2024",
+        "type": "DATE"
+      },
+      {
+        "start": 96,
+        "end": 117,
+        "text": "Pflegeengel Daheim AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 122,
+        "end": 134,
+        "text": "Patrick Zogg",
+        "type": "PERSON"
+      },
+      {
+        "start": 145,
+        "end": 161,
+        "text": "Schützengasse 14",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 162,
+        "end": 166,
+        "text": "9000",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 167,
+        "end": 177,
+        "text": "St. Gallen",
+        "type": "CITY"
+      },
+      {
+        "start": 229,
+        "end": 233,
+        "text": "Zogg",
+        "type": "PERSON"
+      },
+      {
+        "start": 289,
+        "end": 309,
+        "text": "Fabiola Ninasivincha",
+        "type": "PERSON"
+      },
+      {
+        "start": 320,
+        "end": 342,
+        "text": "Esperanza Lluén Bances",
+        "type": "PERSON"
+      },
+      {
+        "start": 408,
+        "end": 414,
+        "text": "CHF 45",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 438,
+        "end": 444,
+        "text": "CHF 30",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 690,
+        "end": 712,
+        "text": "8 de noviembre de 2024",
+        "type": "DATE"
+      },
+      {
+        "start": 728,
+        "end": 742,
+        "text": "Roberta Inauen",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

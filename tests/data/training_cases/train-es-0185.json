@@ -1,0 +1,93 @@
+{
+  "name": "train-es-0185",
+  "description": "Voice message transcript of a waitress locked out of her staff room after quitting, Spanish, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "Mensaje de voz transcrito (Sra. Daniela Urquiza, 22/04/2025, 23:48):\n\n«Disculpe que llame tan tarde... Hoy di mi renuncia en el Café Bellevue en Schaffhausen y cuando volví al cuarto, la Sra. Ehrat ya había cambiado la cerradura. Mis cosas están adentro, mi pasaporte, el permiso, todo. Me dijo que primero pague el alquiler de mayo, 600 francos, y después me abre. Estoy durmiendo en casa de una amiga en Neuhausen. Por favor llámeme mañana temprano, mi número es 078 925 13 64.»"
+  ],
+  "expected": [
+    {
+      "text": "Daniela Urquiza",
+      "type": "PERSON"
+    },
+    {
+      "text": "22/04/2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Café Bellevue",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Schaffhausen",
+      "type": "CITY"
+    },
+    {
+      "text": "Ehrat",
+      "type": "PERSON"
+    },
+    {
+      "text": "600 francos",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Neuhausen",
+      "type": "CITY"
+    },
+    {
+      "text": "078 925 13 64",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 32,
+        "end": 47,
+        "text": "Daniela Urquiza",
+        "type": "PERSON"
+      },
+      {
+        "start": 49,
+        "end": 59,
+        "text": "22/04/2025",
+        "type": "DATE"
+      },
+      {
+        "start": 128,
+        "end": 141,
+        "text": "Café Bellevue",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 145,
+        "end": 157,
+        "text": "Schaffhausen",
+        "type": "CITY"
+      },
+      {
+        "start": 192,
+        "end": 197,
+        "text": "Ehrat",
+        "type": "PERSON"
+      },
+      {
+        "start": 334,
+        "end": 345,
+        "text": "600 francos",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 406,
+        "end": 415,
+        "text": "Neuhausen",
+        "type": "CITY"
+      },
+      {
+        "start": 465,
+        "end": 478,
+        "text": "078 925 13 64",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

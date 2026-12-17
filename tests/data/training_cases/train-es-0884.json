@@ -1,0 +1,172 @@
+{
+  "name": "train-es-0884",
+  "description": "Spanish e-mail from a vineyard owner's wife to a seasonal worker cancelling the agreed contract, plus union note, agriculture, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "De: Claudine Favre-Rossier <claudine@domaine-lacrete.ch>\nA: Mateo Larrañaga\nFecha: 20.08.2025\n\nHola Mateo,\nlo siento, este año no necesitamos a nadie más para la vendimia, mi marido encontró gente del pueblo. No vengas el 8 de septiembre.\nUn saludo,\nClaudine\nDomaine de la Crête, Chamoson",
+    "Nota Unia Martigny, 22.08.2025: Mateo Larrañaga tenía contrato firmado del 08.09. al 31.10.2025, 40 horas semanales a CHF 19.50. Rescisión antes del inicio: reclamar daño. Ya rechazó otra oferta en Pamplona por este trabajo."
+  ],
+  "expected": [
+    {
+      "text": "Claudine Favre-Rossier",
+      "type": "PERSON"
+    },
+    {
+      "text": "claudine@domaine-lacrete.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "Mateo Larrañaga",
+      "type": "PERSON"
+    },
+    {
+      "text": "20.08.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Mateo",
+      "type": "PERSON"
+    },
+    {
+      "text": "8 de septiembre",
+      "type": "DATE"
+    },
+    {
+      "text": "Claudine",
+      "type": "PERSON"
+    },
+    {
+      "text": "Domaine de la Crête",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Chamoson",
+      "type": "CITY"
+    },
+    {
+      "text": "Unia Martigny",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "22.08.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "08.09.",
+      "type": "DATE"
+    },
+    {
+      "text": "31.10.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 19.50",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Pamplona",
+      "type": "CITY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 4,
+        "end": 26,
+        "text": "Claudine Favre-Rossier",
+        "type": "PERSON"
+      },
+      {
+        "start": 28,
+        "end": 55,
+        "text": "claudine@domaine-lacrete.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 60,
+        "end": 75,
+        "text": "Mateo Larrañaga",
+        "type": "PERSON"
+      },
+      {
+        "start": 83,
+        "end": 93,
+        "text": "20.08.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 100,
+        "end": 105,
+        "text": "Mateo",
+        "type": "PERSON"
+      },
+      {
+        "start": 222,
+        "end": 237,
+        "text": "8 de septiembre",
+        "type": "DATE"
+      },
+      {
+        "start": 250,
+        "end": 258,
+        "text": "Claudine",
+        "type": "PERSON"
+      },
+      {
+        "start": 259,
+        "end": 278,
+        "text": "Domaine de la Crête",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 280,
+        "end": 288,
+        "text": "Chamoson",
+        "type": "CITY"
+      }
+    ],
+    [
+      {
+        "start": 5,
+        "end": 18,
+        "text": "Unia Martigny",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 20,
+        "end": 30,
+        "text": "22.08.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 32,
+        "end": 47,
+        "text": "Mateo Larrañaga",
+        "type": "PERSON"
+      },
+      {
+        "start": 75,
+        "end": 81,
+        "text": "08.09.",
+        "type": "DATE"
+      },
+      {
+        "start": 85,
+        "end": 95,
+        "text": "31.10.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 118,
+        "end": 127,
+        "text": "CHF 19.50",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 198,
+        "end": 206,
+        "text": "Pamplona",
+        "type": "CITY"
+      }
+    ]
+  ]
+}

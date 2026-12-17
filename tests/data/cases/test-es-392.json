@@ -1,0 +1,149 @@
+{
+  "name": "test-es-392",
+  "description": "Crane accident witness statement, Spanish translation for court, construction. Written by hand, all data is fictional.",
+  "documents": [
+    "Declaración de testigo (traducción del alemán)\nBezirksgericht Baden – proceso n.º OF.2024.117\n\nTestigo: Sr. Reinaldo Escalona Briceño, venezolano, montador, Mellingerstrasse 77, 5400 Baden.\n\nEl 17 de abril de 2024, sobre las 10:30, me encontraba en la obra de la Hochbau Limmat-Reuss AG en Wettingen. Vi cómo la grúa levantaba un palé de ladrillos sin la red de seguridad. El palé se volcó y los ladrillos cayeron cerca de mi compañero, el Sr. Ilir Kurtishi, que resultó herido en el hombro. El gruista, Sr. Urs Rüegsegger, había dicho antes que la red estaba rota desde hacía una semana y que lo había comunicado al jefe de obra.\n\nLeído y firmado, Baden, 22.01.2025."
+  ],
+  "expected": [
+    {
+      "text": "Bezirksgericht Baden",
+      "type": "COURT"
+    },
+    {
+      "text": "OF.2024.117",
+      "type": "CASE_NUMBER"
+    },
+    {
+      "text": "Reinaldo Escalona Briceño",
+      "type": "PERSON"
+    },
+    {
+      "text": "venezolano",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Mellingerstrasse 77",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "5400",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Baden",
+      "type": "CITY"
+    },
+    {
+      "text": "17 de abril de 2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Hochbau Limmat-Reuss AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Wettingen",
+      "type": "CITY"
+    },
+    {
+      "text": "Ilir Kurtishi",
+      "type": "PERSON"
+    },
+    {
+      "text": "Urs Rüegsegger",
+      "type": "PERSON"
+    },
+    {
+      "text": "22.01.2025",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 47,
+        "end": 67,
+        "text": "Bezirksgericht Baden",
+        "type": "COURT"
+      },
+      {
+        "start": 82,
+        "end": 93,
+        "text": "OF.2024.117",
+        "type": "CASE_NUMBER"
+      },
+      {
+        "start": 108,
+        "end": 133,
+        "text": "Reinaldo Escalona Briceño",
+        "type": "PERSON"
+      },
+      {
+        "start": 135,
+        "end": 145,
+        "text": "venezolano",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 157,
+        "end": 176,
+        "text": "Mellingerstrasse 77",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 178,
+        "end": 182,
+        "text": "5400",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 183,
+        "end": 188,
+        "text": "Baden",
+        "type": "CITY"
+      },
+      {
+        "start": 194,
+        "end": 213,
+        "text": "17 de abril de 2024",
+        "type": "DATE"
+      },
+      {
+        "start": 263,
+        "end": 286,
+        "text": "Hochbau Limmat-Reuss AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 290,
+        "end": 299,
+        "text": "Wettingen",
+        "type": "CITY"
+      },
+      {
+        "start": 444,
+        "end": 457,
+        "text": "Ilir Kurtishi",
+        "type": "PERSON"
+      },
+      {
+        "start": 508,
+        "end": 522,
+        "text": "Urs Rüegsegger",
+        "type": "PERSON"
+      },
+      {
+        "start": 649,
+        "end": 654,
+        "text": "Baden",
+        "type": "CITY"
+      },
+      {
+        "start": 656,
+        "end": 666,
+        "text": "22.01.2025",
+        "type": "DATE"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "name": "train-j-106",
+  "description": "Short SMS exchange of a sick courier about a withheld deposit, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "Kopie SMS, mitgebracht von Ilir Rexhepaj, Kurier bei Swiftbox Kurier GmbH\n\nVon: +41 79 381 04 57 (Murat Patron)\nDo 23.01. 17:48\nMorgen 5 Uhr Depot Spreitenbach, Tour Baden Nord. Wenn du nicht kommst Fahrzeug abgeben und Kaution behalten.\n\nAn: +41 79 381 04 57\nDo 23.01. 18:02\nBin seit Montag krank, Arztzeugnis hab ich geschickt. Kaution CHF 500 ist meine. Grüsse Ilir"
+  ],
+  "expected": [
+    {
+      "text": "Ilir Rexhepaj",
+      "type": "PERSON"
+    },
+    {
+      "text": "Swiftbox Kurier GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "+41 79 381 04 57",
+      "type": "PHONE"
+    },
+    {
+      "text": "Murat",
+      "type": "PERSON"
+    },
+    {
+      "text": "23.01.",
+      "type": "DATE"
+    },
+    {
+      "text": "Spreitenbach",
+      "type": "CITY"
+    },
+    {
+      "text": "Baden",
+      "type": "CITY"
+    },
+    {
+      "text": "CHF 500",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Ilir",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 27,
+        "end": 40,
+        "text": "Ilir Rexhepaj",
+        "type": "PERSON"
+      },
+      {
+        "start": 53,
+        "end": 73,
+        "text": "Swiftbox Kurier GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 80,
+        "end": 96,
+        "text": "+41 79 381 04 57",
+        "type": "PHONE"
+      },
+      {
+        "start": 98,
+        "end": 103,
+        "text": "Murat",
+        "type": "PERSON"
+      },
+      {
+        "start": 115,
+        "end": 121,
+        "text": "23.01.",
+        "type": "DATE"
+      },
+      {
+        "start": 147,
+        "end": 159,
+        "text": "Spreitenbach",
+        "type": "CITY"
+      },
+      {
+        "start": 166,
+        "end": 171,
+        "text": "Baden",
+        "type": "CITY"
+      },
+      {
+        "start": 243,
+        "end": 259,
+        "text": "+41 79 381 04 57",
+        "type": "PHONE"
+      },
+      {
+        "start": 263,
+        "end": 269,
+        "text": "23.01.",
+        "type": "DATE"
+      },
+      {
+        "start": 338,
+        "end": 345,
+        "text": "CHF 500",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 364,
+        "end": 368,
+        "text": "Ilir",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

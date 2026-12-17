@@ -1,0 +1,83 @@
+{
+  "name": "train-en-0455",
+  "description": "SMS from a debt collection agency to a former delivery driver, Logistik, English. Written by hand, all data is fictional.",
+  "documents": [
+    "INKASSO REMINDER: Dear Mr Ifeanyi Nwachukwu, your debt of CHF 742.50 to Swift Lane Kurier GmbH (file IK-88213) is overdue. Pay today to IBAN CH37 0076 7000 S512 3398 4 or call 044 987 66 10 to avoid Betreibung. Creso Inkasso AG"
+  ],
+  "expected": [
+    {
+      "text": "Ifeanyi Nwachukwu",
+      "type": "PERSON"
+    },
+    {
+      "text": "CHF 742.50",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Swift Lane Kurier GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "IK-88213",
+      "type": "CUSTOMER_NUMBER"
+    },
+    {
+      "text": "CH37 0076 7000 S512 3398 4",
+      "type": "IBAN"
+    },
+    {
+      "text": "044 987 66 10",
+      "type": "PHONE"
+    },
+    {
+      "text": "Creso Inkasso AG",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 26,
+        "end": 43,
+        "text": "Ifeanyi Nwachukwu",
+        "type": "PERSON"
+      },
+      {
+        "start": 58,
+        "end": 68,
+        "text": "CHF 742.50",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 72,
+        "end": 94,
+        "text": "Swift Lane Kurier GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 101,
+        "end": 109,
+        "text": "IK-88213",
+        "type": "CUSTOMER_NUMBER"
+      },
+      {
+        "start": 141,
+        "end": 167,
+        "text": "CH37 0076 7000 S512 3398 4",
+        "type": "IBAN"
+      },
+      {
+        "start": 176,
+        "end": 189,
+        "text": "044 987 66 10",
+        "type": "PHONE"
+      },
+      {
+        "start": 211,
+        "end": 227,
+        "text": "Creso Inkasso AG",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

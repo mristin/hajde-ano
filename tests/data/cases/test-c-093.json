@@ -1,0 +1,149 @@
+{
+  "name": "test-c-093",
+  "description": "Supervisor enters a cleaner's company room without notice and deducts a cleanliness fine, Reinigung, Interlaken. Written by hand, all data is fictional.",
+  "documents": [
+    "Gesprächsnotiz Caritas Bern, Regionalstelle Thun, 11.3.2026\n\nKlientin: Yohanna Féliz Ogando, Dominikanerin, Reinigerin bei der Aare Glanz Interlaken GmbH. Sie wohnt in einem Zimmer, das ihr die Firma an der Wychelstrasse 6, 3800 Interlaken, für Fr. 560 im Monat vermietet.\nDer Vorarbeiter, Herr Daniel Zurbuchen, betritt das Zimmer regelmässig in ihrer Abwesenheit mit einem Zweitschlüssel und fotografiert „zur Kontrolle der Sauberkeit“. Im Februar 2026 wurden ihr Fr. 80 als „Reinigungsbusse“ vom Lohn abgezogen, weil Wäsche auf dem Bett lag.\nSie fühlt sich nicht mehr sicher und schliesst nachts mit einem Stuhl unter der Klinke ab.\n\nRat: Der Vermieter darf das Zimmer nur nach Voranmeldung und aus berechtigtem Grund betreten. Die Busse ist weder mietrechtlich noch arbeitsrechtlich zulässig. Schreiben an die Aare Glanz Interlaken GmbH mit Aufforderung zur Herausgabe des Zweitschlüssels."
+  ],
+  "expected": [
+    {
+      "text": "Caritas Bern",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Thun",
+      "type": "CITY"
+    },
+    {
+      "text": "11.3.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Yohanna Féliz Ogando",
+      "type": "PERSON"
+    },
+    {
+      "text": "Dominikanerin",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Aare Glanz Interlaken GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Wychelstrasse 6",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "3800",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Interlaken",
+      "type": "CITY"
+    },
+    {
+      "text": "Fr. 560",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Daniel Zurbuchen",
+      "type": "PERSON"
+    },
+    {
+      "text": "Februar 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Fr. 80",
+      "type": "AMOUNT"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 15,
+        "end": 27,
+        "text": "Caritas Bern",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 44,
+        "end": 48,
+        "text": "Thun",
+        "type": "CITY"
+      },
+      {
+        "start": 50,
+        "end": 59,
+        "text": "11.3.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 71,
+        "end": 91,
+        "text": "Yohanna Féliz Ogando",
+        "type": "PERSON"
+      },
+      {
+        "start": 93,
+        "end": 106,
+        "text": "Dominikanerin",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 127,
+        "end": 153,
+        "text": "Aare Glanz Interlaken GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 207,
+        "end": 222,
+        "text": "Wychelstrasse 6",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 224,
+        "end": 228,
+        "text": "3800",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 229,
+        "end": 239,
+        "text": "Interlaken",
+        "type": "CITY"
+      },
+      {
+        "start": 245,
+        "end": 252,
+        "text": "Fr. 560",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 295,
+        "end": 311,
+        "text": "Daniel Zurbuchen",
+        "type": "PERSON"
+      },
+      {
+        "start": 442,
+        "end": 454,
+        "text": "Februar 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 466,
+        "end": 472,
+        "text": "Fr. 80",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 814,
+        "end": 840,
+        "text": "Aare Glanz Interlaken GmbH",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

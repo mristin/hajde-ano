@@ -1,0 +1,83 @@
+{
+  "name": "train-es-0623",
+  "description": "Very short SMS from union to rider confirming appointment, Logistik, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Hola Nelson, te confirmo la cita del jueves 27.03. a las 17 h en Unia Basel, Rebgasse 1. Trae los extractos de pago de Kurio y tu permiso. Saludos, Ivana (Unia)"
+  ],
+  "expected": [
+    {
+      "text": "Nelson",
+      "type": "PERSON"
+    },
+    {
+      "text": "27.03.",
+      "type": "DATE"
+    },
+    {
+      "text": "Unia Basel",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Rebgasse 1",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "Kurio",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Ivana",
+      "type": "PERSON"
+    },
+    {
+      "text": "Unia",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 5,
+        "end": 11,
+        "text": "Nelson",
+        "type": "PERSON"
+      },
+      {
+        "start": 44,
+        "end": 50,
+        "text": "27.03.",
+        "type": "DATE"
+      },
+      {
+        "start": 65,
+        "end": 75,
+        "text": "Unia Basel",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 77,
+        "end": 87,
+        "text": "Rebgasse 1",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 119,
+        "end": 124,
+        "text": "Kurio",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 148,
+        "end": 153,
+        "text": "Ivana",
+        "type": "PERSON"
+      },
+      {
+        "start": 155,
+        "end": 159,
+        "text": "Unia",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "name": "train-g-135",
+  "description": "English e-mail from a Filipino warehouse worker in Vaud to an NGO, short, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "Subject: help with contract\n\nHello, my name is Maricel Dumalagan-Reyes. I work since March in a warehouse of Swisspack Chablais SA in Villeneuve. My contract is in French and I don't understand everything. They take CHF 150 every month for \"logement collectif\" in Roche but I live with my cousin in Montreux. Can someone explain? My number is 078 645 22 19.\nThank you, Maricel"
+  ],
+  "expected": [
+    {
+      "text": "Maricel Dumalagan-Reyes",
+      "type": "PERSON"
+    },
+    {
+      "text": "Swisspack Chablais SA",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Villeneuve",
+      "type": "CITY"
+    },
+    {
+      "text": "CHF 150",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Roche",
+      "type": "CITY"
+    },
+    {
+      "text": "Montreux",
+      "type": "CITY"
+    },
+    {
+      "text": "078 645 22 19",
+      "type": "PHONE"
+    },
+    {
+      "text": "Maricel",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 47,
+        "end": 70,
+        "text": "Maricel Dumalagan-Reyes",
+        "type": "PERSON"
+      },
+      {
+        "start": 109,
+        "end": 130,
+        "text": "Swisspack Chablais SA",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 134,
+        "end": 144,
+        "text": "Villeneuve",
+        "type": "CITY"
+      },
+      {
+        "start": 216,
+        "end": 223,
+        "text": "CHF 150",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 264,
+        "end": 269,
+        "text": "Roche",
+        "type": "CITY"
+      },
+      {
+        "start": 299,
+        "end": 307,
+        "text": "Montreux",
+        "type": "CITY"
+      },
+      {
+        "start": 343,
+        "end": 356,
+        "text": "078 645 22 19",
+        "type": "PHONE"
+      },
+      {
+        "start": 369,
+        "end": 376,
+        "text": "Maricel",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

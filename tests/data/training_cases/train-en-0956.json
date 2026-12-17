@@ -1,0 +1,73 @@
+{
+  "name": "train-en-0956",
+  "description": "SMS from courier about missing salary and police, logistics, English. Written by hand, all data is fictional.",
+  "documents": [
+    "Hello Mr Zehnder, its Tendai from the union course. Swiftbox Kurier GmbH did not pay me since 2 months, CHF 7600 together. Today the van was gone and office in Dietikon is empty. My colleague say we go to police. Is that good idea or first Arbeitsgericht? Please call 076 355 81 04"
+  ],
+  "expected": [
+    {
+      "text": "Zehnder",
+      "type": "PERSON"
+    },
+    {
+      "text": "Tendai",
+      "type": "PERSON"
+    },
+    {
+      "text": "Swiftbox Kurier GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "CHF 7600",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Dietikon",
+      "type": "CITY"
+    },
+    {
+      "text": "076 355 81 04",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 9,
+        "end": 16,
+        "text": "Zehnder",
+        "type": "PERSON"
+      },
+      {
+        "start": 22,
+        "end": 28,
+        "text": "Tendai",
+        "type": "PERSON"
+      },
+      {
+        "start": 52,
+        "end": 72,
+        "text": "Swiftbox Kurier GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 104,
+        "end": 112,
+        "text": "CHF 7600",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 160,
+        "end": 168,
+        "text": "Dietikon",
+        "type": "CITY"
+      },
+      {
+        "start": 268,
+        "end": 281,
+        "text": "076 355 81 04",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

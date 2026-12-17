@@ -1,0 +1,81 @@
+{
+  "name": "test-en-014",
+  "description": "Chat between two waiters about unpaid tips, Gastro, informal English. Written by hand, all data is fictional.",
+  "documents": [
+    "mateo: bro did u get ur tips from august?\njoel ✌️: nope. tronc was like 2k for all of us and manager says it went to \"breakage\"\nmateo: thats bs. Rahel said they also took 150 from her for a broken tray\njoel ✌️: lets ask Mr Wüthrich together on monday\nmateo: ok and if not we go Unia"
+  ],
+  "expected": [
+    {
+      "text": "mateo",
+      "type": "PERSON"
+    },
+    {
+      "text": "joel",
+      "type": "PERSON"
+    },
+    {
+      "text": "Rahel",
+      "type": "PERSON"
+    },
+    {
+      "text": "Wüthrich",
+      "type": "PERSON"
+    },
+    {
+      "text": "Unia",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 5,
+        "text": "mateo",
+        "type": "PERSON"
+      },
+      {
+        "start": 42,
+        "end": 46,
+        "text": "joel",
+        "type": "PERSON"
+      },
+      {
+        "start": 128,
+        "end": 133,
+        "text": "mateo",
+        "type": "PERSON"
+      },
+      {
+        "start": 145,
+        "end": 150,
+        "text": "Rahel",
+        "type": "PERSON"
+      },
+      {
+        "start": 202,
+        "end": 206,
+        "text": "joel",
+        "type": "PERSON"
+      },
+      {
+        "start": 223,
+        "end": 231,
+        "text": "Wüthrich",
+        "type": "PERSON"
+      },
+      {
+        "start": 251,
+        "end": 256,
+        "text": "mateo",
+        "type": "PERSON"
+      },
+      {
+        "start": 278,
+        "end": 282,
+        "text": "Unia",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

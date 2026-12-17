@@ -1,0 +1,133 @@
+{
+  "name": "test-c-070",
+  "description": "Family told to leave a sublet flat after dismissal, rent arrears due to unpaid wage, Reinigung, Rapperswil. Written by hand, all data is fictional.",
+  "documents": [
+    "Guten Tag, ich heisse Sofiia Bilous, ich bin 15 und schreibe für meine Mama Larysa Bilous, weil ihr Deutsch noch nicht gut ist. Mama hat bei der Seeperle Reinigungen AG in Rapperswil gearbeitet. Wir wohnen in einer Wohnung, welche die Firma gemietet hat und uns weitervermietet, Feldlistrasse 12, 8645 Jona.\nMama wurde im Oktober gekündigt. Jetzt hat die Firma geschrieben, wir müssen die Wohnung bis 30. November 2025 verlassen, auf einem normalen Brief. Und die Miete für September, Fr. 1'380, fehlt noch, weil Mama für September keinen Lohn bekommen hat. Jetzt ist auch ein Brief vom Betreibungsamt gekommen.\nMein Bruder Artem ist 8. Wo sollen wir hin? Können Sie uns helfen?\nSofiia, sofiia.b@example.com"
+  ],
+  "expected": [
+    {
+      "text": "Sofiia Bilous",
+      "type": "PERSON"
+    },
+    {
+      "text": "Larysa Bilous",
+      "type": "PERSON"
+    },
+    {
+      "text": "Seeperle Reinigungen AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Rapperswil",
+      "type": "CITY"
+    },
+    {
+      "text": "Feldlistrasse 12",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "8645",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Jona",
+      "type": "CITY"
+    },
+    {
+      "text": "30. November 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Fr. 1'380",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Artem",
+      "type": "PERSON"
+    },
+    {
+      "text": "Sofiia",
+      "type": "PERSON"
+    },
+    {
+      "text": "sofiia.b@example.com",
+      "type": "EMAIL"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 22,
+        "end": 35,
+        "text": "Sofiia Bilous",
+        "type": "PERSON"
+      },
+      {
+        "start": 76,
+        "end": 89,
+        "text": "Larysa Bilous",
+        "type": "PERSON"
+      },
+      {
+        "start": 145,
+        "end": 168,
+        "text": "Seeperle Reinigungen AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 172,
+        "end": 182,
+        "text": "Rapperswil",
+        "type": "CITY"
+      },
+      {
+        "start": 279,
+        "end": 295,
+        "text": "Feldlistrasse 12",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 297,
+        "end": 301,
+        "text": "8645",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 302,
+        "end": 306,
+        "text": "Jona",
+        "type": "CITY"
+      },
+      {
+        "start": 401,
+        "end": 418,
+        "text": "30. November 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 485,
+        "end": 494,
+        "text": "Fr. 1'380",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 624,
+        "end": 629,
+        "text": "Artem",
+        "type": "PERSON"
+      },
+      {
+        "start": 679,
+        "end": 685,
+        "text": "Sofiia",
+        "type": "PERSON"
+      },
+      {
+        "start": 687,
+        "end": 707,
+        "text": "sofiia.b@example.com",
+        "type": "EMAIL"
+      }
+    ]
+  ]
+}

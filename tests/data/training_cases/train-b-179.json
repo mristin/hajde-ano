@@ -1,0 +1,155 @@
+{
+  "name": "train-b-179",
+  "description": "Worker dismissed while in hospital for appendicitis and asked for a new permit copy, his own letter in imperfect German, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "Tedros Zerezghi\nGrenchenstrasse 33\n4500 Solothurn\n\nan die Biberist Paket AG\n\nSolothurn 2.12.2026\n\nSehr geehrte Herr Schneeberger\n\nIch habe ihre brief bekommen am 28. November, sie kündigen mir weil ich bin «viel krank». Ich bin seit 9. November im spital gewesen mit Blinddarm, Arzt Zeugnis habe ich gegeben an Frau Bieri am 10. November. Mein Kollege sagt in Krankheit sie dürfen nicht kündigen. Ich bin 3 Jahr bei Firma.\n\nAuch sie schreiben ich muss bringen mein Ausweis Kopie neu weil «Ausweis läuft ab». Mein Ausweis B ist gültig bis 14.08.2028, Nummer B 2290 7713.\n\nIch will weiter arbeiten. Bitte antworten.\n\nTedros Zerezghi"
+  ],
+  "expected": [
+    {
+      "text": "Tedros Zerezghi",
+      "type": "PERSON"
+    },
+    {
+      "text": "Grenchenstrasse 33",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "4500",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Solothurn",
+      "type": "CITY"
+    },
+    {
+      "text": "Biberist Paket AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "2.12.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Schneeberger",
+      "type": "PERSON"
+    },
+    {
+      "text": "28. November",
+      "type": "DATE"
+    },
+    {
+      "text": "9. November",
+      "type": "DATE"
+    },
+    {
+      "text": "Bieri",
+      "type": "PERSON"
+    },
+    {
+      "text": "10. November",
+      "type": "DATE"
+    },
+    {
+      "text": "14.08.2028",
+      "type": "DATE"
+    },
+    {
+      "text": "B 2290 7713",
+      "type": "PERMIT_NUMBER"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 15,
+        "text": "Tedros Zerezghi",
+        "type": "PERSON"
+      },
+      {
+        "start": 16,
+        "end": 34,
+        "text": "Grenchenstrasse 33",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 35,
+        "end": 39,
+        "text": "4500",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 40,
+        "end": 49,
+        "text": "Solothurn",
+        "type": "CITY"
+      },
+      {
+        "start": 58,
+        "end": 75,
+        "text": "Biberist Paket AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 77,
+        "end": 86,
+        "text": "Solothurn",
+        "type": "CITY"
+      },
+      {
+        "start": 87,
+        "end": 96,
+        "text": "2.12.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 116,
+        "end": 128,
+        "text": "Schneeberger",
+        "type": "PERSON"
+      },
+      {
+        "start": 162,
+        "end": 174,
+        "text": "28. November",
+        "type": "DATE"
+      },
+      {
+        "start": 233,
+        "end": 244,
+        "text": "9. November",
+        "type": "DATE"
+      },
+      {
+        "start": 316,
+        "end": 321,
+        "text": "Bieri",
+        "type": "PERSON"
+      },
+      {
+        "start": 325,
+        "end": 337,
+        "text": "10. November",
+        "type": "DATE"
+      },
+      {
+        "start": 538,
+        "end": 548,
+        "text": "14.08.2028",
+        "type": "DATE"
+      },
+      {
+        "start": 557,
+        "end": 568,
+        "text": "B 2290 7713",
+        "type": "PERMIT_NUMBER"
+      },
+      {
+        "start": 615,
+        "end": 630,
+        "text": "Tedros Zerezghi",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

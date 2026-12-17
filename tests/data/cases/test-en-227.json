@@ -1,0 +1,161 @@
+{
+  "name": "test-en-227",
+  "description": "Form: accident report filled in by worker in English for the union, warehouse fall, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "ACCIDENT REPORT – for union records (English version)\n\nName: Sorin-Bogdan Prahoveanu\nDate of birth: 30/04/1990\nNationality: Romanian\nAddress: Weiherweg 7, 6210 Sursee\nPhone: +41 79 302 15 88\nEmployer: Surental Kühllogistik AG, Industriestrasse Nord 4, 6210 Sursee\nPersonnel no.: SKL-20734\nDate and time of accident: 22/01/2025, about 03:40\nWhat happened: slipped on ice inside the cold store (minus 24 °C), the floor heater was broken since one week, reported twice to shift leader Mr Leutwyler. Fell on right hip.\nReported to employer: yes, same night\nDoctor: Luzerner Kantonsspital Sursee, emergency\nOff work since: 22/01/2025"
+  ],
+  "expected": [
+    {
+      "text": "Sorin-Bogdan Prahoveanu",
+      "type": "PERSON"
+    },
+    {
+      "text": "30/04/1990",
+      "type": "DATE_OF_BIRTH"
+    },
+    {
+      "text": "Romanian",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Weiherweg 7",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "6210",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Sursee",
+      "type": "CITY"
+    },
+    {
+      "text": "+41 79 302 15 88",
+      "type": "PHONE"
+    },
+    {
+      "text": "Surental Kühllogistik AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Industriestrasse Nord 4",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "SKL-20734",
+      "type": "CUSTOMER_NUMBER"
+    },
+    {
+      "text": "22/01/2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Leutwyler",
+      "type": "PERSON"
+    },
+    {
+      "text": "Luzerner Kantonsspital Sursee",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 61,
+        "end": 84,
+        "text": "Sorin-Bogdan Prahoveanu",
+        "type": "PERSON"
+      },
+      {
+        "start": 100,
+        "end": 110,
+        "text": "30/04/1990",
+        "type": "DATE_OF_BIRTH"
+      },
+      {
+        "start": 124,
+        "end": 132,
+        "text": "Romanian",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 142,
+        "end": 153,
+        "text": "Weiherweg 7",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 155,
+        "end": 159,
+        "text": "6210",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 160,
+        "end": 166,
+        "text": "Sursee",
+        "type": "CITY"
+      },
+      {
+        "start": 174,
+        "end": 190,
+        "text": "+41 79 302 15 88",
+        "type": "PHONE"
+      },
+      {
+        "start": 201,
+        "end": 225,
+        "text": "Surental Kühllogistik AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 227,
+        "end": 250,
+        "text": "Industriestrasse Nord 4",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 252,
+        "end": 256,
+        "text": "6210",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 257,
+        "end": 263,
+        "text": "Sursee",
+        "type": "CITY"
+      },
+      {
+        "start": 279,
+        "end": 288,
+        "text": "SKL-20734",
+        "type": "CUSTOMER_NUMBER"
+      },
+      {
+        "start": 316,
+        "end": 326,
+        "text": "22/01/2025",
+        "type": "DATE"
+      },
+      {
+        "start": 485,
+        "end": 494,
+        "text": "Leutwyler",
+        "type": "PERSON"
+      },
+      {
+        "start": 561,
+        "end": 590,
+        "text": "Luzerner Kantonsspital Sursee",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 618,
+        "end": 628,
+        "text": "22/01/2025",
+        "type": "DATE"
+      }
+    ]
+  ]
+}

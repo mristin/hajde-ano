@@ -1,0 +1,115 @@
+{
+  "name": "train-n-175",
+  "description": "Worker's own letter in imperfect German announcing deposit of rent, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "Hevin Aslan\nBahnhofplatz 3\n6460 Altdorf\n\nAn Herr Tobias Arnold\nRestaurant Tellenhof GmbH\n\nAltdorf, 15.01.2025\n\nIch habe schon 3 mal gesagt wegen Heizung und Fenster kaputt in mein Zimmer. Sie haben nicht gemacht. Ich habe Beratung bei Mietrechtsberatung Altdorf gehabt. Jetzt ich bezahle die Miete Fr. 520 nicht an Sie, sondern bei Amt (Hinterlegung), bis Sie reparieren. Bitte nicht mehr vom Lohn abziehen.\n\nFreundlich\nHevin Aslan"
+  ],
+  "expected": [
+    {
+      "text": "Hevin Aslan",
+      "type": "PERSON"
+    },
+    {
+      "text": "Bahnhofplatz 3",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "6460",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Altdorf",
+      "type": "CITY"
+    },
+    {
+      "text": "Tobias Arnold",
+      "type": "PERSON"
+    },
+    {
+      "text": "Restaurant Tellenhof GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "15.01.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Mietrechtsberatung Altdorf",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Fr. 520",
+      "type": "AMOUNT"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 11,
+        "text": "Hevin Aslan",
+        "type": "PERSON"
+      },
+      {
+        "start": 12,
+        "end": 26,
+        "text": "Bahnhofplatz 3",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 27,
+        "end": 31,
+        "text": "6460",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 32,
+        "end": 39,
+        "text": "Altdorf",
+        "type": "CITY"
+      },
+      {
+        "start": 49,
+        "end": 62,
+        "text": "Tobias Arnold",
+        "type": "PERSON"
+      },
+      {
+        "start": 63,
+        "end": 88,
+        "text": "Restaurant Tellenhof GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 90,
+        "end": 97,
+        "text": "Altdorf",
+        "type": "CITY"
+      },
+      {
+        "start": 99,
+        "end": 109,
+        "text": "15.01.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 235,
+        "end": 261,
+        "text": "Mietrechtsberatung Altdorf",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 298,
+        "end": 305,
+        "text": "Fr. 520",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 420,
+        "end": 431,
+        "text": "Hevin Aslan",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

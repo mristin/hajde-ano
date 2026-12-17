@@ -1,0 +1,133 @@
+{
+  "name": "test-es-459",
+  "description": "E-mail from a union to a couple about a rent arrears payment order for a staff flat, Gastro, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "De: ana.villacres@unia.ch\nPara: matrimonio.sarango@gmx.ch\nFecha: 03.02.2025\nAsunto: Betreibung por el alquiler del estudio\n\nQueridos señores:\n\nGracias por mandarme la foto del Zahlungsbefehl. Lo resumo para que lo tengáis claro: el Hotel Bergsonne Engelberg reclama al matrimonio Sarango CHF 3'600.– de «alquiler atrasado» del estudio del personal (Referencia 25-00412 de la Betreibungsamt Engelberg). Pero ese alquiler ya se os descontaba cada mes del salario, se ve en las nóminas de junio a noviembre.\n\nPor eso hay que hacer el Rechtsvorschlag dentro de 10 días desde la notificación, es decir, hasta el 10.02.2025. Lo podéis hacer firmando abajo en el propio Zahlungsbefehl o yo os ayudo el miércoles en Lucerna.\n\nUn saludo,\nAna Villacrés\nUnia Zentralschweiz"
+  ],
+  "expected": [
+    {
+      "text": "ana.villacres@unia.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "matrimonio.sarango@gmx.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "03.02.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Hotel Bergsonne Engelberg",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Sarango",
+      "type": "FAMILY"
+    },
+    {
+      "text": "CHF 3'600.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "25-00412",
+      "type": "DEBT_COLLECTION_REF"
+    },
+    {
+      "text": "Betreibungsamt Engelberg",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "10.02.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Lucerna",
+      "type": "CITY"
+    },
+    {
+      "text": "Ana Villacrés",
+      "type": "PERSON"
+    },
+    {
+      "text": "Unia Zentralschweiz",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 4,
+        "end": 25,
+        "text": "ana.villacres@unia.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 32,
+        "end": 57,
+        "text": "matrimonio.sarango@gmx.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 65,
+        "end": 75,
+        "text": "03.02.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 232,
+        "end": 257,
+        "text": "Hotel Bergsonne Engelberg",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 280,
+        "end": 287,
+        "text": "Sarango",
+        "type": "FAMILY"
+      },
+      {
+        "start": 288,
+        "end": 299,
+        "text": "CHF 3'600.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 360,
+        "end": 368,
+        "text": "25-00412",
+        "type": "DEBT_COLLECTION_REF"
+      },
+      {
+        "start": 375,
+        "end": 399,
+        "text": "Betreibungsamt Engelberg",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 607,
+        "end": 617,
+        "text": "10.02.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 708,
+        "end": 715,
+        "text": "Lucerna",
+        "type": "CITY"
+      },
+      {
+        "start": 729,
+        "end": 742,
+        "text": "Ana Villacrés",
+        "type": "PERSON"
+      },
+      {
+        "start": 743,
+        "end": 762,
+        "text": "Unia Zentralschweiz",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

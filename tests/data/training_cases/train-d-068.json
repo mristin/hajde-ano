@@ -1,0 +1,103 @@
+{
+  "name": "train-d-068",
+  "description": "Waitress charged for cash register shortfalls, transcribed voice message in broken German, Gastro, Vevey. Written by hand, all data is fictional.",
+  "documents": [
+    "[Sprachnachricht, abgetippt von der Beraterin, 22.09.2025]\nhallo, hier ist Rosa Teixeira, ich habe früher in Zürich gearbeitet, darum deutsch. ich bin jetzt servicefrau in die Pizzeria Bella Riviera in Vevey. chef Giuseppe sagt wir müssen jede abend die kasse zählen und wenn fehlt geld, wir bezahlen. gestern fehlt 140 franken und er hat von mein lohn genommen. auch im juli 200 franken. ist das normal? danke, rosa"
+  ],
+  "expected": [
+    {
+      "text": "22.09.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Rosa Teixeira",
+      "type": "PERSON"
+    },
+    {
+      "text": "Zürich",
+      "type": "CITY"
+    },
+    {
+      "text": "Pizzeria Bella Riviera",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Vevey",
+      "type": "CITY"
+    },
+    {
+      "text": "Giuseppe",
+      "type": "PERSON"
+    },
+    {
+      "text": "140 franken",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "200 franken",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "rosa",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 47,
+        "end": 57,
+        "text": "22.09.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 75,
+        "end": 88,
+        "text": "Rosa Teixeira",
+        "type": "PERSON"
+      },
+      {
+        "start": 109,
+        "end": 115,
+        "text": "Zürich",
+        "type": "CITY"
+      },
+      {
+        "start": 176,
+        "end": 198,
+        "text": "Pizzeria Bella Riviera",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 202,
+        "end": 207,
+        "text": "Vevey",
+        "type": "CITY"
+      },
+      {
+        "start": 214,
+        "end": 222,
+        "text": "Giuseppe",
+        "type": "PERSON"
+      },
+      {
+        "start": 316,
+        "end": 327,
+        "text": "140 franken",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 376,
+        "end": 387,
+        "text": "200 franken",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 412,
+        "end": 416,
+        "text": "rosa",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

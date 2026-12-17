@@ -1,0 +1,281 @@
+{
+  "name": "test-d-015",
+  "description": "Deductions for work clothes and alleged damage at a client, e-mail exchange, Reinigung, Morges. Written by hand, all data is fictional.",
+  "documents": [
+    "De : Souad Amrani <s.amrani@example.ch>\nÀ : administration@lavex.example\nDate : 9 septembre 2026\nObjet : retenues sur mon salaire d'août\n\nBonjour Madame Golay,\n\nSur ma fiche de salaire d'août 2026, il y a une retenue de CHF 85.– pour « tenue de travail » et une autre de CHF 240.– pour « dommage client Rue Louis-de-Savoie 38 ». Je n'ai jamais signé que je dois payer les blouses, et le vase cassé chez le client était déjà fêlé, ma collègue Fatoumata peut le confirmer. Je vous demande de me rembourser ces CHF 325.–.\n\nMerci et bonne journée\nSouad Amrani, équipe de Morges",
+    "De : Martine Golay <administration@lavex.example>\nÀ : Souad Amrani\nDate : 11 septembre 2026\n\nMadame Amrani,\n\nLe règlement interne de Lavex Nettoyages Sàrl, que vous avez reçu à l'engagement, prévoit que les tenues sont à la charge des collaborateurs. Quant au dommage, notre client, la fiduciaire Dumoulin & Rapin, nous a facturé le vase et nous ne pouvons pas assumer les négligences du personnel. Nous ne reviendrons pas sur ces retenues.\n\nSi la situation ne vous convient pas, vous êtes libre de chercher ailleurs.\n\nMartine Golay\nAdministration",
+    "Note Unia Vaud, permanence de Morges, 15.09.2026 : Mme Amrani (marocaine, à Morges depuis bientôt dix ans) apporte les deux courriels. Aucun règlement interne signé dans ses papiers. Courrier à Lavex à préparer, avec rappel qu'une retenue pour dommage suppose une faute prouvée. Témoin possible : Fatoumata Coulibaly."
+  ],
+  "expected": [
+    {
+      "text": "Souad Amrani",
+      "type": "PERSON"
+    },
+    {
+      "text": "s.amrani@example.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "administration@lavex.example",
+      "type": "EMAIL"
+    },
+    {
+      "text": "9 septembre 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Golay",
+      "type": "PERSON"
+    },
+    {
+      "text": "août 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 85.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 240.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Rue Louis-de-Savoie 38",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "Fatoumata",
+      "type": "PERSON"
+    },
+    {
+      "text": "CHF 325.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Morges",
+      "type": "CITY"
+    },
+    {
+      "text": "Martine Golay",
+      "type": "PERSON"
+    },
+    {
+      "text": "11 septembre 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Amrani",
+      "type": "PERSON"
+    },
+    {
+      "text": "Lavex Nettoyages Sàrl",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Dumoulin & Rapin",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Unia Vaud",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "15.09.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "marocaine",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Lavex",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Fatoumata Coulibaly",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 5,
+        "end": 17,
+        "text": "Souad Amrani",
+        "type": "PERSON"
+      },
+      {
+        "start": 19,
+        "end": 38,
+        "text": "s.amrani@example.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 44,
+        "end": 72,
+        "text": "administration@lavex.example",
+        "type": "EMAIL"
+      },
+      {
+        "start": 80,
+        "end": 96,
+        "text": "9 septembre 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 153,
+        "end": 158,
+        "text": "Golay",
+        "type": "PERSON"
+      },
+      {
+        "start": 187,
+        "end": 196,
+        "text": "août 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 220,
+        "end": 228,
+        "text": "CHF 85.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 271,
+        "end": 280,
+        "text": "CHF 240.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 303,
+        "end": 325,
+        "text": "Rue Louis-de-Savoie 38",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 442,
+        "end": 451,
+        "text": "Fatoumata",
+        "type": "PERSON"
+      },
+      {
+        "start": 508,
+        "end": 517,
+        "text": "CHF 325.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 543,
+        "end": 555,
+        "text": "Souad Amrani",
+        "type": "PERSON"
+      },
+      {
+        "start": 567,
+        "end": 573,
+        "text": "Morges",
+        "type": "CITY"
+      }
+    ],
+    [
+      {
+        "start": 5,
+        "end": 18,
+        "text": "Martine Golay",
+        "type": "PERSON"
+      },
+      {
+        "start": 20,
+        "end": 48,
+        "text": "administration@lavex.example",
+        "type": "EMAIL"
+      },
+      {
+        "start": 54,
+        "end": 66,
+        "text": "Souad Amrani",
+        "type": "PERSON"
+      },
+      {
+        "start": 74,
+        "end": 91,
+        "text": "11 septembre 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 100,
+        "end": 106,
+        "text": "Amrani",
+        "type": "PERSON"
+      },
+      {
+        "start": 133,
+        "end": 154,
+        "text": "Lavex Nettoyages Sàrl",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 297,
+        "end": 313,
+        "text": "Dumoulin & Rapin",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 519,
+        "end": 532,
+        "text": "Martine Golay",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 5,
+        "end": 14,
+        "text": "Unia Vaud",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 30,
+        "end": 36,
+        "text": "Morges",
+        "type": "CITY"
+      },
+      {
+        "start": 38,
+        "end": 48,
+        "text": "15.09.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 55,
+        "end": 61,
+        "text": "Amrani",
+        "type": "PERSON"
+      },
+      {
+        "start": 63,
+        "end": 72,
+        "text": "marocaine",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 76,
+        "end": 82,
+        "text": "Morges",
+        "type": "CITY"
+      },
+      {
+        "start": 194,
+        "end": 199,
+        "text": "Lavex",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 297,
+        "end": 316,
+        "text": "Fatoumata Coulibaly",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

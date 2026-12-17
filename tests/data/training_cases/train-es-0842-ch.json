@@ -1,0 +1,83 @@
+{
+  "name": "train-es-0842-ch",
+  "description": "Hospital cleaner on-call contract with zero guaranteed hours, short e-mail in Spanish. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "Hola Sr. Pfister,\n\nle mando el contrato de Brillant Facility Services AG que me hicieron firmar. Dice \"trabajo a pedido\" y no hay mínimo de horas. En octubre trabajé 120 horas en el Spital Greifensee-Oberland y en noviembre solo 34, porque la jefa, Monika, me deja fuera cuando no le caigo bien. Así no puedo pagar los 1.380 francos del alquiler.\n\nSaludos,\nGeraldine Patino\n079 302 77 18"
+  ],
+  "expected": [
+    {
+      "text": "Pfister",
+      "type": "PERSON"
+    },
+    {
+      "text": "Brillant Facility Services AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Spital Greifensee-Oberland",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Monika",
+      "type": "PERSON"
+    },
+    {
+      "text": "1.380 francos",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Geraldine Patino",
+      "type": "PERSON"
+    },
+    {
+      "text": "079 302 77 18",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 9,
+        "end": 16,
+        "text": "Pfister",
+        "type": "PERSON"
+      },
+      {
+        "start": 43,
+        "end": 72,
+        "text": "Brillant Facility Services AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 182,
+        "end": 208,
+        "text": "Spital Greifensee-Oberland",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 249,
+        "end": 255,
+        "text": "Monika",
+        "type": "PERSON"
+      },
+      {
+        "start": 319,
+        "end": 332,
+        "text": "1.380 francos",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 357,
+        "end": 373,
+        "text": "Geraldine Patino",
+        "type": "PERSON"
+      },
+      {
+        "start": 374,
+        "end": 387,
+        "text": "079 302 77 18",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

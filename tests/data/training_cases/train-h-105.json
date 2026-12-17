@@ -1,0 +1,143 @@
+{
+  "name": "train-h-105",
+  "description": "Cleaning company reply denying wage debt, invoking abandonment of post, Vaud, French. Written by hand, all data is fictional.",
+  "documents": [
+    "Objet: Votre courrier du 8 septembre – Mme Ivanka Stoyanova\n\nMadame, Monsieur,\n\nNous accusons réception de la lettre du syndicat Syna concernant notre ancienne collaboratrice. Nous contestons toute dette. Mme Stoyanova a abandonné son poste le 22 août 2025 sans prévenir; nous avons dû la remplacer en urgence sur le site de l'EMS Les Glycines à Morges. Conformément à l'art. 337d CO, nous lui réclamons un quart de salaire mensuel, soit CHF 1'012.50, que nous compensons avec son dernier salaire.\n\nVeuillez agréer nos salutations distinguées.\n\nHygiène Plus Léman SA\nBertrand Maillefer, directeur\nChemin du Closel 4, 1020 Renens"
+  ],
+  "expected": [
+    {
+      "text": "8 septembre",
+      "type": "DATE"
+    },
+    {
+      "text": "Ivanka Stoyanova",
+      "type": "PERSON"
+    },
+    {
+      "text": "Syna",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Stoyanova",
+      "type": "PERSON"
+    },
+    {
+      "text": "22 août 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "EMS Les Glycines",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Morges",
+      "type": "CITY"
+    },
+    {
+      "text": "CHF 1'012.50",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Hygiène Plus Léman SA",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Bertrand Maillefer",
+      "type": "PERSON"
+    },
+    {
+      "text": "Chemin du Closel 4",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "1020",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Renens",
+      "type": "CITY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 25,
+        "end": 36,
+        "text": "8 septembre",
+        "type": "DATE"
+      },
+      {
+        "start": 43,
+        "end": 59,
+        "text": "Ivanka Stoyanova",
+        "type": "PERSON"
+      },
+      {
+        "start": 129,
+        "end": 133,
+        "text": "Syna",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 209,
+        "end": 218,
+        "text": "Stoyanova",
+        "type": "PERSON"
+      },
+      {
+        "start": 244,
+        "end": 256,
+        "text": "22 août 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 327,
+        "end": 343,
+        "text": "EMS Les Glycines",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 346,
+        "end": 352,
+        "text": "Morges",
+        "type": "CITY"
+      },
+      {
+        "start": 438,
+        "end": 450,
+        "text": "CHF 1'012.50",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 545,
+        "end": 566,
+        "text": "Hygiène Plus Léman SA",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 567,
+        "end": 585,
+        "text": "Bertrand Maillefer",
+        "type": "PERSON"
+      },
+      {
+        "start": 597,
+        "end": 615,
+        "text": "Chemin du Closel 4",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 617,
+        "end": 621,
+        "text": "1020",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 622,
+        "end": 628,
+        "text": "Renens",
+        "type": "CITY"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "name": "train-j-049",
+  "description": "Telephone note about a missed deadline to object to a payment order, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "Telefonnotiz 21.11.2025, 16:10\nAnrufer: Herr Kiflom Tekle, Tel. 078 204 66 15\n\nHat am 05.11. Zahlungsbefehl vom Betreibungsamt Schaffhausen erhalten (Gläubiger: Pizzeria Munot-Blick, CHF 780.– «Kost»). Hat keinen Rechtsvorschlag gemacht, weil er dachte, er müsse erst zahlen. Frist abgelaufen.\n\nHinweis gegeben: Wiederherstellung der Frist nur bei unverschuldetem Hindernis (Art. 33 Abs. 4 SchKG), eher schwierig. Er soll Arbeitsvertrag und Lohnabrechnungen bringen; Kost darf nur nach L-GAV abgezogen werden. Termin 25.11.2025 bei Andrea Bolli."
+  ],
+  "expected": [
+    {
+      "text": "21.11.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Kiflom Tekle",
+      "type": "PERSON"
+    },
+    {
+      "text": "078 204 66 15",
+      "type": "PHONE"
+    },
+    {
+      "text": "05.11.",
+      "type": "DATE"
+    },
+    {
+      "text": "Betreibungsamt Schaffhausen",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "Pizzeria Munot-Blick",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "CHF 780.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "25.11.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Andrea Bolli",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 13,
+        "end": 23,
+        "text": "21.11.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 45,
+        "end": 57,
+        "text": "Kiflom Tekle",
+        "type": "PERSON"
+      },
+      {
+        "start": 64,
+        "end": 77,
+        "text": "078 204 66 15",
+        "type": "PHONE"
+      },
+      {
+        "start": 86,
+        "end": 92,
+        "text": "05.11.",
+        "type": "DATE"
+      },
+      {
+        "start": 112,
+        "end": 139,
+        "text": "Betreibungsamt Schaffhausen",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 161,
+        "end": 181,
+        "text": "Pizzeria Munot-Blick",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 183,
+        "end": 192,
+        "text": "CHF 780.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 517,
+        "end": 527,
+        "text": "25.11.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 532,
+        "end": 544,
+        "text": "Andrea Bolli",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

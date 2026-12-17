@@ -1,0 +1,83 @@
+{
+  "name": "train-g-059",
+  "description": "E-mail of a parcel sorting worker in Rümlang in imperfect German about night supplement, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "Betreff: nacht zuschlag fehlt\n\nGuten tag Herr Bachmann\n\nich bin Mateus Ferreira da Costa, personal nummer 40-11872 bei Swiftpak Sortierzentrum Rümlang. ich arbeite immer nacht 22 uhr bis 6 uhr seit september. auf der lohnzettel ist kein zuschlag für nacht, nur normal stunden. kollege sagt es muss 25 prozent geben. im oktober habe ich 168 stunden gemacht. kann gewerkschaft helfen? ich habe auch probleme mit sprache, meine frau Juliana kann besser deutsch.\n\ndanke\nMateus\n079 208 66 41"
+  ],
+  "expected": [
+    {
+      "text": "Bachmann",
+      "type": "PERSON"
+    },
+    {
+      "text": "Mateus Ferreira da Costa",
+      "type": "PERSON"
+    },
+    {
+      "text": "40-11872",
+      "type": "CUSTOMER_NUMBER"
+    },
+    {
+      "text": "Swiftpak Sortierzentrum Rümlang",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Juliana",
+      "type": "PERSON"
+    },
+    {
+      "text": "Mateus",
+      "type": "PERSON"
+    },
+    {
+      "text": "079 208 66 41",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 46,
+        "end": 54,
+        "text": "Bachmann",
+        "type": "PERSON"
+      },
+      {
+        "start": 64,
+        "end": 88,
+        "text": "Mateus Ferreira da Costa",
+        "type": "PERSON"
+      },
+      {
+        "start": 106,
+        "end": 114,
+        "text": "40-11872",
+        "type": "CUSTOMER_NUMBER"
+      },
+      {
+        "start": 119,
+        "end": 150,
+        "text": "Swiftpak Sortierzentrum Rümlang",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 430,
+        "end": 437,
+        "text": "Juliana",
+        "type": "PERSON"
+      },
+      {
+        "start": 466,
+        "end": 472,
+        "text": "Mateus",
+        "type": "PERSON"
+      },
+      {
+        "start": 473,
+        "end": 486,
+        "text": "079 208 66 41",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "name": "test-en-195",
+  "description": "File note of a phone call about a room in the boss's private house, English, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "Phone note, 13.01.2026, 15:10 – caller: Mr Yusuf Abdirahman, kitchen help at Landgasthof Heiligkreuzblick Hasle\n\nHe lives in a room in the private house of the owners, Mr and Mrs Lustenberger-Schmid, next to the inn. They told him that from February he can only use the kitchen after 21:00 and must pay CHF 100 more for electricity. Room price so far CHF 450 per month, no written contract.\n\nExplained: unilateral increase is not valid; for a room in the employer's household the rules on notice are different, but he still cannot be put out from one day to the next. He will bring his payslips on 20.01.2026."
+  ],
+  "expected": [
+    {
+      "text": "13.01.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Yusuf Abdirahman",
+      "type": "PERSON"
+    },
+    {
+      "text": "Landgasthof Heiligkreuzblick Hasle",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Lustenberger-Schmid",
+      "type": "FAMILY"
+    },
+    {
+      "text": "CHF 100",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 450",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "20.01.2026",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 12,
+        "end": 22,
+        "text": "13.01.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 43,
+        "end": 59,
+        "text": "Yusuf Abdirahman",
+        "type": "PERSON"
+      },
+      {
+        "start": 77,
+        "end": 111,
+        "text": "Landgasthof Heiligkreuzblick Hasle",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 179,
+        "end": 198,
+        "text": "Lustenberger-Schmid",
+        "type": "FAMILY"
+      },
+      {
+        "start": 303,
+        "end": 310,
+        "text": "CHF 100",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 351,
+        "end": 358,
+        "text": "CHF 450",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 598,
+        "end": 608,
+        "text": "20.01.2026",
+        "type": "DATE"
+      }
+    ]
+  ]
+}

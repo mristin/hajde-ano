@@ -1,0 +1,133 @@
+{
+  "name": "train-o-196",
+  "description": "French accident report form filled in by a hotel laundry worker, Reinigung. Written by hand, all data is fictional.",
+  "documents": [
+    "Déclaration de sinistre LAA – formulaire employé\n\nNom, prénom: Mekonnen Alemayehu, Tsion\nDate de naissance: 09.07.1993\nN° AVS: 756.2290.4418.61\nEmployeur: Blanchisserie des Alpes Vaudoises SA, Chemin de la Buanderie 2, 1854 Leysin\nDate de l'accident: 14.01.2026, vers 6h30\nDescription: «Ma main droite a été prise dans la calandre (repasseuse) parce que le bouton d'arrêt d'urgence ne marchait pas depuis des semaines. J'avais signalé à M. Bryan Dutoit.»\nAssureur: Vaudoise Assurances, police n° 4.712.889-3\nTémoin: Mme Ilda Pinto Correia"
+  ],
+  "expected": [
+    {
+      "text": "Mekonnen Alemayehu, Tsion",
+      "type": "PERSON"
+    },
+    {
+      "text": "09.07.1993",
+      "type": "DATE_OF_BIRTH"
+    },
+    {
+      "text": "756.2290.4418.61",
+      "type": "SOCIAL_SECURITY_NUMBER"
+    },
+    {
+      "text": "Blanchisserie des Alpes Vaudoises SA",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Chemin de la Buanderie 2",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "1854",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Leysin",
+      "type": "CITY"
+    },
+    {
+      "text": "14.01.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Bryan Dutoit",
+      "type": "PERSON"
+    },
+    {
+      "text": "Vaudoise Assurances",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "4.712.889-3",
+      "type": "CUSTOMER_NUMBER"
+    },
+    {
+      "text": "Ilda Pinto Correia",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 63,
+        "end": 88,
+        "text": "Mekonnen Alemayehu, Tsion",
+        "type": "PERSON"
+      },
+      {
+        "start": 108,
+        "end": 118,
+        "text": "09.07.1993",
+        "type": "DATE_OF_BIRTH"
+      },
+      {
+        "start": 127,
+        "end": 143,
+        "text": "756.2290.4418.61",
+        "type": "SOCIAL_SECURITY_NUMBER"
+      },
+      {
+        "start": 155,
+        "end": 191,
+        "text": "Blanchisserie des Alpes Vaudoises SA",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 193,
+        "end": 217,
+        "text": "Chemin de la Buanderie 2",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 219,
+        "end": 223,
+        "text": "1854",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 224,
+        "end": 230,
+        "text": "Leysin",
+        "type": "CITY"
+      },
+      {
+        "start": 251,
+        "end": 261,
+        "text": "14.01.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 440,
+        "end": 452,
+        "text": "Bryan Dutoit",
+        "type": "PERSON"
+      },
+      {
+        "start": 465,
+        "end": 484,
+        "text": "Vaudoise Assurances",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 496,
+        "end": 507,
+        "text": "4.712.889-3",
+        "type": "CUSTOMER_NUMBER"
+      },
+      {
+        "start": 520,
+        "end": 538,
+        "text": "Ilda Pinto Correia",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

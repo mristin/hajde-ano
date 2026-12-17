@@ -1,0 +1,167 @@
+{
+  "name": "test-es-040-ch",
+  "description": "Letter from a cook to the restaurant owner refusing a wage cut and demanding overtime, Gastro, Spanish. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "Neftali Corozo\nc/o Rosero, Zürcherstrasse 67\n8400 Winterthur\n\nRestaurant Eulachhof\nSr. Ramon Brunner-Zuber\nTechnikumstrasse 5\n8400 Winterthur\n\nWinterthur, 11 de noviembre de 2024\n\nSr. Brunner-Zuber:\n\nEl 4 de noviembre usted me dijo que desde diciembre me pagará CHF 500.– menos al mes porque el restaurante va mal. No estoy de acuerdo y no firmé nada. Mi salario sigue siendo de CHF 4'350.–.\n\nAdemás, desde enero hice 182 horas extra que constan en mis hojas firmadas por la cocina. Le pido que me pague estas horas con el sueldo de noviembre.\n\nSaludos,\nNeftali Corozo"
+  ],
+  "expected": [
+    {
+      "text": "Neftali Corozo",
+      "type": "PERSON"
+    },
+    {
+      "text": "Rosero",
+      "type": "PERSON"
+    },
+    {
+      "text": "Zürcherstrasse 67",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "8400",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Winterthur",
+      "type": "CITY"
+    },
+    {
+      "text": "Restaurant Eulachhof",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Ramon Brunner-Zuber",
+      "type": "PERSON"
+    },
+    {
+      "text": "Technikumstrasse 5",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "11 de noviembre de 2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Brunner-Zuber",
+      "type": "PERSON"
+    },
+    {
+      "text": "4 de noviembre",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 500.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 4'350.–",
+      "type": "AMOUNT"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 14,
+        "text": "Neftali Corozo",
+        "type": "PERSON"
+      },
+      {
+        "start": 19,
+        "end": 25,
+        "text": "Rosero",
+        "type": "PERSON"
+      },
+      {
+        "start": 27,
+        "end": 44,
+        "text": "Zürcherstrasse 67",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 45,
+        "end": 49,
+        "text": "8400",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 50,
+        "end": 60,
+        "text": "Winterthur",
+        "type": "CITY"
+      },
+      {
+        "start": 62,
+        "end": 82,
+        "text": "Restaurant Eulachhof",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 87,
+        "end": 106,
+        "text": "Ramon Brunner-Zuber",
+        "type": "PERSON"
+      },
+      {
+        "start": 107,
+        "end": 125,
+        "text": "Technikumstrasse 5",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 126,
+        "end": 130,
+        "text": "8400",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 131,
+        "end": 141,
+        "text": "Winterthur",
+        "type": "CITY"
+      },
+      {
+        "start": 143,
+        "end": 153,
+        "text": "Winterthur",
+        "type": "CITY"
+      },
+      {
+        "start": 155,
+        "end": 178,
+        "text": "11 de noviembre de 2024",
+        "type": "DATE"
+      },
+      {
+        "start": 184,
+        "end": 197,
+        "text": "Brunner-Zuber",
+        "type": "PERSON"
+      },
+      {
+        "start": 203,
+        "end": 217,
+        "text": "4 de noviembre",
+        "type": "DATE"
+      },
+      {
+        "start": 262,
+        "end": 271,
+        "text": "CHF 500.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 379,
+        "end": 390,
+        "text": "CHF 4'350.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 554,
+        "end": 568,
+        "text": "Neftali Corozo",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

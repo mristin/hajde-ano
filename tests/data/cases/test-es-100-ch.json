@@ -1,0 +1,162 @@
+{
+  "name": "test-es-100-ch",
+  "description": "Cleaning company owner from Spain, own employees' complaint about hours bank, two documents, Reinigung, Spanish. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "Carta colectiva, St. Gallen, 3 de junio de 2025\n\nA: Sr. Inaki Arrizabalaga Urquiola, propietario de Bodensee Limpiezas GmbH, Zürcherstrasse 162, 9000 St. Gallen\n\nNosotros, los abajo firmantes, trabajamos para su empresa en la limpieza de oficinas y consultorios médicos. Desde enero usted aplica una «bolsa de horas»: en los meses con poco trabajo nos paga menos y dice que lo compensaremos en los meses fuertes. Al final nadie sabe cuántas horas le debe usted ni cuántas le debemos nosotros.\n\nLe pedimos un extracto individual de la bolsa de horas para cada uno y el pago del salario mensual fijo que pone el contrato.\n\nFirmado: Concepcion Alarcon Vidal, Edison Paucar, Mireya Santana Suarez, Thiago Ferreira Lemos",
+    "Respuesta del Sr. Arrizabalaga, 10.06.2025:\nQueridos todos, la bolsa de horas es habitual en España y aquí también se puede. Os mando el extracto a final de mes. A quien no le guste, la puerta está abierta. Inaki"
+  ],
+  "expected": [
+    {
+      "text": "St. Gallen",
+      "type": "CITY"
+    },
+    {
+      "text": "3 de junio de 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Inaki Arrizabalaga Urquiola",
+      "type": "PERSON"
+    },
+    {
+      "text": "Bodensee Limpiezas GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Zürcherstrasse 162",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "9000",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Concepcion Alarcon Vidal",
+      "type": "PERSON"
+    },
+    {
+      "text": "Edison Paucar",
+      "type": "PERSON"
+    },
+    {
+      "text": "Mireya Santana Suarez",
+      "type": "PERSON"
+    },
+    {
+      "text": "Thiago Ferreira Lemos",
+      "type": "PERSON"
+    },
+    {
+      "text": "Arrizabalaga",
+      "type": "PERSON"
+    },
+    {
+      "text": "10.06.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "España",
+      "type": "COUNTRY"
+    },
+    {
+      "text": "Inaki",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 17,
+        "end": 27,
+        "text": "St. Gallen",
+        "type": "CITY"
+      },
+      {
+        "start": 29,
+        "end": 47,
+        "text": "3 de junio de 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 56,
+        "end": 83,
+        "text": "Inaki Arrizabalaga Urquiola",
+        "type": "PERSON"
+      },
+      {
+        "start": 100,
+        "end": 123,
+        "text": "Bodensee Limpiezas GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 125,
+        "end": 143,
+        "text": "Zürcherstrasse 162",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 145,
+        "end": 149,
+        "text": "9000",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 150,
+        "end": 160,
+        "text": "St. Gallen",
+        "type": "CITY"
+      },
+      {
+        "start": 630,
+        "end": 654,
+        "text": "Concepcion Alarcon Vidal",
+        "type": "PERSON"
+      },
+      {
+        "start": 656,
+        "end": 669,
+        "text": "Edison Paucar",
+        "type": "PERSON"
+      },
+      {
+        "start": 671,
+        "end": 692,
+        "text": "Mireya Santana Suarez",
+        "type": "PERSON"
+      },
+      {
+        "start": 694,
+        "end": 715,
+        "text": "Thiago Ferreira Lemos",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 18,
+        "end": 30,
+        "text": "Arrizabalaga",
+        "type": "PERSON"
+      },
+      {
+        "start": 32,
+        "end": 42,
+        "text": "10.06.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 93,
+        "end": 99,
+        "text": "España",
+        "type": "COUNTRY"
+      },
+      {
+        "start": 207,
+        "end": 212,
+        "text": "Inaki",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

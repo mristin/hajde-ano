@@ -1,0 +1,145 @@
+{
+  "name": "test-es-498",
+  "description": "Letter of the debt collection office announcing a seizure, translated with a handwritten note, Gastro, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Betreibungsamt Kriens\nSchachenstrasse 13, 6010 Kriens\n\nPfändungsankündigung (traducción)\n\nSr. Darwin Ribadeneira Vélez\nObernauerstrasse 25\n6010 Kriens\n\nBetreibung n.º 20251987 – acreedor: Steuerverwaltung des Kantons Luzern – CHF 2'183.60\n\nLe comunicamos que el embargo se realizará el 17.07.2025 a las 9:00 en nuestras oficinas. Debe presentarse con sus tres últimas nóminas, contrato de alquiler y comprobantes de gastos. Si no se presenta, podrá ser llevado por la policía.\n\nNota a mano de Darwin: trabajo en el Restaurant Sonnenberg Kriens, 3 turnos de noche por semana, la nomina de junio todavia no me la dieron."
+  ],
+  "expected": [
+    {
+      "text": "Betreibungsamt Kriens",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "Schachenstrasse 13",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "6010",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Kriens",
+      "type": "CITY"
+    },
+    {
+      "text": "Darwin Ribadeneira Vélez",
+      "type": "PERSON"
+    },
+    {
+      "text": "Obernauerstrasse 25",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "20251987",
+      "type": "DEBT_COLLECTION_REF"
+    },
+    {
+      "text": "Steuerverwaltung des Kantons Luzern",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "CHF 2'183.60",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "17.07.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Darwin",
+      "type": "PERSON"
+    },
+    {
+      "text": "Restaurant Sonnenberg Kriens",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 21,
+        "text": "Betreibungsamt Kriens",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 22,
+        "end": 40,
+        "text": "Schachenstrasse 13",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 42,
+        "end": 46,
+        "text": "6010",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 47,
+        "end": 53,
+        "text": "Kriens",
+        "type": "CITY"
+      },
+      {
+        "start": 94,
+        "end": 118,
+        "text": "Darwin Ribadeneira Vélez",
+        "type": "PERSON"
+      },
+      {
+        "start": 119,
+        "end": 138,
+        "text": "Obernauerstrasse 25",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 139,
+        "end": 143,
+        "text": "6010",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 144,
+        "end": 150,
+        "text": "Kriens",
+        "type": "CITY"
+      },
+      {
+        "start": 167,
+        "end": 175,
+        "text": "20251987",
+        "type": "DEBT_COLLECTION_REF"
+      },
+      {
+        "start": 188,
+        "end": 223,
+        "text": "Steuerverwaltung des Kantons Luzern",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 226,
+        "end": 238,
+        "text": "CHF 2'183.60",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 286,
+        "end": 296,
+        "text": "17.07.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 493,
+        "end": 499,
+        "text": "Darwin",
+        "type": "PERSON"
+      },
+      {
+        "start": 515,
+        "end": 543,
+        "text": "Restaurant Sonnenberg Kriens",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

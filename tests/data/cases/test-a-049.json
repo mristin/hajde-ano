@@ -1,0 +1,109 @@
+{
+  "name": "test-a-049",
+  "description": "Warehouse worker asks for his work reference and contests a deduction for returned safety shoes, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "Betreff: Arbeitszeugnis\n\nHallo Herr Imhof\n\nich bin Filmon Habtom, wir haben gesprochen in Sprechstunde. Ich habe bei Ostlog Frauenfeld AG gearbeitet bis 31. Oktober, im Lager als Kommissionierer. Ich habe Arbeitszeugnis 3 mal gefragt bei Frau Keller in Personalbüro, sie sagt immer nächste Woche. Ohne Zeugnis RAV sagt schwierig für neue Stelle.\n\nUnd noch: in letzte Lohn sie haben Fr. 180 abgezogen für Sicherheitsschuhe, aber ich habe die Schuhe zurückgegeben an Herr Oswald im Lager.\n\nDanke für Hilfe\nFilmon Habtom\nTelefon 078 667 20 14"
+  ],
+  "expected": [
+    {
+      "text": "Imhof",
+      "type": "PERSON"
+    },
+    {
+      "text": "Filmon Habtom",
+      "type": "PERSON"
+    },
+    {
+      "text": "Ostlog Frauenfeld AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "31. Oktober",
+      "type": "DATE"
+    },
+    {
+      "text": "Keller",
+      "type": "PERSON"
+    },
+    {
+      "text": "RAV",
+      "type": "ORG_ABBREVIATION"
+    },
+    {
+      "text": "Fr. 180",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Oswald",
+      "type": "PERSON"
+    },
+    {
+      "text": "078 667 20 14",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 36,
+        "end": 41,
+        "text": "Imhof",
+        "type": "PERSON"
+      },
+      {
+        "start": 51,
+        "end": 64,
+        "text": "Filmon Habtom",
+        "type": "PERSON"
+      },
+      {
+        "start": 117,
+        "end": 137,
+        "text": "Ostlog Frauenfeld AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 153,
+        "end": 164,
+        "text": "31. Oktober",
+        "type": "DATE"
+      },
+      {
+        "start": 243,
+        "end": 249,
+        "text": "Keller",
+        "type": "PERSON"
+      },
+      {
+        "start": 310,
+        "end": 313,
+        "text": "RAV",
+        "type": "ORG_ABBREVIATION"
+      },
+      {
+        "start": 382,
+        "end": 389,
+        "text": "Fr. 180",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 470,
+        "end": 476,
+        "text": "Oswald",
+        "type": "PERSON"
+      },
+      {
+        "start": 504,
+        "end": 517,
+        "text": "Filmon Habtom",
+        "type": "PERSON"
+      },
+      {
+        "start": 526,
+        "end": 539,
+        "text": "078 667 20 14",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

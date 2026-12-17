@@ -1,0 +1,222 @@
+{
+  "name": "train-es-0637",
+  "description": "Spanish worker's letter to moving company about deposit for work equipment and staff flat, Mietschutz, two documents, Logistik, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Montserrat Puigdomènech Vall\nc/o Wohnung Umzug Ostschweiz AG\nZürcherstrasse 140, 8500 Frauenfeld\n\nFrauenfeld, 12.12.2024\n\nSr. Jürg Stäheli:\n\nMi contrato terminó el 30.11.2024. Al empezar pagué CHF 1'500.– de depósito por el estudio que la empresa me alquilaba en la Zürcherstrasse y CHF 200.– por la ropa de trabajo. Dejé el estudio limpio el 30.11. y entregué la ropa. Hasta hoy no he recibido nada. Le ruego que transfiera los CHF 1'700.– a mi cuenta CH38 8080 8007 6612 3045 1 antes del 31.12.2024.\n\nMontserrat Puigdomènech",
+    "Respuesta por e-mail, 16.12.2024:\nSra. Puigdomènech, la pintura del estudio cuesta CHF 900.–, lo restamos del depósito. La ropa estaba rota. Le enviamos CHF 600.–. J. Stäheli"
+  ],
+  "expected": [
+    {
+      "text": "Montserrat Puigdomènech Vall",
+      "type": "PERSON"
+    },
+    {
+      "text": "Umzug Ostschweiz AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Zürcherstrasse 140",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "8500",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Frauenfeld",
+      "type": "CITY"
+    },
+    {
+      "text": "12.12.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Jürg Stäheli",
+      "type": "PERSON"
+    },
+    {
+      "text": "30.11.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 1'500.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 200.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "30.11.",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 1'700.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CH38 8080 8007 6612 3045 1",
+      "type": "IBAN"
+    },
+    {
+      "text": "31.12.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Montserrat Puigdomènech",
+      "type": "PERSON"
+    },
+    {
+      "text": "16.12.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Puigdomènech",
+      "type": "PERSON"
+    },
+    {
+      "text": "CHF 900.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 600.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "J. Stäheli",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 28,
+        "text": "Montserrat Puigdomènech Vall",
+        "type": "PERSON"
+      },
+      {
+        "start": 41,
+        "end": 60,
+        "text": "Umzug Ostschweiz AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 61,
+        "end": 79,
+        "text": "Zürcherstrasse 140",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 81,
+        "end": 85,
+        "text": "8500",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 86,
+        "end": 96,
+        "text": "Frauenfeld",
+        "type": "CITY"
+      },
+      {
+        "start": 98,
+        "end": 108,
+        "text": "Frauenfeld",
+        "type": "CITY"
+      },
+      {
+        "start": 110,
+        "end": 120,
+        "text": "12.12.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 126,
+        "end": 138,
+        "text": "Jürg Stäheli",
+        "type": "PERSON"
+      },
+      {
+        "start": 164,
+        "end": 174,
+        "text": "30.11.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 193,
+        "end": 204,
+        "text": "CHF 1'500.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 283,
+        "end": 292,
+        "text": "CHF 200.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 343,
+        "end": 349,
+        "text": "30.11.",
+        "type": "DATE"
+      },
+      {
+        "start": 429,
+        "end": 440,
+        "text": "CHF 1'700.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 453,
+        "end": 479,
+        "text": "CH38 8080 8007 6612 3045 1",
+        "type": "IBAN"
+      },
+      {
+        "start": 490,
+        "end": 500,
+        "text": "31.12.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 503,
+        "end": 526,
+        "text": "Montserrat Puigdomènech",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 22,
+        "end": 32,
+        "text": "16.12.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 39,
+        "end": 51,
+        "text": "Puigdomènech",
+        "type": "PERSON"
+      },
+      {
+        "start": 83,
+        "end": 92,
+        "text": "CHF 900.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 153,
+        "end": 162,
+        "text": "CHF 600.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 164,
+        "end": 174,
+        "text": "J. Stäheli",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "name": "train-f-035-ch",
+  "description": "Short message from bartender about dismissal at end of trial period after wage complaint, Zürich, imperfect German, Gastro. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "Hallo Frau Kuratli, ich bin Malgorzata (Gosia) Szczepanska, wir haben gesprochen am Telefon. Heute 28.2. Chef von Cocktailbar Liquid Garden, Herr Andri Caflisch, hat mir gesagt Probezeit ist vorbei, ich muss gehen morgen. Ich glaube weil ich habe gefragt warum Lohn nur Fr. 3'400 statt 4'100 wie Vertrag. Kann ich noch etwas machen? Gosia, 078 663 02 19"
+  ],
+  "expected": [
+    {
+      "text": "Kuratli",
+      "type": "PERSON"
+    },
+    {
+      "text": "Malgorzata",
+      "type": "PERSON"
+    },
+    {
+      "text": "Gosia",
+      "type": "PERSON"
+    },
+    {
+      "text": "Szczepanska",
+      "type": "PERSON"
+    },
+    {
+      "text": "28.2.",
+      "type": "DATE"
+    },
+    {
+      "text": "Cocktailbar Liquid Garden",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Andri Caflisch",
+      "type": "PERSON"
+    },
+    {
+      "text": "Fr. 3'400",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "078 663 02 19",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 11,
+        "end": 18,
+        "text": "Kuratli",
+        "type": "PERSON"
+      },
+      {
+        "start": 28,
+        "end": 38,
+        "text": "Malgorzata",
+        "type": "PERSON"
+      },
+      {
+        "start": 40,
+        "end": 45,
+        "text": "Gosia",
+        "type": "PERSON"
+      },
+      {
+        "start": 47,
+        "end": 58,
+        "text": "Szczepanska",
+        "type": "PERSON"
+      },
+      {
+        "start": 99,
+        "end": 104,
+        "text": "28.2.",
+        "type": "DATE"
+      },
+      {
+        "start": 114,
+        "end": 139,
+        "text": "Cocktailbar Liquid Garden",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 146,
+        "end": 160,
+        "text": "Andri Caflisch",
+        "type": "PERSON"
+      },
+      {
+        "start": 270,
+        "end": 279,
+        "text": "Fr. 3'400",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 333,
+        "end": 338,
+        "text": "Gosia",
+        "type": "PERSON"
+      },
+      {
+        "start": 340,
+        "end": 353,
+        "text": "078 663 02 19",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

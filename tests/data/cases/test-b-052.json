@@ -1,0 +1,232 @@
+{
+  "name": "test-b-052",
+  "description": "Employer delays an accident report so the insurer asks the worker directly, insurer's letter and advice note, Logistik, Langenthal. Written by hand, all data is fictional.",
+  "documents": [
+    "AXA Versicherungen AG\nSchaden Unfall\n\nHerrn Aleksandar Mitrović-Šećerov\nSchorenstrasse 12\n4900 Langenthal\n\nWinterthur, 11. Juni 2026\nSchadennummer 9.413.882.517\n\nSehr geehrter Herr Mitrović-Šećerov\n\nDie Arbeitsunfähigkeitsmeldung Ihres Hausarztes für die Zeit ab dem 4. Mai 2026 ist bei uns eingegangen. Von Ihrer Arbeitgeberin, der Kälin Palettenlogistik AG, liegt uns jedoch bisher keine Unfallmeldung vor. Wir bitten Sie, den beiliegenden Fragebogen zum Unfallhergang auszufüllen und uns bis zum 25. Juni 2026 zurückzusenden.\n\nFreundliche Grüsse\nAXA, Schadendienst Unfall",
+    "Beratungsnotiz Syna Langenthal, 15.06.2026\nAleksandar (Serbe, Staplerfahrer bei Kälin seit 2019) war am 4.5. beim Beladen eingeklemmt worden, Rippen geprellt, Schulter verletzt. Schichtleiter Roman Kälin (Sohn des Inhabers) habe gesagt, er mache die Meldung. Offensichtlich nie gemacht. Lohn seit Mai nur 80 %, «wie Taggeld», aber ohne Taggeldabrechnung – woher das Geld kommt, ist unklar. Fragebogen zusammen ausgefüllt, Kopie an AXA mit Hinweis auf Zeugen (Kollege Ilir Gashi)."
+  ],
+  "expected": [
+    {
+      "text": "AXA Versicherungen AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Aleksandar Mitrović-Šećerov",
+      "type": "PERSON"
+    },
+    {
+      "text": "Schorenstrasse 12",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "4900",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Langenthal",
+      "type": "CITY"
+    },
+    {
+      "text": "Winterthur",
+      "type": "CITY"
+    },
+    {
+      "text": "11. Juni 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "9.413.882.517",
+      "type": "CUSTOMER_NUMBER"
+    },
+    {
+      "text": "Mitrović-Šećerov",
+      "type": "PERSON"
+    },
+    {
+      "text": "4. Mai 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Kälin Palettenlogistik AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "25. Juni 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "AXA",
+      "type": "ORG_ABBREVIATION"
+    },
+    {
+      "text": "Syna Langenthal",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "15.06.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Aleksandar",
+      "type": "PERSON"
+    },
+    {
+      "text": "Serbe",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Kälin",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "4.5.",
+      "type": "DATE"
+    },
+    {
+      "text": "Roman Kälin",
+      "type": "PERSON"
+    },
+    {
+      "text": "Ilir Gashi",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 21,
+        "text": "AXA Versicherungen AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 44,
+        "end": 71,
+        "text": "Aleksandar Mitrović-Šećerov",
+        "type": "PERSON"
+      },
+      {
+        "start": 72,
+        "end": 89,
+        "text": "Schorenstrasse 12",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 90,
+        "end": 94,
+        "text": "4900",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 95,
+        "end": 105,
+        "text": "Langenthal",
+        "type": "CITY"
+      },
+      {
+        "start": 107,
+        "end": 117,
+        "text": "Winterthur",
+        "type": "CITY"
+      },
+      {
+        "start": 119,
+        "end": 132,
+        "text": "11. Juni 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 147,
+        "end": 160,
+        "text": "9.413.882.517",
+        "type": "CUSTOMER_NUMBER"
+      },
+      {
+        "start": 181,
+        "end": 197,
+        "text": "Mitrović-Šećerov",
+        "type": "PERSON"
+      },
+      {
+        "start": 267,
+        "end": 278,
+        "text": "4. Mai 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 333,
+        "end": 358,
+        "text": "Kälin Palettenlogistik AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 499,
+        "end": 512,
+        "text": "25. Juni 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 549,
+        "end": 552,
+        "text": "AXA",
+        "type": "ORG_ABBREVIATION"
+      }
+    ],
+    [
+      {
+        "start": 15,
+        "end": 30,
+        "text": "Syna Langenthal",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 32,
+        "end": 42,
+        "text": "15.06.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 43,
+        "end": 53,
+        "text": "Aleksandar",
+        "type": "PERSON"
+      },
+      {
+        "start": 55,
+        "end": 60,
+        "text": "Serbe",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 80,
+        "end": 85,
+        "text": "Kälin",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 104,
+        "end": 108,
+        "text": "4.5.",
+        "type": "DATE"
+      },
+      {
+        "start": 192,
+        "end": 203,
+        "text": "Roman Kälin",
+        "type": "PERSON"
+      },
+      {
+        "start": 431,
+        "end": 434,
+        "text": "AXA",
+        "type": "ORG_ABBREVIATION"
+      },
+      {
+        "start": 467,
+        "end": 477,
+        "text": "Ilir Gashi",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

@@ -4,7 +4,7 @@ using System.Text;
 using System.Text.Json;
 using HajdeAno.Core;
 using HajdeAno.Core.Llm;
-using HajdeAno.Llm;
+using HajdeAno.Ner;
 
 namespace HajdeAno.Cli;
 
@@ -19,24 +19,23 @@ internal static class Program
         Usage: hajde-ano-cli <command> [options]
 
         Commands:
-          extract   --model PATH [--ctx N] [--gpu-layers N] [--threads N] [--raw] FILE
-                    Run the local LLM on FILE and print the validated entities as JSON.
-          anonymize [--model PATH] [--dictionary IN.dict] [--save-dictionary OUT.dict]
-                    [--lenient] [--no-second-pass] FILE
-                    Print the anonymized text (without a model: patterns + dictionary only).
+          extract   [--raw] FILE
+                    Run the model on FILE and print the validated entities as JSON.
+          anonymize [--patterns-only] [--dictionary IN.dict]
+                    [--save-dictionary OUT.dict] [--lenient] [--no-second-pass] FILE
+                    Print the anonymized text.
           restore   --dictionary DICT.dict FILE
                     Restore the placeholders in FILE.
-
-        Dictionary files are JSON and map names to placeholders; keep them private.
-          evaluate  [--model PATH] [--data DIR] [--report OUT.md] [--no-second-pass]
+          evaluate  [--patterns-only] [--data DIR] [--report OUT.md]
+                    [--no-second-pass]
                     Measure recall on the annotated synthetic cases.
 
-        Common options:
-          --ctx N          Context size in tokens (default 4096)
-          --gpu-layers N   Layers to offload to the GPU (default 0, CPU only)
+        Dictionary files are JSON and map names to placeholders; keep them private.
+
+        Options:
+          --ner DIR        Use the model in DIR instead of the bundled one (ner/)
+          --patterns-only  Use no model: patterns and dictionary only
           --threads N      CPU threads (default: automatic)
-          --prompt-batch N Prompt tokens decoded per step (default 64, at most 512)
-          --no-template    Do not wrap the prompt in the Qwen3 chat template (toy models)
         """;
 
     private static async Task<int> Main(string[] args)
@@ -97,7 +96,7 @@ internal static class Program
             "--raw",
             "--lenient",
             "--no-second-pass",
-            "--no-template",
+            "--patterns-only",
         ];
 
         public static Options Parse(string[] args)
@@ -141,34 +140,17 @@ internal static class Program
                 : throw new ArgumentException("Missing input file");
     }
 
-    private static async Task<LlamaEntityExtractor?> LoadModelAsync(Options o, bool required)
+    private static NerEntityExtractor? LoadModel(Options o)
     {
-        var path = o.Get("--model");
-        if (path is null)
+        if (o.Flags.Contains("--patterns-only"))
         {
-            if (required)
-            {
-                throw new ArgumentException("--model is required");
-            }
-
             return null;
         }
 
-        var threads = o.GetInt("--threads", 0);
-        var sw = Stopwatch.StartNew();
-        var extractor = await LlamaEntityExtractor.LoadAsync(
-            new LlamaOptions
-            {
-                ModelPath = path,
-                ContextSize = (uint)o.GetInt("--ctx", 4096),
-                GpuLayerCount = o.GetInt("--gpu-layers", 0),
-                Threads = threads > 0 ? threads : null,
-                UseChatTemplate = !o.Flags.Contains("--no-template"),
-                PromptBatchSize = o.GetInt("--prompt-batch", 64),
-            }
-        );
-        Console.Error.WriteLine($"Model loaded in {sw.Elapsed.TotalSeconds:F1} s");
-        return extractor;
+        var started = Stopwatch.StartNew();
+        var ner = NerEntityExtractor.Load(o.Get("--ner"), o.GetInt("--threads", 0));
+        Console.Error.WriteLine($"Model loaded in {started.Elapsed.TotalSeconds:F1} s");
+        return ner;
     }
 
     private static readonly JsonSerializerOptions PrettyJson = new()
@@ -180,7 +162,9 @@ internal static class Program
     private static async Task<int> ExtractAsync(Options o)
     {
         var text = await File.ReadAllTextAsync(o.File());
-        using var extractor = (await LoadModelAsync(o, required: true))!;
+        var extractor = LoadModel(o)
+            ?? throw new ArgumentException("extract needs a model (not --patterns-only)");
+        using var disposable = extractor as IDisposable;
 
         if (o.Flags.Contains("--raw"))
         {
@@ -226,7 +210,8 @@ internal static class Program
     private static async Task<int> AnonymizeAsync(Options o)
     {
         var text = await File.ReadAllTextAsync(o.File());
-        using var extractor = await LoadModelAsync(o, required: false);
+        var extractor = LoadModel(o);
+        using var disposable = extractor as IDisposable;
         var dictionary = o.Get("--dictionary") is { } dictPath
             ? ReadDictionary(dictPath)
             : new CaseDictionary();
@@ -293,12 +278,16 @@ internal static class Program
             return Fail($"No synthetic cases found in {dataDir}");
         }
 
-        using var extractor = await LoadModelAsync(o, required: false);
+        var extractor = LoadModel(o);
+        using var disposable = extractor as IDisposable;
+        var modelName = extractor is null
+            ? "(no model: patterns only)"
+            : "built-in model (mMiniLMv2-L12, ONNX)";
         var report = await Evaluation.RunAsync(
             cases,
             extractor,
             new AnonymizationOptions { SecondPass = !o.Flags.Contains("--no-second-pass") },
-            o.Get("--model") is { } m ? Path.GetFileName(m) : "(no model: patterns only)"
+            modelName
         );
 
         Console.WriteLine(report);

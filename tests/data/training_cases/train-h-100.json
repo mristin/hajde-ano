@@ -1,0 +1,103 @@
+{
+  "name": "train-h-100",
+  "description": "Short German e-mail from a cleaner in Solothurn to the Arbeitslosenkasse about late payment, imperfect German. Written by hand, all data is fictional.",
+  "documents": [
+    "Betreff: Taggeld November\n\nGuten Tag\nIch bin Mohammed Al-Hassan Darwish, Versichertennummer 756.9032.6614.08. Ich habe bis 31.10.2025 bei Reinigung Aare-Jura AG gearbeitet (Kündigung wegen Auftragsverlust Spital Grenchen). Ich habe alle Formulare abgegeben am 4.11. beim RAV Solothurn, aber bis jetzt kein Geld. Bitte sagen Sie mir was fehlt.\nMit Gruss\nM. Darwish\nTel 079 288 41 56"
+  ],
+  "expected": [
+    {
+      "text": "Mohammed Al-Hassan Darwish",
+      "type": "PERSON"
+    },
+    {
+      "text": "756.9032.6614.08",
+      "type": "SOCIAL_SECURITY_NUMBER"
+    },
+    {
+      "text": "31.10.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Reinigung Aare-Jura AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Spital Grenchen",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "4.11.",
+      "type": "DATE"
+    },
+    {
+      "text": "RAV Solothurn",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "M. Darwish",
+      "type": "PERSON"
+    },
+    {
+      "text": "079 288 41 56",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 45,
+        "end": 71,
+        "text": "Mohammed Al-Hassan Darwish",
+        "type": "PERSON"
+      },
+      {
+        "start": 92,
+        "end": 108,
+        "text": "756.9032.6614.08",
+        "type": "SOCIAL_SECURITY_NUMBER"
+      },
+      {
+        "start": 123,
+        "end": 133,
+        "text": "31.10.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 138,
+        "end": 160,
+        "text": "Reinigung Aare-Jura AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 205,
+        "end": 220,
+        "text": "Spital Grenchen",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 260,
+        "end": 265,
+        "text": "4.11.",
+        "type": "DATE"
+      },
+      {
+        "start": 271,
+        "end": 284,
+        "text": "RAV Solothurn",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 353,
+        "end": 363,
+        "text": "M. Darwish",
+        "type": "PERSON"
+      },
+      {
+        "start": 368,
+        "end": 381,
+        "text": "079 288 41 56",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "name": "train-g-054",
+  "description": "Short SMS from a courier driver in Thurgau, van damage deducted from wages. Written by hand, all data is fictional.",
+  "documents": [
+    "Hoi Martina, hier isch de Luan vo de Paketfahrer-Gruppe. Expresso Bodensee hät mer Fr. 1'150.- abzoge für de Spiegel am Lieferwage, wo in Arbon abbroche isch. Isch das erlaubt? Lohnabrechnig schick ich dir per Mail: luan.krasniqi92@bluewin.ch"
+  ],
+  "expected": [
+    {
+      "text": "Martina",
+      "type": "PERSON"
+    },
+    {
+      "text": "Luan",
+      "type": "PERSON"
+    },
+    {
+      "text": "Expresso Bodensee",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Fr. 1'150.-",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Arbon",
+      "type": "CITY"
+    },
+    {
+      "text": "luan.krasniqi92@bluewin.ch",
+      "type": "EMAIL"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 4,
+        "end": 11,
+        "text": "Martina",
+        "type": "PERSON"
+      },
+      {
+        "start": 26,
+        "end": 30,
+        "text": "Luan",
+        "type": "PERSON"
+      },
+      {
+        "start": 57,
+        "end": 74,
+        "text": "Expresso Bodensee",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 83,
+        "end": 94,
+        "text": "Fr. 1'150.-",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 138,
+        "end": 143,
+        "text": "Arbon",
+        "type": "CITY"
+      },
+      {
+        "start": 216,
+        "end": 242,
+        "text": "luan.krasniqi92@bluewin.ch",
+        "type": "EMAIL"
+      }
+    ]
+  ]
+}

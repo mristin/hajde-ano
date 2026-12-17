@@ -1,0 +1,173 @@
+{
+  "name": "test-es-335",
+  "description": "Maternity: nanny dismissed after announcing pregnancy, domestic work, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Ficha de primera consulta\nFecha: 05/05/2025\nAtiende: Carolina Iturbe\n\nNombre: Sra. Leidy Johana Mosquera\nFecha de nacimiento: 19/12/1996\nPermiso: B (n.º B-ZH-7731045)\nDomicilio: Wehntalerstrasse 95, 8057 Zúrich\nTeléfono: 076 209 74 31\n\nTrabaja como niñera a tiempo completo para el Sr. Adrian Tschannen y la Sra. Melanie Tschannen-Beeler en Zollikon desde el 1 de enero de 2024, salario CHF 4.600 brutos. El 22 de abril les dijo que está embarazada de tres meses. El 25 de abril recibió el despido para fin de mayo, «por reorganización de la familia».\n\nEl despido durante el embarazo es nulo (art. 336c CO). Escribir a los empleadores esta semana."
+  ],
+  "expected": [
+    {
+      "text": "05/05/2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Carolina Iturbe",
+      "type": "PERSON"
+    },
+    {
+      "text": "Leidy Johana Mosquera",
+      "type": "PERSON"
+    },
+    {
+      "text": "19/12/1996",
+      "type": "DATE_OF_BIRTH"
+    },
+    {
+      "text": "B-ZH-7731045",
+      "type": "PERMIT_NUMBER"
+    },
+    {
+      "text": "Wehntalerstrasse 95",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "8057",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Zúrich",
+      "type": "CITY"
+    },
+    {
+      "text": "076 209 74 31",
+      "type": "PHONE"
+    },
+    {
+      "text": "Adrian Tschannen",
+      "type": "PERSON"
+    },
+    {
+      "text": "Melanie Tschannen-Beeler",
+      "type": "PERSON"
+    },
+    {
+      "text": "Zollikon",
+      "type": "CITY"
+    },
+    {
+      "text": "1 de enero de 2024",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 4.600",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "22 de abril",
+      "type": "DATE"
+    },
+    {
+      "text": "25 de abril",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 33,
+        "end": 43,
+        "text": "05/05/2025",
+        "type": "DATE"
+      },
+      {
+        "start": 53,
+        "end": 68,
+        "text": "Carolina Iturbe",
+        "type": "PERSON"
+      },
+      {
+        "start": 83,
+        "end": 104,
+        "text": "Leidy Johana Mosquera",
+        "type": "PERSON"
+      },
+      {
+        "start": 126,
+        "end": 136,
+        "text": "19/12/1996",
+        "type": "DATE_OF_BIRTH"
+      },
+      {
+        "start": 153,
+        "end": 165,
+        "text": "B-ZH-7731045",
+        "type": "PERMIT_NUMBER"
+      },
+      {
+        "start": 178,
+        "end": 197,
+        "text": "Wehntalerstrasse 95",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 199,
+        "end": 203,
+        "text": "8057",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 204,
+        "end": 210,
+        "text": "Zúrich",
+        "type": "CITY"
+      },
+      {
+        "start": 221,
+        "end": 234,
+        "text": "076 209 74 31",
+        "type": "PHONE"
+      },
+      {
+        "start": 286,
+        "end": 302,
+        "text": "Adrian Tschannen",
+        "type": "PERSON"
+      },
+      {
+        "start": 313,
+        "end": 337,
+        "text": "Melanie Tschannen-Beeler",
+        "type": "PERSON"
+      },
+      {
+        "start": 341,
+        "end": 349,
+        "text": "Zollikon",
+        "type": "CITY"
+      },
+      {
+        "start": 359,
+        "end": 377,
+        "text": "1 de enero de 2024",
+        "type": "DATE"
+      },
+      {
+        "start": 387,
+        "end": 396,
+        "text": "CHF 4.600",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 408,
+        "end": 419,
+        "text": "22 de abril",
+        "type": "DATE"
+      },
+      {
+        "start": 467,
+        "end": 478,
+        "text": "25 de abril",
+        "type": "DATE"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,143 @@
+{
+  "name": "train-es-0056",
+  "description": "E-mail from a cleaner to her agency about unpaid travel time between client homes, Reinigung, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "De: dayana.restrepo.v@gmx.ch\nPara: personal@homeperle.ch\nFecha: 3 de junio de 2025\nAsunto: tiempo de traslado entre clientes\n\nEstimada Sra. Gisler:\n\nTrabajo para Homeperle Haushaltservice GmbH desde enero de 2025. Cada día limpio en tres o cuatro casas en Wollerau, Pfäffikon y Freienbach y me muevo en bus entre una casa y otra. Ese tiempo (casi una hora y media al día) no aparece en mi planilla, solo las horas dentro de las casas.\n\nTambién me descuentan CHF 45 al mes por «material», aunque los productos los ponen los clientes.\n\nPor favor revisen mis horas de abril y mayo. Mi número de personal es HP-20311.\n\nSaludos cordiales,\nDayana Restrepo Villa\n076 330 84 17"
+  ],
+  "expected": [
+    {
+      "text": "dayana.restrepo.v@gmx.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "personal@homeperle.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "3 de junio de 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Gisler",
+      "type": "PERSON"
+    },
+    {
+      "text": "Homeperle Haushaltservice GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "enero de 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Wollerau",
+      "type": "CITY"
+    },
+    {
+      "text": "Pfäffikon",
+      "type": "CITY"
+    },
+    {
+      "text": "Freienbach",
+      "type": "CITY"
+    },
+    {
+      "text": "CHF 45",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "HP-20311",
+      "type": "CUSTOMER_NUMBER"
+    },
+    {
+      "text": "Dayana Restrepo Villa",
+      "type": "PERSON"
+    },
+    {
+      "text": "076 330 84 17",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 4,
+        "end": 28,
+        "text": "dayana.restrepo.v@gmx.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 35,
+        "end": 56,
+        "text": "personal@homeperle.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 64,
+        "end": 82,
+        "text": "3 de junio de 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 140,
+        "end": 146,
+        "text": "Gisler",
+        "type": "PERSON"
+      },
+      {
+        "start": 162,
+        "end": 192,
+        "text": "Homeperle Haushaltservice GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 199,
+        "end": 212,
+        "text": "enero de 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 256,
+        "end": 264,
+        "text": "Wollerau",
+        "type": "CITY"
+      },
+      {
+        "start": 266,
+        "end": 275,
+        "text": "Pfäffikon",
+        "type": "CITY"
+      },
+      {
+        "start": 278,
+        "end": 288,
+        "text": "Freienbach",
+        "type": "CITY"
+      },
+      {
+        "start": 458,
+        "end": 464,
+        "text": "CHF 45",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 604,
+        "end": 612,
+        "text": "HP-20311",
+        "type": "CUSTOMER_NUMBER"
+      },
+      {
+        "start": 634,
+        "end": 655,
+        "text": "Dayana Restrepo Villa",
+        "type": "PERSON"
+      },
+      {
+        "start": 656,
+        "end": 669,
+        "text": "076 330 84 17",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

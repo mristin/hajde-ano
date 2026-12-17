@@ -1,0 +1,219 @@
+{
+  "name": "train-es-0746",
+  "description": "Filled-in Spanish working copy of an application for maternity allowance of a cleaner, with insurance number and IBAN, Reinigung, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "SOLICITUD DE INDEMNIZACIÓN DE MATERNIDAD – copia de trabajo en español (el original alemán se envía a la Ausgleichskasse des Kantons Bern)\n\n1. Datos de la madre\nApellidos, nombre: Gutiérrez Saavedra, Thalía\nFecha de nacimiento: 23.08.1993\nN.º de seguro social: 756.1588.0442.73\nDirección: Murtenstrasse 102, 3008 Bern\nTeléfono: 077 402 65 19\nCorreo: thalia.gs93@correo.example.com\n\n2. Nacimiento del hijo\nFecha: 07.04.2025\nNombre: Thiago\n\n3. Empleador\nReinigungsteam Aarefluss GmbH, Freiburgstrasse 251, 3018 Bern\nSalario mensual: CHF 3'960.– (más 13.º salario)\nEmpleada desde: 01.11.2022\n\n4. Pago\nA la madre: sí\nIBAN: CH05 0070 0110 0039 1728 4\n\nRellenado con ayuda de: Dolores Pizarro, Frauenzentrum Bern-West, 28.04.2025"
+  ],
+  "expected": [
+    {
+      "text": "Ausgleichskasse des Kantons Bern",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "Gutiérrez Saavedra, Thalía",
+      "type": "PERSON"
+    },
+    {
+      "text": "23.08.1993",
+      "type": "DATE_OF_BIRTH"
+    },
+    {
+      "text": "756.1588.0442.73",
+      "type": "SOCIAL_SECURITY_NUMBER"
+    },
+    {
+      "text": "Murtenstrasse 102",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "3008",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Bern",
+      "type": "CITY"
+    },
+    {
+      "text": "077 402 65 19",
+      "type": "PHONE"
+    },
+    {
+      "text": "thalia.gs93@correo.example.com",
+      "type": "EMAIL"
+    },
+    {
+      "text": "07.04.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Thiago",
+      "type": "PERSON"
+    },
+    {
+      "text": "Reinigungsteam Aarefluss GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Freiburgstrasse 251",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "3018",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "CHF 3'960.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "01.11.2022",
+      "type": "DATE"
+    },
+    {
+      "text": "CH05 0070 0110 0039 1728 4",
+      "type": "IBAN"
+    },
+    {
+      "text": "Dolores Pizarro",
+      "type": "PERSON"
+    },
+    {
+      "text": "Frauenzentrum Bern-West",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "28.04.2025",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 105,
+        "end": 137,
+        "text": "Ausgleichskasse des Kantons Bern",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 180,
+        "end": 206,
+        "text": "Gutiérrez Saavedra, Thalía",
+        "type": "PERSON"
+      },
+      {
+        "start": 228,
+        "end": 238,
+        "text": "23.08.1993",
+        "type": "DATE_OF_BIRTH"
+      },
+      {
+        "start": 261,
+        "end": 277,
+        "text": "756.1588.0442.73",
+        "type": "SOCIAL_SECURITY_NUMBER"
+      },
+      {
+        "start": 289,
+        "end": 306,
+        "text": "Murtenstrasse 102",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 308,
+        "end": 312,
+        "text": "3008",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 313,
+        "end": 317,
+        "text": "Bern",
+        "type": "CITY"
+      },
+      {
+        "start": 328,
+        "end": 341,
+        "text": "077 402 65 19",
+        "type": "PHONE"
+      },
+      {
+        "start": 350,
+        "end": 380,
+        "text": "thalia.gs93@correo.example.com",
+        "type": "EMAIL"
+      },
+      {
+        "start": 412,
+        "end": 422,
+        "text": "07.04.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 431,
+        "end": 437,
+        "text": "Thiago",
+        "type": "PERSON"
+      },
+      {
+        "start": 452,
+        "end": 481,
+        "text": "Reinigungsteam Aarefluss GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 483,
+        "end": 502,
+        "text": "Freiburgstrasse 251",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 504,
+        "end": 508,
+        "text": "3018",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 509,
+        "end": 513,
+        "text": "Bern",
+        "type": "CITY"
+      },
+      {
+        "start": 531,
+        "end": 542,
+        "text": "CHF 3'960.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 578,
+        "end": 588,
+        "text": "01.11.2022",
+        "type": "DATE"
+      },
+      {
+        "start": 619,
+        "end": 645,
+        "text": "CH05 0070 0110 0039 1728 4",
+        "type": "IBAN"
+      },
+      {
+        "start": 671,
+        "end": 686,
+        "text": "Dolores Pizarro",
+        "type": "PERSON"
+      },
+      {
+        "start": 688,
+        "end": 711,
+        "text": "Frauenzentrum Bern-West",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 713,
+        "end": 723,
+        "text": "28.04.2025",
+        "type": "DATE"
+      }
+    ]
+  ]
+}

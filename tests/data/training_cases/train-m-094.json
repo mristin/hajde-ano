@@ -1,0 +1,112 @@
+{
+  "name": "train-m-094",
+  "description": "Cleaner's complaint about deducted night meal and employer reply, imperfect German, Reinigung. Written by hand, all data is fictional.",
+  "documents": [
+    "Guten Tag Herr Zgraggen\n\nich bin Graziela Rocha, ich arbeite Nacht im Kantonsspital Liestal für Ihre Firma. Seit Januar steht auf mein Lohnzettel \"Verpflegung Nacht Fr. 8.50\" für jede Nacht. Aber ich esse nicht im Spital, ich bringe Essen von Hause. Im März das war Fr. 161.50. Bitte nehmen Sie das weg und geben Sie zurück.\n\nDanke\nGraziela Rocha\nPersonalnummer 7731",
+    "Sehr geehrte Frau Rocha\n\nDie Verpflegungspauschale wurde mit dem Spital vereinbart und gilt für alle Mitarbeitenden der Nachtschicht. Wir prüfen aber Ihren Fall und melden uns bis Ende April.\n\nFreundliche Grüsse\nMartin Zgraggen\nPersonalabteilung, Primeo Clean Services AG"
+  ],
+  "expected": [
+    {
+      "text": "Zgraggen",
+      "type": "PERSON"
+    },
+    {
+      "text": "Graziela Rocha",
+      "type": "PERSON"
+    },
+    {
+      "text": "Kantonsspital Liestal",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Fr. 8.50",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Fr. 161.50",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "7731",
+      "type": "CUSTOMER_NUMBER"
+    },
+    {
+      "text": "Rocha",
+      "type": "PERSON"
+    },
+    {
+      "text": "Martin Zgraggen",
+      "type": "PERSON"
+    },
+    {
+      "text": "Primeo Clean Services AG",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 15,
+        "end": 23,
+        "text": "Zgraggen",
+        "type": "PERSON"
+      },
+      {
+        "start": 33,
+        "end": 47,
+        "text": "Graziela Rocha",
+        "type": "PERSON"
+      },
+      {
+        "start": 70,
+        "end": 91,
+        "text": "Kantonsspital Liestal",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 165,
+        "end": 173,
+        "text": "Fr. 8.50",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 266,
+        "end": 276,
+        "text": "Fr. 161.50",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 332,
+        "end": 346,
+        "text": "Graziela Rocha",
+        "type": "PERSON"
+      },
+      {
+        "start": 362,
+        "end": 366,
+        "text": "7731",
+        "type": "CUSTOMER_NUMBER"
+      }
+    ],
+    [
+      {
+        "start": 18,
+        "end": 23,
+        "text": "Rocha",
+        "type": "PERSON"
+      },
+      {
+        "start": 212,
+        "end": 227,
+        "text": "Martin Zgraggen",
+        "type": "PERSON"
+      },
+      {
+        "start": 247,
+        "end": 271,
+        "text": "Primeo Clean Services AG",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

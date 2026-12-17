@@ -1,0 +1,172 @@
+{
+  "name": "train-n-014",
+  "description": "Hotel chambermaid dismissed during sick leave, second notice after blocking period, Italian with German note, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "Gentile signora Bernasconi,\n\nsono Rosaria Lo Bianco, cameriera ai piani all'Hotel Lago Maggiore Resort di Locarno dal 2017. Sono in malattia dal 14 luglio 2025 (operazione alla schiena). Il 29 agosto ho ricevuto la disdetta per il 31 ottobre. Il direttore, signor Fulvio Pedrazzini, dice che è tutto regolare.\n\nHo letto che durante la malattia non si può licenziare. È vero? Ho 8 anni di servizio.\n\nCordiali saluti\nRosaria Lo Bianco\n091 751 30 62",
+    "Notiz OCST Locarno, 05.09.2025 (P. Bernasconi): 8. Dienstjahr → Sperrfrist 90 Tage ab 14.07.2025, d.h. bis 11.10.2025. Kündigung vom 29.08. ist nichtig. Hotel schriftlich informieren, neue Kündigung erst nach Ablauf, Frist dann 2 Monate (GAV) → frühestens Ende Dezember."
+  ],
+  "expected": [
+    {
+      "text": "Bernasconi",
+      "type": "PERSON"
+    },
+    {
+      "text": "Rosaria Lo Bianco",
+      "type": "PERSON"
+    },
+    {
+      "text": "Hotel Lago Maggiore Resort",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Locarno",
+      "type": "CITY"
+    },
+    {
+      "text": "14 luglio 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "29 agosto",
+      "type": "DATE"
+    },
+    {
+      "text": "31 ottobre",
+      "type": "DATE"
+    },
+    {
+      "text": "Fulvio Pedrazzini",
+      "type": "PERSON"
+    },
+    {
+      "text": "091 751 30 62",
+      "type": "PHONE"
+    },
+    {
+      "text": "OCST Locarno",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "05.09.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "P. Bernasconi",
+      "type": "PERSON"
+    },
+    {
+      "text": "14.07.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "11.10.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "29.08.",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 16,
+        "end": 26,
+        "text": "Bernasconi",
+        "type": "PERSON"
+      },
+      {
+        "start": 34,
+        "end": 51,
+        "text": "Rosaria Lo Bianco",
+        "type": "PERSON"
+      },
+      {
+        "start": 76,
+        "end": 102,
+        "text": "Hotel Lago Maggiore Resort",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 106,
+        "end": 113,
+        "text": "Locarno",
+        "type": "CITY"
+      },
+      {
+        "start": 145,
+        "end": 159,
+        "text": "14 luglio 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 190,
+        "end": 199,
+        "text": "29 agosto",
+        "type": "DATE"
+      },
+      {
+        "start": 231,
+        "end": 241,
+        "text": "31 ottobre",
+        "type": "DATE"
+      },
+      {
+        "start": 264,
+        "end": 281,
+        "text": "Fulvio Pedrazzini",
+        "type": "PERSON"
+      },
+      {
+        "start": 415,
+        "end": 432,
+        "text": "Rosaria Lo Bianco",
+        "type": "PERSON"
+      },
+      {
+        "start": 433,
+        "end": 446,
+        "text": "091 751 30 62",
+        "type": "PHONE"
+      }
+    ],
+    [
+      {
+        "start": 6,
+        "end": 18,
+        "text": "OCST Locarno",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 20,
+        "end": 30,
+        "text": "05.09.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 32,
+        "end": 45,
+        "text": "P. Bernasconi",
+        "type": "PERSON"
+      },
+      {
+        "start": 86,
+        "end": 96,
+        "text": "14.07.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 107,
+        "end": 117,
+        "text": "11.10.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 133,
+        "end": 139,
+        "text": "29.08.",
+        "type": "DATE"
+      }
+    ]
+  ]
+}

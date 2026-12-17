@@ -1,0 +1,99 @@
+{
+  "name": "test-es-290",
+  "description": "Chat between worker and supervisor about dismissal during sick leave of child, Reinigung, Spanish with Swiss German words. Written by hand, all data is fictional.",
+  "documents": [
+    "Sr. Imhof: Hola Débora, mañana te necesito en el turno de la Migros Oftringen a las 5.\nDébora: Buenas noches Sr. Imhof, no puedo, mi niño tiene fiebre alta, ya le mandé el Arztzeugnis del pediatra\nSr. Imhof: es la tercera vez este mes. Si no vienes mañana, buscamos a otra persona. Kündigung.\nDébora: la ley dice que tengo derecho a 3 días para cuidar al niño enfermo, con certificado\nSr. Imhof: hablamos con la oficina. Saludos\nDébora: ok, voy a llamar a la Unia en Aarau"
+  ],
+  "expected": [
+    {
+      "text": "Imhof",
+      "type": "PERSON"
+    },
+    {
+      "text": "Débora",
+      "type": "PERSON"
+    },
+    {
+      "text": "Migros Oftringen",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Unia",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Aarau",
+      "type": "CITY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 4,
+        "end": 9,
+        "text": "Imhof",
+        "type": "PERSON"
+      },
+      {
+        "start": 16,
+        "end": 22,
+        "text": "Débora",
+        "type": "PERSON"
+      },
+      {
+        "start": 61,
+        "end": 77,
+        "text": "Migros Oftringen",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 87,
+        "end": 93,
+        "text": "Débora",
+        "type": "PERSON"
+      },
+      {
+        "start": 113,
+        "end": 118,
+        "text": "Imhof",
+        "type": "PERSON"
+      },
+      {
+        "start": 201,
+        "end": 206,
+        "text": "Imhof",
+        "type": "PERSON"
+      },
+      {
+        "start": 293,
+        "end": 299,
+        "text": "Débora",
+        "type": "PERSON"
+      },
+      {
+        "start": 389,
+        "end": 394,
+        "text": "Imhof",
+        "type": "PERSON"
+      },
+      {
+        "start": 429,
+        "end": 435,
+        "text": "Débora",
+        "type": "PERSON"
+      },
+      {
+        "start": 459,
+        "end": 463,
+        "text": "Unia",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 467,
+        "end": 472,
+        "text": "Aarau",
+        "type": "CITY"
+      }
+    ]
+  ]
+}

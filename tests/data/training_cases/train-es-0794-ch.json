@@ -1,0 +1,63 @@
+{
+  "name": "train-es-0794-ch",
+  "description": "Very short SMS from a hotel maid confirming an appointment about unequal pay, Gastro, Spanish. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "Sra. Odermatt, confirmo la cita del jueves 06.02.2025 a las 14h. Traigo las nóminas del Hotel Bürgenstock Panorama y la de mi colega Andrej para comparar. Saludos, Rubi Caceres"
+  ],
+  "expected": [
+    {
+      "text": "Odermatt",
+      "type": "PERSON"
+    },
+    {
+      "text": "06.02.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Hotel Bürgenstock Panorama",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Andrej",
+      "type": "PERSON"
+    },
+    {
+      "text": "Rubi Caceres",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 5,
+        "end": 13,
+        "text": "Odermatt",
+        "type": "PERSON"
+      },
+      {
+        "start": 43,
+        "end": 53,
+        "text": "06.02.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 88,
+        "end": 114,
+        "text": "Hotel Bürgenstock Panorama",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 133,
+        "end": 139,
+        "text": "Andrej",
+        "type": "PERSON"
+      },
+      {
+        "start": 164,
+        "end": 176,
+        "text": "Rubi Caceres",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

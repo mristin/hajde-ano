@@ -1,0 +1,83 @@
+{
+  "name": "test-es-025",
+  "description": "Voice message transcript from a cook about a staff room key taken away, Gastro tenancy, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Transcripción audio WhatsApp, 14.08.2024\n\n\"Señora Eugenia, perdone que la moleste otra vez. Hoy llegué del turno y el cuarto estaba cerrado con otra cerradura. El Herr Brändli, el dueño de la Wirtschaft zur Linde en Stäfa, dice que como me fui a quejar al sindicato ya no puedo dormir ahí. Mis cosas están adentro, mi pasaporte también. Estoy donde un amigo, en Uetikon. Llámeme por favor, Joel Paucar.\""
+  ],
+  "expected": [
+    {
+      "text": "14.08.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Eugenia",
+      "type": "PERSON"
+    },
+    {
+      "text": "Brändli",
+      "type": "PERSON"
+    },
+    {
+      "text": "Wirtschaft zur Linde",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Stäfa",
+      "type": "CITY"
+    },
+    {
+      "text": "Uetikon",
+      "type": "CITY"
+    },
+    {
+      "text": "Joel Paucar",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 30,
+        "end": 40,
+        "text": "14.08.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 50,
+        "end": 57,
+        "text": "Eugenia",
+        "type": "PERSON"
+      },
+      {
+        "start": 168,
+        "end": 175,
+        "text": "Brändli",
+        "type": "PERSON"
+      },
+      {
+        "start": 192,
+        "end": 212,
+        "text": "Wirtschaft zur Linde",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 216,
+        "end": 221,
+        "text": "Stäfa",
+        "type": "CITY"
+      },
+      {
+        "start": 362,
+        "end": 369,
+        "text": "Uetikon",
+        "type": "CITY"
+      },
+      {
+        "start": 390,
+        "end": 401,
+        "text": "Joel Paucar",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

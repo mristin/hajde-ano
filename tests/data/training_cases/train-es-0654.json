@@ -1,0 +1,73 @@
+{
+  "name": "train-es-0654",
+  "description": "SMS to the property manager about a high service charge statement, tenancy, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "hola sra Lüthi, recibi la cuenta de gastos accesorios del 2023, me piden 912.40 francos de pago adicional?? el año pasado eran solo CHF 180. puede mandarme las facturas de la calefaccion y del agua porfa, quiero revisarlas antes de pagar. Saludos Darío Fuenmayor, Gotthardstrasse 5, Arth"
+  ],
+  "expected": [
+    {
+      "text": "Lüthi",
+      "type": "PERSON"
+    },
+    {
+      "text": "912.40 francos",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 180",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Darío Fuenmayor",
+      "type": "PERSON"
+    },
+    {
+      "text": "Gotthardstrasse 5",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "Arth",
+      "type": "CITY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 9,
+        "end": 14,
+        "text": "Lüthi",
+        "type": "PERSON"
+      },
+      {
+        "start": 73,
+        "end": 87,
+        "text": "912.40 francos",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 132,
+        "end": 139,
+        "text": "CHF 180",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 247,
+        "end": 262,
+        "text": "Darío Fuenmayor",
+        "type": "PERSON"
+      },
+      {
+        "start": 264,
+        "end": 281,
+        "text": "Gotthardstrasse 5",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 283,
+        "end": 287,
+        "text": "Arth",
+        "type": "CITY"
+      }
+    ]
+  ]
+}

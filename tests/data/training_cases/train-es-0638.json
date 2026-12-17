@@ -1,0 +1,93 @@
+{
+  "name": "train-es-0638",
+  "description": "Short e-mail from counsellor to client about deadline for objection, Logistik, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Estimado Sr. Alcívar:\n\nLe recuerdo que el plazo para oponerse a la decisión de la Ausgleichskasse Aargau (referencia 2025/AK/77182) vence el 28.04.2025. Necesito antes su contrato con Pakko Express y las facturas de enero a marzo. Puede enviarlas a esta dirección o traerlas el lunes.\n\nUn saludo cordial,\nInés Valcárcel\nHEKS Rechtsberatungsstelle Aargau\ni.valcarcel@heks-beratung.ch"
+  ],
+  "expected": [
+    {
+      "text": "Alcívar",
+      "type": "PERSON"
+    },
+    {
+      "text": "Ausgleichskasse Aargau",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "2025/AK/77182",
+      "type": "CASE_NUMBER"
+    },
+    {
+      "text": "28.04.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Pakko Express",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Inés Valcárcel",
+      "type": "PERSON"
+    },
+    {
+      "text": "HEKS Rechtsberatungsstelle Aargau",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "i.valcarcel@heks-beratung.ch",
+      "type": "EMAIL"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 13,
+        "end": 20,
+        "text": "Alcívar",
+        "type": "PERSON"
+      },
+      {
+        "start": 82,
+        "end": 104,
+        "text": "Ausgleichskasse Aargau",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 117,
+        "end": 130,
+        "text": "2025/AK/77182",
+        "type": "CASE_NUMBER"
+      },
+      {
+        "start": 141,
+        "end": 151,
+        "text": "28.04.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 184,
+        "end": 197,
+        "text": "Pakko Express",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 305,
+        "end": 319,
+        "text": "Inés Valcárcel",
+        "type": "PERSON"
+      },
+      {
+        "start": 320,
+        "end": 353,
+        "text": "HEKS Rechtsberatungsstelle Aargau",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 354,
+        "end": 382,
+        "text": "i.valcarcel@heks-beratung.ch",
+        "type": "EMAIL"
+      }
+    ]
+  ]
+}

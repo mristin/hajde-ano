@@ -1,0 +1,106 @@
+{
+  "name": "train-en-0462",
+  "description": "Short SMS exchange about provisional release of an objection, Reinigung, English. Written by hand, all data is fictional.",
+  "documents": [
+    "Ms Abara, the cleaning company Purewave Hygiene AG has asked the Bezirksgericht Bülach to lift your objection (Rechtsöffnung). You can send a written statement until 03.12.2024. Please bring the letter tomorrow. – Fabienne, KAB Beratung",
+    "ok fabienne i come tomorow 10am. its about the 600 chf uniform again. Chiamaka"
+  ],
+  "expected": [
+    {
+      "text": "Abara",
+      "type": "PERSON"
+    },
+    {
+      "text": "Purewave Hygiene AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Bezirksgericht Bülach",
+      "type": "COURT"
+    },
+    {
+      "text": "03.12.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Fabienne",
+      "type": "PERSON"
+    },
+    {
+      "text": "fabienne",
+      "type": "PERSON"
+    },
+    {
+      "text": "KAB Beratung",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "600 chf",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Chiamaka",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 3,
+        "end": 8,
+        "text": "Abara",
+        "type": "PERSON"
+      },
+      {
+        "start": 31,
+        "end": 50,
+        "text": "Purewave Hygiene AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 65,
+        "end": 86,
+        "text": "Bezirksgericht Bülach",
+        "type": "COURT"
+      },
+      {
+        "start": 166,
+        "end": 176,
+        "text": "03.12.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 214,
+        "end": 222,
+        "text": "Fabienne",
+        "type": "PERSON"
+      },
+      {
+        "start": 224,
+        "end": 236,
+        "text": "KAB Beratung",
+        "type": "ORGANIZATION"
+      }
+    ],
+    [
+      {
+        "start": 3,
+        "end": 11,
+        "text": "fabienne",
+        "type": "PERSON"
+      },
+      {
+        "start": 47,
+        "end": 54,
+        "text": "600 chf",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 70,
+        "end": 78,
+        "text": "Chiamaka",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

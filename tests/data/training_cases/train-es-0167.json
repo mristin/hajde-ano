@@ -1,0 +1,103 @@
+{
+  "name": "train-es-0167",
+  "description": "Worker's handwritten-style letter asking for repair of a broken window in staff room, Spanish with mistakes, Reinigung. Written by hand, all data is fictional.",
+  "documents": [
+    "Basilea 9 de enero 2025\n\nSeñor Thommen\n\nLe escribo porque la ventana de mi cuarto en la Elsässerstrasse 46 esta rota desde la tormenta del 26 de diciembre, entra el frio y la lluvia. Yo le aviso por telefono 2 veces y no viene nadie. Yo pago cada mes 650 francos para el cuarto, se descuenta en el salario de Putzteam Dreiland GmbH.\n\nPor favor arreglar esta semana. Si no, voy a ir a Mieterinnenverband Basel como me dijo una compañera.\n\nGracias\nAlba Nidia Corozo"
+  ],
+  "expected": [
+    {
+      "text": "Basilea",
+      "type": "CITY"
+    },
+    {
+      "text": "9 de enero 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Thommen",
+      "type": "PERSON"
+    },
+    {
+      "text": "Elsässerstrasse 46",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "26 de diciembre",
+      "type": "DATE"
+    },
+    {
+      "text": "650 francos",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Putzteam Dreiland GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Mieterinnenverband Basel",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Alba Nidia Corozo",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 7,
+        "text": "Basilea",
+        "type": "CITY"
+      },
+      {
+        "start": 8,
+        "end": 23,
+        "text": "9 de enero 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 31,
+        "end": 38,
+        "text": "Thommen",
+        "type": "PERSON"
+      },
+      {
+        "start": 88,
+        "end": 106,
+        "text": "Elsässerstrasse 46",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 139,
+        "end": 154,
+        "text": "26 de diciembre",
+        "type": "DATE"
+      },
+      {
+        "start": 251,
+        "end": 262,
+        "text": "650 francos",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 309,
+        "end": 331,
+        "text": "Putzteam Dreiland GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 384,
+        "end": 408,
+        "text": "Mieterinnenverband Basel",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 446,
+        "end": 463,
+        "text": "Alba Nidia Corozo",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

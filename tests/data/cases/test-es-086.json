@@ -1,0 +1,95 @@
+{
+  "name": "test-es-086",
+  "description": "WhatsApp between cleaner and boss about pay per apartment and Saturday surcharge, Reinigung, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Jefe Dardan: Ivonne mañana sábado necesito 4 umzugsreinigungen en Dübendorf, empiezas 7:00\nIvonne: sábado otra vez? me pagas el suplemento esta vez?\nJefe Dardan: suplemento no hay, es por piso, 120 por piso como siempre\nIvonne: el ultimo piso tarde 9 horas Dardan, eso es 13 la hora\nJefe Dardan: si no quieres le digo a la Kathy\nIvonne: no he dicho que no. pero quiero que me pagues lo de marzo, me debes 360\nJefe Dardan: el lunes te hago twint"
+  ],
+  "expected": [
+    {
+      "text": "Dardan",
+      "type": "PERSON"
+    },
+    {
+      "text": "Ivonne",
+      "type": "PERSON"
+    },
+    {
+      "text": "Dübendorf",
+      "type": "CITY"
+    },
+    {
+      "text": "Kathy",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 5,
+        "end": 11,
+        "text": "Dardan",
+        "type": "PERSON"
+      },
+      {
+        "start": 13,
+        "end": 19,
+        "text": "Ivonne",
+        "type": "PERSON"
+      },
+      {
+        "start": 66,
+        "end": 75,
+        "text": "Dübendorf",
+        "type": "CITY"
+      },
+      {
+        "start": 91,
+        "end": 97,
+        "text": "Ivonne",
+        "type": "PERSON"
+      },
+      {
+        "start": 154,
+        "end": 160,
+        "text": "Dardan",
+        "type": "PERSON"
+      },
+      {
+        "start": 220,
+        "end": 226,
+        "text": "Ivonne",
+        "type": "PERSON"
+      },
+      {
+        "start": 257,
+        "end": 263,
+        "text": "Dardan",
+        "type": "PERSON"
+      },
+      {
+        "start": 288,
+        "end": 294,
+        "text": "Dardan",
+        "type": "PERSON"
+      },
+      {
+        "start": 323,
+        "end": 328,
+        "text": "Kathy",
+        "type": "PERSON"
+      },
+      {
+        "start": 329,
+        "end": 335,
+        "text": "Ivonne",
+        "type": "PERSON"
+      },
+      {
+        "start": 414,
+        "end": 420,
+        "text": "Dardan",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

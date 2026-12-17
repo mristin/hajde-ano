@@ -1,0 +1,93 @@
+{
+  "name": "test-es-200",
+  "description": "E-mail offering a dismissed driver to stay in the company flat for a transition period, Logistik, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Asunto: Apartamento después del fin del contrato\n\nSr. Rigoberto Cárcamo Funes:\n\nComo su contrato de trabajo termina el 30.11., le ofrecemos quedarse en el apartamento de la empresa en Burgdorf hasta el 28.02.2025, por CHF 1'050 al mes y sin depósito adicional. Después de esa fecha no habrá otra prórroga. Si está de acuerdo, firme por favor el anexo y devuélvalo hasta el 6 de diciembre.\n\nSaludos\nMonika Aebi, Personaldienst\nEmmentaler Stückgut AG"
+  ],
+  "expected": [
+    {
+      "text": "Rigoberto Cárcamo Funes",
+      "type": "PERSON"
+    },
+    {
+      "text": "30.11.",
+      "type": "DATE"
+    },
+    {
+      "text": "Burgdorf",
+      "type": "CITY"
+    },
+    {
+      "text": "28.02.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 1'050",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "6 de diciembre",
+      "type": "DATE"
+    },
+    {
+      "text": "Monika Aebi",
+      "type": "PERSON"
+    },
+    {
+      "text": "Emmentaler Stückgut AG",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 54,
+        "end": 77,
+        "text": "Rigoberto Cárcamo Funes",
+        "type": "PERSON"
+      },
+      {
+        "start": 119,
+        "end": 125,
+        "text": "30.11.",
+        "type": "DATE"
+      },
+      {
+        "start": 184,
+        "end": 192,
+        "text": "Burgdorf",
+        "type": "CITY"
+      },
+      {
+        "start": 202,
+        "end": 212,
+        "text": "28.02.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 218,
+        "end": 227,
+        "text": "CHF 1'050",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 373,
+        "end": 387,
+        "text": "6 de diciembre",
+        "type": "DATE"
+      },
+      {
+        "start": 398,
+        "end": 409,
+        "text": "Monika Aebi",
+        "type": "PERSON"
+      },
+      {
+        "start": 426,
+        "end": 448,
+        "text": "Emmentaler Stückgut AG",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

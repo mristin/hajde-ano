@@ -1,0 +1,119 @@
+{
+  "name": "test-es-263",
+  "description": "WhatsApp messages from a courier dismissed on the spot, Logistik, Spanish with mistakes. Written by hand, all data is fictional.",
+  "documents": [
+    "brayan: oye manu me botaron hoy del trabajo jajaja no es broma\nmanu: qué?? de Rapidpaq?\nbrayan: si el jefe Stucki dice q el cliente se quejó q deje el paquete en la puerta sin firmar. me dijo devuelve la furgo y las llaves y chao\nmanu: sin preaviso nada?\nbrayan: nada. y me deben las horas de diciembre como 40 horas\nmanu: anda a la Unia en Olten, a mi primo le ayudaron. tienen gente que habla español. el número es 062 207 41 18\nbrayan: ok gracias bro"
+  ],
+  "expected": [
+    {
+      "text": "brayan",
+      "type": "PERSON"
+    },
+    {
+      "text": "manu",
+      "type": "PERSON"
+    },
+    {
+      "text": "Rapidpaq",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Stucki",
+      "type": "PERSON"
+    },
+    {
+      "text": "Unia",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Olten",
+      "type": "CITY"
+    },
+    {
+      "text": "062 207 41 18",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 6,
+        "text": "brayan",
+        "type": "PERSON"
+      },
+      {
+        "start": 12,
+        "end": 16,
+        "text": "manu",
+        "type": "PERSON"
+      },
+      {
+        "start": 63,
+        "end": 67,
+        "text": "manu",
+        "type": "PERSON"
+      },
+      {
+        "start": 78,
+        "end": 86,
+        "text": "Rapidpaq",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 88,
+        "end": 94,
+        "text": "brayan",
+        "type": "PERSON"
+      },
+      {
+        "start": 107,
+        "end": 113,
+        "text": "Stucki",
+        "type": "PERSON"
+      },
+      {
+        "start": 230,
+        "end": 234,
+        "text": "manu",
+        "type": "PERSON"
+      },
+      {
+        "start": 255,
+        "end": 261,
+        "text": "brayan",
+        "type": "PERSON"
+      },
+      {
+        "start": 317,
+        "end": 321,
+        "text": "manu",
+        "type": "PERSON"
+      },
+      {
+        "start": 333,
+        "end": 337,
+        "text": "Unia",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 341,
+        "end": 346,
+        "text": "Olten",
+        "type": "CITY"
+      },
+      {
+        "start": 417,
+        "end": 430,
+        "text": "062 207 41 18",
+        "type": "PHONE"
+      },
+      {
+        "start": 431,
+        "end": 437,
+        "text": "brayan",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

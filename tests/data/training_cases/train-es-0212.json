@@ -1,0 +1,151 @@
+{
+  "name": "train-es-0212",
+  "description": "Chat between a counsellor and a waitress about the waiting days of sick pay insurance, Gastro, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Mariela: hola Carmen, una pregunta, el jefe dice q los primeros 2 dias de enfermedad no me paga nada xq el seguro tiene \"Wartefrist\"\nCarmen Sotomayor (Unia): Hola Mariela. Depende de tu contrato. ¿Trabajas en gastronomía con el L-GAV?\nMariela: si en el Gasthaus Rössli de Wohlen\nCarmen Sotomayor (Unia): Entonces el empleador tiene que pagar el 88 % del salario desde el primer día, también durante la espera del seguro. ¿Cuánto te descontaron?\nMariela: 2 dias, como 260 francos\nCarmen Sotomayor (Unia): Mándame foto de la nómina de octubre y del certificado. Escribimos al Rössli.\nMariela: gracias!! mi apellido es Cañizares por si lo necesitas"
+  ],
+  "expected": [
+    {
+      "text": "Mariela",
+      "type": "PERSON"
+    },
+    {
+      "text": "Carmen",
+      "type": "PERSON"
+    },
+    {
+      "text": "Carmen Sotomayor",
+      "type": "PERSON"
+    },
+    {
+      "text": "Unia",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Gasthaus Rössli",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Wohlen",
+      "type": "CITY"
+    },
+    {
+      "text": "260 francos",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Rössli",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Cañizares",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 7,
+        "text": "Mariela",
+        "type": "PERSON"
+      },
+      {
+        "start": 14,
+        "end": 20,
+        "text": "Carmen",
+        "type": "PERSON"
+      },
+      {
+        "start": 133,
+        "end": 149,
+        "text": "Carmen Sotomayor",
+        "type": "PERSON"
+      },
+      {
+        "start": 151,
+        "end": 155,
+        "text": "Unia",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 163,
+        "end": 170,
+        "text": "Mariela",
+        "type": "PERSON"
+      },
+      {
+        "start": 235,
+        "end": 242,
+        "text": "Mariela",
+        "type": "PERSON"
+      },
+      {
+        "start": 253,
+        "end": 268,
+        "text": "Gasthaus Rössli",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 272,
+        "end": 278,
+        "text": "Wohlen",
+        "type": "CITY"
+      },
+      {
+        "start": 279,
+        "end": 295,
+        "text": "Carmen Sotomayor",
+        "type": "PERSON"
+      },
+      {
+        "start": 297,
+        "end": 301,
+        "text": "Unia",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 445,
+        "end": 452,
+        "text": "Mariela",
+        "type": "PERSON"
+      },
+      {
+        "start": 467,
+        "end": 478,
+        "text": "260 francos",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 479,
+        "end": 495,
+        "text": "Carmen Sotomayor",
+        "type": "PERSON"
+      },
+      {
+        "start": 497,
+        "end": 501,
+        "text": "Unia",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 574,
+        "end": 580,
+        "text": "Rössli",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 582,
+        "end": 589,
+        "text": "Mariela",
+        "type": "PERSON"
+      },
+      {
+        "start": 616,
+        "end": 625,
+        "text": "Cañizares",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

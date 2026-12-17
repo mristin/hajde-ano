@@ -1,0 +1,73 @@
+{
+  "name": "test-es-405",
+  "description": "SMS from a temp worker about being sent home without pay, gastro, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "hola soy Dairo de la agencia, hoy me mandaron a casa a las 10 del hotel Alpenrose Lenk y la señora Zbinden de Jobhafen dice que solo me pagan 2 horas. es legal?? me prometieron 8 horas el 14.08 y el 15.08"
+  ],
+  "expected": [
+    {
+      "text": "Dairo",
+      "type": "PERSON"
+    },
+    {
+      "text": "hotel Alpenrose Lenk",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Zbinden",
+      "type": "PERSON"
+    },
+    {
+      "text": "Jobhafen",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "14.08",
+      "type": "DATE"
+    },
+    {
+      "text": "15.08",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 9,
+        "end": 14,
+        "text": "Dairo",
+        "type": "PERSON"
+      },
+      {
+        "start": 66,
+        "end": 86,
+        "text": "hotel Alpenrose Lenk",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 99,
+        "end": 106,
+        "text": "Zbinden",
+        "type": "PERSON"
+      },
+      {
+        "start": 110,
+        "end": 118,
+        "text": "Jobhafen",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 188,
+        "end": 193,
+        "text": "14.08",
+        "type": "DATE"
+      },
+      {
+        "start": 199,
+        "end": 204,
+        "text": "15.08",
+        "type": "DATE"
+      }
+    ]
+  ]
+}

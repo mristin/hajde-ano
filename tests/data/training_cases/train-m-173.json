@@ -1,0 +1,181 @@
+{
+  "name": "train-m-173",
+  "description": "Short-notice forced holidays during school closure for a cleaner: supervisor SMS, worker letter in imperfect German, counsellor note, Reinigung. Written by hand, all data is fictional.",
+  "documents": [
+    "Hallo zäme, das Schulhaus ist vom 18.4. bis 4.5. zu. Alle vom Team nehmen in dieser Zeit Ferien, keine Ausnahmen. Gruss Jasmin, Klarsicht Gebäudeservice",
+    "Winterthur, 22.03.2026\n\nSehr geehrte Frau Arnold\n\nIch will nicht Ferien im April. Ich habe schon Flug nach Peru gebucht für Juli, für Hochzeit von mein Bruder. Bitte geben Sie mir andere Arbeit im April, ich kann auch Büro putzen oder Treppenhaus.\n\nFreundliche Grüsse\nGraciela Paredes Quispe",
+    "Aktennotiz SAH, Beratungsstelle Zürich, 25.03.2026 (B. Leuenberger)\n\nFrau Paredes, Reinigerin bei der Klarsicht Gebäudeservice GmbH in Winterthur, hat 20 Ferientage pro Jahr. Die Firma will davon 11 Tage im April festlegen. Angekündigt wurde dies knapp vier Wochen vor Beginn. Die Arbeitgeberin bestimmt den Zeitpunkt der Ferien zwar, muss aber auf die Wünsche der Arbeitnehmerin Rücksicht nehmen und sie frühzeitig ansetzen. Empfehlung: Brief an Frau Arnold mit Hinweis auf die gebuchten Ferien im Juli, Angebot von Ersatzeinsätzen."
+  ],
+  "expected": [
+    {
+      "text": "18.4.",
+      "type": "DATE"
+    },
+    {
+      "text": "4.5.",
+      "type": "DATE"
+    },
+    {
+      "text": "Jasmin",
+      "type": "PERSON"
+    },
+    {
+      "text": "Klarsicht Gebäudeservice",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Winterthur",
+      "type": "CITY"
+    },
+    {
+      "text": "22.03.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Arnold",
+      "type": "PERSON"
+    },
+    {
+      "text": "Peru",
+      "type": "COUNTRY"
+    },
+    {
+      "text": "Graciela Paredes Quispe",
+      "type": "PERSON"
+    },
+    {
+      "text": "SAH",
+      "type": "ORG_ABBREVIATION"
+    },
+    {
+      "text": "Zürich",
+      "type": "CITY"
+    },
+    {
+      "text": "25.03.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "B. Leuenberger",
+      "type": "PERSON"
+    },
+    {
+      "text": "Paredes",
+      "type": "PERSON"
+    },
+    {
+      "text": "Klarsicht Gebäudeservice GmbH",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 34,
+        "end": 39,
+        "text": "18.4.",
+        "type": "DATE"
+      },
+      {
+        "start": 44,
+        "end": 48,
+        "text": "4.5.",
+        "type": "DATE"
+      },
+      {
+        "start": 120,
+        "end": 126,
+        "text": "Jasmin",
+        "type": "PERSON"
+      },
+      {
+        "start": 128,
+        "end": 152,
+        "text": "Klarsicht Gebäudeservice",
+        "type": "ORGANIZATION"
+      }
+    ],
+    [
+      {
+        "start": 0,
+        "end": 10,
+        "text": "Winterthur",
+        "type": "CITY"
+      },
+      {
+        "start": 12,
+        "end": 22,
+        "text": "22.03.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 42,
+        "end": 48,
+        "text": "Arnold",
+        "type": "PERSON"
+      },
+      {
+        "start": 107,
+        "end": 111,
+        "text": "Peru",
+        "type": "COUNTRY"
+      },
+      {
+        "start": 268,
+        "end": 291,
+        "text": "Graciela Paredes Quispe",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 11,
+        "end": 14,
+        "text": "SAH",
+        "type": "ORG_ABBREVIATION"
+      },
+      {
+        "start": 32,
+        "end": 38,
+        "text": "Zürich",
+        "type": "CITY"
+      },
+      {
+        "start": 40,
+        "end": 50,
+        "text": "25.03.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 52,
+        "end": 66,
+        "text": "B. Leuenberger",
+        "type": "PERSON"
+      },
+      {
+        "start": 74,
+        "end": 81,
+        "text": "Paredes",
+        "type": "PERSON"
+      },
+      {
+        "start": 102,
+        "end": 131,
+        "text": "Klarsicht Gebäudeservice GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 135,
+        "end": 145,
+        "text": "Winterthur",
+        "type": "CITY"
+      },
+      {
+        "start": 452,
+        "end": 458,
+        "text": "Arnold",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

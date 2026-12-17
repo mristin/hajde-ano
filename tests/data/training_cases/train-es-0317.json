@@ -1,0 +1,83 @@
+{
+  "name": "train-es-0317",
+  "description": "Debt collection against a former domestic worker by her employer, advice note, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Nota de asesoría, 19.08.2024 – Beratungsstelle für Sans-Papiers Bern\n\nLa Sra. Yolanda Mamani recibió un Zahlungsbefehl del Betreibungsamt Bern-Mittelland (Betreibung n.º 24-118734) por CHF 2'600.–. El acreedor es su antiguo empleador, el Sr. Daniel Gfeller, para quien cuidaba a dos niños hasta mayo. Él dice que le había dado un préstamo; ella dice que era un adelanto de salario que ya fue descontado.\n\nLe explicamos que debe hacer Rechtsvorschlag en 10 días. Lo hicimos juntas hoy por escrito. Ella guardó fotos de los mensajes donde él escribe \"te descuento 400 cada mes\"."
+  ],
+  "expected": [
+    {
+      "text": "19.08.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Beratungsstelle für Sans-Papiers Bern",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Yolanda Mamani",
+      "type": "PERSON"
+    },
+    {
+      "text": "Betreibungsamt Bern-Mittelland",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "24-118734",
+      "type": "DEBT_COLLECTION_REF"
+    },
+    {
+      "text": "CHF 2'600.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Daniel Gfeller",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 18,
+        "end": 28,
+        "text": "19.08.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 31,
+        "end": 68,
+        "text": "Beratungsstelle für Sans-Papiers Bern",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 78,
+        "end": 92,
+        "text": "Yolanda Mamani",
+        "type": "PERSON"
+      },
+      {
+        "start": 123,
+        "end": 153,
+        "text": "Betreibungsamt Bern-Mittelland",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 170,
+        "end": 179,
+        "text": "24-118734",
+        "type": "DEBT_COLLECTION_REF"
+      },
+      {
+        "start": 185,
+        "end": 196,
+        "text": "CHF 2'600.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 242,
+        "end": 256,
+        "text": "Daniel Gfeller",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

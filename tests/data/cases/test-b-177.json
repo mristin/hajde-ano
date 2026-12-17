@@ -1,0 +1,235 @@
+{
+  "name": "test-b-177",
+  "description": "Unpaid trial days and first week of work, Schlichtungsgesuch by the worker, Reinigung, Burgdorf. Written by hand, all data is fictional.",
+  "documents": [
+    "Schlichtungsgesuch\n\nan die Schlichtungsbehörde Emmental-Oberaargau\nDunantstrasse 3, 3400 Burgdorf\n\nGesuchstellerin: Saba Ghebreyesus, Lyssachstrasse 85, 3400 Burgdorf\nGesuchsgegnerin: Topclean Emmental GmbH, Industrie Buchmatt 7, 3400 Burgdorf\n\nForderung: CHF 1'232.–\n\nIch habe mich im Februar 2026 bei der Topclean als Reinigerin beworben. Der Chef, Herr Thomas Leibundgut, sagte, ich müsse zuerst «Probetage» machen. Ich habe am 23., 24. und 25. Februar 2026 jeweils 8 Stunden in einer Arztpraxis und zwei Büros geputzt. Danach habe ich vom 2. bis 6. März 2026 nochmals eine Woche gearbeitet, weil er sagte, ich bekomme dann den Vertrag. Am 9. März sagte er, er habe «jemand anderen gefunden».\n\nIch habe für 64 Stunden nichts bekommen. Nach dem Mindestlohn GAV Reinigung sind das mindestens CHF 1'232.– (64 × CHF 19.25). Probetage, an denen man richtig arbeitet, muss man bezahlen.\n\nIch bin Eritreerin und spreche noch nicht so gut Deutsch; meine Nachbarin hat geholfen, diesen Brief zu schreiben.\n\nBurgdorf, 30. März 2026\nSaba Ghebreyesus"
+  ],
+  "expected": [
+    {
+      "text": "Schlichtungsbehörde Emmental-Oberaargau",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "Dunantstrasse 3",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "3400",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Burgdorf",
+      "type": "CITY"
+    },
+    {
+      "text": "Saba Ghebreyesus",
+      "type": "PERSON"
+    },
+    {
+      "text": "Lyssachstrasse 85",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "Topclean Emmental GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Industrie Buchmatt 7",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "CHF 1'232.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Februar 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Topclean",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Thomas Leibundgut",
+      "type": "PERSON"
+    },
+    {
+      "text": "25. Februar 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "6. März 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "9. März",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 19.25",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Eritreerin",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "30. März 2026",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 27,
+        "end": 66,
+        "text": "Schlichtungsbehörde Emmental-Oberaargau",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 67,
+        "end": 82,
+        "text": "Dunantstrasse 3",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 84,
+        "end": 88,
+        "text": "3400",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 89,
+        "end": 97,
+        "text": "Burgdorf",
+        "type": "CITY"
+      },
+      {
+        "start": 116,
+        "end": 132,
+        "text": "Saba Ghebreyesus",
+        "type": "PERSON"
+      },
+      {
+        "start": 134,
+        "end": 151,
+        "text": "Lyssachstrasse 85",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 153,
+        "end": 157,
+        "text": "3400",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 158,
+        "end": 166,
+        "text": "Burgdorf",
+        "type": "CITY"
+      },
+      {
+        "start": 184,
+        "end": 206,
+        "text": "Topclean Emmental GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 208,
+        "end": 228,
+        "text": "Industrie Buchmatt 7",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 230,
+        "end": 234,
+        "text": "3400",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 235,
+        "end": 243,
+        "text": "Burgdorf",
+        "type": "CITY"
+      },
+      {
+        "start": 256,
+        "end": 267,
+        "text": "CHF 1'232.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 286,
+        "end": 298,
+        "text": "Februar 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 307,
+        "end": 315,
+        "text": "Topclean",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 356,
+        "end": 373,
+        "text": "Thomas Leibundgut",
+        "type": "PERSON"
+      },
+      {
+        "start": 444,
+        "end": 460,
+        "text": "25. Februar 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 550,
+        "end": 562,
+        "text": "6. März 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 643,
+        "end": 650,
+        "text": "9. März",
+        "type": "DATE"
+      },
+      {
+        "start": 793,
+        "end": 804,
+        "text": "CHF 1'232.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 811,
+        "end": 820,
+        "text": "CHF 19.25",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 893,
+        "end": 903,
+        "text": "Eritreerin",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 1001,
+        "end": 1009,
+        "text": "Burgdorf",
+        "type": "CITY"
+      },
+      {
+        "start": 1011,
+        "end": 1024,
+        "text": "30. März 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 1025,
+        "end": 1041,
+        "text": "Saba Ghebreyesus",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "name": "train-es-0418",
+  "description": "Chat with a debt-collection threat from health insurer for temp worker, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Nelson Pinargote: buenas, me llego carta amarilla del Betreibungsamt Emmen\nNelson Pinargote: dice Zahlungsbefehl 1.540,30 francos de la CSS\nAsesora Lea: Hola Nelson, ¿qué número de ejecución pone arriba?\nNelson Pinargote: Betreibung Nr. 25-04881\nAsesora Lea: Ok. Tienes 10 días para hacer Rechtsvorschlag si no estás de acuerdo. ¿Debes esas primas?\nNelson Pinargote: si, de cuando estuve sin mision de la agencia en octubre y noviembre\nAsesora Lea: Entonces mejor pedimos plan de pagos. Ven el lunes con la carta. Y pide la reducción de primas (IPV) a la Ausgleichskasse Luzern."
+  ],
+  "expected": [
+    {
+      "text": "Nelson Pinargote",
+      "type": "PERSON"
+    },
+    {
+      "text": "Betreibungsamt Emmen",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "1.540,30 francos",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CSS",
+      "type": "ORG_ABBREVIATION"
+    },
+    {
+      "text": "Lea",
+      "type": "PERSON"
+    },
+    {
+      "text": "Nelson",
+      "type": "PERSON"
+    },
+    {
+      "text": "25-04881",
+      "type": "DEBT_COLLECTION_REF"
+    },
+    {
+      "text": "Ausgleichskasse Luzern",
+      "type": "GOVERNMENT_AGENCY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 16,
+        "text": "Nelson Pinargote",
+        "type": "PERSON"
+      },
+      {
+        "start": 54,
+        "end": 74,
+        "text": "Betreibungsamt Emmen",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 75,
+        "end": 91,
+        "text": "Nelson Pinargote",
+        "type": "PERSON"
+      },
+      {
+        "start": 113,
+        "end": 129,
+        "text": "1.540,30 francos",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 136,
+        "end": 139,
+        "text": "CSS",
+        "type": "ORG_ABBREVIATION"
+      },
+      {
+        "start": 148,
+        "end": 151,
+        "text": "Lea",
+        "type": "PERSON"
+      },
+      {
+        "start": 158,
+        "end": 164,
+        "text": "Nelson",
+        "type": "PERSON"
+      },
+      {
+        "start": 204,
+        "end": 220,
+        "text": "Nelson Pinargote",
+        "type": "PERSON"
+      },
+      {
+        "start": 237,
+        "end": 245,
+        "text": "25-04881",
+        "type": "DEBT_COLLECTION_REF"
+      },
+      {
+        "start": 254,
+        "end": 257,
+        "text": "Lea",
+        "type": "PERSON"
+      },
+      {
+        "start": 349,
+        "end": 365,
+        "text": "Nelson Pinargote",
+        "type": "PERSON"
+      },
+      {
+        "start": 444,
+        "end": 447,
+        "text": "Lea",
+        "type": "PERSON"
+      },
+      {
+        "start": 555,
+        "end": 577,
+        "text": "Ausgleichskasse Luzern",
+        "type": "GOVERNMENT_AGENCY"
+      }
+    ]
+  ]
+}

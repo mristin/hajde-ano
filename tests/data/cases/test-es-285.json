@@ -1,0 +1,109 @@
+{
+  "name": "test-es-285",
+  "description": "Voice message transcript from a pregnant kitchen worker told to quit, Gastro, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Transcripción de audio de WhatsApp, 18/02/2025, de Arelys Mora (cliente)\n\n«Buenas tardes doña Consuelo, perdone que le moleste. Es que hoy el patrón del Gasthaus Linde en Uster, el señor Bachofner, me dijo que mejor yo misma renuncie porque con la barriga no puedo cargar las cajas, y que si renuncio me da 500 francos extra. Yo estoy de cinco meses. ¿Qué hago? No quiero perder el seguro de maternidad. Le mando la foto del papel que me quiere hacer firmar. Bueno, gracias, la llamo mañana.»\n\nRespuesta de Consuelo Arteaga (Unia Zürich-Oberland), 18/02/2025: No firmes nada. Si renuncias pierdes la protección. El empleador tiene que adaptar tu trabajo (nada de cargas pesadas) o, si no puede, pagarte el 80 % del salario."
+  ],
+  "expected": [
+    {
+      "text": "18/02/2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Arelys Mora",
+      "type": "PERSON"
+    },
+    {
+      "text": "Consuelo",
+      "type": "PERSON"
+    },
+    {
+      "text": "Gasthaus Linde",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Uster",
+      "type": "CITY"
+    },
+    {
+      "text": "Bachofner",
+      "type": "PERSON"
+    },
+    {
+      "text": "500 francos",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Consuelo Arteaga",
+      "type": "PERSON"
+    },
+    {
+      "text": "Unia Zürich-Oberland",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 36,
+        "end": 46,
+        "text": "18/02/2025",
+        "type": "DATE"
+      },
+      {
+        "start": 51,
+        "end": 62,
+        "text": "Arelys Mora",
+        "type": "PERSON"
+      },
+      {
+        "start": 94,
+        "end": 102,
+        "text": "Consuelo",
+        "type": "PERSON"
+      },
+      {
+        "start": 153,
+        "end": 167,
+        "text": "Gasthaus Linde",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 171,
+        "end": 176,
+        "text": "Uster",
+        "type": "CITY"
+      },
+      {
+        "start": 187,
+        "end": 196,
+        "text": "Bachofner",
+        "type": "PERSON"
+      },
+      {
+        "start": 307,
+        "end": 318,
+        "text": "500 francos",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 507,
+        "end": 523,
+        "text": "Consuelo Arteaga",
+        "type": "PERSON"
+      },
+      {
+        "start": 525,
+        "end": 545,
+        "text": "Unia Zürich-Oberland",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 548,
+        "end": 558,
+        "text": "18/02/2025",
+        "type": "DATE"
+      }
+    ]
+  ]
+}

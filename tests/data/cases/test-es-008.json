@@ -1,0 +1,135 @@
+{
+  "name": "test-es-008",
+  "description": "E-mail from a counsellor to a hotel HR about split shifts and unpaid breaks, Gastro, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "De: Itziar Garmendia <i.garmendia@gastroayuda-ge.ch>\nPara: rh@grandhotel-lacrive.ch\nFecha: 22.10.2024\nAsunto: Sra. Leidy Johana Carvajal – horas de presencia\n\nEstimada Sra. Duperrex:\n\nLe escribo en nombre de la Sra. Leidy Johana Carvajal, camarera en el Grand Hôtel de la Rive desde el 2 de abril de 2024. La Sra. Carvajal trabaja en turno partido (7:00–11:00 y 17:00–23:00). Entre los dos turnos debe permanecer en el hotel por si llegan grupos, pero estas horas no se cuentan como trabajo.\n\nSegún el L-GAV, el tiempo en que la empleada debe estar disponible en el lugar de trabajo es tiempo de trabajo. Le pedimos el registro de horas desde abril y una propuesta de pago antes del 8 de noviembre de 2024.\n\nAtentamente,\nItziar Garmendia\nGastroAyuda Ginebra"
+  ],
+  "expected": [
+    {
+      "text": "Itziar Garmendia",
+      "type": "PERSON"
+    },
+    {
+      "text": "i.garmendia@gastroayuda-ge.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "rh@grandhotel-lacrive.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "22.10.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Leidy Johana Carvajal",
+      "type": "PERSON"
+    },
+    {
+      "text": "Duperrex",
+      "type": "PERSON"
+    },
+    {
+      "text": "Grand Hôtel de la Rive",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "2 de abril de 2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Carvajal",
+      "type": "PERSON"
+    },
+    {
+      "text": "8 de noviembre de 2024",
+      "type": "DATE"
+    },
+    {
+      "text": "GastroAyuda Ginebra",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 4,
+        "end": 20,
+        "text": "Itziar Garmendia",
+        "type": "PERSON"
+      },
+      {
+        "start": 22,
+        "end": 51,
+        "text": "i.garmendia@gastroayuda-ge.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 59,
+        "end": 83,
+        "text": "rh@grandhotel-lacrive.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 91,
+        "end": 101,
+        "text": "22.10.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 115,
+        "end": 136,
+        "text": "Leidy Johana Carvajal",
+        "type": "PERSON"
+      },
+      {
+        "start": 173,
+        "end": 181,
+        "text": "Duperrex",
+        "type": "PERSON"
+      },
+      {
+        "start": 216,
+        "end": 237,
+        "text": "Leidy Johana Carvajal",
+        "type": "PERSON"
+      },
+      {
+        "start": 254,
+        "end": 276,
+        "text": "Grand Hôtel de la Rive",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 286,
+        "end": 304,
+        "text": "2 de abril de 2024",
+        "type": "DATE"
+      },
+      {
+        "start": 314,
+        "end": 322,
+        "text": "Carvajal",
+        "type": "PERSON"
+      },
+      {
+        "start": 683,
+        "end": 705,
+        "text": "8 de noviembre de 2024",
+        "type": "DATE"
+      },
+      {
+        "start": 721,
+        "end": 737,
+        "text": "Itziar Garmendia",
+        "type": "PERSON"
+      },
+      {
+        "start": 738,
+        "end": 757,
+        "text": "GastroAyuda Ginebra",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

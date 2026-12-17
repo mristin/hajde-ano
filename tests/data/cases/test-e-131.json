@@ -1,0 +1,189 @@
+{
+  "name": "test-e-131",
+  "description": "English e-mail from a freight forwarding clerk about a contract switched to hourly pay, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "From: Jericho Manalastas <jmanalastas@example.ph>\nTo: unia.basel@example.ch\nDate: 22 Sept 2026\nSubject: contract changed without my agreement\n\nHello,\n\nI work in the export office of Dreiländereck Freight Forwarding AG at the Rheinhafen in Basel since 1.5.24. My first contract was monthly salary 4'650 CHF. On 1 July 2026 my manager Mr. Oliver Schweighauser gave me a new paper and said I must sign today or there is no more work. Now I am paid by the hour, 26.50 CHF, and in August I only got 112 hours because they sent me home when there were no trucks.\n\nMy colleague Ma. Theresa Gonzaga (also Filipino) signed too. We did not understand everything, it was only in German.\n\nCan the company do this? I have a family in Allschwil, my wife Analiza works only part time.\n\nThank you very much,\nJericho Manalastas\n+41 76 380 47 12"
+  ],
+  "expected": [
+    {
+      "text": "Jericho Manalastas",
+      "type": "PERSON"
+    },
+    {
+      "text": "jmanalastas@example.ph",
+      "type": "EMAIL"
+    },
+    {
+      "text": "unia.basel@example.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "22 Sept 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Dreiländereck Freight Forwarding AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Rheinhafen",
+      "type": "CITY"
+    },
+    {
+      "text": "Basel",
+      "type": "CITY"
+    },
+    {
+      "text": "1.5.24",
+      "type": "DATE"
+    },
+    {
+      "text": "4'650 CHF",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "1 July 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Oliver Schweighauser",
+      "type": "PERSON"
+    },
+    {
+      "text": "26.50 CHF",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Ma. Theresa Gonzaga",
+      "type": "PERSON"
+    },
+    {
+      "text": "Filipino",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Allschwil",
+      "type": "CITY"
+    },
+    {
+      "text": "Analiza",
+      "type": "PERSON"
+    },
+    {
+      "text": "+41 76 380 47 12",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 6,
+        "end": 24,
+        "text": "Jericho Manalastas",
+        "type": "PERSON"
+      },
+      {
+        "start": 26,
+        "end": 48,
+        "text": "jmanalastas@example.ph",
+        "type": "EMAIL"
+      },
+      {
+        "start": 54,
+        "end": 75,
+        "text": "unia.basel@example.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 82,
+        "end": 94,
+        "text": "22 Sept 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 182,
+        "end": 217,
+        "text": "Dreiländereck Freight Forwarding AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 225,
+        "end": 235,
+        "text": "Rheinhafen",
+        "type": "CITY"
+      },
+      {
+        "start": 239,
+        "end": 244,
+        "text": "Basel",
+        "type": "CITY"
+      },
+      {
+        "start": 251,
+        "end": 257,
+        "text": "1.5.24",
+        "type": "DATE"
+      },
+      {
+        "start": 296,
+        "end": 305,
+        "text": "4'650 CHF",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 310,
+        "end": 321,
+        "text": "1 July 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 337,
+        "end": 357,
+        "text": "Oliver Schweighauser",
+        "type": "PERSON"
+      },
+      {
+        "start": 458,
+        "end": 467,
+        "text": "26.50 CHF",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 571,
+        "end": 590,
+        "text": "Ma. Theresa Gonzaga",
+        "type": "PERSON"
+      },
+      {
+        "start": 597,
+        "end": 605,
+        "text": "Filipino",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 721,
+        "end": 730,
+        "text": "Allschwil",
+        "type": "CITY"
+      },
+      {
+        "start": 740,
+        "end": 747,
+        "text": "Analiza",
+        "type": "PERSON"
+      },
+      {
+        "start": 792,
+        "end": 810,
+        "text": "Jericho Manalastas",
+        "type": "PERSON"
+      },
+      {
+        "start": 811,
+        "end": 827,
+        "text": "+41 76 380 47 12",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

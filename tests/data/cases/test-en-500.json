@@ -1,0 +1,63 @@
+{
+  "name": "test-en-500",
+  "description": "Very short e-mail of a client about a debt collection hearing date, cleaning, English. Written by hand, all data is fictional.",
+  "documents": [
+    "Hi Mrs Arnet, the Betreibungsamt Kriens wants me on 9.12. at 8:00 for the Pfändung. Can you come with me? Ref 2025-55810. Thanks, Wairimu Njoroge"
+  ],
+  "expected": [
+    {
+      "text": "Arnet",
+      "type": "PERSON"
+    },
+    {
+      "text": "Betreibungsamt Kriens",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "9.12.",
+      "type": "DATE"
+    },
+    {
+      "text": "2025-55810",
+      "type": "DEBT_COLLECTION_REF"
+    },
+    {
+      "text": "Wairimu Njoroge",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 7,
+        "end": 12,
+        "text": "Arnet",
+        "type": "PERSON"
+      },
+      {
+        "start": 18,
+        "end": 39,
+        "text": "Betreibungsamt Kriens",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 52,
+        "end": 57,
+        "text": "9.12.",
+        "type": "DATE"
+      },
+      {
+        "start": 110,
+        "end": 120,
+        "text": "2025-55810",
+        "type": "DEBT_COLLECTION_REF"
+      },
+      {
+        "start": 130,
+        "end": 145,
+        "text": "Wairimu Njoroge",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

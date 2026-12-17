@@ -1,0 +1,185 @@
+{
+  "name": "train-d-132",
+  "description": "Courier's payslip annotated by hand: parking fines, a speeding fine by a colleague and a damage excess deducted, Logistik, Vevey. Written by hand, all data is fictional.",
+  "documents": [
+    "Fiche de salaire – novembre 2025 (CHF)\nCopie annotée à la main par M. Adnane Essaidi, remise à Unia Vevey le 8.12.2025\n\nEmployeur: Riviera Courses Express Sàrl, Avenue Reller 12, 1800 Vevey\nEmployé: Essaidi Adnane – n° personnel 0417 – AVS 756.3184.5520.91\n\nSalaire de base: 4'300.00\nIndemnité repas: —   [«on mange dans le camion»]\nRetenue amende parking Montreux 12.11: –40.00   [«livraison urgente, le chef a dit de me garer là»]\nRetenue excès de vitesse Clarens 3.11: –120.00   [«c'était le camion de Dylan, j'étais en congé le 3.11»]\nRetenue franchise rétroviseur: –500.00   [«cassé par un client au parking, pas par moi»]\nCharges sociales: selon décompte\nSalaire net versé: 3'215.35\n\nNote Unia: une amende pour une infraction ordonnée par l'employeur, ou commise par un autre conducteur, ne peut pas être retenue sur le salaire. La franchise ne peut être mise à la charge du travailleur qu'en cas de faute. Demander les relevés de tournée du 3.11."
+  ],
+  "expected": [
+    {
+      "text": "novembre 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Adnane Essaidi",
+      "type": "PERSON"
+    },
+    {
+      "text": "Unia Vevey",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "8.12.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Riviera Courses Express Sàrl",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Avenue Reller 12",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "1800",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Vevey",
+      "type": "CITY"
+    },
+    {
+      "text": "Essaidi Adnane",
+      "type": "PERSON"
+    },
+    {
+      "text": "0417",
+      "type": "CUSTOMER_NUMBER"
+    },
+    {
+      "text": "756.3184.5520.91",
+      "type": "SOCIAL_SECURITY_NUMBER"
+    },
+    {
+      "text": "Montreux",
+      "type": "CITY"
+    },
+    {
+      "text": "12.11",
+      "type": "DATE"
+    },
+    {
+      "text": "Clarens",
+      "type": "CITY"
+    },
+    {
+      "text": "3.11",
+      "type": "DATE"
+    },
+    {
+      "text": "Dylan",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 19,
+        "end": 32,
+        "text": "novembre 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 70,
+        "end": 84,
+        "text": "Adnane Essaidi",
+        "type": "PERSON"
+      },
+      {
+        "start": 95,
+        "end": 105,
+        "text": "Unia Vevey",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 109,
+        "end": 118,
+        "text": "8.12.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 131,
+        "end": 159,
+        "text": "Riviera Courses Express Sàrl",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 161,
+        "end": 177,
+        "text": "Avenue Reller 12",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 179,
+        "end": 183,
+        "text": "1800",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 184,
+        "end": 189,
+        "text": "Vevey",
+        "type": "CITY"
+      },
+      {
+        "start": 199,
+        "end": 213,
+        "text": "Essaidi Adnane",
+        "type": "PERSON"
+      },
+      {
+        "start": 229,
+        "end": 233,
+        "text": "0417",
+        "type": "CUSTOMER_NUMBER"
+      },
+      {
+        "start": 240,
+        "end": 256,
+        "text": "756.3184.5520.91",
+        "type": "SOCIAL_SECURITY_NUMBER"
+      },
+      {
+        "start": 356,
+        "end": 364,
+        "text": "Montreux",
+        "type": "CITY"
+      },
+      {
+        "start": 365,
+        "end": 370,
+        "text": "12.11",
+        "type": "DATE"
+      },
+      {
+        "start": 458,
+        "end": 465,
+        "text": "Clarens",
+        "type": "CITY"
+      },
+      {
+        "start": 466,
+        "end": 470,
+        "text": "3.11",
+        "type": "DATE"
+      },
+      {
+        "start": 505,
+        "end": 510,
+        "text": "Dylan",
+        "type": "PERSON"
+      },
+      {
+        "start": 532,
+        "end": 536,
+        "text": "3.11",
+        "type": "DATE"
+      },
+      {
+        "start": 948,
+        "end": 952,
+        "text": "3.11",
+        "type": "DATE"
+      }
+    ]
+  ]
+}

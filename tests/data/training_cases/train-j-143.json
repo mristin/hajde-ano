@@ -1,0 +1,103 @@
+{
+  "name": "train-j-143",
+  "description": "Automatic speech-to-text transcript with errors of a warehouse worker calling in sick, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "Automatische Transkription (WhatsApp), Sprachnachricht von Emre Yıldırımoğlu, 10.02.2025, 06:58\nEmpfängerin: Sandra Schneider, Personal, Hofer Logistik AG, Kirchberg\n\n«guten morgen frau schneider hier emre ich kann heute nicht kommen mein rücken ist wieder schlimm von gestern beim abladen von den paletten der chef herr wüthrich hat gesagt wenn ich noch einmal krank bin dann kann ich gehen ich habe arzttermin um zehn ich schicke ihnen das zeugnis per mail an hr at hofer minus logistik punkt ch tschüss»"
+  ],
+  "expected": [
+    {
+      "text": "Emre Yıldırımoğlu",
+      "type": "PERSON"
+    },
+    {
+      "text": "10.02.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Sandra Schneider",
+      "type": "PERSON"
+    },
+    {
+      "text": "Hofer Logistik AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Kirchberg",
+      "type": "CITY"
+    },
+    {
+      "text": "schneider",
+      "type": "PERSON"
+    },
+    {
+      "text": "emre",
+      "type": "PERSON"
+    },
+    {
+      "text": "wüthrich",
+      "type": "PERSON"
+    },
+    {
+      "text": "hr at hofer minus logistik punkt ch",
+      "type": "EMAIL"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 59,
+        "end": 76,
+        "text": "Emre Yıldırımoğlu",
+        "type": "PERSON"
+      },
+      {
+        "start": 78,
+        "end": 88,
+        "text": "10.02.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 109,
+        "end": 125,
+        "text": "Sandra Schneider",
+        "type": "PERSON"
+      },
+      {
+        "start": 137,
+        "end": 154,
+        "text": "Hofer Logistik AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 156,
+        "end": 165,
+        "text": "Kirchberg",
+        "type": "CITY"
+      },
+      {
+        "start": 186,
+        "end": 195,
+        "text": "schneider",
+        "type": "PERSON"
+      },
+      {
+        "start": 201,
+        "end": 205,
+        "text": "emre",
+        "type": "PERSON"
+      },
+      {
+        "start": 321,
+        "end": 329,
+        "text": "wüthrich",
+        "type": "PERSON"
+      },
+      {
+        "start": 462,
+        "end": 497,
+        "text": "hr at hofer minus logistik punkt ch",
+        "type": "EMAIL"
+      }
+    ]
+  ]
+}

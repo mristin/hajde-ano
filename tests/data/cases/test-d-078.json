@@ -1,0 +1,223 @@
+{
+  "name": "test-d-078",
+  "description": "Parcel courier of a subcontractor paid per parcel without base wage and registered as self-employed, e-mails and note, Logistik, Kriens. Written by hand, all data is fictional.",
+  "documents": [
+    "Sehr geehrter Herr Rexhepi\n\nHerr Liban Faarax Cumar, somalischer Staatsangehöriger, arbeitet seit Mai 2026 als Paketzusteller für Ihre BR Paketservice GmbH in Kriens, die im Auftrag der ZentralLog Zustelldienste AG Touren im Raum Kriens–Horw fährt. Er erhält pro zugestelltes Paket Fr. 1.10, ohne Grundlohn. An Tagen mit wenig Paketen verdient er für 9 Stunden kaum Fr. 120.–. Ein reiner Stücklohn ohne garantierten Mindestlohn ist unzulässig. Wir verlangen sämtliche Abrechnungen von Mai bis November 2026 innert zehn Tagen.\n\nFreundliche Grüsse\nUnia Zentralschweiz, Eveline Gisler-Bucher",
+    "Grüezi. Herr Cumar ist freier Mitarbeiter, er hat ein Gewerbe angemeldet (siehe Beilage). Wir zahlen, was die ZentralLog uns zahlt. Mehr gibt es nicht.\nB. Rexhepi, Inhaber",
+    "Notiz E. G.-B.: Die Gewerbeanmeldung hat Herr Rexhepi selbst ausgefüllt, Herr Cumar hat nur unterschrieben, ohne den Inhalt zu verstehen. Nächste Schritte: Anfrage an die Ausgleichskasse Luzern zum Status; Solidarhaftung der ZentralLog prüfen."
+  ],
+  "expected": [
+    {
+      "text": "Rexhepi",
+      "type": "PERSON"
+    },
+    {
+      "text": "Liban Faarax Cumar",
+      "type": "PERSON"
+    },
+    {
+      "text": "somalischer",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Mai 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "BR Paketservice GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Kriens",
+      "type": "CITY"
+    },
+    {
+      "text": "ZentralLog Zustelldienste AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Horw",
+      "type": "CITY"
+    },
+    {
+      "text": "Fr. 1.10",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Fr. 120.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "November 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Unia Zentralschweiz",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Eveline Gisler-Bucher",
+      "type": "PERSON"
+    },
+    {
+      "text": "Cumar",
+      "type": "PERSON"
+    },
+    {
+      "text": "ZentralLog",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "B. Rexhepi",
+      "type": "PERSON"
+    },
+    {
+      "text": "E. G.-B.",
+      "type": "PERSON"
+    },
+    {
+      "text": "Ausgleichskasse Luzern",
+      "type": "GOVERNMENT_AGENCY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 19,
+        "end": 26,
+        "text": "Rexhepi",
+        "type": "PERSON"
+      },
+      {
+        "start": 33,
+        "end": 51,
+        "text": "Liban Faarax Cumar",
+        "type": "PERSON"
+      },
+      {
+        "start": 53,
+        "end": 64,
+        "text": "somalischer",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 98,
+        "end": 106,
+        "text": "Mai 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 135,
+        "end": 155,
+        "text": "BR Paketservice GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 159,
+        "end": 165,
+        "text": "Kriens",
+        "type": "CITY"
+      },
+      {
+        "start": 186,
+        "end": 214,
+        "text": "ZentralLog Zustelldienste AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 230,
+        "end": 236,
+        "text": "Kriens",
+        "type": "CITY"
+      },
+      {
+        "start": 237,
+        "end": 241,
+        "text": "Horw",
+        "type": "CITY"
+      },
+      {
+        "start": 282,
+        "end": 290,
+        "text": "Fr. 1.10",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 366,
+        "end": 375,
+        "text": "Fr. 120.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 493,
+        "end": 506,
+        "text": "November 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 546,
+        "end": 565,
+        "text": "Unia Zentralschweiz",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 567,
+        "end": 588,
+        "text": "Eveline Gisler-Bucher",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 13,
+        "end": 18,
+        "text": "Cumar",
+        "type": "PERSON"
+      },
+      {
+        "start": 110,
+        "end": 120,
+        "text": "ZentralLog",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 152,
+        "end": 162,
+        "text": "B. Rexhepi",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 6,
+        "end": 14,
+        "text": "E. G.-B.",
+        "type": "PERSON"
+      },
+      {
+        "start": 46,
+        "end": 53,
+        "text": "Rexhepi",
+        "type": "PERSON"
+      },
+      {
+        "start": 78,
+        "end": 83,
+        "text": "Cumar",
+        "type": "PERSON"
+      },
+      {
+        "start": 171,
+        "end": 193,
+        "text": "Ausgleichskasse Luzern",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 225,
+        "end": 235,
+        "text": "ZentralLog",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

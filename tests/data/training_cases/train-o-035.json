@@ -1,0 +1,160 @@
+{
+  "name": "train-o-035",
+  "description": "Albanian-German chat of sisters about losing their room in a hotel, plus counsellor note, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "Drita: motër, shefi tha duhet me dal prej dhomës deri 20.12.\nFlutura: edhe mua! a e ke letrën?\nDrita: po, e kam. Morgen gehen wir zu Gewerkschaftsbüro Thun-Simmental, die Frau heisst Kathrin Aebersold\nFlutura: ok, ora 14:00",
+    "Notiz Gewerkschaftsbüro Thun-Simmental, 17.12.2024 (K. Aebersold): Die Schwestern Lleshi, beide Zimmermädchen im Hotel Schadaupark Thun, Saisonvertrag bis 15.12.2024. Zimmer im Personalhaus gehören zum Lohn (CHF 345.– Abzug je). Räumung auf 20.12.2024 nach L-GAV zulässig, aber Schlusslohn und Ferien kontrollieren. Beide reisen über Weihnachten nach Kosovo."
+  ],
+  "expected": [
+    {
+      "text": "Drita",
+      "type": "PERSON"
+    },
+    {
+      "text": "20.12.",
+      "type": "DATE"
+    },
+    {
+      "text": "Flutura",
+      "type": "PERSON"
+    },
+    {
+      "text": "Gewerkschaftsbüro Thun-Simmental",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Kathrin Aebersold",
+      "type": "PERSON"
+    },
+    {
+      "text": "17.12.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "K. Aebersold",
+      "type": "PERSON"
+    },
+    {
+      "text": "Lleshi",
+      "type": "FAMILY"
+    },
+    {
+      "text": "Hotel Schadaupark Thun",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "15.12.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 345.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Kosovo",
+      "type": "COUNTRY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 5,
+        "text": "Drita",
+        "type": "PERSON"
+      },
+      {
+        "start": 54,
+        "end": 60,
+        "text": "20.12.",
+        "type": "DATE"
+      },
+      {
+        "start": 61,
+        "end": 68,
+        "text": "Flutura",
+        "type": "PERSON"
+      },
+      {
+        "start": 95,
+        "end": 100,
+        "text": "Drita",
+        "type": "PERSON"
+      },
+      {
+        "start": 133,
+        "end": 165,
+        "text": "Gewerkschaftsbüro Thun-Simmental",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 183,
+        "end": 200,
+        "text": "Kathrin Aebersold",
+        "type": "PERSON"
+      },
+      {
+        "start": 201,
+        "end": 208,
+        "text": "Flutura",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 6,
+        "end": 38,
+        "text": "Gewerkschaftsbüro Thun-Simmental",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 40,
+        "end": 50,
+        "text": "17.12.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 52,
+        "end": 64,
+        "text": "K. Aebersold",
+        "type": "PERSON"
+      },
+      {
+        "start": 82,
+        "end": 88,
+        "text": "Lleshi",
+        "type": "FAMILY"
+      },
+      {
+        "start": 113,
+        "end": 135,
+        "text": "Hotel Schadaupark Thun",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 155,
+        "end": 165,
+        "text": "15.12.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 208,
+        "end": 217,
+        "text": "CHF 345.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 241,
+        "end": 247,
+        "text": "20.12.",
+        "type": "DATE"
+      },
+      {
+        "start": 351,
+        "end": 357,
+        "text": "Kosovo",
+        "type": "COUNTRY"
+      }
+    ]
+  ]
+}

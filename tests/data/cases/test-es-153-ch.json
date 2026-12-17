@@ -1,0 +1,194 @@
+{
+  "name": "test-es-153-ch",
+  "description": "Translated notice of a service flat to a family and counsellor's note, restaurant in Ticino, Gastro, Spanish. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "Traducción del italiano – carta del 02.09.2024\n\nTrattoria Ai Platani SA, Via della Posta 9, 6600 Locarno\n\nA la familia Saavedra, Via Varenna 33, 6600 Locarno\n\nPor la presente rescindimos el contrato de alquiler del apartamento de servicio para el 30.09.2024, ya que el contrato de trabajo de Hernan terminó. Les rogamos dejar el apartamento limpio y entregar las llaves en la recepción.\n\nAtentamente, Dario Bernasconi, gerente",
+    "Nota de la consejera, 05.09.2024: Hernan y Mirta viven con dos niños en el apartamento desde hace cinco años, alquiler CHF 1'350 al mes. La rescisión no usa el formulario oficial y no respeta el plazo de tres meses: es nula. Escribir a Ai Platani y avisar a la familia que no tienen que salir el 30 de septiembre. Si hay demanda: Ufficio di conciliazione in materia di locazione di Locarno."
+  ],
+  "expected": [
+    {
+      "text": "02.09.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Trattoria Ai Platani SA",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Via della Posta 9",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "6600",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Locarno",
+      "type": "CITY"
+    },
+    {
+      "text": "Saavedra",
+      "type": "FAMILY"
+    },
+    {
+      "text": "Via Varenna 33",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "30.09.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Hernan",
+      "type": "PERSON"
+    },
+    {
+      "text": "Dario Bernasconi",
+      "type": "PERSON"
+    },
+    {
+      "text": "05.09.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Mirta",
+      "type": "PERSON"
+    },
+    {
+      "text": "CHF 1'350",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Ai Platani",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "30 de septiembre",
+      "type": "DATE"
+    },
+    {
+      "text": "Ufficio di conciliazione in materia di locazione di Locarno",
+      "type": "GOVERNMENT_AGENCY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 36,
+        "end": 46,
+        "text": "02.09.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 48,
+        "end": 71,
+        "text": "Trattoria Ai Platani SA",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 73,
+        "end": 90,
+        "text": "Via della Posta 9",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 92,
+        "end": 96,
+        "text": "6600",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 97,
+        "end": 104,
+        "text": "Locarno",
+        "type": "CITY"
+      },
+      {
+        "start": 119,
+        "end": 127,
+        "text": "Saavedra",
+        "type": "FAMILY"
+      },
+      {
+        "start": 129,
+        "end": 143,
+        "text": "Via Varenna 33",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 145,
+        "end": 149,
+        "text": "6600",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 150,
+        "end": 157,
+        "text": "Locarno",
+        "type": "CITY"
+      },
+      {
+        "start": 247,
+        "end": 257,
+        "text": "30.09.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 292,
+        "end": 298,
+        "text": "Hernan",
+        "type": "PERSON"
+      },
+      {
+        "start": 401,
+        "end": 417,
+        "text": "Dario Bernasconi",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 22,
+        "end": 32,
+        "text": "05.09.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 34,
+        "end": 40,
+        "text": "Hernan",
+        "type": "PERSON"
+      },
+      {
+        "start": 43,
+        "end": 48,
+        "text": "Mirta",
+        "type": "PERSON"
+      },
+      {
+        "start": 119,
+        "end": 128,
+        "text": "CHF 1'350",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 236,
+        "end": 246,
+        "text": "Ai Platani",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 296,
+        "end": 312,
+        "text": "30 de septiembre",
+        "type": "DATE"
+      },
+      {
+        "start": 330,
+        "end": 389,
+        "text": "Ufficio di conciliazione in materia di locazione di Locarno",
+        "type": "GOVERNMENT_AGENCY"
+      }
+    ]
+  ]
+}

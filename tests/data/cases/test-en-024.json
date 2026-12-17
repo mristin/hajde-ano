@@ -1,0 +1,53 @@
+{
+  "name": "test-en-024",
+  "description": "SMS from a restaurant owner to a waiter about wages paid late, Gastro, English. Written by hand, all data is fictional.",
+  "documents": [
+    "Hi Ebuka, sorry salary coming Friday 7.2., cash register problem. Dont tell the others. – Beat (Osteria Cantinella)"
+  ],
+  "expected": [
+    {
+      "text": "Ebuka",
+      "type": "PERSON"
+    },
+    {
+      "text": "7.2.",
+      "type": "DATE"
+    },
+    {
+      "text": "Beat",
+      "type": "PERSON"
+    },
+    {
+      "text": "Osteria Cantinella",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 3,
+        "end": 8,
+        "text": "Ebuka",
+        "type": "PERSON"
+      },
+      {
+        "start": 37,
+        "end": 41,
+        "text": "7.2.",
+        "type": "DATE"
+      },
+      {
+        "start": 90,
+        "end": 94,
+        "text": "Beat",
+        "type": "PERSON"
+      },
+      {
+        "start": 96,
+        "end": 114,
+        "text": "Osteria Cantinella",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "name": "test-en-297",
+  "description": "Employer's e-mail confirming the end date after notice and holiday dispute, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "From: hr@alpenlink-cargo.ch\nTo: tomasz.wierzbicki@gmail.com\nDate: 04.03.2025\nSubject: End of employment\n\nDear Mr Wierzbicki,\n\nWe confirm receipt of your resignation of 27 February 2025. As your contract provides for a notice period of two months to the end of a month, your employment will end on 30 April 2025. Your 11 remaining holiday days will be compensated with CHF 2,105.60 on your final payslip, as operational reasons do not allow you to take them.\n\nYour Swiss work permit (permit no. G-3318472) is linked to our company; please inform the Migrationsamt Basel-Stadt about the change of employer.\n\nKind regards,\nAlpenlink Cargo AG, Corinne Fasel"
+  ],
+  "expected": [
+    {
+      "text": "hr@alpenlink-cargo.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "tomasz.wierzbicki@gmail.com",
+      "type": "EMAIL"
+    },
+    {
+      "text": "04.03.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Wierzbicki",
+      "type": "PERSON"
+    },
+    {
+      "text": "27 February 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "30 April 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 2,105.60",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "G-3318472",
+      "type": "PERMIT_NUMBER"
+    },
+    {
+      "text": "Migrationsamt Basel-Stadt",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "Alpenlink Cargo AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Corinne Fasel",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 6,
+        "end": 27,
+        "text": "hr@alpenlink-cargo.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 32,
+        "end": 59,
+        "text": "tomasz.wierzbicki@gmail.com",
+        "type": "EMAIL"
+      },
+      {
+        "start": 66,
+        "end": 76,
+        "text": "04.03.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 113,
+        "end": 123,
+        "text": "Wierzbicki",
+        "type": "PERSON"
+      },
+      {
+        "start": 168,
+        "end": 184,
+        "text": "27 February 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 297,
+        "end": 310,
+        "text": "30 April 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 368,
+        "end": 380,
+        "text": "CHF 2,105.60",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 494,
+        "end": 503,
+        "text": "G-3318472",
+        "type": "PERMIT_NUMBER"
+      },
+      {
+        "start": 549,
+        "end": 574,
+        "text": "Migrationsamt Basel-Stadt",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 620,
+        "end": 638,
+        "text": "Alpenlink Cargo AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 640,
+        "end": 653,
+        "text": "Corinne Fasel",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

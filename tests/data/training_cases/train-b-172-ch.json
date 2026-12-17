@@ -1,0 +1,83 @@
+{
+  "name": "train-b-172-ch",
+  "description": "No wage paid during the sickness insurance waiting period, Gastro. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "Ivica Babic, Koch im Restaurant Bahnhöfli in Trimbach (Bahnhöfli Trimbach GmbH), ist seit 4. September 2026 krank. Die Krankentaggeldversicherung hat eine Wartefrist von 60 Tagen; der Wirt, Herr Marco Hofstetter, hat ihm für diese Zeit keinen Lohn bezahlt und meint, «dafür ist ja die Versicherung da». Laut Arbeitsvertrag muss die Arbeitgeberin während der Wartefrist 80 % des Lohnes bezahlen, also CHF 3'440.– pro Monat."
+  ],
+  "expected": [
+    {
+      "text": "Ivica Babic",
+      "type": "PERSON"
+    },
+    {
+      "text": "Restaurant Bahnhöfli",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Trimbach",
+      "type": "CITY"
+    },
+    {
+      "text": "Bahnhöfli Trimbach GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "4. September 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Marco Hofstetter",
+      "type": "PERSON"
+    },
+    {
+      "text": "CHF 3'440.–",
+      "type": "AMOUNT"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 11,
+        "text": "Ivica Babic",
+        "type": "PERSON"
+      },
+      {
+        "start": 21,
+        "end": 41,
+        "text": "Restaurant Bahnhöfli",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 45,
+        "end": 53,
+        "text": "Trimbach",
+        "type": "CITY"
+      },
+      {
+        "start": 55,
+        "end": 78,
+        "text": "Bahnhöfli Trimbach GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 90,
+        "end": 107,
+        "text": "4. September 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 195,
+        "end": 211,
+        "text": "Marco Hofstetter",
+        "type": "PERSON"
+      },
+      {
+        "start": 400,
+        "end": 411,
+        "text": "CHF 3'440.–",
+        "type": "AMOUNT"
+      }
+    ]
+  ]
+}

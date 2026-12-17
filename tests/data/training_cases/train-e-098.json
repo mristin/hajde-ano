@@ -1,0 +1,121 @@
+{
+  "name": "train-e-098",
+  "description": "Dishwasher's shifts cancelled at short notice without pay, chat with the manager, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "Manager Dario: chuks morgen nicht kommen, wenig reservationen\nChukwuemeka: dario das ist das dritte mal diese woche. bekomme ich lohn?\nManager Dario: nur gearbeitete stunden. so ist das in der gastro\nChukwuemeka: im vertrag steht 42 stunden\nManager Dario: dann red mit herr pfister\n\n(Chat vom 16.10.2025; Chukwuemeka Nnadi, Abwäscher, Trattoria Fontana, Schaffhausen)"
+  ],
+  "expected": [
+    {
+      "text": "Dario",
+      "type": "PERSON"
+    },
+    {
+      "text": "chuks",
+      "type": "PERSON"
+    },
+    {
+      "text": "Chukwuemeka",
+      "type": "PERSON"
+    },
+    {
+      "text": "dario",
+      "type": "PERSON"
+    },
+    {
+      "text": "pfister",
+      "type": "PERSON"
+    },
+    {
+      "text": "16.10.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Chukwuemeka Nnadi",
+      "type": "PERSON"
+    },
+    {
+      "text": "Trattoria Fontana",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Schaffhausen",
+      "type": "CITY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 8,
+        "end": 13,
+        "text": "Dario",
+        "type": "PERSON"
+      },
+      {
+        "start": 15,
+        "end": 20,
+        "text": "chuks",
+        "type": "PERSON"
+      },
+      {
+        "start": 62,
+        "end": 73,
+        "text": "Chukwuemeka",
+        "type": "PERSON"
+      },
+      {
+        "start": 75,
+        "end": 80,
+        "text": "dario",
+        "type": "PERSON"
+      },
+      {
+        "start": 143,
+        "end": 148,
+        "text": "Dario",
+        "type": "PERSON"
+      },
+      {
+        "start": 200,
+        "end": 211,
+        "text": "Chukwuemeka",
+        "type": "PERSON"
+      },
+      {
+        "start": 249,
+        "end": 254,
+        "text": "Dario",
+        "type": "PERSON"
+      },
+      {
+        "start": 274,
+        "end": 281,
+        "text": "pfister",
+        "type": "PERSON"
+      },
+      {
+        "start": 293,
+        "end": 303,
+        "text": "16.10.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 305,
+        "end": 322,
+        "text": "Chukwuemeka Nnadi",
+        "type": "PERSON"
+      },
+      {
+        "start": 335,
+        "end": 352,
+        "text": "Trattoria Fontana",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 354,
+        "end": 366,
+        "text": "Schaffhausen",
+        "type": "CITY"
+      }
+    ]
+  ]
+}

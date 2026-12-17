@@ -1,0 +1,221 @@
+{
+  "name": "train-f-025",
+  "description": "Letter in French from hotel waitress transferred from Lausanne to Zürich contesting pay cut, French, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "Christelle Mbarga Essomba\nHohlstrasse 455\n8048 Zürich\n\nHôtels Ermitage Léman SA\nRessources humaines, à l'att. de Mme Valérie Cuendet\nAvenue de Cour 92\n1007 Lausanne\n\nZurich, le 10 novembre 2025\n\nConcerne : mutation à l'Hôtel Ermitage City Zürich et baisse de salaire\n\nMadame Cuendet,\n\nDepuis le 1er octobre 2025, je travaille au restaurant de l'Hôtel Ermitage City Zürich, suite à la mutation que vous m'avez proposée. On m'avait assuré que mes conditions resteraient identiques. Or, mon salaire d'octobre s'élève à CHF 4'050.– brut au lieu de CHF 4'390.– brut à Lausanne, et mon ancienneté depuis le 15 mars 2019 n'apparaît plus sur la fiche de salaire.\n\nJe n'ai signé aucun nouveau contrat. Je vous prie de corriger le salaire et de me verser la différence de CHF 340.– d'ici au 30 novembre 2025.\n\nVeuillez agréer, Madame, mes salutations distinguées.\n\nChristelle Mbarga Essomba"
+  ],
+  "expected": [
+    {
+      "text": "Christelle Mbarga Essomba",
+      "type": "PERSON"
+    },
+    {
+      "text": "Hohlstrasse 455",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "8048",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Zürich",
+      "type": "CITY"
+    },
+    {
+      "text": "Hôtels Ermitage Léman SA",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Valérie Cuendet",
+      "type": "PERSON"
+    },
+    {
+      "text": "Avenue de Cour 92",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "1007",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Lausanne",
+      "type": "CITY"
+    },
+    {
+      "text": "Zurich",
+      "type": "CITY"
+    },
+    {
+      "text": "10 novembre 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Hôtel Ermitage City Zürich",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Cuendet",
+      "type": "PERSON"
+    },
+    {
+      "text": "1er octobre 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 4'050.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 4'390.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "15 mars 2019",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 340.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "30 novembre 2025",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 25,
+        "text": "Christelle Mbarga Essomba",
+        "type": "PERSON"
+      },
+      {
+        "start": 26,
+        "end": 41,
+        "text": "Hohlstrasse 455",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 42,
+        "end": 46,
+        "text": "8048",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 47,
+        "end": 53,
+        "text": "Zürich",
+        "type": "CITY"
+      },
+      {
+        "start": 55,
+        "end": 79,
+        "text": "Hôtels Ermitage Léman SA",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 117,
+        "end": 132,
+        "text": "Valérie Cuendet",
+        "type": "PERSON"
+      },
+      {
+        "start": 133,
+        "end": 150,
+        "text": "Avenue de Cour 92",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 151,
+        "end": 155,
+        "text": "1007",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 156,
+        "end": 164,
+        "text": "Lausanne",
+        "type": "CITY"
+      },
+      {
+        "start": 166,
+        "end": 172,
+        "text": "Zurich",
+        "type": "CITY"
+      },
+      {
+        "start": 177,
+        "end": 193,
+        "text": "10 novembre 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 219,
+        "end": 245,
+        "text": "Hôtel Ermitage City Zürich",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 275,
+        "end": 282,
+        "text": "Cuendet",
+        "type": "PERSON"
+      },
+      {
+        "start": 295,
+        "end": 311,
+        "text": "1er octobre 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 345,
+        "end": 371,
+        "text": "Hôtel Ermitage City Zürich",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 516,
+        "end": 527,
+        "text": "CHF 4'050.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 544,
+        "end": 555,
+        "text": "CHF 4'390.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 563,
+        "end": 571,
+        "text": "Lausanne",
+        "type": "CITY"
+      },
+      {
+        "start": 601,
+        "end": 613,
+        "text": "15 mars 2019",
+        "type": "DATE"
+      },
+      {
+        "start": 762,
+        "end": 771,
+        "text": "CHF 340.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 781,
+        "end": 797,
+        "text": "30 novembre 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 855,
+        "end": 880,
+        "text": "Christelle Mbarga Essomba",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

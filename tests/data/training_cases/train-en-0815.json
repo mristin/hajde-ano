@@ -1,0 +1,142 @@
+{
+  "name": "train-en-0815",
+  "description": "Hospital sterilisation assistant, warning letter and response, two documents, hospital auxiliary staff, English. Written by hand, all data is fictional.",
+  "documents": [
+    "Klinik Bellerive Zollikon AG\n\nWarning\n\nDear Mr Ozturk\n\nOn 12 February 2025 you left your workstation in the sterile goods supply unit 40 minutes before the end of your shift without permission. This is a serious breach of your duties. In case of repetition we will terminate your employment.\n\nZollikon, 14 February 2025\nMarco Bertschinger, Head of Sterile Services",
+    "Dear Mr Bertschinger,\n\nI do not accept this warning. On 12 February 2025 I left at 21:20 because my son was taken to the Kinderspital Zürich, and I informed my colleague Ms Daniela Correia Matos before leaving. I also worked 1 hour 15 minutes longer on 10 February without overtime being recorded.\n\nPlease remove the warning from my file.\n\nEmre Öztürk\nSterile goods assistant, personnel no. KB-2291"
+  ],
+  "expected": [
+    {
+      "text": "Klinik Bellerive Zollikon AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Ozturk",
+      "type": "PERSON"
+    },
+    {
+      "text": "12 February 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Zollikon",
+      "type": "CITY"
+    },
+    {
+      "text": "14 February 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Marco Bertschinger",
+      "type": "PERSON"
+    },
+    {
+      "text": "Bertschinger",
+      "type": "PERSON"
+    },
+    {
+      "text": "Kinderspital Zürich",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Daniela Correia Matos",
+      "type": "PERSON"
+    },
+    {
+      "text": "10 February",
+      "type": "DATE"
+    },
+    {
+      "text": "Emre Öztürk",
+      "type": "PERSON"
+    },
+    {
+      "text": "KB-2291",
+      "type": "CUSTOMER_NUMBER"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 28,
+        "text": "Klinik Bellerive Zollikon AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 47,
+        "end": 53,
+        "text": "Ozturk",
+        "type": "PERSON"
+      },
+      {
+        "start": 58,
+        "end": 74,
+        "text": "12 February 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 293,
+        "end": 301,
+        "text": "Zollikon",
+        "type": "CITY"
+      },
+      {
+        "start": 303,
+        "end": 319,
+        "text": "14 February 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 320,
+        "end": 338,
+        "text": "Marco Bertschinger",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 8,
+        "end": 20,
+        "text": "Bertschinger",
+        "type": "PERSON"
+      },
+      {
+        "start": 56,
+        "end": 72,
+        "text": "12 February 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 121,
+        "end": 140,
+        "text": "Kinderspital Zürich",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 173,
+        "end": 194,
+        "text": "Daniela Correia Matos",
+        "type": "PERSON"
+      },
+      {
+        "start": 253,
+        "end": 264,
+        "text": "10 February",
+        "type": "DATE"
+      },
+      {
+        "start": 340,
+        "end": 351,
+        "text": "Emre Öztürk",
+        "type": "PERSON"
+      },
+      {
+        "start": 391,
+        "end": 398,
+        "text": "KB-2291",
+        "type": "CUSTOMER_NUMBER"
+      }
+    ]
+  ]
+}

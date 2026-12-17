@@ -1,0 +1,153 @@
+{
+  "name": "test-es-111",
+  "description": "Temp agency withholds deposit for staff housing near a warehouse, advice note in Spanish, Logistik and Mietschutz. Written by hand, all data is fictional.",
+  "documents": [
+    "Asesoría jurídica – Mieterverband Basilea, cita del 11 de julio de 2024\n\nCliente: Sr. Yeison Arley Ospina Cardona, colombiano, permiso L n.º L-4471902.\n\nLa agencia de trabajo temporal Rheinport Staffing AG le alojó en una habitación compartida en la Neuhausstrasse 63, 4057 Basilea, mientras trabajaba en el puerto de contenedores de Kleinhüningen. Pagó una fianza de CHF 900.– en efectivo, con recibo firmado por el Sr. Urs Haldimann.\n\nAl terminar la misión el 30.06.2024, la agencia se niega a devolver la fianza alegando \"daños en el colchón\". No hubo inspección de entrega ni acta.\n\nPasos: carta de reclamación con plazo de 10 días; si no hay respuesta, solicitud ante la Staatliche Schlichtungsstelle für Mietstreitigkeiten Basel-Stadt."
+  ],
+  "expected": [
+    {
+      "text": "Mieterverband Basilea",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "11 de julio de 2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Yeison Arley Ospina Cardona",
+      "type": "PERSON"
+    },
+    {
+      "text": "colombiano",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "L-4471902",
+      "type": "PERMIT_NUMBER"
+    },
+    {
+      "text": "Rheinport Staffing AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Neuhausstrasse 63",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "4057",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Basilea",
+      "type": "CITY"
+    },
+    {
+      "text": "Kleinhüningen",
+      "type": "CITY"
+    },
+    {
+      "text": "CHF 900.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Urs Haldimann",
+      "type": "PERSON"
+    },
+    {
+      "text": "30.06.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Staatliche Schlichtungsstelle für Mietstreitigkeiten Basel-Stadt",
+      "type": "GOVERNMENT_AGENCY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 20,
+        "end": 41,
+        "text": "Mieterverband Basilea",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 52,
+        "end": 71,
+        "text": "11 de julio de 2024",
+        "type": "DATE"
+      },
+      {
+        "start": 86,
+        "end": 113,
+        "text": "Yeison Arley Ospina Cardona",
+        "type": "PERSON"
+      },
+      {
+        "start": 115,
+        "end": 125,
+        "text": "colombiano",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 141,
+        "end": 150,
+        "text": "L-4471902",
+        "type": "PERMIT_NUMBER"
+      },
+      {
+        "start": 184,
+        "end": 205,
+        "text": "Rheinport Staffing AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 250,
+        "end": 267,
+        "text": "Neuhausstrasse 63",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 269,
+        "end": 273,
+        "text": "4057",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 274,
+        "end": 281,
+        "text": "Basilea",
+        "type": "CITY"
+      },
+      {
+        "start": 334,
+        "end": 347,
+        "text": "Kleinhüningen",
+        "type": "CITY"
+      },
+      {
+        "start": 368,
+        "end": 377,
+        "text": "CHF 900.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 421,
+        "end": 434,
+        "text": "Urs Haldimann",
+        "type": "PERSON"
+      },
+      {
+        "start": 462,
+        "end": 472,
+        "text": "30.06.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 676,
+        "end": 740,
+        "text": "Staatliche Schlichtungsstelle für Mietstreitigkeiten Basel-Stadt",
+        "type": "GOVERNMENT_AGENCY"
+      }
+    ]
+  ]
+}

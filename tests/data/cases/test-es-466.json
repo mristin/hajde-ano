@@ -1,0 +1,143 @@
+{
+  "name": "test-es-466",
+  "description": "E-mail from a worker to the debt collection office asking for an instalment plan, Gastro, Spanish with German. Written by hand, all data is fictional.",
+  "documents": [
+    "Para: betreibungsamt@stadt-luzern.ch\nAsunto: Betreibung Nr. 2025/03318 – Ratenzahlung\n\nBuenos días,\n\nme llamo Franklin Ochoa Valdivieso, vivo en Baselstrasse 40, 6003 Luzern. Recibí la Pfändungsankündigung para el 27.02.2025. Debo CHF 1'730.– a la caja de enfermedad. Trabajo de ayudante de cocina en Wirtschaft zur Kapellbrücke y gano CHF 3'950 al mes. Quiero pagar en cuotas de CHF 300.– mensuales. Perdón por escribir en español, mi alemán no es bueno.\n\nMuchas gracias,\nFranklin Ochoa\n079 205 63 81"
+  ],
+  "expected": [
+    {
+      "text": "betreibungsamt@stadt-luzern.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "2025/03318",
+      "type": "DEBT_COLLECTION_REF"
+    },
+    {
+      "text": "Franklin Ochoa Valdivieso",
+      "type": "PERSON"
+    },
+    {
+      "text": "Baselstrasse 40",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "6003",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Luzern",
+      "type": "CITY"
+    },
+    {
+      "text": "27.02.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 1'730.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Wirtschaft zur Kapellbrücke",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "CHF 3'950",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 300.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Franklin Ochoa",
+      "type": "PERSON"
+    },
+    {
+      "text": "079 205 63 81",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 6,
+        "end": 36,
+        "text": "betreibungsamt@stadt-luzern.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 60,
+        "end": 70,
+        "text": "2025/03318",
+        "type": "DEBT_COLLECTION_REF"
+      },
+      {
+        "start": 110,
+        "end": 135,
+        "text": "Franklin Ochoa Valdivieso",
+        "type": "PERSON"
+      },
+      {
+        "start": 145,
+        "end": 160,
+        "text": "Baselstrasse 40",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 162,
+        "end": 166,
+        "text": "6003",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 167,
+        "end": 173,
+        "text": "Luzern",
+        "type": "CITY"
+      },
+      {
+        "start": 214,
+        "end": 224,
+        "text": "27.02.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 231,
+        "end": 242,
+        "text": "CHF 1'730.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 301,
+        "end": 328,
+        "text": "Wirtschaft zur Kapellbrücke",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 336,
+        "end": 345,
+        "text": "CHF 3'950",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 380,
+        "end": 389,
+        "text": "CHF 300.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 473,
+        "end": 487,
+        "text": "Franklin Ochoa",
+        "type": "PERSON"
+      },
+      {
+        "start": 488,
+        "end": 501,
+        "text": "079 205 63 81",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

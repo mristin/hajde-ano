@@ -1,0 +1,93 @@
+{
+  "name": "train-m-016",
+  "description": "English e-mail of a grocery delivery rider using her own car, platform work. Written by hand, all data is fictional.",
+  "documents": [
+    "Hi Ms. Kälberer,\n\nthanks for meeting me last week. As you asked, here are the details: I started with QuickBasket on 4 June 2025 as \"independent shopper-rider\". I pick the groceries in the store in Zug and deliver them with my own car. They pay CHF 7.80 per order, nothing for the km. My car insurance went up to CHF 1,420 per year because I now use the car commercially. Last month they changed the app and now I must accept 90% of the orders or I lose my account.\n\nMy phone is 077 418 92 36.\n\nBest regards,\nRowena Panganiban Macaraeg"
+  ],
+  "expected": [
+    {
+      "text": "Kälberer",
+      "type": "PERSON"
+    },
+    {
+      "text": "QuickBasket",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "4 June 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Zug",
+      "type": "CITY"
+    },
+    {
+      "text": "CHF 7.80",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 1,420",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "077 418 92 36",
+      "type": "PHONE"
+    },
+    {
+      "text": "Rowena Panganiban Macaraeg",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 7,
+        "end": 15,
+        "text": "Kälberer",
+        "type": "PERSON"
+      },
+      {
+        "start": 102,
+        "end": 113,
+        "text": "QuickBasket",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 117,
+        "end": 128,
+        "text": "4 June 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 198,
+        "end": 201,
+        "text": "Zug",
+        "type": "CITY"
+      },
+      {
+        "start": 245,
+        "end": 253,
+        "text": "CHF 7.80",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 313,
+        "end": 322,
+        "text": "CHF 1,420",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 479,
+        "end": 492,
+        "text": "077 418 92 36",
+        "type": "PHONE"
+      },
+      {
+        "start": 509,
+        "end": 535,
+        "text": "Rowena Panganiban Macaraeg",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

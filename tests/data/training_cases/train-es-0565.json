@@ -1,0 +1,193 @@
+{
+  "name": "train-es-0565",
+  "description": "Form for unemployment registration after end of cleaning contract, Spanish summary by counsellor. Written by hand, all data is fictional.",
+  "documents": [
+    "Resumen de datos para la inscripción en el paro (preparado con la clienta)\n\nNombre: Lisbeth Coaquira Huanca\nFecha de nacimiento: 17/11/1984\nNº AVS: 756.4127.3390.58\nNacionalidad: peruana, permiso C\nDirección: Bernstrasse 141, 3627 Heimberg\nTeléfono: 079 615 22 07\n\nÚltimo empleador: Reinigungsteam Aare-Thun AG, Thun\nPuesto: limpiadora de mantenimiento en la clínica Schlossberg, 80 %\nPeriodo: 01/04/2021 – 30/06/2025\nÚltimo salario bruto: CHF 3.712,–\nMotivo: pérdida del contrato con la clínica, despido por la empresa\n\nInscripción en la RAV Thun: cita el 02/07/2025.\nCaja de paro elegida: Unia Arbeitslosenkasse.\nIBAN para pagos: CH67 0079 0016 2245 8813 0"
+  ],
+  "expected": [
+    {
+      "text": "Lisbeth Coaquira Huanca",
+      "type": "PERSON"
+    },
+    {
+      "text": "17/11/1984",
+      "type": "DATE_OF_BIRTH"
+    },
+    {
+      "text": "756.4127.3390.58",
+      "type": "SOCIAL_SECURITY_NUMBER"
+    },
+    {
+      "text": "peruana",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Bernstrasse 141",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "3627",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Heimberg",
+      "type": "CITY"
+    },
+    {
+      "text": "079 615 22 07",
+      "type": "PHONE"
+    },
+    {
+      "text": "Reinigungsteam Aare-Thun AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Thun",
+      "type": "CITY"
+    },
+    {
+      "text": "clínica Schlossberg",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "01/04/2021",
+      "type": "DATE"
+    },
+    {
+      "text": "30/06/2025",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 3.712,–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "RAV Thun",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "02/07/2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Unia Arbeitslosenkasse",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "CH67 0079 0016 2245 8813 0",
+      "type": "IBAN"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 84,
+        "end": 107,
+        "text": "Lisbeth Coaquira Huanca",
+        "type": "PERSON"
+      },
+      {
+        "start": 129,
+        "end": 139,
+        "text": "17/11/1984",
+        "type": "DATE_OF_BIRTH"
+      },
+      {
+        "start": 148,
+        "end": 164,
+        "text": "756.4127.3390.58",
+        "type": "SOCIAL_SECURITY_NUMBER"
+      },
+      {
+        "start": 179,
+        "end": 186,
+        "text": "peruana",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 209,
+        "end": 224,
+        "text": "Bernstrasse 141",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 226,
+        "end": 230,
+        "text": "3627",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 231,
+        "end": 239,
+        "text": "Heimberg",
+        "type": "CITY"
+      },
+      {
+        "start": 250,
+        "end": 263,
+        "text": "079 615 22 07",
+        "type": "PHONE"
+      },
+      {
+        "start": 283,
+        "end": 310,
+        "text": "Reinigungsteam Aare-Thun AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 312,
+        "end": 316,
+        "text": "Thun",
+        "type": "CITY"
+      },
+      {
+        "start": 359,
+        "end": 378,
+        "text": "clínica Schlossberg",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 394,
+        "end": 404,
+        "text": "01/04/2021",
+        "type": "DATE"
+      },
+      {
+        "start": 407,
+        "end": 417,
+        "text": "30/06/2025",
+        "type": "DATE"
+      },
+      {
+        "start": 440,
+        "end": 451,
+        "text": "CHF 3.712,–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 539,
+        "end": 547,
+        "text": "RAV Thun",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 557,
+        "end": 567,
+        "text": "02/07/2025",
+        "type": "DATE"
+      },
+      {
+        "start": 591,
+        "end": 613,
+        "text": "Unia Arbeitslosenkasse",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 632,
+        "end": 658,
+        "text": "CH67 0079 0016 2245 8813 0",
+        "type": "IBAN"
+      }
+    ]
+  ]
+}

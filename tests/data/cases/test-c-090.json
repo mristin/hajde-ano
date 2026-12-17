@@ -1,0 +1,53 @@
+{
+  "name": "test-c-090",
+  "description": "Overtime unpaid for three months and threat with the migration office, Gastro, Emmen, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "WhatsApp an die Gewerkschaft, 07:12: buenos dias, soy Yudelka, trabajo en el Grill-Haus Sultan en Emmen. el jefe no paga 3 meses las horas extras y dice que si reclamo llama a migración. ich spreche wenig deutsch. por favor llamar 078 300 61 29"
+  ],
+  "expected": [
+    {
+      "text": "Yudelka",
+      "type": "PERSON"
+    },
+    {
+      "text": "Grill-Haus Sultan",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Emmen",
+      "type": "CITY"
+    },
+    {
+      "text": "078 300 61 29",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 54,
+        "end": 61,
+        "text": "Yudelka",
+        "type": "PERSON"
+      },
+      {
+        "start": 77,
+        "end": 94,
+        "text": "Grill-Haus Sultan",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 98,
+        "end": 103,
+        "text": "Emmen",
+        "type": "CITY"
+      },
+      {
+        "start": 231,
+        "end": 244,
+        "text": "078 300 61 29",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

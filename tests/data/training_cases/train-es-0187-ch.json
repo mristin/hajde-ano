@@ -1,0 +1,83 @@
+{
+  "name": "train-es-0187-ch",
+  "description": "Short e-mail from a dispatcher offering a room against unpaid overtime, Spanish, Logistik. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "De: d.marbach@trans-emmental.ch\nPara: Yoel Castaneda\nFecha: 10.10.2024\n\nYoel, las horas extra de septiembre no te las podemos pagar ahora. Como compensación puedes quedarte gratis en la habitación de encima del garaje en Burgdorf hasta finales de noviembre. Si te parece bien, firma el papel que te dejé en la cabina.\nDaniel Marbach, Trans-Emmental Kurier AG"
+  ],
+  "expected": [
+    {
+      "text": "d.marbach@trans-emmental.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "Yoel Castaneda",
+      "type": "PERSON"
+    },
+    {
+      "text": "10.10.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Yoel",
+      "type": "PERSON"
+    },
+    {
+      "text": "Burgdorf",
+      "type": "CITY"
+    },
+    {
+      "text": "Daniel Marbach",
+      "type": "PERSON"
+    },
+    {
+      "text": "Trans-Emmental Kurier AG",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 4,
+        "end": 31,
+        "text": "d.marbach@trans-emmental.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 38,
+        "end": 52,
+        "text": "Yoel Castaneda",
+        "type": "PERSON"
+      },
+      {
+        "start": 60,
+        "end": 70,
+        "text": "10.10.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 72,
+        "end": 76,
+        "text": "Yoel",
+        "type": "PERSON"
+      },
+      {
+        "start": 221,
+        "end": 229,
+        "text": "Burgdorf",
+        "type": "CITY"
+      },
+      {
+        "start": 318,
+        "end": 332,
+        "text": "Daniel Marbach",
+        "type": "PERSON"
+      },
+      {
+        "start": 334,
+        "end": 358,
+        "text": "Trans-Emmental Kurier AG",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

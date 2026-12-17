@@ -1,0 +1,169 @@
+{
+  "name": "test-es-474",
+  "description": "Letter from labour court clerk to a worker about advance on costs and interpreter, logistics, Spanish translation. Written by hand, all data is fictional.",
+  "documents": [
+    "Tribunale del lavoro, Pretura di Lugano\nVia Bossi 3, 6900 Lugano\n\nIncarto LA.2025.58\n\nLugano, 19 de febrero de 2025\n\nSr. Raúl Antonio Mejía Castellón\nVia Cantonale 14\n6815 Melide\n\nEstimado señor:\n\nEn el procedimiento contra Ticino Express Logistica SA le informamos de que, por tratarse de un litigio laboral con valor inferior a CHF 30'000.–, no se cobra anticipo de costas.\n\nUsted solicitó intérprete de español para la audiencia del 18.03.2025. La solicitud se acepta. El intérprete designado es el Sr. Ignacio Barrenechea.\n\nLe recordamos que debe presentar los documentos probatorios a más tardar diez días antes de la audiencia.\n\nLa cancelliera\nM. Fontana"
+  ],
+  "expected": [
+    {
+      "text": "Pretura di Lugano",
+      "type": "COURT"
+    },
+    {
+      "text": "Via Bossi 3",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "6900",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Lugano",
+      "type": "CITY"
+    },
+    {
+      "text": "LA.2025.58",
+      "type": "CASE_NUMBER"
+    },
+    {
+      "text": "19 de febrero de 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Raúl Antonio Mejía Castellón",
+      "type": "PERSON"
+    },
+    {
+      "text": "Via Cantonale 14",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "6815",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Melide",
+      "type": "CITY"
+    },
+    {
+      "text": "Ticino Express Logistica SA",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "CHF 30'000.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "18.03.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Ignacio Barrenechea",
+      "type": "PERSON"
+    },
+    {
+      "text": "M. Fontana",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 22,
+        "end": 39,
+        "text": "Pretura di Lugano",
+        "type": "COURT"
+      },
+      {
+        "start": 40,
+        "end": 51,
+        "text": "Via Bossi 3",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 53,
+        "end": 57,
+        "text": "6900",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 58,
+        "end": 64,
+        "text": "Lugano",
+        "type": "CITY"
+      },
+      {
+        "start": 74,
+        "end": 84,
+        "text": "LA.2025.58",
+        "type": "CASE_NUMBER"
+      },
+      {
+        "start": 86,
+        "end": 92,
+        "text": "Lugano",
+        "type": "CITY"
+      },
+      {
+        "start": 94,
+        "end": 115,
+        "text": "19 de febrero de 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 121,
+        "end": 149,
+        "text": "Raúl Antonio Mejía Castellón",
+        "type": "PERSON"
+      },
+      {
+        "start": 150,
+        "end": 166,
+        "text": "Via Cantonale 14",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 167,
+        "end": 171,
+        "text": "6815",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 172,
+        "end": 178,
+        "text": "Melide",
+        "type": "CITY"
+      },
+      {
+        "start": 224,
+        "end": 251,
+        "text": "Ticino Express Logistica SA",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 330,
+        "end": 342,
+        "text": "CHF 30'000.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 436,
+        "end": 446,
+        "text": "18.03.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 506,
+        "end": 525,
+        "text": "Ignacio Barrenechea",
+        "type": "PERSON"
+      },
+      {
+        "start": 650,
+        "end": 660,
+        "text": "M. Fontana",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

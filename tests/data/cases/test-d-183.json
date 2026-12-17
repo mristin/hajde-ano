@@ -1,0 +1,63 @@
+{
+  "name": "test-d-183",
+  "description": "Unused holiday days not paid out at the end of the summer season, Gastro, Zermatt. Written by hand, all data is fictional.",
+  "documents": [
+    "Frau Viviane Teles Bezerra, Commis de cuisine im Hotel Gornergrat-Blick in Zermatt, hat am Ende der Sommersaison (30.9.2026) ihr Ferienguthaben von 11 Tagen nicht ausbezahlt bekommen. Der Küchenchef, Herr Erich Aufdenblatten, meint, sie habe die Ferien ‚in den ruhigen Wochen sowieso gehabt‘."
+  ],
+  "expected": [
+    {
+      "text": "Viviane Teles Bezerra",
+      "type": "PERSON"
+    },
+    {
+      "text": "Hotel Gornergrat-Blick",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Zermatt",
+      "type": "CITY"
+    },
+    {
+      "text": "30.9.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Erich Aufdenblatten",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 5,
+        "end": 26,
+        "text": "Viviane Teles Bezerra",
+        "type": "PERSON"
+      },
+      {
+        "start": 49,
+        "end": 71,
+        "text": "Hotel Gornergrat-Blick",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 75,
+        "end": 82,
+        "text": "Zermatt",
+        "type": "CITY"
+      },
+      {
+        "start": 114,
+        "end": 123,
+        "text": "30.9.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 205,
+        "end": 224,
+        "text": "Erich Aufdenblatten",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "name": "train-h-045",
+  "description": "Chat of an end-of-tenancy cleaner paid per flat, complaining about piece rate and re-cleaning without pay, Reinigung. Written by hand, all data is fictional.",
+  "documents": [
+    "Florin: Chef, Wohnung Rychenbergstrasse fertig, 9 Stunden mit Backofen und Storen\nBoss Lukas: super. wie immer 280 pauschal\nFlorin: 9 Stunden für 280 ist 31 pro Stunde, aber ich zahle Benzin und Mittel selbst\nBoss Lukas: so ist Akkord. Und Verwaltung hat reklamiert wegen Badewanne in Wülflingen letzte Woche, musst morgen gratis nachputzen\nFlorin: gratis? das war nicht mein Fehler, Mieter hat noch gebadet nach Abgabe 😤\nBoss Lukas: dann halt keine Wohnungen mehr nächste Monat. Du weisst, viele wollen Arbeit bei Glimmerhaus Endreinigung"
+  ],
+  "expected": [
+    {
+      "text": "Florin",
+      "type": "PERSON"
+    },
+    {
+      "text": "Rychenbergstrasse",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "Lukas",
+      "type": "PERSON"
+    },
+    {
+      "text": "Wülflingen",
+      "type": "CITY"
+    },
+    {
+      "text": "Glimmerhaus Endreinigung",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 6,
+        "text": "Florin",
+        "type": "PERSON"
+      },
+      {
+        "start": 22,
+        "end": 39,
+        "text": "Rychenbergstrasse",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 87,
+        "end": 92,
+        "text": "Lukas",
+        "type": "PERSON"
+      },
+      {
+        "start": 124,
+        "end": 130,
+        "text": "Florin",
+        "type": "PERSON"
+      },
+      {
+        "start": 214,
+        "end": 219,
+        "text": "Lukas",
+        "type": "PERSON"
+      },
+      {
+        "start": 285,
+        "end": 295,
+        "text": "Wülflingen",
+        "type": "CITY"
+      },
+      {
+        "start": 341,
+        "end": 347,
+        "text": "Florin",
+        "type": "PERSON"
+      },
+      {
+        "start": 427,
+        "end": 432,
+        "text": "Lukas",
+        "type": "PERSON"
+      },
+      {
+        "start": 515,
+        "end": 539,
+        "text": "Glimmerhaus Endreinigung",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

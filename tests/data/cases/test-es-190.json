@@ -1,0 +1,123 @@
+{
+  "name": "test-es-190",
+  "description": "HR e-mail in Spanish announcing renovation and higher rents in a staff house, hotel, Gastro, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Asunto: Renovación de la casa del personal – nuevos alquileres\n\nEstimados colaboradores de habla hispana:\n\nComo saben, la casa del personal en Schulhausstrasse 11, 3823 Wengen, será renovada entre el 1 de abril y el 15 de junio de 2025. Después de la renovación, el alquiler de una habitación individual pasará de CHF 480.– a CHF 620.– por mes.\n\nLes recordamos que todo aumento debe comunicarse con el formulario oficial; lo recibirán por correo certificado. Quien no esté de acuerdo puede impugnarlo.\n\nPara preguntas: Sra. Tanja Inäbnit, RR. HH., tel. 033 856 72 40, t.inaebnit@moenchsblick-lodge.ch\n\nSaludos cordiales\nDirección del Hotel Mönchsblick-Lodge"
+  ],
+  "expected": [
+    {
+      "text": "Schulhausstrasse 11",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "3823",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Wengen",
+      "type": "CITY"
+    },
+    {
+      "text": "1 de abril",
+      "type": "DATE"
+    },
+    {
+      "text": "15 de junio de 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 480.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 620.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Tanja Inäbnit",
+      "type": "PERSON"
+    },
+    {
+      "text": "033 856 72 40",
+      "type": "PHONE"
+    },
+    {
+      "text": "t.inaebnit@moenchsblick-lodge.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "Hotel Mönchsblick-Lodge",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 143,
+        "end": 162,
+        "text": "Schulhausstrasse 11",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 164,
+        "end": 168,
+        "text": "3823",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 169,
+        "end": 175,
+        "text": "Wengen",
+        "type": "CITY"
+      },
+      {
+        "start": 200,
+        "end": 210,
+        "text": "1 de abril",
+        "type": "DATE"
+      },
+      {
+        "start": 216,
+        "end": 235,
+        "text": "15 de junio de 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 314,
+        "end": 323,
+        "text": "CHF 480.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 326,
+        "end": 335,
+        "text": "CHF 620.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 524,
+        "end": 537,
+        "text": "Tanja Inäbnit",
+        "type": "PERSON"
+      },
+      {
+        "start": 553,
+        "end": 566,
+        "text": "033 856 72 40",
+        "type": "PHONE"
+      },
+      {
+        "start": 568,
+        "end": 600,
+        "text": "t.inaebnit@moenchsblick-lodge.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 634,
+        "end": 657,
+        "text": "Hotel Mönchsblick-Lodge",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

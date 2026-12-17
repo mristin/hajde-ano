@@ -1,0 +1,232 @@
+{
+  "name": "test-es-203",
+  "description": "Letter to logistics employer claiming Krankentaggeld after back injury, two documents with reply, Logistik, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Asunto: Reclamación de indemnización diaria por enfermedad – Sr. Álvaro Ruiz Peñalosa\n\nCarga Rápida Mittelland AG\nAtt. Sra. Bettina Grossenbacher, Recursos Humanos\nIndustriestrasse 88\n4614 Hägendorf\n\nOlten, 21 de octubre de 2024\n\nEstimada Sra. Grossenbacher:\n\nEl Sr. Álvaro Ruiz Peñalosa, preparador de pedidos en su almacén desde el 3 de abril de 2021, está de baja por una hernia discal desde el 2 de septiembre de 2024. Su contrato prevé un seguro colectivo de indemnización diaria (Krankentaggeld) del 80 % a partir del día 31. Sin embargo, en la nómina de octubre solo figuran CHF 640.– en lugar de los CHF 3'412.80 que le corresponden.\n\nLe rogamos regularizar la situación antes del 4 de noviembre de 2024.\n\nAtentamente,\nRamiro Etxeberria\nSyna Solothurn-Olten",
+    "Sehr geehrter Herr Etxeberria\n\nDie Taggeldversicherung Pilatus Kollektiv AG hat den Fall erst am 15.10.2024 erhalten, weil Herr Ruiz das Arztzeugnis zu spät abgegeben hat. Die Nachzahlung erfolgt mit dem Novemberlohn.\n\nFreundliche Grüsse\nB. Grossenbacher"
+  ],
+  "expected": [
+    {
+      "text": "Álvaro Ruiz Peñalosa",
+      "type": "PERSON"
+    },
+    {
+      "text": "Carga Rápida Mittelland AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Bettina Grossenbacher",
+      "type": "PERSON"
+    },
+    {
+      "text": "Industriestrasse 88",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "4614",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Hägendorf",
+      "type": "CITY"
+    },
+    {
+      "text": "Olten",
+      "type": "CITY"
+    },
+    {
+      "text": "21 de octubre de 2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Grossenbacher",
+      "type": "PERSON"
+    },
+    {
+      "text": "3 de abril de 2021",
+      "type": "DATE"
+    },
+    {
+      "text": "2 de septiembre de 2024",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 640.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 3'412.80",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "4 de noviembre de 2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Ramiro Etxeberria",
+      "type": "PERSON"
+    },
+    {
+      "text": "Syna Solothurn-Olten",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Etxeberria",
+      "type": "PERSON"
+    },
+    {
+      "text": "Pilatus Kollektiv AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "15.10.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Ruiz",
+      "type": "PERSON"
+    },
+    {
+      "text": "B. Grossenbacher",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 65,
+        "end": 85,
+        "text": "Álvaro Ruiz Peñalosa",
+        "type": "PERSON"
+      },
+      {
+        "start": 87,
+        "end": 113,
+        "text": "Carga Rápida Mittelland AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 124,
+        "end": 145,
+        "text": "Bettina Grossenbacher",
+        "type": "PERSON"
+      },
+      {
+        "start": 164,
+        "end": 183,
+        "text": "Industriestrasse 88",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 184,
+        "end": 188,
+        "text": "4614",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 189,
+        "end": 198,
+        "text": "Hägendorf",
+        "type": "CITY"
+      },
+      {
+        "start": 200,
+        "end": 205,
+        "text": "Olten",
+        "type": "CITY"
+      },
+      {
+        "start": 207,
+        "end": 228,
+        "text": "21 de octubre de 2024",
+        "type": "DATE"
+      },
+      {
+        "start": 244,
+        "end": 257,
+        "text": "Grossenbacher",
+        "type": "PERSON"
+      },
+      {
+        "start": 267,
+        "end": 287,
+        "text": "Álvaro Ruiz Peñalosa",
+        "type": "PERSON"
+      },
+      {
+        "start": 334,
+        "end": 352,
+        "text": "3 de abril de 2021",
+        "type": "DATE"
+      },
+      {
+        "start": 398,
+        "end": 421,
+        "text": "2 de septiembre de 2024",
+        "type": "DATE"
+      },
+      {
+        "start": 582,
+        "end": 591,
+        "text": "CHF 640.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 608,
+        "end": 620,
+        "text": "CHF 3'412.80",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 689,
+        "end": 711,
+        "text": "4 de noviembre de 2024",
+        "type": "DATE"
+      },
+      {
+        "start": 727,
+        "end": 744,
+        "text": "Ramiro Etxeberria",
+        "type": "PERSON"
+      },
+      {
+        "start": 745,
+        "end": 765,
+        "text": "Syna Solothurn-Olten",
+        "type": "ORGANIZATION"
+      }
+    ],
+    [
+      {
+        "start": 19,
+        "end": 29,
+        "text": "Etxeberria",
+        "type": "PERSON"
+      },
+      {
+        "start": 55,
+        "end": 75,
+        "text": "Pilatus Kollektiv AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 97,
+        "end": 107,
+        "text": "15.10.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 128,
+        "end": 132,
+        "text": "Ruiz",
+        "type": "PERSON"
+      },
+      {
+        "start": 238,
+        "end": 254,
+        "text": "B. Grossenbacher",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

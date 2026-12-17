@@ -1,0 +1,85 @@
+{
+  "name": "train-en-0629",
+  "description": "SMS between moving crew members about a damaged sofa deducted from pay, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "Nuno: Marcel says we pay the sofa from the Zollikon job, 600 each 😡\nAdebayo: what?? the customer even said it was already broken\nNuno: he will take it from the salary on 25.10.\nAdebayo: i call Unia tomorrow"
+  ],
+  "expected": [
+    {
+      "text": "Nuno",
+      "type": "PERSON"
+    },
+    {
+      "text": "Marcel",
+      "type": "PERSON"
+    },
+    {
+      "text": "Zollikon",
+      "type": "CITY"
+    },
+    {
+      "text": "Adebayo",
+      "type": "PERSON"
+    },
+    {
+      "text": "25.10.",
+      "type": "DATE"
+    },
+    {
+      "text": "Unia",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 4,
+        "text": "Nuno",
+        "type": "PERSON"
+      },
+      {
+        "start": 6,
+        "end": 12,
+        "text": "Marcel",
+        "type": "PERSON"
+      },
+      {
+        "start": 43,
+        "end": 51,
+        "text": "Zollikon",
+        "type": "CITY"
+      },
+      {
+        "start": 68,
+        "end": 75,
+        "text": "Adebayo",
+        "type": "PERSON"
+      },
+      {
+        "start": 129,
+        "end": 133,
+        "text": "Nuno",
+        "type": "PERSON"
+      },
+      {
+        "start": 170,
+        "end": 176,
+        "text": "25.10.",
+        "type": "DATE"
+      },
+      {
+        "start": 177,
+        "end": 184,
+        "text": "Adebayo",
+        "type": "PERSON"
+      },
+      {
+        "start": 193,
+        "end": 197,
+        "text": "Unia",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

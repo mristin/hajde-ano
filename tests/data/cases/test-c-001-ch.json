@@ -1,0 +1,314 @@
+{
+  "name": "test-c-001-ch",
+  "description": "Inflated staff room deduction for an overcrowded room, Gastro, Engelberg. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "[03.02.25, 21:14] Yeison: buenas noches herr odermatt, ich habe lohnzettel januar gesehen. wieder abzug 650 fr für zimmer. aber wir sind 3 personen in das zimmer, das ist nicht korrekt\n[03.02.25, 21:40] Reto Odermatt: Yeison, das steht so im Vertrag. Personalzimmer Fr. 650.– pro Monat inkl. Strom und Wäsche. Wenn es dir nicht passt, weisst du wo die Tür ist.\n[03.02.25, 21:43] Yeison: im vertrag steht einzelzimmer!! jetzt schlafen Wilmer und der portugiese auch dort, ich habe foto\n[03.02.25, 22:05] Reto Odermatt: Morgen 9 Uhr im Büro. Nicht per WhatsApp.\n[04.02.25, 07:58] Yeison: ok. ich komme mit meine prima Daniela für übersetzen",
+    "Beratungsnotiz Unia Zentralschweiz, Sekretariat Luzern, 6.2.2025\nRatsuchender: Yeison Arbelaez Quintero, kolumbianischer Staatsangehöriger, Saisonnier mit Bewilligung L, Küchenhilfe im Hotel Titlisblick in Engelberg. Betreiberin ist die Titlisblick Hotelbetriebs AG. Einsatz seit 1. Dezember 2024, befristet bis 21. April 2025.\nLaut Arbeitsvertrag Einzelzimmer, effektiv seit Mitte Januar zu dritt auf ca. 14 m². Abzug für Kost und Logis zusammen CHF 1'240.– pro Monat, davon Zimmer Fr. 650.–. Für ein Mehrbettzimmer ist das nach L-GAV klar zu hoch. Gespräch mit Herrn Odermatt (Direktor) hat nichts gebracht, er droht mit Kündigung.\nNächster Schritt: schriftliche Rückforderung der Differenz für Dezember 2024 bis Februar 2025, Kopie an das Arbeitsinspektorat Obwalden. Klient bringt Fotos und Lohnabrechnungen nächste Woche."
+  ],
+  "expected": [
+    {
+      "text": "03.02.25",
+      "type": "DATE"
+    },
+    {
+      "text": "04.02.25",
+      "type": "DATE"
+    },
+    {
+      "text": "Yeison",
+      "type": "PERSON"
+    },
+    {
+      "text": "odermatt",
+      "type": "PERSON"
+    },
+    {
+      "text": "650 fr",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Reto Odermatt",
+      "type": "PERSON"
+    },
+    {
+      "text": "Fr. 650.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Wilmer",
+      "type": "PERSON"
+    },
+    {
+      "text": "portugiese",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Daniela",
+      "type": "PERSON"
+    },
+    {
+      "text": "Unia Zentralschweiz",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Luzern",
+      "type": "CITY"
+    },
+    {
+      "text": "6.2.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Yeison Arbelaez Quintero",
+      "type": "PERSON"
+    },
+    {
+      "text": "kolumbianischer",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Hotel Titlisblick",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Engelberg",
+      "type": "CITY"
+    },
+    {
+      "text": "Titlisblick Hotelbetriebs AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "1. Dezember 2024",
+      "type": "DATE"
+    },
+    {
+      "text": "21. April 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 1'240.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Odermatt",
+      "type": "PERSON"
+    },
+    {
+      "text": "Dezember 2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Februar 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Arbeitsinspektorat Obwalden",
+      "type": "GOVERNMENT_AGENCY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 1,
+        "end": 9,
+        "text": "03.02.25",
+        "type": "DATE"
+      },
+      {
+        "start": 18,
+        "end": 24,
+        "text": "Yeison",
+        "type": "PERSON"
+      },
+      {
+        "start": 45,
+        "end": 53,
+        "text": "odermatt",
+        "type": "PERSON"
+      },
+      {
+        "start": 104,
+        "end": 110,
+        "text": "650 fr",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 186,
+        "end": 194,
+        "text": "03.02.25",
+        "type": "DATE"
+      },
+      {
+        "start": 203,
+        "end": 216,
+        "text": "Reto Odermatt",
+        "type": "PERSON"
+      },
+      {
+        "start": 218,
+        "end": 224,
+        "text": "Yeison",
+        "type": "PERSON"
+      },
+      {
+        "start": 266,
+        "end": 275,
+        "text": "Fr. 650.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 362,
+        "end": 370,
+        "text": "03.02.25",
+        "type": "DATE"
+      },
+      {
+        "start": 379,
+        "end": 385,
+        "text": "Yeison",
+        "type": "PERSON"
+      },
+      {
+        "start": 434,
+        "end": 440,
+        "text": "Wilmer",
+        "type": "PERSON"
+      },
+      {
+        "start": 449,
+        "end": 459,
+        "text": "portugiese",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 486,
+        "end": 494,
+        "text": "03.02.25",
+        "type": "DATE"
+      },
+      {
+        "start": 503,
+        "end": 516,
+        "text": "Reto Odermatt",
+        "type": "PERSON"
+      },
+      {
+        "start": 561,
+        "end": 569,
+        "text": "04.02.25",
+        "type": "DATE"
+      },
+      {
+        "start": 578,
+        "end": 584,
+        "text": "Yeison",
+        "type": "PERSON"
+      },
+      {
+        "start": 616,
+        "end": 623,
+        "text": "Daniela",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 15,
+        "end": 34,
+        "text": "Unia Zentralschweiz",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 48,
+        "end": 54,
+        "text": "Luzern",
+        "type": "CITY"
+      },
+      {
+        "start": 56,
+        "end": 64,
+        "text": "6.2.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 79,
+        "end": 103,
+        "text": "Yeison Arbelaez Quintero",
+        "type": "PERSON"
+      },
+      {
+        "start": 105,
+        "end": 120,
+        "text": "kolumbianischer",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 185,
+        "end": 202,
+        "text": "Hotel Titlisblick",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 206,
+        "end": 215,
+        "text": "Engelberg",
+        "type": "CITY"
+      },
+      {
+        "start": 237,
+        "end": 265,
+        "text": "Titlisblick Hotelbetriebs AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 280,
+        "end": 296,
+        "text": "1. Dezember 2024",
+        "type": "DATE"
+      },
+      {
+        "start": 312,
+        "end": 326,
+        "text": "21. April 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 447,
+        "end": 458,
+        "text": "CHF 1'240.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 483,
+        "end": 492,
+        "text": "Fr. 650.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 569,
+        "end": 577,
+        "text": "Odermatt",
+        "type": "PERSON"
+      },
+      {
+        "start": 697,
+        "end": 710,
+        "text": "Dezember 2024",
+        "type": "DATE"
+      },
+      {
+        "start": 715,
+        "end": 727,
+        "text": "Februar 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 742,
+        "end": 769,
+        "text": "Arbeitsinspektorat Obwalden",
+        "type": "GOVERNMENT_AGENCY"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "name": "train-es-0896",
+  "description": "Short SMS of a ski rental worker asking about an unpaid last wage, ski resort, Spanish with mistakes. Written by hand, all data is fictional.",
+  "documents": [
+    "hola soy maite echeverria de la tienda de esquis Alpenrent Davos, el patron no me pago el ultimo sueldo de marzo son como 2900 francos, me dijo q despues de pascua, ya es 2 de mayo. q hago?? mi num 076 318 05 47"
+  ],
+  "expected": [
+    {
+      "text": "maite echeverria",
+      "type": "PERSON"
+    },
+    {
+      "text": "Alpenrent Davos",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "2900 francos",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "2 de mayo",
+      "type": "DATE"
+    },
+    {
+      "text": "076 318 05 47",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 9,
+        "end": 25,
+        "text": "maite echeverria",
+        "type": "PERSON"
+      },
+      {
+        "start": 49,
+        "end": 64,
+        "text": "Alpenrent Davos",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 122,
+        "end": 134,
+        "text": "2900 francos",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 171,
+        "end": 180,
+        "text": "2 de mayo",
+        "type": "DATE"
+      },
+      {
+        "start": 198,
+        "end": 211,
+        "text": "076 318 05 47",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

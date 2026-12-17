@@ -1,0 +1,197 @@
+{
+  "name": "train-n-103",
+  "description": "WhatsApp chat of a warehouse worker whose cash deposit for a company room is withheld, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "[07.10.25, 19:42] Dawit: hallo frau kuster, chef von Rheintal Cargo sagt ich bekomme kaution nicht zurück\n[07.10.25, 19:43] Dawit: er sagt matratze kaputt und schlüssel fehlt\n[07.10.25, 19:50] Ruth Kuster: Hallo Dawit. Wie viel Kaution hast du bezahlt?\n[07.10.25, 19:52] Dawit: 900 franken bar, ich habe quittung\n[07.10.25, 19:52] Dawit: schlüssel habe ich gegeben an herr Oberholzer am 30.9.\n[07.10.25, 19:55] Ruth Kuster: Gut. Bring die Quittung am Donnerstag ins Büro in Buchs. Hat jemand gesehen, wie du den Schlüssel abgegeben hast?\n[07.10.25, 19:58] Dawit: ja mein kollege Filmon Gebrehiwet\n[07.10.25, 19:58] Dawit: matratze war schon alt wo ich kam"
+  ],
+  "expected": [
+    {
+      "text": "07.10.25",
+      "type": "DATE"
+    },
+    {
+      "text": "Dawit",
+      "type": "PERSON"
+    },
+    {
+      "text": "kuster",
+      "type": "PERSON"
+    },
+    {
+      "text": "Rheintal Cargo",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Ruth Kuster",
+      "type": "PERSON"
+    },
+    {
+      "text": "900 franken",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Oberholzer",
+      "type": "PERSON"
+    },
+    {
+      "text": "30.9.",
+      "type": "DATE"
+    },
+    {
+      "text": "Buchs",
+      "type": "CITY"
+    },
+    {
+      "text": "Filmon Gebrehiwet",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 1,
+        "end": 9,
+        "text": "07.10.25",
+        "type": "DATE"
+      },
+      {
+        "start": 18,
+        "end": 23,
+        "text": "Dawit",
+        "type": "PERSON"
+      },
+      {
+        "start": 36,
+        "end": 42,
+        "text": "kuster",
+        "type": "PERSON"
+      },
+      {
+        "start": 53,
+        "end": 67,
+        "text": "Rheintal Cargo",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 107,
+        "end": 115,
+        "text": "07.10.25",
+        "type": "DATE"
+      },
+      {
+        "start": 124,
+        "end": 129,
+        "text": "Dawit",
+        "type": "PERSON"
+      },
+      {
+        "start": 176,
+        "end": 184,
+        "text": "07.10.25",
+        "type": "DATE"
+      },
+      {
+        "start": 193,
+        "end": 204,
+        "text": "Ruth Kuster",
+        "type": "PERSON"
+      },
+      {
+        "start": 212,
+        "end": 217,
+        "text": "Dawit",
+        "type": "PERSON"
+      },
+      {
+        "start": 254,
+        "end": 262,
+        "text": "07.10.25",
+        "type": "DATE"
+      },
+      {
+        "start": 271,
+        "end": 276,
+        "text": "Dawit",
+        "type": "PERSON"
+      },
+      {
+        "start": 278,
+        "end": 289,
+        "text": "900 franken",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 314,
+        "end": 322,
+        "text": "07.10.25",
+        "type": "DATE"
+      },
+      {
+        "start": 331,
+        "end": 336,
+        "text": "Dawit",
+        "type": "PERSON"
+      },
+      {
+        "start": 373,
+        "end": 383,
+        "text": "Oberholzer",
+        "type": "PERSON"
+      },
+      {
+        "start": 387,
+        "end": 392,
+        "text": "30.9.",
+        "type": "DATE"
+      },
+      {
+        "start": 394,
+        "end": 402,
+        "text": "07.10.25",
+        "type": "DATE"
+      },
+      {
+        "start": 411,
+        "end": 422,
+        "text": "Ruth Kuster",
+        "type": "PERSON"
+      },
+      {
+        "start": 474,
+        "end": 479,
+        "text": "Buchs",
+        "type": "CITY"
+      },
+      {
+        "start": 539,
+        "end": 547,
+        "text": "07.10.25",
+        "type": "DATE"
+      },
+      {
+        "start": 556,
+        "end": 561,
+        "text": "Dawit",
+        "type": "PERSON"
+      },
+      {
+        "start": 579,
+        "end": 596,
+        "text": "Filmon Gebrehiwet",
+        "type": "PERSON"
+      },
+      {
+        "start": 598,
+        "end": 606,
+        "text": "07.10.25",
+        "type": "DATE"
+      },
+      {
+        "start": 615,
+        "end": 620,
+        "text": "Dawit",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

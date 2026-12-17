@@ -1,0 +1,113 @@
+{
+  "name": "train-es-0826-ch",
+  "description": "Cleaner for elderly couple at home, couple moves to care home, last wages unpaid, short Spanish e-mail. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "Hola Sr. Tschopp,\n\nsoy Ivan Duenas, el que hacía la limpieza y las compras para el matrimonio Kunz en Liestal, Rheinstrasse 52. Desde que ellos entraron al Alterszentrum am Weiher el 1 de diciembre, nadie me pagó noviembre (16 horas x 32 francos = 512 francos). El hijo no contesta. ¿Puedo pedirlo por escrito? Mi teléfono es 076 590 48 21.\n\nSaludos"
+  ],
+  "expected": [
+    {
+      "text": "Tschopp",
+      "type": "PERSON"
+    },
+    {
+      "text": "Ivan Duenas",
+      "type": "PERSON"
+    },
+    {
+      "text": "Liestal",
+      "type": "CITY"
+    },
+    {
+      "text": "Rheinstrasse 52",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "Alterszentrum am Weiher",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "1 de diciembre",
+      "type": "DATE"
+    },
+    {
+      "text": "32 francos",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "512 francos",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Kunz",
+      "type": "FAMILY"
+    },
+    {
+      "text": "076 590 48 21",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 9,
+        "end": 16,
+        "text": "Tschopp",
+        "type": "PERSON"
+      },
+      {
+        "start": 23,
+        "end": 34,
+        "text": "Ivan Duenas",
+        "type": "PERSON"
+      },
+      {
+        "start": 94,
+        "end": 98,
+        "text": "Kunz",
+        "type": "FAMILY"
+      },
+      {
+        "start": 102,
+        "end": 109,
+        "text": "Liestal",
+        "type": "CITY"
+      },
+      {
+        "start": 111,
+        "end": 126,
+        "text": "Rheinstrasse 52",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 156,
+        "end": 179,
+        "text": "Alterszentrum am Weiher",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 183,
+        "end": 197,
+        "text": "1 de diciembre",
+        "type": "DATE"
+      },
+      {
+        "start": 235,
+        "end": 245,
+        "text": "32 francos",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 248,
+        "end": 259,
+        "text": "512 francos",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 326,
+        "end": 339,
+        "text": "076 590 48 21",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

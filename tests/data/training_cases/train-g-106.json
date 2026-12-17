@@ -1,0 +1,53 @@
+{
+  "name": "train-g-106",
+  "description": "Short SMS from a removal helper to a union secretary, French, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "Bjr Mme Chappuis, c'est Wanderlei. Le patron de Démén'Express Chablais veut que je signe démission pour toucher la paie de octobre. Je signe pas ?? Il m'attend demain 8h à Vevey. merci"
+  ],
+  "expected": [
+    {
+      "text": "Chappuis",
+      "type": "PERSON"
+    },
+    {
+      "text": "Wanderlei",
+      "type": "PERSON"
+    },
+    {
+      "text": "Démén'Express Chablais",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Vevey",
+      "type": "CITY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 8,
+        "end": 16,
+        "text": "Chappuis",
+        "type": "PERSON"
+      },
+      {
+        "start": 24,
+        "end": 33,
+        "text": "Wanderlei",
+        "type": "PERSON"
+      },
+      {
+        "start": 48,
+        "end": 70,
+        "text": "Démén'Express Chablais",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 172,
+        "end": 177,
+        "text": "Vevey",
+        "type": "CITY"
+      }
+    ]
+  ]
+}

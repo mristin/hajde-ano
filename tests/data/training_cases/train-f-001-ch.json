@@ -1,0 +1,195 @@
+{
+  "name": "train-f-001-ch",
+  "description": "WhatsApp chat between kebab shop worker and owner about missing wages, Winterthur, Gastro. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "[03.11.24, 21:14] Rezan: Salam Mehmet abi, lohn oktober ist noch nicht da. Ich muss miete bezahlen\n[03.11.24, 21:40] Mehmet Kilinçarslan: morgen kommt. bank problem\n[06.11.24, 08:02] Rezan: immer noch nix. Du sagst jede monat morgen\n[06.11.24, 08:05] Rezan: Ich habe 212 stunden gearbeitet, du gibst mir nur 3200 bar und sagst rest später\n[06.11.24, 11:31] Mehmet Kilinçarslan: rezan ich hab dir 500 vorschuss gegeben am 15.10. vergiss nicht\n[06.11.24, 11:33] Rezan: das war Fr. 300 nicht 500!!\n[06.11.24, 11:34] Mehmet Kilinçarslan: komm heute in laden Steinberggasse, wir reden. Nicht mit gewerkschaft drohen\n[06.11.24, 11:50] Rezan: Ich war schon bei Unia. Termin am 12.11."
+  ],
+  "expected": [
+    {
+      "text": "03.11.24",
+      "type": "DATE"
+    },
+    {
+      "text": "Rezan",
+      "type": "PERSON"
+    },
+    {
+      "text": "rezan",
+      "type": "PERSON"
+    },
+    {
+      "text": "Mehmet",
+      "type": "PERSON"
+    },
+    {
+      "text": "Mehmet Kilinçarslan",
+      "type": "PERSON"
+    },
+    {
+      "text": "06.11.24",
+      "type": "DATE"
+    },
+    {
+      "text": "15.10.",
+      "type": "DATE"
+    },
+    {
+      "text": "Fr. 300",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Steinberggasse",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "Unia",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "12.11.",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 1,
+        "end": 9,
+        "text": "03.11.24",
+        "type": "DATE"
+      },
+      {
+        "start": 18,
+        "end": 23,
+        "text": "Rezan",
+        "type": "PERSON"
+      },
+      {
+        "start": 31,
+        "end": 37,
+        "text": "Mehmet",
+        "type": "PERSON"
+      },
+      {
+        "start": 100,
+        "end": 108,
+        "text": "03.11.24",
+        "type": "DATE"
+      },
+      {
+        "start": 117,
+        "end": 136,
+        "text": "Mehmet Kilinçarslan",
+        "type": "PERSON"
+      },
+      {
+        "start": 166,
+        "end": 174,
+        "text": "06.11.24",
+        "type": "DATE"
+      },
+      {
+        "start": 183,
+        "end": 188,
+        "text": "Rezan",
+        "type": "PERSON"
+      },
+      {
+        "start": 234,
+        "end": 242,
+        "text": "06.11.24",
+        "type": "DATE"
+      },
+      {
+        "start": 251,
+        "end": 256,
+        "text": "Rezan",
+        "type": "PERSON"
+      },
+      {
+        "start": 340,
+        "end": 348,
+        "text": "06.11.24",
+        "type": "DATE"
+      },
+      {
+        "start": 357,
+        "end": 376,
+        "text": "Mehmet Kilinçarslan",
+        "type": "PERSON"
+      },
+      {
+        "start": 378,
+        "end": 383,
+        "text": "rezan",
+        "type": "PERSON"
+      },
+      {
+        "start": 421,
+        "end": 427,
+        "text": "15.10.",
+        "type": "DATE"
+      },
+      {
+        "start": 443,
+        "end": 451,
+        "text": "06.11.24",
+        "type": "DATE"
+      },
+      {
+        "start": 460,
+        "end": 465,
+        "text": "Rezan",
+        "type": "PERSON"
+      },
+      {
+        "start": 475,
+        "end": 482,
+        "text": "Fr. 300",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 496,
+        "end": 504,
+        "text": "06.11.24",
+        "type": "DATE"
+      },
+      {
+        "start": 513,
+        "end": 532,
+        "text": "Mehmet Kilinçarslan",
+        "type": "PERSON"
+      },
+      {
+        "start": 554,
+        "end": 568,
+        "text": "Steinberggasse",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 612,
+        "end": 620,
+        "text": "06.11.24",
+        "type": "DATE"
+      },
+      {
+        "start": 629,
+        "end": 634,
+        "text": "Rezan",
+        "type": "PERSON"
+      },
+      {
+        "start": 654,
+        "end": 658,
+        "text": "Unia",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 670,
+        "end": 676,
+        "text": "12.11.",
+        "type": "DATE"
+      }
+    ]
+  ]
+}

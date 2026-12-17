@@ -1,0 +1,200 @@
+{
+  "name": "test-c-049",
+  "description": "Chambermaid told to leave her staff room weeks before contract end, Gastro, Ascona, Italian and German. Written by hand, all data is fictional.",
+  "documents": [
+    "Sig.ra Caroni: Radostina, la stanza serve per la nuova ragazza da lunedì. Liberala entro domenica.\nRadostina: signora ich arbeite noch bis 31 ottobre, contratto! dove dormo?\nSig.ra Caroni: Puoi dormire da un'amica. Ti scaliamo solo 200 franchi invece di 400 franchi.\nRadostina: nein. ich bleibe in meine zimmer.",
+    "Notiz Unia Locarno, 25.9.2025: Radostina Kirova, bulgarische Staatsangehörige, Zimmermädchen im Hotel Brissago Vista in Ascona, Betreiberin Vista Lago Hotels SA. Personalzimmer im Nebengebäude, Abzug Fr. 400 pro Monat. Frau Elena Caroni ist die Partnerin des Direktors und führt das Personal. Das Zimmer ist Teil des Lohns bis Vertragsende; eine Wegweisung vorher ist unzulässig. Radostina bleibt im Zimmer, wir schreiben der Vista Lago heute."
+  ],
+  "expected": [
+    {
+      "text": "Caroni",
+      "type": "PERSON"
+    },
+    {
+      "text": "Radostina",
+      "type": "PERSON"
+    },
+    {
+      "text": "31 ottobre",
+      "type": "DATE"
+    },
+    {
+      "text": "200 franchi",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "400 franchi",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Unia",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Locarno",
+      "type": "CITY"
+    },
+    {
+      "text": "25.9.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Radostina Kirova",
+      "type": "PERSON"
+    },
+    {
+      "text": "bulgarische",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Hotel Brissago Vista",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Ascona",
+      "type": "CITY"
+    },
+    {
+      "text": "Vista Lago Hotels SA",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Fr. 400",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Elena Caroni",
+      "type": "PERSON"
+    },
+    {
+      "text": "Vista Lago",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 7,
+        "end": 13,
+        "text": "Caroni",
+        "type": "PERSON"
+      },
+      {
+        "start": 15,
+        "end": 24,
+        "text": "Radostina",
+        "type": "PERSON"
+      },
+      {
+        "start": 99,
+        "end": 108,
+        "text": "Radostina",
+        "type": "PERSON"
+      },
+      {
+        "start": 139,
+        "end": 149,
+        "text": "31 ottobre",
+        "type": "DATE"
+      },
+      {
+        "start": 181,
+        "end": 187,
+        "text": "Caroni",
+        "type": "PERSON"
+      },
+      {
+        "start": 232,
+        "end": 243,
+        "text": "200 franchi",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 254,
+        "end": 265,
+        "text": "400 franchi",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 267,
+        "end": 276,
+        "text": "Radostina",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 6,
+        "end": 10,
+        "text": "Unia",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 11,
+        "end": 18,
+        "text": "Locarno",
+        "type": "CITY"
+      },
+      {
+        "start": 20,
+        "end": 29,
+        "text": "25.9.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 31,
+        "end": 47,
+        "text": "Radostina Kirova",
+        "type": "PERSON"
+      },
+      {
+        "start": 49,
+        "end": 60,
+        "text": "bulgarische",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 96,
+        "end": 116,
+        "text": "Hotel Brissago Vista",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 120,
+        "end": 126,
+        "text": "Ascona",
+        "type": "CITY"
+      },
+      {
+        "start": 140,
+        "end": 160,
+        "text": "Vista Lago Hotels SA",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 200,
+        "end": 207,
+        "text": "Fr. 400",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 224,
+        "end": 236,
+        "text": "Elena Caroni",
+        "type": "PERSON"
+      },
+      {
+        "start": 380,
+        "end": 389,
+        "text": "Radostina",
+        "type": "PERSON"
+      },
+      {
+        "start": 426,
+        "end": 436,
+        "text": "Vista Lago",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

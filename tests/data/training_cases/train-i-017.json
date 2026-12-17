@@ -1,0 +1,53 @@
+{
+  "name": "train-i-017",
+  "description": "Very short handwritten notice taped to staff room door, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "An Frau Kiran Thapa: Zimmer Nr. 3 bis Sonntag 15.03. leer machen. Schlüssel an der Bar abgeben. Sonst Schloss wird gewechselt. – Hotel Rössli Wildhaus, R. Forrer"
+  ],
+  "expected": [
+    {
+      "text": "Kiran Thapa",
+      "type": "PERSON"
+    },
+    {
+      "text": "15.03.",
+      "type": "DATE"
+    },
+    {
+      "text": "Hotel Rössli Wildhaus",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "R. Forrer",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 8,
+        "end": 19,
+        "text": "Kiran Thapa",
+        "type": "PERSON"
+      },
+      {
+        "start": 46,
+        "end": 52,
+        "text": "15.03.",
+        "type": "DATE"
+      },
+      {
+        "start": 129,
+        "end": 150,
+        "text": "Hotel Rössli Wildhaus",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 152,
+        "end": 161,
+        "text": "R. Forrer",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

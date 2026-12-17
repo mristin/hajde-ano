@@ -1,0 +1,142 @@
+{
+  "name": "train-g-126",
+  "description": "Frontalier warehouse worker from Gex taxed wrongly at source; e-mail to the tax office and short reply, French, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "À: impot-source@etat.ge.ch\nDe: m.ndiaye.faye@laposte.net\nDate: 02.06.2025\nObjet: Rectification impôt à la source – N° contribuable 7.104.552.019\n\nMadame, Monsieur,\n\nJe m'appelle Moussa Ndiaye Faye, j'habite 23 avenue de la Gare, 01170 Gex, et je travaille comme manutentionnaire chez Cointrin Cargo Handling SA. Mon employeur applique le barème A0 alors que je suis marié avec deux enfants. On m'a retenu environ CHF 380.– de trop chaque mois depuis janvier.\n\nMerci de m'indiquer la marche à suivre.\nMoussa Ndiaye Faye, tél. +33 6 41 27 90 03",
+    "Monsieur,\n\nVeuillez nous transmettre le formulaire de demande de rectification avant le 31 mars de l'année suivante, avec le livret de famille. Nous rappelons que l'employeur doit corriger le barème dès réception de vos justificatifs.\n\nAdministration fiscale cantonale, service de l'impôt à la source"
+  ],
+  "expected": [
+    {
+      "text": "impot-source@etat.ge.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "m.ndiaye.faye@laposte.net",
+      "type": "EMAIL"
+    },
+    {
+      "text": "02.06.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "7.104.552.019",
+      "type": "CUSTOMER_NUMBER"
+    },
+    {
+      "text": "Moussa Ndiaye Faye",
+      "type": "PERSON"
+    },
+    {
+      "text": "23 avenue de la Gare",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "01170",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Gex",
+      "type": "CITY"
+    },
+    {
+      "text": "Cointrin Cargo Handling SA",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "CHF 380.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "+33 6 41 27 90 03",
+      "type": "PHONE"
+    },
+    {
+      "text": "Administration fiscale cantonale",
+      "type": "GOVERNMENT_AGENCY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 3,
+        "end": 26,
+        "text": "impot-source@etat.ge.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 31,
+        "end": 56,
+        "text": "m.ndiaye.faye@laposte.net",
+        "type": "EMAIL"
+      },
+      {
+        "start": 63,
+        "end": 73,
+        "text": "02.06.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 131,
+        "end": 144,
+        "text": "7.104.552.019",
+        "type": "CUSTOMER_NUMBER"
+      },
+      {
+        "start": 178,
+        "end": 196,
+        "text": "Moussa Ndiaye Faye",
+        "type": "PERSON"
+      },
+      {
+        "start": 207,
+        "end": 227,
+        "text": "23 avenue de la Gare",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 229,
+        "end": 234,
+        "text": "01170",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 235,
+        "end": 238,
+        "text": "Gex",
+        "type": "CITY"
+      },
+      {
+        "start": 284,
+        "end": 310,
+        "text": "Cointrin Cargo Handling SA",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 413,
+        "end": 422,
+        "text": "CHF 380.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 500,
+        "end": 518,
+        "text": "Moussa Ndiaye Faye",
+        "type": "PERSON"
+      },
+      {
+        "start": 525,
+        "end": 542,
+        "text": "+33 6 41 27 90 03",
+        "type": "PHONE"
+      }
+    ],
+    [
+      {
+        "start": 236,
+        "end": 268,
+        "text": "Administration fiscale cantonale",
+        "type": "GOVERNMENT_AGENCY"
+      }
+    ]
+  ]
+}

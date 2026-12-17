@@ -1,0 +1,116 @@
+{
+  "name": "train-n-147",
+  "description": "Café manager keeps part of a barman's studio guarantee for mould and a blind, barman's reply, French, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "De: gerance@cafe-du-flon.ch\nObjet: Studio Rue Centrale 15\n\nBonjour Kevin,\n\nSuite à ton départ, on a fait le tour du studio avec Mme Paccaud de la régie. Il faut repeindre la salle de bain (moisissures) et remplacer le store. On garde CHF 700.– sur ta caution de CHF 1'500.–, le reste suit avec ton dernier salaire.\n\nBonne suite,\nStéphane Menétrey\nCafé du Flon",
+    "Bonjour Stéphane, je ne suis pas d'accord. La moisissure vient du manque de ventilation, je l'ai signalée en janvier par écrit. Le store était cassé avant mon arrivée. Je veux le procès-verbal de l'état des lieux avant de discuter. Kevin Mukendi-Lusamba"
+  ],
+  "expected": [
+    {
+      "text": "gerance@cafe-du-flon.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "Rue Centrale 15",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "Kevin",
+      "type": "PERSON"
+    },
+    {
+      "text": "Paccaud",
+      "type": "PERSON"
+    },
+    {
+      "text": "CHF 700.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 1'500.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Stéphane Menétrey",
+      "type": "PERSON"
+    },
+    {
+      "text": "Café du Flon",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Stéphane",
+      "type": "PERSON"
+    },
+    {
+      "text": "Kevin Mukendi-Lusamba",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 4,
+        "end": 27,
+        "text": "gerance@cafe-du-flon.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 42,
+        "end": 57,
+        "text": "Rue Centrale 15",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 67,
+        "end": 72,
+        "text": "Kevin",
+        "type": "PERSON"
+      },
+      {
+        "start": 132,
+        "end": 139,
+        "text": "Paccaud",
+        "type": "PERSON"
+      },
+      {
+        "start": 234,
+        "end": 243,
+        "text": "CHF 700.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 262,
+        "end": 273,
+        "text": "CHF 1'500.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 329,
+        "end": 346,
+        "text": "Stéphane Menétrey",
+        "type": "PERSON"
+      },
+      {
+        "start": 347,
+        "end": 359,
+        "text": "Café du Flon",
+        "type": "ORGANIZATION"
+      }
+    ],
+    [
+      {
+        "start": 8,
+        "end": 16,
+        "text": "Stéphane",
+        "type": "PERSON"
+      },
+      {
+        "start": 232,
+        "end": 253,
+        "text": "Kevin Mukendi-Lusamba",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

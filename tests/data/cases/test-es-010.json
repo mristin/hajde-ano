@@ -1,0 +1,107 @@
+{
+  "name": "test-es-010",
+  "description": "Chat between two hotel workers about overtime records, Gastro, Spanish with Swiss German words. Written by hand, all data is fictional.",
+  "documents": [
+    "Nayeli: oye ya viste el plan de la semana?? otra vez 6 días seguidos\nKevin Ochoa: si wey, el Küchenchef dice q es Hochsaison y q no hay Ruhetag\nNayeli: yo apunto todo en una libreta, ya llevo 74 horas extra desde el 1 de julio\nKevin Ochoa: yo igual, el hotel Bergkristall paga \"Pauschale\" y ya\nNayeli: la de Unia dijo q guardemos todo. Ella se llama Corina Imboden, te paso su número 079 455 31 08\nKevin Ochoa: va gracias"
+  ],
+  "expected": [
+    {
+      "text": "Nayeli",
+      "type": "PERSON"
+    },
+    {
+      "text": "Kevin Ochoa",
+      "type": "PERSON"
+    },
+    {
+      "text": "1 de julio",
+      "type": "DATE"
+    },
+    {
+      "text": "Bergkristall",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Unia",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Corina Imboden",
+      "type": "PERSON"
+    },
+    {
+      "text": "079 455 31 08",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 6,
+        "text": "Nayeli",
+        "type": "PERSON"
+      },
+      {
+        "start": 69,
+        "end": 80,
+        "text": "Kevin Ochoa",
+        "type": "PERSON"
+      },
+      {
+        "start": 144,
+        "end": 150,
+        "text": "Nayeli",
+        "type": "PERSON"
+      },
+      {
+        "start": 216,
+        "end": 226,
+        "text": "1 de julio",
+        "type": "DATE"
+      },
+      {
+        "start": 227,
+        "end": 238,
+        "text": "Kevin Ochoa",
+        "type": "PERSON"
+      },
+      {
+        "start": 259,
+        "end": 271,
+        "text": "Bergkristall",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 294,
+        "end": 300,
+        "text": "Nayeli",
+        "type": "PERSON"
+      },
+      {
+        "start": 308,
+        "end": 312,
+        "text": "Unia",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 350,
+        "end": 364,
+        "text": "Corina Imboden",
+        "type": "PERSON"
+      },
+      {
+        "start": 384,
+        "end": 397,
+        "text": "079 455 31 08",
+        "type": "PHONE"
+      },
+      {
+        "start": 398,
+        "end": 409,
+        "text": "Kevin Ochoa",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

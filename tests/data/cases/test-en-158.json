@@ -1,0 +1,138 @@
+{
+  "name": "test-en-158",
+  "description": "Family in a farm-hotel staff house, two documents: advice note and landlord reply, English, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "Advice note, Syna Sektion Surselva, 2 May 2025\n\nThe Woldegiorgis family came to the office: the father works as a dishwasher at Berghaus Flimserstein in Flims, his wife cleans rooms there on call. Since 2022 the family of four lives in the old staff house behind the hotel, rent CHF 1,050 per month, deducted from his salary. In April the owner, Mr Pancrazi Tuor-Bundi, told them orally that the house will be renovated and they must leave by end of June.\n\nNo written notice yet. Explained that oral notice is not valid and that they can ask the conciliation authority for an extension. Draft letter to Mr Tuor-Bundi asking for written information.",
+    "Dear Sir or Madam\n\nThe staff house is part of the employment. When the season staff arrives we need every bed. The Woldegiorgis family was told already in March. We will help them find something in Laax or Ilanz.\n\nRegards\nP. Tuor-Bundi\nBerghaus Flimserstein"
+  ],
+  "expected": [
+    {
+      "text": "Syna Sektion Surselva",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "2 May 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Woldegiorgis",
+      "type": "FAMILY"
+    },
+    {
+      "text": "Berghaus Flimserstein",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Flims",
+      "type": "CITY"
+    },
+    {
+      "text": "CHF 1,050",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Pancrazi Tuor-Bundi",
+      "type": "PERSON"
+    },
+    {
+      "text": "Tuor-Bundi",
+      "type": "PERSON"
+    },
+    {
+      "text": "Laax",
+      "type": "CITY"
+    },
+    {
+      "text": "Ilanz",
+      "type": "CITY"
+    },
+    {
+      "text": "P. Tuor-Bundi",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 13,
+        "end": 34,
+        "text": "Syna Sektion Surselva",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 36,
+        "end": 46,
+        "text": "2 May 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 52,
+        "end": 64,
+        "text": "Woldegiorgis",
+        "type": "FAMILY"
+      },
+      {
+        "start": 128,
+        "end": 149,
+        "text": "Berghaus Flimserstein",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 153,
+        "end": 158,
+        "text": "Flims",
+        "type": "CITY"
+      },
+      {
+        "start": 279,
+        "end": 288,
+        "text": "CHF 1,050",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 349,
+        "end": 368,
+        "text": "Pancrazi Tuor-Bundi",
+        "type": "PERSON"
+      },
+      {
+        "start": 606,
+        "end": 616,
+        "text": "Tuor-Bundi",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 115,
+        "end": 127,
+        "text": "Woldegiorgis",
+        "type": "FAMILY"
+      },
+      {
+        "start": 198,
+        "end": 202,
+        "text": "Laax",
+        "type": "CITY"
+      },
+      {
+        "start": 206,
+        "end": 211,
+        "text": "Ilanz",
+        "type": "CITY"
+      },
+      {
+        "start": 222,
+        "end": 235,
+        "text": "P. Tuor-Bundi",
+        "type": "PERSON"
+      },
+      {
+        "start": 236,
+        "end": 257,
+        "text": "Berghaus Flimserstein",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "name": "train-a-178",
+  "description": "Safety shoes deducted from warehouse worker's wage, two sentences, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "Marcel Bodmer, Lagerarbeiter bei der Glattbrugg Air Freight AG, hat auf der Abrechnung März 2025 einen Abzug «Sicherheitsschuhe» von CHF 129.–. Vorgeschriebene Schutzausrüstung muss die Arbeitgeberin bezahlen; Rückforderung per Mail an die Lohnbuchhaltung."
+  ],
+  "expected": [
+    {
+      "text": "Marcel Bodmer",
+      "type": "PERSON"
+    },
+    {
+      "text": "Glattbrugg Air Freight AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "März 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 129.–",
+      "type": "AMOUNT"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 13,
+        "text": "Marcel Bodmer",
+        "type": "PERSON"
+      },
+      {
+        "start": 37,
+        "end": 62,
+        "text": "Glattbrugg Air Freight AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 87,
+        "end": 96,
+        "text": "März 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 133,
+        "end": 142,
+        "text": "CHF 129.–",
+        "type": "AMOUNT"
+      }
+    ]
+  ]
+}

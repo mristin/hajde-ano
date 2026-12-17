@@ -1,0 +1,139 @@
+{
+  "name": "test-es-142-ch",
+  "description": "Chat of a temp worker with agency recruiter about missing wage slip, Spanish with German words, Logistik. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "Abril: Hallo Herr Strub, perdone mi alemán, escribo en español. No tengo la Lohnabrechnung de mayo\nStrub (Temporis Nordwest AG): Hola Abril, la enviamos por correo a la Feldbergstrasse 40\nAbril: ya no vivo ahí, ahora estoy en Muttenz, Hauptstrasse 61\nStrub (Temporis Nordwest AG): ok, la mando otra vez. El pago fue el 25.06., CHF 3'488.15\nAbril: gracias!! Abril Saldana"
+  ],
+  "expected": [
+    {
+      "text": "Abril",
+      "type": "PERSON"
+    },
+    {
+      "text": "Strub",
+      "type": "PERSON"
+    },
+    {
+      "text": "Temporis Nordwest AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Feldbergstrasse 40",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "Muttenz",
+      "type": "CITY"
+    },
+    {
+      "text": "Hauptstrasse 61",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "25.06.",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 3'488.15",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Abril Saldana",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 5,
+        "text": "Abril",
+        "type": "PERSON"
+      },
+      {
+        "start": 18,
+        "end": 23,
+        "text": "Strub",
+        "type": "PERSON"
+      },
+      {
+        "start": 99,
+        "end": 104,
+        "text": "Strub",
+        "type": "PERSON"
+      },
+      {
+        "start": 106,
+        "end": 126,
+        "text": "Temporis Nordwest AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 134,
+        "end": 139,
+        "text": "Abril",
+        "type": "PERSON"
+      },
+      {
+        "start": 169,
+        "end": 187,
+        "text": "Feldbergstrasse 40",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 188,
+        "end": 193,
+        "text": "Abril",
+        "type": "PERSON"
+      },
+      {
+        "start": 226,
+        "end": 233,
+        "text": "Muttenz",
+        "type": "CITY"
+      },
+      {
+        "start": 235,
+        "end": 250,
+        "text": "Hauptstrasse 61",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 251,
+        "end": 256,
+        "text": "Strub",
+        "type": "PERSON"
+      },
+      {
+        "start": 258,
+        "end": 278,
+        "text": "Temporis Nordwest AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 319,
+        "end": 325,
+        "text": "25.06.",
+        "type": "DATE"
+      },
+      {
+        "start": 327,
+        "end": 339,
+        "text": "CHF 3'488.15",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 340,
+        "end": 345,
+        "text": "Abril",
+        "type": "PERSON"
+      },
+      {
+        "start": 357,
+        "end": 370,
+        "text": "Abril Saldana",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,199 @@
+{
+  "name": "test-en-190",
+  "description": "Employer letter claiming repair costs for a service flat after move-out, English, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "Rhone Logistique SA\nRoute du Simplon 22\n1870 Monthey\n\nMr Emmanuel Nkurunziza-Favre\nAvenue de la Gare 15\n1950 Sion\n\nMonthey, 4 March 2026\n\nFinal statement – service flat Chemin des Saules 3\n\nDear Mr Nkurunziza-Favre\n\nFollowing the handover of 27 February 2026 we invoice you:\n– repainting of two rooms: CHF 1'240.–\n– replacement of the oven door: CHF 385.–\n– cleaning: CHF 300.–\nTotal: CHF 1'925.–\n\nWe will deduct this from your deposit of CHF 2'400.– and transfer the rest.\n\nYours sincerely\nCéline Gay-Crosier, Human Resources"
+  ],
+  "expected": [
+    {
+      "text": "Rhone Logistique SA",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Route du Simplon 22",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "1870",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Monthey",
+      "type": "CITY"
+    },
+    {
+      "text": "Emmanuel Nkurunziza-Favre",
+      "type": "PERSON"
+    },
+    {
+      "text": "Avenue de la Gare 15",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "1950",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Sion",
+      "type": "CITY"
+    },
+    {
+      "text": "4 March 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Chemin des Saules 3",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "Nkurunziza-Favre",
+      "type": "PERSON"
+    },
+    {
+      "text": "27 February 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 1'240.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 385.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 300.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 1'925.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 2'400.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Céline Gay-Crosier",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 19,
+        "text": "Rhone Logistique SA",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 20,
+        "end": 39,
+        "text": "Route du Simplon 22",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 40,
+        "end": 44,
+        "text": "1870",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 45,
+        "end": 52,
+        "text": "Monthey",
+        "type": "CITY"
+      },
+      {
+        "start": 57,
+        "end": 82,
+        "text": "Emmanuel Nkurunziza-Favre",
+        "type": "PERSON"
+      },
+      {
+        "start": 83,
+        "end": 103,
+        "text": "Avenue de la Gare 15",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 104,
+        "end": 108,
+        "text": "1950",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 109,
+        "end": 113,
+        "text": "Sion",
+        "type": "CITY"
+      },
+      {
+        "start": 115,
+        "end": 122,
+        "text": "Monthey",
+        "type": "CITY"
+      },
+      {
+        "start": 124,
+        "end": 136,
+        "text": "4 March 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 169,
+        "end": 188,
+        "text": "Chemin des Saules 3",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 198,
+        "end": 214,
+        "text": "Nkurunziza-Favre",
+        "type": "PERSON"
+      },
+      {
+        "start": 242,
+        "end": 258,
+        "text": "27 February 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 302,
+        "end": 313,
+        "text": "CHF 1'240.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 346,
+        "end": 355,
+        "text": "CHF 385.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 368,
+        "end": 377,
+        "text": "CHF 300.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 385,
+        "end": 396,
+        "text": "CHF 1'925.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 439,
+        "end": 450,
+        "text": "CHF 2'400.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 491,
+        "end": 509,
+        "text": "Céline Gay-Crosier",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

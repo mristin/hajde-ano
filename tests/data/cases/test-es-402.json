@@ -1,0 +1,139 @@
+{
+  "name": "test-es-402",
+  "description": "WhatsApp chat about a residence permit renewal blocked by missing employment contract, cleaning, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "[09:14] Yesenia: hola señora Bürgi, la oficina de migracion me escribio que falta el contrato de trabajo para renovar mi permiso B 😟\n[09:15] Yesenia: el jefe de Glanzwerk Hauspflege dice que me lo da \"la proxima semana\" desde hace un mes\n[09:31] Regula Bürgi: Buenos días Yesenia. ¿Qué fecha límite le dio el Migrationsamt des Kantons Zürich?\n[09:33] Yesenia: el 28.03.2025\n[09:34] Yesenia: el numero de permiso es ZH-B-4471093\n[09:40] Regula Bürgi: Bien. Yo llamo hoy al Sr. Imfeld de Glanzwerk. Si no lo manda, pedimos una prórroga a Migración con sus nóminas.\n[09:41] Yesenia: muchas gracias 🙏"
+  ],
+  "expected": [
+    {
+      "text": "Yesenia",
+      "type": "PERSON"
+    },
+    {
+      "text": "Bürgi",
+      "type": "PERSON"
+    },
+    {
+      "text": "Glanzwerk Hauspflege",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Regula Bürgi",
+      "type": "PERSON"
+    },
+    {
+      "text": "Migrationsamt des Kantons Zürich",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "28.03.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "ZH-B-4471093",
+      "type": "PERMIT_NUMBER"
+    },
+    {
+      "text": "Imfeld",
+      "type": "PERSON"
+    },
+    {
+      "text": "Glanzwerk",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 8,
+        "end": 15,
+        "text": "Yesenia",
+        "type": "PERSON"
+      },
+      {
+        "start": 29,
+        "end": 34,
+        "text": "Bürgi",
+        "type": "PERSON"
+      },
+      {
+        "start": 141,
+        "end": 148,
+        "text": "Yesenia",
+        "type": "PERSON"
+      },
+      {
+        "start": 161,
+        "end": 181,
+        "text": "Glanzwerk Hauspflege",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 246,
+        "end": 258,
+        "text": "Regula Bürgi",
+        "type": "PERSON"
+      },
+      {
+        "start": 272,
+        "end": 279,
+        "text": "Yesenia",
+        "type": "PERSON"
+      },
+      {
+        "start": 309,
+        "end": 341,
+        "text": "Migrationsamt des Kantons Zürich",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 351,
+        "end": 358,
+        "text": "Yesenia",
+        "type": "PERSON"
+      },
+      {
+        "start": 363,
+        "end": 373,
+        "text": "28.03.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 382,
+        "end": 389,
+        "text": "Yesenia",
+        "type": "PERSON"
+      },
+      {
+        "start": 415,
+        "end": 427,
+        "text": "ZH-B-4471093",
+        "type": "PERMIT_NUMBER"
+      },
+      {
+        "start": 436,
+        "end": 448,
+        "text": "Regula Bürgi",
+        "type": "PERSON"
+      },
+      {
+        "start": 476,
+        "end": 482,
+        "text": "Imfeld",
+        "type": "PERSON"
+      },
+      {
+        "start": 486,
+        "end": 495,
+        "text": "Glanzwerk",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 571,
+        "end": 578,
+        "text": "Yesenia",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

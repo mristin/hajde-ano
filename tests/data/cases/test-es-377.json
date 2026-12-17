@@ -1,0 +1,155 @@
+{
+  "name": "test-es-377",
+  "description": "Waitress in lakeside summer restaurant with tips withheld, WhatsApp chat in Spanish, seasonal gastronomy. Written by hand, all data is fictional.",
+  "documents": [
+    "Chat WhatsApp, exportado el 27/08/2024\n\n[14/08/2024 23:41] Daniela C.: Profe Ignacio, le escribo por lo de las propinas\n[14/08/2024 23:42] Daniela C.: en el Strandbad Restaurant Mythenquai el jefe se queda con todas las propinas de tarjeta\n[14/08/2024 23:44] Ignacio Ruiz-Tagle: Hola Daniela. ¿Desde cuándo trabajas ahí y cuánto sería?\n[14/08/2024 23:47] Daniela C.: desde el 2 de mayo, mas o menos 600 francos al mes. El dueño es Severin Bachofner\n[14/08/2024 23:49] Ignacio Ruiz-Tagle: Las propinas son para el personal. Pásate el lunes por la Misión, te ayudo con la carta."
+  ],
+  "expected": [
+    {
+      "text": "27/08/2024",
+      "type": "DATE"
+    },
+    {
+      "text": "14/08/2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Daniela C.",
+      "type": "PERSON"
+    },
+    {
+      "text": "Ignacio",
+      "type": "PERSON"
+    },
+    {
+      "text": "Strandbad Restaurant Mythenquai",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Ignacio Ruiz-Tagle",
+      "type": "PERSON"
+    },
+    {
+      "text": "Daniela",
+      "type": "PERSON"
+    },
+    {
+      "text": "2 de mayo",
+      "type": "DATE"
+    },
+    {
+      "text": "600 francos",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Severin Bachofner",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 28,
+        "end": 38,
+        "text": "27/08/2024",
+        "type": "DATE"
+      },
+      {
+        "start": 41,
+        "end": 51,
+        "text": "14/08/2024",
+        "type": "DATE"
+      },
+      {
+        "start": 59,
+        "end": 69,
+        "text": "Daniela C.",
+        "type": "PERSON"
+      },
+      {
+        "start": 77,
+        "end": 84,
+        "text": "Ignacio",
+        "type": "PERSON"
+      },
+      {
+        "start": 121,
+        "end": 131,
+        "text": "14/08/2024",
+        "type": "DATE"
+      },
+      {
+        "start": 139,
+        "end": 149,
+        "text": "Daniela C.",
+        "type": "PERSON"
+      },
+      {
+        "start": 157,
+        "end": 188,
+        "text": "Strandbad Restaurant Mythenquai",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 241,
+        "end": 251,
+        "text": "14/08/2024",
+        "type": "DATE"
+      },
+      {
+        "start": 259,
+        "end": 277,
+        "text": "Ignacio Ruiz-Tagle",
+        "type": "PERSON"
+      },
+      {
+        "start": 284,
+        "end": 291,
+        "text": "Daniela",
+        "type": "PERSON"
+      },
+      {
+        "start": 337,
+        "end": 347,
+        "text": "14/08/2024",
+        "type": "DATE"
+      },
+      {
+        "start": 355,
+        "end": 365,
+        "text": "Daniela C.",
+        "type": "PERSON"
+      },
+      {
+        "start": 376,
+        "end": 385,
+        "text": "2 de mayo",
+        "type": "DATE"
+      },
+      {
+        "start": 399,
+        "end": 410,
+        "text": "600 francos",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 431,
+        "end": 448,
+        "text": "Severin Bachofner",
+        "type": "PERSON"
+      },
+      {
+        "start": 450,
+        "end": 460,
+        "text": "14/08/2024",
+        "type": "DATE"
+      },
+      {
+        "start": 468,
+        "end": 486,
+        "text": "Ignacio Ruiz-Tagle",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

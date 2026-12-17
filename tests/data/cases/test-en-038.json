@@ -1,0 +1,93 @@
+{
+  "name": "test-en-038",
+  "description": "Pakistani cook's message to a counsellor about salary deductions for a visa fee, Gastro, imperfect English. Written by hand, all data is fictional.",
+  "documents": [
+    "Dear Madam Bieri\n\nThank you for meeting. Here the information you ask. The boss Mr Yousaf Rana from Restaurant Shalimar Biel take every month 300 franc from my salary since 8 month, he say this is for the permit cost he paid. I never sign anything for this. Total now 2400 franc. My salary account is Postfinance CH71 0900 0000 6143 2097 5.\n\nRegards\nAhsan Iqbal Butt"
+  ],
+  "expected": [
+    {
+      "text": "Bieri",
+      "type": "PERSON"
+    },
+    {
+      "text": "Yousaf Rana",
+      "type": "PERSON"
+    },
+    {
+      "text": "Restaurant Shalimar Biel",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "300 franc",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "2400 franc",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Postfinance",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "CH71 0900 0000 6143 2097 5",
+      "type": "IBAN"
+    },
+    {
+      "text": "Ahsan Iqbal Butt",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 11,
+        "end": 16,
+        "text": "Bieri",
+        "type": "PERSON"
+      },
+      {
+        "start": 83,
+        "end": 94,
+        "text": "Yousaf Rana",
+        "type": "PERSON"
+      },
+      {
+        "start": 100,
+        "end": 124,
+        "text": "Restaurant Shalimar Biel",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 142,
+        "end": 151,
+        "text": "300 franc",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 268,
+        "end": 278,
+        "text": "2400 franc",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 301,
+        "end": 312,
+        "text": "Postfinance",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 313,
+        "end": 339,
+        "text": "CH71 0900 0000 6143 2097 5",
+        "type": "IBAN"
+      },
+      {
+        "start": 350,
+        "end": 366,
+        "text": "Ahsan Iqbal Butt",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

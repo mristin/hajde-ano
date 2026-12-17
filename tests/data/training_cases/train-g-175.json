@@ -1,0 +1,93 @@
+{
+  "name": "train-g-175",
+  "description": "Italian WhatsApp from a seasonal driver to his sister about a mountain construction site in Obwalden, Logistik, Italian. Written by hand, all data is fictional.",
+  "documents": [
+    "Ciao Giulia, qui a Engelberg lavoro tutti i giorni 11 ore, porto il materiale con il camion fino alla funivia della Titlis Bergbau Logistik AG. Il capo, signor Amstutz, dice che le ore in più le paga a dicembre. Ma il contratto dice CHF 30.50 l'ora e sulla busta paga c'è CHF 27.–. Domenica 14 settembre ti chiamo. Salutami la mamma. Matteo"
+  ],
+  "expected": [
+    {
+      "text": "Giulia",
+      "type": "PERSON"
+    },
+    {
+      "text": "Engelberg",
+      "type": "CITY"
+    },
+    {
+      "text": "Titlis Bergbau Logistik AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Amstutz",
+      "type": "PERSON"
+    },
+    {
+      "text": "CHF 30.50",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 27.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "14 settembre",
+      "type": "DATE"
+    },
+    {
+      "text": "Matteo",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 5,
+        "end": 11,
+        "text": "Giulia",
+        "type": "PERSON"
+      },
+      {
+        "start": 19,
+        "end": 28,
+        "text": "Engelberg",
+        "type": "CITY"
+      },
+      {
+        "start": 116,
+        "end": 142,
+        "text": "Titlis Bergbau Logistik AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 160,
+        "end": 167,
+        "text": "Amstutz",
+        "type": "PERSON"
+      },
+      {
+        "start": 233,
+        "end": 242,
+        "text": "CHF 30.50",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 272,
+        "end": 280,
+        "text": "CHF 27.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 291,
+        "end": 303,
+        "text": "14 settembre",
+        "type": "DATE"
+      },
+      {
+        "start": 334,
+        "end": 340,
+        "text": "Matteo",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

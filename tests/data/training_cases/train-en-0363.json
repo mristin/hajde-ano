@@ -1,0 +1,105 @@
+{
+  "name": "train-en-0363",
+  "description": "Very short chat between a seasonal waiter and a colleague about the last payday, Gastro, English. Written by hand, all data is fictional.",
+  "documents": [
+    "Jomo: bro did berghaus tschuggen pay u yet??\nLuis: nope. Corina said friday. its already the 4.4.\nJomo: same. they owe me like 2600 chf\nLuis: lets go to unia in thun together"
+  ],
+  "expected": [
+    {
+      "text": "Jomo",
+      "type": "PERSON"
+    },
+    {
+      "text": "berghaus tschuggen",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Luis",
+      "type": "PERSON"
+    },
+    {
+      "text": "Corina",
+      "type": "PERSON"
+    },
+    {
+      "text": "4.4.",
+      "type": "DATE"
+    },
+    {
+      "text": "2600 chf",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "unia",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "thun",
+      "type": "CITY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 4,
+        "text": "Jomo",
+        "type": "PERSON"
+      },
+      {
+        "start": 14,
+        "end": 32,
+        "text": "berghaus tschuggen",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 45,
+        "end": 49,
+        "text": "Luis",
+        "type": "PERSON"
+      },
+      {
+        "start": 57,
+        "end": 63,
+        "text": "Corina",
+        "type": "PERSON"
+      },
+      {
+        "start": 93,
+        "end": 97,
+        "text": "4.4.",
+        "type": "DATE"
+      },
+      {
+        "start": 98,
+        "end": 102,
+        "text": "Jomo",
+        "type": "PERSON"
+      },
+      {
+        "start": 127,
+        "end": 135,
+        "text": "2600 chf",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 136,
+        "end": 140,
+        "text": "Luis",
+        "type": "PERSON"
+      },
+      {
+        "start": 153,
+        "end": 157,
+        "text": "unia",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 161,
+        "end": 165,
+        "text": "thun",
+        "type": "CITY"
+      }
+    ]
+  ]
+}

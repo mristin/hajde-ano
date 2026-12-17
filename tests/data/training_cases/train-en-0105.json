@@ -1,0 +1,83 @@
+{
+  "name": "train-en-0105",
+  "description": "SMS from a temp worker asking about missing wage, Logistik, temporary work, English. Written by hand, all data is fictional.",
+  "documents": [
+    "Hi Mr Brändli its Jerome Asante. Still no salary for november from Temporis Job Basel, they say the client Hafenlager Birsfelden didnt sign my hours. Its 2'340 CHF. Rent is due on 5.12. what can I do? my AHV 756.4417.2093.58"
+  ],
+  "expected": [
+    {
+      "text": "Brändli",
+      "type": "PERSON"
+    },
+    {
+      "text": "Jerome Asante",
+      "type": "PERSON"
+    },
+    {
+      "text": "Temporis Job Basel",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Hafenlager Birsfelden",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "2'340 CHF",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "5.12.",
+      "type": "DATE"
+    },
+    {
+      "text": "756.4417.2093.58",
+      "type": "SOCIAL_SECURITY_NUMBER"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 6,
+        "end": 13,
+        "text": "Brändli",
+        "type": "PERSON"
+      },
+      {
+        "start": 18,
+        "end": 31,
+        "text": "Jerome Asante",
+        "type": "PERSON"
+      },
+      {
+        "start": 67,
+        "end": 85,
+        "text": "Temporis Job Basel",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 107,
+        "end": 128,
+        "text": "Hafenlager Birsfelden",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 154,
+        "end": 163,
+        "text": "2'340 CHF",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 180,
+        "end": 185,
+        "text": "5.12.",
+        "type": "DATE"
+      },
+      {
+        "start": 208,
+        "end": 224,
+        "text": "756.4417.2093.58",
+        "type": "SOCIAL_SECURITY_NUMBER"
+      }
+    ]
+  ]
+}

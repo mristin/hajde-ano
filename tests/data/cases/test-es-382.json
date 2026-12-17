@@ -1,0 +1,123 @@
+{
+  "name": "test-es-382",
+  "description": "Waiter in mountain hotel, staff meals charged during closure, short advice note in Spanish, mountain hotel. Written by hand, all data is fictional.",
+  "documents": [
+    "Nota breve – Syna, Visp, 06.05.2025\n\nSr. Ezequiel Barrionuevo, argentino, camarero en el Hotel Matterhornblick, Zermatt (Gornergrat Hotellerie AG). Durante la semana de cierre en abril tuvo que quedarse para limpiar y le descontaron igualmente CHF 17.– diarios por comidas que no se sirvieron. Total: CHF 119.–. Escribir a la Sra. Karin Perren de RR. HH."
+  ],
+  "expected": [
+    {
+      "text": "Syna",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Visp",
+      "type": "CITY"
+    },
+    {
+      "text": "06.05.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Ezequiel Barrionuevo",
+      "type": "PERSON"
+    },
+    {
+      "text": "argentino",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Hotel Matterhornblick",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Zermatt",
+      "type": "CITY"
+    },
+    {
+      "text": "Gornergrat Hotellerie AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "CHF 17.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 119.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Karin Perren",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 13,
+        "end": 17,
+        "text": "Syna",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 19,
+        "end": 23,
+        "text": "Visp",
+        "type": "CITY"
+      },
+      {
+        "start": 25,
+        "end": 35,
+        "text": "06.05.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 41,
+        "end": 61,
+        "text": "Ezequiel Barrionuevo",
+        "type": "PERSON"
+      },
+      {
+        "start": 63,
+        "end": 72,
+        "text": "argentino",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 89,
+        "end": 110,
+        "text": "Hotel Matterhornblick",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 112,
+        "end": 119,
+        "text": "Zermatt",
+        "type": "CITY"
+      },
+      {
+        "start": 121,
+        "end": 145,
+        "text": "Gornergrat Hotellerie AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 244,
+        "end": 252,
+        "text": "CHF 17.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 301,
+        "end": 310,
+        "text": "CHF 119.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 331,
+        "end": 343,
+        "text": "Karin Perren",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,133 @@
+{
+  "name": "train-d-101",
+  "description": "Cleaner asks by e-mail whether a monthly deduction for work clothes is allowed, Reinigung, Neuchâtel. Written by hand, all data is fictional.",
+  "documents": [
+    "Von: Josiane Ferreira dos Santos <josi.fsantos@example.com>\nAn: neuchatel@unia-example.ch\nDatum: 2. Dezember 2025\nBetreff: Abzug für Arbeitskleider\n\nGuten Tag\n\nIch komme aus Brasilien und habe vorher in Winterthur gearbeitet, darum schreibe ich auf Deutsch. Seit Juli 2025 bin ich Reinigerin bei der Lac & Lumière Nettoyages SA in Neuchâtel. Jeden Monat ziehen sie mir Fr. 45.– für «tenue de travail» ab, obwohl ich nur zwei T-Shirts und eine Hose bekommen habe. Ist das erlaubt? Meine Kollegin Silvana sagt, bei ihr ist es gleich.\n\nFreundliche Grüsse\nJosiane"
+  ],
+  "expected": [
+    {
+      "text": "Josiane Ferreira dos Santos",
+      "type": "PERSON"
+    },
+    {
+      "text": "josi.fsantos@example.com",
+      "type": "EMAIL"
+    },
+    {
+      "text": "neuchatel@unia-example.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "2. Dezember 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Brasilien",
+      "type": "COUNTRY"
+    },
+    {
+      "text": "Winterthur",
+      "type": "CITY"
+    },
+    {
+      "text": "Juli 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Lac & Lumière Nettoyages SA",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Neuchâtel",
+      "type": "CITY"
+    },
+    {
+      "text": "Fr. 45.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Silvana",
+      "type": "PERSON"
+    },
+    {
+      "text": "Josiane",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 5,
+        "end": 32,
+        "text": "Josiane Ferreira dos Santos",
+        "type": "PERSON"
+      },
+      {
+        "start": 34,
+        "end": 58,
+        "text": "josi.fsantos@example.com",
+        "type": "EMAIL"
+      },
+      {
+        "start": 64,
+        "end": 89,
+        "text": "neuchatel@unia-example.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 97,
+        "end": 113,
+        "text": "2. Dezember 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 174,
+        "end": 183,
+        "text": "Brasilien",
+        "type": "COUNTRY"
+      },
+      {
+        "start": 203,
+        "end": 213,
+        "text": "Winterthur",
+        "type": "CITY"
+      },
+      {
+        "start": 263,
+        "end": 272,
+        "text": "Juli 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 300,
+        "end": 327,
+        "text": "Lac & Lumière Nettoyages SA",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 331,
+        "end": 340,
+        "text": "Neuchâtel",
+        "type": "CITY"
+      },
+      {
+        "start": 369,
+        "end": 377,
+        "text": "Fr. 45.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 495,
+        "end": 502,
+        "text": "Silvana",
+        "type": "PERSON"
+      },
+      {
+        "start": 552,
+        "end": 559,
+        "text": "Josiane",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

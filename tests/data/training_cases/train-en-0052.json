@@ -1,0 +1,129 @@
+{
+  "name": "train-en-0052",
+  "description": "Chat about unpaid extra hours in a private household placed by an agency, Reinigung, English. Written by hand, all data is fictional.",
+  "documents": [
+    "[14:02] Maricel: Hi Ms Steiner, the Hürlimann family asked me to stay until 7 pm again yesterday, thats 3 extra hours. Will the agency pay this?\n[14:20] Jacqueline Steiner (Perla Home Services): Hi Maricel, extra hours have to be agreed with us first. Did they sign your timesheet?\n[14:22] Maricel: no. Mr and Mrs Hürlimann said they will tell you. Its the third time this month\n[14:31] Jacqueline Steiner (Perla Home Services): I will call them. Please write all hours with date in the app, e.g. 11.11. and 13.11.\n[14:33] Maricel: ok thank you. my number changed, now 076 503 88 12"
+  ],
+  "expected": [
+    {
+      "text": "Maricel",
+      "type": "PERSON"
+    },
+    {
+      "text": "Steiner",
+      "type": "PERSON"
+    },
+    {
+      "text": "Hürlimann",
+      "type": "FAMILY"
+    },
+    {
+      "text": "Jacqueline Steiner",
+      "type": "PERSON"
+    },
+    {
+      "text": "Perla Home Services",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "11.11.",
+      "type": "DATE"
+    },
+    {
+      "text": "13.11.",
+      "type": "DATE"
+    },
+    {
+      "text": "076 503 88 12",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 8,
+        "end": 15,
+        "text": "Maricel",
+        "type": "PERSON"
+      },
+      {
+        "start": 23,
+        "end": 30,
+        "text": "Steiner",
+        "type": "PERSON"
+      },
+      {
+        "start": 36,
+        "end": 45,
+        "text": "Hürlimann",
+        "type": "FAMILY"
+      },
+      {
+        "start": 153,
+        "end": 171,
+        "text": "Jacqueline Steiner",
+        "type": "PERSON"
+      },
+      {
+        "start": 173,
+        "end": 192,
+        "text": "Perla Home Services",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 198,
+        "end": 205,
+        "text": "Maricel",
+        "type": "PERSON"
+      },
+      {
+        "start": 290,
+        "end": 297,
+        "text": "Maricel",
+        "type": "PERSON"
+      },
+      {
+        "start": 314,
+        "end": 323,
+        "text": "Hürlimann",
+        "type": "FAMILY"
+      },
+      {
+        "start": 387,
+        "end": 405,
+        "text": "Jacqueline Steiner",
+        "type": "PERSON"
+      },
+      {
+        "start": 407,
+        "end": 426,
+        "text": "Perla Home Services",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 497,
+        "end": 503,
+        "text": "11.11.",
+        "type": "DATE"
+      },
+      {
+        "start": 508,
+        "end": 514,
+        "text": "13.11.",
+        "type": "DATE"
+      },
+      {
+        "start": 523,
+        "end": 530,
+        "text": "Maricel",
+        "type": "PERSON"
+      },
+      {
+        "start": 569,
+        "end": 582,
+        "text": "076 503 88 12",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

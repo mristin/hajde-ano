@@ -1,0 +1,79 @@
+{
+  "name": "train-es-0848",
+  "description": "Care auxiliary complains to cantonal inspectorate about excessive working hours in private care home, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "A la Kantonales Arbeitsinspektorat Aargau\nAsunto: denuncia anónima – Pflegeresidenz Seerose AG, Seengen\n\nTrabajo como auxiliar en esta residencia. En las últimas semanas hubo días con turnos de 13 horas sin pausa de comida. Del 7 al 20 de octubre de 2024 trabajé 12 días seguidos. Varias compañeras, todas extranjeras, tienen miedo de quejarse. La responsable de turnos, Sra. Gisela Fankhauser, borra las horas extra del sistema.\n\nNo doy mi nombre por miedo a represalias. Les pido una inspección sin aviso.\n\nSeengen, 24.10.2024"
+  ],
+  "expected": [
+    {
+      "text": "Kantonales Arbeitsinspektorat Aargau",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "Pflegeresidenz Seerose AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Seengen",
+      "type": "CITY"
+    },
+    {
+      "text": "7 al 20 de octubre de 2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Gisela Fankhauser",
+      "type": "PERSON"
+    },
+    {
+      "text": "24.10.2024",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 5,
+        "end": 41,
+        "text": "Kantonales Arbeitsinspektorat Aargau",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 69,
+        "end": 94,
+        "text": "Pflegeresidenz Seerose AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 96,
+        "end": 103,
+        "text": "Seengen",
+        "type": "CITY"
+      },
+      {
+        "start": 228,
+        "end": 254,
+        "text": "7 al 20 de octubre de 2024",
+        "type": "DATE"
+      },
+      {
+        "start": 376,
+        "end": 393,
+        "text": "Gisela Fankhauser",
+        "type": "PERSON"
+      },
+      {
+        "start": 509,
+        "end": 516,
+        "text": "Seengen",
+        "type": "CITY"
+      },
+      {
+        "start": 518,
+        "end": 528,
+        "text": "24.10.2024",
+        "type": "DATE"
+      }
+    ]
+  ]
+}

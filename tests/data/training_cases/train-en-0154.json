@@ -1,0 +1,73 @@
+{
+  "name": "train-en-0154",
+  "description": "SMS from employer demanding staff room be vacated, Gastro, English. Written by hand, all data is fictional.",
+  "documents": [
+    "From: +41 79 302 18 44\nDeepak, as discussed you finish on Sunday. Room key back to Mrs Gerber latest Monday 10:00. If room not empty we put your things in the cellar. Last salary minus CHF 260 for the room in March. Rolf, Gasthof Bären Sumiswald"
+  ],
+  "expected": [
+    {
+      "text": "+41 79 302 18 44",
+      "type": "PHONE"
+    },
+    {
+      "text": "Deepak",
+      "type": "PERSON"
+    },
+    {
+      "text": "Gerber",
+      "type": "PERSON"
+    },
+    {
+      "text": "CHF 260",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Rolf",
+      "type": "PERSON"
+    },
+    {
+      "text": "Gasthof Bären Sumiswald",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 6,
+        "end": 22,
+        "text": "+41 79 302 18 44",
+        "type": "PHONE"
+      },
+      {
+        "start": 23,
+        "end": 29,
+        "text": "Deepak",
+        "type": "PERSON"
+      },
+      {
+        "start": 87,
+        "end": 93,
+        "text": "Gerber",
+        "type": "PERSON"
+      },
+      {
+        "start": 185,
+        "end": 192,
+        "text": "CHF 260",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 216,
+        "end": 220,
+        "text": "Rolf",
+        "type": "PERSON"
+      },
+      {
+        "start": 222,
+        "end": 245,
+        "text": "Gasthof Bären Sumiswald",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

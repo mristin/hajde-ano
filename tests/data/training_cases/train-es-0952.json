@@ -1,0 +1,129 @@
+{
+  "name": "train-es-0952",
+  "description": "WhatsApp chat between cleaner and counsellor about a police report after the boss threatened her, cleaning, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "[09:12] Yesenia: hola señora Brändli, ayer el jefe me grito y me empujo contra la puerta cuando le pedi mi salario de noviembre 😢\n[09:14] Yesenia: fui a la policia en Winterthur pero no entendian bien\n[09:20] Brändli: Hola Yesenia, lo siento mucho. ¿Te dieron un papel o número?\n[09:23] Yesenia: si dice Rapport Nr. KAPO-ZH 2024-118734\n[09:25] Brändli: Muy bien. Guarda ese papel. Mañana a las 10 te espero en la oficina de la Stadtmission, Lagerhausstrasse 6. Hablamos también de los CHF 2'150 que te debe Brillant Fassadenpflege.\n[09:26] Yesenia: gracias 🙏"
+  ],
+  "expected": [
+    {
+      "text": "Yesenia",
+      "type": "PERSON"
+    },
+    {
+      "text": "Brändli",
+      "type": "PERSON"
+    },
+    {
+      "text": "Winterthur",
+      "type": "CITY"
+    },
+    {
+      "text": "KAPO-ZH 2024-118734",
+      "type": "CASE_NUMBER"
+    },
+    {
+      "text": "Stadtmission",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Lagerhausstrasse 6",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "CHF 2'150",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Brillant Fassadenpflege",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 8,
+        "end": 15,
+        "text": "Yesenia",
+        "type": "PERSON"
+      },
+      {
+        "start": 29,
+        "end": 36,
+        "text": "Brändli",
+        "type": "PERSON"
+      },
+      {
+        "start": 138,
+        "end": 145,
+        "text": "Yesenia",
+        "type": "PERSON"
+      },
+      {
+        "start": 167,
+        "end": 177,
+        "text": "Winterthur",
+        "type": "CITY"
+      },
+      {
+        "start": 209,
+        "end": 216,
+        "text": "Brändli",
+        "type": "PERSON"
+      },
+      {
+        "start": 223,
+        "end": 230,
+        "text": "Yesenia",
+        "type": "PERSON"
+      },
+      {
+        "start": 287,
+        "end": 294,
+        "text": "Yesenia",
+        "type": "PERSON"
+      },
+      {
+        "start": 316,
+        "end": 335,
+        "text": "KAPO-ZH 2024-118734",
+        "type": "CASE_NUMBER"
+      },
+      {
+        "start": 344,
+        "end": 351,
+        "text": "Brändli",
+        "type": "PERSON"
+      },
+      {
+        "start": 427,
+        "end": 439,
+        "text": "Stadtmission",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 441,
+        "end": 459,
+        "text": "Lagerhausstrasse 6",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 485,
+        "end": 494,
+        "text": "CHF 2'150",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 507,
+        "end": 530,
+        "text": "Brillant Fassadenpflege",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 540,
+        "end": 547,
+        "text": "Yesenia",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

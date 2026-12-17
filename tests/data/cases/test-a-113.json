@@ -1,0 +1,119 @@
+{
+  "name": "test-a-113",
+  "description": "Female forklift driver discovers she earns less than a male colleague in the same job, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "Von: Regula Wüthrich <r.wuethrich@example.ch>\nAn: Unia Aargau\nBetreff: Lohn tiefer als bei den Männern\n\nGuten Tag\n\nIch arbeite seit sechs Jahren als Staplerfahrerin im Lager der Aargauer Getränkelogistik AG in Wettingen. Durch Zufall habe ich die Lohnabrechnung eines Kollegen gesehen, Herr Marko Šimić, gleiche Funktion, seit vier Jahren im Betrieb. Er verdient CHF 5'120, ich CHF 4'480.\n\nDer Lagerchef, Herr Bruno Schüpbach, sagt, Männer könne man «flexibler einsetzen». Ich mache aber genau die gleichen Schichten, auch nachts.\n\nWas kann ich tun, ohne dass Herr Šimić Probleme bekommt?\n\nFreundliche Grüsse\nRegula Wüthrich"
+  ],
+  "expected": [
+    {
+      "text": "Regula Wüthrich",
+      "type": "PERSON"
+    },
+    {
+      "text": "r.wuethrich@example.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "Unia Aargau",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Aargauer Getränkelogistik AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Wettingen",
+      "type": "CITY"
+    },
+    {
+      "text": "Marko Šimić",
+      "type": "PERSON"
+    },
+    {
+      "text": "CHF 5'120",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 4'480",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Bruno Schüpbach",
+      "type": "PERSON"
+    },
+    {
+      "text": "Šimić",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 5,
+        "end": 20,
+        "text": "Regula Wüthrich",
+        "type": "PERSON"
+      },
+      {
+        "start": 22,
+        "end": 44,
+        "text": "r.wuethrich@example.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 50,
+        "end": 61,
+        "text": "Unia Aargau",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 178,
+        "end": 206,
+        "text": "Aargauer Getränkelogistik AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 210,
+        "end": 219,
+        "text": "Wettingen",
+        "type": "CITY"
+      },
+      {
+        "start": 291,
+        "end": 302,
+        "text": "Marko Šimić",
+        "type": "PERSON"
+      },
+      {
+        "start": 363,
+        "end": 372,
+        "text": "CHF 5'120",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 378,
+        "end": 387,
+        "text": "CHF 4'480",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 410,
+        "end": 425,
+        "text": "Bruno Schüpbach",
+        "type": "PERSON"
+      },
+      {
+        "start": 565,
+        "end": 570,
+        "text": "Šimić",
+        "type": "PERSON"
+      },
+      {
+        "start": 609,
+        "end": 624,
+        "text": "Regula Wüthrich",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

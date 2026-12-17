@@ -1,0 +1,106 @@
+{
+  "name": "train-g-083-ch",
+  "description": "Two documents: payroll complaint e-mail from courier and reply from small courier firm owner in Rapperswil-Jona, Logistik. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "Hallo Herr Schuler\n\nAuf meiner Lohnabrechnung November steht ein Abzug «Fahrzeugmiete» von CHF 380.–. Im Vertrag steht, dass das Auto von der Firma gestellt wird. Ich möchte, dass Sie das korrigieren und mir zurückzahlen, auch für September und Oktober, total CHF 1'140.–.\n\nGruss\nDenis Hadziomerovic\nKurier, Fahrzeug SG 48217",
+    "Hoi Denis\n\nDu nimmst das Auto am Wochenende auch privat mit nach Uznach, das ist die Miete dafür. Wenn du das Auto nur geschäftlich brauchst, fällt der Abzug weg. Ab Dezember gibt es keinen Abzug mehr, wenn du es jeden Abend im Depot an der Neuhofstrasse abstellst.\n\nGruss\nUrs Schuler, Inhaber\nObersee Kurierdienst GmbH, Rapperswil-Jona"
+  ],
+  "expected": [
+    {
+      "text": "Schuler",
+      "type": "PERSON"
+    },
+    {
+      "text": "CHF 380.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 1'140.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Denis Hadziomerovic",
+      "type": "PERSON"
+    },
+    {
+      "text": "Denis",
+      "type": "PERSON"
+    },
+    {
+      "text": "Uznach",
+      "type": "CITY"
+    },
+    {
+      "text": "Urs Schuler",
+      "type": "PERSON"
+    },
+    {
+      "text": "Obersee Kurierdienst GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Rapperswil-Jona",
+      "type": "CITY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 11,
+        "end": 18,
+        "text": "Schuler",
+        "type": "PERSON"
+      },
+      {
+        "start": 91,
+        "end": 100,
+        "text": "CHF 380.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 260,
+        "end": 271,
+        "text": "CHF 1'140.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 280,
+        "end": 299,
+        "text": "Denis Hadziomerovic",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 4,
+        "end": 9,
+        "text": "Denis",
+        "type": "PERSON"
+      },
+      {
+        "start": 65,
+        "end": 71,
+        "text": "Uznach",
+        "type": "CITY"
+      },
+      {
+        "start": 273,
+        "end": 284,
+        "text": "Urs Schuler",
+        "type": "PERSON"
+      },
+      {
+        "start": 294,
+        "end": 319,
+        "text": "Obersee Kurierdienst GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 321,
+        "end": 336,
+        "text": "Rapperswil-Jona",
+        "type": "CITY"
+      }
+    ]
+  ]
+}

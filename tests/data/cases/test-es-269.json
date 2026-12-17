@@ -1,0 +1,113 @@
+{
+  "name": "test-es-269",
+  "description": "Counsellor explains notice periods to a new client by e-mail, cleaning in private households, Reinigung, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Asunto: Su pregunta sobre el preaviso\n\nEstimada Sra. Yaritza Peguero:\n\nGracias por su mensaje. Usted limpia desde hace tres años en la casa de la familia Hürlimann en Küsnacht, 12 horas por semana, pagada en efectivo. La señora de la casa le dijo el domingo que «a partir de la semana que viene» ya no la necesitan.\n\nAunque no haya contrato escrito, existe un contrato de trabajo. En su tercer año el plazo de preaviso es de dos meses al final de un mes (el contrato tipo para el trabajo doméstico del cantón de Zúrich puede prever lo mismo). Si el despido fue el 11 de agosto de 2024, el contrato termina el 31 de octubre de 2024 y tienen que pagarle hasta entonces: unos CHF 1'560.– por mes.\n\nTambién conviene verificar si la familia paga las cotizaciones sociales. Puede llamarme al 044 291 07 63.\n\nSaludos,\nInés Carrasco, Centro de Contacto Suizos-Inmigrantes"
+  ],
+  "expected": [
+    {
+      "text": "Yaritza Peguero",
+      "type": "PERSON"
+    },
+    {
+      "text": "Hürlimann",
+      "type": "FAMILY"
+    },
+    {
+      "text": "Küsnacht",
+      "type": "CITY"
+    },
+    {
+      "text": "Zúrich",
+      "type": "CITY"
+    },
+    {
+      "text": "11 de agosto de 2024",
+      "type": "DATE"
+    },
+    {
+      "text": "31 de octubre de 2024",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 1'560.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "044 291 07 63",
+      "type": "PHONE"
+    },
+    {
+      "text": "Inés Carrasco",
+      "type": "PERSON"
+    },
+    {
+      "text": "Centro de Contacto Suizos-Inmigrantes",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 53,
+        "end": 68,
+        "text": "Yaritza Peguero",
+        "type": "PERSON"
+      },
+      {
+        "start": 154,
+        "end": 163,
+        "text": "Hürlimann",
+        "type": "FAMILY"
+      },
+      {
+        "start": 167,
+        "end": 175,
+        "text": "Küsnacht",
+        "type": "CITY"
+      },
+      {
+        "start": 512,
+        "end": 518,
+        "text": "Zúrich",
+        "type": "CITY"
+      },
+      {
+        "start": 564,
+        "end": 584,
+        "text": "11 de agosto de 2024",
+        "type": "DATE"
+      },
+      {
+        "start": 609,
+        "end": 630,
+        "text": "31 de octubre de 2024",
+        "type": "DATE"
+      },
+      {
+        "start": 673,
+        "end": 684,
+        "text": "CHF 1'560.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 786,
+        "end": 799,
+        "text": "044 291 07 63",
+        "type": "PHONE"
+      },
+      {
+        "start": 811,
+        "end": 824,
+        "text": "Inés Carrasco",
+        "type": "PERSON"
+      },
+      {
+        "start": 826,
+        "end": 863,
+        "text": "Centro de Contacto Suizos-Inmigrantes",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

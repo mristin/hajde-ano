@@ -1,0 +1,173 @@
+{
+  "name": "train-es-0979",
+  "description": "Police report extract (translated) on assault of a dishwasher by the restaurant owner over a wage dispute, Gastro, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Kantonspolizei Graubünden – Polizeiposten Davos\nResumen de la denuncia (traducción para la persona denunciante)\nRef. policial: KAPO-GR 2025/03318\n\nDenunciante: Sr. Ramiro Alejandro Gutiérrez Vela, nacido el 17.09.1993, nacionalidad boliviana, domiciliado en Promenade 88, 7270 Davos Platz.\nDenunciado: Sr. Curdin Bundi, propietario del restaurante Stübli zur Parsenn.\n\nHechos según el denunciante: el 6 de enero de 2025, hacia las 23:30, el denunciante reclamó en la cocina el pago de 320 horas extra. El denunciado lo empujó contra la mesa de acero y le dio un puñetazo. Un colega, Sr. Rui Pimentel Barros, presenció los hechos. El denunciante acudió al día siguiente al Spital Davos; certificado adjunto.\n\nDelitos denunciados: lesiones simples, amenazas.\nRegistrado por: Wm Gianna Caduff, 07.01.2025"
+  ],
+  "expected": [
+    {
+      "text": "Kantonspolizei Graubünden",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "Polizeiposten Davos",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "KAPO-GR 2025/03318",
+      "type": "CASE_NUMBER"
+    },
+    {
+      "text": "Ramiro Alejandro Gutiérrez Vela",
+      "type": "PERSON"
+    },
+    {
+      "text": "17.09.1993",
+      "type": "DATE_OF_BIRTH"
+    },
+    {
+      "text": "boliviana",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Promenade 88",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "7270",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Davos Platz",
+      "type": "CITY"
+    },
+    {
+      "text": "Curdin Bundi",
+      "type": "PERSON"
+    },
+    {
+      "text": "Stübli zur Parsenn",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "6 de enero de 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Rui Pimentel Barros",
+      "type": "PERSON"
+    },
+    {
+      "text": "Spital Davos",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Gianna Caduff",
+      "type": "PERSON"
+    },
+    {
+      "text": "07.01.2025",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 25,
+        "text": "Kantonspolizei Graubünden",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 28,
+        "end": 47,
+        "text": "Polizeiposten Davos",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 127,
+        "end": 145,
+        "text": "KAPO-GR 2025/03318",
+        "type": "CASE_NUMBER"
+      },
+      {
+        "start": 164,
+        "end": 195,
+        "text": "Ramiro Alejandro Gutiérrez Vela",
+        "type": "PERSON"
+      },
+      {
+        "start": 207,
+        "end": 217,
+        "text": "17.09.1993",
+        "type": "DATE_OF_BIRTH"
+      },
+      {
+        "start": 232,
+        "end": 241,
+        "text": "boliviana",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 258,
+        "end": 270,
+        "text": "Promenade 88",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 272,
+        "end": 276,
+        "text": "7270",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 277,
+        "end": 288,
+        "text": "Davos Platz",
+        "type": "CITY"
+      },
+      {
+        "start": 306,
+        "end": 318,
+        "text": "Curdin Bundi",
+        "type": "PERSON"
+      },
+      {
+        "start": 348,
+        "end": 366,
+        "text": "Stübli zur Parsenn",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 401,
+        "end": 419,
+        "text": "6 de enero de 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 587,
+        "end": 606,
+        "text": "Rui Pimentel Barros",
+        "type": "PERSON"
+      },
+      {
+        "start": 672,
+        "end": 684,
+        "text": "Spital Davos",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 776,
+        "end": 789,
+        "text": "Gianna Caduff",
+        "type": "PERSON"
+      },
+      {
+        "start": 791,
+        "end": 801,
+        "text": "07.01.2025",
+        "type": "DATE"
+      }
+    ]
+  ]
+}

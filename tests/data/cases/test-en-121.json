@@ -1,0 +1,113 @@
+{
+  "name": "test-en-121",
+  "description": "E-mail of an airport cargo ramp agent contesting deductions for protective equipment, Logistik, English. Written by hand, all data is fictional.",
+  "documents": [
+    "Subject: Deductions on my October payslip – staff no. 40-2281\n\nDear Ms Hollenstein,\n\nI'm writing about my October payslip from Skyport Cargo Handling AG at the airport in Kloten. Three items were deducted that I never agreed to: safety boots CHF 129.90, a high-visibility winter jacket CHF 85.– and a \"badge replacement fee\" of CHF 50.–.\n\nThe boots and the jacket are mandatory protective equipment, which the employer has to provide free of charge. The badge was not lost by me; it stopped working on 16 October and security replaced it at the gate.\n\nI'd appreciate a correction on the November payslip.\n\nKind regards,\nAoife Brennan-Kilbride\nRamp agent, night shift\naoife.bk@gmx.ch"
+  ],
+  "expected": [
+    {
+      "text": "40-2281",
+      "type": "CUSTOMER_NUMBER"
+    },
+    {
+      "text": "Hollenstein",
+      "type": "PERSON"
+    },
+    {
+      "text": "Skyport Cargo Handling AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Kloten",
+      "type": "CITY"
+    },
+    {
+      "text": "CHF 129.90",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 85.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 50.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "16 October",
+      "type": "DATE"
+    },
+    {
+      "text": "Aoife Brennan-Kilbride",
+      "type": "PERSON"
+    },
+    {
+      "text": "aoife.bk@gmx.ch",
+      "type": "EMAIL"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 54,
+        "end": 61,
+        "text": "40-2281",
+        "type": "CUSTOMER_NUMBER"
+      },
+      {
+        "start": 71,
+        "end": 82,
+        "text": "Hollenstein",
+        "type": "PERSON"
+      },
+      {
+        "start": 127,
+        "end": 152,
+        "text": "Skyport Cargo Handling AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 171,
+        "end": 177,
+        "text": "Kloten",
+        "type": "CITY"
+      },
+      {
+        "start": 242,
+        "end": 252,
+        "text": "CHF 129.90",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 286,
+        "end": 294,
+        "text": "CHF 85.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 328,
+        "end": 336,
+        "text": "CHF 50.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 502,
+        "end": 512,
+        "text": "16 October",
+        "type": "DATE"
+      },
+      {
+        "start": 620,
+        "end": 642,
+        "text": "Aoife Brennan-Kilbride",
+        "type": "PERSON"
+      },
+      {
+        "start": 667,
+        "end": 682,
+        "text": "aoife.bk@gmx.ch",
+        "type": "EMAIL"
+      }
+    ]
+  ]
+}

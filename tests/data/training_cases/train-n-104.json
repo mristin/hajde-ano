@@ -1,0 +1,212 @@
+{
+  "name": "train-n-104",
+  "description": "Move-out inspection report of a company studio and counselling note disputing mould damage, Reinigung. Written by hand, all data is fictional.",
+  "documents": [
+    "Abnahmeprotokoll Wohnungsrückgabe\nObjekt: 1-Zimmer-Studio, Grabenweg 7, 9500 Wil\nVermieterin: Glanzwerk Facility Services GmbH\nMieterin: Kovalenko Oksana, Personal-Nr. GW-2291\nDatum Rückgabe: 15.08.2025\n\nKüche: Backofen verschmutzt – Reinigung CHF 120.00\nBad: Silikonfugen schimmlig – Ersatz CHF 340.00\nWohnraum: 3 Dübellöcher – CHF 90.00\nSchlüssel: 2 von 2 retour\n\nTotal zulasten Mieterin: CHF 550.00\nVerrechnung mit Depot CHF 1'000.00, Restbetrag CHF 450.00\n\nUnterschrift Vermieterin: P. Hirschi\nUnterschrift Mieterin: (verweigert)",
+    "Aktennotiz Beratungsstelle für Migrantinnen Ostschweiz, 21.08.2025\n\nFrau Oksana Kovalenko (ukrainische Staatsangehörige, Status S) hat das Protokoll nicht unterschrieben. Der Schimmel im Bad sei schon beim Einzug da gewesen, sie habe dies im März per SMS an Herrn Pius Hirschi gemeldet. Die SMS liegt vor. Dübellöcher in üblichem Umfang sind gemäss Praxis keine Beschädigung. Wir fordern die vollen CHF 1'000.00 zurück."
+  ],
+  "expected": [
+    {
+      "text": "Grabenweg 7",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "9500",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Wil",
+      "type": "CITY"
+    },
+    {
+      "text": "Glanzwerk Facility Services GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Kovalenko Oksana",
+      "type": "PERSON"
+    },
+    {
+      "text": "GW-2291",
+      "type": "CUSTOMER_NUMBER"
+    },
+    {
+      "text": "15.08.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 120.00",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 340.00",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 90.00",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 550.00",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 1'000.00",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 450.00",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "P. Hirschi",
+      "type": "PERSON"
+    },
+    {
+      "text": "Beratungsstelle für Migrantinnen Ostschweiz",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "21.08.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Oksana Kovalenko",
+      "type": "PERSON"
+    },
+    {
+      "text": "ukrainische",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Pius Hirschi",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 59,
+        "end": 70,
+        "text": "Grabenweg 7",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 72,
+        "end": 76,
+        "text": "9500",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 77,
+        "end": 80,
+        "text": "Wil",
+        "type": "CITY"
+      },
+      {
+        "start": 94,
+        "end": 126,
+        "text": "Glanzwerk Facility Services GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 137,
+        "end": 153,
+        "text": "Kovalenko Oksana",
+        "type": "PERSON"
+      },
+      {
+        "start": 168,
+        "end": 175,
+        "text": "GW-2291",
+        "type": "CUSTOMER_NUMBER"
+      },
+      {
+        "start": 192,
+        "end": 202,
+        "text": "15.08.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 244,
+        "end": 254,
+        "text": "CHF 120.00",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 292,
+        "end": 302,
+        "text": "CHF 340.00",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 329,
+        "end": 338,
+        "text": "CHF 90.00",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 391,
+        "end": 401,
+        "text": "CHF 550.00",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 424,
+        "end": 436,
+        "text": "CHF 1'000.00",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 449,
+        "end": 459,
+        "text": "CHF 450.00",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 487,
+        "end": 497,
+        "text": "P. Hirschi",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 11,
+        "end": 54,
+        "text": "Beratungsstelle für Migrantinnen Ostschweiz",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 56,
+        "end": 66,
+        "text": "21.08.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 73,
+        "end": 89,
+        "text": "Oksana Kovalenko",
+        "type": "PERSON"
+      },
+      {
+        "start": 91,
+        "end": 102,
+        "text": "ukrainische",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 264,
+        "end": 276,
+        "text": "Pius Hirschi",
+        "type": "PERSON"
+      },
+      {
+        "start": 399,
+        "end": 411,
+        "text": "CHF 1'000.00",
+        "type": "AMOUNT"
+      }
+    ]
+  ]
+}

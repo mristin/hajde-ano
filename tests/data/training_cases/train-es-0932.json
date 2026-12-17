@@ -1,0 +1,109 @@
+{
+  "name": "train-es-0932",
+  "description": "Chat between client and counsellor about family name in social assistance and child benefits, family by surname, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Sra. Wittwer (Sozialdienst Köniz): Buenos días. Para la familia Taco Cutipa todavía falta la decisión de la caja de compensación sobre los subsidios familiares.\nNilda: buenos dias señora, mi esposo ya lo pidio en la empresa en septiembre\nSra. Wittwer (Sozialdienst Köniz): ¿Qué empresa?\nNilda: Bahnhofbuffet Köniz, el trabaja ahi de lavaplatos\nSra. Wittwer (Sozialdienst Köniz): Gracias. Mientras no llegue, contamos los subsidios como ingreso de CHF 430.–. Si después los pagan con retraso, hay que devolvernos esa parte.\nNilda: ok entiendo, le aviso cuando llegue"
+  ],
+  "expected": [
+    {
+      "text": "Wittwer",
+      "type": "PERSON"
+    },
+    {
+      "text": "Sozialdienst Köniz",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "Taco Cutipa",
+      "type": "FAMILY"
+    },
+    {
+      "text": "Nilda",
+      "type": "PERSON"
+    },
+    {
+      "text": "Bahnhofbuffet Köniz",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "CHF 430.–",
+      "type": "AMOUNT"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 5,
+        "end": 12,
+        "text": "Wittwer",
+        "type": "PERSON"
+      },
+      {
+        "start": 14,
+        "end": 32,
+        "text": "Sozialdienst Köniz",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 64,
+        "end": 75,
+        "text": "Taco Cutipa",
+        "type": "FAMILY"
+      },
+      {
+        "start": 161,
+        "end": 166,
+        "text": "Nilda",
+        "type": "PERSON"
+      },
+      {
+        "start": 243,
+        "end": 250,
+        "text": "Wittwer",
+        "type": "PERSON"
+      },
+      {
+        "start": 252,
+        "end": 270,
+        "text": "Sozialdienst Köniz",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 287,
+        "end": 292,
+        "text": "Nilda",
+        "type": "PERSON"
+      },
+      {
+        "start": 294,
+        "end": 313,
+        "text": "Bahnhofbuffet Köniz",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 349,
+        "end": 356,
+        "text": "Wittwer",
+        "type": "PERSON"
+      },
+      {
+        "start": 358,
+        "end": 376,
+        "text": "Sozialdienst Köniz",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 447,
+        "end": 456,
+        "text": "CHF 430.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 523,
+        "end": 528,
+        "text": "Nilda",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

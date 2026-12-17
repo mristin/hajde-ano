@@ -1,0 +1,161 @@
+{
+  "name": "train-es-0497",
+  "description": "Boss refuses to attend conciliation, worker's worried message and counsellor note on default decision, cleaner, Reinigung, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "SMS del Sr. Cengiz Kocabaş (Blitzblank Service GmbH), 22.01.2025, traducido del alemán:\n«Rosa, no voy a ir al juez de paz. No vas a recibir nada más.»",
+    "Mensaje de Rosa Elvira Chumpitaz a la asesora, 22.01.2025:\nSeñora Andrea, mire lo que me escribió el jefe. Tengo miedo, ¿igual tengo que ir?",
+    "Nota de Andrea Schnyder (Unia Nordwestschweiz), 23.01.2025: sí, Rosa tiene que ir a la audiencia del 29.01.2025 en la Schlichtungsstelle Arbeitsrecht Basel-Landschaft. Si el empleador no se presenta, la autoridad puede conceder la autorización para proceder o, como la reclamación es de solo CHF 1'860.–, dictar ella misma la decisión a petición nuestra (posible hasta CHF 2'000.–). Lo pediremos."
+  ],
+  "expected": [
+    {
+      "text": "Cengiz Kocabaş",
+      "type": "PERSON"
+    },
+    {
+      "text": "Blitzblank Service GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "22.01.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Rosa",
+      "type": "PERSON"
+    },
+    {
+      "text": "Rosa Elvira Chumpitaz",
+      "type": "PERSON"
+    },
+    {
+      "text": "Andrea",
+      "type": "PERSON"
+    },
+    {
+      "text": "Andrea Schnyder",
+      "type": "PERSON"
+    },
+    {
+      "text": "Unia Nordwestschweiz",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "23.01.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "29.01.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Schlichtungsstelle Arbeitsrecht Basel-Landschaft",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "CHF 1'860.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 2'000.–",
+      "type": "AMOUNT"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 12,
+        "end": 26,
+        "text": "Cengiz Kocabaş",
+        "type": "PERSON"
+      },
+      {
+        "start": 28,
+        "end": 51,
+        "text": "Blitzblank Service GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 54,
+        "end": 64,
+        "text": "22.01.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 89,
+        "end": 93,
+        "text": "Rosa",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 11,
+        "end": 32,
+        "text": "Rosa Elvira Chumpitaz",
+        "type": "PERSON"
+      },
+      {
+        "start": 47,
+        "end": 57,
+        "text": "22.01.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 66,
+        "end": 72,
+        "text": "Andrea",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 8,
+        "end": 23,
+        "text": "Andrea Schnyder",
+        "type": "PERSON"
+      },
+      {
+        "start": 25,
+        "end": 45,
+        "text": "Unia Nordwestschweiz",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 48,
+        "end": 58,
+        "text": "23.01.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 64,
+        "end": 68,
+        "text": "Rosa",
+        "type": "PERSON"
+      },
+      {
+        "start": 101,
+        "end": 111,
+        "text": "29.01.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 118,
+        "end": 166,
+        "text": "Schlichtungsstelle Arbeitsrecht Basel-Landschaft",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 292,
+        "end": 303,
+        "text": "CHF 1'860.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 369,
+        "end": 380,
+        "text": "CHF 2'000.–",
+        "type": "AMOUNT"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "name": "test-en-012",
+  "description": "E-mail of an Indian chef to a union asking about deductions for meals not eaten, Gastro, English. Written by hand, all data is fictional.",
+  "documents": [
+    "Subject: question about meal deductions\n\nDear Sir or Madam,\n\nmy name is Harpreet Singh Bains, I work as tandoor chef in Restaurant Maharaja Gardens in Winterthur since March 2023. Every month the employer deducts CHF 380 for meals, but I am vegetarian and I bring my own food, I never eat the staff meal. My colleague Ms Lakshmi says it is the same for her.\n\nIs this legal? My contract says nothing about meals. I attach my payslip of 30 April 2024.\n\nThank you,\nHarpreet\n+41 78 903 55 12"
+  ],
+  "expected": [
+    {
+      "text": "Harpreet Singh Bains",
+      "type": "PERSON"
+    },
+    {
+      "text": "Restaurant Maharaja Gardens",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Winterthur",
+      "type": "CITY"
+    },
+    {
+      "text": "CHF 380",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Lakshmi",
+      "type": "PERSON"
+    },
+    {
+      "text": "30 April 2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Harpreet",
+      "type": "PERSON"
+    },
+    {
+      "text": "+41 78 903 55 12",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 72,
+        "end": 92,
+        "text": "Harpreet Singh Bains",
+        "type": "PERSON"
+      },
+      {
+        "start": 120,
+        "end": 147,
+        "text": "Restaurant Maharaja Gardens",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 151,
+        "end": 161,
+        "text": "Winterthur",
+        "type": "CITY"
+      },
+      {
+        "start": 213,
+        "end": 220,
+        "text": "CHF 380",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 321,
+        "end": 328,
+        "text": "Lakshmi",
+        "type": "PERSON"
+      },
+      {
+        "start": 435,
+        "end": 448,
+        "text": "30 April 2024",
+        "type": "DATE"
+      },
+      {
+        "start": 462,
+        "end": 470,
+        "text": "Harpreet",
+        "type": "PERSON"
+      },
+      {
+        "start": 471,
+        "end": 487,
+        "text": "+41 78 903 55 12",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

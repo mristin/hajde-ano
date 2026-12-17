@@ -1,0 +1,139 @@
+{
+  "name": "test-es-309",
+  "description": "Interpreter note at advice centre: couple employs Ecuadorian nanny without social insurance, domestic work, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Nota de la intérprete – Anlaufstelle Hausarbeit Bern-Mittelland, 21/03/2025\n\nIntérprete: Lucía Benavides. Asesora: Sra. Franziska Liechti.\n\nLa clienta, Sra. Mayra Toapanta, ecuatoriana, sin permiso de residencia, cuida a dos niños del matrimonio Rüegsegger en Muri bei Bern desde hace tres años, de lunes a viernes. Le pagan 2'100 francos al mes en efectivo. No está asegurada en la AVS ni contra accidentes.\n\nLa Sra. Liechti explica que los Rüegsegger están obligados a declararla, aunque no tenga permiso, y que puede usar el procedimiento simplificado (chèque emploi / Haushaltsscheck). La Sra. Toapanta tiene miedo de que la denuncien a la policía. Se acuerda no contactar todavía a los empleadores.\n\nCita siguiente: 04.04.2025."
+  ],
+  "expected": [
+    {
+      "text": "Anlaufstelle Hausarbeit Bern-Mittelland",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "21/03/2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Lucía Benavides",
+      "type": "PERSON"
+    },
+    {
+      "text": "Franziska Liechti",
+      "type": "PERSON"
+    },
+    {
+      "text": "Mayra Toapanta",
+      "type": "PERSON"
+    },
+    {
+      "text": "ecuatoriana",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Rüegsegger",
+      "type": "FAMILY"
+    },
+    {
+      "text": "Muri bei Bern",
+      "type": "CITY"
+    },
+    {
+      "text": "2'100 francos",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Liechti",
+      "type": "PERSON"
+    },
+    {
+      "text": "Toapanta",
+      "type": "PERSON"
+    },
+    {
+      "text": "04.04.2025",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 24,
+        "end": 63,
+        "text": "Anlaufstelle Hausarbeit Bern-Mittelland",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 65,
+        "end": 75,
+        "text": "21/03/2025",
+        "type": "DATE"
+      },
+      {
+        "start": 89,
+        "end": 104,
+        "text": "Lucía Benavides",
+        "type": "PERSON"
+      },
+      {
+        "start": 120,
+        "end": 137,
+        "text": "Franziska Liechti",
+        "type": "PERSON"
+      },
+      {
+        "start": 157,
+        "end": 171,
+        "text": "Mayra Toapanta",
+        "type": "PERSON"
+      },
+      {
+        "start": 173,
+        "end": 184,
+        "text": "ecuatoriana",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 246,
+        "end": 256,
+        "text": "Rüegsegger",
+        "type": "FAMILY"
+      },
+      {
+        "start": 260,
+        "end": 273,
+        "text": "Muri bei Bern",
+        "type": "CITY"
+      },
+      {
+        "start": 325,
+        "end": 338,
+        "text": "2'100 francos",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 418,
+        "end": 425,
+        "text": "Liechti",
+        "type": "PERSON"
+      },
+      {
+        "start": 442,
+        "end": 452,
+        "text": "Rüegsegger",
+        "type": "FAMILY"
+      },
+      {
+        "start": 598,
+        "end": 606,
+        "text": "Toapanta",
+        "type": "PERSON"
+      },
+      {
+        "start": 721,
+        "end": 731,
+        "text": "04.04.2025",
+        "type": "DATE"
+      }
+    ]
+  ]
+}

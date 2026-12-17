@@ -1,0 +1,142 @@
+{
+  "name": "test-a-029",
+  "description": "Sick courier told not to come back and wage withheld, chat transcript, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "Chatverlauf (Screenshot, vom Sekretariat abgetippt)\n\nChef Brühwiler: Serhat morgen 5 uhr in Volketswil, tour 14\nSerhat: Herr Brühwiler ich bin krank, habe Arztzeugnis bis freitag\nChef Brühwiler: Arztzeugnis interessiert mich nicht. Wenn du morgen nicht kommst brauchst du gar nicht mehr kommen\nSerhat: ich habe 39 grad fieber\nChef Brühwiler: Dann bring den Schlüssel vom Lieferwagen nach Uster und dein Lohn für März kriegst du wenn ich Zeit habe",
+    "Notiz: Serhat Demirtaş, Fahrer bei der Brühwiler Kurierdienst GmbH in Uster. Nachrichten vom 26.03.2025 und 27.03.2025. Kündigung während Krankheit, Sperrfrist prüfen; Lohn März 2025 einfordern."
+  ],
+  "expected": [
+    {
+      "text": "Brühwiler",
+      "type": "PERSON"
+    },
+    {
+      "text": "Serhat",
+      "type": "PERSON"
+    },
+    {
+      "text": "Volketswil",
+      "type": "CITY"
+    },
+    {
+      "text": "Uster",
+      "type": "CITY"
+    },
+    {
+      "text": "Serhat Demirtaş",
+      "type": "PERSON"
+    },
+    {
+      "text": "Brühwiler Kurierdienst GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "26.03.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "27.03.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "März 2025",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 58,
+        "end": 67,
+        "text": "Brühwiler",
+        "type": "PERSON"
+      },
+      {
+        "start": 69,
+        "end": 75,
+        "text": "Serhat",
+        "type": "PERSON"
+      },
+      {
+        "start": 92,
+        "end": 102,
+        "text": "Volketswil",
+        "type": "CITY"
+      },
+      {
+        "start": 112,
+        "end": 118,
+        "text": "Serhat",
+        "type": "PERSON"
+      },
+      {
+        "start": 125,
+        "end": 134,
+        "text": "Brühwiler",
+        "type": "PERSON"
+      },
+      {
+        "start": 184,
+        "end": 193,
+        "text": "Brühwiler",
+        "type": "PERSON"
+      },
+      {
+        "start": 294,
+        "end": 300,
+        "text": "Serhat",
+        "type": "PERSON"
+      },
+      {
+        "start": 331,
+        "end": 340,
+        "text": "Brühwiler",
+        "type": "PERSON"
+      },
+      {
+        "start": 388,
+        "end": 393,
+        "text": "Uster",
+        "type": "CITY"
+      }
+    ],
+    [
+      {
+        "start": 7,
+        "end": 22,
+        "text": "Serhat Demirtaş",
+        "type": "PERSON"
+      },
+      {
+        "start": 39,
+        "end": 66,
+        "text": "Brühwiler Kurierdienst GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 70,
+        "end": 75,
+        "text": "Uster",
+        "type": "CITY"
+      },
+      {
+        "start": 93,
+        "end": 103,
+        "text": "26.03.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 108,
+        "end": 118,
+        "text": "27.03.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 173,
+        "end": 182,
+        "text": "März 2025",
+        "type": "DATE"
+      }
+    ]
+  ]
+}

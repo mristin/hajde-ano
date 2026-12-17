@@ -1,0 +1,83 @@
+{
+  "name": "test-d-152",
+  "description": "Driver's overtime recorded by the tachograph refused because drivers are paid monthly, Logistik, Meyrin. Written by hand, all data is fictional.",
+  "documents": [
+    "« Hamid » (M. Abdelhamid Seddiki, Marocain), chauffeur chez Cargo Mandement Sàrl à Meyrin, a relevé grâce au tachygraphe 214 heures supplémentaires entre janvier et septembre 2026. Son patron, M. Yves Cornu, refuse de les payer : « Les chauffeurs sont payés au mois, point. »"
+  ],
+  "expected": [
+    {
+      "text": "Hamid",
+      "type": "PERSON"
+    },
+    {
+      "text": "Abdelhamid Seddiki",
+      "type": "PERSON"
+    },
+    {
+      "text": "Marocain",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Cargo Mandement Sàrl",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Meyrin",
+      "type": "CITY"
+    },
+    {
+      "text": "septembre 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Yves Cornu",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 2,
+        "end": 7,
+        "text": "Hamid",
+        "type": "PERSON"
+      },
+      {
+        "start": 14,
+        "end": 32,
+        "text": "Abdelhamid Seddiki",
+        "type": "PERSON"
+      },
+      {
+        "start": 34,
+        "end": 42,
+        "text": "Marocain",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 60,
+        "end": 80,
+        "text": "Cargo Mandement Sàrl",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 83,
+        "end": 89,
+        "text": "Meyrin",
+        "type": "CITY"
+      },
+      {
+        "start": 165,
+        "end": 179,
+        "text": "septembre 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 196,
+        "end": 206,
+        "text": "Yves Cornu",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

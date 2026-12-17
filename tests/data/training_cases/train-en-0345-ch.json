@@ -1,0 +1,53 @@
+{
+  "name": "train-en-0345-ch",
+  "description": "Brazilian au pair texts the agency that the host couple is separating, SMS in English, domestic work. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "Hi Sabine, its Thais Menezes Galvao. The Achermann family in Kriens are separating, the mother moved out yesterday with the kids. The father says I can stay but there is no work for me. Do I still get my 850 per month?? Can you find me new family? Thank you"
+  ],
+  "expected": [
+    {
+      "text": "Sabine",
+      "type": "PERSON"
+    },
+    {
+      "text": "Thais Menezes Galvao",
+      "type": "PERSON"
+    },
+    {
+      "text": "Achermann",
+      "type": "FAMILY"
+    },
+    {
+      "text": "Kriens",
+      "type": "CITY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 3,
+        "end": 9,
+        "text": "Sabine",
+        "type": "PERSON"
+      },
+      {
+        "start": 15,
+        "end": 35,
+        "text": "Thais Menezes Galvao",
+        "type": "PERSON"
+      },
+      {
+        "start": 41,
+        "end": 50,
+        "text": "Achermann",
+        "type": "FAMILY"
+      },
+      {
+        "start": 61,
+        "end": 67,
+        "text": "Kriens",
+        "type": "CITY"
+      }
+    ]
+  ]
+}

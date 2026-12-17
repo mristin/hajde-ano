@@ -1,0 +1,97 @@
+{
+  "name": "train-es-0412",
+  "description": "Short SMS exchange about an AHV number missing on payslips, cleaning, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Daniela: hola Mauro, en mi recibo de Limpiezas Glanzpunkt no sale el numero AVS, es normal??\nMauro (Syna): No, debe salir. ¿Tienes tu tarjeta del seguro? Mándame foto.\nDaniela: 756.2051.6638.04\nMauro (Syna): Ok, mañana llamo a la caja de compensación. Pasa el jueves 9.10 a las 14h."
+  ],
+  "expected": [
+    {
+      "text": "Daniela",
+      "type": "PERSON"
+    },
+    {
+      "text": "Mauro",
+      "type": "PERSON"
+    },
+    {
+      "text": "Limpiezas Glanzpunkt",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Syna",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "756.2051.6638.04",
+      "type": "SOCIAL_SECURITY_NUMBER"
+    },
+    {
+      "text": "9.10",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 7,
+        "text": "Daniela",
+        "type": "PERSON"
+      },
+      {
+        "start": 14,
+        "end": 19,
+        "text": "Mauro",
+        "type": "PERSON"
+      },
+      {
+        "start": 37,
+        "end": 57,
+        "text": "Limpiezas Glanzpunkt",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 93,
+        "end": 98,
+        "text": "Mauro",
+        "type": "PERSON"
+      },
+      {
+        "start": 100,
+        "end": 104,
+        "text": "Syna",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 168,
+        "end": 175,
+        "text": "Daniela",
+        "type": "PERSON"
+      },
+      {
+        "start": 177,
+        "end": 193,
+        "text": "756.2051.6638.04",
+        "type": "SOCIAL_SECURITY_NUMBER"
+      },
+      {
+        "start": 194,
+        "end": 199,
+        "text": "Mauro",
+        "type": "PERSON"
+      },
+      {
+        "start": 201,
+        "end": 205,
+        "text": "Syna",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 267,
+        "end": 271,
+        "text": "9.10",
+        "type": "DATE"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,139 @@
+{
+  "name": "train-g-138",
+  "description": "Exchange of SMS between a frontalier van driver and his boss about holiday refusal, French, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "Jérémy (Saint-Louis, F): Bonjour M. Siegenthaler, je confirme mes vacances du 21.07 au 08.08 comme dit en janvier\nM. Siegenthaler: Impossible Jérémy, Lucas est malade et on a les livraisons pour la foire de Delémont\nJérémy: mais j'ai déjà payé le camping, 900 euros\nM. Siegenthaler: tu prends une semaine en septembre, c'est tout\nJérémy: je vais demander au syndicat\nM. Siegenthaler: demande à qui tu veux, chez Transports Sorne Express c'est moi qui décide"
+  ],
+  "expected": [
+    {
+      "text": "Jérémy",
+      "type": "PERSON"
+    },
+    {
+      "text": "Saint-Louis",
+      "type": "CITY"
+    },
+    {
+      "text": "Siegenthaler",
+      "type": "PERSON"
+    },
+    {
+      "text": "21.07",
+      "type": "DATE"
+    },
+    {
+      "text": "08.08",
+      "type": "DATE"
+    },
+    {
+      "text": "Lucas",
+      "type": "PERSON"
+    },
+    {
+      "text": "Delémont",
+      "type": "CITY"
+    },
+    {
+      "text": "900 euros",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Transports Sorne Express",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 6,
+        "text": "Jérémy",
+        "type": "PERSON"
+      },
+      {
+        "start": 8,
+        "end": 19,
+        "text": "Saint-Louis",
+        "type": "CITY"
+      },
+      {
+        "start": 36,
+        "end": 48,
+        "text": "Siegenthaler",
+        "type": "PERSON"
+      },
+      {
+        "start": 78,
+        "end": 83,
+        "text": "21.07",
+        "type": "DATE"
+      },
+      {
+        "start": 87,
+        "end": 92,
+        "text": "08.08",
+        "type": "DATE"
+      },
+      {
+        "start": 117,
+        "end": 129,
+        "text": "Siegenthaler",
+        "type": "PERSON"
+      },
+      {
+        "start": 142,
+        "end": 148,
+        "text": "Jérémy",
+        "type": "PERSON"
+      },
+      {
+        "start": 150,
+        "end": 155,
+        "text": "Lucas",
+        "type": "PERSON"
+      },
+      {
+        "start": 207,
+        "end": 215,
+        "text": "Delémont",
+        "type": "CITY"
+      },
+      {
+        "start": 216,
+        "end": 222,
+        "text": "Jérémy",
+        "type": "PERSON"
+      },
+      {
+        "start": 256,
+        "end": 265,
+        "text": "900 euros",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 269,
+        "end": 281,
+        "text": "Siegenthaler",
+        "type": "PERSON"
+      },
+      {
+        "start": 330,
+        "end": 336,
+        "text": "Jérémy",
+        "type": "PERSON"
+      },
+      {
+        "start": 370,
+        "end": 382,
+        "text": "Siegenthaler",
+        "type": "PERSON"
+      },
+      {
+        "start": 412,
+        "end": 436,
+        "text": "Transports Sorne Express",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

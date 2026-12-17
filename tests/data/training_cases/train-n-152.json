@@ -1,0 +1,137 @@
+{
+  "name": "train-n-152",
+  "description": "WhatsApp chat about broken heating in company flat of a warehouse worker, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "[03.01.25, 06:12] Dardan: guten morgen herr wyrsch, heizung geht wieder nicht. 11 grad in der wohnung, wir schlafen mit jacke\n[03.01.25, 07:40] Beat Wyrsch: Hab dem Hauswart gesagt. Kommt nächste Woche.\n[03.01.25, 07:41] Dardan: nächste woche?? es ist januar. wir sind drei leute, alle arbeiten bei euch im lager in Dietikon\n[03.01.25, 07:55] Beat Wyrsch: Ihr habt einen Elektroofen bekommen. Mehr geht nicht vor dem 13.1.\n[03.01.25, 08:02] Dardan: der ofen macht sicherung kaputt. und ihr zieht trotzdem 480 franken pro person vom lohn\n[03.01.25, 08:03] Dardan: ich gehe zur gewerkschaft"
+  ],
+  "expected": [
+    {
+      "text": "03.01.25",
+      "type": "DATE"
+    },
+    {
+      "text": "Dardan",
+      "type": "PERSON"
+    },
+    {
+      "text": "wyrsch",
+      "type": "PERSON"
+    },
+    {
+      "text": "Beat Wyrsch",
+      "type": "PERSON"
+    },
+    {
+      "text": "Dietikon",
+      "type": "CITY"
+    },
+    {
+      "text": "13.1.",
+      "type": "DATE"
+    },
+    {
+      "text": "480 franken",
+      "type": "AMOUNT"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 1,
+        "end": 9,
+        "text": "03.01.25",
+        "type": "DATE"
+      },
+      {
+        "start": 18,
+        "end": 24,
+        "text": "Dardan",
+        "type": "PERSON"
+      },
+      {
+        "start": 44,
+        "end": 50,
+        "text": "wyrsch",
+        "type": "PERSON"
+      },
+      {
+        "start": 127,
+        "end": 135,
+        "text": "03.01.25",
+        "type": "DATE"
+      },
+      {
+        "start": 144,
+        "end": 155,
+        "text": "Beat Wyrsch",
+        "type": "PERSON"
+      },
+      {
+        "start": 204,
+        "end": 212,
+        "text": "03.01.25",
+        "type": "DATE"
+      },
+      {
+        "start": 221,
+        "end": 227,
+        "text": "Dardan",
+        "type": "PERSON"
+      },
+      {
+        "start": 316,
+        "end": 324,
+        "text": "Dietikon",
+        "type": "CITY"
+      },
+      {
+        "start": 326,
+        "end": 334,
+        "text": "03.01.25",
+        "type": "DATE"
+      },
+      {
+        "start": 343,
+        "end": 354,
+        "text": "Beat Wyrsch",
+        "type": "PERSON"
+      },
+      {
+        "start": 417,
+        "end": 422,
+        "text": "13.1.",
+        "type": "DATE"
+      },
+      {
+        "start": 424,
+        "end": 432,
+        "text": "03.01.25",
+        "type": "DATE"
+      },
+      {
+        "start": 441,
+        "end": 447,
+        "text": "Dardan",
+        "type": "PERSON"
+      },
+      {
+        "start": 505,
+        "end": 516,
+        "text": "480 franken",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 538,
+        "end": 546,
+        "text": "03.01.25",
+        "type": "DATE"
+      },
+      {
+        "start": 555,
+        "end": 561,
+        "text": "Dardan",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

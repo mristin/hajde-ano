@@ -1,0 +1,256 @@
+{
+  "name": "test-e-152",
+  "description": "Kebab shop worker's simple letter to his boss-landlord and the tenants' association note, Gastro and Mietschutz. Written by hand, all data is fictional.",
+  "documents": [
+    "Sehr geehrter Herr Aksoy\n\nSie sagen ich muss Wohnung Vordergasse bis 1. Juni frei machen weil ich nicht mehr bei Kebab Palast arbeite. Aber ich habe Mietvertrag mit Ihnen persönlich, nicht mit Kebab Palast. Meine Frau und meine Kinder wohnen da. Ich zahle Miete jeden Monat 1'350 Franken auf Ihr Konto. Ich gehe nicht raus ohne richtige Kündigung.\n\nFreundliche Grüsse\nHaval Sulaiman, Vordergasse 48, 8200 Schaffhausen",
+    "Notiz Mieterinnen- und Mieterverband Schaffhausen, 18.4.2026: Herr Haval Sulaiman (irakischer Kurde) hat den Brief an Herrn Murat Aksoy (Inhaber der Einzelfirma Kebab Palast Aksoy, Schaffhausen, und Eigentümer der Liegenschaft Vordergasse 48) mit unserer Hilfe geschrieben. Familie: Ehefrau Rojin Ahmed, Kinder Lana (geb. 09.10.2015) und Baran (geb. 14.04.2020). Herr Aksoy hat Herrn Sulaiman am 27.3.2026 als Grillkoch entlassen, nachdem dieser für den Februarlohn einen Zahlungsbefehl angedroht hatte. Mietrechtliche Kündigung liegt keine vor."
+  ],
+  "expected": [
+    {
+      "text": "Aksoy",
+      "type": "PERSON"
+    },
+    {
+      "text": "Vordergasse",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "1. Juni",
+      "type": "DATE"
+    },
+    {
+      "text": "Kebab Palast",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "1'350 Franken",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Haval Sulaiman",
+      "type": "PERSON"
+    },
+    {
+      "text": "Vordergasse 48",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "8200",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Schaffhausen",
+      "type": "CITY"
+    },
+    {
+      "text": "Mieterinnen- und Mieterverband Schaffhausen",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "18.4.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "irakischer",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Murat Aksoy",
+      "type": "PERSON"
+    },
+    {
+      "text": "Kebab Palast Aksoy",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Rojin Ahmed",
+      "type": "PERSON"
+    },
+    {
+      "text": "Lana",
+      "type": "PERSON"
+    },
+    {
+      "text": "09.10.2015",
+      "type": "DATE_OF_BIRTH"
+    },
+    {
+      "text": "Baran",
+      "type": "PERSON"
+    },
+    {
+      "text": "14.04.2020",
+      "type": "DATE_OF_BIRTH"
+    },
+    {
+      "text": "Sulaiman",
+      "type": "PERSON"
+    },
+    {
+      "text": "27.3.2026",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 19,
+        "end": 24,
+        "text": "Aksoy",
+        "type": "PERSON"
+      },
+      {
+        "start": 53,
+        "end": 64,
+        "text": "Vordergasse",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 69,
+        "end": 76,
+        "text": "1. Juni",
+        "type": "DATE"
+      },
+      {
+        "start": 113,
+        "end": 125,
+        "text": "Kebab Palast",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 193,
+        "end": 205,
+        "text": "Kebab Palast",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 274,
+        "end": 287,
+        "text": "1'350 Franken",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 368,
+        "end": 382,
+        "text": "Haval Sulaiman",
+        "type": "PERSON"
+      },
+      {
+        "start": 384,
+        "end": 398,
+        "text": "Vordergasse 48",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 400,
+        "end": 404,
+        "text": "8200",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 405,
+        "end": 417,
+        "text": "Schaffhausen",
+        "type": "CITY"
+      }
+    ],
+    [
+      {
+        "start": 6,
+        "end": 49,
+        "text": "Mieterinnen- und Mieterverband Schaffhausen",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 51,
+        "end": 60,
+        "text": "18.4.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 67,
+        "end": 81,
+        "text": "Haval Sulaiman",
+        "type": "PERSON"
+      },
+      {
+        "start": 83,
+        "end": 93,
+        "text": "irakischer",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 124,
+        "end": 135,
+        "text": "Murat Aksoy",
+        "type": "PERSON"
+      },
+      {
+        "start": 161,
+        "end": 179,
+        "text": "Kebab Palast Aksoy",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 181,
+        "end": 193,
+        "text": "Schaffhausen",
+        "type": "CITY"
+      },
+      {
+        "start": 227,
+        "end": 241,
+        "text": "Vordergasse 48",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 291,
+        "end": 302,
+        "text": "Rojin Ahmed",
+        "type": "PERSON"
+      },
+      {
+        "start": 311,
+        "end": 315,
+        "text": "Lana",
+        "type": "PERSON"
+      },
+      {
+        "start": 322,
+        "end": 332,
+        "text": "09.10.2015",
+        "type": "DATE_OF_BIRTH"
+      },
+      {
+        "start": 338,
+        "end": 343,
+        "text": "Baran",
+        "type": "PERSON"
+      },
+      {
+        "start": 350,
+        "end": 360,
+        "text": "14.04.2020",
+        "type": "DATE_OF_BIRTH"
+      },
+      {
+        "start": 368,
+        "end": 373,
+        "text": "Aksoy",
+        "type": "PERSON"
+      },
+      {
+        "start": 384,
+        "end": 392,
+        "text": "Sulaiman",
+        "type": "PERSON"
+      },
+      {
+        "start": 396,
+        "end": 405,
+        "text": "27.3.2026",
+        "type": "DATE"
+      }
+    ]
+  ]
+}

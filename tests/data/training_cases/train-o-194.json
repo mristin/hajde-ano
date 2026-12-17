@@ -1,0 +1,97 @@
+{
+  "name": "train-o-194",
+  "description": "French SMS exchange between a dispatcher and a courier, used as evidence, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "Capture d'écran, échange SMS du 19.03.2026\n\nGilles (dispatch): Lamine tu fais encore la tournée Morges-Rolle après 19h\nLamine: chef j'ai déjà fait 11h aujourd'hui\nGilles (dispatch): Si tu veux garder ta place chez SwiftColis tu la fais\nLamine: et les heures je suis payé?\nGilles (dispatch): on verra en fin de mois"
+  ],
+  "expected": [
+    {
+      "text": "19.03.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Gilles",
+      "type": "PERSON"
+    },
+    {
+      "text": "Lamine",
+      "type": "PERSON"
+    },
+    {
+      "text": "Morges",
+      "type": "CITY"
+    },
+    {
+      "text": "Rolle",
+      "type": "CITY"
+    },
+    {
+      "text": "SwiftColis",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 32,
+        "end": 42,
+        "text": "19.03.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 44,
+        "end": 50,
+        "text": "Gilles",
+        "type": "PERSON"
+      },
+      {
+        "start": 63,
+        "end": 69,
+        "text": "Lamine",
+        "type": "PERSON"
+      },
+      {
+        "start": 96,
+        "end": 102,
+        "text": "Morges",
+        "type": "CITY"
+      },
+      {
+        "start": 103,
+        "end": 108,
+        "text": "Rolle",
+        "type": "CITY"
+      },
+      {
+        "start": 119,
+        "end": 125,
+        "text": "Lamine",
+        "type": "PERSON"
+      },
+      {
+        "start": 163,
+        "end": 169,
+        "text": "Gilles",
+        "type": "PERSON"
+      },
+      {
+        "start": 214,
+        "end": 224,
+        "text": "SwiftColis",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 236,
+        "end": 242,
+        "text": "Lamine",
+        "type": "PERSON"
+      },
+      {
+        "start": 272,
+        "end": 278,
+        "text": "Gilles",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

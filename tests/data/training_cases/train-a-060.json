@@ -1,0 +1,257 @@
+{
+  "name": "train-a-060",
+  "description": "Temp worker's assignment ended without notice period, e-mail exchange, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "Von: Kevin Baumann <k.baumann84@example.ch>\nAn: disposition@primeflex.example.ch\nDatum: 6. Januar 2025\n\nHallo Frau Odermatt\n\nSie haben mir am Freitag, 3. Januar, am Telefon gesagt, dass mein Einsatz im Lager der Dörig Versand AG in Elgg «ab sofort» endet, weil der Kunde weniger Arbeit hat. Ich bin seit dem 4. März 2024 im Einsatz, also fast zehn Monate. Bekomme ich den Lohn für die Kündigungsfrist?\n\nGruss Kevin Baumann",
+    "Von: Nadine Odermatt <disposition@primeflex.example.ch>\nAn: Kevin Baumann\nDatum: 7. Januar 2025\n\nSali Kevin\n\nBei Temporären gibt es keine Kündigungsfrist, wenn der Kunde den Einsatz beendet. Dein Einsatzvertrag ist damit abgeschlossen. Ich melde mich, sobald ich etwas Neues habe.\n\nLiebe Grüsse\nNadine\nPrimeflex Personal AG, Winterthur",
+    "Notiz Beratung Unia Winterthur, 9.1.2025: Falsch. Nach mehr als sechs Monaten Einsatz gilt nach GAV Personalverleih eine Kündigungsfrist von einem Monat. Forderung an Primeflex: Lohn bis 28.02.2025 (CHF 4'680.– pro Monat brutto). Baumann meldet sich vorsorglich beim RAV Winterthur."
+  ],
+  "expected": [
+    {
+      "text": "Kevin Baumann",
+      "type": "PERSON"
+    },
+    {
+      "text": "k.baumann84@example.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "disposition@primeflex.example.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "6. Januar 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Odermatt",
+      "type": "PERSON"
+    },
+    {
+      "text": "3. Januar",
+      "type": "DATE"
+    },
+    {
+      "text": "Dörig Versand AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Elgg",
+      "type": "CITY"
+    },
+    {
+      "text": "4. März 2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Nadine Odermatt",
+      "type": "PERSON"
+    },
+    {
+      "text": "7. Januar 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Kevin",
+      "type": "PERSON"
+    },
+    {
+      "text": "Nadine",
+      "type": "PERSON"
+    },
+    {
+      "text": "Primeflex Personal AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Winterthur",
+      "type": "CITY"
+    },
+    {
+      "text": "Unia Winterthur",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "9.1.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Primeflex",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "28.02.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 4'680.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Baumann",
+      "type": "PERSON"
+    },
+    {
+      "text": "RAV Winterthur",
+      "type": "GOVERNMENT_AGENCY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 5,
+        "end": 18,
+        "text": "Kevin Baumann",
+        "type": "PERSON"
+      },
+      {
+        "start": 20,
+        "end": 42,
+        "text": "k.baumann84@example.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 48,
+        "end": 80,
+        "text": "disposition@primeflex.example.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 88,
+        "end": 102,
+        "text": "6. Januar 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 115,
+        "end": 123,
+        "text": "Odermatt",
+        "type": "PERSON"
+      },
+      {
+        "start": 151,
+        "end": 160,
+        "text": "3. Januar",
+        "type": "DATE"
+      },
+      {
+        "start": 212,
+        "end": 228,
+        "text": "Dörig Versand AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 232,
+        "end": 236,
+        "text": "Elgg",
+        "type": "CITY"
+      },
+      {
+        "start": 308,
+        "end": 320,
+        "text": "4. März 2024",
+        "type": "DATE"
+      },
+      {
+        "start": 409,
+        "end": 422,
+        "text": "Kevin Baumann",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 5,
+        "end": 20,
+        "text": "Nadine Odermatt",
+        "type": "PERSON"
+      },
+      {
+        "start": 22,
+        "end": 54,
+        "text": "disposition@primeflex.example.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 60,
+        "end": 73,
+        "text": "Kevin Baumann",
+        "type": "PERSON"
+      },
+      {
+        "start": 81,
+        "end": 95,
+        "text": "7. Januar 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 102,
+        "end": 107,
+        "text": "Kevin",
+        "type": "PERSON"
+      },
+      {
+        "start": 295,
+        "end": 301,
+        "text": "Nadine",
+        "type": "PERSON"
+      },
+      {
+        "start": 302,
+        "end": 323,
+        "text": "Primeflex Personal AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 325,
+        "end": 335,
+        "text": "Winterthur",
+        "type": "CITY"
+      }
+    ],
+    [
+      {
+        "start": 15,
+        "end": 30,
+        "text": "Unia Winterthur",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 32,
+        "end": 40,
+        "text": "9.1.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 167,
+        "end": 176,
+        "text": "Primeflex",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 187,
+        "end": 197,
+        "text": "28.02.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 199,
+        "end": 210,
+        "text": "CHF 4'680.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 230,
+        "end": 237,
+        "text": "Baumann",
+        "type": "PERSON"
+      },
+      {
+        "start": 267,
+        "end": 281,
+        "text": "RAV Winterthur",
+        "type": "GOVERNMENT_AGENCY"
+      }
+    ]
+  ]
+}

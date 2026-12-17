@@ -1,0 +1,145 @@
+{
+  "name": "train-j-028",
+  "description": "Letter in imperfect German from a cleaner to the debt collection office asking to stop a seizure. Written by hand, all data is fictional.",
+  "documents": [
+    "Svetlana Popović\nGrabenstrasse 9\n7000 Chur\n\nChur, 15.01.2026\n\nAn Betreibungsamt Plessur\n\nBetreff: Pfändung 25-9134\n\nSehr geehrte Damen und Herren\n\nIch schreibe wegen Pfändung von meine Lohn. Ich arbeite nur 60 Prozent bei Putzfirma Rhätia Clean GmbH und bekomme nur Fr. 2'480.– im Monat. Jetzt nehmen Sie Fr. 400.– weg, ich kann Miete nicht mehr bezahlen, Miete ist Fr. 1'350.–. Meine Sohn Luka wohnt bei mir und geht noch Schule.\n\nBitte machen Sie neue Rechnung. Ich lege Mietvertrag und Lohnzettel bei.\n\nFreundliche Grüsse\nSvetlana Popović"
+  ],
+  "expected": [
+    {
+      "text": "Svetlana Popović",
+      "type": "PERSON"
+    },
+    {
+      "text": "Grabenstrasse 9",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "7000",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Chur",
+      "type": "CITY"
+    },
+    {
+      "text": "15.01.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Betreibungsamt Plessur",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "25-9134",
+      "type": "DEBT_COLLECTION_REF"
+    },
+    {
+      "text": "Rhätia Clean GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Fr. 2'480.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Fr. 400.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Fr. 1'350.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Luka",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 16,
+        "text": "Svetlana Popović",
+        "type": "PERSON"
+      },
+      {
+        "start": 17,
+        "end": 32,
+        "text": "Grabenstrasse 9",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 33,
+        "end": 37,
+        "text": "7000",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 38,
+        "end": 42,
+        "text": "Chur",
+        "type": "CITY"
+      },
+      {
+        "start": 44,
+        "end": 48,
+        "text": "Chur",
+        "type": "CITY"
+      },
+      {
+        "start": 50,
+        "end": 60,
+        "text": "15.01.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 65,
+        "end": 87,
+        "text": "Betreibungsamt Plessur",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 107,
+        "end": 114,
+        "text": "25-9134",
+        "type": "DEBT_COLLECTION_REF"
+      },
+      {
+        "start": 232,
+        "end": 249,
+        "text": "Rhätia Clean GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 266,
+        "end": 277,
+        "text": "Fr. 2'480.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 305,
+        "end": 314,
+        "text": "Fr. 400.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 366,
+        "end": 377,
+        "text": "Fr. 1'350.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 390,
+        "end": 394,
+        "text": "Luka",
+        "type": "PERSON"
+      },
+      {
+        "start": 525,
+        "end": 541,
+        "text": "Svetlana Popović",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

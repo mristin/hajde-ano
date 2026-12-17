@@ -4,7 +4,8 @@
 Fully offline.**
 
 Hajde Ano is a desktop application for Windows, macOS and Linux.
-It finds names, organizations, addresses, IBANs, case numbers and other private information in texts, using a local language model (Qwen3 via llama.cpp) together with deterministic patterns.
+It finds names, organizations, addresses, IBANs, case numbers and other private information in texts, using a small built-in model together with deterministic patterns.
+Nothing needs to be downloaded or installed: unpack the application and start it.
 It replaces them with consistent placeholders such as `[PERSON_1]` or `[ORG_2_ABBR]`.
 You then send only the reviewed, anonymized text to an online AI service.
 When the answer comes back, Hajde Ano puts the original values back in.
@@ -29,11 +30,11 @@ No private text, name or mapping ever leaves your computer.
 
 4. **Detection** runs completely on your computer:
    * regular expressions for structured data (e-mail, phone, IBAN with checksum, AHV number, dates, amounts, Swiss addresses, debt-collection and court references),
-   * the local Qwen3 model for contextual information (names, organizations, authorities, courts, nationalities, …), constrained to output JSON,
+   * the built-in model for contextual information (names, organizations, authorities, courts, nationalities, …): a multilingual token-classification model, trained on thousands of synthetic Swiss case notes in German, French, Italian and English, which checks a page in about a second on an ordinary laptop,
    * the case dictionary, including fuzzy matching of misspelled names,
    * a second model pass over the anonymized text to catch leftovers.
 
-   Every span the model reports is validated against the original text, and invented spans are discarded.
+   Every name the model finds is replaced everywhere in the text.
    All replacements are done deterministically by the application, never by the model.
 5. **Review.** Original and anonymized text appear side by side.
    Uncertain detections are highlighted in orange and must be decided: anonymize, keep, or change the category.
@@ -78,75 +79,19 @@ In *strict privacy mode* (the default), indirect identifiers such as dates, amou
    * Linux: `HajdeAno-<version>-linux-x64.tar.gz`.
      Extract and run `HajdeAno/HajdeAno`.
 
-   The packages are self-contained: you do **not** need .NET, Python, llama.cpp or Ollama.
-
-2. Download a model and put it into the model folder, as described in the next section.
-
-### Downloading a model
-
-The model weights are several gigabytes and are **not** included in the release packages.
-The application never downloads anything by itself, so you download the model once in your browser.
-Pick one of these GGUF files from the official Qwen repositories on Hugging Face (Apache 2.0 license):
-
-| Model | Size | When to use | Download |
-|---|---:|---|---|
-| **Qwen3-8B-Q4_K_M** | 5.0 GB | Default, best recall; 16 GB RAM | [Qwen3-8B-Q4_K_M.gguf](https://huggingface.co/Qwen/Qwen3-8B-GGUF/resolve/main/Qwen3-8B-Q4_K_M.gguf) |
-| Qwen3-4B-Q4_K_M | 2.5 GB | Faster, for slower computers and Intel Macs | [Qwen3-4B-Q4_K_M.gguf](https://huggingface.co/Qwen/Qwen3-4B-GGUF/resolve/main/Qwen3-4B-Q4_K_M.gguf) |
-| Qwen3-8B-Q5_K_M | 5.9 GB | Higher precision, slower | [Qwen3-8B-Q5_K_M.gguf](https://huggingface.co/Qwen/Qwen3-8B-GGUF/resolve/main/Qwen3-8B-Q5_K_M.gguf) |
-
-The links download the file directly.
-You can check the file against the SHA-256 shown on its page in the repositories [Qwen/Qwen3-8B-GGUF](https://huggingface.co/Qwen/Qwen3-8B-GGUF) and [Qwen/Qwen3-4B-GGUF](https://huggingface.co/Qwen/Qwen3-4B-GGUF) (click the file, then look for *SHA256*).
-Do not rename the file.
-
-### Where to store the model
-
-Move the downloaded `.gguf` file into the model folder of your system.
-Create the folder if it does not exist yet:
-
-| System | Model folder |
-|---|---|
-| Windows | `models\` next to `HajdeAno.exe`, e.g. `C:\Tools\HajdeAno\models\Qwen3-8B-Q4_K_M.gguf` |
-| macOS | `~/.config/HajdeAno/models/`, i.e. `/Users/<you>/.config/HajdeAno/models/Qwen3-8B-Q4_K_M.gguf` |
-| Linux | `models/` next to the `HajdeAno` executable, e.g. `~/Apps/HajdeAno/models/Qwen3-8B-Q4_K_M.gguf` |
-
-On macOS, the folder `.config` is hidden in Finder: press <kbd>Cmd</kbd>+<kbd>Shift</kbd>+<kbd>G</kbd> and type `~/.config`, or create the folder and move the model in the Terminal:
-
-```sh
-mkdir -p ~/.config/HajdeAno/models
-mv ~/Downloads/Qwen3-8B-Q4_K_M.gguf ~/.config/HajdeAno/models/
-```
-
-Do not put the model inside `Hajde Ano.app`: changing the app bundle breaks its signature.
-
-Start the application.
-Below the text on the *Input* screen it shows the model it found (see the screenshot above).
-If you have several models, it prefers Qwen3-8B-Q4_K_M, then Qwen3-8B-Q5_K_M, then Qwen3-4B-Q4_K_M.
-
-Alternatively, keep the model anywhere on disk (e.g. on an external drive) and select it with *Browse…* under *Settings*.
-The application searches these folders, in this order:
-
-* `models/` next to the executable (Windows, Linux),
-* `Hajde Ano.app/Contents/Resources/models/` (macOS),
-* `models/` in the application data folder: `%APPDATA%\HajdeAno\models\` on Windows, `~/.config/HajdeAno/models/` on macOS and Linux,
-* `models/` in the current working directory.
-
-*Settings* lists the searched folders of your installation and every model found in them.
+   The packages are self-contained and include the model: you do **not** need to download a model, nor install .NET or Python.
 
 ### macOS notes
 
 The macOS packages are signed with a Developer ID and notarized by Apple, so the app opens without warnings.
 
 macOS 12 or newer is required.
-On Apple Silicon you can enable *Use GPU* in *Settings* for Metal acceleration.
-Intel Macs run CPU inference, which is slow for the 8B model, so prefer Qwen3-4B there.
 
 ## Hardware
 
-The default model needs a computer with **16 GB RAM**.
+Any computer from the last ten years with 4 GB RAM is enough.
 No GPU is required.
-The 8B model uses about 5 GB for the weights plus 1–2 GB for inference.
-Detection runs on the CPU and takes from tens of seconds per page with a small model to several minutes with the 8B model on an older laptop (see [docs/benchmarks.md](docs/benchmarks.md)).
-Only one model is loaded at a time, and only one inference runs at a time.
+The built-in model takes about 120 MB of disk space and less than 400 MB of memory, and checks a page in about a second on a 2016 laptop (see [docs/benchmarks.md](docs/benchmarks.md)).
 
 ## Privacy
 
@@ -162,7 +107,7 @@ Only one model is loaded at a time, and only one inference runs at a time.
 
 See [docs/privacy-architecture.md](docs/privacy-architecture.md) for details.
 
-> **A language model cannot guarantee complete anonymization.**
+> **No model can guarantee complete anonymization.**
 > Hajde Ano is tuned for recall (it prefers to flag too much over missing a name), but you must always read the anonymized text before you share it.
 
 ## Command-line tool
@@ -171,13 +116,15 @@ For development and evaluation there is also a CLI (`src/HajdeAno.Cli`).
 Use it only with synthetic data:
 
 ```sh
-dotnet run --project src/HajdeAno.Cli -- extract --model models/Qwen3-8B-Q4_K_M.gguf case.txt
-dotnet run --project src/HajdeAno.Cli -- anonymize --model models/Qwen3-8B-Q4_K_M.gguf --save-dictionary case.dict case.txt
+dotnet run --project src/HajdeAno.Cli -- extract case.txt
+dotnet run --project src/HajdeAno.Cli -- anonymize --save-dictionary case.dict case.txt
 dotnet run --project src/HajdeAno.Cli -- restore --dictionary case.dict answer.txt
-dotnet run --project src/HajdeAno.Cli -- evaluate --model models/Qwen3-8B-Q4_K_M.gguf
+dotnet run --project src/HajdeAno.Cli -- evaluate
 ```
 
 The dictionary file is JSON and maps names to placeholders, so keep it private.
+
+The built-in model is trained with `dev/train_ner.py` on the synthetic cases in `tests/data/training_cases`; see [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## Contributing
 
@@ -186,5 +133,5 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for building from source, tests, the pre-
 ## License
 
 MIT, see [LICENSE](LICENSE).
-The Qwen3 models are licensed under Apache 2.0.
-llama.cpp (via [LLamaSharp](https://github.com/SciSharp/LLamaSharp)) and [Avalonia](https://avaloniaui.net/) are MIT-licensed.
+The built-in model is fine-tuned from Multilingual MiniLMv2 (Microsoft) and uses the XLM-RoBERTa tokenizer (Facebook), both MIT-licensed; see [src/HajdeAno.Ner/Model/NOTICE.txt](src/HajdeAno.Ner/Model/NOTICE.txt).
+[ONNX Runtime](https://onnxruntime.ai/), [Microsoft.ML.Tokenizers](https://github.com/dotnet/machinelearning) and [Avalonia](https://avaloniaui.net/) are MIT-licensed.

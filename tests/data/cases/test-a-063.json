@@ -1,0 +1,280 @@
+{
+  "name": "test-a-063",
+  "description": "Cook demands unpaid wages and starts debt collection, employer objects, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "Einschreiben – Mahnung\n\nSchmitte Gastro GmbH\nHerr Ueli Zürcher\nWirtschaft zur Schmitte\nAathalstrasse 5\n8610 Uster\n\nUster, 1. Dezember 2025\n\nSehr geehrter Herr Zürcher\n\nIch fordere Sie auf, mir die ausstehenden Löhne für Oktober und November 2025 von total CHF 8'106.– netto bis am 15. Dezember 2025 auf mein Konto bei der PostFinance zu überweisen, IBAN CH38 0900 0000 8547 3321 6. Andernfalls leite ich die Betreibung ein.\n\nFreundliche Grüsse\nNuno Filipe Carvalho",
+    "Notiz 14.01.2026: Keine Zahlung. Betreibungsbegehren am 19.12.2025 beim Betreibungsamt Uster eingereicht; Zahlungsbefehl in der Betreibung Nr. 20251488 am 07.01.2026 an Zürcher zugestellt, Rechtsvorschlag am 12.01.2026. Zürcher behauptet jetzt, Carvalho habe «Ware mitgenommen», Belege dazu gibt es keine. Nächster Schritt: Schlichtungsgesuch beim Friedensrichteramt Uster. Herr Carvalho (portugiesischer Koch, arbeitet inzwischen in Volketswil) ist einverstanden."
+  ],
+  "expected": [
+    {
+      "text": "Schmitte Gastro GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Ueli Zürcher",
+      "type": "PERSON"
+    },
+    {
+      "text": "Wirtschaft zur Schmitte",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Aathalstrasse 5",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "8610",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Uster",
+      "type": "CITY"
+    },
+    {
+      "text": "1. Dezember 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Zürcher",
+      "type": "PERSON"
+    },
+    {
+      "text": "November 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 8'106.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "15. Dezember 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "PostFinance",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "CH38 0900 0000 8547 3321 6",
+      "type": "IBAN"
+    },
+    {
+      "text": "Nuno Filipe Carvalho",
+      "type": "PERSON"
+    },
+    {
+      "text": "14.01.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "19.12.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Betreibungsamt Uster",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "20251488",
+      "type": "DEBT_COLLECTION_REF"
+    },
+    {
+      "text": "07.01.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "12.01.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Carvalho",
+      "type": "PERSON"
+    },
+    {
+      "text": "Friedensrichteramt Uster",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "portugiesischer",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Volketswil",
+      "type": "CITY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 24,
+        "end": 44,
+        "text": "Schmitte Gastro GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 50,
+        "end": 62,
+        "text": "Ueli Zürcher",
+        "type": "PERSON"
+      },
+      {
+        "start": 63,
+        "end": 86,
+        "text": "Wirtschaft zur Schmitte",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 87,
+        "end": 102,
+        "text": "Aathalstrasse 5",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 103,
+        "end": 107,
+        "text": "8610",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 108,
+        "end": 113,
+        "text": "Uster",
+        "type": "CITY"
+      },
+      {
+        "start": 115,
+        "end": 120,
+        "text": "Uster",
+        "type": "CITY"
+      },
+      {
+        "start": 122,
+        "end": 138,
+        "text": "1. Dezember 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 159,
+        "end": 166,
+        "text": "Zürcher",
+        "type": "PERSON"
+      },
+      {
+        "start": 232,
+        "end": 245,
+        "text": "November 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 256,
+        "end": 267,
+        "text": "CHF 8'106.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 281,
+        "end": 298,
+        "text": "15. Dezember 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 322,
+        "end": 333,
+        "text": "PostFinance",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 354,
+        "end": 380,
+        "text": "CH38 0900 0000 8547 3321 6",
+        "type": "IBAN"
+      },
+      {
+        "start": 444,
+        "end": 464,
+        "text": "Nuno Filipe Carvalho",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 6,
+        "end": 16,
+        "text": "14.01.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 56,
+        "end": 66,
+        "text": "19.12.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 72,
+        "end": 92,
+        "text": "Betreibungsamt Uster",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 143,
+        "end": 151,
+        "text": "20251488",
+        "type": "DEBT_COLLECTION_REF"
+      },
+      {
+        "start": 155,
+        "end": 165,
+        "text": "07.01.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 169,
+        "end": 176,
+        "text": "Zürcher",
+        "type": "PERSON"
+      },
+      {
+        "start": 208,
+        "end": 218,
+        "text": "12.01.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 220,
+        "end": 227,
+        "text": "Zürcher",
+        "type": "PERSON"
+      },
+      {
+        "start": 245,
+        "end": 253,
+        "text": "Carvalho",
+        "type": "PERSON"
+      },
+      {
+        "start": 348,
+        "end": 372,
+        "text": "Friedensrichteramt Uster",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 379,
+        "end": 387,
+        "text": "Carvalho",
+        "type": "PERSON"
+      },
+      {
+        "start": 389,
+        "end": 404,
+        "text": "portugiesischer",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 434,
+        "end": 444,
+        "text": "Volketswil",
+        "type": "CITY"
+      }
+    ]
+  ]
+}

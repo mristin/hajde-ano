@@ -1,0 +1,241 @@
+{
+  "name": "test-c-002",
+  "description": "Unpaid overtime in a parcel warehouse, Logistik, Kriens. Written by hand, all data is fictional.",
+  "documents": [
+    "Von: nelida.apaza@example.com\nAn: personal@pilatus-hub.example.ch\nDatum: 14. Oktober 2025\nBetreff: Überstunden September\n\nSehr geehrte Frau Sigrist\n\nIch schreibe wegen meine Stunden im Lager in Kriens. Im September ich habe 212 Stunden gearbeitet, das zeigt die Stempeluhr, aber auf Lohnabrechnung sind nur 176 Stunden. Der Teamleiter Herr Gashi sagt immer, Überstunden gehen in Kompensation, aber ich kann nie frei nehmen, weil Hochsaison mit Online-Bestellungen.\nIch bitte Sie, die 36 Stunden zu bezahlen mit Zuschlag 25 %. Ich habe Fotos von der Stempelkarte.\nIch bin seit März 2025 bei PDH angestellt, Personalnummer 40-1187.\n\nFreundliche Grüsse\nNélida Apaza Ticona\nSchachenstrasse 9b, 6010 Kriens\n076 318 42 90",
+    "Guten Tag Frau Apaza\n\nGemäss Ihrem Arbeitsvertrag mit der Pilatus Distribution Hub AG ist Überzeit mit dem Lohn abgegolten. Die Kompensation erfolgt nach Absprache mit der Teamleitung. Eine Auszahlung ist nicht vorgesehen.\n\nFreundliche Grüsse\nNadine Sigrist, HR Business Partner",
+    "Vermerk Syna, Regionalsekretariat Luzern, 22.10.2025: Ziff. 7 des Vertrags schliesst die Entschädigung von Überstunden aus. Für Überzeit über der wöchentlichen Höchstarbeitszeit nach ArG gilt das nicht. Stundenlohn CHF 23.80, Forderung inkl. Zuschlag ca. CHF 1'071.–. Brief an PDH vorbereiten, Zahlungsfrist 30 Tage."
+  ],
+  "expected": [
+    {
+      "text": "nelida.apaza@example.com",
+      "type": "EMAIL"
+    },
+    {
+      "text": "personal@pilatus-hub.example.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "14. Oktober 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Sigrist",
+      "type": "PERSON"
+    },
+    {
+      "text": "Kriens",
+      "type": "CITY"
+    },
+    {
+      "text": "Gashi",
+      "type": "PERSON"
+    },
+    {
+      "text": "März 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "PDH",
+      "type": "ORG_ABBREVIATION"
+    },
+    {
+      "text": "40-1187",
+      "type": "CUSTOMER_NUMBER"
+    },
+    {
+      "text": "Nélida Apaza Ticona",
+      "type": "PERSON"
+    },
+    {
+      "text": "Schachenstrasse 9b",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "6010",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "076 318 42 90",
+      "type": "PHONE"
+    },
+    {
+      "text": "Apaza",
+      "type": "PERSON"
+    },
+    {
+      "text": "Pilatus Distribution Hub AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Nadine Sigrist",
+      "type": "PERSON"
+    },
+    {
+      "text": "Syna",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Luzern",
+      "type": "CITY"
+    },
+    {
+      "text": "22.10.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 23.80",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 1'071.–",
+      "type": "AMOUNT"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 5,
+        "end": 29,
+        "text": "nelida.apaza@example.com",
+        "type": "EMAIL"
+      },
+      {
+        "start": 34,
+        "end": 65,
+        "text": "personal@pilatus-hub.example.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 73,
+        "end": 89,
+        "text": "14. Oktober 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 140,
+        "end": 147,
+        "text": "Sigrist",
+        "type": "PERSON"
+      },
+      {
+        "start": 194,
+        "end": 200,
+        "text": "Kriens",
+        "type": "CITY"
+      },
+      {
+        "start": 340,
+        "end": 345,
+        "text": "Gashi",
+        "type": "PERSON"
+      },
+      {
+        "start": 576,
+        "end": 585,
+        "text": "März 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 590,
+        "end": 593,
+        "text": "PDH",
+        "type": "ORG_ABBREVIATION"
+      },
+      {
+        "start": 621,
+        "end": 628,
+        "text": "40-1187",
+        "type": "CUSTOMER_NUMBER"
+      },
+      {
+        "start": 650,
+        "end": 669,
+        "text": "Nélida Apaza Ticona",
+        "type": "PERSON"
+      },
+      {
+        "start": 670,
+        "end": 688,
+        "text": "Schachenstrasse 9b",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 690,
+        "end": 694,
+        "text": "6010",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 695,
+        "end": 701,
+        "text": "Kriens",
+        "type": "CITY"
+      },
+      {
+        "start": 702,
+        "end": 715,
+        "text": "076 318 42 90",
+        "type": "PHONE"
+      }
+    ],
+    [
+      {
+        "start": 15,
+        "end": 20,
+        "text": "Apaza",
+        "type": "PERSON"
+      },
+      {
+        "start": 58,
+        "end": 85,
+        "text": "Pilatus Distribution Hub AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 243,
+        "end": 257,
+        "text": "Nadine Sigrist",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 8,
+        "end": 12,
+        "text": "Syna",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 34,
+        "end": 40,
+        "text": "Luzern",
+        "type": "CITY"
+      },
+      {
+        "start": 42,
+        "end": 52,
+        "text": "22.10.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 215,
+        "end": 224,
+        "text": "CHF 23.80",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 255,
+        "end": 266,
+        "text": "CHF 1'071.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 277,
+        "end": 280,
+        "text": "PDH",
+        "type": "ORG_ABBREVIATION"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "name": "train-es-0830-ch",
+  "description": "Hospital cafeteria worker, wage garnishment by debt collection office, Spanish note. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "Nota de expediente, 09.07.2024\n\nSra. Rosaura Penaloza, empleada de la cafetería del Inselspital Bern (empleador: Eurest Gastronomie Bern AG, según nómina). El Betreibungsamt Bern-Mittelland embargó CHF 980.– mensuales de su salario de CHF 3'880.– (Pfändung n.º 31-2024-07714). No tuvieron en cuenta que mantiene a su hijo de 9 años ni el alquiler de CHF 1'450.–.\n\nA hacer: pedir revisión del mínimo vital al Betreibungsamt con justificantes de alquiler y prima de salud."
+  ],
+  "expected": [
+    {
+      "text": "09.07.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Rosaura Penaloza",
+      "type": "PERSON"
+    },
+    {
+      "text": "Inselspital Bern",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Eurest Gastronomie Bern AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Betreibungsamt Bern-Mittelland",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "CHF 980.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 3'880.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "31-2024-07714",
+      "type": "DEBT_COLLECTION_REF"
+    },
+    {
+      "text": "CHF 1'450.–",
+      "type": "AMOUNT"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 20,
+        "end": 30,
+        "text": "09.07.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 37,
+        "end": 53,
+        "text": "Rosaura Penaloza",
+        "type": "PERSON"
+      },
+      {
+        "start": 84,
+        "end": 100,
+        "text": "Inselspital Bern",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 113,
+        "end": 139,
+        "text": "Eurest Gastronomie Bern AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 159,
+        "end": 189,
+        "text": "Betreibungsamt Bern-Mittelland",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 198,
+        "end": 207,
+        "text": "CHF 980.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 235,
+        "end": 246,
+        "text": "CHF 3'880.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 261,
+        "end": 274,
+        "text": "31-2024-07714",
+        "type": "DEBT_COLLECTION_REF"
+      },
+      {
+        "start": 350,
+        "end": 361,
+        "text": "CHF 1'450.–",
+        "type": "AMOUNT"
+      }
+    ]
+  ]
+}

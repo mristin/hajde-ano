@@ -1,0 +1,129 @@
+{
+  "name": "train-k-126",
+  "description": "Self-written complaint in imperfect French by a Senegalese dishwasher about racist insults, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "Lausanne le 5 avril 2025\n\nMadame Monsieur de l'inspection du travail,\n\nje m'appelle Ousmane Ndiaye je suis plongeur depuis 2 ans au restaurant La Grappe d'Or, Rue de Bourg 27. Le chef Thierry il me appelle \"le nègre\" et \"Bamboula\" tout les jours, le patron M. Rochat il entend et il rigole. Le 1er avril il a jeté mon assiette par terre et dit mange par terre comme chez toi. Mon collègue Rui a vu tout. Je veux que ça arrête mais je peux pas perdre mon travail j'ai famille au Sénégal.\n\nMerci beaucoup\nOusmane Ndiaye\n079 840 12 66"
+  ],
+  "expected": [
+    {
+      "text": "Lausanne",
+      "type": "CITY"
+    },
+    {
+      "text": "5 avril 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Ousmane Ndiaye",
+      "type": "PERSON"
+    },
+    {
+      "text": "La Grappe d'Or",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Rue de Bourg 27",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "Thierry",
+      "type": "PERSON"
+    },
+    {
+      "text": "Rochat",
+      "type": "PERSON"
+    },
+    {
+      "text": "1er avril",
+      "type": "DATE"
+    },
+    {
+      "text": "Rui",
+      "type": "PERSON"
+    },
+    {
+      "text": "Sénégal",
+      "type": "COUNTRY"
+    },
+    {
+      "text": "079 840 12 66",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 8,
+        "text": "Lausanne",
+        "type": "CITY"
+      },
+      {
+        "start": 12,
+        "end": 24,
+        "text": "5 avril 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 84,
+        "end": 98,
+        "text": "Ousmane Ndiaye",
+        "type": "PERSON"
+      },
+      {
+        "start": 143,
+        "end": 157,
+        "text": "La Grappe d'Or",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 159,
+        "end": 174,
+        "text": "Rue de Bourg 27",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 184,
+        "end": 191,
+        "text": "Thierry",
+        "type": "PERSON"
+      },
+      {
+        "start": 260,
+        "end": 266,
+        "text": "Rochat",
+        "type": "PERSON"
+      },
+      {
+        "start": 294,
+        "end": 303,
+        "text": "1er avril",
+        "type": "DATE"
+      },
+      {
+        "start": 389,
+        "end": 392,
+        "text": "Rui",
+        "type": "PERSON"
+      },
+      {
+        "start": 478,
+        "end": 485,
+        "text": "Sénégal",
+        "type": "COUNTRY"
+      },
+      {
+        "start": 503,
+        "end": 517,
+        "text": "Ousmane Ndiaye",
+        "type": "PERSON"
+      },
+      {
+        "start": 518,
+        "end": 531,
+        "text": "079 840 12 66",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

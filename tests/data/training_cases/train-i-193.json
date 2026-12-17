@@ -1,0 +1,133 @@
+{
+  "name": "train-i-193",
+  "description": "Polish temp worker writes to counselling centre in imperfect German about agency deducting housing and transport, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "Guten Tag\n\nIch heisse Wojciech Kaczmarczyk, ich arbeite durch Firma Nordstern Personalvermittlung AG in Lager von Rotkreuz Logistikpark AG, seit 2 Monat. Agentur hat gesagt Lohn 25 Franken pro Stunde, aber auf Abrechnung ist 23.50 und dann minus Zimmer 750 Franken und minus Bus 120 Franken jeden Monat. Wir sind 6 Personen in Haus in Hünenberg, Chamerstrasse 19, ein Bad. Herr Studer von Agentur sagt wer nicht zufrieden ist kann zurück nach Polen.\n\nBitte helfen, ich kann am Abend telefonieren nach 19 Uhr. 077 548 30 66\n\nDanke\nWojciech"
+  ],
+  "expected": [
+    {
+      "text": "Wojciech Kaczmarczyk",
+      "type": "PERSON"
+    },
+    {
+      "text": "Nordstern Personalvermittlung AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Rotkreuz Logistikpark AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "25 Franken",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "750 Franken",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "120 Franken",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Hünenberg",
+      "type": "CITY"
+    },
+    {
+      "text": "Chamerstrasse 19",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "Studer",
+      "type": "PERSON"
+    },
+    {
+      "text": "Polen",
+      "type": "COUNTRY"
+    },
+    {
+      "text": "077 548 30 66",
+      "type": "PHONE"
+    },
+    {
+      "text": "Wojciech",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 22,
+        "end": 42,
+        "text": "Wojciech Kaczmarczyk",
+        "type": "PERSON"
+      },
+      {
+        "start": 68,
+        "end": 100,
+        "text": "Nordstern Personalvermittlung AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 114,
+        "end": 138,
+        "text": "Rotkreuz Logistikpark AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 178,
+        "end": 188,
+        "text": "25 Franken",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 253,
+        "end": 264,
+        "text": "750 Franken",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 279,
+        "end": 290,
+        "text": "120 Franken",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 335,
+        "end": 344,
+        "text": "Hünenberg",
+        "type": "CITY"
+      },
+      {
+        "start": 346,
+        "end": 362,
+        "text": "Chamerstrasse 19",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 378,
+        "end": 384,
+        "text": "Studer",
+        "type": "PERSON"
+      },
+      {
+        "start": 443,
+        "end": 448,
+        "text": "Polen",
+        "type": "COUNTRY"
+      },
+      {
+        "start": 509,
+        "end": 522,
+        "text": "077 548 30 66",
+        "type": "PHONE"
+      },
+      {
+        "start": 530,
+        "end": 538,
+        "text": "Wojciech",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

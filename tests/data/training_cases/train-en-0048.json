@@ -1,0 +1,148 @@
+{
+  "name": "train-en-0048",
+  "description": "Social insurance letter after a hotel did not pay contributions on wages, with the worker's question, Gastro, English. Written by hand, all data is fictional.",
+  "documents": [
+    "Sozialversicherungsanstalt des Kantons St. Gallen (SVA St. Gallen)\nIndividual account statement – English summary for the insured\n\nInsured person: Ms Nkechi Abiodun-Kessler\nAHV no.: 756.3017.9924.83\nStatement date: 08.01.2025\n\nRecorded income:\n2022: CHF 18,400 – employer Hotel Säntisgruss AG, Wildhaus\n2023: no entries\n2024: no entries",
+    "Dear Mr Hutter,\n\nI worked the whole year 2023 and until October 2024 at Hotel Säntisgruss in Wildhaus as a cook, 100 %. The payslips show AHV deductions every month, but the SVA has no entries. Did my employer keep the money? What can I do? I am worried about my pension later.\n\nNkechi Abiodun-Kessler\nTel. 071 999 23 07"
+  ],
+  "expected": [
+    {
+      "text": "Sozialversicherungsanstalt des Kantons St. Gallen",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "SVA St. Gallen",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "Nkechi Abiodun-Kessler",
+      "type": "PERSON"
+    },
+    {
+      "text": "756.3017.9924.83",
+      "type": "SOCIAL_SECURITY_NUMBER"
+    },
+    {
+      "text": "08.01.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 18,400",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Hotel Säntisgruss AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Wildhaus",
+      "type": "CITY"
+    },
+    {
+      "text": "Hutter",
+      "type": "PERSON"
+    },
+    {
+      "text": "October 2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Hotel Säntisgruss",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "SVA",
+      "type": "ORG_ABBREVIATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 49,
+        "text": "Sozialversicherungsanstalt des Kantons St. Gallen",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 51,
+        "end": 65,
+        "text": "SVA St. Gallen",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 150,
+        "end": 172,
+        "text": "Nkechi Abiodun-Kessler",
+        "type": "PERSON"
+      },
+      {
+        "start": 182,
+        "end": 198,
+        "text": "756.3017.9924.83",
+        "type": "SOCIAL_SECURITY_NUMBER"
+      },
+      {
+        "start": 215,
+        "end": 225,
+        "text": "08.01.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 250,
+        "end": 260,
+        "text": "CHF 18,400",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 272,
+        "end": 292,
+        "text": "Hotel Säntisgruss AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 294,
+        "end": 302,
+        "text": "Wildhaus",
+        "type": "CITY"
+      }
+    ],
+    [
+      {
+        "start": 8,
+        "end": 14,
+        "text": "Hutter",
+        "type": "PERSON"
+      },
+      {
+        "start": 56,
+        "end": 68,
+        "text": "October 2024",
+        "type": "DATE"
+      },
+      {
+        "start": 72,
+        "end": 89,
+        "text": "Hotel Säntisgruss",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 93,
+        "end": 101,
+        "text": "Wildhaus",
+        "type": "CITY"
+      },
+      {
+        "start": 174,
+        "end": 177,
+        "text": "SVA",
+        "type": "ORG_ABBREVIATION"
+      },
+      {
+        "start": 279,
+        "end": 301,
+        "text": "Nkechi Abiodun-Kessler",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

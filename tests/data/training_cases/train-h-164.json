@@ -1,0 +1,171 @@
+{
+  "name": "train-h-164",
+  "description": "Three documents: complaint to labour inspectorate, employer reply and follow-up note, chemicals in industrial cleaning, Reinigung. Written by hand, all data is fictional.",
+  "documents": [
+    "An das Amt für Wirtschaft und Arbeit Thurgau, Arbeitsinspektorat\n\nMeldung\n\nIch, Kemal Aydoğdu, arbeite bei der Bodensee Industrieservice GmbH in Arbon. Wir reinigen die Produktionshallen der Firma Metallbau Steckborn AG mit einem starken Entfetter. Wir haben keine Atemmasken, nur Handschuhe. Zwei Kollegen hatten schon Atemprobleme und Ausschlag. Der Chef Herr Ammann sagt, Masken sind zu teuer.\n\nIch bitte um Kontrolle. Ich möchte, dass mein Name nicht dem Arbeitgeber gesagt wird.\n\nKemal Aydoğdu, 079 870 31 25, 12.05.2025",
+    "Stellungnahme Bodensee Industrieservice GmbH an das AWA Thurgau, 02.06.2025\n\nSehr geehrte Damen und Herren\n\nUnsere Mitarbeitenden erhalten bei Bedarf die notwendige Schutzausrüstung. Die verwendeten Produkte sind handelsüblich. Wir weisen den Vorwurf zurück.\n\nFreundliche Grüsse\nRuedi Ammann, Inhaber",
+    "Notiz AWA, Inspektion vom 18.06.2025 (Inspektorin L. Frischknecht): Vor Ort keine Atemschutzmasken vorhanden, Sicherheitsdatenblatt fordert Atemschutz Filter A2. Verfügung an Arbeitgeber, Frist 10 Tage."
+  ],
+  "expected": [
+    {
+      "text": "Amt für Wirtschaft und Arbeit Thurgau",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "Kemal Aydoğdu",
+      "type": "PERSON"
+    },
+    {
+      "text": "Bodensee Industrieservice GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Arbon",
+      "type": "CITY"
+    },
+    {
+      "text": "Metallbau Steckborn AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Ammann",
+      "type": "PERSON"
+    },
+    {
+      "text": "079 870 31 25",
+      "type": "PHONE"
+    },
+    {
+      "text": "12.05.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "AWA Thurgau",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "02.06.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Ruedi Ammann",
+      "type": "PERSON"
+    },
+    {
+      "text": "AWA",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "18.06.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "L. Frischknecht",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 7,
+        "end": 44,
+        "text": "Amt für Wirtschaft und Arbeit Thurgau",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 80,
+        "end": 93,
+        "text": "Kemal Aydoğdu",
+        "type": "PERSON"
+      },
+      {
+        "start": 111,
+        "end": 141,
+        "text": "Bodensee Industrieservice GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 145,
+        "end": 150,
+        "text": "Arbon",
+        "type": "CITY"
+      },
+      {
+        "start": 197,
+        "end": 219,
+        "text": "Metallbau Steckborn AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 362,
+        "end": 368,
+        "text": "Ammann",
+        "type": "PERSON"
+      },
+      {
+        "start": 485,
+        "end": 498,
+        "text": "Kemal Aydoğdu",
+        "type": "PERSON"
+      },
+      {
+        "start": 500,
+        "end": 513,
+        "text": "079 870 31 25",
+        "type": "PHONE"
+      },
+      {
+        "start": 515,
+        "end": 525,
+        "text": "12.05.2025",
+        "type": "DATE"
+      }
+    ],
+    [
+      {
+        "start": 14,
+        "end": 44,
+        "text": "Bodensee Industrieservice GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 52,
+        "end": 63,
+        "text": "AWA Thurgau",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 65,
+        "end": 75,
+        "text": "02.06.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 279,
+        "end": 291,
+        "text": "Ruedi Ammann",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 6,
+        "end": 9,
+        "text": "AWA",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 26,
+        "end": 36,
+        "text": "18.06.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 50,
+        "end": 65,
+        "text": "L. Frischknecht",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

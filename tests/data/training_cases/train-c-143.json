@@ -1,0 +1,96 @@
+{
+  "name": "train-c-143",
+  "description": "Hotel room cleaners switched to a per-room rate that undercuts the hourly minimum, Reinigung. Written by hand, all data is fictional.",
+  "documents": [
+    "Viktoriia, hast du gesehen? Neue Regel von Frau Zurfluh: ab Dezember wir bekommen nicht mehr Stunde, sondern 7 Franken pro Zimmer im Hotel Zugerberg Lodge. Für Abreise-Zimmer brauche ich 35 Minuten, das ist 12 Franken pro Stunde!! Natalka",
+    "Notiz: Akkordlohn ist zulässig, aber der GAV-Mindestlohn pro tatsächlich geleisteter Stunde muss garantiert sein. Arbeitgeberin: Zurfluh Hotelservice GmbH, Zug."
+  ],
+  "expected": [
+    {
+      "text": "Viktoriia",
+      "type": "PERSON"
+    },
+    {
+      "text": "Zurfluh",
+      "type": "PERSON"
+    },
+    {
+      "text": "7 Franken",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Hotel Zugerberg Lodge",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "12 Franken",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Natalka",
+      "type": "PERSON"
+    },
+    {
+      "text": "Zurfluh Hotelservice GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Zug",
+      "type": "CITY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 9,
+        "text": "Viktoriia",
+        "type": "PERSON"
+      },
+      {
+        "start": 48,
+        "end": 55,
+        "text": "Zurfluh",
+        "type": "PERSON"
+      },
+      {
+        "start": 109,
+        "end": 118,
+        "text": "7 Franken",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 133,
+        "end": 154,
+        "text": "Hotel Zugerberg Lodge",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 207,
+        "end": 217,
+        "text": "12 Franken",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 231,
+        "end": 238,
+        "text": "Natalka",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 129,
+        "end": 154,
+        "text": "Zurfluh Hotelservice GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 156,
+        "end": 159,
+        "text": "Zug",
+        "type": "CITY"
+      }
+    ]
+  ]
+}

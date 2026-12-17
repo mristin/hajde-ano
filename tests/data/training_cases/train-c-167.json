@@ -1,0 +1,184 @@
+{
+  "name": "train-c-167",
+  "description": "Hotel cook dismissed by text message while on sick leave, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "SMS-Verlauf (vom Klienten weitergeleitet)\n\nCaminada: Herr Caicedo, anbei die Kündigung per Ende Februar. Der Brief kommt per Post.\nEdinson: Ich bin krank seit 8. Dezember, Arztzeugnis habe ich geschickt. Darf man kündigen?\nCaminada: Die Saison läuft aus, wir brauchen keinen zweiten Koch mehr.\nEdinson: Ich arbeite seit April 2024 bei Ihnen, nicht nur Saison.",
+    "Beratung Unia Chur, 6.1.2026\nHerr Edinson Caicedo, Kolumbianer, Koch im Hotel Steinbock in Chur (Steinbock Gastro Chur AG). Kündigung per SMS am 2.1.2026, während ärztlich bescheinigter Arbeitsunfähigkeit seit 8.12.2025. Im 2. Dienstjahr gilt die Sperrfrist von 90 Tagen (Art. 336c OR) → Kündigung nichtig.\nBrief an die Steinbock Gastro Chur AG, Kopie an Frau Jacqueline Caminada (Personalabteilung)."
+  ],
+  "expected": [
+    {
+      "text": "Caminada",
+      "type": "PERSON"
+    },
+    {
+      "text": "Caicedo",
+      "type": "PERSON"
+    },
+    {
+      "text": "Edinson",
+      "type": "PERSON"
+    },
+    {
+      "text": "8. Dezember",
+      "type": "DATE"
+    },
+    {
+      "text": "April 2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Unia Chur",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "6.1.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Edinson Caicedo",
+      "type": "PERSON"
+    },
+    {
+      "text": "Kolumbianer",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Hotel Steinbock",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Chur",
+      "type": "CITY"
+    },
+    {
+      "text": "Steinbock Gastro Chur AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "2.1.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "8.12.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Jacqueline Caminada",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 43,
+        "end": 51,
+        "text": "Caminada",
+        "type": "PERSON"
+      },
+      {
+        "start": 58,
+        "end": 65,
+        "text": "Caicedo",
+        "type": "PERSON"
+      },
+      {
+        "start": 131,
+        "end": 138,
+        "text": "Edinson",
+        "type": "PERSON"
+      },
+      {
+        "start": 159,
+        "end": 170,
+        "text": "8. Dezember",
+        "type": "DATE"
+      },
+      {
+        "start": 223,
+        "end": 231,
+        "text": "Caminada",
+        "type": "PERSON"
+      },
+      {
+        "start": 294,
+        "end": 301,
+        "text": "Edinson",
+        "type": "PERSON"
+      },
+      {
+        "start": 320,
+        "end": 330,
+        "text": "April 2024",
+        "type": "DATE"
+      }
+    ],
+    [
+      {
+        "start": 9,
+        "end": 18,
+        "text": "Unia Chur",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 20,
+        "end": 28,
+        "text": "6.1.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 34,
+        "end": 49,
+        "text": "Edinson Caicedo",
+        "type": "PERSON"
+      },
+      {
+        "start": 51,
+        "end": 62,
+        "text": "Kolumbianer",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 72,
+        "end": 87,
+        "text": "Hotel Steinbock",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 91,
+        "end": 95,
+        "text": "Chur",
+        "type": "CITY"
+      },
+      {
+        "start": 97,
+        "end": 121,
+        "text": "Steinbock Gastro Chur AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 145,
+        "end": 153,
+        "text": "2.1.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 210,
+        "end": 219,
+        "text": "8.12.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 320,
+        "end": 344,
+        "text": "Steinbock Gastro Chur AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 360,
+        "end": 379,
+        "text": "Jacqueline Caminada",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

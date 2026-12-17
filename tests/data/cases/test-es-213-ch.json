@@ -1,0 +1,164 @@
+{
+  "name": "test-es-213-ch",
+  "description": "Family whose father was injured on a cleaning job, debt collection because sick pay delayed, two documents, Reinigung, Spanish. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "Nota de asesoría, 15/10/2024 – Servicio social de la Misión Católica de Lengua Española, Lausana\n\nLa familia Mosquera Renteria (padre, madre y tres hijos) pide ayuda. El Sr. trabajaba de limpiador de cristales para Vitres Éclat Riviera SA y se cayó de una escalera el 27/06/2024 (fractura de vértebra). La Suva tardó en abrir el caso porque la empresa declaró el accidente con seis semanas de retraso. Durante julio y agosto no cobraron nada.\n\nAhora la familia ha recibido un mandamiento de pago de la Office des poursuites de Lausanne por el alquiler atrasado: n.º 24-118734, CHF 3'870.–.\n\nSe aconseja: hacer oposición (dentro de 10 días), pedir a la Suva el pago retroactivo y contactar con la gerencia de Vitres Éclat por el retraso.",
+    "Mensaje de la Sra. Mosquera Renteria, 18/10/2024:\n«Ya hicimos la oposición en la oficina de la Rue du Valentin. Mi esposo dice que la Suva le pagará el 25. Gracias por todo.»"
+  ],
+  "expected": [
+    {
+      "text": "15/10/2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Misión Católica de Lengua Española",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Lausana",
+      "type": "CITY"
+    },
+    {
+      "text": "Mosquera Renteria",
+      "type": "FAMILY"
+    },
+    {
+      "text": "Vitres Éclat Riviera SA",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "27/06/2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Suva",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Office des poursuites de Lausanne",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "24-118734",
+      "type": "DEBT_COLLECTION_REF"
+    },
+    {
+      "text": "CHF 3'870.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Vitres Éclat",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "18/10/2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Rue du Valentin",
+      "type": "ADDRESS"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 18,
+        "end": 28,
+        "text": "15/10/2024",
+        "type": "DATE"
+      },
+      {
+        "start": 53,
+        "end": 87,
+        "text": "Misión Católica de Lengua Española",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 89,
+        "end": 96,
+        "text": "Lausana",
+        "type": "CITY"
+      },
+      {
+        "start": 109,
+        "end": 126,
+        "text": "Mosquera Renteria",
+        "type": "FAMILY"
+      },
+      {
+        "start": 215,
+        "end": 238,
+        "text": "Vitres Éclat Riviera SA",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 268,
+        "end": 278,
+        "text": "27/06/2024",
+        "type": "DATE"
+      },
+      {
+        "start": 306,
+        "end": 310,
+        "text": "Suva",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 502,
+        "end": 535,
+        "text": "Office des poursuites de Lausanne",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 566,
+        "end": 575,
+        "text": "24-118734",
+        "type": "DEBT_COLLECTION_REF"
+      },
+      {
+        "start": 577,
+        "end": 588,
+        "text": "CHF 3'870.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 652,
+        "end": 656,
+        "text": "Suva",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 708,
+        "end": 720,
+        "text": "Vitres Éclat",
+        "type": "ORGANIZATION"
+      }
+    ],
+    [
+      {
+        "start": 19,
+        "end": 36,
+        "text": "Mosquera Renteria",
+        "type": "FAMILY"
+      },
+      {
+        "start": 38,
+        "end": 48,
+        "text": "18/10/2024",
+        "type": "DATE"
+      },
+      {
+        "start": 95,
+        "end": 110,
+        "text": "Rue du Valentin",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 134,
+        "end": 138,
+        "text": "Suva",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

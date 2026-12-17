@@ -1,0 +1,204 @@
+{
+  "name": "test-b-086",
+  "description": "Courier boss keeps the deposit for a room he rented to his driver, e-mail and reply, Logistik/Mietschutz, Thun. Written by hand, all data is fictional.",
+  "documents": [
+    "Von: Niklas Böttcher <n.boettcher@example.de>\nAn: Ralf Stern <ralf@kurier-stern.example.ch>\nDatum: 3. September 2026\nBetreff: Kaution Zimmer Allmendstrasse\n\nHallo Ralf,\n\nich bin seit dem 31. Juli aus dem Zimmer in deinem Haus an der Allmendstrasse 112 in Thun ausgezogen. Die Kaution von 1'500 Franken, die ich dir im Februar 2025 bar gegeben habe, hast du mir immer noch nicht zurückgezahlt. Du hast mir versprochen, das mit der letzten Lohnzahlung vom Kurierdienst Stern zu machen, aber auf dem Konto kam nur der Lohn.\n\nBitte überweise mir das Geld bis Mitte September auf mein Konto bei der Sparkasse Hannover (IBAN DE44 2505 0180 0912 3456 78).\n\nGruss\nNiklas",
+    "Von: Ralf Stern\nDatum: 5. September 2026\n\nNiklas, du hast die Matratze ruiniert und den Kühlschrank nicht abgetaut. Ich behalte 500, den Rest kriegst du Ende Monat. Ralf\nKurierdienst Stern GmbH"
+  ],
+  "expected": [
+    {
+      "text": "Niklas Böttcher",
+      "type": "PERSON"
+    },
+    {
+      "text": "n.boettcher@example.de",
+      "type": "EMAIL"
+    },
+    {
+      "text": "Ralf Stern",
+      "type": "PERSON"
+    },
+    {
+      "text": "ralf@kurier-stern.example.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "3. September 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Ralf",
+      "type": "PERSON"
+    },
+    {
+      "text": "31. Juli",
+      "type": "DATE"
+    },
+    {
+      "text": "Allmendstrasse 112",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "Thun",
+      "type": "CITY"
+    },
+    {
+      "text": "1'500 Franken",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Februar 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Kurierdienst Stern",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Sparkasse Hannover",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "DE44 2505 0180 0912 3456 78",
+      "type": "IBAN"
+    },
+    {
+      "text": "Niklas",
+      "type": "PERSON"
+    },
+    {
+      "text": "5. September 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Kurierdienst Stern GmbH",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 5,
+        "end": 20,
+        "text": "Niklas Böttcher",
+        "type": "PERSON"
+      },
+      {
+        "start": 22,
+        "end": 44,
+        "text": "n.boettcher@example.de",
+        "type": "EMAIL"
+      },
+      {
+        "start": 50,
+        "end": 60,
+        "text": "Ralf Stern",
+        "type": "PERSON"
+      },
+      {
+        "start": 62,
+        "end": 90,
+        "text": "ralf@kurier-stern.example.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 99,
+        "end": 116,
+        "text": "3. September 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 163,
+        "end": 167,
+        "text": "Ralf",
+        "type": "PERSON"
+      },
+      {
+        "start": 187,
+        "end": 195,
+        "text": "31. Juli",
+        "type": "DATE"
+      },
+      {
+        "start": 233,
+        "end": 251,
+        "text": "Allmendstrasse 112",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 255,
+        "end": 259,
+        "text": "Thun",
+        "type": "CITY"
+      },
+      {
+        "start": 288,
+        "end": 301,
+        "text": "1'500 Franken",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 318,
+        "end": 330,
+        "text": "Februar 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 454,
+        "end": 472,
+        "text": "Kurierdienst Stern",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 594,
+        "end": 612,
+        "text": "Sparkasse Hannover",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 619,
+        "end": 646,
+        "text": "DE44 2505 0180 0912 3456 78",
+        "type": "IBAN"
+      },
+      {
+        "start": 656,
+        "end": 662,
+        "text": "Niklas",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 5,
+        "end": 15,
+        "text": "Ralf Stern",
+        "type": "PERSON"
+      },
+      {
+        "start": 23,
+        "end": 40,
+        "text": "5. September 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 42,
+        "end": 48,
+        "text": "Niklas",
+        "type": "PERSON"
+      },
+      {
+        "start": 165,
+        "end": 169,
+        "text": "Ralf",
+        "type": "PERSON"
+      },
+      {
+        "start": 170,
+        "end": 193,
+        "text": "Kurierdienst Stern GmbH",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

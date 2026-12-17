@@ -1,0 +1,127 @@
+{
+  "name": "train-i-198",
+  "description": "French WhatsApp chat between temp waiter and agency about being sent home early and unpaid hours at an event, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "Ricardo Mendes Valadares: Bonjour Mme Perrinjaquet, pour la soirée du 31 décembre au Casino du Lac à Montreux on m'a payé seulement 6 heures, mais j'étais là de 17h à 4h du matin\nNadia Perrinjaquet (Chablais Temp): Bonjour Ricardo, le client a validé 6h car tu as fini le service à minuit\nRicardo Mendes Valadares: après minuit on a fait le nettoyage de toute la salle jusqu'à 4h, le maître d'hôtel M. Cuendet était là\nNadia Perrinjaquet (Chablais Temp): ok je lui demande. Le supplément nuit du Nouvel An est de toute façon compris\nRicardo Mendes Valadares: non selon la CCT c'est en plus. Je veux mes 11 heures"
+  ],
+  "expected": [
+    {
+      "text": "Ricardo Mendes Valadares",
+      "type": "PERSON"
+    },
+    {
+      "text": "Perrinjaquet",
+      "type": "PERSON"
+    },
+    {
+      "text": "31 décembre",
+      "type": "DATE"
+    },
+    {
+      "text": "Casino du Lac",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Montreux",
+      "type": "CITY"
+    },
+    {
+      "text": "Nadia Perrinjaquet",
+      "type": "PERSON"
+    },
+    {
+      "text": "Chablais Temp",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Ricardo",
+      "type": "PERSON"
+    },
+    {
+      "text": "Cuendet",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 24,
+        "text": "Ricardo Mendes Valadares",
+        "type": "PERSON"
+      },
+      {
+        "start": 38,
+        "end": 50,
+        "text": "Perrinjaquet",
+        "type": "PERSON"
+      },
+      {
+        "start": 70,
+        "end": 81,
+        "text": "31 décembre",
+        "type": "DATE"
+      },
+      {
+        "start": 85,
+        "end": 98,
+        "text": "Casino du Lac",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 101,
+        "end": 109,
+        "text": "Montreux",
+        "type": "CITY"
+      },
+      {
+        "start": 179,
+        "end": 197,
+        "text": "Nadia Perrinjaquet",
+        "type": "PERSON"
+      },
+      {
+        "start": 199,
+        "end": 212,
+        "text": "Chablais Temp",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 223,
+        "end": 230,
+        "text": "Ricardo",
+        "type": "PERSON"
+      },
+      {
+        "start": 289,
+        "end": 313,
+        "text": "Ricardo Mendes Valadares",
+        "type": "PERSON"
+      },
+      {
+        "start": 402,
+        "end": 409,
+        "text": "Cuendet",
+        "type": "PERSON"
+      },
+      {
+        "start": 419,
+        "end": 437,
+        "text": "Nadia Perrinjaquet",
+        "type": "PERSON"
+      },
+      {
+        "start": 439,
+        "end": 452,
+        "text": "Chablais Temp",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 533,
+        "end": 557,
+        "text": "Ricardo Mendes Valadares",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "name": "test-en-248",
+  "description": "Short e-mail: the Nakamura couple ask about sick pay when both cooks fall ill in a family-run restaurant, Gastro, English, family. Written by hand, all data is fictional.",
+  "documents": [
+    "Subject: both off sick – what now?\n\nDear Mr Wenger,\nwe are the Nakamura couple, both cooks at Izakaya Kawa in Basel (Kawa Gastro GmbH). We both had shingles and were off from 3 February to 24 February 2025. The owner says the sickness insurance covers \"only one person per household\". We have never heard of that. Can you help?\nBest regards,\nMr and Mrs Nakamura\nTel. 061 271 38 44"
+  ],
+  "expected": [
+    {
+      "text": "Wenger",
+      "type": "PERSON"
+    },
+    {
+      "text": "Nakamura",
+      "type": "FAMILY"
+    },
+    {
+      "text": "Izakaya Kawa",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Basel",
+      "type": "CITY"
+    },
+    {
+      "text": "Kawa Gastro GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "3 February",
+      "type": "DATE"
+    },
+    {
+      "text": "24 February 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "061 271 38 44",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 44,
+        "end": 50,
+        "text": "Wenger",
+        "type": "PERSON"
+      },
+      {
+        "start": 63,
+        "end": 71,
+        "text": "Nakamura",
+        "type": "FAMILY"
+      },
+      {
+        "start": 94,
+        "end": 106,
+        "text": "Izakaya Kawa",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 110,
+        "end": 115,
+        "text": "Basel",
+        "type": "CITY"
+      },
+      {
+        "start": 117,
+        "end": 133,
+        "text": "Kawa Gastro GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 175,
+        "end": 185,
+        "text": "3 February",
+        "type": "DATE"
+      },
+      {
+        "start": 189,
+        "end": 205,
+        "text": "24 February 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 353,
+        "end": 361,
+        "text": "Nakamura",
+        "type": "FAMILY"
+      },
+      {
+        "start": 367,
+        "end": 380,
+        "text": "061 271 38 44",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

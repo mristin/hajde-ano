@@ -1,0 +1,83 @@
+{
+  "name": "train-es-0405",
+  "description": "SMS from a temp worker about an accident and missing Suva report, Logistik, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Hola sr Kuster soy Jhonatan Mieles de la agencia, me cai ayer 11.06 en la rampa de Sennhof Logistik y me torci el tobillo. El medico dice 2 semanas sin trabajar. La agencia Arbor Temp dice que no saben nada del aviso a la Suva. Que hago? Mi numero 076 309 88 41"
+  ],
+  "expected": [
+    {
+      "text": "Kuster",
+      "type": "PERSON"
+    },
+    {
+      "text": "Jhonatan Mieles",
+      "type": "PERSON"
+    },
+    {
+      "text": "11.06",
+      "type": "DATE"
+    },
+    {
+      "text": "Sennhof Logistik",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Arbor Temp",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Suva",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "076 309 88 41",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 8,
+        "end": 14,
+        "text": "Kuster",
+        "type": "PERSON"
+      },
+      {
+        "start": 19,
+        "end": 34,
+        "text": "Jhonatan Mieles",
+        "type": "PERSON"
+      },
+      {
+        "start": 62,
+        "end": 67,
+        "text": "11.06",
+        "type": "DATE"
+      },
+      {
+        "start": 83,
+        "end": 99,
+        "text": "Sennhof Logistik",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 173,
+        "end": 183,
+        "text": "Arbor Temp",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 222,
+        "end": 226,
+        "text": "Suva",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 248,
+        "end": 261,
+        "text": "076 309 88 41",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

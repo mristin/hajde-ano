@@ -1,0 +1,123 @@
+{
+  "name": "train-l-160",
+  "description": "Employer reply e-mail rejecting nanny's claim for holiday pay. Written by hand, all data is fictional.",
+  "documents": [
+    "Von: philippe.amstad@bluewin.ch\nAn: beratung@hausarbeit-luzern.ch\nDatum: 21.08.2025\nBetreff: Ihr Schreiben betr. Frau Yesenia Morales\n\nSehr geehrte Damen und Herren\n\nFrau Morales hat bei uns nie als Angestellte gearbeitet. Sie hat unsere Tochter gelegentlich gehütet, wie eine Bekannte, und wir haben ihr jeweils Fr. 20.– pro Stunde gegeben. Von Ferienentschädigung war nie die Rede. Dass sie fast täglich bei uns war, ist ihre Darstellung.\n\nWir sind nicht bereit, die geforderten CHF 3'480.– zu bezahlen. Weitere Korrespondenz bitte an unseren Anwalt, lic. iur. Reto Bisang, Kanzlei Bisang & Gwerder, Luzern.\n\nPhilippe Amstad"
+  ],
+  "expected": [
+    {
+      "text": "philippe.amstad@bluewin.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "beratung@hausarbeit-luzern.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "21.08.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Yesenia Morales",
+      "type": "PERSON"
+    },
+    {
+      "text": "Morales",
+      "type": "PERSON"
+    },
+    {
+      "text": "Fr. 20.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 3'480.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Reto Bisang",
+      "type": "PERSON"
+    },
+    {
+      "text": "Bisang & Gwerder",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Luzern",
+      "type": "CITY"
+    },
+    {
+      "text": "Philippe Amstad",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 5,
+        "end": 31,
+        "text": "philippe.amstad@bluewin.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 36,
+        "end": 65,
+        "text": "beratung@hausarbeit-luzern.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 73,
+        "end": 83,
+        "text": "21.08.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 118,
+        "end": 133,
+        "text": "Yesenia Morales",
+        "type": "PERSON"
+      },
+      {
+        "start": 171,
+        "end": 178,
+        "text": "Morales",
+        "type": "PERSON"
+      },
+      {
+        "start": 313,
+        "end": 321,
+        "text": "Fr. 20.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 481,
+        "end": 492,
+        "text": "CHF 3'480.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 563,
+        "end": 574,
+        "text": "Reto Bisang",
+        "type": "PERSON"
+      },
+      {
+        "start": 584,
+        "end": 600,
+        "text": "Bisang & Gwerder",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 602,
+        "end": 608,
+        "text": "Luzern",
+        "type": "CITY"
+      },
+      {
+        "start": 611,
+        "end": 626,
+        "text": "Philippe Amstad",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "name": "test-c-150",
+  "description": "Monthly wage paid short at a mountain inn, Gastro, Grindelwald. Written by hand, all data is fictional.",
+  "documents": [
+    "Notiz: Yony Ccopa, Peruaner, Abwascher im Berggasthaus Feldmatte oberhalb von Grindelwald, hat für Juli 2025 nur CHF 2'900.– netto statt der vereinbarten CHF 3'500.– erhalten. Die Chefin, Frau Gertsch, begründet das mit „schlechtem Wetter und wenig Gästen“."
+  ],
+  "expected": [
+    {
+      "text": "Yony Ccopa",
+      "type": "PERSON"
+    },
+    {
+      "text": "Peruaner",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Berggasthaus Feldmatte",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Grindelwald",
+      "type": "CITY"
+    },
+    {
+      "text": "Juli 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 2'900.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 3'500.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Gertsch",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 7,
+        "end": 17,
+        "text": "Yony Ccopa",
+        "type": "PERSON"
+      },
+      {
+        "start": 19,
+        "end": 27,
+        "text": "Peruaner",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 42,
+        "end": 64,
+        "text": "Berggasthaus Feldmatte",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 78,
+        "end": 89,
+        "text": "Grindelwald",
+        "type": "CITY"
+      },
+      {
+        "start": 99,
+        "end": 108,
+        "text": "Juli 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 113,
+        "end": 124,
+        "text": "CHF 2'900.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 154,
+        "end": 165,
+        "text": "CHF 3'500.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 193,
+        "end": 200,
+        "text": "Gertsch",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

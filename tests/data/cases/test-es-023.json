@@ -1,0 +1,183 @@
+{
+  "name": "test-es-023",
+  "description": "Counsellor's reply letter explaining overtime rights to a hotel housekeeper, Gastro, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Unia Région Genève\nChemin Surinam 5, 1203 Genève\n\nSra. Milagros Quiroz Valdivieso\nAvenue de Châtelaine 112\n1219 Châtelaine\n\nGinebra, 9 de abril de 2025\n\nEstimada Sra. Quiroz:\n\nTras nuestra cita del 2 de abril le confirmo lo siguiente. Usted trabaja como camarera de pisos en el Hôtel Lumière des Pâquis, de la société Pâquis Hospitalité SA. Según su contrato, su jornada es de 42 horas semanales. Las horas que hizo de más en temporada alta deben pagarse con un suplemento del 25 % o compensarse con tiempo libre de igual duración.\n\nCon las hojas que nos trajo calculamos unas 136 horas extra entre junio y septiembre de 2024, lo que equivale a CHF 3'570.– aproximadamente.\n\nEnviaremos la reclamación al hotel la semana próxima. Si el hotel no paga, podemos presentar una demanda ante el Tribunal des prud'hommes de Genève.\n\nAtentamente,\nKarim Belhadj, secretario sindical"
+  ],
+  "expected": [
+    {
+      "text": "Unia Région Genève",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Chemin Surinam 5",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "1203",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Genève",
+      "type": "CITY"
+    },
+    {
+      "text": "Milagros Quiroz Valdivieso",
+      "type": "PERSON"
+    },
+    {
+      "text": "Avenue de Châtelaine 112",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "1219",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Châtelaine",
+      "type": "CITY"
+    },
+    {
+      "text": "Ginebra",
+      "type": "CITY"
+    },
+    {
+      "text": "9 de abril de 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Quiroz",
+      "type": "PERSON"
+    },
+    {
+      "text": "2 de abril",
+      "type": "DATE"
+    },
+    {
+      "text": "Hôtel Lumière des Pâquis",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Pâquis Hospitalité SA",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "CHF 3'570.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Tribunal des prud'hommes de Genève",
+      "type": "COURT"
+    },
+    {
+      "text": "Karim Belhadj",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 18,
+        "text": "Unia Région Genève",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 19,
+        "end": 35,
+        "text": "Chemin Surinam 5",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 37,
+        "end": 41,
+        "text": "1203",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 42,
+        "end": 48,
+        "text": "Genève",
+        "type": "CITY"
+      },
+      {
+        "start": 55,
+        "end": 81,
+        "text": "Milagros Quiroz Valdivieso",
+        "type": "PERSON"
+      },
+      {
+        "start": 82,
+        "end": 106,
+        "text": "Avenue de Châtelaine 112",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 107,
+        "end": 111,
+        "text": "1219",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 112,
+        "end": 122,
+        "text": "Châtelaine",
+        "type": "CITY"
+      },
+      {
+        "start": 124,
+        "end": 131,
+        "text": "Ginebra",
+        "type": "CITY"
+      },
+      {
+        "start": 133,
+        "end": 151,
+        "text": "9 de abril de 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 167,
+        "end": 173,
+        "text": "Quiroz",
+        "type": "PERSON"
+      },
+      {
+        "start": 198,
+        "end": 208,
+        "text": "2 de abril",
+        "type": "DATE"
+      },
+      {
+        "start": 278,
+        "end": 302,
+        "text": "Hôtel Lumière des Pâquis",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 318,
+        "end": 339,
+        "text": "Pâquis Hospitalité SA",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 645,
+        "end": 656,
+        "text": "CHF 3'570.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 788,
+        "end": 822,
+        "text": "Tribunal des prud'hommes de Genève",
+        "type": "COURT"
+      },
+      {
+        "start": 838,
+        "end": 851,
+        "text": "Karim Belhadj",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

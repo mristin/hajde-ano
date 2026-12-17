@@ -1,0 +1,73 @@
+{
+  "name": "train-en-0804",
+  "description": "SMS from a kitchen helper in a care home about a cut lunch break, short, care home, English. Written by hand, all data is fictional.",
+  "documents": [
+    "Hi Daniel, its Precious. at Pflegeheim Sonnmatt they now say lunch break 15 min only and we must stay in the kitchen. Mrs Gubler says its the new rule since 1.11. is that legal? I work 8.5 hours. call me 076 309 41 87 after 5pm"
+  ],
+  "expected": [
+    {
+      "text": "Daniel",
+      "type": "PERSON"
+    },
+    {
+      "text": "Precious",
+      "type": "PERSON"
+    },
+    {
+      "text": "Pflegeheim Sonnmatt",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Gubler",
+      "type": "PERSON"
+    },
+    {
+      "text": "1.11.",
+      "type": "DATE"
+    },
+    {
+      "text": "076 309 41 87",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 3,
+        "end": 9,
+        "text": "Daniel",
+        "type": "PERSON"
+      },
+      {
+        "start": 15,
+        "end": 23,
+        "text": "Precious",
+        "type": "PERSON"
+      },
+      {
+        "start": 28,
+        "end": 47,
+        "text": "Pflegeheim Sonnmatt",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 122,
+        "end": 128,
+        "text": "Gubler",
+        "type": "PERSON"
+      },
+      {
+        "start": 157,
+        "end": 162,
+        "text": "1.11.",
+        "type": "DATE"
+      },
+      {
+        "start": 204,
+        "end": 217,
+        "text": "076 309 41 87",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

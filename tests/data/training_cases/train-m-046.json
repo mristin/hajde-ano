@@ -1,0 +1,83 @@
+{
+  "name": "train-m-046",
+  "description": "Kurdish cargo bike courier forced to buy the bike from the company, letter in imperfect German. Written by hand, all data is fictional.",
+  "documents": [
+    "Hallo Frau Schmucki\n\nich bin Rêber Hesenî, Sie kennen mich von Kurs im Februar. Ich habe Problem mit Cargo-Velo Firma Lastenflitz GmbH in Zürich. Sie sagen ich muss Velo kaufen von Firma für 4900 Franken, sonst kein Arbeit mehr. Ich habe schon bezahlt 1500, sie nehmen jede Monat 400 von Abrechnung. Wenn ich gehe, Geld ist weg sagen sie. Ist das erlaubt? Ich habe Kopie von Vertrag, ich kann bringen am Dienstag.\n\nDanke viel mal\nRêber\nTel 076 905 27 13"
+  ],
+  "expected": [
+    {
+      "text": "Schmucki",
+      "type": "PERSON"
+    },
+    {
+      "text": "Rêber Hesenî",
+      "type": "PERSON"
+    },
+    {
+      "text": "Lastenflitz GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Zürich",
+      "type": "CITY"
+    },
+    {
+      "text": "4900 Franken",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Rêber",
+      "type": "PERSON"
+    },
+    {
+      "text": "076 905 27 13",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 11,
+        "end": 19,
+        "text": "Schmucki",
+        "type": "PERSON"
+      },
+      {
+        "start": 29,
+        "end": 41,
+        "text": "Rêber Hesenî",
+        "type": "PERSON"
+      },
+      {
+        "start": 118,
+        "end": 134,
+        "text": "Lastenflitz GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 138,
+        "end": 144,
+        "text": "Zürich",
+        "type": "CITY"
+      },
+      {
+        "start": 191,
+        "end": 203,
+        "text": "4900 Franken",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 430,
+        "end": 435,
+        "text": "Rêber",
+        "type": "PERSON"
+      },
+      {
+        "start": 440,
+        "end": 453,
+        "text": "076 905 27 13",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

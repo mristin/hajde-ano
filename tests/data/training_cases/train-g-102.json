@@ -1,0 +1,119 @@
+{
+  "name": "train-g-102",
+  "description": "WhatsApp chat between a parcel driver and his dispatcher about flat daily pay, French with errors, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "[07:12] Dispatch Velocargo: Salut Kiko, aujourd hui tu prends la tournée 14 Renens–Crissier\n[07:15] Kiko: ok mais hier j ai fini 20h30 et personne paye les heures\n[07:16] Dispatch Velocargo: c est le forfait, tu connais\n[07:18] Kiko: forfait 180 francs pour 12 heures ?? c est pas normal\n[07:20] Dispatch Velocargo: parle avec Sandrine au bureau, moi je fais que les tournées\n[07:21] Kiko: elle repond jamais. je vais au syndicat\n[07:22] Dispatch Velocargo: fais comme tu veux mais rends la clé ce soir à Bussigny"
+  ],
+  "expected": [
+    {
+      "text": "Velocargo",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Kiko",
+      "type": "PERSON"
+    },
+    {
+      "text": "Renens",
+      "type": "CITY"
+    },
+    {
+      "text": "Crissier",
+      "type": "CITY"
+    },
+    {
+      "text": "180 francs",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Sandrine",
+      "type": "PERSON"
+    },
+    {
+      "text": "Bussigny",
+      "type": "CITY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 17,
+        "end": 26,
+        "text": "Velocargo",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 34,
+        "end": 38,
+        "text": "Kiko",
+        "type": "PERSON"
+      },
+      {
+        "start": 76,
+        "end": 82,
+        "text": "Renens",
+        "type": "CITY"
+      },
+      {
+        "start": 83,
+        "end": 91,
+        "text": "Crissier",
+        "type": "CITY"
+      },
+      {
+        "start": 100,
+        "end": 104,
+        "text": "Kiko",
+        "type": "PERSON"
+      },
+      {
+        "start": 180,
+        "end": 189,
+        "text": "Velocargo",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 228,
+        "end": 232,
+        "text": "Kiko",
+        "type": "PERSON"
+      },
+      {
+        "start": 242,
+        "end": 252,
+        "text": "180 francs",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 305,
+        "end": 314,
+        "text": "Velocargo",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 327,
+        "end": 335,
+        "text": "Sandrine",
+        "type": "PERSON"
+      },
+      {
+        "start": 384,
+        "end": 388,
+        "text": "Kiko",
+        "type": "PERSON"
+      },
+      {
+        "start": 447,
+        "end": 456,
+        "text": "Velocargo",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 505,
+        "end": 513,
+        "text": "Bussigny",
+        "type": "CITY"
+      }
+    ]
+  ]
+}

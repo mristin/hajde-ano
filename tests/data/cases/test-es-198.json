@@ -1,0 +1,43 @@
+{
+  "name": "test-es-198",
+  "description": "Interpreter's one-line note on who is the landlord of a cleaner's flat, Reinigung, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Intérprete (llamada a la administración Bolliger Immobilien AG, 21.03.2025): la administración confirma que el contrato de la Sra. Yamileth Orozco es con la empresa de limpieza, no con ellos; la reparación de la lavadora la debe pedir a su empleador."
+  ],
+  "expected": [
+    {
+      "text": "Bolliger Immobilien AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "21.03.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Yamileth Orozco",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 40,
+        "end": 62,
+        "text": "Bolliger Immobilien AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 64,
+        "end": 74,
+        "text": "21.03.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 131,
+        "end": 146,
+        "text": "Yamileth Orozco",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "name": "test-es-232",
+  "description": "SMS from employer asking injured cleaner to come back early, Reinigung, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Hola Fabiola, aquí Sandro de Blitzblank Thun. Sé que tienes baja hasta el 28.04 pero necesito a alguien para el hospital el sábado. Si vienes te pago en negro CHF 200. No digas nada a la Suva. Contesta hoy."
+  ],
+  "expected": [
+    {
+      "text": "Fabiola",
+      "type": "PERSON"
+    },
+    {
+      "text": "Sandro",
+      "type": "PERSON"
+    },
+    {
+      "text": "Blitzblank Thun",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "28.04",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 200",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Suva",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 5,
+        "end": 12,
+        "text": "Fabiola",
+        "type": "PERSON"
+      },
+      {
+        "start": 19,
+        "end": 25,
+        "text": "Sandro",
+        "type": "PERSON"
+      },
+      {
+        "start": 29,
+        "end": 44,
+        "text": "Blitzblank Thun",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 74,
+        "end": 79,
+        "text": "28.04",
+        "type": "DATE"
+      },
+      {
+        "start": 159,
+        "end": 166,
+        "text": "CHF 200",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 187,
+        "end": 191,
+        "text": "Suva",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

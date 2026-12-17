@@ -1,0 +1,43 @@
+{
+  "name": "train-en-0819",
+  "description": "Very short SMS of a hospital dishwasher asking for an appointment, hospital auxiliary staff, English. Written by hand, all data is fictional.",
+  "documents": [
+    "Good morning Ms Rüegg, this is Prakash from the hospital kitchen in Frauenfeld. I got the letter from HR with the new contract 70% instead of 100%. Can I come Friday? Thanks"
+  ],
+  "expected": [
+    {
+      "text": "Rüegg",
+      "type": "PERSON"
+    },
+    {
+      "text": "Prakash",
+      "type": "PERSON"
+    },
+    {
+      "text": "Frauenfeld",
+      "type": "CITY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 16,
+        "end": 21,
+        "text": "Rüegg",
+        "type": "PERSON"
+      },
+      {
+        "start": 31,
+        "end": 38,
+        "text": "Prakash",
+        "type": "PERSON"
+      },
+      {
+        "start": 68,
+        "end": 78,
+        "text": "Frauenfeld",
+        "type": "CITY"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,131 @@
+{
+  "name": "test-es-217",
+  "description": "WhatsApp group of cleaners about a colleague hurt by chemicals, Reinigung, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Grupo «Limpieza Oerlikon turno noche»\n\nKarina: chicas, a la Yolanda le salto el producto de los baños en los ojos 😢 la llevaron al Stadtspital Triemli\nNelly R.: dios mio!! el que nos dio el Herr Baumli sin etiqueta??\nKarina: ese mismo, el bidon azul\nYolanda Chicaiza: ya estoy en casa, me lavaron los ojos, 3 dias de baja. gracias chicas\nNelly R.: Yoli hay que avisar a la Suva y sacar foto del bidon\nKarina: yo mañana hablo con la oficina de Sauber & Glanz Reinigungen GmbH, esto no puede ser"
+  ],
+  "expected": [
+    {
+      "text": "Karina",
+      "type": "PERSON"
+    },
+    {
+      "text": "Yolanda",
+      "type": "PERSON"
+    },
+    {
+      "text": "Stadtspital Triemli",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Nelly R.",
+      "type": "PERSON"
+    },
+    {
+      "text": "Baumli",
+      "type": "PERSON"
+    },
+    {
+      "text": "Yolanda Chicaiza",
+      "type": "PERSON"
+    },
+    {
+      "text": "Suva",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Yoli",
+      "type": "PERSON"
+    },
+    {
+      "text": "Sauber & Glanz Reinigungen GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Oerlikon",
+      "type": "CITY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 16,
+        "end": 24,
+        "text": "Oerlikon",
+        "type": "CITY"
+      },
+      {
+        "start": 39,
+        "end": 45,
+        "text": "Karina",
+        "type": "PERSON"
+      },
+      {
+        "start": 60,
+        "end": 67,
+        "text": "Yolanda",
+        "type": "PERSON"
+      },
+      {
+        "start": 131,
+        "end": 150,
+        "text": "Stadtspital Triemli",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 151,
+        "end": 159,
+        "text": "Nelly R.",
+        "type": "PERSON"
+      },
+      {
+        "start": 195,
+        "end": 201,
+        "text": "Baumli",
+        "type": "PERSON"
+      },
+      {
+        "start": 217,
+        "end": 223,
+        "text": "Karina",
+        "type": "PERSON"
+      },
+      {
+        "start": 250,
+        "end": 266,
+        "text": "Yolanda Chicaiza",
+        "type": "PERSON"
+      },
+      {
+        "start": 338,
+        "end": 346,
+        "text": "Nelly R.",
+        "type": "PERSON"
+      },
+      {
+        "start": 348,
+        "end": 352,
+        "text": "Yoli",
+        "type": "PERSON"
+      },
+      {
+        "start": 373,
+        "end": 377,
+        "text": "Suva",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 401,
+        "end": 407,
+        "text": "Karina",
+        "type": "PERSON"
+      },
+      {
+        "start": 443,
+        "end": 474,
+        "text": "Sauber & Glanz Reinigungen GmbH",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,136 @@
+{
+  "name": "train-en-0641",
+  "description": "Moving company couple owners withhold deposit for staff room, tenant letter and reply, Mietschutz. Written by hand, all data is fictional.",
+  "documents": [
+    "Dear Mr and Mrs Gwerder-Lötscher,\n\nI moved out of the staff room above your garage at Kantonsstrasse 19, 6048 Horw, on 31 January 2025, after I stopped working for your moving company Gwerder Zügelservice. The room was clean and you signed the handover protocol. Please pay back my deposit of CHF 1,500 to my account IBAN CH19 0900 0000 1549 8826 4 within 14 days.\n\nBest regards\nPiotr Zawadzki-Nowicki",
+    "Piotr,\n\nthe deposit is set off against the van damage of 12 December 2024. We consider the matter closed.\n\nM. Gwerder"
+  ],
+  "expected": [
+    {
+      "text": "Gwerder-Lötscher",
+      "type": "FAMILY"
+    },
+    {
+      "text": "Kantonsstrasse 19",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "6048",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Horw",
+      "type": "CITY"
+    },
+    {
+      "text": "31 January 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Gwerder Zügelservice",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "CHF 1,500",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CH19 0900 0000 1549 8826 4",
+      "type": "IBAN"
+    },
+    {
+      "text": "Piotr Zawadzki-Nowicki",
+      "type": "PERSON"
+    },
+    {
+      "text": "Piotr",
+      "type": "PERSON"
+    },
+    {
+      "text": "12 December 2024",
+      "type": "DATE"
+    },
+    {
+      "text": "M. Gwerder",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 16,
+        "end": 32,
+        "text": "Gwerder-Lötscher",
+        "type": "FAMILY"
+      },
+      {
+        "start": 86,
+        "end": 103,
+        "text": "Kantonsstrasse 19",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 105,
+        "end": 109,
+        "text": "6048",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 110,
+        "end": 114,
+        "text": "Horw",
+        "type": "CITY"
+      },
+      {
+        "start": 119,
+        "end": 134,
+        "text": "31 January 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 184,
+        "end": 204,
+        "text": "Gwerder Zügelservice",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 293,
+        "end": 302,
+        "text": "CHF 1,500",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 322,
+        "end": 348,
+        "text": "CH19 0900 0000 1549 8826 4",
+        "type": "IBAN"
+      },
+      {
+        "start": 379,
+        "end": 401,
+        "text": "Piotr Zawadzki-Nowicki",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 0,
+        "end": 5,
+        "text": "Piotr",
+        "type": "PERSON"
+      },
+      {
+        "start": 57,
+        "end": 73,
+        "text": "12 December 2024",
+        "type": "DATE"
+      },
+      {
+        "start": 107,
+        "end": 117,
+        "text": "M. Gwerder",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "name": "test-d-071",
+  "description": "Two weeks of unpaid trial work in a restaurant kitchen, Gastro, Meyrin. Written by hand, all data is fictional.",
+  "documents": [
+    "Mme Nasra Ahmed Guled, 29 ans, Somalienne, a fait « deux semaines d'essai » non payées comme aide de cuisine au restaurant « La Table du Jura » à Meyrin, du lundi 3 novembre au samedi 15 novembre 2026, soit 88 heures. Le patron, M. Yannick Dériaz, l'a ensuite renvoyée sans un franc en lui disant que « l'essai, c'est gratuit ». Elle a noté tous ses horaires sur son téléphone."
+  ],
+  "expected": [
+    {
+      "text": "Nasra Ahmed Guled",
+      "type": "PERSON"
+    },
+    {
+      "text": "Somalienne",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "La Table du Jura",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Meyrin",
+      "type": "CITY"
+    },
+    {
+      "text": "3 novembre",
+      "type": "DATE"
+    },
+    {
+      "text": "15 novembre 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Yannick Dériaz",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 4,
+        "end": 21,
+        "text": "Nasra Ahmed Guled",
+        "type": "PERSON"
+      },
+      {
+        "start": 31,
+        "end": 41,
+        "text": "Somalienne",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 125,
+        "end": 141,
+        "text": "La Table du Jura",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 146,
+        "end": 152,
+        "text": "Meyrin",
+        "type": "CITY"
+      },
+      {
+        "start": 163,
+        "end": 173,
+        "text": "3 novembre",
+        "type": "DATE"
+      },
+      {
+        "start": 184,
+        "end": 200,
+        "text": "15 novembre 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 232,
+        "end": 246,
+        "text": "Yannick Dériaz",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

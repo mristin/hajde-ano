@@ -1,0 +1,83 @@
+{
+  "name": "train-k-185",
+  "description": "Screenshot of a threatening SMS from a cleaning supervisor to an apprentice, Reinigung. Written by hand, all data is fictional.",
+  "documents": [
+    "Screenshot SMS vom 07.01.2026, vorgelegt von Kevin Brühlmann-Osei\n\nVon: 079 340 77 12\n\nSalü Kevin, wenn du morgen wieder nicht um 6 im Alterszentrum Buchegg Regensdorf bist, rufe ich deinen Vater an und wir lösen den Lehrvertrag auf. Ich habe genug. Gruss Toni / Hygieneteam Furttal GmbH"
+  ],
+  "expected": [
+    {
+      "text": "07.01.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Kevin Brühlmann-Osei",
+      "type": "PERSON"
+    },
+    {
+      "text": "079 340 77 12",
+      "type": "PHONE"
+    },
+    {
+      "text": "Kevin",
+      "type": "PERSON"
+    },
+    {
+      "text": "Alterszentrum Buchegg Regensdorf",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Toni",
+      "type": "PERSON"
+    },
+    {
+      "text": "Hygieneteam Furttal GmbH",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 19,
+        "end": 29,
+        "text": "07.01.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 45,
+        "end": 65,
+        "text": "Kevin Brühlmann-Osei",
+        "type": "PERSON"
+      },
+      {
+        "start": 72,
+        "end": 85,
+        "text": "079 340 77 12",
+        "type": "PHONE"
+      },
+      {
+        "start": 92,
+        "end": 97,
+        "text": "Kevin",
+        "type": "PERSON"
+      },
+      {
+        "start": 135,
+        "end": 167,
+        "text": "Alterszentrum Buchegg Regensdorf",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 256,
+        "end": 260,
+        "text": "Toni",
+        "type": "PERSON"
+      },
+      {
+        "start": 263,
+        "end": 287,
+        "text": "Hygieneteam Furttal GmbH",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "name": "train-es-0042",
+  "description": "Employer's SMS dismissing a dishwasher and asking to leave staff room, short, Gastro, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Víctor, a partir de mañana ya no te necesitamos. La habitación la dejas libre el domingo. El sueldo de este mes te lo pago cuando devuelvas la llave. Marco Zehnder, Gasthof Ochsen Langnau"
+  ],
+  "expected": [
+    {
+      "text": "Víctor",
+      "type": "PERSON"
+    },
+    {
+      "text": "Marco Zehnder",
+      "type": "PERSON"
+    },
+    {
+      "text": "Gasthof Ochsen Langnau",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 6,
+        "text": "Víctor",
+        "type": "PERSON"
+      },
+      {
+        "start": 150,
+        "end": 163,
+        "text": "Marco Zehnder",
+        "type": "PERSON"
+      },
+      {
+        "start": 165,
+        "end": 187,
+        "text": "Gasthof Ochsen Langnau",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

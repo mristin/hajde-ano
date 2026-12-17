@@ -1,0 +1,133 @@
+{
+  "name": "train-es-0609",
+  "description": "E-mail from Spanish bike courier to union asking about accident insurance, Logistik, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "De: Iker Zubizarreta Goñi <iker.etxe@protonmail.com>\nPara: beratung@unia.ch\nAsunto: caída con la bici – ¿quién paga?\nFecha: 3 de diciembre de 2024\n\nBuenas tardes:\n\nSoy de Bilbao y vivo en Basilea desde hace un año. Trabajo de mensajero en bici para Veloblitz Rhein GmbH, me pagan por entrega y me hicieron firmar que soy «Selbständiger». El 28/11/2024 me caí en la Mittlere Brücke por los raíles del tranvía y me rompí la muñeca. En urgencias del Universitätsspital Basel me preguntaron por el seguro de accidentes y no sé qué decir. La empresa dice que eso es cosa mía.\n\nLa factura del hospital ya son CHF 2'340.–. ¿Tengo derecho a algo?\n\nGracias,\nIker\n+41 77 205 63 18"
+  ],
+  "expected": [
+    {
+      "text": "Iker Zubizarreta Goñi",
+      "type": "PERSON"
+    },
+    {
+      "text": "iker.etxe@protonmail.com",
+      "type": "EMAIL"
+    },
+    {
+      "text": "beratung@unia.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "3 de diciembre de 2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Bilbao",
+      "type": "CITY"
+    },
+    {
+      "text": "Basilea",
+      "type": "CITY"
+    },
+    {
+      "text": "Veloblitz Rhein GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "28/11/2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Universitätsspital Basel",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "CHF 2'340.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Iker",
+      "type": "PERSON"
+    },
+    {
+      "text": "+41 77 205 63 18",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 4,
+        "end": 25,
+        "text": "Iker Zubizarreta Goñi",
+        "type": "PERSON"
+      },
+      {
+        "start": 27,
+        "end": 51,
+        "text": "iker.etxe@protonmail.com",
+        "type": "EMAIL"
+      },
+      {
+        "start": 59,
+        "end": 75,
+        "text": "beratung@unia.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 124,
+        "end": 146,
+        "text": "3 de diciembre de 2024",
+        "type": "DATE"
+      },
+      {
+        "start": 171,
+        "end": 177,
+        "text": "Bilbao",
+        "type": "CITY"
+      },
+      {
+        "start": 188,
+        "end": 195,
+        "text": "Basilea",
+        "type": "CITY"
+      },
+      {
+        "start": 249,
+        "end": 269,
+        "text": "Veloblitz Rhein GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 341,
+        "end": 351,
+        "text": "28/11/2024",
+        "type": "DATE"
+      },
+      {
+        "start": 447,
+        "end": 471,
+        "text": "Universitätsspital Basel",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 603,
+        "end": 614,
+        "text": "CHF 2'340.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 649,
+        "end": 653,
+        "text": "Iker",
+        "type": "PERSON"
+      },
+      {
+        "start": 654,
+        "end": 670,
+        "text": "+41 77 205 63 18",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

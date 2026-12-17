@@ -1,0 +1,133 @@
+{
+  "name": "train-en-0502",
+  "description": "Split shifts without break pay, cook, WhatsApp chat in English, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "[14.11.24, 22:41] Kasun: hi Mrs Brändli its Kasun from the kitchen at Hotel Spannort\n[14.11.24, 22:42] Kasun: sorry late. today again 9 to 14 then 17 to 23. the 3 hours in middle i cannot go home, Engelberg too far from my room in Wolfenschiessen\n[14.11.24, 22:43] Kasun: chef says this is normal for Zimmerstunde but i am 6 days like this\n[15.11.24, 08:05] Ursula Brändli: Good morning Kasun, thank you. Please write down every day the start, the break and the end. A split shift is allowed, but there are limits in the L-GAV. Can you come to our office in Stans on 19 November?\n[15.11.24, 08:20] Kasun: yes ok. my full name for your paper is Kasun Wijeratne Mudalige"
+  ],
+  "expected": [
+    {
+      "text": "Kasun",
+      "type": "PERSON"
+    },
+    {
+      "text": "Brändli",
+      "type": "PERSON"
+    },
+    {
+      "text": "Hotel Spannort",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Engelberg",
+      "type": "CITY"
+    },
+    {
+      "text": "Wolfenschiessen",
+      "type": "CITY"
+    },
+    {
+      "text": "Ursula Brändli",
+      "type": "PERSON"
+    },
+    {
+      "text": "Stans",
+      "type": "CITY"
+    },
+    {
+      "text": "19 November",
+      "type": "DATE"
+    },
+    {
+      "text": "Kasun Wijeratne Mudalige",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 18,
+        "end": 23,
+        "text": "Kasun",
+        "type": "PERSON"
+      },
+      {
+        "start": 32,
+        "end": 39,
+        "text": "Brändli",
+        "type": "PERSON"
+      },
+      {
+        "start": 44,
+        "end": 49,
+        "text": "Kasun",
+        "type": "PERSON"
+      },
+      {
+        "start": 70,
+        "end": 84,
+        "text": "Hotel Spannort",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 103,
+        "end": 108,
+        "text": "Kasun",
+        "type": "PERSON"
+      },
+      {
+        "start": 197,
+        "end": 206,
+        "text": "Engelberg",
+        "type": "CITY"
+      },
+      {
+        "start": 231,
+        "end": 246,
+        "text": "Wolfenschiessen",
+        "type": "CITY"
+      },
+      {
+        "start": 265,
+        "end": 270,
+        "text": "Kasun",
+        "type": "PERSON"
+      },
+      {
+        "start": 358,
+        "end": 372,
+        "text": "Ursula Brändli",
+        "type": "PERSON"
+      },
+      {
+        "start": 387,
+        "end": 392,
+        "text": "Kasun",
+        "type": "PERSON"
+      },
+      {
+        "start": 558,
+        "end": 563,
+        "text": "Stans",
+        "type": "CITY"
+      },
+      {
+        "start": 567,
+        "end": 578,
+        "text": "19 November",
+        "type": "DATE"
+      },
+      {
+        "start": 598,
+        "end": 603,
+        "text": "Kasun",
+        "type": "PERSON"
+      },
+      {
+        "start": 644,
+        "end": 668,
+        "text": "Kasun Wijeratne Mudalige",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

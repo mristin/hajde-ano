@@ -1,0 +1,202 @@
+{
+  "name": "train-es-0239",
+  "description": "Insurer letter asking for medical documents and the worker's reply, sick pay, Reinigung, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Rhenania Versicherungen AG – Prestaciones colectivas\nAeschenvorstadt 50, 4051 Basel\n\nSra. Lisbeth Coronel Vaca\nFeldbergstrasse 17\n4057 Basel\n\nBasilea, 24.03.2025\nSiniestro KTG-2025-118903 – Empleador: Hygiaclean Basel AG\n\nEstimada Sra. Coronel:\n\nPara examinar su derecho a indemnizaciones diarias necesitamos, en un plazo de 14 días, el informe médico detallado de su médico tratante y el formulario de autorización firmado. Sin estos documentos suspenderemos los pagos a partir del 7 de abril de 2025.\n\nAtentamente,\nKarin Plüss",
+    "Estimada Sra. Plüss: mando el formulario firmado. Mi médica, Dra. Fatma Yıldırım, enviará el informe directamente a su médico consultor el 2 de abril. Lisbeth Coronel"
+  ],
+  "expected": [
+    {
+      "text": "Rhenania Versicherungen AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Aeschenvorstadt 50",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "4051",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Basel",
+      "type": "CITY"
+    },
+    {
+      "text": "Lisbeth Coronel Vaca",
+      "type": "PERSON"
+    },
+    {
+      "text": "Feldbergstrasse 17",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "4057",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Basilea",
+      "type": "CITY"
+    },
+    {
+      "text": "24.03.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "KTG-2025-118903",
+      "type": "CASE_NUMBER"
+    },
+    {
+      "text": "Hygiaclean Basel AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Coronel",
+      "type": "PERSON"
+    },
+    {
+      "text": "7 de abril de 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Karin Plüss",
+      "type": "PERSON"
+    },
+    {
+      "text": "Plüss",
+      "type": "PERSON"
+    },
+    {
+      "text": "Fatma Yıldırım",
+      "type": "PERSON"
+    },
+    {
+      "text": "2 de abril",
+      "type": "DATE"
+    },
+    {
+      "text": "Lisbeth Coronel",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 26,
+        "text": "Rhenania Versicherungen AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 53,
+        "end": 71,
+        "text": "Aeschenvorstadt 50",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 73,
+        "end": 77,
+        "text": "4051",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 78,
+        "end": 83,
+        "text": "Basel",
+        "type": "CITY"
+      },
+      {
+        "start": 90,
+        "end": 110,
+        "text": "Lisbeth Coronel Vaca",
+        "type": "PERSON"
+      },
+      {
+        "start": 111,
+        "end": 129,
+        "text": "Feldbergstrasse 17",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 130,
+        "end": 134,
+        "text": "4057",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 135,
+        "end": 140,
+        "text": "Basel",
+        "type": "CITY"
+      },
+      {
+        "start": 142,
+        "end": 149,
+        "text": "Basilea",
+        "type": "CITY"
+      },
+      {
+        "start": 151,
+        "end": 161,
+        "text": "24.03.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 172,
+        "end": 187,
+        "text": "KTG-2025-118903",
+        "type": "CASE_NUMBER"
+      },
+      {
+        "start": 201,
+        "end": 220,
+        "text": "Hygiaclean Basel AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 236,
+        "end": 243,
+        "text": "Coronel",
+        "type": "PERSON"
+      },
+      {
+        "start": 483,
+        "end": 501,
+        "text": "7 de abril de 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 517,
+        "end": 528,
+        "text": "Karin Plüss",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 14,
+        "end": 19,
+        "text": "Plüss",
+        "type": "PERSON"
+      },
+      {
+        "start": 66,
+        "end": 80,
+        "text": "Fatma Yıldırım",
+        "type": "PERSON"
+      },
+      {
+        "start": 139,
+        "end": 149,
+        "text": "2 de abril",
+        "type": "DATE"
+      },
+      {
+        "start": 151,
+        "end": 166,
+        "text": "Lisbeth Coronel",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

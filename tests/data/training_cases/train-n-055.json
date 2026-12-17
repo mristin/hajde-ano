@@ -1,0 +1,242 @@
+{
+  "name": "train-n-055",
+  "description": "Union demands reference and receives employer reply, two documents, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "Unia Region Bern\nMonbijoustrasse 61\n3007 Bern\n\nPer Einschreiben\nFrachtwerk Gürbetal GmbH\nHerr Simon Zbinden\nIndustriestrasse 22\n3123 Belp\n\nBern, 9. Dezember 2025\n\nArbeitszeugnis Herr Tesfay Gebremedhin\n\nSehr geehrter Herr Zbinden\n\nHerr Tesfay Gebremedhin war vom 1. April 2023 bis 31. Oktober 2025 als Lagermitarbeiter bei Ihnen tätig. Trotz zweimaliger Anfrage hat er bis heute kein Arbeitszeugnis erhalten. Gemäss Art. 330a OR haben Sie es jederzeit auf Verlangen auszustellen.\n\nWir ersuchen Sie, Herrn Gebremedhin bis 23. Dezember 2025 ein vollständiges Arbeitszeugnis zuzustellen.\n\nFreundliche Grüsse\nLaura Signer, Gewerkschaftssekretärin",
+    "Frachtwerk Gürbetal GmbH, Belp, 17.12.2025\n\nSehr geehrte Frau Signer\n\nDas Zeugnis von Herrn Gebremedhin liegt bei. Er hat es nie schriftlich verlangt, deshalb die Verzögerung. Wir weisen darauf hin, dass er im September einen Gabelstapler beschädigt hat; das haben wir im Zeugnis bewusst nicht erwähnt.\n\nMit freundlichen Grüssen\nSimon Zbinden, Geschäftsführer"
+  ],
+  "expected": [
+    {
+      "text": "Unia Region Bern",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Monbijoustrasse 61",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "3007",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Bern",
+      "type": "CITY"
+    },
+    {
+      "text": "Frachtwerk Gürbetal GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Simon Zbinden",
+      "type": "PERSON"
+    },
+    {
+      "text": "Industriestrasse 22",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "3123",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Belp",
+      "type": "CITY"
+    },
+    {
+      "text": "9. Dezember 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Tesfay Gebremedhin",
+      "type": "PERSON"
+    },
+    {
+      "text": "Zbinden",
+      "type": "PERSON"
+    },
+    {
+      "text": "1. April 2023",
+      "type": "DATE"
+    },
+    {
+      "text": "31. Oktober 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Gebremedhin",
+      "type": "PERSON"
+    },
+    {
+      "text": "23. Dezember 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Laura Signer",
+      "type": "PERSON"
+    },
+    {
+      "text": "17.12.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Signer",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 16,
+        "text": "Unia Region Bern",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 17,
+        "end": 35,
+        "text": "Monbijoustrasse 61",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 36,
+        "end": 40,
+        "text": "3007",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 41,
+        "end": 45,
+        "text": "Bern",
+        "type": "CITY"
+      },
+      {
+        "start": 64,
+        "end": 88,
+        "text": "Frachtwerk Gürbetal GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 94,
+        "end": 107,
+        "text": "Simon Zbinden",
+        "type": "PERSON"
+      },
+      {
+        "start": 108,
+        "end": 127,
+        "text": "Industriestrasse 22",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 128,
+        "end": 132,
+        "text": "3123",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 133,
+        "end": 137,
+        "text": "Belp",
+        "type": "CITY"
+      },
+      {
+        "start": 139,
+        "end": 143,
+        "text": "Bern",
+        "type": "CITY"
+      },
+      {
+        "start": 145,
+        "end": 161,
+        "text": "9. Dezember 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 183,
+        "end": 201,
+        "text": "Tesfay Gebremedhin",
+        "type": "PERSON"
+      },
+      {
+        "start": 222,
+        "end": 229,
+        "text": "Zbinden",
+        "type": "PERSON"
+      },
+      {
+        "start": 236,
+        "end": 254,
+        "text": "Tesfay Gebremedhin",
+        "type": "PERSON"
+      },
+      {
+        "start": 263,
+        "end": 276,
+        "text": "1. April 2023",
+        "type": "DATE"
+      },
+      {
+        "start": 281,
+        "end": 297,
+        "text": "31. Oktober 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 505,
+        "end": 516,
+        "text": "Gebremedhin",
+        "type": "PERSON"
+      },
+      {
+        "start": 521,
+        "end": 538,
+        "text": "23. Dezember 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 605,
+        "end": 617,
+        "text": "Laura Signer",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 0,
+        "end": 24,
+        "text": "Frachtwerk Gürbetal GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 26,
+        "end": 30,
+        "text": "Belp",
+        "type": "CITY"
+      },
+      {
+        "start": 32,
+        "end": 42,
+        "text": "17.12.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 62,
+        "end": 68,
+        "text": "Signer",
+        "type": "PERSON"
+      },
+      {
+        "start": 92,
+        "end": 103,
+        "text": "Gebremedhin",
+        "type": "PERSON"
+      },
+      {
+        "start": 329,
+        "end": 342,
+        "text": "Simon Zbinden",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

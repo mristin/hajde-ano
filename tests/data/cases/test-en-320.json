@@ -1,0 +1,123 @@
+{
+  "name": "test-en-320",
+  "description": "British nanny asks a couple to correct her reference letter, care and domestic work, English. Written by hand, all data is fictional.",
+  "documents": [
+    "Dear Mr and Mrs Leuthold,\n\nThank you for the reference letter dated 14 July 2025, which I received yesterday. I am grateful for the three years with Noah and Mila.\n\nHowever, the letter states that I was employed \"for occasional babysitting\". In fact I worked for you full-time from 1 August 2022 to 30 June 2025, as set out in our contract and as shown on every payslip. The letter also mentions \"some difficulties with punctuality\", which you never raised with me during my employment.\n\nAs a reference letter must be truthful and benevolent, I kindly ask you to issue a corrected version by 8 August 2025. I attach a draft for your convenience.\n\nWith best wishes,\nHannah Featherstonehaugh\nSchlossgasse 3, 3652 Hilterfingen"
+  ],
+  "expected": [
+    {
+      "text": "Leuthold",
+      "type": "FAMILY"
+    },
+    {
+      "text": "14 July 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Noah",
+      "type": "PERSON"
+    },
+    {
+      "text": "Mila",
+      "type": "PERSON"
+    },
+    {
+      "text": "1 August 2022",
+      "type": "DATE"
+    },
+    {
+      "text": "30 June 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "8 August 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Hannah Featherstonehaugh",
+      "type": "PERSON"
+    },
+    {
+      "text": "Schlossgasse 3",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "3652",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Hilterfingen",
+      "type": "CITY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 16,
+        "end": 24,
+        "text": "Leuthold",
+        "type": "FAMILY"
+      },
+      {
+        "start": 68,
+        "end": 80,
+        "text": "14 July 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 149,
+        "end": 153,
+        "text": "Noah",
+        "type": "PERSON"
+      },
+      {
+        "start": 158,
+        "end": 162,
+        "text": "Mila",
+        "type": "PERSON"
+      },
+      {
+        "start": 282,
+        "end": 295,
+        "text": "1 August 2022",
+        "type": "DATE"
+      },
+      {
+        "start": 299,
+        "end": 311,
+        "text": "30 June 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 592,
+        "end": 605,
+        "text": "8 August 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 665,
+        "end": 689,
+        "text": "Hannah Featherstonehaugh",
+        "type": "PERSON"
+      },
+      {
+        "start": 690,
+        "end": 704,
+        "text": "Schlossgasse 3",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 706,
+        "end": 710,
+        "text": "3652",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 711,
+        "end": 723,
+        "text": "Hilterfingen",
+        "type": "CITY"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "name": "train-g-068",
+  "description": "Chat between two ground handling colleagues about a shift swap refused and sick leave, mixed German/Albanian, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "Valdrin: a je në punë nesër?\nDrilon: jo vlla, jam sëmurë, kam zeugnis nga doktori\nValdrin: Frau Gautschi hat gsagt wer am 24.12. nöd chunt muess am 31.12. schaffe\nDrilon: sie kann nöd eifach, ich bin krank. Ich ruf morn d Gewerkschaft a\nValdrin: ok. ruf de Herr Odermatt vo de PeKo au a, 079 455 18 62\nDrilon: faleminderit 🙏"
+  ],
+  "expected": [
+    {
+      "text": "Valdrin",
+      "type": "PERSON"
+    },
+    {
+      "text": "Drilon",
+      "type": "PERSON"
+    },
+    {
+      "text": "Gautschi",
+      "type": "PERSON"
+    },
+    {
+      "text": "24.12.",
+      "type": "DATE"
+    },
+    {
+      "text": "31.12.",
+      "type": "DATE"
+    },
+    {
+      "text": "Odermatt",
+      "type": "PERSON"
+    },
+    {
+      "text": "079 455 18 62",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 7,
+        "text": "Valdrin",
+        "type": "PERSON"
+      },
+      {
+        "start": 29,
+        "end": 35,
+        "text": "Drilon",
+        "type": "PERSON"
+      },
+      {
+        "start": 82,
+        "end": 89,
+        "text": "Valdrin",
+        "type": "PERSON"
+      },
+      {
+        "start": 96,
+        "end": 104,
+        "text": "Gautschi",
+        "type": "PERSON"
+      },
+      {
+        "start": 122,
+        "end": 128,
+        "text": "24.12.",
+        "type": "DATE"
+      },
+      {
+        "start": 148,
+        "end": 154,
+        "text": "31.12.",
+        "type": "DATE"
+      },
+      {
+        "start": 163,
+        "end": 169,
+        "text": "Drilon",
+        "type": "PERSON"
+      },
+      {
+        "start": 237,
+        "end": 244,
+        "text": "Valdrin",
+        "type": "PERSON"
+      },
+      {
+        "start": 262,
+        "end": 270,
+        "text": "Odermatt",
+        "type": "PERSON"
+      },
+      {
+        "start": 288,
+        "end": 301,
+        "text": "079 455 18 62",
+        "type": "PHONE"
+      },
+      {
+        "start": 302,
+        "end": 308,
+        "text": "Drilon",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "name": "train-es-0272",
+  "description": "SMS exchange about written warning before dismissal, logistics, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Ruth (oficina Syna): Hola Mauricio, ¿te dieron alguna vez una advertencia por escrito antes del despido?\nMauricio Ledesma: no nunca. solo el sr Frischknecht me grito una vez en el andén\nRuth (oficina Syna): ¿Y la carta dice \"fristlos\" o tiene fecha de salida?\nMauricio Ledesma: dice fin de contrato 30.11.2025\nRuth (oficina Syna): Entonces es un despido ordinario, no inmediato. Ven el jueves a las 10 a la oficina de Schaffhausen."
+  ],
+  "expected": [
+    {
+      "text": "Ruth",
+      "type": "PERSON"
+    },
+    {
+      "text": "Syna",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Mauricio",
+      "type": "PERSON"
+    },
+    {
+      "text": "Mauricio Ledesma",
+      "type": "PERSON"
+    },
+    {
+      "text": "Frischknecht",
+      "type": "PERSON"
+    },
+    {
+      "text": "30.11.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Schaffhausen",
+      "type": "CITY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 4,
+        "text": "Ruth",
+        "type": "PERSON"
+      },
+      {
+        "start": 14,
+        "end": 18,
+        "text": "Syna",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 26,
+        "end": 34,
+        "text": "Mauricio",
+        "type": "PERSON"
+      },
+      {
+        "start": 105,
+        "end": 121,
+        "text": "Mauricio Ledesma",
+        "type": "PERSON"
+      },
+      {
+        "start": 144,
+        "end": 156,
+        "text": "Frischknecht",
+        "type": "PERSON"
+      },
+      {
+        "start": 186,
+        "end": 190,
+        "text": "Ruth",
+        "type": "PERSON"
+      },
+      {
+        "start": 200,
+        "end": 204,
+        "text": "Syna",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 260,
+        "end": 276,
+        "text": "Mauricio Ledesma",
+        "type": "PERSON"
+      },
+      {
+        "start": 299,
+        "end": 309,
+        "text": "30.11.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 310,
+        "end": 314,
+        "text": "Ruth",
+        "type": "PERSON"
+      },
+      {
+        "start": 324,
+        "end": 328,
+        "text": "Syna",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 418,
+        "end": 430,
+        "text": "Schaffhausen",
+        "type": "CITY"
+      }
+    ]
+  ]
+}

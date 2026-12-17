@@ -1,0 +1,202 @@
+{
+  "name": "train-n-042",
+  "description": "French employer letter giving notice to a cleaner with wrong notice period, and union correction, French, Reinigung. Written by hand, all data is fictional.",
+  "documents": [
+    "Clean & Brillant Riviera Sàrl\nAvenue des Alpes 52, 1820 Montreux\n\nMadame Rosângela Teixeira Moura\nChemin de Vers-chez-les-Blanc 8\n1814 La Tour-de-Peilz\n\nMontreux, le 28 octobre 2025\n\nRésiliation de votre contrat de travail\n\nMadame,\n\nPour des raisons économiques, nous résilions votre contrat de travail pour le 30 novembre 2025, en respectant le délai d'un mois.\n\nVeuillez agréer, Madame, nos salutations.\nJean-Marc Dénéréaz, gérant",
+    "Monsieur Dénéréaz,\n\nMme Teixeira Moura travaille chez vous depuis le 1er mars 2018. Selon la CCT du nettoyage pour la Suisse romande et l'art. 335c CO, le délai de congé dès la 2e année est de deux mois et dès la 10e année de trois mois. Pour sa 8e année de service, le contrat prend donc fin le 31 décembre 2025, et non le 30 novembre.\n\nNous vous prions de rectifier et de lui verser le salaire de décembre (CHF 3'870.– brut).\n\nPatricia Monnet-Ruffieux, Syna Riviera-Chablais"
+  ],
+  "expected": [
+    {
+      "text": "Clean & Brillant Riviera Sàrl",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Avenue des Alpes 52",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "1820",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Montreux",
+      "type": "CITY"
+    },
+    {
+      "text": "Rosângela Teixeira Moura",
+      "type": "PERSON"
+    },
+    {
+      "text": "Chemin de Vers-chez-les-Blanc 8",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "1814",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "La Tour-de-Peilz",
+      "type": "CITY"
+    },
+    {
+      "text": "28 octobre 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "30 novembre 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Jean-Marc Dénéréaz",
+      "type": "PERSON"
+    },
+    {
+      "text": "Dénéréaz",
+      "type": "PERSON"
+    },
+    {
+      "text": "Teixeira Moura",
+      "type": "PERSON"
+    },
+    {
+      "text": "1er mars 2018",
+      "type": "DATE"
+    },
+    {
+      "text": "31 décembre 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 3'870.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Patricia Monnet-Ruffieux",
+      "type": "PERSON"
+    },
+    {
+      "text": "Syna Riviera-Chablais",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 29,
+        "text": "Clean & Brillant Riviera Sàrl",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 30,
+        "end": 49,
+        "text": "Avenue des Alpes 52",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 51,
+        "end": 55,
+        "text": "1820",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 56,
+        "end": 64,
+        "text": "Montreux",
+        "type": "CITY"
+      },
+      {
+        "start": 73,
+        "end": 97,
+        "text": "Rosângela Teixeira Moura",
+        "type": "PERSON"
+      },
+      {
+        "start": 98,
+        "end": 129,
+        "text": "Chemin de Vers-chez-les-Blanc 8",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 130,
+        "end": 134,
+        "text": "1814",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 135,
+        "end": 151,
+        "text": "La Tour-de-Peilz",
+        "type": "CITY"
+      },
+      {
+        "start": 153,
+        "end": 161,
+        "text": "Montreux",
+        "type": "CITY"
+      },
+      {
+        "start": 166,
+        "end": 181,
+        "text": "28 octobre 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 311,
+        "end": 327,
+        "text": "30 novembre 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 406,
+        "end": 424,
+        "text": "Jean-Marc Dénéréaz",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 9,
+        "end": 17,
+        "text": "Dénéréaz",
+        "type": "PERSON"
+      },
+      {
+        "start": 24,
+        "end": 38,
+        "text": "Teixeira Moura",
+        "type": "PERSON"
+      },
+      {
+        "start": 69,
+        "end": 82,
+        "text": "1er mars 2018",
+        "type": "DATE"
+      },
+      {
+        "start": 296,
+        "end": 312,
+        "text": "31 décembre 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 409,
+        "end": 420,
+        "text": "CHF 3'870.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 429,
+        "end": 453,
+        "text": "Patricia Monnet-Ruffieux",
+        "type": "PERSON"
+      },
+      {
+        "start": 455,
+        "end": 476,
+        "text": "Syna Riviera-Chablais",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

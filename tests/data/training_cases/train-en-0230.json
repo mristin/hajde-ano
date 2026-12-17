@@ -1,0 +1,103 @@
+{
+  "name": "train-en-0230",
+  "description": "Pizza chef asks in imperfect English about payslip during partial sick leave, Gastro, e-mail. Written by hand, all data is fictional.",
+  "documents": [
+    "Dear Mrs Zurbriggen\n\nmy name is Ömer Faruk Tunç, i am pizzaiolo in Pizzeria Da Gennaro in Visp. Since my operation (hernia) i am 50% sick from 6.10. My boss Gennaro Iannuzzi pays me only 50% salary, CHF 2'100, but nobody pays the other 50%. He say the insurance not yet answer. Is it normal that i must wait? I have rent to pay. My mail is omer.tunc77@gmail.com.\n\nThank you very much\nÖmer"
+  ],
+  "expected": [
+    {
+      "text": "Zurbriggen",
+      "type": "PERSON"
+    },
+    {
+      "text": "Ömer Faruk Tunç",
+      "type": "PERSON"
+    },
+    {
+      "text": "Pizzeria Da Gennaro",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Visp",
+      "type": "CITY"
+    },
+    {
+      "text": "6.10.",
+      "type": "DATE"
+    },
+    {
+      "text": "Gennaro Iannuzzi",
+      "type": "PERSON"
+    },
+    {
+      "text": "CHF 2'100",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "omer.tunc77@gmail.com",
+      "type": "EMAIL"
+    },
+    {
+      "text": "Ömer",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 9,
+        "end": 19,
+        "text": "Zurbriggen",
+        "type": "PERSON"
+      },
+      {
+        "start": 32,
+        "end": 47,
+        "text": "Ömer Faruk Tunç",
+        "type": "PERSON"
+      },
+      {
+        "start": 67,
+        "end": 86,
+        "text": "Pizzeria Da Gennaro",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 90,
+        "end": 94,
+        "text": "Visp",
+        "type": "CITY"
+      },
+      {
+        "start": 143,
+        "end": 148,
+        "text": "6.10.",
+        "type": "DATE"
+      },
+      {
+        "start": 157,
+        "end": 173,
+        "text": "Gennaro Iannuzzi",
+        "type": "PERSON"
+      },
+      {
+        "start": 199,
+        "end": 208,
+        "text": "CHF 2'100",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 340,
+        "end": 361,
+        "text": "omer.tunc77@gmail.com",
+        "type": "EMAIL"
+      },
+      {
+        "start": 384,
+        "end": 388,
+        "text": "Ömer",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

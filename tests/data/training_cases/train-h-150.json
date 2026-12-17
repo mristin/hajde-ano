@@ -1,0 +1,96 @@
+{
+  "name": "train-h-150",
+  "description": "Letter of a weekly house cleaner on notice period and conciliatory reply of employer, Vaud, French. Written by hand, all data is fictional.",
+  "documents": [
+    "Madame Bachmann-Delacrétaz,\n\nJe travaille chez vous depuis 6 ans pour le ménage, le jeudi. Vous m'avez dit hier que vous ne voulez plus de moi à partir de la semaine prochaine. Je vous demande de respecter le délai de congé d'un mois et de me payer le mois de juillet (4 jeudis x 5 heures x CHF 28.–). Merci de me remettre aussi une attestation pour l'assurance chômage.\n\nFeliza Manalastas",
+    "Chère Feliza, je suis désolée, je n'avais pas pensé au délai. Je vous paie juillet, CHF 560.–, virement cette semaine. L'attestation je vous la prépare. Bonne suite, Danièle Bachmann-Delacrétaz, Chemin des Vignes 7, Lutry"
+  ],
+  "expected": [
+    {
+      "text": "Bachmann-Delacrétaz",
+      "type": "PERSON"
+    },
+    {
+      "text": "CHF 28.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Feliza Manalastas",
+      "type": "PERSON"
+    },
+    {
+      "text": "Feliza",
+      "type": "PERSON"
+    },
+    {
+      "text": "CHF 560.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Danièle Bachmann-Delacrétaz",
+      "type": "PERSON"
+    },
+    {
+      "text": "Chemin des Vignes 7",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "Lutry",
+      "type": "CITY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 7,
+        "end": 26,
+        "text": "Bachmann-Delacrétaz",
+        "type": "PERSON"
+      },
+      {
+        "start": 291,
+        "end": 299,
+        "text": "CHF 28.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 372,
+        "end": 389,
+        "text": "Feliza Manalastas",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 6,
+        "end": 12,
+        "text": "Feliza",
+        "type": "PERSON"
+      },
+      {
+        "start": 84,
+        "end": 93,
+        "text": "CHF 560.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 166,
+        "end": 193,
+        "text": "Danièle Bachmann-Delacrétaz",
+        "type": "PERSON"
+      },
+      {
+        "start": 195,
+        "end": 214,
+        "text": "Chemin des Vignes 7",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 216,
+        "end": 221,
+        "text": "Lutry",
+        "type": "CITY"
+      }
+    ]
+  ]
+}

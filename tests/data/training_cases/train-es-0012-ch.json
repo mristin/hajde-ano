@@ -1,0 +1,93 @@
+{
+  "name": "train-es-0012-ch",
+  "description": "Short file note on a missed payslip and debt collection against restaurant, Gastro, Spanish. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "Nota de expediente AN-2024-1187 (Unia Ginebra), 11.12.2024\n\nLa clienta, Sra. Thalia Mendoza Guerrero, recibió hoy el acta de no conciliación. Ya se inició la ejecución contra Brasserie du Molard Sàrl por CHF 4'612.– (Office des poursuites de Genève, ref. 24 315877 Q). El empleador no ha formulado oposición todavía. Plazo de oposición: 10 días desde la notificación."
+  ],
+  "expected": [
+    {
+      "text": "AN-2024-1187",
+      "type": "CASE_NUMBER"
+    },
+    {
+      "text": "Unia Ginebra",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "11.12.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Thalia Mendoza Guerrero",
+      "type": "PERSON"
+    },
+    {
+      "text": "Brasserie du Molard Sàrl",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "CHF 4'612.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Office des poursuites de Genève",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "24 315877 Q",
+      "type": "DEBT_COLLECTION_REF"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 19,
+        "end": 31,
+        "text": "AN-2024-1187",
+        "type": "CASE_NUMBER"
+      },
+      {
+        "start": 33,
+        "end": 45,
+        "text": "Unia Ginebra",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 48,
+        "end": 58,
+        "text": "11.12.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 77,
+        "end": 100,
+        "text": "Thalia Mendoza Guerrero",
+        "type": "PERSON"
+      },
+      {
+        "start": 175,
+        "end": 199,
+        "text": "Brasserie du Molard Sàrl",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 204,
+        "end": 215,
+        "text": "CHF 4'612.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 217,
+        "end": 248,
+        "text": "Office des poursuites de Genève",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 255,
+        "end": 266,
+        "text": "24 315877 Q",
+        "type": "DEBT_COLLECTION_REF"
+      }
+    ]
+  ]
+}

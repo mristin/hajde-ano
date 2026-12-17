@@ -1,0 +1,150 @@
+{
+  "name": "train-es-0620",
+  "description": "Moving client family accuses helper of theft, employer withholds wage, chat and advice note, Logistik, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "[Chat Telegram]\nSr. Häfliger (Umzugsteam Häfliger): Jorge, la familia Oberholzer dice que falta un reloj después de la mudanza de ayer en Sursee. Hasta que aparezca no te pago la semana.\nJorge: yo no toqué nada, estuve todo el día con Darío cargando cajas al camión\nSr. Häfliger: lo siento, son 1'050 francos que se quedan aquí",
+    "Nota Unia Zentralschweiz, 12.08.2024: Jorge Ariel Pacheco Villca, ayudante de mudanzas. Häfliger retiene el salario semanal por sospecha de robo en casa de los Oberholzer. Sin denuncia policial, sin prueba. Retención ilegal. Darío Lemus (compañero) puede testificar. Carta de requerimiento hoy."
+  ],
+  "expected": [
+    {
+      "text": "Häfliger",
+      "type": "PERSON"
+    },
+    {
+      "text": "Umzugsteam Häfliger",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Jorge",
+      "type": "PERSON"
+    },
+    {
+      "text": "Oberholzer",
+      "type": "FAMILY"
+    },
+    {
+      "text": "Sursee",
+      "type": "CITY"
+    },
+    {
+      "text": "Darío",
+      "type": "PERSON"
+    },
+    {
+      "text": "1'050 francos",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Unia Zentralschweiz",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "12.08.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Jorge Ariel Pacheco Villca",
+      "type": "PERSON"
+    },
+    {
+      "text": "Darío Lemus",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 20,
+        "end": 28,
+        "text": "Häfliger",
+        "type": "PERSON"
+      },
+      {
+        "start": 30,
+        "end": 49,
+        "text": "Umzugsteam Häfliger",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 52,
+        "end": 57,
+        "text": "Jorge",
+        "type": "PERSON"
+      },
+      {
+        "start": 70,
+        "end": 80,
+        "text": "Oberholzer",
+        "type": "FAMILY"
+      },
+      {
+        "start": 138,
+        "end": 144,
+        "text": "Sursee",
+        "type": "CITY"
+      },
+      {
+        "start": 187,
+        "end": 192,
+        "text": "Jorge",
+        "type": "PERSON"
+      },
+      {
+        "start": 235,
+        "end": 240,
+        "text": "Darío",
+        "type": "PERSON"
+      },
+      {
+        "start": 270,
+        "end": 278,
+        "text": "Häfliger",
+        "type": "PERSON"
+      },
+      {
+        "start": 295,
+        "end": 308,
+        "text": "1'050 francos",
+        "type": "AMOUNT"
+      }
+    ],
+    [
+      {
+        "start": 5,
+        "end": 24,
+        "text": "Unia Zentralschweiz",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 26,
+        "end": 36,
+        "text": "12.08.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 38,
+        "end": 64,
+        "text": "Jorge Ariel Pacheco Villca",
+        "type": "PERSON"
+      },
+      {
+        "start": 88,
+        "end": 96,
+        "text": "Häfliger",
+        "type": "PERSON"
+      },
+      {
+        "start": 160,
+        "end": 170,
+        "text": "Oberholzer",
+        "type": "FAMILY"
+      },
+      {
+        "start": 225,
+        "end": 236,
+        "text": "Darío Lemus",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

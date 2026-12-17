@@ -1,0 +1,75 @@
+{
+  "name": "train-k-189",
+  "description": "SMS exchange, apprentice cleaner with back pain asks not to be sent alone to a site, Reinigung, French, imperfect French. Written by hand, all data is fictional.",
+  "documents": [
+    "SMS de Rafaela, 05.06.2025 07:02\nbonjour mr. Jaquier jai encore mal au dos depuis que jai porte les machines lundi. je vai chez le medecin a 10h et je amène le certificat. svp pas encore me mettre seule au chantier de Morges, je suis apprentie pas employer\n\nRéponse 07:31\nOk Rafaela. Mais le certificat aujourd'hui sinon c'est absence injustifiée. Jaquier – Nettoyages Venoge Sàrl"
+  ],
+  "expected": [
+    {
+      "text": "Rafaela",
+      "type": "PERSON"
+    },
+    {
+      "text": "05.06.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Jaquier",
+      "type": "PERSON"
+    },
+    {
+      "text": "Morges",
+      "type": "CITY"
+    },
+    {
+      "text": "Nettoyages Venoge Sàrl",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 7,
+        "end": 14,
+        "text": "Rafaela",
+        "type": "PERSON"
+      },
+      {
+        "start": 16,
+        "end": 26,
+        "text": "05.06.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 45,
+        "end": 52,
+        "text": "Jaquier",
+        "type": "PERSON"
+      },
+      {
+        "start": 218,
+        "end": 224,
+        "text": "Morges",
+        "type": "CITY"
+      },
+      {
+        "start": 275,
+        "end": 282,
+        "text": "Rafaela",
+        "type": "PERSON"
+      },
+      {
+        "start": 348,
+        "end": 355,
+        "text": "Jaquier",
+        "type": "PERSON"
+      },
+      {
+        "start": 358,
+        "end": 380,
+        "text": "Nettoyages Venoge Sàrl",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

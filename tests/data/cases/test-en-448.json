@@ -1,0 +1,53 @@
+{
+  "name": "test-en-448",
+  "description": "Very short SMS from agency to worker cancelling shift, English, logistics. Written by hand, all data is fictional.",
+  "documents": [
+    "ExpressStaff Zurich Airport: Dear Nkechi, your shift on 24.12. at Cargo Hall 3 is cancelled. You will be informed about new dates. Questions: 044 816 50 30."
+  ],
+  "expected": [
+    {
+      "text": "ExpressStaff Zurich Airport",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Nkechi",
+      "type": "PERSON"
+    },
+    {
+      "text": "24.12.",
+      "type": "DATE"
+    },
+    {
+      "text": "044 816 50 30",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 27,
+        "text": "ExpressStaff Zurich Airport",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 34,
+        "end": 40,
+        "text": "Nkechi",
+        "type": "PERSON"
+      },
+      {
+        "start": 56,
+        "end": 62,
+        "text": "24.12.",
+        "type": "DATE"
+      },
+      {
+        "start": 142,
+        "end": 155,
+        "text": "044 816 50 30",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

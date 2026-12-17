@@ -1,0 +1,113 @@
+{
+  "name": "train-n-010",
+  "description": "E-mail of a courier asking whether he can be dismissed during military service, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "Von: lukas.dellatorre@bluewin.ch\nAn: beratung@unia.ch\nDatum: 11.08.2025\nBetreff: Kündigung wegen WK?\n\nGuten Tag\n\nIch arbeite seit drei Jahren als Kurier bei Swiftbox Express AG in Dübendorf. Vom 01.09. bis 19.09.2025 habe ich WK. Mein Teamleiter, Herr Besim Jashari, hat gesagt, wenn ich den WK nicht verschiebe, «gibt es Konsequenzen», und dass sie bereits jemanden suchen.\n\nKann man mir vor oder während dem WK kündigen? Und muss ich das schriftlich haben?\n\nDanke und Gruss\nLukas Della Torre\nPersonalnummer SB-20914"
+  ],
+  "expected": [
+    {
+      "text": "lukas.dellatorre@bluewin.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "beratung@unia.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "11.08.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Swiftbox Express AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Dübendorf",
+      "type": "CITY"
+    },
+    {
+      "text": "01.09.",
+      "type": "DATE"
+    },
+    {
+      "text": "19.09.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Besim Jashari",
+      "type": "PERSON"
+    },
+    {
+      "text": "Lukas Della Torre",
+      "type": "PERSON"
+    },
+    {
+      "text": "SB-20914",
+      "type": "CUSTOMER_NUMBER"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 5,
+        "end": 32,
+        "text": "lukas.dellatorre@bluewin.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 37,
+        "end": 53,
+        "text": "beratung@unia.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 61,
+        "end": 71,
+        "text": "11.08.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 157,
+        "end": 176,
+        "text": "Swiftbox Express AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 180,
+        "end": 189,
+        "text": "Dübendorf",
+        "type": "CITY"
+      },
+      {
+        "start": 195,
+        "end": 201,
+        "text": "01.09.",
+        "type": "DATE"
+      },
+      {
+        "start": 206,
+        "end": 216,
+        "text": "19.09.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 252,
+        "end": 265,
+        "text": "Besim Jashari",
+        "type": "PERSON"
+      },
+      {
+        "start": 476,
+        "end": 493,
+        "text": "Lukas Della Torre",
+        "type": "PERSON"
+      },
+      {
+        "start": 509,
+        "end": 517,
+        "text": "SB-20914",
+        "type": "CUSTOMER_NUMBER"
+      }
+    ]
+  ]
+}

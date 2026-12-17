@@ -1,0 +1,183 @@
+{
+  "name": "test-e-009",
+  "description": "Courier's e-mail about bogus self-employment and fuel deductions, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "Von: ignacio.fuenzalida@example.cl\nAn: beratung.bern@example.ch\nDatum: 27.05.2026\nBetreff: Fahrer für Paketlieferung, bin ich selbständig??\n\nGuten Tag\n\nmein Kollege Wilmer hat gesagt ich soll Ihnen schreiben. Ich heisse Ignacio Fuenzalida Rojas, ich bin aus Chile und wohne in Ostermundigen. Seit Januar 2026 fahre ich Pakete für die Dreiklang Logistik GmbH, aber ich habe einen Vertrag als „selbständiger Partner“ mit der Firma Kuriernetz Aare GmbH, die gehört dem gleichen Herrn Pascal Tschanz. Ich muss das Auto von der Firma mieten, 900 Franken im Monat, und Benzin selbst bezahlen. Am Abend schickt mir Herr Tschanz die Touren für den nächsten Tag, ich kann nicht nein sagen. Letzten Monat ist nach allen Abzügen nur CHF 1'640 geblieben, für fast 230 Stunden.\n\nKeine AHV, keine Versicherung. Wenn ich krank bin, bekomme ich nichts. Ist das legal in der Schweiz?\n\nVielen Dank\nIgnacio\n079 285 61 03"
+  ],
+  "expected": [
+    {
+      "text": "ignacio.fuenzalida@example.cl",
+      "type": "EMAIL"
+    },
+    {
+      "text": "beratung.bern@example.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "27.05.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Wilmer",
+      "type": "PERSON"
+    },
+    {
+      "text": "Ignacio Fuenzalida Rojas",
+      "type": "PERSON"
+    },
+    {
+      "text": "Chile",
+      "type": "COUNTRY"
+    },
+    {
+      "text": "Ostermundigen",
+      "type": "CITY"
+    },
+    {
+      "text": "Januar 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Dreiklang Logistik GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Kuriernetz Aare GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Pascal Tschanz",
+      "type": "PERSON"
+    },
+    {
+      "text": "900 Franken",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Tschanz",
+      "type": "PERSON"
+    },
+    {
+      "text": "CHF 1'640",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Schweiz",
+      "type": "COUNTRY"
+    },
+    {
+      "text": "Ignacio",
+      "type": "PERSON"
+    },
+    {
+      "text": "079 285 61 03",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 5,
+        "end": 34,
+        "text": "ignacio.fuenzalida@example.cl",
+        "type": "EMAIL"
+      },
+      {
+        "start": 39,
+        "end": 63,
+        "text": "beratung.bern@example.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 71,
+        "end": 81,
+        "text": "27.05.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 165,
+        "end": 171,
+        "text": "Wilmer",
+        "type": "PERSON"
+      },
+      {
+        "start": 220,
+        "end": 244,
+        "text": "Ignacio Fuenzalida Rojas",
+        "type": "PERSON"
+      },
+      {
+        "start": 258,
+        "end": 263,
+        "text": "Chile",
+        "type": "COUNTRY"
+      },
+      {
+        "start": 277,
+        "end": 290,
+        "text": "Ostermundigen",
+        "type": "CITY"
+      },
+      {
+        "start": 297,
+        "end": 308,
+        "text": "Januar 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 334,
+        "end": 357,
+        "text": "Dreiklang Logistik GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 429,
+        "end": 449,
+        "text": "Kuriernetz Aare GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 481,
+        "end": 495,
+        "text": "Pascal Tschanz",
+        "type": "PERSON"
+      },
+      {
+        "start": 537,
+        "end": 548,
+        "text": "900 Franken",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 613,
+        "end": 620,
+        "text": "Tschanz",
+        "type": "PERSON"
+      },
+      {
+        "start": 722,
+        "end": 731,
+        "text": "CHF 1'640",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 858,
+        "end": 865,
+        "text": "Schweiz",
+        "type": "COUNTRY"
+      },
+      {
+        "start": 880,
+        "end": 887,
+        "text": "Ignacio",
+        "type": "PERSON"
+      },
+      {
+        "start": 888,
+        "end": 901,
+        "text": "079 285 61 03",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

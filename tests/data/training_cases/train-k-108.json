@@ -1,0 +1,143 @@
+{
+  "name": "train-k-108",
+  "description": "E-mail to a lawyer about sexual harassment by a logistics manager and pressure to sign a termination agreement. Written by hand, all data is fictional.",
+  "documents": [
+    "Von: aylin.korkmaz88@bluewin.ch\nAn: info@advokatur-sennhauser.ch\nDatum: 15.04.2025\nBetreff: Termin wegen Belästigung\n\nSehr geehrte Frau Sennhauser\n\nDie Unia hat mir Ihre Adresse gegeben. Ich arbeite seit 2020 als Disponentin bei der Rhyport Logistik AG in Birsfelden. Mein Vorgesetzter Herr Ivo Stalder schickt mir seit Januar Nachrichten auf mein Privathandy, zum Beispiel Fotos von sich in Unterhosen und «wann gehen wir endlich zusammen essen». Ich habe alles als Screenshot gespeichert.\n\nAls ich mich am 3. April bei HR (Frau Melanie Brodbeck) beschwert habe, hat man mir am nächsten Tag eine Aufhebungsvereinbarung mit drei Monatslöhnen (CHF 15'600.–) vorgelegt. Ich soll bis Freitag unterschreiben.\n\nKönnen Sie mich diese Woche noch sehen? Meine Nummer ist 076 553 08 21.\n\nFreundliche Grüsse\nAylin Korkmaz"
+  ],
+  "expected": [
+    {
+      "text": "aylin.korkmaz88@bluewin.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "info@advokatur-sennhauser.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "15.04.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Sennhauser",
+      "type": "PERSON"
+    },
+    {
+      "text": "Unia",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Rhyport Logistik AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Birsfelden",
+      "type": "CITY"
+    },
+    {
+      "text": "Ivo Stalder",
+      "type": "PERSON"
+    },
+    {
+      "text": "3. April",
+      "type": "DATE"
+    },
+    {
+      "text": "Melanie Brodbeck",
+      "type": "PERSON"
+    },
+    {
+      "text": "CHF 15'600.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "076 553 08 21",
+      "type": "PHONE"
+    },
+    {
+      "text": "Aylin Korkmaz",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 5,
+        "end": 31,
+        "text": "aylin.korkmaz88@bluewin.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 36,
+        "end": 64,
+        "text": "info@advokatur-sennhauser.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 72,
+        "end": 82,
+        "text": "15.04.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 136,
+        "end": 146,
+        "text": "Sennhauser",
+        "type": "PERSON"
+      },
+      {
+        "start": 152,
+        "end": 156,
+        "text": "Unia",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 233,
+        "end": 252,
+        "text": "Rhyport Logistik AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 256,
+        "end": 266,
+        "text": "Birsfelden",
+        "type": "CITY"
+      },
+      {
+        "start": 291,
+        "end": 302,
+        "text": "Ivo Stalder",
+        "type": "PERSON"
+      },
+      {
+        "start": 508,
+        "end": 516,
+        "text": "3. April",
+        "type": "DATE"
+      },
+      {
+        "start": 530,
+        "end": 546,
+        "text": "Melanie Brodbeck",
+        "type": "PERSON"
+      },
+      {
+        "start": 643,
+        "end": 655,
+        "text": "CHF 15'600.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 763,
+        "end": 776,
+        "text": "076 553 08 21",
+        "type": "PHONE"
+      },
+      {
+        "start": 798,
+        "end": 811,
+        "text": "Aylin Korkmaz",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

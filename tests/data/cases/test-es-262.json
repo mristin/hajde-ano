@@ -1,0 +1,214 @@
+{
+  "name": "test-es-262",
+  "description": "Dismissal letter during illness and the counsellor's reply declaring it void, Reinigung, Spanish translation. Written by hand, all data is fictional.",
+  "documents": [
+    "Traducción de la carta recibida:\n\nSplendor Reinigungen AG\nZürcherstrasse 310\n9015 St. Gallen\n\nSt. Gallen, 3 de febrero de 2025\n\nSra. Mariela Chacón Urbina\nRorschacher Strasse 77\n9000 St. Gallen\n\nRescisión del contrato de trabajo\n\nPor razones organizativas rescindimos su contrato con efecto al 31.03.2025. Le agradecemos su trabajo.\n\nAtentamente,\nPatrick Eggenberger, director de operaciones",
+    "Nota del Centro de asesoría HEKS St. Gallen, 06.02.2025: La Sra. Chacón está con incapacidad laboral total desde el 20.01.2025 (hernia discal), certificado del Dr. Iten. Trabaja allí desde 2017, protección de 90 días. La carta llegó dentro de ese plazo: despido nulo. Escribir a Eggenberger que el contrato continúa y que la empresa tendrá que despedir de nuevo después de la protección. Salario actual CHF 3'760.–, la indemnización diaria la paga Visana."
+  ],
+  "expected": [
+    {
+      "text": "Splendor Reinigungen AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Zürcherstrasse 310",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "9015",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "St. Gallen",
+      "type": "CITY"
+    },
+    {
+      "text": "3 de febrero de 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Mariela Chacón Urbina",
+      "type": "PERSON"
+    },
+    {
+      "text": "Rorschacher Strasse 77",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "9000",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "31.03.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Patrick Eggenberger",
+      "type": "PERSON"
+    },
+    {
+      "text": "HEKS",
+      "type": "ORG_ABBREVIATION"
+    },
+    {
+      "text": "06.02.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Chacón",
+      "type": "PERSON"
+    },
+    {
+      "text": "20.01.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Iten",
+      "type": "PERSON"
+    },
+    {
+      "text": "Eggenberger",
+      "type": "PERSON"
+    },
+    {
+      "text": "CHF 3'760.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Visana",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 34,
+        "end": 57,
+        "text": "Splendor Reinigungen AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 58,
+        "end": 76,
+        "text": "Zürcherstrasse 310",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 77,
+        "end": 81,
+        "text": "9015",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 82,
+        "end": 92,
+        "text": "St. Gallen",
+        "type": "CITY"
+      },
+      {
+        "start": 94,
+        "end": 104,
+        "text": "St. Gallen",
+        "type": "CITY"
+      },
+      {
+        "start": 106,
+        "end": 126,
+        "text": "3 de febrero de 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 133,
+        "end": 154,
+        "text": "Mariela Chacón Urbina",
+        "type": "PERSON"
+      },
+      {
+        "start": 155,
+        "end": 177,
+        "text": "Rorschacher Strasse 77",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 178,
+        "end": 182,
+        "text": "9000",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 183,
+        "end": 193,
+        "text": "St. Gallen",
+        "type": "CITY"
+      },
+      {
+        "start": 294,
+        "end": 304,
+        "text": "31.03.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 347,
+        "end": 366,
+        "text": "Patrick Eggenberger",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 28,
+        "end": 32,
+        "text": "HEKS",
+        "type": "ORG_ABBREVIATION"
+      },
+      {
+        "start": 33,
+        "end": 43,
+        "text": "St. Gallen",
+        "type": "CITY"
+      },
+      {
+        "start": 45,
+        "end": 55,
+        "text": "06.02.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 65,
+        "end": 71,
+        "text": "Chacón",
+        "type": "PERSON"
+      },
+      {
+        "start": 116,
+        "end": 126,
+        "text": "20.01.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 164,
+        "end": 168,
+        "text": "Iten",
+        "type": "PERSON"
+      },
+      {
+        "start": 279,
+        "end": 290,
+        "text": "Eggenberger",
+        "type": "PERSON"
+      },
+      {
+        "start": 403,
+        "end": 414,
+        "text": "CHF 3'760.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 448,
+        "end": 454,
+        "text": "Visana",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

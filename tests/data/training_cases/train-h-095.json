@@ -1,0 +1,119 @@
+{
+  "name": "train-h-095",
+  "description": "French chat between union secretary and cleaner of a Fribourg university building about missed overtime, French. Written by hand, all data is fictional.",
+  "documents": [
+    "[10:02] Aurélie (Unia): Bonjour Samira, avez-vous retrouvé les plannings de septembre?\n[10:15] Samira Ouahbi: oui j'ai fait photo. on était 2 au lieu de 4 à Miséricorde tout le mois\n[10:16] Samira Ouahbi: Mme Kolly dit c'est la faute de l'université qui paie moins\n[10:17] Aurélie (Unia): Ce n'est pas votre problème. Les heures faites doivent être payées. Combien environ?\n[10:20] Samira Ouahbi: 31 heures en plus. à 24.10 de l'heure\n[10:21] Aurélie (Unia): Parfait, envoyez-moi les photos à aurelie.mettraux@unia.ch"
+  ],
+  "expected": [
+    {
+      "text": "Aurélie",
+      "type": "PERSON"
+    },
+    {
+      "text": "Unia",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Samira",
+      "type": "PERSON"
+    },
+    {
+      "text": "Samira Ouahbi",
+      "type": "PERSON"
+    },
+    {
+      "text": "Miséricorde",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Kolly",
+      "type": "PERSON"
+    },
+    {
+      "text": "aurelie.mettraux@unia.ch",
+      "type": "EMAIL"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 8,
+        "end": 15,
+        "text": "Aurélie",
+        "type": "PERSON"
+      },
+      {
+        "start": 17,
+        "end": 21,
+        "text": "Unia",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 32,
+        "end": 38,
+        "text": "Samira",
+        "type": "PERSON"
+      },
+      {
+        "start": 95,
+        "end": 108,
+        "text": "Samira Ouahbi",
+        "type": "PERSON"
+      },
+      {
+        "start": 157,
+        "end": 168,
+        "text": "Miséricorde",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 190,
+        "end": 203,
+        "text": "Samira Ouahbi",
+        "type": "PERSON"
+      },
+      {
+        "start": 209,
+        "end": 214,
+        "text": "Kolly",
+        "type": "PERSON"
+      },
+      {
+        "start": 273,
+        "end": 280,
+        "text": "Aurélie",
+        "type": "PERSON"
+      },
+      {
+        "start": 282,
+        "end": 286,
+        "text": "Unia",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 382,
+        "end": 395,
+        "text": "Samira Ouahbi",
+        "type": "PERSON"
+      },
+      {
+        "start": 443,
+        "end": 450,
+        "text": "Aurélie",
+        "type": "PERSON"
+      },
+      {
+        "start": 452,
+        "end": 456,
+        "text": "Unia",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 493,
+        "end": 517,
+        "text": "aurelie.mettraux@unia.ch",
+        "type": "EMAIL"
+      }
+    ]
+  ]
+}

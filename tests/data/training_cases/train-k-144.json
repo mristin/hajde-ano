@@ -1,0 +1,126 @@
+{
+  "name": "train-k-144",
+  "description": "Two documents: e-mail of a delivery driver with a disability about mockery, and the dispatcher's apology, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "Betreff: Beschwerde\nVon: lorenzo.fiorini@sunrise.ch\nAn: personal@blitzkurier-zentral.ch\nDatum: 06.05.2025\n\nGuten Tag\n\nIch arbeite seit drei Jahren als Fahrer bei Blitzkurier Zentral GmbH. Weil ich seit Geburt stottere, macht der Disponent Herr Yves Küng am Funk regelmässig meine Sprache nach, alle Fahrer hören das. Am 30.04.2025 hat er gesagt: «Fiorini, bis du deine Adresse gesagt hast, ist das Paket verfault.» Ich finde das nicht lustig und es ist diskriminierend.\n\nLorenzo Fiorini, Rothenburg",
+    "Lieber Lorenzo\n\nEs tut mir leid, ich habe nicht gemerkt, wie sehr dich das verletzt. Es kommt nicht mehr vor. Ich entschuldige mich auch beim nächsten Fahrermeeting vor allen.\n\nGruss Yves"
+  ],
+  "expected": [
+    {
+      "text": "lorenzo.fiorini@sunrise.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "personal@blitzkurier-zentral.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "06.05.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Blitzkurier Zentral GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Yves Küng",
+      "type": "PERSON"
+    },
+    {
+      "text": "30.04.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Fiorini",
+      "type": "PERSON"
+    },
+    {
+      "text": "Lorenzo Fiorini",
+      "type": "PERSON"
+    },
+    {
+      "text": "Rothenburg",
+      "type": "CITY"
+    },
+    {
+      "text": "Lorenzo",
+      "type": "PERSON"
+    },
+    {
+      "text": "Yves",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 25,
+        "end": 51,
+        "text": "lorenzo.fiorini@sunrise.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 56,
+        "end": 87,
+        "text": "personal@blitzkurier-zentral.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 95,
+        "end": 105,
+        "text": "06.05.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 162,
+        "end": 186,
+        "text": "Blitzkurier Zentral GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 244,
+        "end": 253,
+        "text": "Yves Küng",
+        "type": "PERSON"
+      },
+      {
+        "start": 320,
+        "end": 330,
+        "text": "30.04.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 347,
+        "end": 354,
+        "text": "Fiorini",
+        "type": "PERSON"
+      },
+      {
+        "start": 471,
+        "end": 486,
+        "text": "Lorenzo Fiorini",
+        "type": "PERSON"
+      },
+      {
+        "start": 488,
+        "end": 498,
+        "text": "Rothenburg",
+        "type": "CITY"
+      }
+    ],
+    [
+      {
+        "start": 7,
+        "end": 14,
+        "text": "Lorenzo",
+        "type": "PERSON"
+      },
+      {
+        "start": 183,
+        "end": 187,
+        "text": "Yves",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

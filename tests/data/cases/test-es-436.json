@@ -1,0 +1,103 @@
+{
+  "name": "test-es-436",
+  "description": "Venezuelan asylum seeker with permit N asks whether he may work for a temp agency, Spanish e-mail. Written by hand, all data is fictional.",
+  "documents": [
+    "De: anibal.rondon.v@proton.me\nEnviado: 19.08.2024\nPara: Beratungsstelle für Asylsuchende Fribourg\n\nHola, me llamo Aníbal Rondón, tengo permiso N y vivo en el centro de Givisiez. Una agencia, Sarine Emplois SA, me ofrece trabajo en una lavandería industrial en Marly. Dicen que ellos piden la autorización al Service public de l'emploi. ¿Es verdad que con permiso N puedo trabajar? ¿Tengo que pagar algo al cantón del salario?\n\nMi N es FR-N-118204.\n\nSaludos"
+  ],
+  "expected": [
+    {
+      "text": "anibal.rondon.v@proton.me",
+      "type": "EMAIL"
+    },
+    {
+      "text": "19.08.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Beratungsstelle für Asylsuchende Fribourg",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Aníbal Rondón",
+      "type": "PERSON"
+    },
+    {
+      "text": "Givisiez",
+      "type": "CITY"
+    },
+    {
+      "text": "Sarine Emplois SA",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Marly",
+      "type": "CITY"
+    },
+    {
+      "text": "Service public de l'emploi",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "FR-N-118204",
+      "type": "PERMIT_NUMBER"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 4,
+        "end": 29,
+        "text": "anibal.rondon.v@proton.me",
+        "type": "EMAIL"
+      },
+      {
+        "start": 39,
+        "end": 49,
+        "text": "19.08.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 56,
+        "end": 97,
+        "text": "Beratungsstelle für Asylsuchende Fribourg",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 114,
+        "end": 127,
+        "text": "Aníbal Rondón",
+        "type": "PERSON"
+      },
+      {
+        "start": 168,
+        "end": 176,
+        "text": "Givisiez",
+        "type": "CITY"
+      },
+      {
+        "start": 191,
+        "end": 208,
+        "text": "Sarine Emplois SA",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 260,
+        "end": 265,
+        "text": "Marly",
+        "type": "CITY"
+      },
+      {
+        "start": 308,
+        "end": 334,
+        "text": "Service public de l'emploi",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 435,
+        "end": 446,
+        "text": "FR-N-118204",
+        "type": "PERMIT_NUMBER"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "name": "train-es-0192",
+  "description": "Text message from a cleaner to her boss reporting a broken boiler in the company flat, Spanish, Reinigung. Written by hand, all data is fictional.",
+  "documents": [
+    "Buenos días Sra. Gerber, desde el sábado no hay agua caliente en el piso de la Wylerstrasse 3. Tengo que ducharme en casa de mi hermana. Por favor mande al fontanero. Saludos, Leidy Johana Mina (equipo de la tarde)"
+  ],
+  "expected": [
+    {
+      "text": "Gerber",
+      "type": "PERSON"
+    },
+    {
+      "text": "Wylerstrasse 3",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "Leidy Johana Mina",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 17,
+        "end": 23,
+        "text": "Gerber",
+        "type": "PERSON"
+      },
+      {
+        "start": 79,
+        "end": 93,
+        "text": "Wylerstrasse 3",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 176,
+        "end": 193,
+        "text": "Leidy Johana Mina",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

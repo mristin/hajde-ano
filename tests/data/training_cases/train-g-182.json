@@ -1,0 +1,43 @@
+{
+  "name": "train-g-182",
+  "description": "Very short chat of a scaffolding transport helper in Zug about a missing payment, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "lohn noch nicht da!! Herr Wipfli sagt morgen, sagt immer morgen. ich brauche fr 2400 für miete. was mach ich. Nikola"
+  ],
+  "expected": [
+    {
+      "text": "Wipfli",
+      "type": "PERSON"
+    },
+    {
+      "text": "fr 2400",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Nikola",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 26,
+        "end": 32,
+        "text": "Wipfli",
+        "type": "PERSON"
+      },
+      {
+        "start": 77,
+        "end": 84,
+        "text": "fr 2400",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 110,
+        "end": 116,
+        "text": "Nikola",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

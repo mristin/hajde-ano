@@ -1,0 +1,73 @@
+{
+  "name": "test-en-170",
+  "description": "SMS exchange about deduction for a damaged mattress, English, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "Mr Wäfler why you take 300 from my last salary?? Mattress was old when i came\n\n-- It had a big stain, we had to throw it away. CHF 300 is the price of a new one. K. Wäfler\n\nThat stain was there before. I have the photo from move in day 12/05/2024. I send to Unia. Moses"
+  ],
+  "expected": [
+    {
+      "text": "Wäfler",
+      "type": "PERSON"
+    },
+    {
+      "text": "CHF 300",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "K. Wäfler",
+      "type": "PERSON"
+    },
+    {
+      "text": "12/05/2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Unia",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Moses",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 3,
+        "end": 9,
+        "text": "Wäfler",
+        "type": "PERSON"
+      },
+      {
+        "start": 127,
+        "end": 134,
+        "text": "CHF 300",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 162,
+        "end": 171,
+        "text": "K. Wäfler",
+        "type": "PERSON"
+      },
+      {
+        "start": 236,
+        "end": 246,
+        "text": "12/05/2024",
+        "type": "DATE"
+      },
+      {
+        "start": 258,
+        "end": 262,
+        "text": "Unia",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 264,
+        "end": 269,
+        "text": "Moses",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

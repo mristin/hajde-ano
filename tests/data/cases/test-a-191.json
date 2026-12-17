@@ -1,0 +1,83 @@
+{
+  "name": "test-a-191",
+  "description": "Kitchen helper's doctor's bill for a work cut deducted from his wage instead of being reported, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "Kurznotiz 02.10.2025: Herr Mayooran Thevarajah, Küchenhilfe in der Brasserie Gleisdreieck in Oerlikon, hat sich am 15.09.2025 beim Rüsten tief in die Hand geschnitten. Die Inhaberin, Frau Karin Stäubli, hat die Rechnung der Notfallpermanence (CHF 312.40) von seinem Lohn abgezogen, statt den Unfall der Versicherung zu melden."
+  ],
+  "expected": [
+    {
+      "text": "02.10.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Mayooran Thevarajah",
+      "type": "PERSON"
+    },
+    {
+      "text": "Brasserie Gleisdreieck",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Oerlikon",
+      "type": "CITY"
+    },
+    {
+      "text": "15.09.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Karin Stäubli",
+      "type": "PERSON"
+    },
+    {
+      "text": "CHF 312.40",
+      "type": "AMOUNT"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 10,
+        "end": 20,
+        "text": "02.10.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 27,
+        "end": 46,
+        "text": "Mayooran Thevarajah",
+        "type": "PERSON"
+      },
+      {
+        "start": 67,
+        "end": 89,
+        "text": "Brasserie Gleisdreieck",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 93,
+        "end": 101,
+        "text": "Oerlikon",
+        "type": "CITY"
+      },
+      {
+        "start": 115,
+        "end": 125,
+        "text": "15.09.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 188,
+        "end": 201,
+        "text": "Karin Stäubli",
+        "type": "PERSON"
+      },
+      {
+        "start": 243,
+        "end": 253,
+        "text": "CHF 312.40",
+        "type": "AMOUNT"
+      }
+    ]
+  ]
+}

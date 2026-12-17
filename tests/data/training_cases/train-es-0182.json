@@ -1,0 +1,109 @@
+{
+  "name": "train-es-0182",
+  "description": "Chat with a counsellor about photos of defects before moving into a staff room, Spanish, Reinigung. Written by hand, all data is fictional.",
+  "documents": [
+    "Rocío: buenas tardes, mañana me dan el cuarto de la empresa en Schlieren, q tengo q hacer?\nConsejera (Unia): Hola Rocío. Saque fotos de todo con fecha: paredes, colchón, baño, ventanas. Y pida un acta de entrada firmada.\nRocío: la jefa la sra Wäfler dice q no hacen acta\nConsejera (Unia): Entonces mándele las fotos por correo el mismo día, así queda prueba. ¿Le piden garantía?\nRocío: si, 1 mes, 850 fr en efectivo 😕\nConsejera (Unia): No pague en efectivo sin recibo. La garantía debe ir a una cuenta bloqueada a su nombre. Si insisten, pida recibo firmado con fecha.\nRocío: ok gracias!! la empresa es Kristall Clean Limmattal GmbH x si acaso"
+  ],
+  "expected": [
+    {
+      "text": "Rocío",
+      "type": "PERSON"
+    },
+    {
+      "text": "Schlieren",
+      "type": "CITY"
+    },
+    {
+      "text": "Unia",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Wäfler",
+      "type": "PERSON"
+    },
+    {
+      "text": "850 fr",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Kristall Clean Limmattal GmbH",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 5,
+        "text": "Rocío",
+        "type": "PERSON"
+      },
+      {
+        "start": 63,
+        "end": 72,
+        "text": "Schlieren",
+        "type": "CITY"
+      },
+      {
+        "start": 102,
+        "end": 106,
+        "text": "Unia",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 114,
+        "end": 119,
+        "text": "Rocío",
+        "type": "PERSON"
+      },
+      {
+        "start": 221,
+        "end": 226,
+        "text": "Rocío",
+        "type": "PERSON"
+      },
+      {
+        "start": 243,
+        "end": 249,
+        "text": "Wäfler",
+        "type": "PERSON"
+      },
+      {
+        "start": 282,
+        "end": 286,
+        "text": "Unia",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 379,
+        "end": 384,
+        "text": "Rocío",
+        "type": "PERSON"
+      },
+      {
+        "start": 397,
+        "end": 403,
+        "text": "850 fr",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 429,
+        "end": 433,
+        "text": "Unia",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 569,
+        "end": 574,
+        "text": "Rocío",
+        "type": "PERSON"
+      },
+      {
+        "start": 603,
+        "end": 632,
+        "text": "Kristall Clean Limmattal GmbH",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

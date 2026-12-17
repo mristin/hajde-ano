@@ -1,0 +1,83 @@
+{
+  "name": "train-l-039",
+  "description": "Very short e-mail from a site manager confirming dismissal, Bau. Written by hand, all data is fictional.",
+  "documents": [
+    "Von: m.zaugg@bauwerk-emme.ch\nAn: Lindita Hoti\nBetreff: Kündigung\n\nHallo Frau Hoti, wie telefonisch besprochen bestätige ich die Kündigung Ihres Mannes Shpëtim per 31.01.2026. Restferien werden ausbezahlt. Gruss Mario Zaugg, Bauwerk Emme AG"
+  ],
+  "expected": [
+    {
+      "text": "m.zaugg@bauwerk-emme.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "Lindita Hoti",
+      "type": "PERSON"
+    },
+    {
+      "text": "Hoti",
+      "type": "PERSON"
+    },
+    {
+      "text": "Shpëtim",
+      "type": "PERSON"
+    },
+    {
+      "text": "31.01.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Mario Zaugg",
+      "type": "PERSON"
+    },
+    {
+      "text": "Bauwerk Emme AG",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 5,
+        "end": 28,
+        "text": "m.zaugg@bauwerk-emme.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 33,
+        "end": 45,
+        "text": "Lindita Hoti",
+        "type": "PERSON"
+      },
+      {
+        "start": 77,
+        "end": 81,
+        "text": "Hoti",
+        "type": "PERSON"
+      },
+      {
+        "start": 151,
+        "end": 158,
+        "text": "Shpëtim",
+        "type": "PERSON"
+      },
+      {
+        "start": 163,
+        "end": 173,
+        "text": "31.01.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 211,
+        "end": 222,
+        "text": "Mario Zaugg",
+        "type": "PERSON"
+      },
+      {
+        "start": 224,
+        "end": 239,
+        "text": "Bauwerk Emme AG",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,201 @@
+{
+  "name": "test-b-132",
+  "description": "Hotel keeps deducting full board and lodging while the worker is in hospital, daughter's letter for her mother, Gastro/Mietschutz, Thun. Written by hand, all data is fictional.",
+  "documents": [
+    "Lucija Zovko\nim Auftrag von Frau Stana Zovko\nPersonalhaus Hotel Bonstetten, Zimmer 9\nBonstettenstrasse 25\n3600 Thun\n\nHotel Bonstetten AG\nFrau Simone Rentsch, Personalchefin\n\nThun, 11. Mai 2026\n\nAbzüge für Kost und Logis während Spitalaufenthalt\n\nSehr geehrte Frau Rentsch\n\nIch schreibe für meine Mutter, Stana Zovko, die als Zimmermädchen bei Ihnen arbeitet und noch nicht gut Deutsch schreibt.\n\nMeine Mutter war vom 2. Februar bis 14. April 2026 wegen einer Herzoperation im Spital und danach in der Reha in Heiligenschwendi. In dieser Zeit hat sie kein einziges Mal im Hotel gegessen und nicht im Zimmer geschlafen. Trotzdem haben Sie auf den Lohnabrechnungen Februar, März und April jeweils den vollen Abzug für Kost und Logis von CHF 990.– gemacht. Für die Verpflegung ist das sicher nicht richtig. Beim Zimmer verstehe ich, dass es für sie reserviert blieb, aber die Mahlzeiten von CHF 495.– pro Monat sind zurückzuzahlen.\n\nBitte überweisen Sie meiner Mutter CHF 1'485.– mit dem nächsten Lohn.\n\nFreundliche Grüsse\nLucija Zovko\nTelefon 078 661 28 04"
+  ],
+  "expected": [
+    {
+      "text": "Lucija Zovko",
+      "type": "PERSON"
+    },
+    {
+      "text": "Stana Zovko",
+      "type": "PERSON"
+    },
+    {
+      "text": "Personalhaus Hotel Bonstetten",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Bonstettenstrasse 25",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "3600",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Thun",
+      "type": "CITY"
+    },
+    {
+      "text": "Hotel Bonstetten AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Simone Rentsch",
+      "type": "PERSON"
+    },
+    {
+      "text": "11. Mai 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Rentsch",
+      "type": "PERSON"
+    },
+    {
+      "text": "2. Februar",
+      "type": "DATE"
+    },
+    {
+      "text": "14. April 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Heiligenschwendi",
+      "type": "CITY"
+    },
+    {
+      "text": "CHF 990.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 495.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 1'485.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "078 661 28 04",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 12,
+        "text": "Lucija Zovko",
+        "type": "PERSON"
+      },
+      {
+        "start": 33,
+        "end": 44,
+        "text": "Stana Zovko",
+        "type": "PERSON"
+      },
+      {
+        "start": 45,
+        "end": 74,
+        "text": "Personalhaus Hotel Bonstetten",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 85,
+        "end": 105,
+        "text": "Bonstettenstrasse 25",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 106,
+        "end": 110,
+        "text": "3600",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 111,
+        "end": 115,
+        "text": "Thun",
+        "type": "CITY"
+      },
+      {
+        "start": 117,
+        "end": 136,
+        "text": "Hotel Bonstetten AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 142,
+        "end": 156,
+        "text": "Simone Rentsch",
+        "type": "PERSON"
+      },
+      {
+        "start": 174,
+        "end": 178,
+        "text": "Thun",
+        "type": "CITY"
+      },
+      {
+        "start": 180,
+        "end": 192,
+        "text": "11. Mai 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 264,
+        "end": 271,
+        "text": "Rentsch",
+        "type": "PERSON"
+      },
+      {
+        "start": 304,
+        "end": 315,
+        "text": "Stana Zovko",
+        "type": "PERSON"
+      },
+      {
+        "start": 417,
+        "end": 427,
+        "text": "2. Februar",
+        "type": "DATE"
+      },
+      {
+        "start": 432,
+        "end": 446,
+        "text": "14. April 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 509,
+        "end": 525,
+        "text": "Heiligenschwendi",
+        "type": "CITY"
+      },
+      {
+        "start": 734,
+        "end": 743,
+        "text": "CHF 990.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 887,
+        "end": 896,
+        "text": "CHF 495.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 964,
+        "end": 975,
+        "text": "CHF 1'485.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 1019,
+        "end": 1031,
+        "text": "Lucija Zovko",
+        "type": "PERSON"
+      },
+      {
+        "start": 1040,
+        "end": 1053,
+        "text": "078 661 28 04",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

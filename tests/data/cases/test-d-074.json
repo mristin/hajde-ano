@@ -1,0 +1,53 @@
+{
+  "name": "test-d-074",
+  "description": "Dismissal during probation after an unreported kitchen accident, Gastro, Chur. Written by hand, all data is fictional.",
+  "documents": [
+    "Herr Yamen Sukkar wurde in der Probezeit als Küchengehilfe im Restaurant Calanda-Stube in Chur entlassen, zwei Tage nachdem er sich beim Gemüseschneiden tief in den Finger geschnitten hatte; der Unfall wurde der Versicherung nie gemeldet. Die Kündigung datiert vom 12.11.2026."
+  ],
+  "expected": [
+    {
+      "text": "Yamen Sukkar",
+      "type": "PERSON"
+    },
+    {
+      "text": "Restaurant Calanda-Stube",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Chur",
+      "type": "CITY"
+    },
+    {
+      "text": "12.11.2026",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 5,
+        "end": 17,
+        "text": "Yamen Sukkar",
+        "type": "PERSON"
+      },
+      {
+        "start": 62,
+        "end": 86,
+        "text": "Restaurant Calanda-Stube",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 90,
+        "end": 94,
+        "text": "Chur",
+        "type": "CITY"
+      },
+      {
+        "start": 265,
+        "end": 275,
+        "text": "12.11.2026",
+        "type": "DATE"
+      }
+    ]
+  ]
+}

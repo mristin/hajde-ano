@@ -1,0 +1,103 @@
+{
+  "name": "train-m-108",
+  "description": "Employer e-mail claiming overtime is compensated by lump sum in contract, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "Von: m.wyrsch@alpentrans-logistik.ch\nAn: beratung@vpod-zentralschweiz.ch\nDatum: 16.07.2025\n\nBetreff: Ihr Schreiben betreffend Herrn Tadeusz Wróblewski\n\nSehr geehrte Damen und Herren\n\nHerr Wróblewski ist bei uns als Chauffeur Kat. C angestellt. Gemäss Ziffer 7 seines Arbeitsvertrages sind mit dem Monatslohn von CHF 5'600.– sämtliche Überstunden abgegolten. Die Fahrtenschreiberdaten, auf die Sie sich beziehen, zeigen Lenk- und Ruhezeiten, nicht die Arbeitszeit im arbeitsrechtlichen Sinn.\n\nWir sehen daher keine Grundlage für eine Nachzahlung.\n\nFreundliche Grüsse\nMartina Wyrsch\nPersonal, Alpentrans Logistik AG, Altdorf"
+  ],
+  "expected": [
+    {
+      "text": "m.wyrsch@alpentrans-logistik.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "beratung@vpod-zentralschweiz.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "16.07.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Tadeusz Wróblewski",
+      "type": "PERSON"
+    },
+    {
+      "text": "Wróblewski",
+      "type": "PERSON"
+    },
+    {
+      "text": "CHF 5'600.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Martina Wyrsch",
+      "type": "PERSON"
+    },
+    {
+      "text": "Alpentrans Logistik AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Altdorf",
+      "type": "CITY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 5,
+        "end": 36,
+        "text": "m.wyrsch@alpentrans-logistik.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 41,
+        "end": 72,
+        "text": "beratung@vpod-zentralschweiz.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 80,
+        "end": 90,
+        "text": "16.07.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 132,
+        "end": 150,
+        "text": "Tadeusz Wróblewski",
+        "type": "PERSON"
+      },
+      {
+        "start": 188,
+        "end": 198,
+        "text": "Wróblewski",
+        "type": "PERSON"
+      },
+      {
+        "start": 312,
+        "end": 323,
+        "text": "CHF 5'600.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 566,
+        "end": 580,
+        "text": "Martina Wyrsch",
+        "type": "PERSON"
+      },
+      {
+        "start": 591,
+        "end": 613,
+        "text": "Alpentrans Logistik AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 615,
+        "end": 622,
+        "text": "Altdorf",
+        "type": "CITY"
+      }
+    ]
+  ]
+}

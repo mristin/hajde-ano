@@ -1,0 +1,195 @@
+{
+  "name": "train-m-041",
+  "description": "Meal delivery platform charges a former rider for unreturned equipment and threatens debt collection. Written by hand, all data is fictional.",
+  "documents": [
+    "Gustolino AG\nRider Operations\nPfingstweidstrasse 60\n8005 Zürich\n\nHerr\nNajibullah Sharifzada\nRautistrasse 302\n8048 Zürich\n\nZürich, 7. Juli 2025\n\nRückgabe Ausrüstung / Partner-ID GL-30914\n\nSehr geehrter Herr Sharifzada\n\nNach Beendigung der Partnerschaft am 30.06.2025 haben Sie die Ausrüstung (Thermobox, Jacke, Powerbank) nicht retourniert. Wir verrechnen Ihnen CHF 249.– mit Ihrem letzten Guthaben von CHF 173.60. Den Restbetrag von CHF 75.40 überweisen Sie bitte bis 31.07.2025 auf IBAN CH56 0023 0230 1189 4401 Y.\n\nBei Nichtbezahlung übergeben wir die Forderung unserem Inkassobüro, der Creditflux Inkasso AG.\n\nFreundliche Grüsse\nRider Operations Team"
+  ],
+  "expected": [
+    {
+      "text": "Gustolino AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Pfingstweidstrasse 60",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "8005",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Zürich",
+      "type": "CITY"
+    },
+    {
+      "text": "Najibullah Sharifzada",
+      "type": "PERSON"
+    },
+    {
+      "text": "Rautistrasse 302",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "8048",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "7. Juli 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "GL-30914",
+      "type": "CUSTOMER_NUMBER"
+    },
+    {
+      "text": "Sharifzada",
+      "type": "PERSON"
+    },
+    {
+      "text": "30.06.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 249.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 173.60",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 75.40",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "31.07.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "CH56 0023 0230 1189 4401 Y",
+      "type": "IBAN"
+    },
+    {
+      "text": "Creditflux Inkasso AG",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 12,
+        "text": "Gustolino AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 30,
+        "end": 51,
+        "text": "Pfingstweidstrasse 60",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 52,
+        "end": 56,
+        "text": "8005",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 57,
+        "end": 63,
+        "text": "Zürich",
+        "type": "CITY"
+      },
+      {
+        "start": 70,
+        "end": 91,
+        "text": "Najibullah Sharifzada",
+        "type": "PERSON"
+      },
+      {
+        "start": 92,
+        "end": 108,
+        "text": "Rautistrasse 302",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 109,
+        "end": 113,
+        "text": "8048",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 114,
+        "end": 120,
+        "text": "Zürich",
+        "type": "CITY"
+      },
+      {
+        "start": 122,
+        "end": 128,
+        "text": "Zürich",
+        "type": "CITY"
+      },
+      {
+        "start": 130,
+        "end": 142,
+        "text": "7. Juli 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 177,
+        "end": 185,
+        "text": "GL-30914",
+        "type": "CUSTOMER_NUMBER"
+      },
+      {
+        "start": 206,
+        "end": 216,
+        "text": "Sharifzada",
+        "type": "PERSON"
+      },
+      {
+        "start": 255,
+        "end": 265,
+        "text": "30.06.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 361,
+        "end": 370,
+        "text": "CHF 249.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 402,
+        "end": 412,
+        "text": "CHF 173.60",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 433,
+        "end": 442,
+        "text": "CHF 75.40",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 468,
+        "end": 478,
+        "text": "31.07.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 488,
+        "end": 514,
+        "text": "CH56 0023 0230 1189 4401 Y",
+        "type": "IBAN"
+      },
+      {
+        "start": 589,
+        "end": 610,
+        "text": "Creditflux Inkasso AG",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

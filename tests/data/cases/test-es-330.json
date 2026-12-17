@@ -1,0 +1,144 @@
+{
+  "name": "test-es-330",
+  "description": "Carer asks about pay during client's hospital stay, with agency SMS, care work, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Mensaje de la agencia Vivendi Care Solutions al celular de la Sra. Haydée Pomacusi (079 367 15 92), 21.01.2025:\n«Frau Pomacusi, Herr Studer ist ab heute im Spital. Sie haben bis auf Weiteres frei, ohne Lohn. Wir melden uns. Vivendi»",
+    "Nota de la Sra. Haydée Pomacusi para su asesora, Sra. Gloria Arce, 23.01.2025:\nMe dicen que no me pagan mientras el señor Studer está en el hospital. Yo tengo contrato fijo de 40 horas con Vivendi, con CHF 4.250 al mes. Sigo viviendo en el piso del señor en Burgdorf y la agencia quiere que pague yo la comida. ¿Es legal?"
+  ],
+  "expected": [
+    {
+      "text": "Vivendi Care Solutions",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Haydée Pomacusi",
+      "type": "PERSON"
+    },
+    {
+      "text": "079 367 15 92",
+      "type": "PHONE"
+    },
+    {
+      "text": "21.01.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Pomacusi",
+      "type": "PERSON"
+    },
+    {
+      "text": "Studer",
+      "type": "PERSON"
+    },
+    {
+      "text": "Vivendi",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Gloria Arce",
+      "type": "PERSON"
+    },
+    {
+      "text": "23.01.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 4.250",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Burgdorf",
+      "type": "CITY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 22,
+        "end": 44,
+        "text": "Vivendi Care Solutions",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 67,
+        "end": 82,
+        "text": "Haydée Pomacusi",
+        "type": "PERSON"
+      },
+      {
+        "start": 84,
+        "end": 97,
+        "text": "079 367 15 92",
+        "type": "PHONE"
+      },
+      {
+        "start": 100,
+        "end": 110,
+        "text": "21.01.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 118,
+        "end": 126,
+        "text": "Pomacusi",
+        "type": "PERSON"
+      },
+      {
+        "start": 133,
+        "end": 139,
+        "text": "Studer",
+        "type": "PERSON"
+      },
+      {
+        "start": 224,
+        "end": 231,
+        "text": "Vivendi",
+        "type": "ORGANIZATION"
+      }
+    ],
+    [
+      {
+        "start": 16,
+        "end": 31,
+        "text": "Haydée Pomacusi",
+        "type": "PERSON"
+      },
+      {
+        "start": 54,
+        "end": 65,
+        "text": "Gloria Arce",
+        "type": "PERSON"
+      },
+      {
+        "start": 67,
+        "end": 77,
+        "text": "23.01.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 122,
+        "end": 128,
+        "text": "Studer",
+        "type": "PERSON"
+      },
+      {
+        "start": 189,
+        "end": 196,
+        "text": "Vivendi",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 202,
+        "end": 211,
+        "text": "CHF 4.250",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 258,
+        "end": 266,
+        "text": "Burgdorf",
+        "type": "CITY"
+      }
+    ]
+  ]
+}

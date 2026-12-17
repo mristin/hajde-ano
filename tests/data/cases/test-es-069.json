@@ -1,0 +1,53 @@
+{
+  "name": "test-es-069",
+  "description": "SMS from employer cancelling cleaning job in private home, Reinigung, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Hola Fidelina, el jueves 14.8. no venga, estamos de vacaciones hasta el 1 de septiembre. Pagamos las horas a la vuelta. Saludos, Monika Ehrsam"
+  ],
+  "expected": [
+    {
+      "text": "Fidelina",
+      "type": "PERSON"
+    },
+    {
+      "text": "14.8.",
+      "type": "DATE"
+    },
+    {
+      "text": "1 de septiembre",
+      "type": "DATE"
+    },
+    {
+      "text": "Monika Ehrsam",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 5,
+        "end": 13,
+        "text": "Fidelina",
+        "type": "PERSON"
+      },
+      {
+        "start": 25,
+        "end": 30,
+        "text": "14.8.",
+        "type": "DATE"
+      },
+      {
+        "start": 72,
+        "end": 87,
+        "text": "1 de septiembre",
+        "type": "DATE"
+      },
+      {
+        "start": 129,
+        "end": 142,
+        "text": "Monika Ehrsam",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

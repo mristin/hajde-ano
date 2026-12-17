@@ -1,0 +1,63 @@
+{
+  "name": "train-es-0670",
+  "description": "SMS asking whether a termination without the official form is valid, tenancy, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Sra Bühlmann buenas noches, la régie dice q tengo q salir el 30 de junio, me dieron solo una carta normal no el formulario oficial q usted me enseñó, es valido eso?? tengo miedo, vivo ahí 9 años con mis nietos. Gloria Inés (Rue du Simplon 8, Vevey)"
+  ],
+  "expected": [
+    {
+      "text": "Bühlmann",
+      "type": "PERSON"
+    },
+    {
+      "text": "30 de junio",
+      "type": "DATE"
+    },
+    {
+      "text": "Gloria Inés",
+      "type": "PERSON"
+    },
+    {
+      "text": "Rue du Simplon 8",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "Vevey",
+      "type": "CITY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 4,
+        "end": 12,
+        "text": "Bühlmann",
+        "type": "PERSON"
+      },
+      {
+        "start": 61,
+        "end": 72,
+        "text": "30 de junio",
+        "type": "DATE"
+      },
+      {
+        "start": 211,
+        "end": 222,
+        "text": "Gloria Inés",
+        "type": "PERSON"
+      },
+      {
+        "start": 224,
+        "end": 240,
+        "text": "Rue du Simplon 8",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 242,
+        "end": 247,
+        "text": "Vevey",
+        "type": "CITY"
+      }
+    ]
+  ]
+}

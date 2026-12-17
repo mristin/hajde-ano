@@ -1,0 +1,109 @@
+{
+  "name": "train-n-071",
+  "description": "Chat between two cleaners about missing payslips at a family-run firm, Reinigung, French. Written by hand, all data is fictional.",
+  "documents": [
+    "Aïcha : salut Kevin t'as reçu ta fiche de salaire de novembre ?\nKevin Schorderet : non rien. et toi ?\nAïcha : non plus. la famille Monney dit que la comptable est malade\nKevin Schorderet : ils disent ça depuis septembre 😒\nAïcha : j'ai besoin de la fiche pour le loyer, la gérance veut 3 fiches\nKevin Schorderet : demande à Ludovic Monney direct, c'est lui qui signe\nAïcha : il répond jamais. je vais aller au syndicat à Fribourg jeudi\nKevin Schorderet : je viens avec toi"
+  ],
+  "expected": [
+    {
+      "text": "Aïcha",
+      "type": "PERSON"
+    },
+    {
+      "text": "Kevin",
+      "type": "PERSON"
+    },
+    {
+      "text": "Kevin Schorderet",
+      "type": "PERSON"
+    },
+    {
+      "text": "Monney",
+      "type": "PERSON"
+    },
+    {
+      "text": "Ludovic Monney",
+      "type": "PERSON"
+    },
+    {
+      "text": "Fribourg",
+      "type": "CITY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 5,
+        "text": "Aïcha",
+        "type": "PERSON"
+      },
+      {
+        "start": 14,
+        "end": 19,
+        "text": "Kevin",
+        "type": "PERSON"
+      },
+      {
+        "start": 64,
+        "end": 80,
+        "text": "Kevin Schorderet",
+        "type": "PERSON"
+      },
+      {
+        "start": 102,
+        "end": 107,
+        "text": "Aïcha",
+        "type": "PERSON"
+      },
+      {
+        "start": 131,
+        "end": 137,
+        "text": "Monney",
+        "type": "PERSON"
+      },
+      {
+        "start": 170,
+        "end": 186,
+        "text": "Kevin Schorderet",
+        "type": "PERSON"
+      },
+      {
+        "start": 222,
+        "end": 227,
+        "text": "Aïcha",
+        "type": "PERSON"
+      },
+      {
+        "start": 294,
+        "end": 310,
+        "text": "Kevin Schorderet",
+        "type": "PERSON"
+      },
+      {
+        "start": 323,
+        "end": 337,
+        "text": "Ludovic Monney",
+        "type": "PERSON"
+      },
+      {
+        "start": 366,
+        "end": 371,
+        "text": "Aïcha",
+        "type": "PERSON"
+      },
+      {
+        "start": 420,
+        "end": 428,
+        "text": "Fribourg",
+        "type": "CITY"
+      },
+      {
+        "start": 435,
+        "end": 451,
+        "text": "Kevin Schorderet",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

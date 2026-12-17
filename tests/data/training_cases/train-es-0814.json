@@ -1,0 +1,209 @@
+{
+  "name": "train-es-0814",
+  "description": "Care home cook, deduction for meals and uniform, union letter to care home foundation in Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Unia Ticino e Moesa\nVia Canonica 3, 6900 Lugano\n\nFondazione Casa Anziani Malcantone\nAll'att. della direttrice Sig.ra Manuela Bottinelli\n6987 Caslano\n\nLugano, 13 de marzo de 2025\n\nN. ref.: TI-25-0442 / Sr. Héctor Villamizar\n\nEstimada Sra. Bottinelli:\n\nEl Sr. Villamizar, cocinero en su residencia desde el 1.9.2022, nos ha mostrado sus nóminas. Cada mes se le descuentan CHF 220.– por comidas y CHF 35.– por \"lavado de uniforme\". Él come en la residencia solo en los turnos de mediodía; el uniforme es ropa de trabajo que el empleador debe proporcionar y lavar.\n\nLe pedimos devolver los descuentos de los últimos 24 meses, en total CHF 6'120.–, en la cuenta IBAN CH71 8080 8004 3265 1170 9.\n\nCordiales saludos,\nGiada Ferrazzini"
+  ],
+  "expected": [
+    {
+      "text": "Unia Ticino e Moesa",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Via Canonica 3",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "6900",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Lugano",
+      "type": "CITY"
+    },
+    {
+      "text": "Fondazione Casa Anziani Malcantone",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Manuela Bottinelli",
+      "type": "PERSON"
+    },
+    {
+      "text": "6987",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Caslano",
+      "type": "CITY"
+    },
+    {
+      "text": "13 de marzo de 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "TI-25-0442",
+      "type": "CASE_NUMBER"
+    },
+    {
+      "text": "Héctor Villamizar",
+      "type": "PERSON"
+    },
+    {
+      "text": "Bottinelli",
+      "type": "PERSON"
+    },
+    {
+      "text": "Villamizar",
+      "type": "PERSON"
+    },
+    {
+      "text": "1.9.2022",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 220.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 35.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 6'120.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CH71 8080 8004 3265 1170 9",
+      "type": "IBAN"
+    },
+    {
+      "text": "Giada Ferrazzini",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 19,
+        "text": "Unia Ticino e Moesa",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 20,
+        "end": 34,
+        "text": "Via Canonica 3",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 36,
+        "end": 40,
+        "text": "6900",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 41,
+        "end": 47,
+        "text": "Lugano",
+        "type": "CITY"
+      },
+      {
+        "start": 49,
+        "end": 83,
+        "text": "Fondazione Casa Anziani Malcantone",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 117,
+        "end": 135,
+        "text": "Manuela Bottinelli",
+        "type": "PERSON"
+      },
+      {
+        "start": 136,
+        "end": 140,
+        "text": "6987",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 141,
+        "end": 148,
+        "text": "Caslano",
+        "type": "CITY"
+      },
+      {
+        "start": 150,
+        "end": 156,
+        "text": "Lugano",
+        "type": "CITY"
+      },
+      {
+        "start": 158,
+        "end": 177,
+        "text": "13 de marzo de 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 188,
+        "end": 198,
+        "text": "TI-25-0442",
+        "type": "CASE_NUMBER"
+      },
+      {
+        "start": 205,
+        "end": 222,
+        "text": "Héctor Villamizar",
+        "type": "PERSON"
+      },
+      {
+        "start": 238,
+        "end": 248,
+        "text": "Bottinelli",
+        "type": "PERSON"
+      },
+      {
+        "start": 258,
+        "end": 268,
+        "text": "Villamizar",
+        "type": "PERSON"
+      },
+      {
+        "start": 305,
+        "end": 313,
+        "text": "1.9.2022",
+        "type": "DATE"
+      },
+      {
+        "start": 370,
+        "end": 379,
+        "text": "CHF 220.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 394,
+        "end": 402,
+        "text": "CHF 35.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 631,
+        "end": 642,
+        "text": "CHF 6'120.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 662,
+        "end": 688,
+        "text": "CH71 8080 8004 3265 1170 9",
+        "type": "IBAN"
+      },
+      {
+        "start": 710,
+        "end": 726,
+        "text": "Giada Ferrazzini",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,166 @@
+{
+  "name": "train-f-100",
+  "description": "Ecuadorian hotel employee in Spiez disputes the utility bill for her staff flat, e-mail exchange with Spanish greeting, Gastro, Mietschutz. Written by hand, all data is fictional.",
+  "documents": [
+    "Von: gabriela.sanchez.v@hotmail.com\nAn: verwaltung@hotel-niesenblick.ch\nDatum: 18.03.2026\nBetreff: Nebenkostenabrechnung Personalwohnung\n\nBuenos días, Herr Tschanz\n\nIch habe die Nebenkostenabrechnung für die Wohnung Seestrasse 72 in Spiez bekommen. Ich soll CHF 1'346.80 nachzahlen. Im Mietvertrag steht aber eine Pauschale von CHF 150.– pro Monat, nicht Akonto. Bei Pauschale gibt es keine Nachzahlung, hat mir der Mieterverband gesagt.\n\nAusserdem wohne ich erst seit 1. Juni 2025 in der Wohnung, die Abrechnung ist für das ganze Jahr.\n\nSaludos\nGabriela Sánchez Villacís\nEtage Frühstück, Hotel Niesenblick",
+    "Liebe Frau Sánchez\nSie haben recht, das ist ein Fehler unserer Verwaltung. Die Abrechnung ist hinfällig. Entschuldigen Sie bitte.\nFreundliche Grüsse\nMartin Tschanz, Hotel Niesenblick Spiez AG"
+  ],
+  "expected": [
+    {
+      "text": "gabriela.sanchez.v@hotmail.com",
+      "type": "EMAIL"
+    },
+    {
+      "text": "verwaltung@hotel-niesenblick.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "18.03.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Tschanz",
+      "type": "PERSON"
+    },
+    {
+      "text": "Seestrasse 72",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "Spiez",
+      "type": "CITY"
+    },
+    {
+      "text": "CHF 1'346.80",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 150.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Mieterverband",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "1. Juni 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Gabriela Sánchez Villacís",
+      "type": "PERSON"
+    },
+    {
+      "text": "Hotel Niesenblick",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Sánchez",
+      "type": "PERSON"
+    },
+    {
+      "text": "Martin Tschanz",
+      "type": "PERSON"
+    },
+    {
+      "text": "Hotel Niesenblick Spiez AG",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 5,
+        "end": 35,
+        "text": "gabriela.sanchez.v@hotmail.com",
+        "type": "EMAIL"
+      },
+      {
+        "start": 40,
+        "end": 71,
+        "text": "verwaltung@hotel-niesenblick.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 79,
+        "end": 89,
+        "text": "18.03.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 156,
+        "end": 163,
+        "text": "Tschanz",
+        "type": "PERSON"
+      },
+      {
+        "start": 216,
+        "end": 229,
+        "text": "Seestrasse 72",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 233,
+        "end": 238,
+        "text": "Spiez",
+        "type": "CITY"
+      },
+      {
+        "start": 258,
+        "end": 270,
+        "text": "CHF 1'346.80",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 328,
+        "end": 337,
+        "text": "CHF 150.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 416,
+        "end": 429,
+        "text": "Mieterverband",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 469,
+        "end": 481,
+        "text": "1. Juni 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 546,
+        "end": 571,
+        "text": "Gabriela Sánchez Villacís",
+        "type": "PERSON"
+      },
+      {
+        "start": 589,
+        "end": 606,
+        "text": "Hotel Niesenblick",
+        "type": "ORGANIZATION"
+      }
+    ],
+    [
+      {
+        "start": 11,
+        "end": 18,
+        "text": "Sánchez",
+        "type": "PERSON"
+      },
+      {
+        "start": 149,
+        "end": 163,
+        "text": "Martin Tschanz",
+        "type": "PERSON"
+      },
+      {
+        "start": 165,
+        "end": 191,
+        "text": "Hotel Niesenblick Spiez AG",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

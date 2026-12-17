@@ -10,12 +10,12 @@ flowchart LR
         direction LR
         orig["Original text<br/>(memory; draft<br/>in the case file)"]
         regex["Regex detector"]
-        llm["Local LLM<br/>Qwen3 via llama.cpp<br/>(in-process)"]
+        llm["Built-in model<br/>ONNX Runtime<br/>(in-process)"]
         dict[("Case dictionary<br/>session folder,<br/>optionally AES-256-GCM")]
         merge["Merge spans"]
         ph["Assign placeholders"]
         anon["Anonymized text"]
-        second["Second LLM pass"]
+        second["Second model pass"]
         review{{"Human review"}}
         restore["Deterministic<br/>restoration"]
         review2{{"Review"}}
@@ -39,10 +39,9 @@ flowchart LR
 
 * The **original text** is kept in memory and, as an autosaved draft of the case, in the
   case file inside the session folder (encrypted if the session is).
-* The **local LLM** runs in-process through LLamaSharp (llama.cpp). There is no server,
-  no localhost port and no external process. The model only returns a JSON list of
-  spans; the application checks that each span occurs in the text and performs all
-  replacements itself.
+* The **built-in model** runs in-process through ONNX Runtime. There is no server,
+  no localhost port and no external process. The model only reports which words are
+  private; the application performs all replacements itself.
 * The **anonymized text** reaches the clipboard only after the user confirmed the review
   and resolved every uncertain detection.
 * **Restoration** is a deterministic dictionary lookup. Unknown or modified
@@ -105,10 +104,10 @@ file system snapshots, backups or the sync history of cloud folders.
 * The application contains no networking code. `dev/continuous_integration/check_offline.py`
   (run by the pre-commit script and in CI) fails if `src/` mentions HTTP clients,
   sockets, DNS, process spawning, telemetry or logging frameworks.
-* If no model is found, the application shows a local error message and asks the user
-  to select a file. It never downloads one.
-* llama.cpp logging is disabled through a no-op log callback, so prompts are never
-  printed.
+* The detection model is part of the installation (`ner/`). The application never
+  downloads anything.
+* ONNX Runtime telemetry (Windows) is turned off when the model is loaded.
+* ONNX Runtime logs only errors, and never the text.
 * Errors in the user interface are caught and shown with their type only. An unhandled
   exception elsewhere ends the program with a one-line message naming only the
   exception *type*; the program exits instead of aborting, so the runtime prints no

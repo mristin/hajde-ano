@@ -1,0 +1,173 @@
+{
+  "name": "train-es-0875-ch",
+  "description": "Personnel form of a temporary agency placing harvest workers, personal data, agriculture, Spanish. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "AGROTEMP Personal AG – Ficha de personal\n\nN.º de personal: AT-77310\nApellidos y nombre: Rendon Gallego, Wilson Arley\nFecha de nacimiento: 29/01/1992\nNacionalidad: colombiana\nPermiso: B, n.º ZH-0419-8826\nN.º AVS: 756.2290.5517.63\nDirección: Rosenbergstrasse 61, 9000 St. Gallen\nTeléfono: 078 731 26 05\nIBAN: CH87 0078 1622 3044 1890 0\n\nCliente / lugar de trabajo: Obstkulturen Nollen AG, Bürglen TG\nInicio de la misión: 01.08.2025\nSalario horario: CHF 21.80 + vacaciones 8,33 %"
+  ],
+  "expected": [
+    {
+      "text": "AGROTEMP Personal AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "AT-77310",
+      "type": "CUSTOMER_NUMBER"
+    },
+    {
+      "text": "Rendon Gallego, Wilson Arley",
+      "type": "PERSON"
+    },
+    {
+      "text": "29/01/1992",
+      "type": "DATE_OF_BIRTH"
+    },
+    {
+      "text": "colombiana",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "ZH-0419-8826",
+      "type": "PERMIT_NUMBER"
+    },
+    {
+      "text": "756.2290.5517.63",
+      "type": "SOCIAL_SECURITY_NUMBER"
+    },
+    {
+      "text": "Rosenbergstrasse 61",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "9000",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "St. Gallen",
+      "type": "CITY"
+    },
+    {
+      "text": "078 731 26 05",
+      "type": "PHONE"
+    },
+    {
+      "text": "CH87 0078 1622 3044 1890 0",
+      "type": "IBAN"
+    },
+    {
+      "text": "Obstkulturen Nollen AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Bürglen TG",
+      "type": "CITY"
+    },
+    {
+      "text": "01.08.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 21.80",
+      "type": "AMOUNT"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 20,
+        "text": "AGROTEMP Personal AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 59,
+        "end": 67,
+        "text": "AT-77310",
+        "type": "CUSTOMER_NUMBER"
+      },
+      {
+        "start": 88,
+        "end": 116,
+        "text": "Rendon Gallego, Wilson Arley",
+        "type": "PERSON"
+      },
+      {
+        "start": 138,
+        "end": 148,
+        "text": "29/01/1992",
+        "type": "DATE_OF_BIRTH"
+      },
+      {
+        "start": 163,
+        "end": 173,
+        "text": "colombiana",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 190,
+        "end": 202,
+        "text": "ZH-0419-8826",
+        "type": "PERMIT_NUMBER"
+      },
+      {
+        "start": 212,
+        "end": 228,
+        "text": "756.2290.5517.63",
+        "type": "SOCIAL_SECURITY_NUMBER"
+      },
+      {
+        "start": 240,
+        "end": 259,
+        "text": "Rosenbergstrasse 61",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 261,
+        "end": 265,
+        "text": "9000",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 266,
+        "end": 276,
+        "text": "St. Gallen",
+        "type": "CITY"
+      },
+      {
+        "start": 287,
+        "end": 300,
+        "text": "078 731 26 05",
+        "type": "PHONE"
+      },
+      {
+        "start": 307,
+        "end": 333,
+        "text": "CH87 0078 1622 3044 1890 0",
+        "type": "IBAN"
+      },
+      {
+        "start": 363,
+        "end": 385,
+        "text": "Obstkulturen Nollen AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 387,
+        "end": 397,
+        "text": "Bürglen TG",
+        "type": "CITY"
+      },
+      {
+        "start": 419,
+        "end": 429,
+        "text": "01.08.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 447,
+        "end": 456,
+        "text": "CHF 21.80",
+        "type": "AMOUNT"
+      }
+    ]
+  ]
+}

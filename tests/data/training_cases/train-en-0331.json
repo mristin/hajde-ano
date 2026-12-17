@@ -1,0 +1,103 @@
+{
+  "name": "train-en-0331",
+  "description": "Indian nanny and cook of a family in Zürich asks for her work certificate, short e-mail in English, domestic work. Written by hand, all data is fictional.",
+  "documents": [
+    "Dear Sir/Madam,\n\nI worked for the Ruckstuhl family at Hochstrasse 75, 8044 Zürich, from 1 April 2022 until 31 October 2025 as nanny and cook. Since I left, they do not answer my request for a work certificate. I need it urgently for a new job in Zug. Can your office write to them?\n\nThank you and regards,\nBincy Kuriakose Mathew\n+41 79 520 63 14"
+  ],
+  "expected": [
+    {
+      "text": "Ruckstuhl",
+      "type": "FAMILY"
+    },
+    {
+      "text": "Hochstrasse 75",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "8044",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Zürich",
+      "type": "CITY"
+    },
+    {
+      "text": "1 April 2022",
+      "type": "DATE"
+    },
+    {
+      "text": "31 October 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Zug",
+      "type": "CITY"
+    },
+    {
+      "text": "Bincy Kuriakose Mathew",
+      "type": "PERSON"
+    },
+    {
+      "text": "+41 79 520 63 14",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 34,
+        "end": 43,
+        "text": "Ruckstuhl",
+        "type": "FAMILY"
+      },
+      {
+        "start": 54,
+        "end": 68,
+        "text": "Hochstrasse 75",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 70,
+        "end": 74,
+        "text": "8044",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 75,
+        "end": 81,
+        "text": "Zürich",
+        "type": "CITY"
+      },
+      {
+        "start": 88,
+        "end": 100,
+        "text": "1 April 2022",
+        "type": "DATE"
+      },
+      {
+        "start": 107,
+        "end": 122,
+        "text": "31 October 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 246,
+        "end": 249,
+        "text": "Zug",
+        "type": "CITY"
+      },
+      {
+        "start": 306,
+        "end": 328,
+        "text": "Bincy Kuriakose Mathew",
+        "type": "PERSON"
+      },
+      {
+        "start": 329,
+        "end": 345,
+        "text": "+41 79 520 63 14",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

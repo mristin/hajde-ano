@@ -1,0 +1,219 @@
+{
+  "name": "train-h-049",
+  "description": "Dismissal of a sick office cleaner during the protection period, dismissal letter, union reply and withdrawal, three documents, Reinigung. Written by hand, all data is fictional.",
+  "documents": [
+    "Munotclean AG\nMühlenstrasse 88, 8200 Schaffhausen\n\nEinschreiben\nFrau Kalinka Petrova Dimitrova\nGeissbergstrasse 21\n8200 Schaffhausen\n\nSchaffhausen, 19.11.2025\n\nKündigung\n\nSehr geehrte Frau Petrova Dimitrova\nWir kündigen das Arbeitsverhältnis unter Einhaltung der Kündigungsfrist von zwei Monaten per 31. Januar 2026.\n\nFreundliche Grüsse\nRené Hauser, Geschäftsführer",
+    "Sehr geehrter Herr Hauser\n\nFrau Petrova Dimitrova ist seit 3. November 2025 wegen einer Operation zu 100 % arbeitsunfähig (Zeugnisse liegen Ihnen vor). Sie befindet sich im vierten Dienstjahr und damit in der Sperrfrist von 90 Tagen nach Art. 336c OR. Die Kündigung vom 19.11.2025 ist nichtig.\n\nFreundliche Grüsse\nAlessia Bernasconi, Unia Schaffhausen",
+    "Sehr geehrte Frau Bernasconi\nWir haben das übersehen und ziehen die Kündigung zurück. Wir werden nach Ende der Arbeitsunfähigkeit mit Frau Petrova das Gespräch suchen.\nR. Hauser"
+  ],
+  "expected": [
+    {
+      "text": "Munotclean AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Mühlenstrasse 88",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "8200",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Schaffhausen",
+      "type": "CITY"
+    },
+    {
+      "text": "Kalinka Petrova Dimitrova",
+      "type": "PERSON"
+    },
+    {
+      "text": "Geissbergstrasse 21",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "19.11.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Petrova Dimitrova",
+      "type": "PERSON"
+    },
+    {
+      "text": "31. Januar 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "René Hauser",
+      "type": "PERSON"
+    },
+    {
+      "text": "Hauser",
+      "type": "PERSON"
+    },
+    {
+      "text": "3. November 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Alessia Bernasconi",
+      "type": "PERSON"
+    },
+    {
+      "text": "Unia Schaffhausen",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Bernasconi",
+      "type": "PERSON"
+    },
+    {
+      "text": "Petrova",
+      "type": "PERSON"
+    },
+    {
+      "text": "R. Hauser",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 13,
+        "text": "Munotclean AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 14,
+        "end": 30,
+        "text": "Mühlenstrasse 88",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 32,
+        "end": 36,
+        "text": "8200",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 37,
+        "end": 49,
+        "text": "Schaffhausen",
+        "type": "CITY"
+      },
+      {
+        "start": 69,
+        "end": 94,
+        "text": "Kalinka Petrova Dimitrova",
+        "type": "PERSON"
+      },
+      {
+        "start": 95,
+        "end": 114,
+        "text": "Geissbergstrasse 21",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 115,
+        "end": 119,
+        "text": "8200",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 120,
+        "end": 132,
+        "text": "Schaffhausen",
+        "type": "CITY"
+      },
+      {
+        "start": 134,
+        "end": 146,
+        "text": "Schaffhausen",
+        "type": "CITY"
+      },
+      {
+        "start": 148,
+        "end": 158,
+        "text": "19.11.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 189,
+        "end": 206,
+        "text": "Petrova Dimitrova",
+        "type": "PERSON"
+      },
+      {
+        "start": 300,
+        "end": 315,
+        "text": "31. Januar 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 337,
+        "end": 348,
+        "text": "René Hauser",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 19,
+        "end": 25,
+        "text": "Hauser",
+        "type": "PERSON"
+      },
+      {
+        "start": 32,
+        "end": 49,
+        "text": "Petrova Dimitrova",
+        "type": "PERSON"
+      },
+      {
+        "start": 59,
+        "end": 75,
+        "text": "3. November 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 270,
+        "end": 280,
+        "text": "19.11.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 314,
+        "end": 332,
+        "text": "Alessia Bernasconi",
+        "type": "PERSON"
+      },
+      {
+        "start": 334,
+        "end": 351,
+        "text": "Unia Schaffhausen",
+        "type": "ORGANIZATION"
+      }
+    ],
+    [
+      {
+        "start": 18,
+        "end": 28,
+        "text": "Bernasconi",
+        "type": "PERSON"
+      },
+      {
+        "start": 139,
+        "end": 146,
+        "text": "Petrova",
+        "type": "PERSON"
+      },
+      {
+        "start": 168,
+        "end": 177,
+        "text": "R. Hauser",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

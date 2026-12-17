@@ -1,0 +1,145 @@
+{
+  "name": "train-j-052",
+  "description": "Restaurant owner keeps the passport of a kitchen worker, WhatsApp chat, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "[09.05.25, 22:14] Tesfay: hallo frau Zollinger, chef hat meine pass immer noch in büro. sagt erst zurück wenn ich vertrag fertig\n[09.05.25, 22:15] Tesfay: ich brauche pass für termin migrationsamt am 15.5.\n[09.05.25, 22:31] Regula Zollinger: Guten Abend Herr Gebremariam, das darf er nicht. Der Pass gehört Ihnen. Wie heisst der Chef genau?\n[09.05.25, 22:33] Tesfay: Herr Ilić, pizzeria Bella Fontana in Wil\n[09.05.25, 22:34] Regula Zollinger: Ich rufe ihn morgen an. Wenn er sich weigert, gehen wir zusammen zur Polizei. Bringen Sie den F-Ausweis mit."
+  ],
+  "expected": [
+    {
+      "text": "Tesfay",
+      "type": "PERSON"
+    },
+    {
+      "text": "Zollinger",
+      "type": "PERSON"
+    },
+    {
+      "text": "Regula Zollinger",
+      "type": "PERSON"
+    },
+    {
+      "text": "09.05.25",
+      "type": "DATE"
+    },
+    {
+      "text": "15.5.",
+      "type": "DATE"
+    },
+    {
+      "text": "Gebremariam",
+      "type": "PERSON"
+    },
+    {
+      "text": "Ilić",
+      "type": "PERSON"
+    },
+    {
+      "text": "Bella Fontana",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Wil",
+      "type": "CITY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 1,
+        "end": 9,
+        "text": "09.05.25",
+        "type": "DATE"
+      },
+      {
+        "start": 18,
+        "end": 24,
+        "text": "Tesfay",
+        "type": "PERSON"
+      },
+      {
+        "start": 37,
+        "end": 46,
+        "text": "Zollinger",
+        "type": "PERSON"
+      },
+      {
+        "start": 130,
+        "end": 138,
+        "text": "09.05.25",
+        "type": "DATE"
+      },
+      {
+        "start": 147,
+        "end": 153,
+        "text": "Tesfay",
+        "type": "PERSON"
+      },
+      {
+        "start": 200,
+        "end": 205,
+        "text": "15.5.",
+        "type": "DATE"
+      },
+      {
+        "start": 207,
+        "end": 215,
+        "text": "09.05.25",
+        "type": "DATE"
+      },
+      {
+        "start": 224,
+        "end": 240,
+        "text": "Regula Zollinger",
+        "type": "PERSON"
+      },
+      {
+        "start": 259,
+        "end": 270,
+        "text": "Gebremariam",
+        "type": "PERSON"
+      },
+      {
+        "start": 342,
+        "end": 350,
+        "text": "09.05.25",
+        "type": "DATE"
+      },
+      {
+        "start": 359,
+        "end": 365,
+        "text": "Tesfay",
+        "type": "PERSON"
+      },
+      {
+        "start": 372,
+        "end": 376,
+        "text": "Ilić",
+        "type": "PERSON"
+      },
+      {
+        "start": 387,
+        "end": 400,
+        "text": "Bella Fontana",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 404,
+        "end": 407,
+        "text": "Wil",
+        "type": "CITY"
+      },
+      {
+        "start": 409,
+        "end": 417,
+        "text": "09.05.25",
+        "type": "DATE"
+      },
+      {
+        "start": 426,
+        "end": 442,
+        "text": "Regula Zollinger",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

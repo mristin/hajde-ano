@@ -1,0 +1,244 @@
+{
+  "name": "test-d-060",
+  "description": "Event catering helper paid only part of four festival days, chat transcript, Gastro, Bern. Written by hand, all data is fictional.",
+  "documents": [
+    "Chatverlauf (weitergeleitet an Unia Bern, 12.9.2026)\n\n[26.08.2026] Souleymane: Hallo Herr Moser, wann kommt Lohn für die 4 Tage Stadtfest? 46 Stunden.\n[26.08.2026] Tobias Moser (Feststube Catering GmbH): Lohn kommt Ende Monat, wie abgemacht.\n[30.08.2026] Souleymane: Heute ist Ende Monat, nichts gekommen\n[03.09.2026] Souleymane: ???\n[05.09.2026] Tobias Moser: Du hast am Sonntag 1 Std zu früh aufgehört und Gläser kaputt gemacht. Ich zahle 600.- und fertig.\n[05.09.2026] Souleymane: Abgemacht war 25 Franken Stunde = 1150 Fr. Gläser war nicht ich.",
+    "Notiz Unia Bern: Souleymane Bakayoko, ivorischer Staatsangehöriger, Ausweis B, wohnhaft in Bümpliz. Kein schriftlicher Vertrag; Einsatz am Wochenende des 22. August 2026 am Stand der Feststube Catering GmbH. Zeugen: die Mitarbeiter Yannick und Assana."
+  ],
+  "expected": [
+    {
+      "text": "Unia Bern",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "12.9.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "26.08.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Souleymane",
+      "type": "PERSON"
+    },
+    {
+      "text": "Moser",
+      "type": "PERSON"
+    },
+    {
+      "text": "Tobias Moser",
+      "type": "PERSON"
+    },
+    {
+      "text": "Feststube Catering GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "30.08.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "03.09.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "05.09.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "25 Franken",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "1150 Fr.",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Souleymane Bakayoko",
+      "type": "PERSON"
+    },
+    {
+      "text": "ivorischer",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Bümpliz",
+      "type": "CITY"
+    },
+    {
+      "text": "22. August 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Yannick",
+      "type": "PERSON"
+    },
+    {
+      "text": "Assana",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 31,
+        "end": 40,
+        "text": "Unia Bern",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 42,
+        "end": 51,
+        "text": "12.9.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 55,
+        "end": 65,
+        "text": "26.08.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 67,
+        "end": 77,
+        "text": "Souleymane",
+        "type": "PERSON"
+      },
+      {
+        "start": 90,
+        "end": 95,
+        "text": "Moser",
+        "type": "PERSON"
+      },
+      {
+        "start": 152,
+        "end": 162,
+        "text": "26.08.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 164,
+        "end": 176,
+        "text": "Tobias Moser",
+        "type": "PERSON"
+      },
+      {
+        "start": 178,
+        "end": 201,
+        "text": "Feststube Catering GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 243,
+        "end": 253,
+        "text": "30.08.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 255,
+        "end": 265,
+        "text": "Souleymane",
+        "type": "PERSON"
+      },
+      {
+        "start": 306,
+        "end": 316,
+        "text": "03.09.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 318,
+        "end": 328,
+        "text": "Souleymane",
+        "type": "PERSON"
+      },
+      {
+        "start": 335,
+        "end": 345,
+        "text": "05.09.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 347,
+        "end": 359,
+        "text": "Tobias Moser",
+        "type": "PERSON"
+      },
+      {
+        "start": 460,
+        "end": 470,
+        "text": "05.09.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 472,
+        "end": 482,
+        "text": "Souleymane",
+        "type": "PERSON"
+      },
+      {
+        "start": 498,
+        "end": 508,
+        "text": "25 Franken",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 518,
+        "end": 526,
+        "text": "1150 Fr.",
+        "type": "AMOUNT"
+      }
+    ],
+    [
+      {
+        "start": 6,
+        "end": 15,
+        "text": "Unia Bern",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 17,
+        "end": 36,
+        "text": "Souleymane Bakayoko",
+        "type": "PERSON"
+      },
+      {
+        "start": 38,
+        "end": 48,
+        "text": "ivorischer",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 91,
+        "end": 98,
+        "text": "Bümpliz",
+        "type": "CITY"
+      },
+      {
+        "start": 154,
+        "end": 169,
+        "text": "22. August 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 183,
+        "end": 206,
+        "text": "Feststube Catering GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 232,
+        "end": 239,
+        "text": "Yannick",
+        "type": "PERSON"
+      },
+      {
+        "start": 244,
+        "end": 250,
+        "text": "Assana",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,254 @@
+{
+  "name": "train-k-103-ch",
+  "description": "Complaint letter about discrimination of a cleaner because of her headscarf, plus employer reply, Reinigung. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "Syna Sektion Fürstenland\nRosenbergstrasse 24\n9000 St. Gallen\n\nBlitzblank Facility Services GmbH\nHerr Urs Köppel, Geschäftsführer\nIndustriestrasse 9\n9200 Gossau\n\nSt. Gallen, 21. Januar 2025\n\nDiskriminierung von Frau Emina Hadzic\n\nSehr geehrter Herr Köppel\n\nFrau Emina Hadzic arbeitet seit dem 1. April 2021 als Reinigungsmitarbeiterin in Ihrem Betrieb. Seit sie im Dezember begonnen hat, ein Kopftuch zu tragen, wurde sie von der Objektleiterin Frau Sandra Lüthi aus dem Team der Bank am Marktplatz abgezogen und auf Nachtschichten mit tieferem Pensum gesetzt. Frau Lüthi soll gesagt haben, «so etwas wollen unsere Kunden nicht sehen».\n\nIhr Lohn sank dadurch von CHF 3'640.– auf CHF 2'310.– pro Monat. Wir verlangen die Wiederherstellung des früheren Einsatzes und eine Stellungnahme bis 7. Februar 2025.\n\nFreundliche Grüsse\nNadine Ammann, Regionalsekretärin",
+    "Sehr geehrte Frau Ammann\n\nDie Umteilung von Frau Hadzic erfolgte aus betrieblichen Gründen, der Kunde hat das Volumen reduziert. Mit dem Kopftuch hat das nichts zu tun. Frau Lüthi bestreitet die Aussage.\n\nFreundliche Grüsse\nU. Köppel"
+  ],
+  "expected": [
+    {
+      "text": "Syna Sektion Fürstenland",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Rosenbergstrasse 24",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "9000",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "St. Gallen",
+      "type": "CITY"
+    },
+    {
+      "text": "Blitzblank Facility Services GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Urs Köppel",
+      "type": "PERSON"
+    },
+    {
+      "text": "Industriestrasse 9",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "9200",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Gossau",
+      "type": "CITY"
+    },
+    {
+      "text": "21. Januar 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Emina Hadzic",
+      "type": "PERSON"
+    },
+    {
+      "text": "Köppel",
+      "type": "PERSON"
+    },
+    {
+      "text": "1. April 2021",
+      "type": "DATE"
+    },
+    {
+      "text": "Sandra Lüthi",
+      "type": "PERSON"
+    },
+    {
+      "text": "Lüthi",
+      "type": "PERSON"
+    },
+    {
+      "text": "CHF 3'640.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 2'310.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "7. Februar 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Nadine Ammann",
+      "type": "PERSON"
+    },
+    {
+      "text": "Ammann",
+      "type": "PERSON"
+    },
+    {
+      "text": "Hadzic",
+      "type": "PERSON"
+    },
+    {
+      "text": "U. Köppel",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 24,
+        "text": "Syna Sektion Fürstenland",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 25,
+        "end": 44,
+        "text": "Rosenbergstrasse 24",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 45,
+        "end": 49,
+        "text": "9000",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 50,
+        "end": 60,
+        "text": "St. Gallen",
+        "type": "CITY"
+      },
+      {
+        "start": 62,
+        "end": 95,
+        "text": "Blitzblank Facility Services GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 101,
+        "end": 111,
+        "text": "Urs Köppel",
+        "type": "PERSON"
+      },
+      {
+        "start": 129,
+        "end": 147,
+        "text": "Industriestrasse 9",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 148,
+        "end": 152,
+        "text": "9200",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 153,
+        "end": 159,
+        "text": "Gossau",
+        "type": "CITY"
+      },
+      {
+        "start": 161,
+        "end": 171,
+        "text": "St. Gallen",
+        "type": "CITY"
+      },
+      {
+        "start": 173,
+        "end": 188,
+        "text": "21. Januar 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 215,
+        "end": 227,
+        "text": "Emina Hadzic",
+        "type": "PERSON"
+      },
+      {
+        "start": 248,
+        "end": 254,
+        "text": "Köppel",
+        "type": "PERSON"
+      },
+      {
+        "start": 261,
+        "end": 273,
+        "text": "Emina Hadzic",
+        "type": "PERSON"
+      },
+      {
+        "start": 292,
+        "end": 305,
+        "text": "1. April 2021",
+        "type": "DATE"
+      },
+      {
+        "start": 449,
+        "end": 461,
+        "text": "Sandra Lüthi",
+        "type": "PERSON"
+      },
+      {
+        "start": 565,
+        "end": 570,
+        "text": "Lüthi",
+        "type": "PERSON"
+      },
+      {
+        "start": 662,
+        "end": 673,
+        "text": "CHF 3'640.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 678,
+        "end": 689,
+        "text": "CHF 2'310.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 787,
+        "end": 802,
+        "text": "7. Februar 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 824,
+        "end": 837,
+        "text": "Nadine Ammann",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 18,
+        "end": 24,
+        "text": "Ammann",
+        "type": "PERSON"
+      },
+      {
+        "start": 49,
+        "end": 55,
+        "text": "Hadzic",
+        "type": "PERSON"
+      },
+      {
+        "start": 174,
+        "end": 179,
+        "text": "Lüthi",
+        "type": "PERSON"
+      },
+      {
+        "start": 224,
+        "end": 233,
+        "text": "U. Köppel",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

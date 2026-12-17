@@ -1,0 +1,63 @@
+{
+  "name": "test-c-160",
+  "description": "March wage still unpaid in mid-April, warehouse worker's message, Logistik, Appenzell. Written by hand, all data is fictional.",
+  "documents": [
+    "Guten Tag, hier Serhii Kushnir, Lagerarbeiter bei der Weissbad Versand GmbH in Appenzell. Lohn für März ist noch nicht da, heute ist 12. April. Chef sagt „Problem mit Bank“. Kollegen auch nichts. Was soll ich machen? 076 287 15 90"
+  ],
+  "expected": [
+    {
+      "text": "Serhii Kushnir",
+      "type": "PERSON"
+    },
+    {
+      "text": "Weissbad Versand GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Appenzell",
+      "type": "CITY"
+    },
+    {
+      "text": "12. April",
+      "type": "DATE"
+    },
+    {
+      "text": "076 287 15 90",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 16,
+        "end": 30,
+        "text": "Serhii Kushnir",
+        "type": "PERSON"
+      },
+      {
+        "start": 54,
+        "end": 75,
+        "text": "Weissbad Versand GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 79,
+        "end": 88,
+        "text": "Appenzell",
+        "type": "CITY"
+      },
+      {
+        "start": 133,
+        "end": 142,
+        "text": "12. April",
+        "type": "DATE"
+      },
+      {
+        "start": 217,
+        "end": 230,
+        "text": "076 287 15 90",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

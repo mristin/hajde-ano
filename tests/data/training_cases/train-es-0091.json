@@ -1,0 +1,159 @@
+{
+  "name": "train-es-0091",
+  "description": "Three documents: cleaner's claim, employer's reply and counsellor note on unpaid hours for move-out cleanings, Reinigung, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Estimado Sr. Lüthold:\n\nTrabajé para Umzugsreinigung Blitzblank GmbH del 1 de marzo al 31 de julio de 2025 haciendo limpiezas de fin de alquiler (Endreinigung) con garantía de entrega. Cuando el administrador no aceptaba el piso, teníamos que volver a limpiar sin cobrar. Según mis notas fueron 37 horas sin pagar, CHF 777.– a CHF 21.– la hora.\n\nLe pido el pago antes del 30 de septiembre de 2025.\n\nSaludos,\nFranklin Omar Espinal",
+    "Sr. Espinal:\n\nLa garantía de entrega es parte del precio fijo que paga el cliente. Si el piso no se acepta, es porque el trabajo estaba mal hecho la primera vez. No pagamos horas por trabajos defectuosos.\n\nM. Lüthold",
+    "Nota CSP, 08.10.2025: La reparación de trabajos supuestamente defectuosos sigue siendo tiempo de trabajo; el riesgo empresarial no puede trasladarse al empleado. Preparar solicitud de conciliación. Franklin trae los mensajes del jefe de equipo, Sr. Arsim Berisha-Krasniqi."
+  ],
+  "expected": [
+    {
+      "text": "Lüthold",
+      "type": "PERSON"
+    },
+    {
+      "text": "Umzugsreinigung Blitzblank GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "1 de marzo",
+      "type": "DATE"
+    },
+    {
+      "text": "31 de julio de 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 777.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 21.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "30 de septiembre de 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Franklin Omar Espinal",
+      "type": "PERSON"
+    },
+    {
+      "text": "Espinal",
+      "type": "PERSON"
+    },
+    {
+      "text": "M. Lüthold",
+      "type": "PERSON"
+    },
+    {
+      "text": "CSP",
+      "type": "ORG_ABBREVIATION"
+    },
+    {
+      "text": "08.10.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Franklin",
+      "type": "PERSON"
+    },
+    {
+      "text": "Arsim Berisha-Krasniqi",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 13,
+        "end": 20,
+        "text": "Lüthold",
+        "type": "PERSON"
+      },
+      {
+        "start": 36,
+        "end": 67,
+        "text": "Umzugsreinigung Blitzblank GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 72,
+        "end": 82,
+        "text": "1 de marzo",
+        "type": "DATE"
+      },
+      {
+        "start": 86,
+        "end": 105,
+        "text": "31 de julio de 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 314,
+        "end": 323,
+        "text": "CHF 777.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 326,
+        "end": 334,
+        "text": "CHF 21.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 371,
+        "end": 395,
+        "text": "30 de septiembre de 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 407,
+        "end": 428,
+        "text": "Franklin Omar Espinal",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 4,
+        "end": 11,
+        "text": "Espinal",
+        "type": "PERSON"
+      },
+      {
+        "start": 206,
+        "end": 216,
+        "text": "M. Lüthold",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 5,
+        "end": 8,
+        "text": "CSP",
+        "type": "ORG_ABBREVIATION"
+      },
+      {
+        "start": 10,
+        "end": 20,
+        "text": "08.10.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 198,
+        "end": 206,
+        "text": "Franklin",
+        "type": "PERSON"
+      },
+      {
+        "start": 249,
+        "end": 271,
+        "text": "Arsim Berisha-Krasniqi",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

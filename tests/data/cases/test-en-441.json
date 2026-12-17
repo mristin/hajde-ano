@@ -1,0 +1,119 @@
+{
+  "name": "test-en-441",
+  "description": "Agency withholds part of salary as deposit for return of badge and uniform, cleaning, English chat. Written by hand, all data is fictional.",
+  "documents": [
+    "Precious: hi auntie Margrit, sorry to bother. the agency Nordlicht Personal took CHF 150 from my first salary, they call it Kaution for badge and clothes\nMargrit: Hi Precious. Did you sign something about a deposit?\nPrecious: no nothing\nMargrit: Then they can't just keep it. When did you start?\nPrecious: 6th of january, at the hospital in Uster\nMargrit: Send me a photo of the payslip, I'll ask at the Unia office on Thursday."
+  ],
+  "expected": [
+    {
+      "text": "Precious",
+      "type": "PERSON"
+    },
+    {
+      "text": "Margrit",
+      "type": "PERSON"
+    },
+    {
+      "text": "Nordlicht Personal",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "CHF 150",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "6th of january",
+      "type": "DATE"
+    },
+    {
+      "text": "Uster",
+      "type": "CITY"
+    },
+    {
+      "text": "Unia",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 8,
+        "text": "Precious",
+        "type": "PERSON"
+      },
+      {
+        "start": 20,
+        "end": 27,
+        "text": "Margrit",
+        "type": "PERSON"
+      },
+      {
+        "start": 57,
+        "end": 75,
+        "text": "Nordlicht Personal",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 81,
+        "end": 88,
+        "text": "CHF 150",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 154,
+        "end": 161,
+        "text": "Margrit",
+        "type": "PERSON"
+      },
+      {
+        "start": 166,
+        "end": 174,
+        "text": "Precious",
+        "type": "PERSON"
+      },
+      {
+        "start": 216,
+        "end": 224,
+        "text": "Precious",
+        "type": "PERSON"
+      },
+      {
+        "start": 237,
+        "end": 244,
+        "text": "Margrit",
+        "type": "PERSON"
+      },
+      {
+        "start": 296,
+        "end": 304,
+        "text": "Precious",
+        "type": "PERSON"
+      },
+      {
+        "start": 306,
+        "end": 320,
+        "text": "6th of january",
+        "type": "DATE"
+      },
+      {
+        "start": 341,
+        "end": 346,
+        "text": "Uster",
+        "type": "CITY"
+      },
+      {
+        "start": 347,
+        "end": 354,
+        "text": "Margrit",
+        "type": "PERSON"
+      },
+      {
+        "start": 404,
+        "end": 408,
+        "text": "Unia",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

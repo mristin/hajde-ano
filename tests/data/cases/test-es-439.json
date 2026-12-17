@@ -1,0 +1,119 @@
+{
+  "name": "test-es-439",
+  "description": "Couple employed in a care home through an agency, missing maternity pay, Spanish advice note, couple surname. Written by hand, all data is fictional.",
+  "documents": [
+    "Asesoría laboral – Centro Social Sant Jordi, Schaffhausen\nNota del 22.10.2024\n\nVienen los esposos Sanabria Leyton, colombianos, permiso B. Ella trabajó como auxiliar de limpieza en el Altersheim Rheinhalde por medio de Careteam Personal AG hasta el parto, el 04.08.2024. La agencia le dice que no tiene derecho a la indemnización por maternidad porque la última misión había terminado una semana antes del parto.\n\nSegún las nóminas estuvo asegurada en la AVS los nueve meses anteriores y trabajó al menos cinco meses. El marido trabaja en la misma residencia como cocinero, empleado fijo. Los Sanabria Leyton tienen además una deuda de CHF 860.– con la agencia por un anticipo.\n\nPasos: formulario de maternidad directamente a la Ausgleichskasse Schaffhausen; pedir a la agencia el certificado de salarios."
+  ],
+  "expected": [
+    {
+      "text": "Centro Social Sant Jordi",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Schaffhausen",
+      "type": "CITY"
+    },
+    {
+      "text": "22.10.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Sanabria Leyton",
+      "type": "FAMILY"
+    },
+    {
+      "text": "colombianos",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Altersheim Rheinhalde",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Careteam Personal AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "04.08.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 860.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Ausgleichskasse Schaffhausen",
+      "type": "GOVERNMENT_AGENCY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 19,
+        "end": 43,
+        "text": "Centro Social Sant Jordi",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 45,
+        "end": 57,
+        "text": "Schaffhausen",
+        "type": "CITY"
+      },
+      {
+        "start": 67,
+        "end": 77,
+        "text": "22.10.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 98,
+        "end": 113,
+        "text": "Sanabria Leyton",
+        "type": "FAMILY"
+      },
+      {
+        "start": 115,
+        "end": 126,
+        "text": "colombianos",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 184,
+        "end": 205,
+        "text": "Altersheim Rheinhalde",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 219,
+        "end": 239,
+        "text": "Careteam Personal AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 259,
+        "end": 269,
+        "text": "04.08.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 593,
+        "end": 608,
+        "text": "Sanabria Leyton",
+        "type": "FAMILY"
+      },
+      {
+        "start": 636,
+        "end": 645,
+        "text": "CHF 860.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 729,
+        "end": 757,
+        "text": "Ausgleichskasse Schaffhausen",
+        "type": "GOVERNMENT_AGENCY"
+      }
+    ]
+  ]
+}

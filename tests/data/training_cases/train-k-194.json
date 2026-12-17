@@ -1,0 +1,160 @@
+{
+  "name": "train-k-194",
+  "description": "Former apprentice logistician asks for his apprenticeship certificate and vacation pay, employer makes it conditional, Logistik, French. Written by hand, all data is fictional.",
+  "documents": [
+    "Delémont, le 2 février 2026\n\nTransports Sorne & Birse SA\nRoute de Bâle 64\n2800 Delémont\n\nMadame, Monsieur,\n\nMon contrat d'apprentissage de logisticien CFC a été résilié d'un commun accord au 31 décembre 2025. À ce jour, je n'ai reçu ni mon certificat d'apprentissage ni le solde de vacances (6 jours, soit environ CHF 290.–). Je vous prie de me faire parvenir ces documents et ce montant d'ici au 20 février 2026.\n\nVeuillez agréer mes salutations.\n\nNathan Kohler-Mbemba\nRue de la Maltière 11, 2800 Delémont",
+    "Monsieur Kohler-Mbemba,\n\nVotre certificat vous sera envoyé dès que vous aurez rendu le badge et les chaussures de sécurité. Les vacances ont été prises pendant les fêtes.\n\nTransports Sorne & Birse SA\nI. Chételat, ressources humaines"
+  ],
+  "expected": [
+    {
+      "text": "Delémont",
+      "type": "CITY"
+    },
+    {
+      "text": "2 février 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Transports Sorne & Birse SA",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Route de Bâle 64",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "2800",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "31 décembre 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 290.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "20 février 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Nathan Kohler-Mbemba",
+      "type": "PERSON"
+    },
+    {
+      "text": "Rue de la Maltière 11",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "Kohler-Mbemba",
+      "type": "PERSON"
+    },
+    {
+      "text": "I. Chételat",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 8,
+        "text": "Delémont",
+        "type": "CITY"
+      },
+      {
+        "start": 13,
+        "end": 27,
+        "text": "2 février 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 29,
+        "end": 56,
+        "text": "Transports Sorne & Birse SA",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 57,
+        "end": 73,
+        "text": "Route de Bâle 64",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 74,
+        "end": 78,
+        "text": "2800",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 79,
+        "end": 87,
+        "text": "Delémont",
+        "type": "CITY"
+      },
+      {
+        "start": 191,
+        "end": 207,
+        "text": "31 décembre 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 314,
+        "end": 323,
+        "text": "CHF 290.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 397,
+        "end": 412,
+        "text": "20 février 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 449,
+        "end": 469,
+        "text": "Nathan Kohler-Mbemba",
+        "type": "PERSON"
+      },
+      {
+        "start": 470,
+        "end": 491,
+        "text": "Rue de la Maltière 11",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 493,
+        "end": 497,
+        "text": "2800",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 498,
+        "end": 506,
+        "text": "Delémont",
+        "type": "CITY"
+      }
+    ],
+    [
+      {
+        "start": 9,
+        "end": 22,
+        "text": "Kohler-Mbemba",
+        "type": "PERSON"
+      },
+      {
+        "start": 172,
+        "end": 199,
+        "text": "Transports Sorne & Birse SA",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 200,
+        "end": 211,
+        "text": "I. Chételat",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

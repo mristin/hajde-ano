@@ -1,0 +1,53 @@
+{
+  "name": "test-es-084",
+  "description": "Cleaner asks about split shifts and waiting time, very short e-mail, Reinigung, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Hola Sr. Ferrer, en Prime Polish Bern me hacen ir de 6 a 9 y luego de 17 a 20, en medio no puedo ir a casa porque vivo en Belp. ¿Ese tiempo cuenta? Saludos, Lorena Quishpe"
+  ],
+  "expected": [
+    {
+      "text": "Ferrer",
+      "type": "PERSON"
+    },
+    {
+      "text": "Prime Polish Bern",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Belp",
+      "type": "CITY"
+    },
+    {
+      "text": "Lorena Quishpe",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 9,
+        "end": 15,
+        "text": "Ferrer",
+        "type": "PERSON"
+      },
+      {
+        "start": 20,
+        "end": 37,
+        "text": "Prime Polish Bern",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 122,
+        "end": 126,
+        "text": "Belp",
+        "type": "CITY"
+      },
+      {
+        "start": 157,
+        "end": 171,
+        "text": "Lorena Quishpe",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

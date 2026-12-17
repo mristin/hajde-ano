@@ -1,0 +1,154 @@
+{
+  "name": "test-c-166",
+  "description": "No night supplement for an hourly paid spa cleaner, Reinigung, Grindelwald. Written by hand, all data is fictional.",
+  "documents": [
+    "[21.12.25 23:50] Yaniris: Herr Moser, hoy spa limpio hasta las 3 otra vez. wo ist der zuschlag?\n[22.12.25 08:15] Moser Wellness Service: Yaniris, Nachtzuschlag gibt es nur für Festangestellte. Du bist im Stundenlohn.\n[22.12.25 08:20] Yaniris: im stundenlohn ist auch arbeit in der nacht!",
+    "Notiz, 23.12.2025: Yaniris Montás Cuevas, Dominikanerin, reinigt den Spa-Bereich im Alpenspa Hotel Grund in Grindelwald, angestellt bei der Moser Wellness Service GmbH. Seit November 2025 drei- bis viermal pro Woche bis 3 Uhr. Der Zuschlag für Nachtarbeit gilt auch im Stundenlohn. Dauernde Nachtarbeit braucht zudem eine Bewilligung."
+  ],
+  "expected": [
+    {
+      "text": "21.12.25",
+      "type": "DATE"
+    },
+    {
+      "text": "Yaniris",
+      "type": "PERSON"
+    },
+    {
+      "text": "Moser",
+      "type": "PERSON"
+    },
+    {
+      "text": "22.12.25",
+      "type": "DATE"
+    },
+    {
+      "text": "Moser Wellness Service",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "23.12.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Yaniris Montás Cuevas",
+      "type": "PERSON"
+    },
+    {
+      "text": "Dominikanerin",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Alpenspa Hotel Grund",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Grindelwald",
+      "type": "CITY"
+    },
+    {
+      "text": "Moser Wellness Service GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "November 2025",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 1,
+        "end": 9,
+        "text": "21.12.25",
+        "type": "DATE"
+      },
+      {
+        "start": 17,
+        "end": 24,
+        "text": "Yaniris",
+        "type": "PERSON"
+      },
+      {
+        "start": 31,
+        "end": 36,
+        "text": "Moser",
+        "type": "PERSON"
+      },
+      {
+        "start": 97,
+        "end": 105,
+        "text": "22.12.25",
+        "type": "DATE"
+      },
+      {
+        "start": 113,
+        "end": 135,
+        "text": "Moser Wellness Service",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 137,
+        "end": 144,
+        "text": "Yaniris",
+        "type": "PERSON"
+      },
+      {
+        "start": 218,
+        "end": 226,
+        "text": "22.12.25",
+        "type": "DATE"
+      },
+      {
+        "start": 234,
+        "end": 241,
+        "text": "Yaniris",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 7,
+        "end": 17,
+        "text": "23.12.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 19,
+        "end": 40,
+        "text": "Yaniris Montás Cuevas",
+        "type": "PERSON"
+      },
+      {
+        "start": 42,
+        "end": 55,
+        "text": "Dominikanerin",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 84,
+        "end": 104,
+        "text": "Alpenspa Hotel Grund",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 108,
+        "end": 119,
+        "text": "Grindelwald",
+        "type": "CITY"
+      },
+      {
+        "start": 140,
+        "end": 167,
+        "text": "Moser Wellness Service GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 174,
+        "end": 187,
+        "text": "November 2025",
+        "type": "DATE"
+      }
+    ]
+  ]
+}

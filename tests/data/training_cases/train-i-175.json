@@ -1,0 +1,115 @@
+{
+  "name": "train-i-175",
+  "description": "Chat in French between a temp waitress and the agency about an assignment cancelled after she arrived, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "[17:02] Aurélie (Pilier Emploi): Coucou Fatoumata, ce soir tu es au Café de l'Ours à Morges dès 18h, service mariage. OK?\n[17:05] Fatoumata: oui je viens\n[18:20] Fatoumata: je suis là, le patron dit qu'il a déjà assez de monde et que je peux rentrer\n[18:24] Aurélie (Pilier Emploi): ah zut, désolée. Je vois avec lui demain\n[18:25] Fatoumata: et le train aller retour Yverdon 22.40 et ma soirée?\n[18:40] Aurélie (Pilier Emploi): je peux te payer 1h, c'est le maximum"
+  ],
+  "expected": [
+    {
+      "text": "Aurélie",
+      "type": "PERSON"
+    },
+    {
+      "text": "Pilier Emploi",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Fatoumata",
+      "type": "PERSON"
+    },
+    {
+      "text": "Café de l'Ours",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Morges",
+      "type": "CITY"
+    },
+    {
+      "text": "Yverdon",
+      "type": "CITY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 8,
+        "end": 15,
+        "text": "Aurélie",
+        "type": "PERSON"
+      },
+      {
+        "start": 17,
+        "end": 30,
+        "text": "Pilier Emploi",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 40,
+        "end": 49,
+        "text": "Fatoumata",
+        "type": "PERSON"
+      },
+      {
+        "start": 68,
+        "end": 82,
+        "text": "Café de l'Ours",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 85,
+        "end": 91,
+        "text": "Morges",
+        "type": "CITY"
+      },
+      {
+        "start": 130,
+        "end": 139,
+        "text": "Fatoumata",
+        "type": "PERSON"
+      },
+      {
+        "start": 162,
+        "end": 171,
+        "text": "Fatoumata",
+        "type": "PERSON"
+      },
+      {
+        "start": 258,
+        "end": 265,
+        "text": "Aurélie",
+        "type": "PERSON"
+      },
+      {
+        "start": 267,
+        "end": 280,
+        "text": "Pilier Emploi",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 332,
+        "end": 341,
+        "text": "Fatoumata",
+        "type": "PERSON"
+      },
+      {
+        "start": 368,
+        "end": 375,
+        "text": "Yverdon",
+        "type": "CITY"
+      },
+      {
+        "start": 404,
+        "end": 411,
+        "text": "Aurélie",
+        "type": "PERSON"
+      },
+      {
+        "start": 413,
+        "end": 426,
+        "text": "Pilier Emploi",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,301 @@
+{
+  "name": "train-b-176-ch",
+  "description": "Rent still deducted after a driver left his company flat, replacement tenant rejected, letter, reply and note, Logistik, Mietschutz. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "Kerem Aksu\nOberdorfstrasse 4\n3053 Münchenbuchsee\n\nEinschreiben\nMoossee Transporte AG\nBuchhaltung\nMoosweg 2\n3053 Münchenbuchsee\n\nMünchenbuchsee, 9. November 2026\n\nFalscher Mietabzug Oktober 2026\n\nSehr geehrte Damen und Herren\n\nIch habe die Firmenwohnung an der Hofwilstrasse 18 auf Ende September 2026 gekündigt und am 30. September 2026 abgegeben. Herr Fritz Stämpfli hat die Wohnung abgenommen und die Schlüssel entgegengenommen.\n\nTrotzdem haben Sie mir mit dem Oktoberlohn wieder CHF 1'190.– Miete abgezogen. Ausserdem fehlt die Abrechnung des Mietzinsdepots von CHF 2'380.–.\n\nIch verlange die Rückzahlung der CHF 1'190.– und des Depots bis 23. November 2026.\n\nFreundliche Grüsse\nKerem Aksu",
+    "Herr Aksu\n\nGemäss Ziffer 4 des Mietvertrags ist eine Kündigung nur auf Ende März oder Ende September mit drei Monaten Frist möglich. Ihre Kündigung ist erst am 5. Juli 2026 bei uns eingegangen und gilt deshalb auf den 31. März 2027. Bis dahin schulden Sie die Miete. Das Depot wird nach Ende des Mietverhältnisses abgerechnet.\n\nFreundliche Grüsse\nSusanne Rüfli, Buchhaltung",
+    "Notiz MV Bern, 12.11.2026: Herr Aksu hat am 20.9.2026 schriftlich einen Nachmieter vorgeschlagen, seinen Kollegen Emir Bajramovic, ebenfalls Chauffeur der Firma, zahlungsfähig und bereit, sofort zu übernehmen. Die Firma hat ohne Begründung abgelehnt. Damit schuldet Herr Aksu ab 1. Oktober 2026 keine Miete mehr."
+  ],
+  "expected": [
+    {
+      "text": "Kerem Aksu",
+      "type": "PERSON"
+    },
+    {
+      "text": "Oberdorfstrasse 4",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "3053",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Münchenbuchsee",
+      "type": "CITY"
+    },
+    {
+      "text": "Moossee Transporte AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Moosweg 2",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "9. November 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Oktober 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Hofwilstrasse 18",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "September 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "30. September 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Fritz Stämpfli",
+      "type": "PERSON"
+    },
+    {
+      "text": "CHF 1'190.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 2'380.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "23. November 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Aksu",
+      "type": "PERSON"
+    },
+    {
+      "text": "5. Juli 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "31. März 2027",
+      "type": "DATE"
+    },
+    {
+      "text": "Susanne Rüfli",
+      "type": "PERSON"
+    },
+    {
+      "text": "MV Bern",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "12.11.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "20.9.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Emir Bajramovic",
+      "type": "PERSON"
+    },
+    {
+      "text": "1. Oktober 2026",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 10,
+        "text": "Kerem Aksu",
+        "type": "PERSON"
+      },
+      {
+        "start": 11,
+        "end": 28,
+        "text": "Oberdorfstrasse 4",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 29,
+        "end": 33,
+        "text": "3053",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 34,
+        "end": 48,
+        "text": "Münchenbuchsee",
+        "type": "CITY"
+      },
+      {
+        "start": 63,
+        "end": 84,
+        "text": "Moossee Transporte AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 97,
+        "end": 106,
+        "text": "Moosweg 2",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 107,
+        "end": 111,
+        "text": "3053",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 112,
+        "end": 126,
+        "text": "Münchenbuchsee",
+        "type": "CITY"
+      },
+      {
+        "start": 128,
+        "end": 142,
+        "text": "Münchenbuchsee",
+        "type": "CITY"
+      },
+      {
+        "start": 144,
+        "end": 160,
+        "text": "9. November 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 181,
+        "end": 193,
+        "text": "Oktober 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 260,
+        "end": 276,
+        "text": "Hofwilstrasse 18",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 286,
+        "end": 300,
+        "text": "September 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 318,
+        "end": 336,
+        "text": "30. September 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 353,
+        "end": 367,
+        "text": "Fritz Stämpfli",
+        "type": "PERSON"
+      },
+      {
+        "start": 482,
+        "end": 493,
+        "text": "CHF 1'190.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 565,
+        "end": 576,
+        "text": "CHF 2'380.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 612,
+        "end": 623,
+        "text": "CHF 1'190.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 643,
+        "end": 660,
+        "text": "23. November 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 682,
+        "end": 692,
+        "text": "Kerem Aksu",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 5,
+        "end": 9,
+        "text": "Aksu",
+        "type": "PERSON"
+      },
+      {
+        "start": 160,
+        "end": 172,
+        "text": "5. Juli 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 218,
+        "end": 231,
+        "text": "31. März 2027",
+        "type": "DATE"
+      },
+      {
+        "start": 347,
+        "end": 360,
+        "text": "Susanne Rüfli",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 6,
+        "end": 13,
+        "text": "MV Bern",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 15,
+        "end": 25,
+        "text": "12.11.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 32,
+        "end": 36,
+        "text": "Aksu",
+        "type": "PERSON"
+      },
+      {
+        "start": 44,
+        "end": 53,
+        "text": "20.9.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 114,
+        "end": 129,
+        "text": "Emir Bajramovic",
+        "type": "PERSON"
+      },
+      {
+        "start": 271,
+        "end": 275,
+        "text": "Aksu",
+        "type": "PERSON"
+      },
+      {
+        "start": 279,
+        "end": 294,
+        "text": "1. Oktober 2026",
+        "type": "DATE"
+      }
+    ]
+  ]
+}

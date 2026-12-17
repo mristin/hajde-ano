@@ -1,0 +1,93 @@
+{
+  "name": "train-c-125",
+  "description": "Pastry chef's work reference names a lower job title, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "Frau Marina Castillo Duarte, spanische Konditorin, war vom 1.5.2023 bis 31.8.2025 bei der Pasticceria Lago Ceresio SA in Lugano angestellt. Im Arbeitszeugnis steht „aiuto cucina“ statt „pasticciera“; der Gerente, signor Fabio Gianoli, weigert sich, das zu ändern. Sie braucht das korrekte Zeugnis für ihre Bewerbung in Zürich."
+  ],
+  "expected": [
+    {
+      "text": "Marina Castillo Duarte",
+      "type": "PERSON"
+    },
+    {
+      "text": "spanische",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "1.5.2023",
+      "type": "DATE"
+    },
+    {
+      "text": "31.8.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Pasticceria Lago Ceresio SA",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Lugano",
+      "type": "CITY"
+    },
+    {
+      "text": "Fabio Gianoli",
+      "type": "PERSON"
+    },
+    {
+      "text": "Zürich",
+      "type": "CITY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 5,
+        "end": 27,
+        "text": "Marina Castillo Duarte",
+        "type": "PERSON"
+      },
+      {
+        "start": 29,
+        "end": 38,
+        "text": "spanische",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 59,
+        "end": 67,
+        "text": "1.5.2023",
+        "type": "DATE"
+      },
+      {
+        "start": 72,
+        "end": 81,
+        "text": "31.8.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 90,
+        "end": 117,
+        "text": "Pasticceria Lago Ceresio SA",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 121,
+        "end": 127,
+        "text": "Lugano",
+        "type": "CITY"
+      },
+      {
+        "start": 220,
+        "end": 233,
+        "text": "Fabio Gianoli",
+        "type": "PERSON"
+      },
+      {
+        "start": 319,
+        "end": 325,
+        "text": "Zürich",
+        "type": "CITY"
+      }
+    ]
+  ]
+}

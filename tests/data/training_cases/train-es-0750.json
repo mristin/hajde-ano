@@ -1,0 +1,131 @@
+{
+  "name": "train-es-0750",
+  "description": "WhatsApp chat of a parcel scanner asking whether carpal tunnel syndrome is an occupational disease, Logistik, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "yhonier: buenas señora mercedes, el doctor me dijo q tengo tunel carpiano en las dos manos. todo el dia escaneo paquetes en Blitzpaket Ostschweiz en Gossau. eso es enfermedad del trabajo??\nMercedes Lanza (Unia Region Fürstenland): Hola Yhonier. Puede serlo, pero la Suva solo lo reconoce si el trabajo es la causa principal, más del 75 %. Pida al médico que haga la declaración y que escriba qué movimientos hace usted.\nyhonier: ok. y mientras el patron me tiene q pagar? estoy de baja desde el 2 de octubre\nMercedes Lanza (Unia Region Fürstenland): Sí, con certificado médico el patrón paga o paga el seguro de enfermedad. Venga el martes a las 17h a la Lämmlisbrunnenstrasse 41 y traiga el contrato."
+  ],
+  "expected": [
+    {
+      "text": "yhonier",
+      "type": "PERSON"
+    },
+    {
+      "text": "mercedes",
+      "type": "PERSON"
+    },
+    {
+      "text": "Blitzpaket Ostschweiz",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Gossau",
+      "type": "CITY"
+    },
+    {
+      "text": "Mercedes Lanza",
+      "type": "PERSON"
+    },
+    {
+      "text": "Unia Region Fürstenland",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Yhonier",
+      "type": "PERSON"
+    },
+    {
+      "text": "Suva",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "2 de octubre",
+      "type": "DATE"
+    },
+    {
+      "text": "Lämmlisbrunnenstrasse 41",
+      "type": "ADDRESS"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 7,
+        "text": "yhonier",
+        "type": "PERSON"
+      },
+      {
+        "start": 23,
+        "end": 31,
+        "text": "mercedes",
+        "type": "PERSON"
+      },
+      {
+        "start": 124,
+        "end": 145,
+        "text": "Blitzpaket Ostschweiz",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 149,
+        "end": 155,
+        "text": "Gossau",
+        "type": "CITY"
+      },
+      {
+        "start": 189,
+        "end": 203,
+        "text": "Mercedes Lanza",
+        "type": "PERSON"
+      },
+      {
+        "start": 205,
+        "end": 228,
+        "text": "Unia Region Fürstenland",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 236,
+        "end": 243,
+        "text": "Yhonier",
+        "type": "PERSON"
+      },
+      {
+        "start": 266,
+        "end": 270,
+        "text": "Suva",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 420,
+        "end": 427,
+        "text": "yhonier",
+        "type": "PERSON"
+      },
+      {
+        "start": 495,
+        "end": 507,
+        "text": "2 de octubre",
+        "type": "DATE"
+      },
+      {
+        "start": 508,
+        "end": 522,
+        "text": "Mercedes Lanza",
+        "type": "PERSON"
+      },
+      {
+        "start": 524,
+        "end": 547,
+        "text": "Unia Region Fürstenland",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 655,
+        "end": 679,
+        "text": "Lämmlisbrunnenstrasse 41",
+        "type": "ADDRESS"
+      }
+    ]
+  ]
+}

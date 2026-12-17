@@ -1,0 +1,117 @@
+{
+  "name": "train-en-0112",
+  "description": "Chat between two delivery drivers about fines for late tours, Logistik, imperfect English. Written by hand, all data is fictional.",
+  "documents": [
+    "sanjeewa: bro u got fine also?\nmalith: yes 50 chf because 3 customer not home\nsanjeewa: me 120. dispatcher patrick say its rule of Velocargo\nmalith: rule where? my contract nothing\nsanjeewa: i ask Mr Lüthi from unia tomorrow 10h in Olten\nmalith: take my payslip also pls"
+  ],
+  "expected": [
+    {
+      "text": "sanjeewa",
+      "type": "PERSON"
+    },
+    {
+      "text": "malith",
+      "type": "PERSON"
+    },
+    {
+      "text": "50 chf",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "patrick",
+      "type": "PERSON"
+    },
+    {
+      "text": "Velocargo",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Lüthi",
+      "type": "PERSON"
+    },
+    {
+      "text": "unia",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Olten",
+      "type": "CITY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 8,
+        "text": "sanjeewa",
+        "type": "PERSON"
+      },
+      {
+        "start": 31,
+        "end": 37,
+        "text": "malith",
+        "type": "PERSON"
+      },
+      {
+        "start": 43,
+        "end": 49,
+        "text": "50 chf",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 78,
+        "end": 86,
+        "text": "sanjeewa",
+        "type": "PERSON"
+      },
+      {
+        "start": 107,
+        "end": 114,
+        "text": "patrick",
+        "type": "PERSON"
+      },
+      {
+        "start": 131,
+        "end": 140,
+        "text": "Velocargo",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 141,
+        "end": 147,
+        "text": "malith",
+        "type": "PERSON"
+      },
+      {
+        "start": 181,
+        "end": 189,
+        "text": "sanjeewa",
+        "type": "PERSON"
+      },
+      {
+        "start": 200,
+        "end": 205,
+        "text": "Lüthi",
+        "type": "PERSON"
+      },
+      {
+        "start": 211,
+        "end": 215,
+        "text": "unia",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 232,
+        "end": 237,
+        "text": "Olten",
+        "type": "CITY"
+      },
+      {
+        "start": 238,
+        "end": 244,
+        "text": "malith",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

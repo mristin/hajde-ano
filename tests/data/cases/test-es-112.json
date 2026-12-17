@@ -1,0 +1,93 @@
+{
+  "name": "test-es-112",
+  "description": "Chat between two warehouse colleagues about a missing salary, Spanish with Swiss German words, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "Mayte: oye Rubén, te pagaron el Lohn de noviembre??\nRubén: nada tía, el Chef dice que la Buchhaltung está de vacaciones\nMayte: pues yo tengo la Miete el 1 y no tengo ni un franco\nRubén: hablé con la Gewerkschaft, dicen que mandemos carta a Lagerlogistik Seetal GmbH\nMayte: vale, mañana voy con Paquita al sindicato en Hochdorf\nRubén: avísame, yo también voy"
+  ],
+  "expected": [
+    {
+      "text": "Mayte",
+      "type": "PERSON"
+    },
+    {
+      "text": "Rubén",
+      "type": "PERSON"
+    },
+    {
+      "text": "Lagerlogistik Seetal GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Paquita",
+      "type": "PERSON"
+    },
+    {
+      "text": "Hochdorf",
+      "type": "CITY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 5,
+        "text": "Mayte",
+        "type": "PERSON"
+      },
+      {
+        "start": 11,
+        "end": 16,
+        "text": "Rubén",
+        "type": "PERSON"
+      },
+      {
+        "start": 52,
+        "end": 57,
+        "text": "Rubén",
+        "type": "PERSON"
+      },
+      {
+        "start": 120,
+        "end": 125,
+        "text": "Mayte",
+        "type": "PERSON"
+      },
+      {
+        "start": 179,
+        "end": 184,
+        "text": "Rubén",
+        "type": "PERSON"
+      },
+      {
+        "start": 240,
+        "end": 265,
+        "text": "Lagerlogistik Seetal GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 266,
+        "end": 271,
+        "text": "Mayte",
+        "type": "PERSON"
+      },
+      {
+        "start": 294,
+        "end": 301,
+        "text": "Paquita",
+        "type": "PERSON"
+      },
+      {
+        "start": 318,
+        "end": 326,
+        "text": "Hochdorf",
+        "type": "CITY"
+      },
+      {
+        "start": 327,
+        "end": 332,
+        "text": "Rubén",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

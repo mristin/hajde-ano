@@ -1,0 +1,53 @@
+{
+  "name": "test-es-017",
+  "description": "Very short WhatsApp from a waiter about tips withheld, Gastro, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "hola marta, el jefe del Fischerstube se queda con las propinas de la tarjeta, este mes como 480 chf. es legal?? – nico"
+  ],
+  "expected": [
+    {
+      "text": "marta",
+      "type": "PERSON"
+    },
+    {
+      "text": "Fischerstube",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "480 chf",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "nico",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 5,
+        "end": 10,
+        "text": "marta",
+        "type": "PERSON"
+      },
+      {
+        "start": 24,
+        "end": 36,
+        "text": "Fischerstube",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 92,
+        "end": 99,
+        "text": "480 chf",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 114,
+        "end": 118,
+        "text": "nico",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "name": "train-k-122",
+  "description": "Short SMS to the union secretary about a team leader spreading rumours, Reinigung. Written by hand, all data is fictional.",
+  "documents": [
+    "Grüezi Frau Baumli, hier Dilara Öztürk. Die Vorarbeiterin Ruth hat allen erzählt, ich hätte was mit dem Kunden im Bürohaus Wankdorf. Stimmt nicht! Jetzt redet niemand mehr mit mir. Darf ich am Mittwoch 18 Uhr vorbeikommen?"
+  ],
+  "expected": [
+    {
+      "text": "Baumli",
+      "type": "PERSON"
+    },
+    {
+      "text": "Dilara Öztürk",
+      "type": "PERSON"
+    },
+    {
+      "text": "Ruth",
+      "type": "PERSON"
+    },
+    {
+      "text": "Bürohaus Wankdorf",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 12,
+        "end": 18,
+        "text": "Baumli",
+        "type": "PERSON"
+      },
+      {
+        "start": 25,
+        "end": 38,
+        "text": "Dilara Öztürk",
+        "type": "PERSON"
+      },
+      {
+        "start": 58,
+        "end": 62,
+        "text": "Ruth",
+        "type": "PERSON"
+      },
+      {
+        "start": 114,
+        "end": 131,
+        "text": "Bürohaus Wankdorf",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

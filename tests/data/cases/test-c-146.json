@@ -1,0 +1,172 @@
+{
+  "name": "test-c-146",
+  "description": "Studio to be vacated five days after the end of a cleaning job without a valid notice, Reinigung, Crans-Montana, French. Written by hand, all data is fictional.",
+  "documents": [
+    "Recommandé\nMadame Yuliia Bondar\nChemin du Zier 4\n3963 Crans-Montana\n\nCrans-Montana, le 14 avril 2026\n\nMadame,\nSuite à la fin de votre contrat de travail au 30 avril 2026, nous vous informons que le studio que vous occupez doit être libéré et les clés rendues le 5 mai 2026 au plus tard.\nMontana Propreté SA\nOlivier Lagger, directeur",
+    "Réponse de Syna Valais à Mme Bondar, 17 avril 2026: Le studio fait l'objet d'un bail séparé, le loyer de CHF 850 étant retenu chaque mois sur votre salaire. Un congé doit être donné sur formule officielle et en respectant le délai légal; la lettre de Montana Propreté ne remplit pas ces conditions et le congé est nul. Vous pouvez rester dans le studio. Nous écrivons à M. Lagger."
+  ],
+  "expected": [
+    {
+      "text": "Yuliia Bondar",
+      "type": "PERSON"
+    },
+    {
+      "text": "Chemin du Zier 4",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "3963",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Crans-Montana",
+      "type": "CITY"
+    },
+    {
+      "text": "14 avril 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "30 avril 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "5 mai 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Montana Propreté SA",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Olivier Lagger",
+      "type": "PERSON"
+    },
+    {
+      "text": "Syna Valais",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Bondar",
+      "type": "PERSON"
+    },
+    {
+      "text": "17 avril 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 850",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Montana Propreté",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Lagger",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 18,
+        "end": 31,
+        "text": "Yuliia Bondar",
+        "type": "PERSON"
+      },
+      {
+        "start": 32,
+        "end": 48,
+        "text": "Chemin du Zier 4",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 49,
+        "end": 53,
+        "text": "3963",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 54,
+        "end": 67,
+        "text": "Crans-Montana",
+        "type": "CITY"
+      },
+      {
+        "start": 69,
+        "end": 82,
+        "text": "Crans-Montana",
+        "type": "CITY"
+      },
+      {
+        "start": 87,
+        "end": 100,
+        "text": "14 avril 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 156,
+        "end": 169,
+        "text": "30 avril 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 262,
+        "end": 272,
+        "text": "5 mai 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 287,
+        "end": 306,
+        "text": "Montana Propreté SA",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 307,
+        "end": 321,
+        "text": "Olivier Lagger",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 11,
+        "end": 22,
+        "text": "Syna Valais",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 29,
+        "end": 35,
+        "text": "Bondar",
+        "type": "PERSON"
+      },
+      {
+        "start": 37,
+        "end": 50,
+        "text": "17 avril 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 105,
+        "end": 112,
+        "text": "CHF 850",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 251,
+        "end": 267,
+        "text": "Montana Propreté",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 373,
+        "end": 379,
+        "text": "Lagger",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

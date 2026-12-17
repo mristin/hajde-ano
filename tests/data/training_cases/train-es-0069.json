@@ -1,0 +1,148 @@
+{
+  "name": "train-es-0069",
+  "description": "E-mail exchange between a cleaning agency and a household client about a cleaner's extra hours, private household, Reinigung, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "De: Teresa Villamarín <t.villamarin@limpiaclaro.ch>\nPara: familia.stockli@sunrise.ch\nFecha: 7 de octubre de 2025\n\nEstimados señores Stöckli:\n\nNuestra colaboradora, la Sra. Gladys Huanca, nos informa que en septiembre se quedó en su casa de Zollikerberg cuatro veces una hora más para cuidar del perro y planchar. Estas horas no estaban en el contrato de servicio con LimpiaClaro Servicios GmbH. Les facturaremos 4 horas a CHF 42.–, total CHF 168.–.\n\nSaludos,\nTeresa Villamarín, coordinación",
+    "Buenas tardes Sra. Villamarín,\n\nNosotros nunca pedimos que se quede más. Si Gladys quiere quedarse, es cosa suya. No pagaremos la factura.\n\nAtentamente\nfam. Stöckli"
+  ],
+  "expected": [
+    {
+      "text": "Teresa Villamarín",
+      "type": "PERSON"
+    },
+    {
+      "text": "t.villamarin@limpiaclaro.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "familia.stockli@sunrise.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "7 de octubre de 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Stöckli",
+      "type": "FAMILY"
+    },
+    {
+      "text": "Gladys Huanca",
+      "type": "PERSON"
+    },
+    {
+      "text": "Zollikerberg",
+      "type": "CITY"
+    },
+    {
+      "text": "LimpiaClaro Servicios GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "CHF 42.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 168.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Villamarín",
+      "type": "PERSON"
+    },
+    {
+      "text": "Gladys",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 4,
+        "end": 21,
+        "text": "Teresa Villamarín",
+        "type": "PERSON"
+      },
+      {
+        "start": 23,
+        "end": 50,
+        "text": "t.villamarin@limpiaclaro.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 58,
+        "end": 84,
+        "text": "familia.stockli@sunrise.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 92,
+        "end": 112,
+        "text": "7 de octubre de 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 132,
+        "end": 139,
+        "text": "Stöckli",
+        "type": "FAMILY"
+      },
+      {
+        "start": 172,
+        "end": 185,
+        "text": "Gladys Huanca",
+        "type": "PERSON"
+      },
+      {
+        "start": 240,
+        "end": 252,
+        "text": "Zollikerberg",
+        "type": "CITY"
+      },
+      {
+        "start": 367,
+        "end": 393,
+        "text": "LimpiaClaro Servicios GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 422,
+        "end": 430,
+        "text": "CHF 42.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 438,
+        "end": 447,
+        "text": "CHF 168.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 459,
+        "end": 476,
+        "text": "Teresa Villamarín",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 19,
+        "end": 29,
+        "text": "Villamarín",
+        "type": "PERSON"
+      },
+      {
+        "start": 76,
+        "end": 82,
+        "text": "Gladys",
+        "type": "PERSON"
+      },
+      {
+        "start": 157,
+        "end": 164,
+        "text": "Stöckli",
+        "type": "FAMILY"
+      }
+    ]
+  ]
+}

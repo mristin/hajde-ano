@@ -1,0 +1,133 @@
+{
+  "name": "train-a-137",
+  "description": "Restaurant closed overnight and owner unreachable, worker's own message, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "Guten Tag Unia\n\nMein Name ist Ravichandran Pathmanathan, ich arbeite als Koch in Restaurant Curry Corner Altstetten seit 2021. Am Montag 3. November ich komme zur Arbeit und Tür ist zu, Zettel «Wegen Umbau geschlossen». Aber nix Umbau, Küche ist leer, Geräte weg.\n\nChef Herr Suresh Pillai antwortet nicht Telefon. Lohn für Oktober ist nicht bezahlt, auch September nur halb (1500). Wir sind vier Leute, alle ohne Lohn: ich, Sasi, Nadesan und Frau Thurga.\n\nDie Firma heisst Spice Route Gastro GmbH, Adresse Badenerstrasse 512. Ich habe Vertrag und Lohnzettel.\n\nBitte was müssen wir machen? Wir haben Familie.\n\nRavichandran\n078 330 12 57"
+  ],
+  "expected": [
+    {
+      "text": "Unia",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Ravichandran Pathmanathan",
+      "type": "PERSON"
+    },
+    {
+      "text": "Curry Corner Altstetten",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "3. November",
+      "type": "DATE"
+    },
+    {
+      "text": "Suresh Pillai",
+      "type": "PERSON"
+    },
+    {
+      "text": "Sasi",
+      "type": "PERSON"
+    },
+    {
+      "text": "Nadesan",
+      "type": "PERSON"
+    },
+    {
+      "text": "Thurga",
+      "type": "PERSON"
+    },
+    {
+      "text": "Spice Route Gastro GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Badenerstrasse 512",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "Ravichandran",
+      "type": "PERSON"
+    },
+    {
+      "text": "078 330 12 57",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 10,
+        "end": 14,
+        "text": "Unia",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 30,
+        "end": 55,
+        "text": "Ravichandran Pathmanathan",
+        "type": "PERSON"
+      },
+      {
+        "start": 92,
+        "end": 115,
+        "text": "Curry Corner Altstetten",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 137,
+        "end": 148,
+        "text": "3. November",
+        "type": "DATE"
+      },
+      {
+        "start": 275,
+        "end": 288,
+        "text": "Suresh Pillai",
+        "type": "PERSON"
+      },
+      {
+        "start": 424,
+        "end": 428,
+        "text": "Sasi",
+        "type": "PERSON"
+      },
+      {
+        "start": 430,
+        "end": 437,
+        "text": "Nadesan",
+        "type": "PERSON"
+      },
+      {
+        "start": 447,
+        "end": 453,
+        "text": "Thurga",
+        "type": "PERSON"
+      },
+      {
+        "start": 473,
+        "end": 496,
+        "text": "Spice Route Gastro GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 506,
+        "end": 524,
+        "text": "Badenerstrasse 512",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 609,
+        "end": 621,
+        "text": "Ravichandran",
+        "type": "PERSON"
+      },
+      {
+        "start": 622,
+        "end": 635,
+        "text": "078 330 12 57",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

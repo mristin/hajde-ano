@@ -1,0 +1,197 @@
+{
+  "name": "train-f-149",
+  "description": "Unpaid wages at a closed Fribourg brasserie: worker SMS, insolvency office letter and counselling note, French, three documents, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "Mme Corthay, c'est Bilal. La Brasserie du Tilleul est fermée depuis lundi, cadenas sur la porte. Le patron Monsieur Overney répond plus. Il me doit août et septembre. Que faire???",
+    "Office des faillites de la Sarine\nFaillite de Tilleul Restauration Sàrl en liquidation, n° F-2025-0384\n\nMonsieur Bilal Ait Benali,\n\nNous accusons réception de votre production de créance du 20 octobre 2025 pour un montant de CHF 9'162.80. Votre créance de salaire sera colloquée en première classe. Pour l'indemnité en cas d'insolvabilité, veuillez vous adresser à la caisse de chômage.\n\nFribourg, le 28 octobre 2025",
+    "Note Corthay, 3.11.2025: demande ICI déposée à la Caisse publique de chômage du canton de Fribourg pour CHF 9'162.80 (salaires août–septembre + vacances). Bilal travaille déjà au Café des Arcades depuis le 1er novembre."
+  ],
+  "expected": [
+    {
+      "text": "Corthay",
+      "type": "PERSON"
+    },
+    {
+      "text": "Bilal",
+      "type": "PERSON"
+    },
+    {
+      "text": "Brasserie du Tilleul",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Overney",
+      "type": "PERSON"
+    },
+    {
+      "text": "Office des faillites de la Sarine",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "Tilleul Restauration Sàrl",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "F-2025-0384",
+      "type": "CASE_NUMBER"
+    },
+    {
+      "text": "Bilal Ait Benali",
+      "type": "PERSON"
+    },
+    {
+      "text": "20 octobre 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 9'162.80",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Fribourg",
+      "type": "CITY"
+    },
+    {
+      "text": "28 octobre 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "3.11.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Caisse publique de chômage du canton de Fribourg",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "Café des Arcades",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "1er novembre",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 4,
+        "end": 11,
+        "text": "Corthay",
+        "type": "PERSON"
+      },
+      {
+        "start": 19,
+        "end": 24,
+        "text": "Bilal",
+        "type": "PERSON"
+      },
+      {
+        "start": 29,
+        "end": 49,
+        "text": "Brasserie du Tilleul",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 116,
+        "end": 123,
+        "text": "Overney",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 0,
+        "end": 33,
+        "text": "Office des faillites de la Sarine",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 46,
+        "end": 71,
+        "text": "Tilleul Restauration Sàrl",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 91,
+        "end": 102,
+        "text": "F-2025-0384",
+        "type": "CASE_NUMBER"
+      },
+      {
+        "start": 113,
+        "end": 129,
+        "text": "Bilal Ait Benali",
+        "type": "PERSON"
+      },
+      {
+        "start": 190,
+        "end": 205,
+        "text": "20 octobre 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 225,
+        "end": 237,
+        "text": "CHF 9'162.80",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 388,
+        "end": 396,
+        "text": "Fribourg",
+        "type": "CITY"
+      },
+      {
+        "start": 401,
+        "end": 416,
+        "text": "28 octobre 2025",
+        "type": "DATE"
+      }
+    ],
+    [
+      {
+        "start": 5,
+        "end": 12,
+        "text": "Corthay",
+        "type": "PERSON"
+      },
+      {
+        "start": 14,
+        "end": 23,
+        "text": "3.11.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 50,
+        "end": 98,
+        "text": "Caisse publique de chômage du canton de Fribourg",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 104,
+        "end": 116,
+        "text": "CHF 9'162.80",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 155,
+        "end": 160,
+        "text": "Bilal",
+        "type": "PERSON"
+      },
+      {
+        "start": 179,
+        "end": 195,
+        "text": "Café des Arcades",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 206,
+        "end": 218,
+        "text": "1er novembre",
+        "type": "DATE"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,159 @@
+{
+  "name": "test-es-052",
+  "description": "WhatsApp chat about missing Sunday surcharge, cleaner and supervisor, Reinigung, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "[03.11.2024, 08:12] Yeison: buenos dias don Ramiro, en la nomina de octubre no esta el suplemento del domingo, trabaje 3 domingos en el hospital\n[03.11.2024, 08:40] Ramiro Pfister: Hola Yeison. El domingo no lleva suplemento si lo pides tú\n[03.11.2024, 08:43] Yeison: yo no pedi nada!! me pusieron en el plan, la Frau Rüegsegger me mando el plan por mail\n[03.11.2024, 09:05] Ramiro Pfister: Lo miro con la oficina. Pero no prometo\n[03.11.2024, 09:06] Yeison: son como 180 francos, para mi es mucho\n[05.11.2024, 17:30] Yeison: hola? alguna respuesta?\n[05.11.2024, 17:52] Ramiro Pfister: La oficina de Kristallrein Gebäudepflege GmbH dice que se paga con la nómina de noviembre"
+  ],
+  "expected": [
+    {
+      "text": "03.11.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Yeison",
+      "type": "PERSON"
+    },
+    {
+      "text": "Ramiro",
+      "type": "PERSON"
+    },
+    {
+      "text": "Ramiro Pfister",
+      "type": "PERSON"
+    },
+    {
+      "text": "Rüegsegger",
+      "type": "PERSON"
+    },
+    {
+      "text": "180 francos",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "05.11.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Kristallrein Gebäudepflege GmbH",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 1,
+        "end": 11,
+        "text": "03.11.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 20,
+        "end": 26,
+        "text": "Yeison",
+        "type": "PERSON"
+      },
+      {
+        "start": 44,
+        "end": 50,
+        "text": "Ramiro",
+        "type": "PERSON"
+      },
+      {
+        "start": 146,
+        "end": 156,
+        "text": "03.11.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 165,
+        "end": 179,
+        "text": "Ramiro Pfister",
+        "type": "PERSON"
+      },
+      {
+        "start": 186,
+        "end": 192,
+        "text": "Yeison",
+        "type": "PERSON"
+      },
+      {
+        "start": 241,
+        "end": 251,
+        "text": "03.11.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 260,
+        "end": 266,
+        "text": "Yeison",
+        "type": "PERSON"
+      },
+      {
+        "start": 318,
+        "end": 328,
+        "text": "Rüegsegger",
+        "type": "PERSON"
+      },
+      {
+        "start": 356,
+        "end": 366,
+        "text": "03.11.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 375,
+        "end": 389,
+        "text": "Ramiro Pfister",
+        "type": "PERSON"
+      },
+      {
+        "start": 432,
+        "end": 442,
+        "text": "03.11.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 451,
+        "end": 457,
+        "text": "Yeison",
+        "type": "PERSON"
+      },
+      {
+        "start": 468,
+        "end": 479,
+        "text": "180 francos",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 499,
+        "end": 509,
+        "text": "05.11.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 518,
+        "end": 524,
+        "text": "Yeison",
+        "type": "PERSON"
+      },
+      {
+        "start": 551,
+        "end": 561,
+        "text": "05.11.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 570,
+        "end": 584,
+        "text": "Ramiro Pfister",
+        "type": "PERSON"
+      },
+      {
+        "start": 600,
+        "end": 631,
+        "text": "Kristallrein Gebäudepflege GmbH",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

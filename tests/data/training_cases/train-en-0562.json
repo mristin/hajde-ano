@@ -1,0 +1,75 @@
+{
+  "name": "train-en-0562",
+  "description": "Short chat between two hospital cleaners about a new shift plan, English. Written by hand, all data is fictional.",
+  "documents": [
+    "Marites: did u see the new plan? they put me 6 days in a row at Hirslanden Klinik Birshof\nNenita: yes same for me. Faustina from the office said is because of the holidays\nMarites: but my contract max 5 days. i will ask Mr Huwyler on monday\nNenita: ok tell me what he say"
+  ],
+  "expected": [
+    {
+      "text": "Marites",
+      "type": "PERSON"
+    },
+    {
+      "text": "Hirslanden Klinik Birshof",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Nenita",
+      "type": "PERSON"
+    },
+    {
+      "text": "Faustina",
+      "type": "PERSON"
+    },
+    {
+      "text": "Huwyler",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 7,
+        "text": "Marites",
+        "type": "PERSON"
+      },
+      {
+        "start": 64,
+        "end": 89,
+        "text": "Hirslanden Klinik Birshof",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 90,
+        "end": 96,
+        "text": "Nenita",
+        "type": "PERSON"
+      },
+      {
+        "start": 115,
+        "end": 123,
+        "text": "Faustina",
+        "type": "PERSON"
+      },
+      {
+        "start": 172,
+        "end": 179,
+        "text": "Marites",
+        "type": "PERSON"
+      },
+      {
+        "start": 223,
+        "end": 230,
+        "text": "Huwyler",
+        "type": "PERSON"
+      },
+      {
+        "start": 241,
+        "end": 247,
+        "text": "Nenita",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

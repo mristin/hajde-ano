@@ -1,0 +1,208 @@
+{
+  "name": "test-d-101",
+  "description": "Material and damage deductions from a cleaner's wage, internal e-mail with genitive and misspelled name plus worker's message, Reinigung, Langenthal. Written by hand, all data is fictional.",
+  "documents": [
+    "Von: Nadia\nAn: Beat\nBetreff: Fall Mbaye\n\nHoi Beat\nKannst du dir bis Freitag Mbayes Lohnabrechnungen anschauen? Ich habe sie eingescannt (Juni bis Oktober 2026). Es geht um Khady Mbaye (Senegal), seit fünf Jahren Reinigerin bei der Wolf Gebäudepflege AG in Langenthal. Die Firma zieht ihr jeden Monat ‚Material‘ ab, mal Fr. 35, mal Fr. 60, und im September plötzlich Fr. 210.– für einen kaputten Staubsauger. Herr Wolf behauptet am Telefon, sie habe ihn ‚mutwillig‘ beschädigt. Ihr Name steht auf den Abrechnungen übrigens falsch als ‚Mbaie‘.\nGruss Nadia",
+    "Bonjour madame nadia, je suis Khady de Wolf nettoyage. le aspirateur était déjà cassé quand je l'ai pris, ma collègue Ndèye a vu. merci beaucoup"
+  ],
+  "expected": [
+    {
+      "text": "Nadia",
+      "type": "PERSON"
+    },
+    {
+      "text": "Beat",
+      "type": "PERSON"
+    },
+    {
+      "text": "Mbaye",
+      "type": "PERSON"
+    },
+    {
+      "text": "Mbayes",
+      "type": "PERSON"
+    },
+    {
+      "text": "Oktober 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Khady Mbaye",
+      "type": "PERSON"
+    },
+    {
+      "text": "Senegal",
+      "type": "COUNTRY"
+    },
+    {
+      "text": "Wolf Gebäudepflege AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Langenthal",
+      "type": "CITY"
+    },
+    {
+      "text": "Fr. 35",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Fr. 60",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Fr. 210.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Wolf",
+      "type": "PERSON"
+    },
+    {
+      "text": "Mbaie",
+      "type": "PERSON"
+    },
+    {
+      "text": "nadia",
+      "type": "PERSON"
+    },
+    {
+      "text": "Khady",
+      "type": "PERSON"
+    },
+    {
+      "text": "Wolf nettoyage",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Ndèye",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 5,
+        "end": 10,
+        "text": "Nadia",
+        "type": "PERSON"
+      },
+      {
+        "start": 15,
+        "end": 19,
+        "text": "Beat",
+        "type": "PERSON"
+      },
+      {
+        "start": 34,
+        "end": 39,
+        "text": "Mbaye",
+        "type": "PERSON"
+      },
+      {
+        "start": 45,
+        "end": 49,
+        "text": "Beat",
+        "type": "PERSON"
+      },
+      {
+        "start": 76,
+        "end": 82,
+        "text": "Mbayes",
+        "type": "PERSON"
+      },
+      {
+        "start": 146,
+        "end": 158,
+        "text": "Oktober 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 172,
+        "end": 183,
+        "text": "Khady Mbaye",
+        "type": "PERSON"
+      },
+      {
+        "start": 185,
+        "end": 192,
+        "text": "Senegal",
+        "type": "COUNTRY"
+      },
+      {
+        "start": 231,
+        "end": 252,
+        "text": "Wolf Gebäudepflege AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 256,
+        "end": 266,
+        "text": "Langenthal",
+        "type": "CITY"
+      },
+      {
+        "start": 319,
+        "end": 325,
+        "text": "Fr. 35",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 331,
+        "end": 337,
+        "text": "Fr. 60",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 366,
+        "end": 375,
+        "text": "Fr. 210.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 413,
+        "end": 417,
+        "text": "Wolf",
+        "type": "PERSON"
+      },
+      {
+        "start": 534,
+        "end": 539,
+        "text": "Mbaie",
+        "type": "PERSON"
+      },
+      {
+        "start": 548,
+        "end": 553,
+        "text": "Nadia",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 15,
+        "end": 20,
+        "text": "nadia",
+        "type": "PERSON"
+      },
+      {
+        "start": 30,
+        "end": 35,
+        "text": "Khady",
+        "type": "PERSON"
+      },
+      {
+        "start": 39,
+        "end": 53,
+        "text": "Wolf nettoyage",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 118,
+        "end": 123,
+        "text": "Ndèye",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

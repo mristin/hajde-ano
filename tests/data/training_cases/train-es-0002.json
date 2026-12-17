@@ -1,0 +1,149 @@
+{
+  "name": "train-es-0002",
+  "description": "WhatsApp chat between two waitresses about missing salary, Gastro, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "[03/02/25 22:41] Yessenia: oye te pagaron ya el sueldo de enero??\n[03/02/25 22:43] Karol Benítez: nada amiga 😡 el jefe dice q el banco tiene problemas\n[03/02/25 22:43] Yessenia: a mi tampoco, ya van 2 meses q pagan tarde\n[03/02/25 22:45] Karol Benítez: Reto dijo q el viernes seguro, pero lo mismo dijo en diciembre\n[03/02/25 22:46] Yessenia: yo debo pagar el alquiler 1350 francos el 5 y no tengo nada\n[03/02/25 22:48] Karol Benítez: vamos juntas a la Unia en Aarau? mi prima fue y le ayudaron\n[03/02/25 22:48] Yessenia: si dale, el lunes despues del turno"
+  ],
+  "expected": [
+    {
+      "text": "03/02/25",
+      "type": "DATE"
+    },
+    {
+      "text": "Yessenia",
+      "type": "PERSON"
+    },
+    {
+      "text": "Karol Benítez",
+      "type": "PERSON"
+    },
+    {
+      "text": "Reto",
+      "type": "PERSON"
+    },
+    {
+      "text": "1350 francos",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Unia",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Aarau",
+      "type": "CITY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 1,
+        "end": 9,
+        "text": "03/02/25",
+        "type": "DATE"
+      },
+      {
+        "start": 17,
+        "end": 25,
+        "text": "Yessenia",
+        "type": "PERSON"
+      },
+      {
+        "start": 67,
+        "end": 75,
+        "text": "03/02/25",
+        "type": "DATE"
+      },
+      {
+        "start": 83,
+        "end": 96,
+        "text": "Karol Benítez",
+        "type": "PERSON"
+      },
+      {
+        "start": 152,
+        "end": 160,
+        "text": "03/02/25",
+        "type": "DATE"
+      },
+      {
+        "start": 168,
+        "end": 176,
+        "text": "Yessenia",
+        "type": "PERSON"
+      },
+      {
+        "start": 222,
+        "end": 230,
+        "text": "03/02/25",
+        "type": "DATE"
+      },
+      {
+        "start": 238,
+        "end": 251,
+        "text": "Karol Benítez",
+        "type": "PERSON"
+      },
+      {
+        "start": 253,
+        "end": 257,
+        "text": "Reto",
+        "type": "PERSON"
+      },
+      {
+        "start": 317,
+        "end": 325,
+        "text": "03/02/25",
+        "type": "DATE"
+      },
+      {
+        "start": 333,
+        "end": 341,
+        "text": "Yessenia",
+        "type": "PERSON"
+      },
+      {
+        "start": 369,
+        "end": 381,
+        "text": "1350 francos",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 404,
+        "end": 412,
+        "text": "03/02/25",
+        "type": "DATE"
+      },
+      {
+        "start": 420,
+        "end": 433,
+        "text": "Karol Benítez",
+        "type": "PERSON"
+      },
+      {
+        "start": 453,
+        "end": 457,
+        "text": "Unia",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 461,
+        "end": 466,
+        "text": "Aarau",
+        "type": "CITY"
+      },
+      {
+        "start": 496,
+        "end": 504,
+        "text": "03/02/25",
+        "type": "DATE"
+      },
+      {
+        "start": 512,
+        "end": 520,
+        "text": "Yessenia",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,161 @@
+{
+  "name": "train-es-0490",
+  "description": "WhatsApp chat about hiding a withdrawn debt collection from the register extract, waitress, Gastro, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "[03/02/25 18:04] Nataly: Hola Sra. Gisela, la gerencia del piso en Emmenbrücke me pide el Betreibungsauszug y ahí sale la Betreibung de mi exjefe del Café Seetal\n[03/02/25 18:20] Gisela Imfeld: Hola Nataly. ¿Es la de CHF 980.– de la que nunca se supo más?\n[03/02/25 18:22] Nataly: si esa, la del 2023, el n° 2023-118450\n[03/02/25 18:31] Gisela Imfeld: Como hiciste oposición y él no siguió, puedes pedir a la Betreibungsamt Emmen que no la muestre a terceros. Te mando el formulario, cuesta poco.\n[03/02/25 18:33] Nataly: gracias!!! mi correo es nataly.r.guevara@gmail.com"
+  ],
+  "expected": [
+    {
+      "text": "03/02/25",
+      "type": "DATE"
+    },
+    {
+      "text": "Nataly",
+      "type": "PERSON"
+    },
+    {
+      "text": "Gisela",
+      "type": "PERSON"
+    },
+    {
+      "text": "Emmenbrücke",
+      "type": "CITY"
+    },
+    {
+      "text": "Café Seetal",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Gisela Imfeld",
+      "type": "PERSON"
+    },
+    {
+      "text": "CHF 980.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "2023-118450",
+      "type": "DEBT_COLLECTION_REF"
+    },
+    {
+      "text": "Betreibungsamt Emmen",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "nataly.r.guevara@gmail.com",
+      "type": "EMAIL"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 1,
+        "end": 9,
+        "text": "03/02/25",
+        "type": "DATE"
+      },
+      {
+        "start": 17,
+        "end": 23,
+        "text": "Nataly",
+        "type": "PERSON"
+      },
+      {
+        "start": 35,
+        "end": 41,
+        "text": "Gisela",
+        "type": "PERSON"
+      },
+      {
+        "start": 67,
+        "end": 78,
+        "text": "Emmenbrücke",
+        "type": "CITY"
+      },
+      {
+        "start": 150,
+        "end": 161,
+        "text": "Café Seetal",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 163,
+        "end": 171,
+        "text": "03/02/25",
+        "type": "DATE"
+      },
+      {
+        "start": 179,
+        "end": 192,
+        "text": "Gisela Imfeld",
+        "type": "PERSON"
+      },
+      {
+        "start": 199,
+        "end": 205,
+        "text": "Nataly",
+        "type": "PERSON"
+      },
+      {
+        "start": 217,
+        "end": 226,
+        "text": "CHF 980.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 257,
+        "end": 265,
+        "text": "03/02/25",
+        "type": "DATE"
+      },
+      {
+        "start": 273,
+        "end": 279,
+        "text": "Nataly",
+        "type": "PERSON"
+      },
+      {
+        "start": 308,
+        "end": 319,
+        "text": "2023-118450",
+        "type": "DEBT_COLLECTION_REF"
+      },
+      {
+        "start": 321,
+        "end": 329,
+        "text": "03/02/25",
+        "type": "DATE"
+      },
+      {
+        "start": 337,
+        "end": 350,
+        "text": "Gisela Imfeld",
+        "type": "PERSON"
+      },
+      {
+        "start": 409,
+        "end": 429,
+        "text": "Betreibungsamt Emmen",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 498,
+        "end": 506,
+        "text": "03/02/25",
+        "type": "DATE"
+      },
+      {
+        "start": 514,
+        "end": 520,
+        "text": "Nataly",
+        "type": "PERSON"
+      },
+      {
+        "start": 546,
+        "end": 572,
+        "text": "nataly.r.guevara@gmail.com",
+        "type": "EMAIL"
+      }
+    ]
+  ]
+}

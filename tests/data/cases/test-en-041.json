@@ -1,0 +1,69 @@
+{
+  "name": "test-en-041",
+  "description": "SMS exchange between a Filipino housekeeper and a hotel manager about unpaid overtime, Gastro, English. Written by hand, all data is fictional.",
+  "documents": [
+    "Hi sir Röthlisberger, good morning. My payslip November no overtime again. I did 31 hours extra, I have the list. Pls check. Rowena\n\n— Rowena, overtime is paid only if I approve it before. You did not ask. Sorry. R.\n\n— But sir the housekeeping manager Ms Odermatt told us stay until all rooms finish. Every day 2 group arrivals. I can send you the photos of the roster from 4.11. to 29.11.\n\n— Send them to hr@alpenrose-engelberg.ch, I will look."
+  ],
+  "expected": [
+    {
+      "text": "Röthlisberger",
+      "type": "PERSON"
+    },
+    {
+      "text": "Rowena",
+      "type": "PERSON"
+    },
+    {
+      "text": "Odermatt",
+      "type": "PERSON"
+    },
+    {
+      "text": "4.11. to 29.11.",
+      "type": "DATE"
+    },
+    {
+      "text": "hr@alpenrose-engelberg.ch",
+      "type": "EMAIL"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 7,
+        "end": 20,
+        "text": "Röthlisberger",
+        "type": "PERSON"
+      },
+      {
+        "start": 125,
+        "end": 131,
+        "text": "Rowena",
+        "type": "PERSON"
+      },
+      {
+        "start": 135,
+        "end": 141,
+        "text": "Rowena",
+        "type": "PERSON"
+      },
+      {
+        "start": 255,
+        "end": 263,
+        "text": "Odermatt",
+        "type": "PERSON"
+      },
+      {
+        "start": 374,
+        "end": 389,
+        "text": "4.11. to 29.11.",
+        "type": "DATE"
+      },
+      {
+        "start": 406,
+        "end": 431,
+        "text": "hr@alpenrose-engelberg.ch",
+        "type": "EMAIL"
+      }
+    ]
+  ]
+}

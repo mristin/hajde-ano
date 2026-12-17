@@ -1,0 +1,83 @@
+{
+  "name": "test-en-443",
+  "description": "Short English e-mail, worker asks for confirmation for unemployment fund from staffing agency. Written by hand, all data is fictional.",
+  "documents": [
+    "Subject: Arbeitgeberbescheinigung please\n\nDear Mr Odermatt,\n\nthe unemployment office (RAV Stans) needs the employer confirmation form from Uniqa Temp Innerschweiz AG for my assignments in 2025. Can you please fill it and send it to me or directly to the Arbeitslosenkasse Nidwalden? My personnel number is 41-0937.\n\nMany thanks,\nOyelaran Bisi Adebanjo\n+41 79 266 05 12"
+  ],
+  "expected": [
+    {
+      "text": "Odermatt",
+      "type": "PERSON"
+    },
+    {
+      "text": "RAV Stans",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "Uniqa Temp Innerschweiz AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Arbeitslosenkasse Nidwalden",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "41-0937",
+      "type": "CUSTOMER_NUMBER"
+    },
+    {
+      "text": "Oyelaran Bisi Adebanjo",
+      "type": "PERSON"
+    },
+    {
+      "text": "+41 79 266 05 12",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 50,
+        "end": 58,
+        "text": "Odermatt",
+        "type": "PERSON"
+      },
+      {
+        "start": 86,
+        "end": 95,
+        "text": "RAV Stans",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 139,
+        "end": 165,
+        "text": "Uniqa Temp Innerschweiz AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 254,
+        "end": 281,
+        "text": "Arbeitslosenkasse Nidwalden",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 306,
+        "end": 313,
+        "text": "41-0937",
+        "type": "CUSTOMER_NUMBER"
+      },
+      {
+        "start": 329,
+        "end": 351,
+        "text": "Oyelaran Bisi Adebanjo",
+        "type": "PERSON"
+      },
+      {
+        "start": 352,
+        "end": 368,
+        "text": "+41 79 266 05 12",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

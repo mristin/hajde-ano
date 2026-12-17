@@ -1,0 +1,152 @@
+{
+  "name": "train-i-032",
+  "description": "Employer email blaming cleaner for mould in company flat, plus tenant's handwritten reply, Reinigung. Written by hand, all data is fictional.",
+  "documents": [
+    "Von: verwaltung@reinform-wil.ch\nAn: m.nascimento88@gmail.com\nDatum: 15. Januar 2026\nBetreff: Schimmel Wohnung\n\nFrau Nascimento\n\nUnser Hauswart hat bei der Kontrolle festgestellt, dass Sie zu wenig lüften. Der Schimmel ist Ihre Schuld. Wir werden die Sanierungskosten von ca. CHF 2'300.– in Raten von CHF 200.– vom Lohn abziehen.\n\nFreundliche Grüsse\nSandro Ammann, Reinform Wil GmbH",
+    "Herr Ammann, ich lüfte jeden Tag 3 mal, das Fenster im Bad ist kaputt seit ich eingezogen bin am 1.10.2024, ich habe es gemeldet. Ich bin nicht einverstanden mit Abzug. Ich gehe mit allen Papiere zum Mieterverband in Wil.\nMariana Nascimento, Toggenburgerstrasse 66, Wil"
+  ],
+  "expected": [
+    {
+      "text": "verwaltung@reinform-wil.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "m.nascimento88@gmail.com",
+      "type": "EMAIL"
+    },
+    {
+      "text": "15. Januar 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Nascimento",
+      "type": "PERSON"
+    },
+    {
+      "text": "CHF 2'300.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 200.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Sandro Ammann",
+      "type": "PERSON"
+    },
+    {
+      "text": "Reinform Wil GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Ammann",
+      "type": "PERSON"
+    },
+    {
+      "text": "1.10.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Wil",
+      "type": "CITY"
+    },
+    {
+      "text": "Mariana Nascimento",
+      "type": "PERSON"
+    },
+    {
+      "text": "Toggenburgerstrasse 66",
+      "type": "ADDRESS"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 5,
+        "end": 31,
+        "text": "verwaltung@reinform-wil.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 36,
+        "end": 60,
+        "text": "m.nascimento88@gmail.com",
+        "type": "EMAIL"
+      },
+      {
+        "start": 68,
+        "end": 83,
+        "text": "15. Januar 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 116,
+        "end": 126,
+        "text": "Nascimento",
+        "type": "PERSON"
+      },
+      {
+        "start": 275,
+        "end": 286,
+        "text": "CHF 2'300.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 300,
+        "end": 309,
+        "text": "CHF 200.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 349,
+        "end": 362,
+        "text": "Sandro Ammann",
+        "type": "PERSON"
+      },
+      {
+        "start": 364,
+        "end": 381,
+        "text": "Reinform Wil GmbH",
+        "type": "ORGANIZATION"
+      }
+    ],
+    [
+      {
+        "start": 5,
+        "end": 11,
+        "text": "Ammann",
+        "type": "PERSON"
+      },
+      {
+        "start": 97,
+        "end": 106,
+        "text": "1.10.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 217,
+        "end": 220,
+        "text": "Wil",
+        "type": "CITY"
+      },
+      {
+        "start": 222,
+        "end": 240,
+        "text": "Mariana Nascimento",
+        "type": "PERSON"
+      },
+      {
+        "start": 242,
+        "end": 264,
+        "text": "Toggenburgerstrasse 66",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 266,
+        "end": 269,
+        "text": "Wil",
+        "type": "CITY"
+      }
+    ]
+  ]
+}

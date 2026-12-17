@@ -1,0 +1,149 @@
+{
+  "name": "test-es-452",
+  "description": "WhatsApp chat about a conciliation hearing date for unpaid overtime, logistics, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "[09:12] Wilmer: buenos dias señora Rosa, me llego la carta de la Schlichtungsbehörde, dice audiencia el 3 de diciembre a las 14:00\n[09:15] Rosa Etxeberria (Unia): Hola Wilmer. Perfecto, yo te acompaño. Es en la Friedensrichteramt de Dietikon, Bremgartnerstrasse 22?\n[09:16] Wilmer: si esa misma\n[09:17] Wilmer: y el jefe de Limmatfracht Logistik AG tambien va??\n[09:20] Rosa Etxeberria (Unia): Tiene que ir, sí. Trae todas tus hojas de horas, sobre todo las de septiembre. Reclamamos 186 horas extra, unos CHF 5'200.\n[09:21] Wilmer: ok gracias, nos vemos en la estacion a las 13:30"
+  ],
+  "expected": [
+    {
+      "text": "Wilmer",
+      "type": "PERSON"
+    },
+    {
+      "text": "Rosa",
+      "type": "PERSON"
+    },
+    {
+      "text": "Schlichtungsbehörde",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "3 de diciembre",
+      "type": "DATE"
+    },
+    {
+      "text": "Rosa Etxeberria",
+      "type": "PERSON"
+    },
+    {
+      "text": "Unia",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Friedensrichteramt de Dietikon",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "Bremgartnerstrasse 22",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "Limmatfracht Logistik AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "CHF 5'200",
+      "type": "AMOUNT"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 8,
+        "end": 14,
+        "text": "Wilmer",
+        "type": "PERSON"
+      },
+      {
+        "start": 35,
+        "end": 39,
+        "text": "Rosa",
+        "type": "PERSON"
+      },
+      {
+        "start": 65,
+        "end": 84,
+        "text": "Schlichtungsbehörde",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 104,
+        "end": 118,
+        "text": "3 de diciembre",
+        "type": "DATE"
+      },
+      {
+        "start": 139,
+        "end": 154,
+        "text": "Rosa Etxeberria",
+        "type": "PERSON"
+      },
+      {
+        "start": 156,
+        "end": 160,
+        "text": "Unia",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 168,
+        "end": 174,
+        "text": "Wilmer",
+        "type": "PERSON"
+      },
+      {
+        "start": 211,
+        "end": 241,
+        "text": "Friedensrichteramt de Dietikon",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 243,
+        "end": 264,
+        "text": "Bremgartnerstrasse 22",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 274,
+        "end": 280,
+        "text": "Wilmer",
+        "type": "PERSON"
+      },
+      {
+        "start": 303,
+        "end": 309,
+        "text": "Wilmer",
+        "type": "PERSON"
+      },
+      {
+        "start": 324,
+        "end": 348,
+        "text": "Limmatfracht Logistik AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 370,
+        "end": 385,
+        "text": "Rosa Etxeberria",
+        "type": "PERSON"
+      },
+      {
+        "start": 387,
+        "end": 391,
+        "text": "Unia",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 506,
+        "end": 515,
+        "text": "CHF 5'200",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 525,
+        "end": 531,
+        "text": "Wilmer",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

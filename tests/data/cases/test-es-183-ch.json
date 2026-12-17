@@ -1,0 +1,178 @@
+{
+  "name": "test-es-183-ch",
+  "description": "Translated lawyer letter threatening eviction from a company flat and a counsellor's note, Reinigung, Spanish. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "Traducción – carta del Rechtsanwalt Dr. Gallus Brändle, Oberer Graben 22, 9000 St. Gallen, del 25.11.2024\n\nSra. Leidy Johana Canas Rios\nRorschacher Strasse 155\n9000 St. Gallen\n\nMi mandante, Reinex Gebäudepflege AG, le rescindió el alquiler para el 31.10.2024. Usted sigue ocupando la vivienda sin derecho. La invito a desalojarla hasta el 6.12.2024. De lo contrario solicitaré sin más aviso el desalojo en procedimiento sumario ante el Kreisgericht St. Gallen. Además le reclamo una indemnización por ocupación de CHF 1'180.– por mes.",
+    "Nota Sra. Meli, 27.11.2024: Leidy nunca recibió la rescisión (no fue enviada por correo certificado). Pedir copia de la notificación y el comprobante de envío. Si no hay comprobante, la rescisión no es válida."
+  ],
+  "expected": [
+    {
+      "text": "Gallus Brändle",
+      "type": "PERSON"
+    },
+    {
+      "text": "Oberer Graben 22",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "9000",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "St. Gallen",
+      "type": "CITY"
+    },
+    {
+      "text": "25.11.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Leidy Johana Canas Rios",
+      "type": "PERSON"
+    },
+    {
+      "text": "Rorschacher Strasse 155",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "Reinex Gebäudepflege AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "31.10.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "6.12.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Kreisgericht St. Gallen",
+      "type": "COURT"
+    },
+    {
+      "text": "CHF 1'180.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Meli",
+      "type": "PERSON"
+    },
+    {
+      "text": "27.11.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Leidy",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 40,
+        "end": 54,
+        "text": "Gallus Brändle",
+        "type": "PERSON"
+      },
+      {
+        "start": 56,
+        "end": 72,
+        "text": "Oberer Graben 22",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 74,
+        "end": 78,
+        "text": "9000",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 79,
+        "end": 89,
+        "text": "St. Gallen",
+        "type": "CITY"
+      },
+      {
+        "start": 95,
+        "end": 105,
+        "text": "25.11.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 112,
+        "end": 135,
+        "text": "Leidy Johana Canas Rios",
+        "type": "PERSON"
+      },
+      {
+        "start": 136,
+        "end": 159,
+        "text": "Rorschacher Strasse 155",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 160,
+        "end": 164,
+        "text": "9000",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 165,
+        "end": 175,
+        "text": "St. Gallen",
+        "type": "CITY"
+      },
+      {
+        "start": 190,
+        "end": 213,
+        "text": "Reinex Gebäudepflege AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 248,
+        "end": 258,
+        "text": "31.10.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 339,
+        "end": 348,
+        "text": "6.12.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 436,
+        "end": 459,
+        "text": "Kreisgericht St. Gallen",
+        "type": "COURT"
+      },
+      {
+        "start": 514,
+        "end": 525,
+        "text": "CHF 1'180.–",
+        "type": "AMOUNT"
+      }
+    ],
+    [
+      {
+        "start": 10,
+        "end": 14,
+        "text": "Meli",
+        "type": "PERSON"
+      },
+      {
+        "start": 16,
+        "end": 26,
+        "text": "27.11.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 28,
+        "end": 33,
+        "text": "Leidy",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

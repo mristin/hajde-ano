@@ -1,0 +1,128 @@
+{
+  "name": "test-es-122",
+  "description": "Employer reply denying overtime claim of a warehouse clerk plus counsellor note, Spanish translation, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "Traducción – respuesta de la empresa\n\nEstimado Sr. Achermann:\n\nRespecto a la reclamación de su cliente, Sr. Gonzalo Arrieta Medel, le informamos que las horas extra no fueron ordenadas por la dirección. El Sr. Arrieta se quedaba voluntariamente después del cierre. Por tanto rechazamos el pago de CHF 3'870.–.\n\nAtentamente,\nSabine Fässler\nRecursos Humanos, Ostwind Warenverteilung AG, Gossau SG",
+    "Nota Achermann, 02.12.2024: Arrieta tiene fotos del cuadro de turnos con su nombre hasta las 21:00 firmado por el jefe de almacén Sr. Ivo Rüegg. Las horas sí fueron ordenadas. Preparar demanda ante la Schlichtungsstelle für Arbeitsverhältnisse St. Gallen."
+  ],
+  "expected": [
+    {
+      "text": "Achermann",
+      "type": "PERSON"
+    },
+    {
+      "text": "Gonzalo Arrieta Medel",
+      "type": "PERSON"
+    },
+    {
+      "text": "Arrieta",
+      "type": "PERSON"
+    },
+    {
+      "text": "CHF 3'870.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Sabine Fässler",
+      "type": "PERSON"
+    },
+    {
+      "text": "Ostwind Warenverteilung AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Gossau SG",
+      "type": "CITY"
+    },
+    {
+      "text": "02.12.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Ivo Rüegg",
+      "type": "PERSON"
+    },
+    {
+      "text": "Schlichtungsstelle für Arbeitsverhältnisse St. Gallen",
+      "type": "GOVERNMENT_AGENCY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 51,
+        "end": 60,
+        "text": "Achermann",
+        "type": "PERSON"
+      },
+      {
+        "start": 108,
+        "end": 129,
+        "text": "Gonzalo Arrieta Medel",
+        "type": "PERSON"
+      },
+      {
+        "start": 210,
+        "end": 217,
+        "text": "Arrieta",
+        "type": "PERSON"
+      },
+      {
+        "start": 297,
+        "end": 308,
+        "text": "CHF 3'870.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 324,
+        "end": 338,
+        "text": "Sabine Fässler",
+        "type": "PERSON"
+      },
+      {
+        "start": 357,
+        "end": 383,
+        "text": "Ostwind Warenverteilung AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 385,
+        "end": 394,
+        "text": "Gossau SG",
+        "type": "CITY"
+      }
+    ],
+    [
+      {
+        "start": 5,
+        "end": 14,
+        "text": "Achermann",
+        "type": "PERSON"
+      },
+      {
+        "start": 16,
+        "end": 26,
+        "text": "02.12.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 28,
+        "end": 35,
+        "text": "Arrieta",
+        "type": "PERSON"
+      },
+      {
+        "start": 134,
+        "end": 143,
+        "text": "Ivo Rüegg",
+        "type": "PERSON"
+      },
+      {
+        "start": 201,
+        "end": 254,
+        "text": "Schlichtungsstelle für Arbeitsverhältnisse St. Gallen",
+        "type": "GOVERNMENT_AGENCY"
+      }
+    ]
+  ]
+}

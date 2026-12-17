@@ -1,0 +1,131 @@
+{
+  "name": "test-es-044",
+  "description": "Chat about a staff room shared by four people and its high deduction, Gastro tenancy, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Grupo \"Personal Kursaal\" – exportación\n\n[02.07.2024 08:12] Aníbal Soria: cuánto les quitan por el cuarto??\n[02.07.2024 08:13] Fredy: 450 cada uno, somos 4 en el mismo cuarto\n[02.07.2024 08:13] Aníbal Soria: 1800 francos por un cuarto con literas jajaja\n[02.07.2024 08:20] Jhon Mario Pulgarín: yo hablé con la señora del sindicato, dice q es demasiado\n[02.07.2024 08:22] Fredy: pero si decimos algo nos sacan del Kursaal Engelberg\n[02.07.2024 08:25] Jhon Mario Pulgarín: ella puede escribir sin nombres, su correo es luzmaria.ocampo@syna.ch"
+  ],
+  "expected": [
+    {
+      "text": "02.07.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Aníbal Soria",
+      "type": "PERSON"
+    },
+    {
+      "text": "Fredy",
+      "type": "PERSON"
+    },
+    {
+      "text": "1800 francos",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Jhon Mario Pulgarín",
+      "type": "PERSON"
+    },
+    {
+      "text": "Kursaal Engelberg",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "luzmaria.ocampo@syna.ch",
+      "type": "EMAIL"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 41,
+        "end": 51,
+        "text": "02.07.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 59,
+        "end": 71,
+        "text": "Aníbal Soria",
+        "type": "PERSON"
+      },
+      {
+        "start": 108,
+        "end": 118,
+        "text": "02.07.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 126,
+        "end": 131,
+        "text": "Fredy",
+        "type": "PERSON"
+      },
+      {
+        "start": 175,
+        "end": 185,
+        "text": "02.07.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 193,
+        "end": 205,
+        "text": "Aníbal Soria",
+        "type": "PERSON"
+      },
+      {
+        "start": 207,
+        "end": 219,
+        "text": "1800 francos",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 254,
+        "end": 264,
+        "text": "02.07.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 272,
+        "end": 291,
+        "text": "Jhon Mario Pulgarín",
+        "type": "PERSON"
+      },
+      {
+        "start": 352,
+        "end": 362,
+        "text": "02.07.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 370,
+        "end": 375,
+        "text": "Fredy",
+        "type": "PERSON"
+      },
+      {
+        "start": 412,
+        "end": 429,
+        "text": "Kursaal Engelberg",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 431,
+        "end": 441,
+        "text": "02.07.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 449,
+        "end": 468,
+        "text": "Jhon Mario Pulgarín",
+        "type": "PERSON"
+      },
+      {
+        "start": 516,
+        "end": 539,
+        "text": "luzmaria.ocampo@syna.ch",
+        "type": "EMAIL"
+      }
+    ]
+  ]
+}

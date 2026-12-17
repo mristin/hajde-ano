@@ -1,0 +1,63 @@
+{
+  "name": "test-es-388-ch",
+  "description": "Receptionist in mountain hotel, salary paid late each month, short Spanish e-mail, mountain hotel. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "Hola Sr. Lauber,\n\nle escribo otra vez porque el salario de enero todavía no llegó (hoy es 12/02/2025). En diciembre llegó el día 20. Necesito el dinero para pagar el seguro médico. Por favor, transfiera los CHF 3'960.– netos a mi cuenta de siempre.\n\nSaludos,\nRocio Altuve\nRecepción, Hotel Wildstrubel Adelboden"
+  ],
+  "expected": [
+    {
+      "text": "Lauber",
+      "type": "PERSON"
+    },
+    {
+      "text": "12/02/2025",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 3'960.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Rocio Altuve",
+      "type": "PERSON"
+    },
+    {
+      "text": "Hotel Wildstrubel Adelboden",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 9,
+        "end": 15,
+        "text": "Lauber",
+        "type": "PERSON"
+      },
+      {
+        "start": 90,
+        "end": 100,
+        "text": "12/02/2025",
+        "type": "DATE"
+      },
+      {
+        "start": 207,
+        "end": 218,
+        "text": "CHF 3'960.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 259,
+        "end": 271,
+        "text": "Rocio Altuve",
+        "type": "PERSON"
+      },
+      {
+        "start": 283,
+        "end": 310,
+        "text": "Hotel Wildstrubel Adelboden",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

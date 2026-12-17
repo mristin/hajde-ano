@@ -1,0 +1,184 @@
+{
+  "name": "train-k-159",
+  "description": "Mother writes to the restaurant about late hours of her minor apprentice son and a deduction for knives, owner replies, Gastro, French. Written by hand, all data is fictional.",
+  "documents": [
+    "Lausanne, le 6 mars 2026\n\nMonsieur Favre,\n\nJe suis la mère de Tiago Quaresma Pinto, votre apprenti cuisinier. Tiago a 16 ans et il travaille chez vous à la Brasserie du Flon jusqu'à minuit, même le samedi et le dimanche. Il est très fatigué et il a eu des mauvaises notes à l'école professionnelle. Je pense ce n'est pas permis pour un mineur. Aussi le salaire de février est arrivé avec CHF 150.– en moins pour «couteaux», mais les couteaux sont à lui.\n\nJe veux parler avec vous avant d'appeler la DGEP.\n\nMaria do Céu Pinto\nAv. de Morges 58, 1004 Lausanne\n079 845 61 20",
+    "Madame,\n\nTiago est un bon élément mais il doit apprendre que la restauration a des horaires. Il ne termine jamais après 23h00. Les couteaux ont été commandés par l'entreprise pour CHF 150.–, il peut les garder. Je vous propose un rendez-vous le 12 mars 2026 à 15h.\n\nCordialement\nOlivier Favre\nBrasserie du Flon Sàrl"
+  ],
+  "expected": [
+    {
+      "text": "Lausanne",
+      "type": "CITY"
+    },
+    {
+      "text": "6 mars 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Favre",
+      "type": "PERSON"
+    },
+    {
+      "text": "Tiago Quaresma Pinto",
+      "type": "PERSON"
+    },
+    {
+      "text": "Tiago",
+      "type": "PERSON"
+    },
+    {
+      "text": "Brasserie du Flon",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "CHF 150.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "DGEP",
+      "type": "ORG_ABBREVIATION"
+    },
+    {
+      "text": "Maria do Céu Pinto",
+      "type": "PERSON"
+    },
+    {
+      "text": "Av. de Morges 58",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "1004",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "079 845 61 20",
+      "type": "PHONE"
+    },
+    {
+      "text": "12 mars 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Olivier Favre",
+      "type": "PERSON"
+    },
+    {
+      "text": "Brasserie du Flon Sàrl",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 8,
+        "text": "Lausanne",
+        "type": "CITY"
+      },
+      {
+        "start": 13,
+        "end": 24,
+        "text": "6 mars 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 35,
+        "end": 40,
+        "text": "Favre",
+        "type": "PERSON"
+      },
+      {
+        "start": 62,
+        "end": 82,
+        "text": "Tiago Quaresma Pinto",
+        "type": "PERSON"
+      },
+      {
+        "start": 110,
+        "end": 115,
+        "text": "Tiago",
+        "type": "PERSON"
+      },
+      {
+        "start": 156,
+        "end": 173,
+        "text": "Brasserie du Flon",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 388,
+        "end": 397,
+        "text": "CHF 150.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 499,
+        "end": 503,
+        "text": "DGEP",
+        "type": "ORG_ABBREVIATION"
+      },
+      {
+        "start": 506,
+        "end": 524,
+        "text": "Maria do Céu Pinto",
+        "type": "PERSON"
+      },
+      {
+        "start": 525,
+        "end": 541,
+        "text": "Av. de Morges 58",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 543,
+        "end": 547,
+        "text": "1004",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 548,
+        "end": 556,
+        "text": "Lausanne",
+        "type": "CITY"
+      },
+      {
+        "start": 557,
+        "end": 570,
+        "text": "079 845 61 20",
+        "type": "PHONE"
+      }
+    ],
+    [
+      {
+        "start": 9,
+        "end": 14,
+        "text": "Tiago",
+        "type": "PERSON"
+      },
+      {
+        "start": 180,
+        "end": 189,
+        "text": "CHF 150.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 245,
+        "end": 257,
+        "text": "12 mars 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 279,
+        "end": 292,
+        "text": "Olivier Favre",
+        "type": "PERSON"
+      },
+      {
+        "start": 293,
+        "end": 315,
+        "text": "Brasserie du Flon Sàrl",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,201 @@
+{
+  "name": "test-es-164",
+  "description": "Letter from a social service about a broken heating in a staff flat of a married couple, hotel, Gastro, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Lucerna, 8 de enero de 2025\n\nHotel Pilatusblick AG\nSra. Beatrice Amrein, directora\nHaldenstrasse 120\n6006 Luzern\n\nVivienda del personal en Dorfstrasse 4, Kriens\n\nEstimada Sra. Amrein:\n\nNos dirigimos a usted en nombre del matrimonio Guamán, ambos empleados de su hotel (ella en la lavandería, él en la cocina), que alquilan desde hace tres años el apartamento del personal en Dorfstrasse 4, 6010 Kriens. Desde el 20 de diciembre de 2024 la calefacción no funciona; la temperatura en el dormitorio es de 13 grados. El conserje dijo que la pieza de repuesto no llegará antes de febrero.\n\nLe pedimos instalar de inmediato calefactores eléctricos y reparar la caldera hasta el 17.01.2025. Por el período sin calefacción, los esposos Guamán reclaman una reducción del alquiler de CHF 400.– por mes.\n\nAtentamente\nMónica Achermann-Paz\nSozialdienst Kriens"
+  ],
+  "expected": [
+    {
+      "text": "Lucerna",
+      "type": "CITY"
+    },
+    {
+      "text": "8 de enero de 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Hotel Pilatusblick AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Beatrice Amrein",
+      "type": "PERSON"
+    },
+    {
+      "text": "Haldenstrasse 120",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "6006",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Luzern",
+      "type": "CITY"
+    },
+    {
+      "text": "Dorfstrasse 4",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "Kriens",
+      "type": "CITY"
+    },
+    {
+      "text": "Amrein",
+      "type": "PERSON"
+    },
+    {
+      "text": "Guamán",
+      "type": "FAMILY"
+    },
+    {
+      "text": "6010",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "20 de diciembre de 2024",
+      "type": "DATE"
+    },
+    {
+      "text": "17.01.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 400.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Mónica Achermann-Paz",
+      "type": "PERSON"
+    },
+    {
+      "text": "Sozialdienst Kriens",
+      "type": "GOVERNMENT_AGENCY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 7,
+        "text": "Lucerna",
+        "type": "CITY"
+      },
+      {
+        "start": 9,
+        "end": 27,
+        "text": "8 de enero de 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 29,
+        "end": 50,
+        "text": "Hotel Pilatusblick AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 56,
+        "end": 71,
+        "text": "Beatrice Amrein",
+        "type": "PERSON"
+      },
+      {
+        "start": 83,
+        "end": 100,
+        "text": "Haldenstrasse 120",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 101,
+        "end": 105,
+        "text": "6006",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 106,
+        "end": 112,
+        "text": "Luzern",
+        "type": "CITY"
+      },
+      {
+        "start": 139,
+        "end": 152,
+        "text": "Dorfstrasse 4",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 154,
+        "end": 160,
+        "text": "Kriens",
+        "type": "CITY"
+      },
+      {
+        "start": 176,
+        "end": 182,
+        "text": "Amrein",
+        "type": "PERSON"
+      },
+      {
+        "start": 232,
+        "end": 238,
+        "text": "Guamán",
+        "type": "FAMILY"
+      },
+      {
+        "start": 375,
+        "end": 388,
+        "text": "Dorfstrasse 4",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 390,
+        "end": 394,
+        "text": "6010",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 395,
+        "end": 401,
+        "text": "Kriens",
+        "type": "CITY"
+      },
+      {
+        "start": 412,
+        "end": 435,
+        "text": "20 de diciembre de 2024",
+        "type": "DATE"
+      },
+      {
+        "start": 672,
+        "end": 682,
+        "text": "17.01.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 728,
+        "end": 734,
+        "text": "Guamán",
+        "type": "FAMILY"
+      },
+      {
+        "start": 774,
+        "end": 783,
+        "text": "CHF 400.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 806,
+        "end": 826,
+        "text": "Mónica Achermann-Paz",
+        "type": "PERSON"
+      },
+      {
+        "start": 827,
+        "end": 846,
+        "text": "Sozialdienst Kriens",
+        "type": "GOVERNMENT_AGENCY"
+      }
+    ]
+  ]
+}

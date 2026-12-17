@@ -1,0 +1,169 @@
+{
+  "name": "train-k-078",
+  "description": "Lawyer e-mail to client summarizing a settlement after dismissal during pregnancy, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "Von: Dr. iur. Simone Arnold-Vettiger <arnold@kanzlei-limmatplatz.ch>\nAn: Gülşen Kaya\nDatum: 19.02.2026\nBetreff: Ihr Verfahren AN250611 – Vergleich\n\nLiebe Frau Kaya\n\nWie heute nach der Verhandlung am Arbeitsgericht Zürich besprochen, hier die Eckpunkte des Vergleichs mit der Hotel Sihlpark Betriebs AG:\n\n– Die Kündigung vom 12.06.2025 gilt als nichtig; das Arbeitsverhältnis endet einvernehmlich am 30.04.2026.\n– Die Gegenpartei zahlt Ihnen den Lohn bis dahin weiter sowie eine Entschädigung von CHF 9'000.– netto, ohne Anerkennung einer Rechtspflicht.\n– Sie erhalten ein gutes Arbeitszeugnis gemäss unserem Entwurf.\n– Zahlung auf Ihr Konto IBAN CH37 0078 8000 0512 3349 6 bis 15.03.2026.\n\nDie Widerrufsfrist läuft bis 05.03.2026. Bitte melden Sie sich, wenn Sie Fragen haben.\n\nHerzliche Grüsse\nSimone Arnold-Vettiger\nKanzlei am Limmatplatz"
+  ],
+  "expected": [
+    {
+      "text": "Simone Arnold-Vettiger",
+      "type": "PERSON"
+    },
+    {
+      "text": "arnold@kanzlei-limmatplatz.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "Gülşen Kaya",
+      "type": "PERSON"
+    },
+    {
+      "text": "19.02.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "AN250611",
+      "type": "CASE_NUMBER"
+    },
+    {
+      "text": "Kaya",
+      "type": "PERSON"
+    },
+    {
+      "text": "Arbeitsgericht Zürich",
+      "type": "COURT"
+    },
+    {
+      "text": "Hotel Sihlpark Betriebs AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "12.06.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "30.04.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 9'000.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CH37 0078 8000 0512 3349 6",
+      "type": "IBAN"
+    },
+    {
+      "text": "15.03.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "05.03.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Kanzlei am Limmatplatz",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 14,
+        "end": 36,
+        "text": "Simone Arnold-Vettiger",
+        "type": "PERSON"
+      },
+      {
+        "start": 38,
+        "end": 67,
+        "text": "arnold@kanzlei-limmatplatz.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 73,
+        "end": 84,
+        "text": "Gülşen Kaya",
+        "type": "PERSON"
+      },
+      {
+        "start": 92,
+        "end": 102,
+        "text": "19.02.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 126,
+        "end": 134,
+        "text": "AN250611",
+        "type": "CASE_NUMBER"
+      },
+      {
+        "start": 159,
+        "end": 163,
+        "text": "Kaya",
+        "type": "PERSON"
+      },
+      {
+        "start": 199,
+        "end": 220,
+        "text": "Arbeitsgericht Zürich",
+        "type": "COURT"
+      },
+      {
+        "start": 275,
+        "end": 301,
+        "text": "Hotel Sihlpark Betriebs AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 324,
+        "end": 334,
+        "text": "12.06.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 399,
+        "end": 409,
+        "text": "30.04.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 496,
+        "end": 507,
+        "text": "CHF 9'000.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 646,
+        "end": 672,
+        "text": "CH37 0078 8000 0512 3349 6",
+        "type": "IBAN"
+      },
+      {
+        "start": 677,
+        "end": 687,
+        "text": "15.03.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 719,
+        "end": 729,
+        "text": "05.03.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 795,
+        "end": 817,
+        "text": "Simone Arnold-Vettiger",
+        "type": "PERSON"
+      },
+      {
+        "start": 818,
+        "end": 840,
+        "text": "Kanzlei am Limmatplatz",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

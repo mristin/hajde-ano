@@ -1,0 +1,161 @@
+{
+  "name": "train-es-0771",
+  "description": "Three documents: complaint about pay gap for female warehouse pickers, employer reply, union note, Logistik, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Carta de Milagros Apaza Ccorimanya a Lagerlogistik Rheintal AG, Buchs SG, 10.02.2025:\n\nSolicito la revisión de mi salario. Como preparadora de pedidos cobro CHF 22.10 por hora; los compañeros hombres de la misma sección cobran CHF 24.60. Pido igualar el salario con efecto retroactivo.",
+    "Respuesta de Lagerlogistik Rheintal AG, 24.02.2025, firmada por Sr. Daniel Kühnis:\n\nLa diferencia se explica porque los colaboradores masculinos tienen permiso de carretilla elevadora. No vemos discriminación.",
+    "Nota de Unia Rheintal, Sra. Oriana Delgado, 03.03.2025:\n\nMilagros tiene el permiso de carretilla desde 2023 (copia en el expediente), pero nunca se le asignó la carretilla. Dos compañeros sin permiso cobran igualmente CHF 24.60. Diferencia acumulada en 2 años: aprox. CHF 9'800.–. Siguiente paso: solicitud de conciliación."
+  ],
+  "expected": [
+    {
+      "text": "Milagros Apaza Ccorimanya",
+      "type": "PERSON"
+    },
+    {
+      "text": "Lagerlogistik Rheintal AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Buchs SG",
+      "type": "CITY"
+    },
+    {
+      "text": "10.02.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 22.10",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 24.60",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "24.02.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Daniel Kühnis",
+      "type": "PERSON"
+    },
+    {
+      "text": "Unia Rheintal",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Oriana Delgado",
+      "type": "PERSON"
+    },
+    {
+      "text": "03.03.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Milagros",
+      "type": "PERSON"
+    },
+    {
+      "text": "CHF 9'800.–",
+      "type": "AMOUNT"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 9,
+        "end": 34,
+        "text": "Milagros Apaza Ccorimanya",
+        "type": "PERSON"
+      },
+      {
+        "start": 37,
+        "end": 62,
+        "text": "Lagerlogistik Rheintal AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 64,
+        "end": 72,
+        "text": "Buchs SG",
+        "type": "CITY"
+      },
+      {
+        "start": 74,
+        "end": 84,
+        "text": "10.02.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 157,
+        "end": 166,
+        "text": "CHF 22.10",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 227,
+        "end": 236,
+        "text": "CHF 24.60",
+        "type": "AMOUNT"
+      }
+    ],
+    [
+      {
+        "start": 13,
+        "end": 38,
+        "text": "Lagerlogistik Rheintal AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 40,
+        "end": 50,
+        "text": "24.02.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 68,
+        "end": 81,
+        "text": "Daniel Kühnis",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 8,
+        "end": 21,
+        "text": "Unia Rheintal",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 28,
+        "end": 42,
+        "text": "Oriana Delgado",
+        "type": "PERSON"
+      },
+      {
+        "start": 44,
+        "end": 54,
+        "text": "03.03.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 57,
+        "end": 65,
+        "text": "Milagros",
+        "type": "PERSON"
+      },
+      {
+        "start": 218,
+        "end": 227,
+        "text": "CHF 24.60",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 268,
+        "end": 279,
+        "text": "CHF 9'800.–",
+        "type": "AMOUNT"
+      }
+    ]
+  ]
+}

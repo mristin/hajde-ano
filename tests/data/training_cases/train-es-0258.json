@@ -1,0 +1,192 @@
+{
+  "name": "train-es-0258",
+  "description": "Employer dismissal letter and union reply on protection period during illness, Gastro, Spanish, two documents. Written by hand, all data is fictional.",
+  "documents": [
+    "Bar Ristoro Mattone Sagl\nVia Cantonale 22\n6900 Massagno\n\nMassagno, 12.09.2025\n\nSra. Lorena Patricia Ibarra\n\nPor la presente le comunicamos la rescisión de su contrato de trabajo con efecto al 31.10.2025, respetando el plazo de preaviso contractual de un mes. El salario pendiente y las vacaciones no tomadas (CHF 1'115.–) se liquidarán con el último sueldo.\n\nCordiales saludos\nGianluca Bernasconi, socio gerente",
+    "OCST Lugano, 19.09.2025\n\nEstimado Sr. Bernasconi:\n\nLa Sra. Ibarra está incapacitada para trabajar por enfermedad desde el 08.09.2025, como consta en el certificado que usted recibió el 09.09.2025. El despido se notificó durante el período de protección del art. 336c CO y es por tanto nulo. Si desea poner fin a la relación laboral, deberá notificarlo de nuevo una vez terminado dicho período.\n\nAtentamente,\nMaribel Sciarini"
+  ],
+  "expected": [
+    {
+      "text": "Bar Ristoro Mattone Sagl",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Via Cantonale 22",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "6900",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Massagno",
+      "type": "CITY"
+    },
+    {
+      "text": "12.09.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Lorena Patricia Ibarra",
+      "type": "PERSON"
+    },
+    {
+      "text": "31.10.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 1'115.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Gianluca Bernasconi",
+      "type": "PERSON"
+    },
+    {
+      "text": "OCST",
+      "type": "ORG_ABBREVIATION"
+    },
+    {
+      "text": "Lugano",
+      "type": "CITY"
+    },
+    {
+      "text": "19.09.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Bernasconi",
+      "type": "PERSON"
+    },
+    {
+      "text": "Ibarra",
+      "type": "PERSON"
+    },
+    {
+      "text": "08.09.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "09.09.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Maribel Sciarini",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 24,
+        "text": "Bar Ristoro Mattone Sagl",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 25,
+        "end": 41,
+        "text": "Via Cantonale 22",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 42,
+        "end": 46,
+        "text": "6900",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 47,
+        "end": 55,
+        "text": "Massagno",
+        "type": "CITY"
+      },
+      {
+        "start": 57,
+        "end": 65,
+        "text": "Massagno",
+        "type": "CITY"
+      },
+      {
+        "start": 67,
+        "end": 77,
+        "text": "12.09.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 84,
+        "end": 106,
+        "text": "Lorena Patricia Ibarra",
+        "type": "PERSON"
+      },
+      {
+        "start": 192,
+        "end": 202,
+        "text": "31.10.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 309,
+        "end": 320,
+        "text": "CHF 1'115.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 377,
+        "end": 396,
+        "text": "Gianluca Bernasconi",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 0,
+        "end": 4,
+        "text": "OCST",
+        "type": "ORG_ABBREVIATION"
+      },
+      {
+        "start": 5,
+        "end": 11,
+        "text": "Lugano",
+        "type": "CITY"
+      },
+      {
+        "start": 13,
+        "end": 23,
+        "text": "19.09.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 38,
+        "end": 48,
+        "text": "Bernasconi",
+        "type": "PERSON"
+      },
+      {
+        "start": 59,
+        "end": 65,
+        "text": "Ibarra",
+        "type": "PERSON"
+      },
+      {
+        "start": 122,
+        "end": 132,
+        "text": "08.09.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 185,
+        "end": 195,
+        "text": "09.09.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 408,
+        "end": 424,
+        "text": "Maribel Sciarini",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

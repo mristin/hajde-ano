@@ -1,0 +1,62 @@
+{
+  "name": "train-es-0584",
+  "description": "SMS from employer to cleaner cancelling shift and reply, Spanish, two short documents. Written by hand, all data is fictional.",
+  "documents": [
+    "Hola Johanna, mañana no hace falta que vengas a la clínica, el cliente cerró la planta 3. Te aviso cuando haya trabajo. Saludos, Marco – Glanzpunkt Klinikservice",
+    "Sr. Marco, es la tercera vez este mes. Tengo contrato de 25 horas semanales, si no me dan trabajo me tienen que pagar igual. Johanna Valdivieso"
+  ],
+  "expected": [
+    {
+      "text": "Johanna",
+      "type": "PERSON"
+    },
+    {
+      "text": "Marco",
+      "type": "PERSON"
+    },
+    {
+      "text": "Glanzpunkt Klinikservice",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Johanna Valdivieso",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 5,
+        "end": 12,
+        "text": "Johanna",
+        "type": "PERSON"
+      },
+      {
+        "start": 129,
+        "end": 134,
+        "text": "Marco",
+        "type": "PERSON"
+      },
+      {
+        "start": 137,
+        "end": 161,
+        "text": "Glanzpunkt Klinikservice",
+        "type": "ORGANIZATION"
+      }
+    ],
+    [
+      {
+        "start": 4,
+        "end": 9,
+        "text": "Marco",
+        "type": "PERSON"
+      },
+      {
+        "start": 125,
+        "end": 143,
+        "text": "Johanna Valdivieso",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

@@ -87,8 +87,6 @@ internal sealed class FakeUi(string fileToOpen) : IUiServices
     public Task<string?> PickSaveWordFileAsync(string suggestedName) =>
         Task.FromResult(SaveWordPath);
 
-    public Task<string?> PickModelFileAsync() => Task.FromResult<string?>(null);
-
     /// <summary>What the next folder dialog returns.</summary>
     public string? FolderPath { get; set; }
 

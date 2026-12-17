@@ -1,0 +1,119 @@
+{
+  "name": "train-f-077",
+  "description": "Chat between a student worker on call and her supervisor in a university canteen in Bern, shifts cancelled at short notice, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "Daniela (Teamleitung Mensa Unitobler): Hoi Zeynep, morgen brauchen wir dich doch nicht, Semesterferien, sorry!\nZeynep Arslan: Hä? Ich habe extra den Babysitter abgesagt. Das ist schon das dritte Mal diesen Monat\nDaniela (Teamleitung Mensa Unitobler): Ich weiss, ist nicht meine Entscheidung. Herr Siegenthaler hat das Budget gekürzt\nZeynep Arslan: Und bekomme ich die Stunden bezahlt? Im Vertrag steht mind. 40 Stunden pro Monat\nDaniela (Teamleitung Mensa Unitobler): Musst du mit Personaldienst klären. personal@campusgenuss.ch\nZeynep Arslan: ok mache ich. danke trotzdem Dani"
+  ],
+  "expected": [
+    {
+      "text": "Daniela",
+      "type": "PERSON"
+    },
+    {
+      "text": "Mensa Unitobler",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Zeynep",
+      "type": "PERSON"
+    },
+    {
+      "text": "Zeynep Arslan",
+      "type": "PERSON"
+    },
+    {
+      "text": "Siegenthaler",
+      "type": "PERSON"
+    },
+    {
+      "text": "personal@campusgenuss.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "Dani",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 7,
+        "text": "Daniela",
+        "type": "PERSON"
+      },
+      {
+        "start": 21,
+        "end": 36,
+        "text": "Mensa Unitobler",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 43,
+        "end": 49,
+        "text": "Zeynep",
+        "type": "PERSON"
+      },
+      {
+        "start": 111,
+        "end": 124,
+        "text": "Zeynep Arslan",
+        "type": "PERSON"
+      },
+      {
+        "start": 212,
+        "end": 219,
+        "text": "Daniela",
+        "type": "PERSON"
+      },
+      {
+        "start": 233,
+        "end": 248,
+        "text": "Mensa Unitobler",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 297,
+        "end": 309,
+        "text": "Siegenthaler",
+        "type": "PERSON"
+      },
+      {
+        "start": 333,
+        "end": 346,
+        "text": "Zeynep Arslan",
+        "type": "PERSON"
+      },
+      {
+        "start": 429,
+        "end": 436,
+        "text": "Daniela",
+        "type": "PERSON"
+      },
+      {
+        "start": 450,
+        "end": 465,
+        "text": "Mensa Unitobler",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 504,
+        "end": 528,
+        "text": "personal@campusgenuss.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 529,
+        "end": 542,
+        "text": "Zeynep Arslan",
+        "type": "PERSON"
+      },
+      {
+        "start": 573,
+        "end": 577,
+        "text": "Dani",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "name": "train-f-140",
+  "description": "Instagram direct message conversation about staff shared room in Verbier, French and English, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "@lena.vaskova: hey, ur the girl from the chalet bar too? did they also take 600 francs for the room?\n@marine_tissot: oui!! 600 pour une chambre à 4 au sous-sol 😩\n@lena.vaskova: Mr. Maret said its 'normal for Verbier'\n@marine_tissot: j'ai écrit à Unia Valais, ils disent que c'est trop selon la CCNT\n@lena.vaskova: can u send me the email of the guy?\n@marine_tissot: yes: valais@unia.ch, demande Pierre-Yves"
+  ],
+  "expected": [
+    {
+      "text": "@lena.vaskova",
+      "type": "PERSON"
+    },
+    {
+      "text": "600 francs",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "@marine_tissot",
+      "type": "PERSON"
+    },
+    {
+      "text": "Maret",
+      "type": "PERSON"
+    },
+    {
+      "text": "Verbier",
+      "type": "CITY"
+    },
+    {
+      "text": "Unia Valais",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "valais@unia.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "Pierre-Yves",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 13,
+        "text": "@lena.vaskova",
+        "type": "PERSON"
+      },
+      {
+        "start": 76,
+        "end": 86,
+        "text": "600 francs",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 101,
+        "end": 115,
+        "text": "@marine_tissot",
+        "type": "PERSON"
+      },
+      {
+        "start": 162,
+        "end": 175,
+        "text": "@lena.vaskova",
+        "type": "PERSON"
+      },
+      {
+        "start": 181,
+        "end": 186,
+        "text": "Maret",
+        "type": "PERSON"
+      },
+      {
+        "start": 208,
+        "end": 215,
+        "text": "Verbier",
+        "type": "CITY"
+      },
+      {
+        "start": 217,
+        "end": 231,
+        "text": "@marine_tissot",
+        "type": "PERSON"
+      },
+      {
+        "start": 246,
+        "end": 257,
+        "text": "Unia Valais",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 299,
+        "end": 312,
+        "text": "@lena.vaskova",
+        "type": "PERSON"
+      },
+      {
+        "start": 350,
+        "end": 364,
+        "text": "@marine_tissot",
+        "type": "PERSON"
+      },
+      {
+        "start": 371,
+        "end": 385,
+        "text": "valais@unia.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 395,
+        "end": 406,
+        "text": "Pierre-Yves",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

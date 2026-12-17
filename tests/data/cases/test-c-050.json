@@ -1,0 +1,218 @@
+{
+  "name": "test-c-050",
+  "description": "Payment order for an unpaid monthly wage and objection by the employer, Reinigung, Rapperswil. Written by hand, all data is fictional.",
+  "documents": [
+    "Betreibungsamt Rapperswil-Jona\nZahlungsbefehl, Betreibung Nr. 2150438\n\nGläubigerin: Nadiia Lysenko, Kreuzstrasse 27, 8645 Jona\nSchuldnerin: Perlweiss Reinigungen GmbH, Buechstrasse 6, 8640 Rapperswil\n\nForderung: CHF 3'412.70 nebst Zins zu 5 % seit 01.09.2025\nForderungsgrund: Lohn August 2025 gemäss Lohnabrechnung\nZustellung: 14.10.2025",
+    "Notiz zum Dossier Lysenko: Geschäftsführerin Sandra Rüegg-Brunner hat am 16.10.2025 Rechtsvorschlag erhoben, ohne Begründung. Frau Lysenko (Ukrainerin, Unterhaltsreinigung in Arztpraxen) hat seit August 2025 keinen Lohn mehr gesehen. Nächster Schritt: Schlichtungsgesuch an die Schlichtungsstelle für Arbeitsverhältnisse See-Gaster."
+  ],
+  "expected": [
+    {
+      "text": "Betreibungsamt Rapperswil-Jona",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "2150438",
+      "type": "DEBT_COLLECTION_REF"
+    },
+    {
+      "text": "Nadiia Lysenko",
+      "type": "PERSON"
+    },
+    {
+      "text": "Kreuzstrasse 27",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "8645",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Jona",
+      "type": "CITY"
+    },
+    {
+      "text": "Perlweiss Reinigungen GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Buechstrasse 6",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "8640",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Rapperswil",
+      "type": "CITY"
+    },
+    {
+      "text": "CHF 3'412.70",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "01.09.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "August 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "14.10.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Lysenko",
+      "type": "PERSON"
+    },
+    {
+      "text": "Sandra Rüegg-Brunner",
+      "type": "PERSON"
+    },
+    {
+      "text": "16.10.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Ukrainerin",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Schlichtungsstelle für Arbeitsverhältnisse See-Gaster",
+      "type": "GOVERNMENT_AGENCY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 30,
+        "text": "Betreibungsamt Rapperswil-Jona",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 62,
+        "end": 69,
+        "text": "2150438",
+        "type": "DEBT_COLLECTION_REF"
+      },
+      {
+        "start": 84,
+        "end": 98,
+        "text": "Nadiia Lysenko",
+        "type": "PERSON"
+      },
+      {
+        "start": 100,
+        "end": 115,
+        "text": "Kreuzstrasse 27",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 117,
+        "end": 121,
+        "text": "8645",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 122,
+        "end": 126,
+        "text": "Jona",
+        "type": "CITY"
+      },
+      {
+        "start": 140,
+        "end": 166,
+        "text": "Perlweiss Reinigungen GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 168,
+        "end": 182,
+        "text": "Buechstrasse 6",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 184,
+        "end": 188,
+        "text": "8640",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 189,
+        "end": 199,
+        "text": "Rapperswil",
+        "type": "CITY"
+      },
+      {
+        "start": 212,
+        "end": 224,
+        "text": "CHF 3'412.70",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 248,
+        "end": 258,
+        "text": "01.09.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 281,
+        "end": 292,
+        "text": "August 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 327,
+        "end": 337,
+        "text": "14.10.2025",
+        "type": "DATE"
+      }
+    ],
+    [
+      {
+        "start": 18,
+        "end": 25,
+        "text": "Lysenko",
+        "type": "PERSON"
+      },
+      {
+        "start": 45,
+        "end": 65,
+        "text": "Sandra Rüegg-Brunner",
+        "type": "PERSON"
+      },
+      {
+        "start": 73,
+        "end": 83,
+        "text": "16.10.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 131,
+        "end": 138,
+        "text": "Lysenko",
+        "type": "PERSON"
+      },
+      {
+        "start": 140,
+        "end": 150,
+        "text": "Ukrainerin",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 196,
+        "end": 207,
+        "text": "August 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 278,
+        "end": 331,
+        "text": "Schlichtungsstelle für Arbeitsverhältnisse See-Gaster",
+        "type": "GOVERNMENT_AGENCY"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,162 @@
+{
+  "name": "test-es-370",
+  "description": "Family of construction worker in company flat, defects and rent increase, Spanish advice note and landlord reply, tenancy, two documents. Written by hand, all data is fictional.",
+  "documents": [
+    "Mieterverband Luzern – nota de consulta en español, 03.03.2025\n\nLos esposos Paredes, dominicanos, viven con dos niños en un piso de 3 habitaciones en Bireggstrasse 8, 6003 Luzern. El piso pertenece a la empresa de construcción donde trabaja el marido, Strassenbau Pilatus AG. Desde noviembre hay moho en el dormitorio de los niños. En vez de reparar, la empresa anunció un aumento del alquiler de CHF 1'480.– a CHF 1'690.– a partir del 1.04.2025, sin formulario oficial.\n\nSe redacta carta: impugnación del aumento y petición de reparación con plazo.",
+    "Respuesta de Strassenbau Pilatus AG, 17.03.2025 (traducida):\n\nEl piso se alquila como vivienda de servicio vinculada al contrato de trabajo. El aumento corresponde a la renovación de la cocina en 2023. Respecto al moho, nuestro conserje, Sr. Pirmin Zurfluh, pasará el 24.03.2025."
+  ],
+  "expected": [
+    {
+      "text": "Mieterverband Luzern",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "03.03.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Paredes",
+      "type": "FAMILY"
+    },
+    {
+      "text": "dominicanos",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Bireggstrasse 8",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "6003",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Luzern",
+      "type": "CITY"
+    },
+    {
+      "text": "Strassenbau Pilatus AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "CHF 1'480.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 1'690.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "1.04.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "17.03.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Pirmin Zurfluh",
+      "type": "PERSON"
+    },
+    {
+      "text": "24.03.2025",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 20,
+        "text": "Mieterverband Luzern",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 52,
+        "end": 62,
+        "text": "03.03.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 76,
+        "end": 83,
+        "text": "Paredes",
+        "type": "FAMILY"
+      },
+      {
+        "start": 85,
+        "end": 96,
+        "text": "dominicanos",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 150,
+        "end": 165,
+        "text": "Bireggstrasse 8",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 167,
+        "end": 171,
+        "text": "6003",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 172,
+        "end": 178,
+        "text": "Luzern",
+        "type": "CITY"
+      },
+      {
+        "start": 252,
+        "end": 274,
+        "text": "Strassenbau Pilatus AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 397,
+        "end": 408,
+        "text": "CHF 1'480.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 411,
+        "end": 422,
+        "text": "CHF 1'690.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 436,
+        "end": 445,
+        "text": "1.04.2025",
+        "type": "DATE"
+      }
+    ],
+    [
+      {
+        "start": 13,
+        "end": 35,
+        "text": "Strassenbau Pilatus AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 37,
+        "end": 47,
+        "text": "17.03.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 242,
+        "end": 256,
+        "text": "Pirmin Zurfluh",
+        "type": "PERSON"
+      },
+      {
+        "start": 268,
+        "end": 278,
+        "text": "24.03.2025",
+        "type": "DATE"
+      }
+    ]
+  ]
+}

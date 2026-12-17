@@ -1,0 +1,119 @@
+{
+  "name": "test-es-173",
+  "description": "E-mail from a daughter about cockroaches in the concierge flat of her family, Reinigung, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Asunto: Conciergerie Avenue de Morges 17 – plagas\n\nBuenos días Sr. Pittet:\n\nLe escribo en nombre de mis padres, la familia Espinoza Mena, que viven en el apartamento de conserjería de Avenue de Morges 17, 1004 Lausanne. Mi madre es la conserje del edificio desde hace seis años, por contrato con Régie du Grand-Chêne SA.\n\nDesde finales de agosto hay cucarachas en la cocina y en el baño. Ustedes dicen que la familia debe pagar la desinfección (CHF 780.–) porque «no limpia bien», pero el problema viene del restaurante de la planta baja; los vecinos del segundo piso tienen lo mismo.\n\nPedimos que la régie encargue y pague la desinfección hasta el 30 de septiembre de 2024. Adjunto fotos del 14 de septiembre.\n\nSaludos cordiales,\nDaniela"
+  ],
+  "expected": [
+    {
+      "text": "Avenue de Morges 17",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "Pittet",
+      "type": "PERSON"
+    },
+    {
+      "text": "Espinoza Mena",
+      "type": "FAMILY"
+    },
+    {
+      "text": "1004",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Lausanne",
+      "type": "CITY"
+    },
+    {
+      "text": "Régie du Grand-Chêne SA",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "CHF 780.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "30 de septiembre de 2024",
+      "type": "DATE"
+    },
+    {
+      "text": "14 de septiembre",
+      "type": "DATE"
+    },
+    {
+      "text": "Daniela",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 21,
+        "end": 40,
+        "text": "Avenue de Morges 17",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 67,
+        "end": 73,
+        "text": "Pittet",
+        "type": "PERSON"
+      },
+      {
+        "start": 123,
+        "end": 136,
+        "text": "Espinoza Mena",
+        "type": "FAMILY"
+      },
+      {
+        "start": 184,
+        "end": 203,
+        "text": "Avenue de Morges 17",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 205,
+        "end": 209,
+        "text": "1004",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 210,
+        "end": 218,
+        "text": "Lausanne",
+        "type": "CITY"
+      },
+      {
+        "start": 296,
+        "end": 319,
+        "text": "Régie du Grand-Chêne SA",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 445,
+        "end": 454,
+        "text": "CHF 780.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 649,
+        "end": 673,
+        "text": "30 de septiembre de 2024",
+        "type": "DATE"
+      },
+      {
+        "start": 693,
+        "end": 709,
+        "text": "14 de septiembre",
+        "type": "DATE"
+      },
+      {
+        "start": 731,
+        "end": 738,
+        "text": "Daniela",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,139 @@
+{
+  "name": "train-en-0869",
+  "description": "Chat between a Tamil worker at a vegetable packing station and a counsellor about a termination, agriculture, English. Written by hand, all data is fictional.",
+  "documents": [
+    "Tharshan: Good morning madam. I got letter from Gemüse-Center Grosses Moos AG, they finish my job 31 july. reason is 'restructuring'\nCounsellor (Ms Bühlmann): Good morning Tharshan. When did you receive the letter?\nTharshan: 27 june in my postbox in Ried\nCounsellor (Ms Bühlmann): You have worked there 4 years, so the notice period is 2 months. End of July is too early, it should be 31 August 2026.\nTharshan: ok. and the room in the Mattenhof house of the company, i must also go?\nCounsellor (Ms Bühlmann): The room is a separate matter. Please bring the room contract on Thursday. Your full name for the file?\nTharshan: Tharshan Kugathasan, born 11.03.1990"
+  ],
+  "expected": [
+    {
+      "text": "Tharshan",
+      "type": "PERSON"
+    },
+    {
+      "text": "Gemüse-Center Grosses Moos AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "31 july",
+      "type": "DATE"
+    },
+    {
+      "text": "Bühlmann",
+      "type": "PERSON"
+    },
+    {
+      "text": "27 june",
+      "type": "DATE"
+    },
+    {
+      "text": "Ried",
+      "type": "CITY"
+    },
+    {
+      "text": "31 August 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Tharshan Kugathasan",
+      "type": "PERSON"
+    },
+    {
+      "text": "11.03.1990",
+      "type": "DATE_OF_BIRTH"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 8,
+        "text": "Tharshan",
+        "type": "PERSON"
+      },
+      {
+        "start": 48,
+        "end": 77,
+        "text": "Gemüse-Center Grosses Moos AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 98,
+        "end": 105,
+        "text": "31 july",
+        "type": "DATE"
+      },
+      {
+        "start": 148,
+        "end": 156,
+        "text": "Bühlmann",
+        "type": "PERSON"
+      },
+      {
+        "start": 172,
+        "end": 180,
+        "text": "Tharshan",
+        "type": "PERSON"
+      },
+      {
+        "start": 215,
+        "end": 223,
+        "text": "Tharshan",
+        "type": "PERSON"
+      },
+      {
+        "start": 225,
+        "end": 232,
+        "text": "27 june",
+        "type": "DATE"
+      },
+      {
+        "start": 250,
+        "end": 254,
+        "text": "Ried",
+        "type": "CITY"
+      },
+      {
+        "start": 270,
+        "end": 278,
+        "text": "Bühlmann",
+        "type": "PERSON"
+      },
+      {
+        "start": 385,
+        "end": 399,
+        "text": "31 August 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 401,
+        "end": 409,
+        "text": "Tharshan",
+        "type": "PERSON"
+      },
+      {
+        "start": 498,
+        "end": 506,
+        "text": "Bühlmann",
+        "type": "PERSON"
+      },
+      {
+        "start": 613,
+        "end": 621,
+        "text": "Tharshan",
+        "type": "PERSON"
+      },
+      {
+        "start": 623,
+        "end": 642,
+        "text": "Tharshan Kugathasan",
+        "type": "PERSON"
+      },
+      {
+        "start": 649,
+        "end": 659,
+        "text": "11.03.1990",
+        "type": "DATE_OF_BIRTH"
+      }
+    ]
+  ]
+}

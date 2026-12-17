@@ -1,0 +1,129 @@
+{
+  "name": "test-es-246",
+  "description": "Form request to Suva for copy of file, short, Logistik, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Solicitud de copia del expediente\n\nA: Suva Luzern, Fluhmattstrasse 1, 6002 Luzern\nAsegurado: Cristian Leiva Ormazábal\nFecha de nacimiento: 28.02.1979\nN.º de siniestro: 30.11854.23.6\nEmpleador en el momento del accidente: Swiss Cold Chain Logistics AG, Rothenburg\n\nSolicito copia completa de mi expediente, incluidos los informes del médico de distrito.\n\nRothenburg, 03.03.2025\nFirma: C. Leiva"
+  ],
+  "expected": [
+    {
+      "text": "Suva Luzern",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Fluhmattstrasse 1",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "6002",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Luzern",
+      "type": "CITY"
+    },
+    {
+      "text": "Cristian Leiva Ormazábal",
+      "type": "PERSON"
+    },
+    {
+      "text": "28.02.1979",
+      "type": "DATE_OF_BIRTH"
+    },
+    {
+      "text": "30.11854.23.6",
+      "type": "CASE_NUMBER"
+    },
+    {
+      "text": "Swiss Cold Chain Logistics AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Rothenburg",
+      "type": "CITY"
+    },
+    {
+      "text": "03.03.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "C. Leiva",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 38,
+        "end": 49,
+        "text": "Suva Luzern",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 51,
+        "end": 68,
+        "text": "Fluhmattstrasse 1",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 70,
+        "end": 74,
+        "text": "6002",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 75,
+        "end": 81,
+        "text": "Luzern",
+        "type": "CITY"
+      },
+      {
+        "start": 93,
+        "end": 117,
+        "text": "Cristian Leiva Ormazábal",
+        "type": "PERSON"
+      },
+      {
+        "start": 139,
+        "end": 149,
+        "text": "28.02.1979",
+        "type": "DATE_OF_BIRTH"
+      },
+      {
+        "start": 168,
+        "end": 181,
+        "text": "30.11854.23.6",
+        "type": "CASE_NUMBER"
+      },
+      {
+        "start": 221,
+        "end": 250,
+        "text": "Swiss Cold Chain Logistics AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 252,
+        "end": 262,
+        "text": "Rothenburg",
+        "type": "CITY"
+      },
+      {
+        "start": 354,
+        "end": 364,
+        "text": "Rothenburg",
+        "type": "CITY"
+      },
+      {
+        "start": 366,
+        "end": 376,
+        "text": "03.03.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 384,
+        "end": 392,
+        "text": "C. Leiva",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

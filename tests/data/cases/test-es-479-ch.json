@@ -1,0 +1,103 @@
+{
+  "name": "test-es-479-ch",
+  "description": "Voice message transcript from a delivery driver about a debt collection over traffic fines deducted by the employer, logistics, Spanish. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "Audio de Walter Henriquez, 07/08/2025, transcrito por Asuncion Mora (Unia Bern):\n\n«Asuncion, hola, te cuento rápido porque estoy en la furgoneta. La empresa, Bärenblitz Kurier GmbH, me quitó del sueldo de julio 680 francos por multas de aparcar. Pero las multas me llegaron a mí también por la Betreibung, el Betreibungsamt Bern-Mittelland, otra vez las mismas multas, o sea pago dos veces. El número del papel es 31-2025-77610. ¿Me puedes llamar después de las seis? Gracias, chao.»"
+  ],
+  "expected": [
+    {
+      "text": "Walter Henriquez",
+      "type": "PERSON"
+    },
+    {
+      "text": "07/08/2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Asuncion Mora",
+      "type": "PERSON"
+    },
+    {
+      "text": "Unia Bern",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Asuncion",
+      "type": "PERSON"
+    },
+    {
+      "text": "Bärenblitz Kurier GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "680 francos",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Betreibungsamt Bern-Mittelland",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "31-2025-77610",
+      "type": "DEBT_COLLECTION_REF"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 9,
+        "end": 25,
+        "text": "Walter Henriquez",
+        "type": "PERSON"
+      },
+      {
+        "start": 27,
+        "end": 37,
+        "text": "07/08/2025",
+        "type": "DATE"
+      },
+      {
+        "start": 54,
+        "end": 67,
+        "text": "Asuncion Mora",
+        "type": "PERSON"
+      },
+      {
+        "start": 69,
+        "end": 78,
+        "text": "Unia Bern",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 83,
+        "end": 91,
+        "text": "Asuncion",
+        "type": "PERSON"
+      },
+      {
+        "start": 158,
+        "end": 180,
+        "text": "Bärenblitz Kurier GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 211,
+        "end": 222,
+        "text": "680 francos",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 309,
+        "end": 339,
+        "text": "Betreibungsamt Bern-Mittelland",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 414,
+        "end": 427,
+        "text": "31-2025-77610",
+        "type": "DEBT_COLLECTION_REF"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,202 @@
+{
+  "name": "train-es-0672",
+  "description": "Termination by landlord for own use, letter in Spanish translation and advice note about the Quiroga family, tenancy, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Traducción del alemán (no oficial)\n\nRemitente: Peter Gfeller y Hanni Gfeller-Stucki, Dorfstrasse 31, 3123 Belp\n\nA la familia Quiroga\nDorfstrasse 31, 1er piso\n3123 Belp\n\nBelp, 26 de septiembre de 2024\n\nRescisión del contrato de arrendamiento\n\nEstimados señores:\nPor la presente rescindimos el contrato de arrendamiento del piso de 4 habitaciones para el 31 de marzo de 2025, respetando el plazo contractual. Nuestro hijo Simon regresará del extranjero con su familia y necesitará la vivienda.\nEl formulario oficial está adjunto.\n\nAtentamente,\nP. Gfeller",
+    "Nota Mieterverband Bern, 08.10.2024: los esposos Quiroga viven allí desde hace 11 años, tres hijos en la escuela de Belp. El matrimonio quiere quedarse. La rescisión por necesidad propia es válida en principio, pero podemos pedir una prórroga (Erstreckung) a la Schlichtungsbehörde Bern-Mittelland. Plazo: 30 días desde la recepción (recibida el 30.09.2024). Pedir prórroga de 2 años por la escolaridad de los niños y la falta de viviendas de 4 habitaciones a menos de CHF 2'000.– en la zona."
+  ],
+  "expected": [
+    {
+      "text": "Dorfstrasse 31",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "3123",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Belp",
+      "type": "CITY"
+    },
+    {
+      "text": "Quiroga",
+      "type": "FAMILY"
+    },
+    {
+      "text": "26 de septiembre de 2024",
+      "type": "DATE"
+    },
+    {
+      "text": "31 de marzo de 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Simon",
+      "type": "PERSON"
+    },
+    {
+      "text": "P. Gfeller",
+      "type": "PERSON"
+    },
+    {
+      "text": "Mieterverband Bern",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "08.10.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Schlichtungsbehörde Bern-Mittelland",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "30.09.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 2'000.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Peter Gfeller",
+      "type": "PERSON"
+    },
+    {
+      "text": "Hanni Gfeller-Stucki",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 47,
+        "end": 60,
+        "text": "Peter Gfeller",
+        "type": "PERSON"
+      },
+      {
+        "start": 63,
+        "end": 83,
+        "text": "Hanni Gfeller-Stucki",
+        "type": "PERSON"
+      },
+      {
+        "start": 85,
+        "end": 99,
+        "text": "Dorfstrasse 31",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 101,
+        "end": 105,
+        "text": "3123",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 106,
+        "end": 110,
+        "text": "Belp",
+        "type": "CITY"
+      },
+      {
+        "start": 125,
+        "end": 132,
+        "text": "Quiroga",
+        "type": "FAMILY"
+      },
+      {
+        "start": 133,
+        "end": 147,
+        "text": "Dorfstrasse 31",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 158,
+        "end": 162,
+        "text": "3123",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 163,
+        "end": 167,
+        "text": "Belp",
+        "type": "CITY"
+      },
+      {
+        "start": 169,
+        "end": 173,
+        "text": "Belp",
+        "type": "CITY"
+      },
+      {
+        "start": 175,
+        "end": 199,
+        "text": "26 de septiembre de 2024",
+        "type": "DATE"
+      },
+      {
+        "start": 353,
+        "end": 372,
+        "text": "31 de marzo de 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 420,
+        "end": 425,
+        "text": "Simon",
+        "type": "PERSON"
+      },
+      {
+        "start": 542,
+        "end": 552,
+        "text": "P. Gfeller",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 5,
+        "end": 23,
+        "text": "Mieterverband Bern",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 25,
+        "end": 35,
+        "text": "08.10.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 49,
+        "end": 56,
+        "text": "Quiroga",
+        "type": "FAMILY"
+      },
+      {
+        "start": 116,
+        "end": 120,
+        "text": "Belp",
+        "type": "CITY"
+      },
+      {
+        "start": 262,
+        "end": 297,
+        "text": "Schlichtungsbehörde Bern-Mittelland",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 346,
+        "end": 356,
+        "text": "30.09.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 469,
+        "end": 480,
+        "text": "CHF 2'000.–",
+        "type": "AMOUNT"
+      }
+    ]
+  ]
+}

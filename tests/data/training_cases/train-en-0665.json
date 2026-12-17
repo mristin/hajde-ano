@@ -1,0 +1,107 @@
+{
+  "name": "train-en-0665",
+  "description": "Chat between two colleagues about flat termination and moving out, gastronomy, English. Written by hand, all data is fictional.",
+  "documents": [
+    "Marisol: landlord sent the termination today 😢 31 jan we must leave\nThandiwe: what?? why\nMarisol: he says he sells the house. Herr Wüthrich from Wüthrich Bau AG is the new buyer\nThandiwe: go to the Mieterverband, my cousin got extension 1 year\nMarisol: ok. I work at Café Rosengarten till 6, I go tomorrow\nThandiwe: call them first 031 371 11 89"
+  ],
+  "expected": [
+    {
+      "text": "Marisol",
+      "type": "PERSON"
+    },
+    {
+      "text": "Thandiwe",
+      "type": "PERSON"
+    },
+    {
+      "text": "31 jan",
+      "type": "DATE"
+    },
+    {
+      "text": "Wüthrich",
+      "type": "PERSON"
+    },
+    {
+      "text": "Wüthrich Bau AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Café Rosengarten",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "031 371 11 89",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 7,
+        "text": "Marisol",
+        "type": "PERSON"
+      },
+      {
+        "start": 47,
+        "end": 53,
+        "text": "31 jan",
+        "type": "DATE"
+      },
+      {
+        "start": 68,
+        "end": 76,
+        "text": "Thandiwe",
+        "type": "PERSON"
+      },
+      {
+        "start": 89,
+        "end": 96,
+        "text": "Marisol",
+        "type": "PERSON"
+      },
+      {
+        "start": 131,
+        "end": 139,
+        "text": "Wüthrich",
+        "type": "PERSON"
+      },
+      {
+        "start": 145,
+        "end": 160,
+        "text": "Wüthrich Bau AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 178,
+        "end": 186,
+        "text": "Thandiwe",
+        "type": "PERSON"
+      },
+      {
+        "start": 244,
+        "end": 251,
+        "text": "Marisol",
+        "type": "PERSON"
+      },
+      {
+        "start": 267,
+        "end": 283,
+        "text": "Café Rosengarten",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 306,
+        "end": 314,
+        "text": "Thandiwe",
+        "type": "PERSON"
+      },
+      {
+        "start": 332,
+        "end": 345,
+        "text": "031 371 11 89",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

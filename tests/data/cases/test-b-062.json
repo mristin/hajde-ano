@@ -1,0 +1,93 @@
+{
+  "name": "test-b-062",
+  "description": "Temp agency refuses an intermediate reference, three-sentence note, Logistik, Thun. Written by hand, all data is fictional.",
+  "documents": [
+    "Hrvoje Lončar (Kroate, 34) war 14 Monate über die Personalfirma Aaretal Jobs AG im Ersatzteillager der Oberland Agrartechnik AG in Thun-Allmendingen eingesetzt. Seit dem Einsatzende am 31.10.2026 verweigert ihm die Disponentin, Frau Jasmin Ammeter, ein Arbeitszeugnis mit der Begründung, «bei Temporären» gebe es nur eine Arbeitsbestätigung. Wir haben am 18.11.2026 schriftlich ein qualifiziertes Zeugnis verlangt."
+  ],
+  "expected": [
+    {
+      "text": "Hrvoje Lončar",
+      "type": "PERSON"
+    },
+    {
+      "text": "Kroate",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Aaretal Jobs AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Oberland Agrartechnik AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Thun-Allmendingen",
+      "type": "CITY"
+    },
+    {
+      "text": "31.10.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Jasmin Ammeter",
+      "type": "PERSON"
+    },
+    {
+      "text": "18.11.2026",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 13,
+        "text": "Hrvoje Lončar",
+        "type": "PERSON"
+      },
+      {
+        "start": 15,
+        "end": 21,
+        "text": "Kroate",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 64,
+        "end": 79,
+        "text": "Aaretal Jobs AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 103,
+        "end": 127,
+        "text": "Oberland Agrartechnik AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 131,
+        "end": 148,
+        "text": "Thun-Allmendingen",
+        "type": "CITY"
+      },
+      {
+        "start": 185,
+        "end": 195,
+        "text": "31.10.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 233,
+        "end": 247,
+        "text": "Jasmin Ammeter",
+        "type": "PERSON"
+      },
+      {
+        "start": 355,
+        "end": 365,
+        "text": "18.11.2026",
+        "type": "DATE"
+      }
+    ]
+  ]
+}

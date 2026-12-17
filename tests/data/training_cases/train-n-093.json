@@ -1,0 +1,93 @@
+{
+  "name": "train-n-093",
+  "description": "Short e-mail sending back a reference draft with corrections, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "Betreff: Korrektur Zeugnisentwurf Herr Rakotomalala\n\nSehr geehrte Frau Schnyder\n\nBesten Dank für den Entwurf. Herr Hery Rakotomalala bittet um zwei Korrekturen: Er war nicht «Lagerhelfer», sondern ab 1. Januar 2024 Schichtleiter-Stellvertreter. Und der Satz «Er war bei seinen Kollegen beliebt» fehlt jede Aussage über die Leistung.\n\nWir bitten Sie, das Zeugnis bis 30.06.2025 entsprechend anzupassen.\n\nFreundliche Grüsse\nJonas Erni, Unia Wallis, Visp"
+  ],
+  "expected": [
+    {
+      "text": "Rakotomalala",
+      "type": "PERSON"
+    },
+    {
+      "text": "Schnyder",
+      "type": "PERSON"
+    },
+    {
+      "text": "Hery Rakotomalala",
+      "type": "PERSON"
+    },
+    {
+      "text": "1. Januar 2024",
+      "type": "DATE"
+    },
+    {
+      "text": "30.06.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Jonas Erni",
+      "type": "PERSON"
+    },
+    {
+      "text": "Unia Wallis",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Visp",
+      "type": "CITY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 39,
+        "end": 51,
+        "text": "Rakotomalala",
+        "type": "PERSON"
+      },
+      {
+        "start": 71,
+        "end": 79,
+        "text": "Schnyder",
+        "type": "PERSON"
+      },
+      {
+        "start": 115,
+        "end": 132,
+        "text": "Hery Rakotomalala",
+        "type": "PERSON"
+      },
+      {
+        "start": 200,
+        "end": 214,
+        "text": "1. Januar 2024",
+        "type": "DATE"
+      },
+      {
+        "start": 366,
+        "end": 376,
+        "text": "30.06.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 422,
+        "end": 432,
+        "text": "Jonas Erni",
+        "type": "PERSON"
+      },
+      {
+        "start": 434,
+        "end": 445,
+        "text": "Unia Wallis",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 447,
+        "end": 451,
+        "text": "Visp",
+        "type": "CITY"
+      }
+    ]
+  ]
+}

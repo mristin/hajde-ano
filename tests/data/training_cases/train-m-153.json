@@ -1,0 +1,157 @@
+{
+  "name": "train-m-153",
+  "description": "Forced company holidays in a warehouse announced by chat, imperfect German, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "[12.08.25, 07:14] Marek: hallo Herr Bühlmann, ich habe gehört wir müssen 2 wochen ferien nehmen im september weil keine aufträge?\n[12.08.25, 07:40] Severin Bühlmann: Ja. Das Lager in Rothenburg ist vom 15.9. bis 26.9. zu. Alle nehmen Ferien in der Zeit.\n[12.08.25, 07:41] Marek: aber ich habe schon ferien geplant im dezember für polen, meine mutter ist krank\n[12.08.25, 07:55] Severin Bühlmann: Dann hast du halt im Dezember Minusstunden. Ist Weisung von Frau Gisler, nicht von mir.\n[12.08.25, 08:02] Marek: das ist nicht korekt finde ich. ich frage bei gewerkschaft\n[12.08.25, 08:03] Severin Bühlmann: Mach was du willst."
+  ],
+  "expected": [
+    {
+      "text": "12.08.25",
+      "type": "DATE"
+    },
+    {
+      "text": "Marek",
+      "type": "PERSON"
+    },
+    {
+      "text": "Bühlmann",
+      "type": "PERSON"
+    },
+    {
+      "text": "Severin Bühlmann",
+      "type": "PERSON"
+    },
+    {
+      "text": "Rothenburg",
+      "type": "CITY"
+    },
+    {
+      "text": "15.9.",
+      "type": "DATE"
+    },
+    {
+      "text": "26.9.",
+      "type": "DATE"
+    },
+    {
+      "text": "polen",
+      "type": "COUNTRY"
+    },
+    {
+      "text": "Gisler",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 1,
+        "end": 9,
+        "text": "12.08.25",
+        "type": "DATE"
+      },
+      {
+        "start": 18,
+        "end": 23,
+        "text": "Marek",
+        "type": "PERSON"
+      },
+      {
+        "start": 36,
+        "end": 44,
+        "text": "Bühlmann",
+        "type": "PERSON"
+      },
+      {
+        "start": 131,
+        "end": 139,
+        "text": "12.08.25",
+        "type": "DATE"
+      },
+      {
+        "start": 148,
+        "end": 164,
+        "text": "Severin Bühlmann",
+        "type": "PERSON"
+      },
+      {
+        "start": 183,
+        "end": 193,
+        "text": "Rothenburg",
+        "type": "CITY"
+      },
+      {
+        "start": 202,
+        "end": 207,
+        "text": "15.9.",
+        "type": "DATE"
+      },
+      {
+        "start": 212,
+        "end": 217,
+        "text": "26.9.",
+        "type": "DATE"
+      },
+      {
+        "start": 255,
+        "end": 263,
+        "text": "12.08.25",
+        "type": "DATE"
+      },
+      {
+        "start": 272,
+        "end": 277,
+        "text": "Marek",
+        "type": "PERSON"
+      },
+      {
+        "start": 330,
+        "end": 335,
+        "text": "polen",
+        "type": "COUNTRY"
+      },
+      {
+        "start": 361,
+        "end": 369,
+        "text": "12.08.25",
+        "type": "DATE"
+      },
+      {
+        "start": 378,
+        "end": 394,
+        "text": "Severin Bühlmann",
+        "type": "PERSON"
+      },
+      {
+        "start": 461,
+        "end": 467,
+        "text": "Gisler",
+        "type": "PERSON"
+      },
+      {
+        "start": 485,
+        "end": 493,
+        "text": "12.08.25",
+        "type": "DATE"
+      },
+      {
+        "start": 502,
+        "end": 507,
+        "text": "Marek",
+        "type": "PERSON"
+      },
+      {
+        "start": 569,
+        "end": 577,
+        "text": "12.08.25",
+        "type": "DATE"
+      },
+      {
+        "start": 586,
+        "end": 602,
+        "text": "Severin Bühlmann",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

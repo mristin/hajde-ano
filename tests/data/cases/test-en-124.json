@@ -1,0 +1,156 @@
+{
+  "name": "test-en-124",
+  "description": "Moving company dismisses a mover after an overtime claim, and his written objection, Logistik, English. Written by hand, all data is fictional.",
+  "documents": [
+    "Zügelprofi Rüegg AG\nThun, 30 June 2025\n\nDear Mr Fairweather,\n\nWe hereby terminate your employment contract with effect from 31 August 2025. Your remaining holidays are to be taken during the notice period.\n\nRegards\nDoris Rüegg",
+    "Liam Fairweather\nFrutigenstrasse 32\n3600 Thun\n\nZügelprofi Rüegg AG\nThun, 15 July 2025\n\nObjection to termination\n\nI object to the termination of 30 June 2025. I believe the real reason is that on 23 June 2025 I asked for the overtime from the spring moving season (about 120 hours) to be paid. A dismissal because an employee asserts claims in good faith is abusive under Art. 336 CO.\n\nI remain willing to work until the end of the notice period and beyond.\n\nLiam Fairweather"
+  ],
+  "expected": [
+    {
+      "text": "Zügelprofi Rüegg AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Thun",
+      "type": "CITY"
+    },
+    {
+      "text": "30 June 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Fairweather",
+      "type": "PERSON"
+    },
+    {
+      "text": "31 August 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Doris Rüegg",
+      "type": "PERSON"
+    },
+    {
+      "text": "Liam Fairweather",
+      "type": "PERSON"
+    },
+    {
+      "text": "Frutigenstrasse 32",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "3600",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "15 July 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "23 June 2025",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 19,
+        "text": "Zügelprofi Rüegg AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 20,
+        "end": 24,
+        "text": "Thun",
+        "type": "CITY"
+      },
+      {
+        "start": 26,
+        "end": 38,
+        "text": "30 June 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 48,
+        "end": 59,
+        "text": "Fairweather",
+        "type": "PERSON"
+      },
+      {
+        "start": 124,
+        "end": 138,
+        "text": "31 August 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 215,
+        "end": 226,
+        "text": "Doris Rüegg",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 0,
+        "end": 16,
+        "text": "Liam Fairweather",
+        "type": "PERSON"
+      },
+      {
+        "start": 17,
+        "end": 35,
+        "text": "Frutigenstrasse 32",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 36,
+        "end": 40,
+        "text": "3600",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 41,
+        "end": 45,
+        "text": "Thun",
+        "type": "CITY"
+      },
+      {
+        "start": 47,
+        "end": 66,
+        "text": "Zügelprofi Rüegg AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 67,
+        "end": 71,
+        "text": "Thun",
+        "type": "CITY"
+      },
+      {
+        "start": 73,
+        "end": 85,
+        "text": "15 July 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 144,
+        "end": 156,
+        "text": "30 June 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 195,
+        "end": 207,
+        "text": "23 June 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 458,
+        "end": 474,
+        "text": "Liam Fairweather",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

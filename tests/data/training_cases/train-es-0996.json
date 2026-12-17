@@ -1,0 +1,212 @@
+{
+  "name": "train-es-0996",
+  "description": "Two documents: union letter asking employer to stop deducting a private debt from wages, and employer's short reply, Gastro, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Syndicat Unia Valais, Sion, 05.05.2025\n\nA: Auberge du Bisse, M. Olivier Fournier, Route de Nendaz 14, 1997 Haute-Nendaz\n\nSeñor Fournier:\nnuestra afiliada, la Sra. Leidy Carolina Bermúdez, camarera, nos informa que usted le descuenta cada mes CHF 300.– de su salario para pagar una deuda que ella tendría con su esposa. Esa deducción no está permitida sin una orden de la Office des poursuites. Le pedimos que devuelva los CHF 1'500.– descontados hasta ahora antes del 20.05.2025.\n\nRodrigo Esquivel, secretario sindical",
+    "Haute-Nendaz, le 12.05.2025 (traducido)\nSr. Esquivel: la Sra. Bermúdez misma firmó que estaba de acuerdo. Pero para evitar problemas devolveremos el dinero con el salario de mayo. O. Fournier"
+  ],
+  "expected": [
+    {
+      "text": "Syndicat Unia Valais",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Sion",
+      "type": "CITY"
+    },
+    {
+      "text": "05.05.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Auberge du Bisse",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Olivier Fournier",
+      "type": "PERSON"
+    },
+    {
+      "text": "Route de Nendaz 14",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "1997",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Haute-Nendaz",
+      "type": "CITY"
+    },
+    {
+      "text": "Fournier",
+      "type": "PERSON"
+    },
+    {
+      "text": "Leidy Carolina Bermúdez",
+      "type": "PERSON"
+    },
+    {
+      "text": "CHF 300.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Office des poursuites",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "CHF 1'500.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "20.05.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Rodrigo Esquivel",
+      "type": "PERSON"
+    },
+    {
+      "text": "12.05.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Esquivel",
+      "type": "PERSON"
+    },
+    {
+      "text": "Bermúdez",
+      "type": "PERSON"
+    },
+    {
+      "text": "O. Fournier",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 20,
+        "text": "Syndicat Unia Valais",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 22,
+        "end": 26,
+        "text": "Sion",
+        "type": "CITY"
+      },
+      {
+        "start": 28,
+        "end": 38,
+        "text": "05.05.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 43,
+        "end": 59,
+        "text": "Auberge du Bisse",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 64,
+        "end": 80,
+        "text": "Olivier Fournier",
+        "type": "PERSON"
+      },
+      {
+        "start": 82,
+        "end": 100,
+        "text": "Route de Nendaz 14",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 102,
+        "end": 106,
+        "text": "1997",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 107,
+        "end": 119,
+        "text": "Haute-Nendaz",
+        "type": "CITY"
+      },
+      {
+        "start": 127,
+        "end": 135,
+        "text": "Fournier",
+        "type": "PERSON"
+      },
+      {
+        "start": 163,
+        "end": 186,
+        "text": "Leidy Carolina Bermúdez",
+        "type": "PERSON"
+      },
+      {
+        "start": 242,
+        "end": 251,
+        "text": "CHF 300.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 371,
+        "end": 392,
+        "text": "Office des poursuites",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 422,
+        "end": 433,
+        "text": "CHF 1'500.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 468,
+        "end": 478,
+        "text": "20.05.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 481,
+        "end": 497,
+        "text": "Rodrigo Esquivel",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 0,
+        "end": 12,
+        "text": "Haute-Nendaz",
+        "type": "CITY"
+      },
+      {
+        "start": 17,
+        "end": 27,
+        "text": "12.05.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 44,
+        "end": 52,
+        "text": "Esquivel",
+        "type": "PERSON"
+      },
+      {
+        "start": 62,
+        "end": 70,
+        "text": "Bermúdez",
+        "type": "PERSON"
+      },
+      {
+        "start": 180,
+        "end": 191,
+        "text": "O. Fournier",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

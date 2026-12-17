@@ -1,0 +1,43 @@
+{
+  "name": "train-en-0429",
+  "description": "Very short chat message about missing payslip, English with errors. Written by hand, all data is fictional.",
+  "documents": [
+    "sorry its me again, Ebru. Stellenwerk AG still no send me payslip of september and salary only 1'480.– instead 2'900.–. i call them 3 times, Mr Schaller always \"not in office\""
+  ],
+  "expected": [
+    {
+      "text": "Ebru",
+      "type": "PERSON"
+    },
+    {
+      "text": "Stellenwerk AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Schaller",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 20,
+        "end": 24,
+        "text": "Ebru",
+        "type": "PERSON"
+      },
+      {
+        "start": 26,
+        "end": 40,
+        "text": "Stellenwerk AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 144,
+        "end": 152,
+        "text": "Schaller",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

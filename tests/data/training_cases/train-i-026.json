@@ -1,0 +1,63 @@
+{
+  "name": "train-i-026",
+  "description": "SMS exchange with farm-restaurant boss about rent deduction from wage, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "Chef Bachmann: Rangi, Lohn kommt morgen. Ziehe diesmal 900 ab für Zimmer weil Strom so hoch.\nRangi: Herr Bachmann im Vertrag steht 650 für Zimmer mit Strom.\nChef Bachmann: Vertrag ist Vertrag, aber Strom ist teurer geworden. Sonst such dir was anderes.\nRangi: ok ich frage bei gewerkschaft.\nChef Bachmann: mach was du willst"
+  ],
+  "expected": [
+    {
+      "text": "Bachmann",
+      "type": "PERSON"
+    },
+    {
+      "text": "Rangi",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 5,
+        "end": 13,
+        "text": "Bachmann",
+        "type": "PERSON"
+      },
+      {
+        "start": 15,
+        "end": 20,
+        "text": "Rangi",
+        "type": "PERSON"
+      },
+      {
+        "start": 93,
+        "end": 98,
+        "text": "Rangi",
+        "type": "PERSON"
+      },
+      {
+        "start": 105,
+        "end": 113,
+        "text": "Bachmann",
+        "type": "PERSON"
+      },
+      {
+        "start": 162,
+        "end": 170,
+        "text": "Bachmann",
+        "type": "PERSON"
+      },
+      {
+        "start": 253,
+        "end": 258,
+        "text": "Rangi",
+        "type": "PERSON"
+      },
+      {
+        "start": 296,
+        "end": 304,
+        "text": "Bachmann",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

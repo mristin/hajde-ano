@@ -1,0 +1,112 @@
+{
+  "name": "test-c-164",
+  "description": "Employer says seasonal staff are not insured for leisure accidents although the premium is deducted, Gastro, Saas-Fee. Written by hand, all data is fictional.",
+  "documents": [
+    "Hallo, ich heisse Oleksii Marchenko und bin Kellner im Hotel Lagginhorn Lodge in Saas-Fee. An meinem freien Tag, am 9. Januar 2026, bin ich beim Skifahren gestürzt, Kreuzband gerissen, Operation im Spital Visp. Der Chef, Herr Bregy, sagt, ein Freizeitunfall ist mein Problem, Saisonniers sind nicht versichert. Aber auf meinem Lohnzettel steht jeden Monat „NBU 1.32 %“. Wer bezahlt jetzt meinen Lohn und das Spital?",
+    "Notiz der Beraterin, 15.1.2026: Wer mindestens acht Stunden pro Woche arbeitet, ist auch gegen Nichtberufsunfälle obligatorisch versichert, Saison hin oder her. Versicherer laut Lohnabrechnung: Helvetia. Die Unfallmeldung kann Herr Marchenko notfalls selbst bei der Helvetia einreichen. Lohnersatz: Taggeld ab dem dritten Tag."
+  ],
+  "expected": [
+    {
+      "text": "Oleksii Marchenko",
+      "type": "PERSON"
+    },
+    {
+      "text": "Hotel Lagginhorn Lodge",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Saas-Fee",
+      "type": "CITY"
+    },
+    {
+      "text": "9. Januar 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Spital Visp",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Bregy",
+      "type": "PERSON"
+    },
+    {
+      "text": "15.1.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Helvetia",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Marchenko",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 18,
+        "end": 35,
+        "text": "Oleksii Marchenko",
+        "type": "PERSON"
+      },
+      {
+        "start": 55,
+        "end": 77,
+        "text": "Hotel Lagginhorn Lodge",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 81,
+        "end": 89,
+        "text": "Saas-Fee",
+        "type": "CITY"
+      },
+      {
+        "start": 116,
+        "end": 130,
+        "text": "9. Januar 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 198,
+        "end": 209,
+        "text": "Spital Visp",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 226,
+        "end": 231,
+        "text": "Bregy",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 21,
+        "end": 30,
+        "text": "15.1.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 194,
+        "end": 202,
+        "text": "Helvetia",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 232,
+        "end": 241,
+        "text": "Marchenko",
+        "type": "PERSON"
+      },
+      {
+        "start": 266,
+        "end": 274,
+        "text": "Helvetia",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

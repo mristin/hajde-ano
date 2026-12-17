@@ -1,0 +1,99 @@
+{
+  "name": "train-h-142-ch",
+  "description": "German letter with mistakes of a school cleaner in Geneva about unpaid hours. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "Sehr geehrte Damen und Herren\n\nIch, Dragana Milovanovic, arbeite seit 2018 bei Ihrer Firma Nettoyage Total Léman SA in Genf als Reinigerin in Schulen. Seit dem neuen Vertrag vom 01.09.2025 werde ich nur noch für 3 Stunden am Abend bezahlt, aber die Arbeit ist gleich viel, ich brauche 4 Stunden. Meine Vorarbeiterin Frau Dos Reis sagt, ich soll schneller machen. Ich bitte um Bezahlung aller Stunden.\n\nFreundliche Grüsse\nDragana Milovanovic\nAvenue Wendt 22, 1203 Genève"
+  ],
+  "expected": [
+    {
+      "text": "Dragana Milovanovic",
+      "type": "PERSON"
+    },
+    {
+      "text": "Nettoyage Total Léman SA",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Genf",
+      "type": "CITY"
+    },
+    {
+      "text": "01.09.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Dos Reis",
+      "type": "PERSON"
+    },
+    {
+      "text": "Avenue Wendt 22",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "1203",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Genève",
+      "type": "CITY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 36,
+        "end": 55,
+        "text": "Dragana Milovanovic",
+        "type": "PERSON"
+      },
+      {
+        "start": 91,
+        "end": 115,
+        "text": "Nettoyage Total Léman SA",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 119,
+        "end": 123,
+        "text": "Genf",
+        "type": "CITY"
+      },
+      {
+        "start": 178,
+        "end": 188,
+        "text": "01.09.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 321,
+        "end": 329,
+        "text": "Dos Reis",
+        "type": "PERSON"
+      },
+      {
+        "start": 421,
+        "end": 440,
+        "text": "Dragana Milovanovic",
+        "type": "PERSON"
+      },
+      {
+        "start": 441,
+        "end": 456,
+        "text": "Avenue Wendt 22",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 458,
+        "end": 462,
+        "text": "1203",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 463,
+        "end": 469,
+        "text": "Genève",
+        "type": "CITY"
+      }
+    ]
+  ]
+}

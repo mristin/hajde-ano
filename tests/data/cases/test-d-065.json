@@ -1,0 +1,237 @@
+{
+  "name": "test-d-065",
+  "description": "Driver's family in a furnished company flat with inflated surcharges and a cash deposit, tenants' association e-mail, Logistik and tenancy, Spreitenbach. Written by hand, all data is fictional.",
+  "documents": [
+    "Von: Mieterinnen- und Mieterverband Aargau, Rechtsberatung <beratung@mv-aargau.example.ch>\nAn: Familie Sequeira <familia.sequeira@example.com>\nDatum: 18.11.2026\nBetreff: Ihre Wohnung an der Poststrasse 14, Spreitenbach\n\nSehr geehrter Herr Sequeira, sehr geehrte Frau Mendes Sequeira\n\nBesten Dank für die Unterlagen. Zusammengefasst: Herr Rogério Sequeira arbeitet als Chauffeur bei der Limmattal Transport & Lager AG (LTL). Seit März 2025 wohnen Sie zu viert in einer möblierten 3-Zimmer-Wohnung der LTL. Abgezogen werden monatlich Fr. 1'650.– Miete, Fr. 250.– ‚Möblierungszuschlag‘ und Fr. 120.– ‚Nebenkosten pauschal‘. Zusätzlich mussten Sie beim Einzug Fr. 4'000.– Kaution in bar an Herrn Patrick Wälti (Leiter Personal) bezahlen.\n\nUnsere Einschätzung:\n1. Die Kaution muss auf ein Sperrkonto auf Ihren Namen einbezahlt werden. Wir fordern die LTL auf, dies nachzuholen.\n2. Ein Möblierungszuschlag von Fr. 250.– für ein Sofa, zwei Betten und einen Tisch erscheint klar übersetzt.\n3. Eine Nebenkostenpauschale ist nur geschuldet, wenn sie vertraglich vereinbart ist – Ihr ‚Vertrag‘ ist lediglich eine Hausordnung.\n\nWir schlagen einen Termin am 25.11.2026 um 17.30 Uhr in unserem Büro in Baden vor.\n\nFreundliche Grüsse\nNadine Wernli"
+  ],
+  "expected": [
+    {
+      "text": "Mieterinnen- und Mieterverband Aargau",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "beratung@mv-aargau.example.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "familia.sequeira@example.com",
+      "type": "EMAIL"
+    },
+    {
+      "text": "18.11.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Poststrasse 14",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "Spreitenbach",
+      "type": "CITY"
+    },
+    {
+      "text": "Sequeira",
+      "type": "PERSON"
+    },
+    {
+      "text": "Mendes Sequeira",
+      "type": "PERSON"
+    },
+    {
+      "text": "Rogério Sequeira",
+      "type": "PERSON"
+    },
+    {
+      "text": "Limmattal Transport & Lager AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "LTL",
+      "type": "ORG_ABBREVIATION"
+    },
+    {
+      "text": "März 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Fr. 1'650.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Fr. 250.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Fr. 120.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Fr. 4'000.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Patrick Wälti",
+      "type": "PERSON"
+    },
+    {
+      "text": "25.11.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Baden",
+      "type": "CITY"
+    },
+    {
+      "text": "Nadine Wernli",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 5,
+        "end": 42,
+        "text": "Mieterinnen- und Mieterverband Aargau",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 60,
+        "end": 89,
+        "text": "beratung@mv-aargau.example.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 103,
+        "end": 111,
+        "text": "Sequeira",
+        "type": "PERSON"
+      },
+      {
+        "start": 113,
+        "end": 141,
+        "text": "familia.sequeira@example.com",
+        "type": "EMAIL"
+      },
+      {
+        "start": 150,
+        "end": 160,
+        "text": "18.11.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 190,
+        "end": 204,
+        "text": "Poststrasse 14",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 206,
+        "end": 218,
+        "text": "Spreitenbach",
+        "type": "CITY"
+      },
+      {
+        "start": 239,
+        "end": 247,
+        "text": "Sequeira",
+        "type": "PERSON"
+      },
+      {
+        "start": 267,
+        "end": 282,
+        "text": "Mendes Sequeira",
+        "type": "PERSON"
+      },
+      {
+        "start": 338,
+        "end": 354,
+        "text": "Rogério Sequeira",
+        "type": "PERSON"
+      },
+      {
+        "start": 386,
+        "end": 416,
+        "text": "Limmattal Transport & Lager AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 418,
+        "end": 421,
+        "text": "LTL",
+        "type": "ORG_ABBREVIATION"
+      },
+      {
+        "start": 429,
+        "end": 438,
+        "text": "März 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 500,
+        "end": 503,
+        "text": "LTL",
+        "type": "ORG_ABBREVIATION"
+      },
+      {
+        "start": 532,
+        "end": 543,
+        "text": "Fr. 1'650.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 551,
+        "end": 560,
+        "text": "Fr. 250.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 587,
+        "end": 596,
+        "text": "Fr. 120.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 656,
+        "end": 667,
+        "text": "Fr. 4'000.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 692,
+        "end": 705,
+        "text": "Patrick Wälti",
+        "type": "PERSON"
+      },
+      {
+        "start": 846,
+        "end": 849,
+        "text": "LTL",
+        "type": "ORG_ABBREVIATION"
+      },
+      {
+        "start": 904,
+        "end": 913,
+        "text": "Fr. 250.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 1145,
+        "end": 1155,
+        "text": "25.11.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 1188,
+        "end": 1193,
+        "text": "Baden",
+        "type": "CITY"
+      },
+      {
+        "start": 1219,
+        "end": 1232,
+        "text": "Nadine Wernli",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

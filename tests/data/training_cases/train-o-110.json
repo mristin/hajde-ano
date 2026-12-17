@@ -1,0 +1,53 @@
+{
+  "name": "train-o-110",
+  "description": "Brief French text message from a cleaner, her husband works for the same company. Written by hand, all data is fictional.",
+  "documents": [
+    "Bonsoir Mme Rochat, c'est Yesenia Paredes. Mon mari et moi on travaille chez Net-Plus Riviera Sàrl à Vevey. Le patron veut nous payer seulement 1 salaire pour les 2 parce que on fait les bureaux ensemble le soir. Est-ce que c'est légal?? Merci"
+  ],
+  "expected": [
+    {
+      "text": "Rochat",
+      "type": "PERSON"
+    },
+    {
+      "text": "Yesenia Paredes",
+      "type": "PERSON"
+    },
+    {
+      "text": "Net-Plus Riviera Sàrl",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Vevey",
+      "type": "CITY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 12,
+        "end": 18,
+        "text": "Rochat",
+        "type": "PERSON"
+      },
+      {
+        "start": 26,
+        "end": 41,
+        "text": "Yesenia Paredes",
+        "type": "PERSON"
+      },
+      {
+        "start": 77,
+        "end": 98,
+        "text": "Net-Plus Riviera Sàrl",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 101,
+        "end": 106,
+        "text": "Vevey",
+        "type": "CITY"
+      }
+    ]
+  ]
+}

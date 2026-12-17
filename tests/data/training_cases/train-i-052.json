@@ -1,0 +1,73 @@
+{
+  "name": "train-i-052",
+  "description": "SMS from a cleaner whose employer cut the electricity in the service flat, imperfect French, Reinigung. Written by hand, all data is fictional.",
+  "documents": [
+    "bonjour madame Rochat c'est Luzia. le patron mr Tanguy de clean&brillo a coupé lelectricité dans l'appartement hier soir parce que jai dit que je vais pas signer le papier pour partir. mes enfants on froid. le appartement c'est rue des Pâquis 31 au 2eme. il dit si pas parti le 15 decembre il change la serrure. je peux faire quoi?? merci beaucoup"
+  ],
+  "expected": [
+    {
+      "text": "Rochat",
+      "type": "PERSON"
+    },
+    {
+      "text": "Luzia",
+      "type": "PERSON"
+    },
+    {
+      "text": "Tanguy",
+      "type": "PERSON"
+    },
+    {
+      "text": "clean&brillo",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "rue des Pâquis 31",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "15 decembre",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 15,
+        "end": 21,
+        "text": "Rochat",
+        "type": "PERSON"
+      },
+      {
+        "start": 28,
+        "end": 33,
+        "text": "Luzia",
+        "type": "PERSON"
+      },
+      {
+        "start": 48,
+        "end": 54,
+        "text": "Tanguy",
+        "type": "PERSON"
+      },
+      {
+        "start": 58,
+        "end": 70,
+        "text": "clean&brillo",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 228,
+        "end": 245,
+        "text": "rue des Pâquis 31",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 278,
+        "end": 289,
+        "text": "15 decembre",
+        "type": "DATE"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,141 @@
+{
+  "name": "train-es-0543",
+  "description": "Apprentice chef reports unpaid Sunday work and missing holiday week to vocational office, Gastro, Spanish letter. Written by hand, all data is fictional.",
+  "documents": [
+    "Friburgo, 6 de octubre de 2025\n\nService de la formation professionnelle du canton de Fribourg\nDerrière-les-Remparts 1\n1700 Fribourg\n\nAsunto: mi aprendizaje en el Restaurant de la Tour Rouge\n\nSeñora, señor:\n\nMe llamo Iker Sagastume Lacayo y soy aprendiz de cocinero de tercer año en el Restaurant de la Tour Rouge en Fribourg, empresa Saveurs Sarinoises Sàrl. Mi formador es el Sr. Jean-Baptiste Python.\n\nDesde marzo trabajo casi todos los domingos sin que me den otro día libre en la semana. En julio me quitaron la semana de vacaciones que tenía planificada porque \"faltaba personal\". Tengo 18 años y me corresponden cinco semanas.\n\nQuiero terminar mi aprendizaje, pero necesito ayuda. Mi teléfono: 076 840 29 51.\n\nAtentamente,\nIker Sagastume Lacayo"
+  ],
+  "expected": [
+    {
+      "text": "Friburgo",
+      "type": "CITY"
+    },
+    {
+      "text": "6 de octubre de 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Service de la formation professionnelle du canton de Fribourg",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "Derrière-les-Remparts 1",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "1700",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Fribourg",
+      "type": "CITY"
+    },
+    {
+      "text": "Restaurant de la Tour Rouge",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Iker Sagastume Lacayo",
+      "type": "PERSON"
+    },
+    {
+      "text": "Saveurs Sarinoises Sàrl",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Jean-Baptiste Python",
+      "type": "PERSON"
+    },
+    {
+      "text": "076 840 29 51",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 8,
+        "text": "Friburgo",
+        "type": "CITY"
+      },
+      {
+        "start": 10,
+        "end": 30,
+        "text": "6 de octubre de 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 32,
+        "end": 93,
+        "text": "Service de la formation professionnelle du canton de Fribourg",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 94,
+        "end": 117,
+        "text": "Derrière-les-Remparts 1",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 118,
+        "end": 122,
+        "text": "1700",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 123,
+        "end": 131,
+        "text": "Fribourg",
+        "type": "CITY"
+      },
+      {
+        "start": 162,
+        "end": 189,
+        "text": "Restaurant de la Tour Rouge",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 216,
+        "end": 237,
+        "text": "Iker Sagastume Lacayo",
+        "type": "PERSON"
+      },
+      {
+        "start": 285,
+        "end": 312,
+        "text": "Restaurant de la Tour Rouge",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 316,
+        "end": 324,
+        "text": "Fribourg",
+        "type": "CITY"
+      },
+      {
+        "start": 334,
+        "end": 357,
+        "text": "Saveurs Sarinoises Sàrl",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 381,
+        "end": 401,
+        "text": "Jean-Baptiste Python",
+        "type": "PERSON"
+      },
+      {
+        "start": 700,
+        "end": 713,
+        "text": "076 840 29 51",
+        "type": "PHONE"
+      },
+      {
+        "start": 729,
+        "end": 750,
+        "text": "Iker Sagastume Lacayo",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

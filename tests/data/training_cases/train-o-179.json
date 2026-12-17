@@ -1,0 +1,113 @@
+{
+  "name": "train-o-179",
+  "description": "French e-mail from a truck driver about driving time violations, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "De: m.toure.chauffeur@mailbox.example.ch\nÀ: info@unia-fribourg.example.ch\nDate: 27.01.2026\nObjet: temps de conduite\n\nBonjour,\n\nJe suis chauffeur poids lourd chez Transports Sarine-Glâne SA à Romont depuis 2020. Mon chef, M. Raphaël Overney, me demande de rouler 11 heures et plus, et de mettre la carte du tachygraphe d'un collègue quand mon temps est fini. J'ai refusé le 23 janvier et depuis il me donne seulement des petites tournées avec moins de primes (avant environ Fr. 600.– par mois de primes, maintenant rien).\n\nJ'ai peur de perdre mon permis et mon travail. Est-ce que vous pouvez m'aider?\n\nMoussa Touré\n079 228 51 76"
+  ],
+  "expected": [
+    {
+      "text": "m.toure.chauffeur@mailbox.example.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "info@unia-fribourg.example.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "27.01.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Transports Sarine-Glâne SA",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Romont",
+      "type": "CITY"
+    },
+    {
+      "text": "Raphaël Overney",
+      "type": "PERSON"
+    },
+    {
+      "text": "23 janvier",
+      "type": "DATE"
+    },
+    {
+      "text": "Fr. 600.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Moussa Touré",
+      "type": "PERSON"
+    },
+    {
+      "text": "079 228 51 76",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 4,
+        "end": 40,
+        "text": "m.toure.chauffeur@mailbox.example.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 44,
+        "end": 73,
+        "text": "info@unia-fribourg.example.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 80,
+        "end": 90,
+        "text": "27.01.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 162,
+        "end": 188,
+        "text": "Transports Sarine-Glâne SA",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 191,
+        "end": 197,
+        "text": "Romont",
+        "type": "CITY"
+      },
+      {
+        "start": 224,
+        "end": 239,
+        "text": "Raphaël Overney",
+        "type": "PERSON"
+      },
+      {
+        "start": 373,
+        "end": 383,
+        "text": "23 janvier",
+        "type": "DATE"
+      },
+      {
+        "start": 473,
+        "end": 482,
+        "text": "Fr. 600.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 602,
+        "end": 614,
+        "text": "Moussa Touré",
+        "type": "PERSON"
+      },
+      {
+        "start": 615,
+        "end": 628,
+        "text": "079 228 51 76",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

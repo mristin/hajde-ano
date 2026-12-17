@@ -1,0 +1,162 @@
+{
+  "name": "train-i-137",
+  "description": "Doctor's report to the accident insurer about a dishwasher's burn injury and an employer note doubting it, Gastro, two documents. Written by hand, all data is fictional.",
+  "documents": [
+    "Arztbericht UVG\n\nAn: Mobiliar Versicherungen, Unfallschaden, Bundesgasse 35, 3001 Bern\nPatient: Herr Prakash Rai, geb. 11.02.1996\nArbeitgeber: Gasthaus Zum Sternen, Worb\nUnfalldatum: 02.08.2025\n\nBefund: Verbrühung 2. Grades rechter Unterarm durch heisses Spülwasser (Abwaschmaschine), ca. 4 % KOF. Wundversorgung, Verbandswechsel alle 2 Tage.\nArbeitsunfähigkeit: 100 % vom 02.08.2025 bis 24.08.2025, danach 50 %.\n\nDr. med. Benedikt Zaugg, Hausarztpraxis Worb",
+    "Notiz Wirt R. Hofer: Rai hat die Maschine falsch bedient, war nicht vorsichtig. Ich will nicht, dass meine Prämie steigt. Fragen, ob man das über seine Krankenkasse machen kann."
+  ],
+  "expected": [
+    {
+      "text": "Mobiliar Versicherungen",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Bundesgasse 35",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "3001",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Bern",
+      "type": "CITY"
+    },
+    {
+      "text": "Prakash Rai",
+      "type": "PERSON"
+    },
+    {
+      "text": "11.02.1996",
+      "type": "DATE_OF_BIRTH"
+    },
+    {
+      "text": "Gasthaus Zum Sternen",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Worb",
+      "type": "CITY"
+    },
+    {
+      "text": "02.08.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "24.08.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Benedikt Zaugg",
+      "type": "PERSON"
+    },
+    {
+      "text": "Hausarztpraxis Worb",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "R. Hofer",
+      "type": "PERSON"
+    },
+    {
+      "text": "Rai",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 21,
+        "end": 44,
+        "text": "Mobiliar Versicherungen",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 61,
+        "end": 75,
+        "text": "Bundesgasse 35",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 77,
+        "end": 81,
+        "text": "3001",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 82,
+        "end": 86,
+        "text": "Bern",
+        "type": "CITY"
+      },
+      {
+        "start": 101,
+        "end": 112,
+        "text": "Prakash Rai",
+        "type": "PERSON"
+      },
+      {
+        "start": 119,
+        "end": 129,
+        "text": "11.02.1996",
+        "type": "DATE_OF_BIRTH"
+      },
+      {
+        "start": 143,
+        "end": 163,
+        "text": "Gasthaus Zum Sternen",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 165,
+        "end": 169,
+        "text": "Worb",
+        "type": "CITY"
+      },
+      {
+        "start": 183,
+        "end": 193,
+        "text": "02.08.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 373,
+        "end": 383,
+        "text": "02.08.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 388,
+        "end": 398,
+        "text": "24.08.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 423,
+        "end": 437,
+        "text": "Benedikt Zaugg",
+        "type": "PERSON"
+      },
+      {
+        "start": 439,
+        "end": 458,
+        "text": "Hausarztpraxis Worb",
+        "type": "ORGANIZATION"
+      }
+    ],
+    [
+      {
+        "start": 11,
+        "end": 19,
+        "text": "R. Hofer",
+        "type": "PERSON"
+      },
+      {
+        "start": 21,
+        "end": 24,
+        "text": "Rai",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

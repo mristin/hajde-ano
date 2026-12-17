@@ -1,0 +1,129 @@
+{
+  "name": "train-f-139",
+  "description": "Polish waitress writes in French to a hotel in Champéry about her last salary, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "Champéry, 2 novembre 2025\n\nHôtel-Restaurant Dents-du-Midi Champéry\nÀ l'att. de Mme Sabine Ecoeur-Défago\n\nMadame,\n\nJe vous rappelle que mon dernier salaire d'octobre (CHF 3'870.25 net selon fiche) n'a toujours pas été versé. Ma saison a terminé le 19 octobre. Je pars en Pologne le 15 novembre et je ne peux pas attendre plus longtemps.\n\nVoici mes coordonnées bancaires: PostFinance, IBAN CH38 0900 0000 6024 1183 7, titulaire Agnieszka Zielińska.\n\nMerci et bonne journée\nAgnieszka Zielińska"
+  ],
+  "expected": [
+    {
+      "text": "Champéry",
+      "type": "CITY"
+    },
+    {
+      "text": "2 novembre 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Hôtel-Restaurant Dents-du-Midi Champéry",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Sabine Ecoeur-Défago",
+      "type": "PERSON"
+    },
+    {
+      "text": "CHF 3'870.25",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "19 octobre",
+      "type": "DATE"
+    },
+    {
+      "text": "Pologne",
+      "type": "COUNTRY"
+    },
+    {
+      "text": "15 novembre",
+      "type": "DATE"
+    },
+    {
+      "text": "PostFinance",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "CH38 0900 0000 6024 1183 7",
+      "type": "IBAN"
+    },
+    {
+      "text": "Agnieszka Zielińska",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 8,
+        "text": "Champéry",
+        "type": "CITY"
+      },
+      {
+        "start": 10,
+        "end": 25,
+        "text": "2 novembre 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 27,
+        "end": 66,
+        "text": "Hôtel-Restaurant Dents-du-Midi Champéry",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 83,
+        "end": 103,
+        "text": "Sabine Ecoeur-Défago",
+        "type": "PERSON"
+      },
+      {
+        "start": 166,
+        "end": 178,
+        "text": "CHF 3'870.25",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 247,
+        "end": 257,
+        "text": "19 octobre",
+        "type": "DATE"
+      },
+      {
+        "start": 270,
+        "end": 277,
+        "text": "Pologne",
+        "type": "COUNTRY"
+      },
+      {
+        "start": 281,
+        "end": 292,
+        "text": "15 novembre",
+        "type": "DATE"
+      },
+      {
+        "start": 370,
+        "end": 381,
+        "text": "PostFinance",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 388,
+        "end": 414,
+        "text": "CH38 0900 0000 6024 1183 7",
+        "type": "IBAN"
+      },
+      {
+        "start": 426,
+        "end": 445,
+        "text": "Agnieszka Zielińska",
+        "type": "PERSON"
+      },
+      {
+        "start": 471,
+        "end": 490,
+        "text": "Agnieszka Zielińska",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

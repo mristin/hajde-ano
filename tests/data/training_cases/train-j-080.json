@@ -1,0 +1,102 @@
+{
+  "name": "train-j-080",
+  "description": "Romanian couple in a cleaning company, partner's permit depends on the wife's job, French SMS exchange. Written by hand, all data is fictional.",
+  "documents": [
+    "Mme Sauthier bonjour, ici Florin Dumitrescu. Ma femme Andreea a reçu le licenciement hier de Propreté Express Valais. Moi j'ai permis B comme famille, sur son permis. Si elle perd travail, on perd tout? Merci de me répondre, 078 455 12 63",
+    "Bonjour M. Dumitrescu, pas de panique: comme ressortissants roumains, vous avez droit à 6 mois pour chercher un nouvel emploi. Venez avec Andreea vendredi à 14h à la permanence. Apportez la lettre de licenciement. Sophie Sauthier"
+  ],
+  "expected": [
+    {
+      "text": "Sauthier",
+      "type": "PERSON"
+    },
+    {
+      "text": "Florin Dumitrescu",
+      "type": "PERSON"
+    },
+    {
+      "text": "Andreea",
+      "type": "PERSON"
+    },
+    {
+      "text": "Propreté Express Valais",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "078 455 12 63",
+      "type": "PHONE"
+    },
+    {
+      "text": "Dumitrescu",
+      "type": "PERSON"
+    },
+    {
+      "text": "roumains",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Sophie Sauthier",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 4,
+        "end": 12,
+        "text": "Sauthier",
+        "type": "PERSON"
+      },
+      {
+        "start": 26,
+        "end": 43,
+        "text": "Florin Dumitrescu",
+        "type": "PERSON"
+      },
+      {
+        "start": 54,
+        "end": 61,
+        "text": "Andreea",
+        "type": "PERSON"
+      },
+      {
+        "start": 93,
+        "end": 116,
+        "text": "Propreté Express Valais",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 225,
+        "end": 238,
+        "text": "078 455 12 63",
+        "type": "PHONE"
+      }
+    ],
+    [
+      {
+        "start": 11,
+        "end": 21,
+        "text": "Dumitrescu",
+        "type": "PERSON"
+      },
+      {
+        "start": 60,
+        "end": 68,
+        "text": "roumains",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 138,
+        "end": 145,
+        "text": "Andreea",
+        "type": "PERSON"
+      },
+      {
+        "start": 214,
+        "end": 229,
+        "text": "Sophie Sauthier",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

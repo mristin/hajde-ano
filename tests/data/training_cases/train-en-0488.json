@@ -1,0 +1,89 @@
+{
+  "name": "train-en-0488",
+  "description": "Short e-mail from a counsellor confirming withdrawal of a debt collection against a family, Gastro, English. Written by hand, all data is fictional.",
+  "documents": [
+    "Dear Mrs Mahalingam,\n\nGood news: the Hotel Sonnenterrasse Engelberg confirmed today that it withdraws the debt collection against you and your husband (no. 70 331 459, Betreibungsamt Engelberg, CHF 2'060). The Mahalingam family can therefore ignore the payment order. The entry will no longer appear on extracts.\n\nBest wishes,\nDoris Amstutz-Christen\nKontaktstelle Arbeit Nidwalden/Obwalden"
+  ],
+  "expected": [
+    {
+      "text": "Mahalingam",
+      "type": "FAMILY"
+    },
+    {
+      "text": "Hotel Sonnenterrasse Engelberg",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "70 331 459",
+      "type": "DEBT_COLLECTION_REF"
+    },
+    {
+      "text": "Betreibungsamt Engelberg",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "CHF 2'060",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Doris Amstutz-Christen",
+      "type": "PERSON"
+    },
+    {
+      "text": "Kontaktstelle Arbeit Nidwalden/Obwalden",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 9,
+        "end": 19,
+        "text": "Mahalingam",
+        "type": "FAMILY"
+      },
+      {
+        "start": 37,
+        "end": 67,
+        "text": "Hotel Sonnenterrasse Engelberg",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 156,
+        "end": 166,
+        "text": "70 331 459",
+        "type": "DEBT_COLLECTION_REF"
+      },
+      {
+        "start": 168,
+        "end": 192,
+        "text": "Betreibungsamt Engelberg",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 194,
+        "end": 203,
+        "text": "CHF 2'060",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 210,
+        "end": 220,
+        "text": "Mahalingam",
+        "type": "FAMILY"
+      },
+      {
+        "start": 327,
+        "end": 349,
+        "text": "Doris Amstutz-Christen",
+        "type": "PERSON"
+      },
+      {
+        "start": 350,
+        "end": 389,
+        "text": "Kontaktstelle Arbeit Nidwalden/Obwalden",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

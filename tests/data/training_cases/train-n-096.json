@@ -1,0 +1,262 @@
+{
+  "name": "train-n-096",
+  "description": "Lawyer claims damages for delayed reference costing a job, and employer reply, two documents, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "Advokatur Brunnhof\nlic. iur. Stefanie Gautschi\nSpalenberg 18\n4051 Basel\n\nRestaurant Zur Alten Fähre\nz. H. Herr Kurt Rüfenacht\nRheinweg 4\n4058 Basel\n\nBasel, 7. Oktober 2025\n\nHerr Aliou Badji – Schadenersatz wegen verspätetem Arbeitszeugnis\n\nSehr geehrter Herr Rüfenacht\n\nMein Mandant hat Sie seit seinem Austritt am 31. Mai 2025 mehrfach um ein Arbeitszeugnis gebeten. Wegen des fehlenden Zeugnisses hat er eine zugesagte Stelle als Chef de partie im Hotel Merian Kleinbasel nicht antreten können. Der Lohnausfall bis zum Antritt einer neuen Stelle am 1. September 2025 beträgt CHF 14'250.–.\n\nIch fordere Sie auf, das Zeugnis umgehend auszustellen und den Schaden bis 31. Oktober 2025 zu ersetzen.\n\nFreundliche Grüsse\nStefanie Gautschi",
+    "Restaurant Zur Alten Fähre, Basel, 15.10.2025\n\nSehr geehrte Frau Gautschi\n\nDas Zeugnis von Herrn Badji wurde am 20. Juni 2025 per A-Post an seine alte Adresse gesandt. Dass er umgezogen ist, hat er uns nicht mitgeteilt. Eine Kopie liegt bei. Eine Schadenersatzforderung lehnen wir ab.\n\nKurt Rüfenacht"
+  ],
+  "expected": [
+    {
+      "text": "Advokatur Brunnhof",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Stefanie Gautschi",
+      "type": "PERSON"
+    },
+    {
+      "text": "Spalenberg 18",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "4051",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Basel",
+      "type": "CITY"
+    },
+    {
+      "text": "Restaurant Zur Alten Fähre",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Kurt Rüfenacht",
+      "type": "PERSON"
+    },
+    {
+      "text": "Rheinweg 4",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "4058",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "7. Oktober 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Aliou Badji",
+      "type": "PERSON"
+    },
+    {
+      "text": "Rüfenacht",
+      "type": "PERSON"
+    },
+    {
+      "text": "31. Mai 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Hotel Merian Kleinbasel",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "1. September 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 14'250.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "31. Oktober 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "15.10.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Gautschi",
+      "type": "PERSON"
+    },
+    {
+      "text": "Badji",
+      "type": "PERSON"
+    },
+    {
+      "text": "20. Juni 2025",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 18,
+        "text": "Advokatur Brunnhof",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 29,
+        "end": 46,
+        "text": "Stefanie Gautschi",
+        "type": "PERSON"
+      },
+      {
+        "start": 47,
+        "end": 60,
+        "text": "Spalenberg 18",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 61,
+        "end": 65,
+        "text": "4051",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 66,
+        "end": 71,
+        "text": "Basel",
+        "type": "CITY"
+      },
+      {
+        "start": 73,
+        "end": 99,
+        "text": "Restaurant Zur Alten Fähre",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 111,
+        "end": 125,
+        "text": "Kurt Rüfenacht",
+        "type": "PERSON"
+      },
+      {
+        "start": 126,
+        "end": 136,
+        "text": "Rheinweg 4",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 137,
+        "end": 141,
+        "text": "4058",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 142,
+        "end": 147,
+        "text": "Basel",
+        "type": "CITY"
+      },
+      {
+        "start": 149,
+        "end": 154,
+        "text": "Basel",
+        "type": "CITY"
+      },
+      {
+        "start": 156,
+        "end": 171,
+        "text": "7. Oktober 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 178,
+        "end": 189,
+        "text": "Aliou Badji",
+        "type": "PERSON"
+      },
+      {
+        "start": 259,
+        "end": 268,
+        "text": "Rüfenacht",
+        "type": "PERSON"
+      },
+      {
+        "start": 315,
+        "end": 327,
+        "text": "31. Mai 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 450,
+        "end": 473,
+        "text": "Hotel Merian Kleinbasel",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 551,
+        "end": 568,
+        "text": "1. September 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 577,
+        "end": 589,
+        "text": "CHF 14'250.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 667,
+        "end": 683,
+        "text": "31. Oktober 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 717,
+        "end": 734,
+        "text": "Stefanie Gautschi",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 0,
+        "end": 26,
+        "text": "Restaurant Zur Alten Fähre",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 28,
+        "end": 33,
+        "text": "Basel",
+        "type": "CITY"
+      },
+      {
+        "start": 35,
+        "end": 45,
+        "text": "15.10.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 65,
+        "end": 73,
+        "text": "Gautschi",
+        "type": "PERSON"
+      },
+      {
+        "start": 97,
+        "end": 102,
+        "text": "Badji",
+        "type": "PERSON"
+      },
+      {
+        "start": 112,
+        "end": 125,
+        "text": "20. Juni 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 286,
+        "end": 300,
+        "text": "Kurt Rüfenacht",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

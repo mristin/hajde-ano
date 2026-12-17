@@ -1,0 +1,99 @@
+{
+  "name": "train-en-0418",
+  "description": "Payslip query from a Polish agency worker with deductions for housing and transport, construction, English e-mail. Written by hand, all data is fictional.",
+  "documents": [
+    "Subject: payslip november\n\nDear Mrs Huber-Castelli,\n\nmy name is Przemysław Kędzierski, I work for Alpina Bau Temporär as helper on the site in Brig. On the payslip for november there is \"Logis\" CHF 640 and \"Transport\" CHF 210. We are 4 men in one container room and the transport is the company van which goes anyway to the site. In the contract it is written housing CHF 350.\n\nCan you explain me please? Also the 13th salary is not there.\n\nBest regards\nPrzemysław Kędzierski\npersonal number 70-41188"
+  ],
+  "expected": [
+    {
+      "text": "Huber-Castelli",
+      "type": "PERSON"
+    },
+    {
+      "text": "Przemysław Kędzierski",
+      "type": "PERSON"
+    },
+    {
+      "text": "Alpina Bau Temporär",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Brig",
+      "type": "CITY"
+    },
+    {
+      "text": "CHF 640",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 210",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 350",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "70-41188",
+      "type": "CUSTOMER_NUMBER"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 36,
+        "end": 50,
+        "text": "Huber-Castelli",
+        "type": "PERSON"
+      },
+      {
+        "start": 64,
+        "end": 85,
+        "text": "Przemysław Kędzierski",
+        "type": "PERSON"
+      },
+      {
+        "start": 98,
+        "end": 117,
+        "text": "Alpina Bau Temporär",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 143,
+        "end": 147,
+        "text": "Brig",
+        "type": "CITY"
+      },
+      {
+        "start": 194,
+        "end": 201,
+        "text": "CHF 640",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 218,
+        "end": 225,
+        "text": "CHF 210",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 368,
+        "end": 375,
+        "text": "CHF 350",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 454,
+        "end": 475,
+        "text": "Przemysław Kędzierski",
+        "type": "PERSON"
+      },
+      {
+        "start": 492,
+        "end": 500,
+        "text": "70-41188",
+        "type": "CUSTOMER_NUMBER"
+      }
+    ]
+  ]
+}

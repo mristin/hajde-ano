@@ -1,0 +1,257 @@
+{
+  "name": "train-e-005",
+  "description": "Bogus self-employment of bicycle couriers, fuel and phone deductions, WhatsApp chat, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "[09.01.25, 07:42] Sandro Velozz Dispo: mauricio heute tour 3 kreis 5 + 9, start 8:00 bei der zentrale\n[09.01.25, 07:44] Mauricio Q.: ok. sandro wann kommt das geld vom dezember? 2 wochen fehlen\n[09.01.25, 07:51] Sandro Velozz Dispo: du bist selbständig, rechnung schicken an buchhaltung@velozz-kurier.example.ch\n[09.01.25, 07:52] Mauricio Q.: ich habe nie firma gemacht, ihr habt mir vertrag gegeben\n[09.01.25, 08:03] Sandro Velozz Dispo: dann frag jonathan wie er macht. und vergiss nicht 120 fr handy abzug und 85.- für die jacke\n\n---\nNotiz Beratungsstelle, 14.01.2025: Herr Mauricio Quispe Mamani (bolivianischer Staatsangehöriger) fährt seit Oktober 2024 für die Velozz Kurier GmbH in Zürich. Er hat keine eigene Firma, keine eigenen Kunden, muss Schichten über die App der Firma annehmen und trägt Kleidung mit Logo. Sein Kollege Jonathan Cevallos aus Ecuador ist im gleichen Modell. Abzüge im Dezember: Handy, Jacke, Akkumiete Fr. 240. Prüfen: Arbeitnehmerstatus, AHV-Abrechnung bei der SVA Zürich."
+  ],
+  "expected": [
+    {
+      "text": "09.01.25",
+      "type": "DATE"
+    },
+    {
+      "text": "Sandro",
+      "type": "PERSON"
+    },
+    {
+      "text": "Velozz",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "mauricio",
+      "type": "PERSON"
+    },
+    {
+      "text": "Mauricio Q.",
+      "type": "PERSON"
+    },
+    {
+      "text": "sandro",
+      "type": "PERSON"
+    },
+    {
+      "text": "buchhaltung@velozz-kurier.example.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "jonathan",
+      "type": "PERSON"
+    },
+    {
+      "text": "120 fr",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "14.01.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Mauricio Quispe Mamani",
+      "type": "PERSON"
+    },
+    {
+      "text": "bolivianischer",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Oktober 2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Velozz Kurier GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Zürich",
+      "type": "CITY"
+    },
+    {
+      "text": "Jonathan Cevallos",
+      "type": "PERSON"
+    },
+    {
+      "text": "Ecuador",
+      "type": "COUNTRY"
+    },
+    {
+      "text": "Fr. 240",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "SVA Zürich",
+      "type": "GOVERNMENT_AGENCY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 1,
+        "end": 9,
+        "text": "09.01.25",
+        "type": "DATE"
+      },
+      {
+        "start": 18,
+        "end": 24,
+        "text": "Sandro",
+        "type": "PERSON"
+      },
+      {
+        "start": 25,
+        "end": 31,
+        "text": "Velozz",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 39,
+        "end": 47,
+        "text": "mauricio",
+        "type": "PERSON"
+      },
+      {
+        "start": 103,
+        "end": 111,
+        "text": "09.01.25",
+        "type": "DATE"
+      },
+      {
+        "start": 120,
+        "end": 131,
+        "text": "Mauricio Q.",
+        "type": "PERSON"
+      },
+      {
+        "start": 137,
+        "end": 143,
+        "text": "sandro",
+        "type": "PERSON"
+      },
+      {
+        "start": 195,
+        "end": 203,
+        "text": "09.01.25",
+        "type": "DATE"
+      },
+      {
+        "start": 212,
+        "end": 218,
+        "text": "Sandro",
+        "type": "PERSON"
+      },
+      {
+        "start": 219,
+        "end": 225,
+        "text": "Velozz",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 275,
+        "end": 311,
+        "text": "buchhaltung@velozz-kurier.example.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 313,
+        "end": 321,
+        "text": "09.01.25",
+        "type": "DATE"
+      },
+      {
+        "start": 330,
+        "end": 341,
+        "text": "Mauricio Q.",
+        "type": "PERSON"
+      },
+      {
+        "start": 401,
+        "end": 409,
+        "text": "09.01.25",
+        "type": "DATE"
+      },
+      {
+        "start": 418,
+        "end": 424,
+        "text": "Sandro",
+        "type": "PERSON"
+      },
+      {
+        "start": 425,
+        "end": 431,
+        "text": "Velozz",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 449,
+        "end": 457,
+        "text": "jonathan",
+        "type": "PERSON"
+      },
+      {
+        "start": 490,
+        "end": 496,
+        "text": "120 fr",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 560,
+        "end": 570,
+        "text": "14.01.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 577,
+        "end": 599,
+        "text": "Mauricio Quispe Mamani",
+        "type": "PERSON"
+      },
+      {
+        "start": 601,
+        "end": 615,
+        "text": "bolivianischer",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 646,
+        "end": 658,
+        "text": "Oktober 2024",
+        "type": "DATE"
+      },
+      {
+        "start": 667,
+        "end": 685,
+        "text": "Velozz Kurier GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 689,
+        "end": 695,
+        "text": "Zürich",
+        "type": "CITY"
+      },
+      {
+        "start": 835,
+        "end": 852,
+        "text": "Jonathan Cevallos",
+        "type": "PERSON"
+      },
+      {
+        "start": 857,
+        "end": 864,
+        "text": "Ecuador",
+        "type": "COUNTRY"
+      },
+      {
+        "start": 933,
+        "end": 940,
+        "text": "Fr. 240",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 993,
+        "end": 1003,
+        "text": "SVA Zürich",
+        "type": "GOVERNMENT_AGENCY"
+      }
+    ]
+  ]
+}

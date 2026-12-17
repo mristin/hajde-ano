@@ -1,0 +1,165 @@
+{
+  "name": "test-d-080",
+  "description": "Employer refuses the unemployment insurance form to a dismissed waitress, possible age-related dismissal, Gastro, Zürich Oerlikon. Written by hand, all data is fictional.",
+  "documents": [
+    "Beratungsnotiz Unia Zürich, 14.12.2026\n\nFrau Kunsang Yudon (Tibeterin, 54), Serviceangestellte im Restaurant Hirschen am Markt in Oerlikon (Betreiberin: Hirschen Oerlikon GmbH), wurde per 30.11.2026 entlassen. Sie hat sich beim RAV Oerlikon angemeldet; die Arbeitslosenkasse braucht aber die Arbeitgeberbescheinigung, die der Geschäftsführer, Herr Silvan Hug, ‚aus Zeitgründen‘ nicht ausfüllt. Ohne Formular gibt es keine Taggelder für Dezember.\n\nZudem: Im Kündigungsschreiben steht ‚wegen ungenügender Leistung‘, mündlich sagte Herr Hug aber, er brauche ‚jüngere Leute für die Bar‘. Frau Yudon arbeitete dort seit zwölf Jahren ohne eine einzige Verwarnung.\n\nErledigt: Mahnung an die Hirschen Oerlikon GmbH per Mail (info@hirschen-oerlikon.example.ch), Frist 5 Tage. Kontakt Frau Yudon: 076 390 44 18."
+  ],
+  "expected": [
+    {
+      "text": "Unia Zürich",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "14.12.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Kunsang Yudon",
+      "type": "PERSON"
+    },
+    {
+      "text": "Tibeterin",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Restaurant Hirschen am Markt",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Oerlikon",
+      "type": "CITY"
+    },
+    {
+      "text": "Hirschen Oerlikon GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "30.11.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "RAV Oerlikon",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "Silvan Hug",
+      "type": "PERSON"
+    },
+    {
+      "text": "Hug",
+      "type": "PERSON"
+    },
+    {
+      "text": "Yudon",
+      "type": "PERSON"
+    },
+    {
+      "text": "info@hirschen-oerlikon.example.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "076 390 44 18",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 15,
+        "end": 26,
+        "text": "Unia Zürich",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 28,
+        "end": 38,
+        "text": "14.12.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 45,
+        "end": 58,
+        "text": "Kunsang Yudon",
+        "type": "PERSON"
+      },
+      {
+        "start": 60,
+        "end": 69,
+        "text": "Tibeterin",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 98,
+        "end": 126,
+        "text": "Restaurant Hirschen am Markt",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 130,
+        "end": 138,
+        "text": "Oerlikon",
+        "type": "CITY"
+      },
+      {
+        "start": 153,
+        "end": 175,
+        "text": "Hirschen Oerlikon GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 188,
+        "end": 198,
+        "text": "30.11.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 228,
+        "end": 240,
+        "text": "RAV Oerlikon",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 348,
+        "end": 358,
+        "text": "Silvan Hug",
+        "type": "PERSON"
+      },
+      {
+        "start": 534,
+        "end": 537,
+        "text": "Hug",
+        "type": "PERSON"
+      },
+      {
+        "start": 589,
+        "end": 594,
+        "text": "Yudon",
+        "type": "PERSON"
+      },
+      {
+        "start": 684,
+        "end": 706,
+        "text": "Hirschen Oerlikon GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 717,
+        "end": 750,
+        "text": "info@hirschen-oerlikon.example.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 780,
+        "end": 785,
+        "text": "Yudon",
+        "type": "PERSON"
+      },
+      {
+        "start": 787,
+        "end": 800,
+        "text": "076 390 44 18",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

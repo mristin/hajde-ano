@@ -1,0 +1,202 @@
+{
+  "name": "train-a-099",
+  "description": "Cleaning company HR defends unpaid travel time between sites, reply and union note, Reinigung. Written by hand, all data is fictional.",
+  "documents": [
+    "Von: HR Seeglanz <personal@seeglanz-arbon.example.ch>\nAn: Unia Thurgau, Herr Reto Bischof\nDatum: 18. Februar 2025\nBetreff: Ihre Anfrage betreffend Frau Sumathy Ketheeswaran\n\nSehr geehrter Herr Bischof\n\nFrau Ketheeswaran ist bei uns im Stundenlohn angestellt und wird für die tatsächlich geleisteten Reinigungsstunden in den Objekten bezahlt. Die Wege zwischen den Objekten (Arbon, Roggwil, Steinach) organisiert sie selbst. Es liegt in ihrer Verantwortung, ob sie Velo, Bus oder Auto benutzt. Eine Entschädigung dieser Zeit ist bei uns nicht üblich und auch von den anderen Mitarbeitenden nie verlangt worden.\n\nFreundliche Grüsse\nClaudia Germann\nSeeglanz Reinigungen AG",
+    "Interne Notiz R. Bischof, 20.02.2025: «Nicht üblich» ist kein Argument. Wegzeit zwischen Einsatzorten während des Arbeitstages ist Arbeitszeit, auch nach GAV Reinigung. Frau Ketheeswaran hat für Januar 2025 täglich etwa 50 Minuten Wegzeit notiert. Nachforderung ab Eintritt (1. Mai 2023) berechnen. Germann anrufen, bevor wir eskalieren."
+  ],
+  "expected": [
+    {
+      "text": "Seeglanz",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "personal@seeglanz-arbon.example.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "Unia Thurgau",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Reto Bischof",
+      "type": "PERSON"
+    },
+    {
+      "text": "18. Februar 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Sumathy Ketheeswaran",
+      "type": "PERSON"
+    },
+    {
+      "text": "Bischof",
+      "type": "PERSON"
+    },
+    {
+      "text": "Ketheeswaran",
+      "type": "PERSON"
+    },
+    {
+      "text": "Arbon",
+      "type": "CITY"
+    },
+    {
+      "text": "Roggwil",
+      "type": "CITY"
+    },
+    {
+      "text": "Steinach",
+      "type": "CITY"
+    },
+    {
+      "text": "Claudia Germann",
+      "type": "PERSON"
+    },
+    {
+      "text": "Seeglanz Reinigungen AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "R. Bischof",
+      "type": "PERSON"
+    },
+    {
+      "text": "20.02.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Januar 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "1. Mai 2023",
+      "type": "DATE"
+    },
+    {
+      "text": "Germann",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 8,
+        "end": 16,
+        "text": "Seeglanz",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 18,
+        "end": 52,
+        "text": "personal@seeglanz-arbon.example.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 58,
+        "end": 70,
+        "text": "Unia Thurgau",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 77,
+        "end": 89,
+        "text": "Reto Bischof",
+        "type": "PERSON"
+      },
+      {
+        "start": 97,
+        "end": 113,
+        "text": "18. Februar 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 152,
+        "end": 172,
+        "text": "Sumathy Ketheeswaran",
+        "type": "PERSON"
+      },
+      {
+        "start": 193,
+        "end": 200,
+        "text": "Bischof",
+        "type": "PERSON"
+      },
+      {
+        "start": 207,
+        "end": 219,
+        "text": "Ketheeswaran",
+        "type": "PERSON"
+      },
+      {
+        "start": 374,
+        "end": 379,
+        "text": "Arbon",
+        "type": "CITY"
+      },
+      {
+        "start": 381,
+        "end": 388,
+        "text": "Roggwil",
+        "type": "CITY"
+      },
+      {
+        "start": 390,
+        "end": 398,
+        "text": "Steinach",
+        "type": "CITY"
+      },
+      {
+        "start": 630,
+        "end": 645,
+        "text": "Claudia Germann",
+        "type": "PERSON"
+      },
+      {
+        "start": 646,
+        "end": 669,
+        "text": "Seeglanz Reinigungen AG",
+        "type": "ORGANIZATION"
+      }
+    ],
+    [
+      {
+        "start": 14,
+        "end": 24,
+        "text": "R. Bischof",
+        "type": "PERSON"
+      },
+      {
+        "start": 26,
+        "end": 36,
+        "text": "20.02.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 174,
+        "end": 186,
+        "text": "Ketheeswaran",
+        "type": "PERSON"
+      },
+      {
+        "start": 195,
+        "end": 206,
+        "text": "Januar 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 275,
+        "end": 286,
+        "text": "1. Mai 2023",
+        "type": "DATE"
+      },
+      {
+        "start": 299,
+        "end": 306,
+        "text": "Germann",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,173 @@
+{
+  "name": "train-l-044",
+  "description": "Couple of a site cleaner and a labourer threatened with loss of employer flat; note, landlord letter and SMS, Bau, Mietschutz, three documents. Written by hand, all data is fictional.",
+  "documents": [
+    "Notiz Mieterverband Bern, 07.04.2026: Die Eheleute Tadesse wohnen seit 2022 in einer Wohnung der Baufirma Aaretal Generalbau AG an der Thunstrasse 95 in Münsingen. Er ist dort Bauarbeiter, sie macht Baureinigung für dieselbe Firma auf Stundenbasis. Nach seiner Krankschreibung (Rücken) verlangt die Firma eine «Nutzungsentschädigung» von CHF 1'650.– statt der bisherigen CHF 1'250.–.",
+    "Aaretal Generalbau AG\nLiegenschaftsverwaltung\n\nSehr geehrte Eheleute Tadesse\n\nDa das Arbeitsverhältnis des Ehemanns zurzeit ruht, entfällt die Mitarbeiterkondition. Ab 01.05.2026 beträgt die Entschädigung für die Wohnung CHF 1'650.– monatlich.\n\nMünsingen, 30.03.2026\nE. Kühni-Rothenbühler",
+    "SMS 08.04.2026 von der Ehefrau: Guten Tag, hier Meseret. Firma hat heute noch einmal angerufen, wir sollen unterschreiben bis Freitag. Was machen? Danke"
+  ],
+  "expected": [
+    {
+      "text": "Mieterverband Bern",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "07.04.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Tadesse",
+      "type": "FAMILY"
+    },
+    {
+      "text": "Aaretal Generalbau AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Thunstrasse 95",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "Münsingen",
+      "type": "CITY"
+    },
+    {
+      "text": "CHF 1'650.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 1'250.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "01.05.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "30.03.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "E. Kühni-Rothenbühler",
+      "type": "PERSON"
+    },
+    {
+      "text": "08.04.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Meseret",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 6,
+        "end": 24,
+        "text": "Mieterverband Bern",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 26,
+        "end": 36,
+        "text": "07.04.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 51,
+        "end": 58,
+        "text": "Tadesse",
+        "type": "FAMILY"
+      },
+      {
+        "start": 106,
+        "end": 127,
+        "text": "Aaretal Generalbau AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 135,
+        "end": 149,
+        "text": "Thunstrasse 95",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 153,
+        "end": 162,
+        "text": "Münsingen",
+        "type": "CITY"
+      },
+      {
+        "start": 338,
+        "end": 349,
+        "text": "CHF 1'650.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 371,
+        "end": 382,
+        "text": "CHF 1'250.–",
+        "type": "AMOUNT"
+      }
+    ],
+    [
+      {
+        "start": 0,
+        "end": 21,
+        "text": "Aaretal Generalbau AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 69,
+        "end": 76,
+        "text": "Tadesse",
+        "type": "FAMILY"
+      },
+      {
+        "start": 168,
+        "end": 178,
+        "text": "01.05.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 221,
+        "end": 232,
+        "text": "CHF 1'650.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 245,
+        "end": 254,
+        "text": "Münsingen",
+        "type": "CITY"
+      },
+      {
+        "start": 256,
+        "end": 266,
+        "text": "30.03.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 267,
+        "end": 288,
+        "text": "E. Kühni-Rothenbühler",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 4,
+        "end": 14,
+        "text": "08.04.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 48,
+        "end": 55,
+        "text": "Meseret",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,132 @@
+{
+  "name": "train-es-0046",
+  "description": "Two documents: e-mail of a couple about unpaid wages in a guesthouse and owner's reply, Gastro, Spanish, family. Written by hand, all data is fictional.",
+  "documents": [
+    "De: hnos.soliz@gmail.com\nPara: pension.alpenrose.grindelwald@bluewin.ch\nFecha: 05.11.2024\n\nSeñor Kaufmann:\n\nSomos el matrimonio Solíz, trabajamos con usted toda la temporada de verano en la Pension Alpenrose. Hasta hoy no nos ha pagado el salario de octubre, CHF 3'400.– para cada uno, ni las vacaciones. Ya dejamos el cuarto el 31.10.2024 y entregamos la llave a su hija.\n\nEsperamos el pago esta semana.\n\nSaludos",
+    "Los Solíz se fueron dos semanas antes de lo acordado. Por eso descuento CHF 1'000.– a cada uno. El resto lo pago el 20.11.2024. E. Kaufmann"
+  ],
+  "expected": [
+    {
+      "text": "hnos.soliz@gmail.com",
+      "type": "EMAIL"
+    },
+    {
+      "text": "pension.alpenrose.grindelwald@bluewin.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "05.11.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Kaufmann",
+      "type": "PERSON"
+    },
+    {
+      "text": "Solíz",
+      "type": "FAMILY"
+    },
+    {
+      "text": "Pension Alpenrose",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "CHF 3'400.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "31.10.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 1'000.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "20.11.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "E. Kaufmann",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 4,
+        "end": 24,
+        "text": "hnos.soliz@gmail.com",
+        "type": "EMAIL"
+      },
+      {
+        "start": 31,
+        "end": 71,
+        "text": "pension.alpenrose.grindelwald@bluewin.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 79,
+        "end": 89,
+        "text": "05.11.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 97,
+        "end": 105,
+        "text": "Kaufmann",
+        "type": "PERSON"
+      },
+      {
+        "start": 128,
+        "end": 133,
+        "text": "Solíz",
+        "type": "FAMILY"
+      },
+      {
+        "start": 190,
+        "end": 207,
+        "text": "Pension Alpenrose",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 259,
+        "end": 270,
+        "text": "CHF 3'400.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 329,
+        "end": 339,
+        "text": "31.10.2024",
+        "type": "DATE"
+      }
+    ],
+    [
+      {
+        "start": 4,
+        "end": 9,
+        "text": "Solíz",
+        "type": "FAMILY"
+      },
+      {
+        "start": 72,
+        "end": 83,
+        "text": "CHF 1'000.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 116,
+        "end": 126,
+        "text": "20.11.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 128,
+        "end": 139,
+        "text": "E. Kaufmann",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

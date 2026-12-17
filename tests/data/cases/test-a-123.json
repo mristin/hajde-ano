@@ -1,0 +1,83 @@
+{
+  "name": "test-a-123",
+  "description": "Logistics apprentice told his apprenticeship is terminated after being late, long unrecorded hours, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "hallo frau Bossert\n\nich bin der Yannick Rüegsegger, ich mache die lehre als Logistiker EFZ bei der Thur Distribution AG in Frauenfeld (2. lehrjahr). mein Berufsbildner Herr Kaspar Gmür hat mir am freitag gesagt das sie den lehrvertrag auflösen weil ich 3x zu spät war. ich habe aber nichts unterschrieben.\n\ndazu muss ich seit märz fast immer bis 19 uhr bleiben und auch am samstag, die stunden schreibt niemand auf. der lohn ist 900 fr im monat.\n\nmeine mutter sagt ich soll ihnen schreiben. darf die firma das einfach so?\n\ngruss yannick"
+  ],
+  "expected": [
+    {
+      "text": "Bossert",
+      "type": "PERSON"
+    },
+    {
+      "text": "Yannick Rüegsegger",
+      "type": "PERSON"
+    },
+    {
+      "text": "Thur Distribution AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Frauenfeld",
+      "type": "CITY"
+    },
+    {
+      "text": "Kaspar Gmür",
+      "type": "PERSON"
+    },
+    {
+      "text": "900 fr",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "yannick",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 11,
+        "end": 18,
+        "text": "Bossert",
+        "type": "PERSON"
+      },
+      {
+        "start": 32,
+        "end": 50,
+        "text": "Yannick Rüegsegger",
+        "type": "PERSON"
+      },
+      {
+        "start": 99,
+        "end": 119,
+        "text": "Thur Distribution AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 123,
+        "end": 133,
+        "text": "Frauenfeld",
+        "type": "CITY"
+      },
+      {
+        "start": 173,
+        "end": 184,
+        "text": "Kaspar Gmür",
+        "type": "PERSON"
+      },
+      {
+        "start": 429,
+        "end": 435,
+        "text": "900 fr",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 529,
+        "end": 536,
+        "text": "yannick",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

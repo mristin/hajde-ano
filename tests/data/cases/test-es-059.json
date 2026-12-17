@@ -1,0 +1,155 @@
+{
+  "name": "test-es-059",
+  "description": "Interpreter note at Unia, cleaner paid by apartment for end-of-tenancy cleaning, Reinigung, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Nota de la intérprete (alemán-español), Unia, secretariado de Baden, 30 de abril de 2025\n\nInterpretada la conversación entre el Sr. Kurt Hächler (Unia) y el Sr. Osvaldo Benítez Ríos, paraguayo. El Sr. Benítez trabaja para Endreinigung Express Aargau GmbH haciendo limpiezas de final de alquiler con garantía de entrega (Abnahmegarantie). Le pagan una suma fija por piso: 150 francos por un piso de 3,5 habitaciones, aunque a veces tarda 10 o 12 horas. Si la administración rechaza la entrega, tiene que volver sin cobrar.\n\nEl Sr. Hächler le explicó que el salario por pieza no puede quedar por debajo del mínimo por hora. El Sr. Benítez trae una libreta con sus horas desde el 3 de marzo. Su compañero, Sr. Julio Cañete, está en la misma situación pero no se atreve a venir.\n\nIntérprete: Amaia Goikoetxea"
+  ],
+  "expected": [
+    {
+      "text": "Baden",
+      "type": "CITY"
+    },
+    {
+      "text": "30 de abril de 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Kurt Hächler",
+      "type": "PERSON"
+    },
+    {
+      "text": "Unia",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Osvaldo Benítez Ríos",
+      "type": "PERSON"
+    },
+    {
+      "text": "paraguayo",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Benítez",
+      "type": "PERSON"
+    },
+    {
+      "text": "Endreinigung Express Aargau GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "150 francos",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Hächler",
+      "type": "PERSON"
+    },
+    {
+      "text": "3 de marzo",
+      "type": "DATE"
+    },
+    {
+      "text": "Julio Cañete",
+      "type": "PERSON"
+    },
+    {
+      "text": "Amaia Goikoetxea",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 40,
+        "end": 44,
+        "text": "Unia",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 62,
+        "end": 67,
+        "text": "Baden",
+        "type": "CITY"
+      },
+      {
+        "start": 69,
+        "end": 88,
+        "text": "30 de abril de 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 132,
+        "end": 144,
+        "text": "Kurt Hächler",
+        "type": "PERSON"
+      },
+      {
+        "start": 146,
+        "end": 150,
+        "text": "Unia",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 161,
+        "end": 181,
+        "text": "Osvaldo Benítez Ríos",
+        "type": "PERSON"
+      },
+      {
+        "start": 183,
+        "end": 192,
+        "text": "paraguayo",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 201,
+        "end": 208,
+        "text": "Benítez",
+        "type": "PERSON"
+      },
+      {
+        "start": 222,
+        "end": 254,
+        "text": "Endreinigung Express Aargau GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 371,
+        "end": 382,
+        "text": "150 francos",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 530,
+        "end": 537,
+        "text": "Hächler",
+        "type": "PERSON"
+      },
+      {
+        "start": 629,
+        "end": 636,
+        "text": "Benítez",
+        "type": "PERSON"
+      },
+      {
+        "start": 677,
+        "end": 687,
+        "text": "3 de marzo",
+        "type": "DATE"
+      },
+      {
+        "start": 707,
+        "end": 719,
+        "text": "Julio Cañete",
+        "type": "PERSON"
+      },
+      {
+        "start": 788,
+        "end": 804,
+        "text": "Amaia Goikoetxea",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

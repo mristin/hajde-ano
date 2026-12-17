@@ -1,0 +1,63 @@
+{
+  "name": "train-k-160",
+  "description": "SMS of an apprentice cleaner, boss wants to keep her from vocational school, Reinigung. Written by hand, all data is fictional.",
+  "documents": [
+    "SMS an Unia Basel, 02.12.2025, 21:47\n\nhallo hier ist Jovana Marković, lehrling bei Putzteufel Reinigungen GmbH. chef will mich ab montag nur noch putzen lassen ohne schule weil zu wenig leute. darf er das?? meine nr 076 912 44 01"
+  ],
+  "expected": [
+    {
+      "text": "Unia Basel",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "02.12.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Jovana Marković",
+      "type": "PERSON"
+    },
+    {
+      "text": "Putzteufel Reinigungen GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "076 912 44 01",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 7,
+        "end": 17,
+        "text": "Unia Basel",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 19,
+        "end": 29,
+        "text": "02.12.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 53,
+        "end": 68,
+        "text": "Jovana Marković",
+        "type": "PERSON"
+      },
+      {
+        "start": 83,
+        "end": 110,
+        "text": "Putzteufel Reinigungen GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 216,
+        "end": 229,
+        "text": "076 912 44 01",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

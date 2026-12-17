@@ -1,0 +1,182 @@
+{
+  "name": "test-es-169",
+  "description": "Courier company's final bill for damages in a staff room and the driver's reply, Logistik, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Kurierwerk Glattal GmbH – Industriestrasse 15 – 8305 Dietlikon\n\nSr. Jhonatan Escalona Briceño\nDietlikon, 11.04.2025\n\nLiquidación final de la habitación del personal\n\nDurante la inspección del 4 de abril de 2025 se constataron los siguientes daños: puerta del baño rota, piso manchado, colchón inutilizable. Los costos ascienden a CHF 1'860.50. Descontamos su depósito de CHF 600.– y le pedimos pagar la diferencia de CHF 1'260.50 en 30 días.\n\nSaludos\nKaspar Leuenberger, Flottenleiter",
+    "Estimado Sr. Leuenberger, no acepto la factura. La puerta del baño ya estaba rota cuando entré en enero de 2023, se lo dije a la Sra. Kocher de la oficina. El colchón tenía más de diez años. No firmé ningún protocolo el 4 de abril. Exijo la devolución de mi depósito. Jhonatan Escalona"
+  ],
+  "expected": [
+    {
+      "text": "Kurierwerk Glattal GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Industriestrasse 15",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "8305",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Dietlikon",
+      "type": "CITY"
+    },
+    {
+      "text": "Jhonatan Escalona Briceño",
+      "type": "PERSON"
+    },
+    {
+      "text": "11.04.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "4 de abril de 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 1'860.50",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 600.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 1'260.50",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Kaspar Leuenberger",
+      "type": "PERSON"
+    },
+    {
+      "text": "Leuenberger",
+      "type": "PERSON"
+    },
+    {
+      "text": "enero de 2023",
+      "type": "DATE"
+    },
+    {
+      "text": "Kocher",
+      "type": "PERSON"
+    },
+    {
+      "text": "4 de abril",
+      "type": "DATE"
+    },
+    {
+      "text": "Jhonatan Escalona",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 23,
+        "text": "Kurierwerk Glattal GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 26,
+        "end": 45,
+        "text": "Industriestrasse 15",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 48,
+        "end": 52,
+        "text": "8305",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 53,
+        "end": 62,
+        "text": "Dietlikon",
+        "type": "CITY"
+      },
+      {
+        "start": 68,
+        "end": 93,
+        "text": "Jhonatan Escalona Briceño",
+        "type": "PERSON"
+      },
+      {
+        "start": 94,
+        "end": 103,
+        "text": "Dietlikon",
+        "type": "CITY"
+      },
+      {
+        "start": 105,
+        "end": 115,
+        "text": "11.04.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 192,
+        "end": 210,
+        "text": "4 de abril de 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 330,
+        "end": 342,
+        "text": "CHF 1'860.50",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 371,
+        "end": 380,
+        "text": "CHF 600.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 417,
+        "end": 429,
+        "text": "CHF 1'260.50",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 451,
+        "end": 469,
+        "text": "Kaspar Leuenberger",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 13,
+        "end": 24,
+        "text": "Leuenberger",
+        "type": "PERSON"
+      },
+      {
+        "start": 98,
+        "end": 111,
+        "text": "enero de 2023",
+        "type": "DATE"
+      },
+      {
+        "start": 134,
+        "end": 140,
+        "text": "Kocher",
+        "type": "PERSON"
+      },
+      {
+        "start": 220,
+        "end": 230,
+        "text": "4 de abril",
+        "type": "DATE"
+      },
+      {
+        "start": 268,
+        "end": 285,
+        "text": "Jhonatan Escalona",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

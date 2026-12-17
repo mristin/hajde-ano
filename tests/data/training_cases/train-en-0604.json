@@ -1,0 +1,73 @@
+{
+  "name": "train-en-0604",
+  "description": "SMS from a mover to his team leader about cash pay, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "Hi Beat, its Jaroslav. Still waiting for cash from saturday move in Thalwil, 9 hours, you said 250 francs. Also Tomasz not paid. pls today, rent due on 30.9."
+  ],
+  "expected": [
+    {
+      "text": "Beat",
+      "type": "PERSON"
+    },
+    {
+      "text": "Jaroslav",
+      "type": "PERSON"
+    },
+    {
+      "text": "Thalwil",
+      "type": "CITY"
+    },
+    {
+      "text": "250 francs",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Tomasz",
+      "type": "PERSON"
+    },
+    {
+      "text": "30.9.",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 3,
+        "end": 7,
+        "text": "Beat",
+        "type": "PERSON"
+      },
+      {
+        "start": 13,
+        "end": 21,
+        "text": "Jaroslav",
+        "type": "PERSON"
+      },
+      {
+        "start": 68,
+        "end": 75,
+        "text": "Thalwil",
+        "type": "CITY"
+      },
+      {
+        "start": 95,
+        "end": 105,
+        "text": "250 francs",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 112,
+        "end": 118,
+        "text": "Tomasz",
+        "type": "PERSON"
+      },
+      {
+        "start": 152,
+        "end": 157,
+        "text": "30.9.",
+        "type": "DATE"
+      }
+    ]
+  ]
+}

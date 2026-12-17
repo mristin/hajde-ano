@@ -1,0 +1,208 @@
+{
+  "name": "train-c-162",
+  "description": "Cleaner's cash deposit for a company flat kept for alleged cleaning costs, Reinigung, Mietschutz. Written by hand, all data is fictional.",
+  "documents": [
+    "Von: zuzia.pietrzak@example.pl\nAn: beratung@mieterverband-zug.example.ch\nBetreff: Kaution zurück?\n\nGuten Tag\nIch habe bis 30. September 2025 bei Perlweiss Reinigung AG in Cham gearbeitet und auch in ihre Wohnung gewohnt, Knonauerstrasse 18, 6330 Cham, zusammen mit 3 andere Frauen. Am Anfang ich habe Kaution 1800 CHF bar bezahlt an Herr Odermatt, er hat Quittung geschrieben. Jetzt er sagt, Kaution ist für Reinigung von Wohnung und neue Matratze. Aber ich habe Wohnung selbst geputzt, ich bin Putzfrau! Bei Abgabe am 1.10. er hat nichts gesagt, kein Protokoll.\nKann ich etwas machen? Ich bin bald wieder in Polen.\nDanke, Zuzanna Pietrzak\nTel. +41 76 418 22 09",
+    "Antwort Mieterverband Zug, 14.10.2025\n\nLiebe Frau Pietrzak\nEine Kaution in bar ist nicht zulässig; das Depot muss auf ein Sperrkonto auf Ihren Namen (Art. 257e OR). Ohne Abnahmeprotokoll kann Herr Odermatt nachträglich kaum Mängel geltend machen. Wir fordern ihn auf, bis 31.10.2025 zu zahlen. Bitte schicken Sie uns ein Foto der Quittung und Ihre Kontoverbindung.\nFreundliche Grüsse\nRuth Niederberger"
+  ],
+  "expected": [
+    {
+      "text": "zuzia.pietrzak@example.pl",
+      "type": "EMAIL"
+    },
+    {
+      "text": "beratung@mieterverband-zug.example.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "30. September 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Perlweiss Reinigung AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Cham",
+      "type": "CITY"
+    },
+    {
+      "text": "Knonauerstrasse 18",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "6330",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "1800 CHF",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Odermatt",
+      "type": "PERSON"
+    },
+    {
+      "text": "1.10.",
+      "type": "DATE"
+    },
+    {
+      "text": "Polen",
+      "type": "COUNTRY"
+    },
+    {
+      "text": "Zuzanna Pietrzak",
+      "type": "PERSON"
+    },
+    {
+      "text": "+41 76 418 22 09",
+      "type": "PHONE"
+    },
+    {
+      "text": "Mieterverband Zug",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "14.10.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Pietrzak",
+      "type": "PERSON"
+    },
+    {
+      "text": "31.10.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Ruth Niederberger",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 5,
+        "end": 30,
+        "text": "zuzia.pietrzak@example.pl",
+        "type": "EMAIL"
+      },
+      {
+        "start": 35,
+        "end": 72,
+        "text": "beratung@mieterverband-zug.example.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 122,
+        "end": 140,
+        "text": "30. September 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 145,
+        "end": 167,
+        "text": "Perlweiss Reinigung AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 171,
+        "end": 175,
+        "text": "Cham",
+        "type": "CITY"
+      },
+      {
+        "start": 221,
+        "end": 239,
+        "text": "Knonauerstrasse 18",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 241,
+        "end": 245,
+        "text": "6330",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 246,
+        "end": 250,
+        "text": "Cham",
+        "type": "CITY"
+      },
+      {
+        "start": 309,
+        "end": 317,
+        "text": "1800 CHF",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 338,
+        "end": 346,
+        "text": "Odermatt",
+        "type": "PERSON"
+      },
+      {
+        "start": 519,
+        "end": 524,
+        "text": "1.10.",
+        "type": "DATE"
+      },
+      {
+        "start": 609,
+        "end": 614,
+        "text": "Polen",
+        "type": "COUNTRY"
+      },
+      {
+        "start": 623,
+        "end": 639,
+        "text": "Zuzanna Pietrzak",
+        "type": "PERSON"
+      },
+      {
+        "start": 645,
+        "end": 661,
+        "text": "+41 76 418 22 09",
+        "type": "PHONE"
+      }
+    ],
+    [
+      {
+        "start": 8,
+        "end": 25,
+        "text": "Mieterverband Zug",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 27,
+        "end": 37,
+        "text": "14.10.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 50,
+        "end": 58,
+        "text": "Pietrzak",
+        "type": "PERSON"
+      },
+      {
+        "start": 197,
+        "end": 205,
+        "text": "Odermatt",
+        "type": "PERSON"
+      },
+      {
+        "start": 272,
+        "end": 282,
+        "text": "31.10.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 384,
+        "end": 401,
+        "text": "Ruth Niederberger",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

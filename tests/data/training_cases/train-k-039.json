@@ -1,0 +1,114 @@
+{
+  "name": "train-k-039",
+  "description": "Dishwasher's December wage withheld after two weeks of illness, Albanian voice message and German translation, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "Mesazh zanor (shqip), 22.01.2026:\n«Përshëndetje, jam Valon. Shefi në Restaurant Kastanienhof më tha që nuk ma paguan rrogën për dhjetor, sepse isha i sëmurë dy javë. Kam raport mjekësor. Ju lutem më ndihmoni.»",
+    "Übersetzung (Dolmetscherin Blerta Musliu): «Guten Tag, ich bin Valon. Der Chef im Restaurant Kastanienhof hat mir gesagt, dass er mir den Lohn für Dezember nicht bezahlt, weil ich zwei Wochen krank war. Ich habe ein Arztzeugnis. Bitte helfen Sie mir.»\n\nNotiz: Valon Hoti, Abwäscher im Restaurant Kastanienhof in Schaffhausen, angestellt seit Mai 2025. Auch im ersten Dienstjahr gilt die Taggeldpflicht nach L-GAV. Lohnabrechnung Dezember fehlt ganz (sonst netto ca. CHF 3'480.–)."
+  ],
+  "expected": [
+    {
+      "text": "22.01.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Valon",
+      "type": "PERSON"
+    },
+    {
+      "text": "Restaurant Kastanienhof",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Blerta Musliu",
+      "type": "PERSON"
+    },
+    {
+      "text": "Valon Hoti",
+      "type": "PERSON"
+    },
+    {
+      "text": "Schaffhausen",
+      "type": "CITY"
+    },
+    {
+      "text": "Mai 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 3'480.–",
+      "type": "AMOUNT"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 22,
+        "end": 32,
+        "text": "22.01.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 53,
+        "end": 58,
+        "text": "Valon",
+        "type": "PERSON"
+      },
+      {
+        "start": 69,
+        "end": 92,
+        "text": "Restaurant Kastanienhof",
+        "type": "ORGANIZATION"
+      }
+    ],
+    [
+      {
+        "start": 27,
+        "end": 40,
+        "text": "Blerta Musliu",
+        "type": "PERSON"
+      },
+      {
+        "start": 63,
+        "end": 68,
+        "text": "Valon",
+        "type": "PERSON"
+      },
+      {
+        "start": 82,
+        "end": 105,
+        "text": "Restaurant Kastanienhof",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 260,
+        "end": 270,
+        "text": "Valon Hoti",
+        "type": "PERSON"
+      },
+      {
+        "start": 285,
+        "end": 308,
+        "text": "Restaurant Kastanienhof",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 312,
+        "end": 324,
+        "text": "Schaffhausen",
+        "type": "CITY"
+      },
+      {
+        "start": 342,
+        "end": 350,
+        "text": "Mai 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 466,
+        "end": 477,
+        "text": "CHF 3'480.–",
+        "type": "AMOUNT"
+      }
+    ]
+  ]
+}

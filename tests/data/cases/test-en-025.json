@@ -1,0 +1,235 @@
+{
+  "name": "test-en-025",
+  "description": "Application to the unemployment fund for insolvency compensation after a hotel bankruptcy, Gastro, English working copy. Written by hand, all data is fictional.",
+  "documents": [
+    "Working copy in English – application for insolvency compensation\n\nTo: Arbeitslosenkasse des Kantons Wallis, Place du Midi 40, 1950 Sion\n\nApplicant: Mohammed Al-Hariri, born 09.02.1987, Syrian, F permit, AHV 756.9031.4486.20, Route de Sion 12, 3960 Sierre\nEmployer: Hôtel du Glacier Crans SA, bankruptcy declared by the Tribunal de district de Sierre on 11 March 2025\n\nOutstanding wages:\n– January 2025: CHF 4,180\n– February 2025: CHF 4,180\n– 1 to 11 March 2025: CHF 1,532\nTotal: CHF 9,892\n\nPayment to: CH38 0076 5001 0331 2840 7, Banque Cantonale du Valais.\nThe applicant has filed his claim with the Office des faillites de Sierre (claim no. F-25-0217)."
+  ],
+  "expected": [
+    {
+      "text": "Arbeitslosenkasse des Kantons Wallis",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "Place du Midi 40",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "1950",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Sion",
+      "type": "CITY"
+    },
+    {
+      "text": "Mohammed Al-Hariri",
+      "type": "PERSON"
+    },
+    {
+      "text": "09.02.1987",
+      "type": "DATE_OF_BIRTH"
+    },
+    {
+      "text": "Syrian",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "756.9031.4486.20",
+      "type": "SOCIAL_SECURITY_NUMBER"
+    },
+    {
+      "text": "Route de Sion 12",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "3960",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Sierre",
+      "type": "CITY"
+    },
+    {
+      "text": "Hôtel du Glacier Crans SA",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Tribunal de district de Sierre",
+      "type": "COURT"
+    },
+    {
+      "text": "11 March 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 4,180",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 1,532",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 9,892",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CH38 0076 5001 0331 2840 7",
+      "type": "IBAN"
+    },
+    {
+      "text": "Banque Cantonale du Valais",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Office des faillites de Sierre",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "F-25-0217",
+      "type": "CASE_NUMBER"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 71,
+        "end": 107,
+        "text": "Arbeitslosenkasse des Kantons Wallis",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 109,
+        "end": 125,
+        "text": "Place du Midi 40",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 127,
+        "end": 131,
+        "text": "1950",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 132,
+        "end": 136,
+        "text": "Sion",
+        "type": "CITY"
+      },
+      {
+        "start": 149,
+        "end": 167,
+        "text": "Mohammed Al-Hariri",
+        "type": "PERSON"
+      },
+      {
+        "start": 174,
+        "end": 184,
+        "text": "09.02.1987",
+        "type": "DATE_OF_BIRTH"
+      },
+      {
+        "start": 186,
+        "end": 192,
+        "text": "Syrian",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 208,
+        "end": 224,
+        "text": "756.9031.4486.20",
+        "type": "SOCIAL_SECURITY_NUMBER"
+      },
+      {
+        "start": 226,
+        "end": 242,
+        "text": "Route de Sion 12",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 244,
+        "end": 248,
+        "text": "3960",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 249,
+        "end": 255,
+        "text": "Sierre",
+        "type": "CITY"
+      },
+      {
+        "start": 266,
+        "end": 291,
+        "text": "Hôtel du Glacier Crans SA",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 320,
+        "end": 350,
+        "text": "Tribunal de district de Sierre",
+        "type": "COURT"
+      },
+      {
+        "start": 354,
+        "end": 367,
+        "text": "11 March 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 404,
+        "end": 413,
+        "text": "CHF 4,180",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 431,
+        "end": 440,
+        "text": "CHF 4,180",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 448,
+        "end": 461,
+        "text": "11 March 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 463,
+        "end": 472,
+        "text": "CHF 1,532",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 480,
+        "end": 489,
+        "text": "CHF 9,892",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 503,
+        "end": 529,
+        "text": "CH38 0076 5001 0331 2840 7",
+        "type": "IBAN"
+      },
+      {
+        "start": 531,
+        "end": 557,
+        "text": "Banque Cantonale du Valais",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 602,
+        "end": 632,
+        "text": "Office des faillites de Sierre",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 644,
+        "end": 653,
+        "text": "F-25-0217",
+        "type": "CASE_NUMBER"
+      }
+    ]
+  ]
+}

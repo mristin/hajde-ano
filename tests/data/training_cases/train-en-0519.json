@@ -1,0 +1,153 @@
+{
+  "name": "train-en-0519",
+  "description": "Housekeeping staff paid per room, piece rate, chat with counsellor, hotel. Written by hand, all data is fictional.",
+  "documents": [
+    "WhatsApp, 03.09.2025\n\nJoy: good evening maam, this is joy tolentino from the hotel in Davos\nJoy: they pay us 7 franc per room now not per hour. today 14 rooms = 98 franc for 8 hour\nMarlene Casty: Hello Joy, thank you for writing. Is this the Hotel Seehorn Davos?\nJoy: yes. the new housekeeping company Alpclean Services AG. before we were hotel staff\nMarlene Casty: Please keep a list each day: date, number of rooms, start and end time. Piece rate is allowed only if you reach at least the minimum wage per hour. We can meet on Saturday in Davos Platz.\nJoy: ok thank u. also my friend rosalinda same problem"
+  ],
+  "expected": [
+    {
+      "text": "03.09.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Joy",
+      "type": "PERSON"
+    },
+    {
+      "text": "joy tolentino",
+      "type": "PERSON"
+    },
+    {
+      "text": "Davos",
+      "type": "CITY"
+    },
+    {
+      "text": "7 franc",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "98 franc",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Marlene Casty",
+      "type": "PERSON"
+    },
+    {
+      "text": "Hotel Seehorn Davos",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Alpclean Services AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Davos Platz",
+      "type": "CITY"
+    },
+    {
+      "text": "rosalinda",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 10,
+        "end": 20,
+        "text": "03.09.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 22,
+        "end": 25,
+        "text": "Joy",
+        "type": "PERSON"
+      },
+      {
+        "start": 54,
+        "end": 67,
+        "text": "joy tolentino",
+        "type": "PERSON"
+      },
+      {
+        "start": 86,
+        "end": 91,
+        "text": "Davos",
+        "type": "CITY"
+      },
+      {
+        "start": 92,
+        "end": 95,
+        "text": "Joy",
+        "type": "PERSON"
+      },
+      {
+        "start": 109,
+        "end": 116,
+        "text": "7 franc",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 161,
+        "end": 169,
+        "text": "98 franc",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 181,
+        "end": 194,
+        "text": "Marlene Casty",
+        "type": "PERSON"
+      },
+      {
+        "start": 202,
+        "end": 205,
+        "text": "Joy",
+        "type": "PERSON"
+      },
+      {
+        "start": 242,
+        "end": 261,
+        "text": "Hotel Seehorn Davos",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 263,
+        "end": 266,
+        "text": "Joy",
+        "type": "PERSON"
+      },
+      {
+        "start": 302,
+        "end": 322,
+        "text": "Alpclean Services AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 351,
+        "end": 364,
+        "text": "Marlene Casty",
+        "type": "PERSON"
+      },
+      {
+        "start": 541,
+        "end": 552,
+        "text": "Davos Platz",
+        "type": "CITY"
+      },
+      {
+        "start": 554,
+        "end": 557,
+        "text": "Joy",
+        "type": "PERSON"
+      },
+      {
+        "start": 586,
+        "end": 595,
+        "text": "rosalinda",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,139 @@
+{
+  "name": "test-es-363",
+  "description": "Family of vineyard workers in farm housing given notice, Spanish advice note, harvest, tenancy. Written by hand, all data is fictional.",
+  "documents": [
+    "Nota de la consulta jurídica – ASLOCA Vaud, Lausanne, 17 de octubre de 2024\n\nLa familia Huanca (padre, madre y tres hijos, peruanos) vive desde 2019 en una casa de la finca Cave du Grand Clos en Lutry. El padre, Sr. Teodoro Huanca, trabajaba todo el año en las viñas. Tras la vendimia el propietario, Sr. Jean-Daniel Chappuis, lo despidió y a la vez les entregó la rescisión del alquiler para el 31 de diciembre de 2024.\n\nAlquiler mensual: CHF 1'150.– (descontado del salario). No hay formulario oficial de rescisión.\n\nConclusión: la rescisión no respeta la forma y es nula. Se redacta carta. Los Huanca piden también ayuda para buscar otro trabajo; se les remite al Office régional de placement de Lausanne."
+  ],
+  "expected": [
+    {
+      "text": "ASLOCA Vaud",
+      "type": "ORG_ABBREVIATION"
+    },
+    {
+      "text": "Lausanne",
+      "type": "CITY"
+    },
+    {
+      "text": "17 de octubre de 2024",
+      "type": "DATE"
+    },
+    {
+      "text": "peruanos",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Cave du Grand Clos",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Lutry",
+      "type": "CITY"
+    },
+    {
+      "text": "Teodoro Huanca",
+      "type": "PERSON"
+    },
+    {
+      "text": "Huanca",
+      "type": "PERSON"
+    },
+    {
+      "text": "Jean-Daniel Chappuis",
+      "type": "PERSON"
+    },
+    {
+      "text": "31 de diciembre de 2024",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 1'150.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Office régional de placement de Lausanne",
+      "type": "GOVERNMENT_AGENCY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 31,
+        "end": 42,
+        "text": "ASLOCA Vaud",
+        "type": "ORG_ABBREVIATION"
+      },
+      {
+        "start": 44,
+        "end": 52,
+        "text": "Lausanne",
+        "type": "CITY"
+      },
+      {
+        "start": 54,
+        "end": 75,
+        "text": "17 de octubre de 2024",
+        "type": "DATE"
+      },
+      {
+        "start": 88,
+        "end": 94,
+        "text": "Huanca",
+        "type": "PERSON"
+      },
+      {
+        "start": 123,
+        "end": 131,
+        "text": "peruanos",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 173,
+        "end": 191,
+        "text": "Cave du Grand Clos",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 195,
+        "end": 200,
+        "text": "Lutry",
+        "type": "CITY"
+      },
+      {
+        "start": 216,
+        "end": 230,
+        "text": "Teodoro Huanca",
+        "type": "PERSON"
+      },
+      {
+        "start": 305,
+        "end": 325,
+        "text": "Jean-Daniel Chappuis",
+        "type": "PERSON"
+      },
+      {
+        "start": 396,
+        "end": 419,
+        "text": "31 de diciembre de 2024",
+        "type": "DATE"
+      },
+      {
+        "start": 440,
+        "end": 451,
+        "text": "CHF 1'150.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 597,
+        "end": 603,
+        "text": "Huanca",
+        "type": "PERSON"
+      },
+      {
+        "start": 667,
+        "end": 707,
+        "text": "Office régional de placement de Lausanne",
+        "type": "GOVERNMENT_AGENCY"
+      }
+    ]
+  ]
+}

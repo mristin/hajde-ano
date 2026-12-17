@@ -1,0 +1,85 @@
+{
+  "name": "test-en-244",
+  "description": "WhatsApp from waiter with broken leg asking about holiday days during sick leave, Gastro, English. Written by hand, all data is fictional.",
+  "documents": [
+    "Liam O'Sullivan: hey Sandra, quick q. I broke my leg skiing on 04.01. (not at work). Berghaus Tannenboden Flumserberg says my 5 days holiday in Feb are \"used up\" because I'm off anyway. Fair??\nSandra (Unia): Hi Liam, no – holidays don't count while you're unable to work, you keep them. Send me your certificate and the Feb roster.\nLiam O'Sullivan: legend, thanks"
+  ],
+  "expected": [
+    {
+      "text": "Liam O'Sullivan",
+      "type": "PERSON"
+    },
+    {
+      "text": "Sandra",
+      "type": "PERSON"
+    },
+    {
+      "text": "04.01.",
+      "type": "DATE"
+    },
+    {
+      "text": "Berghaus Tannenboden Flumserberg",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Unia",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Liam",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 15,
+        "text": "Liam O'Sullivan",
+        "type": "PERSON"
+      },
+      {
+        "start": 21,
+        "end": 27,
+        "text": "Sandra",
+        "type": "PERSON"
+      },
+      {
+        "start": 63,
+        "end": 69,
+        "text": "04.01.",
+        "type": "DATE"
+      },
+      {
+        "start": 85,
+        "end": 117,
+        "text": "Berghaus Tannenboden Flumserberg",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 193,
+        "end": 199,
+        "text": "Sandra",
+        "type": "PERSON"
+      },
+      {
+        "start": 201,
+        "end": 205,
+        "text": "Unia",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 211,
+        "end": 215,
+        "text": "Liam",
+        "type": "PERSON"
+      },
+      {
+        "start": 332,
+        "end": 347,
+        "text": "Liam O'Sullivan",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

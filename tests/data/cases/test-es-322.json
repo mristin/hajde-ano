@@ -1,0 +1,123 @@
+{
+  "name": "test-es-322",
+  "description": "Nanny injured at work, accident insurance not concluded by employer, domestic work, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Notas de consulta – 12 de junio de 2024\n\nLa Sra. Keyla Mercedes Almonte, dominicana, trabaja como niñera para la Sra. Ladina Gartmann en Chur, 20 horas por semana. El 27 de mayo de 2024 se cayó en la escalera de la casa con el niño en brazos y se rompió la muñeca. El hospital (Spital Plessur Chur) le envió una factura de CHF 3'870.40 porque no hay seguro de accidentes.\n\nLa Sra. Gartmann no la había asegurado. Según la LAA el empleador debe asegurar a toda persona empleada; si no lo hizo, interviene la Ersatzkasse UVG y luego se dirige contra la empleadora.\n\nTarea: llenar con la Sra. Almonte la declaración de accidente para la Ersatzkasse."
+  ],
+  "expected": [
+    {
+      "text": "12 de junio de 2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Keyla Mercedes Almonte",
+      "type": "PERSON"
+    },
+    {
+      "text": "dominicana",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Ladina Gartmann",
+      "type": "PERSON"
+    },
+    {
+      "text": "Chur",
+      "type": "CITY"
+    },
+    {
+      "text": "27 de mayo de 2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Spital Plessur Chur",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "CHF 3'870.40",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Gartmann",
+      "type": "PERSON"
+    },
+    {
+      "text": "Ersatzkasse UVG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Almonte",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 20,
+        "end": 39,
+        "text": "12 de junio de 2024",
+        "type": "DATE"
+      },
+      {
+        "start": 49,
+        "end": 71,
+        "text": "Keyla Mercedes Almonte",
+        "type": "PERSON"
+      },
+      {
+        "start": 73,
+        "end": 83,
+        "text": "dominicana",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 118,
+        "end": 133,
+        "text": "Ladina Gartmann",
+        "type": "PERSON"
+      },
+      {
+        "start": 137,
+        "end": 141,
+        "text": "Chur",
+        "type": "CITY"
+      },
+      {
+        "start": 167,
+        "end": 185,
+        "text": "27 de mayo de 2024",
+        "type": "DATE"
+      },
+      {
+        "start": 278,
+        "end": 297,
+        "text": "Spital Plessur Chur",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 323,
+        "end": 335,
+        "text": "CHF 3'870.40",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 381,
+        "end": 389,
+        "text": "Gartmann",
+        "type": "PERSON"
+      },
+      {
+        "start": 507,
+        "end": 522,
+        "text": "Ersatzkasse UVG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 590,
+        "end": 597,
+        "text": "Almonte",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,202 @@
+{
+  "name": "test-c-007",
+  "description": "Unpaid Sunday supplements and threats not to rehire, Gastro, Ascona. Written by hand, all data is fictional.",
+  "documents": [
+    "SMS-Verlauf, vom Klienten weitergeleitet (Iker Etxeberria, Koch, Ristorante Lungolago, Ascona):\n\nFabio B.: Iker domani doppio turno, brunch + sera. Matteo è malato.\nIker: ok capo. ma domenica è sempre doppio e nella busta paga non vedo il supplemento\nFabio B.: Il supplemento è già nel salario, l'abbiamo detto all'inizio\nIker: no, contratto dice supplemento domenica Fr. 50. ich habe auch in mai 6 sonntage gemacht\nFabio B.: Wenn du Probleme machst, nächstes Jahr keine Saison mehr für dich. Basta.",
+    "Notiz OCST Locarno, 4.6.2025: Arbeitgeberin ist die Lungolago Gastronomia SA, Via Collegio 7, 6612 Ascona. Iker (spanischer Staatsangehöriger, Bewilligung L) will bis Saisonende bleiben, die Zuschläge aber schriftlich geltend machen. Von Ostern bis Ende Mai zählt er 11 Sonn- und Feiertage mit Doppelschicht. Lohnabrechnungen April und Mai 2025 kopiert, Arbeitsvertrag folgt."
+  ],
+  "expected": [
+    {
+      "text": "Iker Etxeberria",
+      "type": "PERSON"
+    },
+    {
+      "text": "Ristorante Lungolago",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Ascona",
+      "type": "CITY"
+    },
+    {
+      "text": "Fabio B.",
+      "type": "PERSON"
+    },
+    {
+      "text": "Iker",
+      "type": "PERSON"
+    },
+    {
+      "text": "Matteo",
+      "type": "PERSON"
+    },
+    {
+      "text": "Fr. 50",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "OCST",
+      "type": "ORG_ABBREVIATION"
+    },
+    {
+      "text": "Locarno",
+      "type": "CITY"
+    },
+    {
+      "text": "4.6.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Lungolago Gastronomia SA",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Via Collegio 7",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "6612",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "spanischer",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Mai 2025",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 42,
+        "end": 57,
+        "text": "Iker Etxeberria",
+        "type": "PERSON"
+      },
+      {
+        "start": 65,
+        "end": 85,
+        "text": "Ristorante Lungolago",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 87,
+        "end": 93,
+        "text": "Ascona",
+        "type": "CITY"
+      },
+      {
+        "start": 97,
+        "end": 105,
+        "text": "Fabio B.",
+        "type": "PERSON"
+      },
+      {
+        "start": 107,
+        "end": 111,
+        "text": "Iker",
+        "type": "PERSON"
+      },
+      {
+        "start": 148,
+        "end": 154,
+        "text": "Matteo",
+        "type": "PERSON"
+      },
+      {
+        "start": 165,
+        "end": 169,
+        "text": "Iker",
+        "type": "PERSON"
+      },
+      {
+        "start": 251,
+        "end": 259,
+        "text": "Fabio B.",
+        "type": "PERSON"
+      },
+      {
+        "start": 322,
+        "end": 326,
+        "text": "Iker",
+        "type": "PERSON"
+      },
+      {
+        "start": 368,
+        "end": 374,
+        "text": "Fr. 50",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 416,
+        "end": 424,
+        "text": "Fabio B.",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 6,
+        "end": 10,
+        "text": "OCST",
+        "type": "ORG_ABBREVIATION"
+      },
+      {
+        "start": 11,
+        "end": 18,
+        "text": "Locarno",
+        "type": "CITY"
+      },
+      {
+        "start": 20,
+        "end": 28,
+        "text": "4.6.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 52,
+        "end": 76,
+        "text": "Lungolago Gastronomia SA",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 78,
+        "end": 92,
+        "text": "Via Collegio 7",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 94,
+        "end": 98,
+        "text": "6612",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 99,
+        "end": 105,
+        "text": "Ascona",
+        "type": "CITY"
+      },
+      {
+        "start": 107,
+        "end": 111,
+        "text": "Iker",
+        "type": "PERSON"
+      },
+      {
+        "start": 113,
+        "end": 123,
+        "text": "spanischer",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 336,
+        "end": 344,
+        "text": "Mai 2025",
+        "type": "DATE"
+      }
+    ]
+  ]
+}

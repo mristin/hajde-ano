@@ -1,0 +1,87 @@
+{
+  "name": "train-es-0285",
+  "description": "Chat between worker and boss about dismissal during probation and sickness, cleaning, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Jefa Marlies: Wilson, hablé con la oficina. Como estás en período de prueba, terminamos el contrato con 7 días. Último día 14.04.\nWilson: pero señora estoy enfermo desde el 9, tengo certificado\nJefa Marlies: En la prueba no cuenta, lo siento.\nWilson: el sindicato me dijo que si cuenta, que se alarga la prueba\nJefa Marlies: Mándame el certificado a marlies@hausglanz-thun.ch y lo miro con el Herr Brügger."
+  ],
+  "expected": [
+    {
+      "text": "Marlies",
+      "type": "PERSON"
+    },
+    {
+      "text": "Wilson",
+      "type": "PERSON"
+    },
+    {
+      "text": "14.04.",
+      "type": "DATE"
+    },
+    {
+      "text": "marlies@hausglanz-thun.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "Brügger",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 5,
+        "end": 12,
+        "text": "Marlies",
+        "type": "PERSON"
+      },
+      {
+        "start": 14,
+        "end": 20,
+        "text": "Wilson",
+        "type": "PERSON"
+      },
+      {
+        "start": 123,
+        "end": 129,
+        "text": "14.04.",
+        "type": "DATE"
+      },
+      {
+        "start": 130,
+        "end": 136,
+        "text": "Wilson",
+        "type": "PERSON"
+      },
+      {
+        "start": 199,
+        "end": 206,
+        "text": "Marlies",
+        "type": "PERSON"
+      },
+      {
+        "start": 243,
+        "end": 249,
+        "text": "Wilson",
+        "type": "PERSON"
+      },
+      {
+        "start": 316,
+        "end": 323,
+        "text": "Marlies",
+        "type": "PERSON"
+      },
+      {
+        "start": 350,
+        "end": 375,
+        "text": "marlies@hausglanz-thun.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 398,
+        "end": 405,
+        "text": "Brügger",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

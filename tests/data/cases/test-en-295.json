@@ -1,0 +1,123 @@
+{
+  "name": "test-en-295",
+  "description": "Debt collection by a former employee for notice-period wages, English summary of the payment order, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "Explanation for the client (English)\n\nDear Mr Lacsamana,\n\nThe Betreibungsamt Luzern has issued the payment order (Zahlungsbefehl) no. 25-104876 against Seehotel Lido Meggen AG on 14 March 2025 for CHF 8,260 plus interest at 5% from 1 December 2024. This is the amount of your wages for the two-month notice period after your summary dismissal of 30 November 2024, which we consider unjustified.\n\nThe hotel has 10 days to file an objection (Rechtsvorschlag). If it does, we will have to go to the Schlichtungsbehörde Luzern first. I will let you know.\n\nKind regards,\nFabian Odermann, Syna Zentralschweiz"
+  ],
+  "expected": [
+    {
+      "text": "Lacsamana",
+      "type": "PERSON"
+    },
+    {
+      "text": "Betreibungsamt Luzern",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "25-104876",
+      "type": "DEBT_COLLECTION_REF"
+    },
+    {
+      "text": "Seehotel Lido Meggen AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "14 March 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 8,260",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "1 December 2024",
+      "type": "DATE"
+    },
+    {
+      "text": "30 November 2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Schlichtungsbehörde Luzern",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "Fabian Odermann",
+      "type": "PERSON"
+    },
+    {
+      "text": "Syna Zentralschweiz",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 46,
+        "end": 55,
+        "text": "Lacsamana",
+        "type": "PERSON"
+      },
+      {
+        "start": 62,
+        "end": 83,
+        "text": "Betreibungsamt Luzern",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 134,
+        "end": 143,
+        "text": "25-104876",
+        "type": "DEBT_COLLECTION_REF"
+      },
+      {
+        "start": 152,
+        "end": 175,
+        "text": "Seehotel Lido Meggen AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 179,
+        "end": 192,
+        "text": "14 March 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 197,
+        "end": 206,
+        "text": "CHF 8,260",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 232,
+        "end": 247,
+        "text": "1 December 2024",
+        "type": "DATE"
+      },
+      {
+        "start": 346,
+        "end": 362,
+        "text": "30 November 2024",
+        "type": "DATE"
+      },
+      {
+        "start": 496,
+        "end": 522,
+        "text": "Schlichtungsbehörde Luzern",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 566,
+        "end": 581,
+        "text": "Fabian Odermann",
+        "type": "PERSON"
+      },
+      {
+        "start": 583,
+        "end": 602,
+        "text": "Syna Zentralschweiz",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

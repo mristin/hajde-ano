@@ -1,0 +1,149 @@
+{
+  "name": "train-a-200",
+  "description": "Daughter writes for mother dismissed after 20 years in a hotel kitchen, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "Betreff: Kündigung meiner Mutter nach 20 Jahren\n\nSehr geehrte Damen und Herren\n\nIch heisse Drita Hoxhaj-Rama und schreibe für meine Mutter, Remzije Hoxhaj, 59, wohnhaft Gönhardweg 21, 5000 Aarau. Sie arbeitet seit März 2005 als Küchenhilfe im Hotel Schachen Aarau (Schachen Hotels AG).\n\nIm Herbst hatte sie eine Schulteroperation. Nach der Rückkehr am 6. Januar 2026 konnte sie nur 50 % arbeiten, laut Arzt für zwei Monate. Am 30. Januar hat ihr der Küchenchef, Herr Stefan Wüest, im Namen der Direktion die Kündigung übergeben, auf Ende April. Begründung: «Wir brauchen jemanden, der voll belastbar ist.»\n\nMeine Mutter hat 20 Jahre lang nie gefehlt, ausser für diese Operation. Sie hat sehr geweint. Sie spricht Deutsch, aber Briefe verstehe ich besser, deshalb schreibe ich.\n\nIst die Kündigung erlaubt? Sie war zum Zeitpunkt der Kündigung noch teilweise krankgeschrieben.\n\nVielen Dank für Ihre Hilfe\nDrita Hoxhaj-Rama\ndrita.hoxhaj@example.ch\n076 248 15 93"
+  ],
+  "expected": [
+    {
+      "text": "Drita Hoxhaj-Rama",
+      "type": "PERSON"
+    },
+    {
+      "text": "Remzije Hoxhaj",
+      "type": "PERSON"
+    },
+    {
+      "text": "Gönhardweg 21",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "5000",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Aarau",
+      "type": "CITY"
+    },
+    {
+      "text": "März 2005",
+      "type": "DATE"
+    },
+    {
+      "text": "Hotel Schachen Aarau",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Schachen Hotels AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "6. Januar 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "30. Januar",
+      "type": "DATE"
+    },
+    {
+      "text": "Stefan Wüest",
+      "type": "PERSON"
+    },
+    {
+      "text": "drita.hoxhaj@example.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "076 248 15 93",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 91,
+        "end": 108,
+        "text": "Drita Hoxhaj-Rama",
+        "type": "PERSON"
+      },
+      {
+        "start": 140,
+        "end": 154,
+        "text": "Remzije Hoxhaj",
+        "type": "PERSON"
+      },
+      {
+        "start": 169,
+        "end": 182,
+        "text": "Gönhardweg 21",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 184,
+        "end": 188,
+        "text": "5000",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 189,
+        "end": 194,
+        "text": "Aarau",
+        "type": "CITY"
+      },
+      {
+        "start": 214,
+        "end": 223,
+        "text": "März 2005",
+        "type": "DATE"
+      },
+      {
+        "start": 243,
+        "end": 263,
+        "text": "Hotel Schachen Aarau",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 265,
+        "end": 283,
+        "text": "Schachen Hotels AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 352,
+        "end": 366,
+        "text": "6. Januar 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 427,
+        "end": 437,
+        "text": "30. Januar",
+        "type": "DATE"
+      },
+      {
+        "start": 467,
+        "end": 479,
+        "text": "Stefan Wüest",
+        "type": "PERSON"
+      },
+      {
+        "start": 902,
+        "end": 919,
+        "text": "Drita Hoxhaj-Rama",
+        "type": "PERSON"
+      },
+      {
+        "start": 920,
+        "end": 943,
+        "text": "drita.hoxhaj@example.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 944,
+        "end": 957,
+        "text": "076 248 15 93",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

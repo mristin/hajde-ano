@@ -1,0 +1,166 @@
+{
+  "name": "train-es-0268",
+  "description": "E-mail from employer HR justifying summary dismissal and worker's reply, cleaning, Spanish, two documents. Written by hand, all data is fictional.",
+  "documents": [
+    "De: rrhh@nitida-services.ch\nPara: e.gualpa@bluewin.ch\nFecha: 03.02.2025\n\nSr. Gualpa:\n\nLe confirmamos su despido con efecto inmediato. El 31.01.2025 usted no se presentó a su turno en el Kantonsspital Baselland en Liestal sin avisar, por tercera vez en dos meses, a pesar de la advertencia escrita del 12.12.2024. Su salario de enero, CHF 2'964.35 neto, se le transferirá a fin de mes.\n\nNítida Services AG\nMonika Tanner, Personal",
+    "Señora Tanner, el 31 de enero yo estaba en urgencias con mi hijo, se lo dije por teléfono al supervisor Kevin a las 5:40. Tengo el papel del hospital. Las otras dos veces tenía certificado médico. No acepto el despido. Edison Gualpa"
+  ],
+  "expected": [
+    {
+      "text": "rrhh@nitida-services.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "e.gualpa@bluewin.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "03.02.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Gualpa",
+      "type": "PERSON"
+    },
+    {
+      "text": "31.01.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Kantonsspital Baselland",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Liestal",
+      "type": "CITY"
+    },
+    {
+      "text": "12.12.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 2'964.35",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Nítida Services AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Monika Tanner",
+      "type": "PERSON"
+    },
+    {
+      "text": "Tanner",
+      "type": "PERSON"
+    },
+    {
+      "text": "31 de enero",
+      "type": "DATE"
+    },
+    {
+      "text": "Kevin",
+      "type": "PERSON"
+    },
+    {
+      "text": "Edison Gualpa",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 4,
+        "end": 27,
+        "text": "rrhh@nitida-services.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 34,
+        "end": 53,
+        "text": "e.gualpa@bluewin.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 61,
+        "end": 71,
+        "text": "03.02.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 77,
+        "end": 83,
+        "text": "Gualpa",
+        "type": "PERSON"
+      },
+      {
+        "start": 137,
+        "end": 147,
+        "text": "31.01.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 186,
+        "end": 209,
+        "text": "Kantonsspital Baselland",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 213,
+        "end": 220,
+        "text": "Liestal",
+        "type": "CITY"
+      },
+      {
+        "start": 301,
+        "end": 311,
+        "text": "12.12.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 334,
+        "end": 346,
+        "text": "CHF 2'964.35",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 386,
+        "end": 404,
+        "text": "Nítida Services AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 405,
+        "end": 418,
+        "text": "Monika Tanner",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 7,
+        "end": 13,
+        "text": "Tanner",
+        "type": "PERSON"
+      },
+      {
+        "start": 18,
+        "end": 29,
+        "text": "31 de enero",
+        "type": "DATE"
+      },
+      {
+        "start": 104,
+        "end": 109,
+        "text": "Kevin",
+        "type": "PERSON"
+      },
+      {
+        "start": 219,
+        "end": 232,
+        "text": "Edison Gualpa",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

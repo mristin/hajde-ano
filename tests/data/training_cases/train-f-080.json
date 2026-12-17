@@ -1,0 +1,109 @@
+{
+  "name": "train-f-080",
+  "description": "Short SMS exchange between a restaurant owner in Roggwil and a cook about a wage advance deducted twice, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "Dragan: Guten Tag Frau Ammann, auf Lohnzettel März ist Vorschuss Fr. 500 wieder abgezogen. Schon im Februar abgezogen. Bitte korrigieren.\nAmmann Rössli Roggwil: Hallo Dragan, ich schaue mit der Buchhalterin, Frau Kläy. Hast du die Quittung noch?\nDragan: Ja habe Foto. Schicke Ihnen.\nAmmann Rössli Roggwil: Danke. Kommt mit dem Aprillohn zurück, ok?\nDragan: Ok danke. Dragan Milošević-Pantić"
+  ],
+  "expected": [
+    {
+      "text": "Dragan",
+      "type": "PERSON"
+    },
+    {
+      "text": "Ammann",
+      "type": "PERSON"
+    },
+    {
+      "text": "Fr. 500",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Rössli Roggwil",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Kläy",
+      "type": "PERSON"
+    },
+    {
+      "text": "Dragan Milošević-Pantić",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 6,
+        "text": "Dragan",
+        "type": "PERSON"
+      },
+      {
+        "start": 23,
+        "end": 29,
+        "text": "Ammann",
+        "type": "PERSON"
+      },
+      {
+        "start": 65,
+        "end": 72,
+        "text": "Fr. 500",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 138,
+        "end": 144,
+        "text": "Ammann",
+        "type": "PERSON"
+      },
+      {
+        "start": 145,
+        "end": 159,
+        "text": "Rössli Roggwil",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 167,
+        "end": 173,
+        "text": "Dragan",
+        "type": "PERSON"
+      },
+      {
+        "start": 213,
+        "end": 217,
+        "text": "Kläy",
+        "type": "PERSON"
+      },
+      {
+        "start": 246,
+        "end": 252,
+        "text": "Dragan",
+        "type": "PERSON"
+      },
+      {
+        "start": 283,
+        "end": 289,
+        "text": "Ammann",
+        "type": "PERSON"
+      },
+      {
+        "start": 290,
+        "end": 304,
+        "text": "Rössli Roggwil",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 349,
+        "end": 355,
+        "text": "Dragan",
+        "type": "PERSON"
+      },
+      {
+        "start": 367,
+        "end": 390,
+        "text": "Dragan Milošević-Pantić",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

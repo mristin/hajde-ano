@@ -1,0 +1,53 @@
+{
+  "name": "test-en-311",
+  "description": "Short SMS from a nanny to the mother she works for, care and domestic work, English. Written by hand, all data is fictional.",
+  "documents": [
+    "Hi Fabienne, Lia has fever again, 38.9. I gave her the syrup at 14:00. Btw it is the 5th and I still didnt get October salary, CHF 2,650. Can you transfer today pls? Thanks, Joy"
+  ],
+  "expected": [
+    {
+      "text": "Fabienne",
+      "type": "PERSON"
+    },
+    {
+      "text": "Lia",
+      "type": "PERSON"
+    },
+    {
+      "text": "CHF 2,650",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Joy",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 3,
+        "end": 11,
+        "text": "Fabienne",
+        "type": "PERSON"
+      },
+      {
+        "start": 13,
+        "end": 16,
+        "text": "Lia",
+        "type": "PERSON"
+      },
+      {
+        "start": 127,
+        "end": 136,
+        "text": "CHF 2,650",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 174,
+        "end": 177,
+        "text": "Joy",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

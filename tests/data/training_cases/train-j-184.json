@@ -1,0 +1,260 @@
+{
+  "name": "train-j-184",
+  "description": "Arbeitszeugnis with omissions and the lawyer's request for correction, kitchen chef, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "Restaurant Zunfthaus zur Waage\nWaage Gastronomie AG · Münsterhof 8 · 8001 Zürich\n\nArbeitszeugnis\n\nHerr Bilal Haddad, syrischer Staatsangehöriger, war vom 1. August 2021 bis 31. Oktober 2025 als Chef de partie in unserem Restaurant angestellt.\n\nHerr Haddad war für den Saucier-Posten verantwortlich. Seine Leistungen entsprachen unseren Erwartungen. Mit Vorgesetzten und Mitarbeitenden kam er aus.\n\nZürich, 31. Oktober 2025\nWaage Gastronomie AG\nChristoph Gysin-Rohrer",
+    "Anwaltskanzlei Schwab & Partner\nDr. Melanie Schwab\nRämistrasse 5, 8001 Zürich\n\nZürich, 19. November 2025\n\nSehr geehrter Herr Gysin-Rohrer\n\nDas Zeugnis meines Mandanten Bilal Haddad erwähnt weder seine Stellvertretung des Küchenchefs ab Mai 2023 noch die Lehrlingsausbildung. «Entsprachen unseren Erwartungen» und «kam aus» sind deutlich unterdurchschnittlich, obwohl Herr Haddad 2024 eine Lohnerhöhung und eine Prämie von Fr. 1'500.– erhielt. Ich ersuche um Korrektur gemäss beiliegendem Entwurf bis 3. Dezember 2025.\n\nDr. Melanie Schwab"
+  ],
+  "expected": [
+    {
+      "text": "Restaurant Zunfthaus zur Waage",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Waage Gastronomie AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Münsterhof 8",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "8001",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Zürich",
+      "type": "CITY"
+    },
+    {
+      "text": "Bilal Haddad",
+      "type": "PERSON"
+    },
+    {
+      "text": "syrischer",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "1. August 2021",
+      "type": "DATE"
+    },
+    {
+      "text": "31. Oktober 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Haddad",
+      "type": "PERSON"
+    },
+    {
+      "text": "Christoph Gysin-Rohrer",
+      "type": "PERSON"
+    },
+    {
+      "text": "Anwaltskanzlei Schwab & Partner",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Melanie Schwab",
+      "type": "PERSON"
+    },
+    {
+      "text": "Rämistrasse 5",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "19. November 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Gysin-Rohrer",
+      "type": "PERSON"
+    },
+    {
+      "text": "Mai 2023",
+      "type": "DATE"
+    },
+    {
+      "text": "Fr. 1'500.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "3. Dezember 2025",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 30,
+        "text": "Restaurant Zunfthaus zur Waage",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 31,
+        "end": 51,
+        "text": "Waage Gastronomie AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 54,
+        "end": 66,
+        "text": "Münsterhof 8",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 69,
+        "end": 73,
+        "text": "8001",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 74,
+        "end": 80,
+        "text": "Zürich",
+        "type": "CITY"
+      },
+      {
+        "start": 103,
+        "end": 115,
+        "text": "Bilal Haddad",
+        "type": "PERSON"
+      },
+      {
+        "start": 117,
+        "end": 126,
+        "text": "syrischer",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 154,
+        "end": 168,
+        "text": "1. August 2021",
+        "type": "DATE"
+      },
+      {
+        "start": 173,
+        "end": 189,
+        "text": "31. Oktober 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 249,
+        "end": 255,
+        "text": "Haddad",
+        "type": "PERSON"
+      },
+      {
+        "start": 398,
+        "end": 404,
+        "text": "Zürich",
+        "type": "CITY"
+      },
+      {
+        "start": 406,
+        "end": 422,
+        "text": "31. Oktober 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 423,
+        "end": 443,
+        "text": "Waage Gastronomie AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 444,
+        "end": 466,
+        "text": "Christoph Gysin-Rohrer",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 0,
+        "end": 31,
+        "text": "Anwaltskanzlei Schwab & Partner",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 36,
+        "end": 50,
+        "text": "Melanie Schwab",
+        "type": "PERSON"
+      },
+      {
+        "start": 51,
+        "end": 64,
+        "text": "Rämistrasse 5",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 66,
+        "end": 70,
+        "text": "8001",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 71,
+        "end": 77,
+        "text": "Zürich",
+        "type": "CITY"
+      },
+      {
+        "start": 79,
+        "end": 85,
+        "text": "Zürich",
+        "type": "CITY"
+      },
+      {
+        "start": 87,
+        "end": 104,
+        "text": "19. November 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 125,
+        "end": 137,
+        "text": "Gysin-Rohrer",
+        "type": "PERSON"
+      },
+      {
+        "start": 168,
+        "end": 180,
+        "text": "Bilal Haddad",
+        "type": "PERSON"
+      },
+      {
+        "start": 236,
+        "end": 244,
+        "text": "Mai 2023",
+        "type": "DATE"
+      },
+      {
+        "start": 372,
+        "end": 378,
+        "text": "Haddad",
+        "type": "PERSON"
+      },
+      {
+        "start": 422,
+        "end": 433,
+        "text": "Fr. 1'500.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 500,
+        "end": 516,
+        "text": "3. Dezember 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 523,
+        "end": 537,
+        "text": "Melanie Schwab",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

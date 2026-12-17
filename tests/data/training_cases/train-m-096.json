@@ -1,0 +1,73 @@
+{
+  "name": "train-m-096",
+  "description": "Message vocal transcrit, nettoyeur de nuit sans pause, famille du patron qui gère l'entreprise, French, Reinigung. Written by hand, all data is fictional.",
+  "documents": [
+    "[Message vocal, 2 mars 2025]\n\nOui bonjour Madame Pittet, c'est Jérémie Kabongo. Je vous appelle encore pour la paie. Les Favre, la famille qui a l'entreprise, m'ont dit que les nuits du dimanche à la clinique de Montreux ne sont pas payées en plus parce que «c'est compris dans le forfait». Mais moi j'ai jamais signé de forfait. En février j'ai fait quatre dimanches. Rappelez-moi au 077 412 85 06, merci beaucoup."
+  ],
+  "expected": [
+    {
+      "text": "2 mars 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Pittet",
+      "type": "PERSON"
+    },
+    {
+      "text": "Jérémie Kabongo",
+      "type": "PERSON"
+    },
+    {
+      "text": "Favre",
+      "type": "FAMILY"
+    },
+    {
+      "text": "Montreux",
+      "type": "CITY"
+    },
+    {
+      "text": "077 412 85 06",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 16,
+        "end": 27,
+        "text": "2 mars 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 49,
+        "end": 55,
+        "text": "Pittet",
+        "type": "PERSON"
+      },
+      {
+        "start": 63,
+        "end": 78,
+        "text": "Jérémie Kabongo",
+        "type": "PERSON"
+      },
+      {
+        "start": 121,
+        "end": 126,
+        "text": "Favre",
+        "type": "FAMILY"
+      },
+      {
+        "start": 212,
+        "end": 220,
+        "text": "Montreux",
+        "type": "CITY"
+      },
+      {
+        "start": 385,
+        "end": 398,
+        "text": "077 412 85 06",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

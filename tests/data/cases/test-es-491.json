@@ -1,0 +1,113 @@
+{
+  "name": "test-es-491",
+  "description": "E-mail from a worker to her union about a conciliation hearing she cannot attend, cleaning, Spanish with mistakes. Written by hand, all data is fictional.",
+  "documents": [
+    "De: kathe.morillo88@hotmail.com\nPara: info@sit-syndicat.ch\nFecha: 21/10/2025\n\nhola señora Guadalupe,\n\nperdon q le escriva tan tarde. la audiencia en el tribunal es el 28 de octubre pero mi hijo esta en el hospital en Meyrin y no puedo dejarlo. se puede cambiar la fecha?? el numero de la carta es C/21907/2025. la empresa es Lavanet Genève SA, la q me debe los 3 meses.\n\ngracias de corazon\nKatherine Morillo\n078 302 66 15"
+  ],
+  "expected": [
+    {
+      "text": "kathe.morillo88@hotmail.com",
+      "type": "EMAIL"
+    },
+    {
+      "text": "info@sit-syndicat.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "21/10/2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Guadalupe",
+      "type": "PERSON"
+    },
+    {
+      "text": "28 de octubre",
+      "type": "DATE"
+    },
+    {
+      "text": "Meyrin",
+      "type": "CITY"
+    },
+    {
+      "text": "C/21907/2025",
+      "type": "CASE_NUMBER"
+    },
+    {
+      "text": "Lavanet Genève SA",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Katherine Morillo",
+      "type": "PERSON"
+    },
+    {
+      "text": "078 302 66 15",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 4,
+        "end": 31,
+        "text": "kathe.morillo88@hotmail.com",
+        "type": "EMAIL"
+      },
+      {
+        "start": 38,
+        "end": 58,
+        "text": "info@sit-syndicat.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 66,
+        "end": 76,
+        "text": "21/10/2025",
+        "type": "DATE"
+      },
+      {
+        "start": 90,
+        "end": 99,
+        "text": "Guadalupe",
+        "type": "PERSON"
+      },
+      {
+        "start": 167,
+        "end": 180,
+        "text": "28 de octubre",
+        "type": "DATE"
+      },
+      {
+        "start": 217,
+        "end": 223,
+        "text": "Meyrin",
+        "type": "CITY"
+      },
+      {
+        "start": 297,
+        "end": 309,
+        "text": "C/21907/2025",
+        "type": "CASE_NUMBER"
+      },
+      {
+        "start": 325,
+        "end": 342,
+        "text": "Lavanet Genève SA",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 390,
+        "end": 407,
+        "text": "Katherine Morillo",
+        "type": "PERSON"
+      },
+      {
+        "start": 408,
+        "end": 421,
+        "text": "078 302 66 15",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

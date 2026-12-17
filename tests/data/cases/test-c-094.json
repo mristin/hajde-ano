@@ -1,0 +1,96 @@
+{
+  "name": "test-c-094",
+  "description": "Untaken holidays not paid out and reference letter delayed, Gastro, Kriens. Written by hand, all data is fictional.",
+  "documents": [
+    "Hallo Anastasiia\nAnbei Ihre Schlussabrechnung. Die Ferien sind alle bezogen. Das Zeugnis kommt, wenn ich Zeit habe.\nGruss\nRené Bucheli, Restaurant Kupferpfanne, Kriens",
+    "Herr Bucheli\nDas stimmt nicht. Ich habe 2025 nur 9 Ferientage gehabt, ich habe Anspruch auf 5 Wochen nach L-GAV, das sind 25 Tage. Es fehlen 16 Tage. Ich bitte um Auszahlung und um das Zeugnis bis 15. Februar 2026. Ich habe eine neue Stelle in Luzern und die Personalchefin will es sehen.\nAnastasiia Romaniuk"
+  ],
+  "expected": [
+    {
+      "text": "Anastasiia",
+      "type": "PERSON"
+    },
+    {
+      "text": "René Bucheli",
+      "type": "PERSON"
+    },
+    {
+      "text": "Restaurant Kupferpfanne",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Kriens",
+      "type": "CITY"
+    },
+    {
+      "text": "Bucheli",
+      "type": "PERSON"
+    },
+    {
+      "text": "15. Februar 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Luzern",
+      "type": "CITY"
+    },
+    {
+      "text": "Anastasiia Romaniuk",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 6,
+        "end": 16,
+        "text": "Anastasiia",
+        "type": "PERSON"
+      },
+      {
+        "start": 122,
+        "end": 134,
+        "text": "René Bucheli",
+        "type": "PERSON"
+      },
+      {
+        "start": 136,
+        "end": 159,
+        "text": "Restaurant Kupferpfanne",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 161,
+        "end": 167,
+        "text": "Kriens",
+        "type": "CITY"
+      }
+    ],
+    [
+      {
+        "start": 5,
+        "end": 12,
+        "text": "Bucheli",
+        "type": "PERSON"
+      },
+      {
+        "start": 197,
+        "end": 213,
+        "text": "15. Februar 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 244,
+        "end": 250,
+        "text": "Luzern",
+        "type": "CITY"
+      },
+      {
+        "start": 289,
+        "end": 308,
+        "text": "Anastasiia Romaniuk",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

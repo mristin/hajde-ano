@@ -1,0 +1,151 @@
+{
+  "name": "train-en-0625",
+  "description": "Three documents: courier's question, union reply, employer's statement on cargo bike expenses, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "Hi Lena, quick question: Cargomoto pays me CHF 0.40 per km for using my own e-cargo bike, but battery and repairs cost me way more. Is that ok? – Fionnuala",
+    "Hi Fionnuala, no, the employer must cover all necessary expenses (Art. 327b CO). Keep your receipts. I will ask Cargomoto for a statement. Best, Lena Wyrsch, Syna Schwyz-Uri",
+    "Statement Cargomoto AG, Luzern, 2 December 2024: Ms Fionnuala Ní Bhriain receives a flat expense rate that covers wear and tear. Repairs over CHF 150 are refunded on presentation of an invoice. Martin Gwerder, Operations"
+  ],
+  "expected": [
+    {
+      "text": "Lena",
+      "type": "PERSON"
+    },
+    {
+      "text": "Cargomoto",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "CHF 0.40",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Fionnuala",
+      "type": "PERSON"
+    },
+    {
+      "text": "Lena Wyrsch",
+      "type": "PERSON"
+    },
+    {
+      "text": "Syna Schwyz-Uri",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Cargomoto AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Luzern",
+      "type": "CITY"
+    },
+    {
+      "text": "2 December 2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Fionnuala Ní Bhriain",
+      "type": "PERSON"
+    },
+    {
+      "text": "CHF 150",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Martin Gwerder",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 3,
+        "end": 7,
+        "text": "Lena",
+        "type": "PERSON"
+      },
+      {
+        "start": 25,
+        "end": 34,
+        "text": "Cargomoto",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 43,
+        "end": 51,
+        "text": "CHF 0.40",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 146,
+        "end": 155,
+        "text": "Fionnuala",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 3,
+        "end": 12,
+        "text": "Fionnuala",
+        "type": "PERSON"
+      },
+      {
+        "start": 112,
+        "end": 121,
+        "text": "Cargomoto",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 145,
+        "end": 156,
+        "text": "Lena Wyrsch",
+        "type": "PERSON"
+      },
+      {
+        "start": 158,
+        "end": 173,
+        "text": "Syna Schwyz-Uri",
+        "type": "ORGANIZATION"
+      }
+    ],
+    [
+      {
+        "start": 10,
+        "end": 22,
+        "text": "Cargomoto AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 24,
+        "end": 30,
+        "text": "Luzern",
+        "type": "CITY"
+      },
+      {
+        "start": 32,
+        "end": 47,
+        "text": "2 December 2024",
+        "type": "DATE"
+      },
+      {
+        "start": 52,
+        "end": 72,
+        "text": "Fionnuala Ní Bhriain",
+        "type": "PERSON"
+      },
+      {
+        "start": 142,
+        "end": 149,
+        "text": "CHF 150",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 194,
+        "end": 208,
+        "text": "Martin Gwerder",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

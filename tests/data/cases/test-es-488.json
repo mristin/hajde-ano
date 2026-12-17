@@ -1,0 +1,101 @@
+{
+  "name": "test-es-488",
+  "description": "Chat between a worker and his lawyer about a settlement offer at the labour court, Gastro, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Gerson: dra buenas, el abogado de la Seerestaurant Möwe AG me llamo directo, ofrece 2500 para cerrar todo\nDra. Itziar Olabarrieta: Buenos días Gerson. No hable con él directamente, por favor. Nosotros reclamamos CHF 6'900.– y el juez en la audiencia del 4 de noviembre dijo que la mitad le parecía razonable.\nGerson: ok, y q hago\nDra. Itziar Olabarrieta: Nada. Yo le escribo hoy al Lic. Gut y le digo que menos de CHF 3'500.– no aceptamos. Le aviso."
+  ],
+  "expected": [
+    {
+      "text": "Gerson",
+      "type": "PERSON"
+    },
+    {
+      "text": "Seerestaurant Möwe AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Itziar Olabarrieta",
+      "type": "PERSON"
+    },
+    {
+      "text": "CHF 6'900.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "4 de noviembre",
+      "type": "DATE"
+    },
+    {
+      "text": "Gut",
+      "type": "PERSON"
+    },
+    {
+      "text": "CHF 3'500.–",
+      "type": "AMOUNT"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 6,
+        "text": "Gerson",
+        "type": "PERSON"
+      },
+      {
+        "start": 37,
+        "end": 58,
+        "text": "Seerestaurant Möwe AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 111,
+        "end": 129,
+        "text": "Itziar Olabarrieta",
+        "type": "PERSON"
+      },
+      {
+        "start": 143,
+        "end": 149,
+        "text": "Gerson",
+        "type": "PERSON"
+      },
+      {
+        "start": 212,
+        "end": 223,
+        "text": "CHF 6'900.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 254,
+        "end": 268,
+        "text": "4 de noviembre",
+        "type": "DATE"
+      },
+      {
+        "start": 309,
+        "end": 315,
+        "text": "Gerson",
+        "type": "PERSON"
+      },
+      {
+        "start": 335,
+        "end": 353,
+        "text": "Itziar Olabarrieta",
+        "type": "PERSON"
+      },
+      {
+        "start": 387,
+        "end": 390,
+        "text": "Gut",
+        "type": "PERSON"
+      },
+      {
+        "start": 414,
+        "end": 425,
+        "text": "CHF 3'500.–",
+        "type": "AMOUNT"
+      }
+    ]
+  ]
+}

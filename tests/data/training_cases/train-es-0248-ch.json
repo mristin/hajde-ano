@@ -1,0 +1,180 @@
+{
+  "name": "train-es-0248-ch",
+  "description": "Letter from a couple to their landlord-employer about rent while the husband is on accident leave, Gastro, Spanish, couple, with reply. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "Gstaad, 27 de febrero de 2025\n\nEstimado Sr. Reichenbach:\n\nLe escribimos los esposos Benavidez porque usted nos ha pedido pagar desde marzo el alquiler completo de la habitación del personal (CHF 690.–), y no el precio reducido de CHF 420.– que figura en el contrato de temporada del Chalet-Restaurant Wasserngrat.\n\nAlejandro sigue de baja por la fractura de clavícula del 30 de enero (accidente en la pista, camino a la cocina del restaurante de montaña) y la Suva le paga el 80 %. Valeria trabaja normalmente en el servicio. El contrato no dice nada de un aumento por accidente. Por favor, confírmenos que el alquiler sigue igual.\n\nAtentamente,\nAlejandro y Valeria Benavidez",
+    "Respuesta por SMS de Hansruedi Reichenbach, 28.02.2025:\n\"Ok, bleibt bei 420. Aber Valeria muss dann im März auch die Wäsche machen. Gruss HR\""
+  ],
+  "expected": [
+    {
+      "text": "Gstaad",
+      "type": "CITY"
+    },
+    {
+      "text": "27 de febrero de 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Reichenbach",
+      "type": "PERSON"
+    },
+    {
+      "text": "Benavidez",
+      "type": "PERSON"
+    },
+    {
+      "text": "CHF 690.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 420.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Chalet-Restaurant Wasserngrat",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Alejandro",
+      "type": "PERSON"
+    },
+    {
+      "text": "30 de enero",
+      "type": "DATE"
+    },
+    {
+      "text": "Suva",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Valeria",
+      "type": "PERSON"
+    },
+    {
+      "text": "Hansruedi Reichenbach",
+      "type": "PERSON"
+    },
+    {
+      "text": "28.02.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "HR",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 6,
+        "text": "Gstaad",
+        "type": "CITY"
+      },
+      {
+        "start": 8,
+        "end": 29,
+        "text": "27 de febrero de 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 44,
+        "end": 55,
+        "text": "Reichenbach",
+        "type": "PERSON"
+      },
+      {
+        "start": 84,
+        "end": 93,
+        "text": "Benavidez",
+        "type": "PERSON"
+      },
+      {
+        "start": 191,
+        "end": 200,
+        "text": "CHF 690.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 230,
+        "end": 239,
+        "text": "CHF 420.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 283,
+        "end": 312,
+        "text": "Chalet-Restaurant Wasserngrat",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 315,
+        "end": 324,
+        "text": "Alejandro",
+        "type": "PERSON"
+      },
+      {
+        "start": 372,
+        "end": 383,
+        "text": "30 de enero",
+        "type": "DATE"
+      },
+      {
+        "start": 460,
+        "end": 464,
+        "text": "Suva",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 482,
+        "end": 489,
+        "text": "Valeria",
+        "type": "PERSON"
+      },
+      {
+        "start": 646,
+        "end": 655,
+        "text": "Alejandro",
+        "type": "PERSON"
+      },
+      {
+        "start": 658,
+        "end": 665,
+        "text": "Valeria",
+        "type": "PERSON"
+      },
+      {
+        "start": 666,
+        "end": 675,
+        "text": "Benavidez",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 21,
+        "end": 42,
+        "text": "Hansruedi Reichenbach",
+        "type": "PERSON"
+      },
+      {
+        "start": 44,
+        "end": 54,
+        "text": "28.02.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 82,
+        "end": 89,
+        "text": "Valeria",
+        "type": "PERSON"
+      },
+      {
+        "start": 138,
+        "end": 140,
+        "text": "HR",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

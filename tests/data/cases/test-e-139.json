@@ -1,0 +1,63 @@
+{
+  "name": "test-e-139",
+  "description": "Short SMS from a cleaner to a friend about being sent home without pay, Reinigung. Written by hand, all data is fictional.",
+  "documents": [
+    "Nok, heute Chefin Frau Leuthold von Glanzstück Reinigungen schickt mich wieder nach Hause, sagt kein Kunde. Das ist dritte Mal im Oktober, sie zahlt nur Stunden die ich arbeite. Gestern Kollegin Siriwan auch. Kannst du fragen bei deine Gewerkschaft? Wanpen"
+  ],
+  "expected": [
+    {
+      "text": "Nok",
+      "type": "PERSON"
+    },
+    {
+      "text": "Leuthold",
+      "type": "PERSON"
+    },
+    {
+      "text": "Glanzstück Reinigungen",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Siriwan",
+      "type": "PERSON"
+    },
+    {
+      "text": "Wanpen",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 3,
+        "text": "Nok",
+        "type": "PERSON"
+      },
+      {
+        "start": 23,
+        "end": 31,
+        "text": "Leuthold",
+        "type": "PERSON"
+      },
+      {
+        "start": 36,
+        "end": 58,
+        "text": "Glanzstück Reinigungen",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 195,
+        "end": 202,
+        "text": "Siriwan",
+        "type": "PERSON"
+      },
+      {
+        "start": 250,
+        "end": 256,
+        "text": "Wanpen",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

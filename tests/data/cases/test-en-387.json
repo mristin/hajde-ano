@@ -1,0 +1,163 @@
+{
+  "name": "test-en-387",
+  "description": "Polish electrician's payslip with a contested deduction for private van use, form with handwritten remark, construction, English. Written by hand, all data is fictional.",
+  "documents": [
+    "PAYSLIP – October 2025\n\nEmployer: Elektro Albispass AG, Neue Dorfstrasse 31, 8135 Langnau am Albis\nEmployee: Krzysztof Pawlikowski-Nowak, personnel no. 2087\nAHV no.: 756.3318.9024.71\nPayment to: CH09 0483 5021 7766 3100 0 (Zürcher Landbank)\n\nHours worked: 186.5\nGross wage: CHF 5,968.00\nLunch allowance: CHF 352.00\nSocial insurance deductions: CHF 806.70\nDeduction \"van, private use\": CHF 450.00\nNet paid: CHF 5,063.30\n\nHandwritten by the client: \"van is only for work, I never use private!!\""
+  ],
+  "expected": [
+    {
+      "text": "October 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Elektro Albispass AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Neue Dorfstrasse 31",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "8135",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Langnau am Albis",
+      "type": "CITY"
+    },
+    {
+      "text": "Krzysztof Pawlikowski-Nowak",
+      "type": "PERSON"
+    },
+    {
+      "text": "2087",
+      "type": "CUSTOMER_NUMBER"
+    },
+    {
+      "text": "756.3318.9024.71",
+      "type": "SOCIAL_SECURITY_NUMBER"
+    },
+    {
+      "text": "CH09 0483 5021 7766 3100 0",
+      "type": "IBAN"
+    },
+    {
+      "text": "Zürcher Landbank",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "CHF 5,968.00",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 352.00",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 806.70",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 450.00",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 5,063.30",
+      "type": "AMOUNT"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 10,
+        "end": 22,
+        "text": "October 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 34,
+        "end": 54,
+        "text": "Elektro Albispass AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 56,
+        "end": 75,
+        "text": "Neue Dorfstrasse 31",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 77,
+        "end": 81,
+        "text": "8135",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 82,
+        "end": 98,
+        "text": "Langnau am Albis",
+        "type": "CITY"
+      },
+      {
+        "start": 109,
+        "end": 136,
+        "text": "Krzysztof Pawlikowski-Nowak",
+        "type": "PERSON"
+      },
+      {
+        "start": 152,
+        "end": 156,
+        "text": "2087",
+        "type": "CUSTOMER_NUMBER"
+      },
+      {
+        "start": 166,
+        "end": 182,
+        "text": "756.3318.9024.71",
+        "type": "SOCIAL_SECURITY_NUMBER"
+      },
+      {
+        "start": 195,
+        "end": 221,
+        "text": "CH09 0483 5021 7766 3100 0",
+        "type": "IBAN"
+      },
+      {
+        "start": 223,
+        "end": 239,
+        "text": "Zürcher Landbank",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 274,
+        "end": 286,
+        "text": "CHF 5,968.00",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 304,
+        "end": 314,
+        "text": "CHF 352.00",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 344,
+        "end": 354,
+        "text": "CHF 806.70",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 385,
+        "end": 395,
+        "text": "CHF 450.00",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 406,
+        "end": 418,
+        "text": "CHF 5,063.30",
+        "type": "AMOUNT"
+      }
+    ]
+  ]
+}

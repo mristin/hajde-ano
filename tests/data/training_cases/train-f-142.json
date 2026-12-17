@@ -1,0 +1,210 @@
+{
+  "name": "train-f-142",
+  "description": "Dismissal letter of a café waiter in Sion and union response, French, two documents, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "Café de la Planta – Planta Gastro Sàrl\nRue de Lausanne 8, 1950 Sion\n\nSion, le 27 janvier 2025\n\nMonsieur Gezim Hasani,\n\nNous vous signifions par la présente la résiliation de votre contrat de travail pour le 28 février 2025, pour motifs économiques. Votre solde de vacances (6 jours) sera pris pendant le délai de congé.\n\nSalutations\nAndré Pralong, gérant",
+    "Syna Valais\nM. André Pralong\n\nSion, le 4 février 2025\n\nMonsieur,\n\nNotre membre M. Hasani nous informe que vous avez engagé le 1er février un nouveau serveur à plein temps. Le motif économique invoqué paraît donc douteux. Nous constatons par ailleurs que M. Hasani a été en arrêt maladie du 20 janvier au 31 janvier 2025: la résiliation est intervenue pendant une période de protection et est nulle.\n\nNous vous prions de prendre position d'ici au 14 février 2025.\n\nCordialement\nNathalie Udry-Crettenand"
+  ],
+  "expected": [
+    {
+      "text": "Café de la Planta",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Planta Gastro Sàrl",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Rue de Lausanne 8",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "1950",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Sion",
+      "type": "CITY"
+    },
+    {
+      "text": "27 janvier 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Gezim Hasani",
+      "type": "PERSON"
+    },
+    {
+      "text": "28 février 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "André Pralong",
+      "type": "PERSON"
+    },
+    {
+      "text": "Syna Valais",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "4 février 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Hasani",
+      "type": "PERSON"
+    },
+    {
+      "text": "1er février",
+      "type": "DATE"
+    },
+    {
+      "text": "20 janvier",
+      "type": "DATE"
+    },
+    {
+      "text": "31 janvier 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "14 février 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Nathalie Udry-Crettenand",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 17,
+        "text": "Café de la Planta",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 20,
+        "end": 38,
+        "text": "Planta Gastro Sàrl",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 39,
+        "end": 56,
+        "text": "Rue de Lausanne 8",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 58,
+        "end": 62,
+        "text": "1950",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 63,
+        "end": 67,
+        "text": "Sion",
+        "type": "CITY"
+      },
+      {
+        "start": 69,
+        "end": 73,
+        "text": "Sion",
+        "type": "CITY"
+      },
+      {
+        "start": 78,
+        "end": 93,
+        "text": "27 janvier 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 104,
+        "end": 116,
+        "text": "Gezim Hasani",
+        "type": "PERSON"
+      },
+      {
+        "start": 207,
+        "end": 222,
+        "text": "28 février 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 333,
+        "end": 346,
+        "text": "André Pralong",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 0,
+        "end": 11,
+        "text": "Syna Valais",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 15,
+        "end": 28,
+        "text": "André Pralong",
+        "type": "PERSON"
+      },
+      {
+        "start": 30,
+        "end": 34,
+        "text": "Sion",
+        "type": "CITY"
+      },
+      {
+        "start": 39,
+        "end": 53,
+        "text": "4 février 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 82,
+        "end": 88,
+        "text": "Hasani",
+        "type": "PERSON"
+      },
+      {
+        "start": 126,
+        "end": 137,
+        "text": "1er février",
+        "type": "DATE"
+      },
+      {
+        "start": 257,
+        "end": 263,
+        "text": "Hasani",
+        "type": "PERSON"
+      },
+      {
+        "start": 290,
+        "end": 300,
+        "text": "20 janvier",
+        "type": "DATE"
+      },
+      {
+        "start": 304,
+        "end": 319,
+        "text": "31 janvier 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 446,
+        "end": 461,
+        "text": "14 février 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 477,
+        "end": 501,
+        "text": "Nathalie Udry-Crettenand",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

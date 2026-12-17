@@ -1,0 +1,135 @@
+{
+  "name": "train-es-0763",
+  "description": "Chat between two cleaners about unequal hourly rates between Swiss and foreign staff, Reinigung, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Nicol: oye ya viste lo que gana la nueva?\nNicol: la suiza que entró la semana pasada, Sandra\nJhoanna: no q paso\nNicol: 26.50 la hora!! nosotras 23.20 y yo llevo 4 años en Clean Factory Wil\nJhoanna: no puede ser, hacemos lo mismo, los mismos baños del hospital\nNicol: le voy a preguntar al Marco el jefe\nJhoanna: cuidado que el es vengativo, a la Mayra la sacaron del turno de dia cuando reclamo\nNicol: pues voy con el sindicato, una amiga fue a la Unia en St. Gallen y le ayudaron\nJhoanna: avisame y voy contigo"
+  ],
+  "expected": [
+    {
+      "text": "Nicol",
+      "type": "PERSON"
+    },
+    {
+      "text": "Sandra",
+      "type": "PERSON"
+    },
+    {
+      "text": "Jhoanna",
+      "type": "PERSON"
+    },
+    {
+      "text": "Clean Factory Wil",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Marco",
+      "type": "PERSON"
+    },
+    {
+      "text": "Mayra",
+      "type": "PERSON"
+    },
+    {
+      "text": "Unia",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "St. Gallen",
+      "type": "CITY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 5,
+        "text": "Nicol",
+        "type": "PERSON"
+      },
+      {
+        "start": 42,
+        "end": 47,
+        "text": "Nicol",
+        "type": "PERSON"
+      },
+      {
+        "start": 86,
+        "end": 92,
+        "text": "Sandra",
+        "type": "PERSON"
+      },
+      {
+        "start": 93,
+        "end": 100,
+        "text": "Jhoanna",
+        "type": "PERSON"
+      },
+      {
+        "start": 112,
+        "end": 117,
+        "text": "Nicol",
+        "type": "PERSON"
+      },
+      {
+        "start": 171,
+        "end": 188,
+        "text": "Clean Factory Wil",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 189,
+        "end": 196,
+        "text": "Jhoanna",
+        "type": "PERSON"
+      },
+      {
+        "start": 260,
+        "end": 265,
+        "text": "Nicol",
+        "type": "PERSON"
+      },
+      {
+        "start": 289,
+        "end": 294,
+        "text": "Marco",
+        "type": "PERSON"
+      },
+      {
+        "start": 303,
+        "end": 310,
+        "text": "Jhoanna",
+        "type": "PERSON"
+      },
+      {
+        "start": 346,
+        "end": 351,
+        "text": "Mayra",
+        "type": "PERSON"
+      },
+      {
+        "start": 395,
+        "end": 400,
+        "text": "Nicol",
+        "type": "PERSON"
+      },
+      {
+        "start": 448,
+        "end": 452,
+        "text": "Unia",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 456,
+        "end": 466,
+        "text": "St. Gallen",
+        "type": "CITY"
+      },
+      {
+        "start": 481,
+        "end": 488,
+        "text": "Jhoanna",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

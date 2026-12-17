@@ -1,0 +1,73 @@
+{
+  "name": "test-es-072",
+  "description": "Cleaner of a holiday flat paid by family through platform, Reinigung, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Hola, buenas. Me llamo Marcela Ospina, trabajo limpiando apartamentos de vacaciones en Verbier para los Fellay, una familia de allí que alquila seis pisos por Airbnb. Me pagan 35 francos por piso, cada cambio de huéspedes, da igual si tardo dos horas o cinco. Los sábados de temporada hago a veces los seis pisos. Desde diciembre no me han pagado el último mes, son 1'470 francos. La señora dice que soy autónoma. No tengo permiso, solo estoy aquí para la temporada. ¿Me pueden ayudar sin problemas con la policía? Mi número es 079 870 23 15. Gracias."
+  ],
+  "expected": [
+    {
+      "text": "Marcela Ospina",
+      "type": "PERSON"
+    },
+    {
+      "text": "Verbier",
+      "type": "CITY"
+    },
+    {
+      "text": "Fellay",
+      "type": "FAMILY"
+    },
+    {
+      "text": "35 francos",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "1'470 francos",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "079 870 23 15",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 23,
+        "end": 37,
+        "text": "Marcela Ospina",
+        "type": "PERSON"
+      },
+      {
+        "start": 87,
+        "end": 94,
+        "text": "Verbier",
+        "type": "CITY"
+      },
+      {
+        "start": 104,
+        "end": 110,
+        "text": "Fellay",
+        "type": "FAMILY"
+      },
+      {
+        "start": 176,
+        "end": 186,
+        "text": "35 francos",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 366,
+        "end": 379,
+        "text": "1'470 francos",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 528,
+        "end": 541,
+        "text": "079 870 23 15",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

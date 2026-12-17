@@ -1,0 +1,186 @@
+{
+  "name": "test-d-033",
+  "description": "Dismissal after complaining about sexual harassment in a parcel centre, e-mail in English, Logistik, Egerkingen. Written by hand, all data is fictional.",
+  "documents": [
+    "From: Hibo Mohamed Ali <hibo.ali@example.net>\nTo: Unia Olten\nSubject: problem at work\n\nHello, my name is Hibo, I am from Somalia and I work since 2 years in night shift at the parcel centre of Swiftbox AG in Egerkingen. My team leader Mr. Pascal Studer always makes jokes about my headscarf and he touched me two times. On 4 November I complained to HR (Ms. Andrea Flückiger). On 18 November I got the termination letter, 'for economic reasons'. Other people were hired the same week from the agency. Please can you help me. My phone 078 912 34 05.",
+    "Notiz U. Hofstetter, 20.11.2026: Rückruf gemacht, Frau Mohamed Ali kommt am 25.11. mit Kündigungsschreiben und Arbeitsvertrag. Vermutlich Rachekündigung nach Beschwerde wegen sexueller Belästigung. Frist für die schriftliche Einsprache beachten (vor Ende der Kündigungsfrist, also vor dem 31.1.2027)."
+  ],
+  "expected": [
+    {
+      "text": "Hibo Mohamed Ali",
+      "type": "PERSON"
+    },
+    {
+      "text": "hibo.ali@example.net",
+      "type": "EMAIL"
+    },
+    {
+      "text": "Unia Olten",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Hibo",
+      "type": "PERSON"
+    },
+    {
+      "text": "Somalia",
+      "type": "COUNTRY"
+    },
+    {
+      "text": "Swiftbox AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Egerkingen",
+      "type": "CITY"
+    },
+    {
+      "text": "Pascal Studer",
+      "type": "PERSON"
+    },
+    {
+      "text": "4 November",
+      "type": "DATE"
+    },
+    {
+      "text": "Andrea Flückiger",
+      "type": "PERSON"
+    },
+    {
+      "text": "18 November",
+      "type": "DATE"
+    },
+    {
+      "text": "078 912 34 05",
+      "type": "PHONE"
+    },
+    {
+      "text": "U. Hofstetter",
+      "type": "PERSON"
+    },
+    {
+      "text": "20.11.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Mohamed Ali",
+      "type": "PERSON"
+    },
+    {
+      "text": "25.11.",
+      "type": "DATE"
+    },
+    {
+      "text": "31.1.2027",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 6,
+        "end": 22,
+        "text": "Hibo Mohamed Ali",
+        "type": "PERSON"
+      },
+      {
+        "start": 24,
+        "end": 44,
+        "text": "hibo.ali@example.net",
+        "type": "EMAIL"
+      },
+      {
+        "start": 50,
+        "end": 60,
+        "text": "Unia Olten",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 105,
+        "end": 109,
+        "text": "Hibo",
+        "type": "PERSON"
+      },
+      {
+        "start": 121,
+        "end": 128,
+        "text": "Somalia",
+        "type": "COUNTRY"
+      },
+      {
+        "start": 193,
+        "end": 204,
+        "text": "Swiftbox AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 208,
+        "end": 218,
+        "text": "Egerkingen",
+        "type": "CITY"
+      },
+      {
+        "start": 239,
+        "end": 252,
+        "text": "Pascal Studer",
+        "type": "PERSON"
+      },
+      {
+        "start": 323,
+        "end": 333,
+        "text": "4 November",
+        "type": "DATE"
+      },
+      {
+        "start": 358,
+        "end": 374,
+        "text": "Andrea Flückiger",
+        "type": "PERSON"
+      },
+      {
+        "start": 380,
+        "end": 391,
+        "text": "18 November",
+        "type": "DATE"
+      },
+      {
+        "start": 534,
+        "end": 547,
+        "text": "078 912 34 05",
+        "type": "PHONE"
+      }
+    ],
+    [
+      {
+        "start": 6,
+        "end": 19,
+        "text": "U. Hofstetter",
+        "type": "PERSON"
+      },
+      {
+        "start": 21,
+        "end": 31,
+        "text": "20.11.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 55,
+        "end": 66,
+        "text": "Mohamed Ali",
+        "type": "PERSON"
+      },
+      {
+        "start": 76,
+        "end": 82,
+        "text": "25.11.",
+        "type": "DATE"
+      },
+      {
+        "start": 289,
+        "end": 298,
+        "text": "31.1.2027",
+        "type": "DATE"
+      }
+    ]
+  ]
+}

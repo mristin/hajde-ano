@@ -1,0 +1,159 @@
+{
+  "name": "test-es-314",
+  "description": "File note: family withholds passport of Filipino-Spanish domestic worker, domestic work, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Nota de expediente – Fachstelle Hausangestellte Zürichsee\nN.º de expediente: FHZ-2024-1187\nFecha: 29.10.2024\n\nLlamada de la Sra. Marjorie Lacsamana Tolentino (filipina con pasaporte español, habla castellano). Trabaja como empleada doméstica interna para la familia Al-Khoury en Küsnacht desde el 5 de mayo de 2024. Llegó con ellos desde Madrid.\n\nLa familia Al-Khoury le guardó el pasaporte «para que no se pierda». Trabaja de 6:30 a 22:00, sin día libre fijo. Recibió solo EUR 600 por mes, transferidos a una cuenta en Manila.\n\nIndicadores de explotación. Se ofrece alojamiento de emergencia. La Sra. Lacsamana prefiere esperar hasta el fin de semana; dará señal por WhatsApp al +41 77 902 13 58 (número de una amiga)."
+  ],
+  "expected": [
+    {
+      "text": "Fachstelle Hausangestellte Zürichsee",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "FHZ-2024-1187",
+      "type": "CASE_NUMBER"
+    },
+    {
+      "text": "29.10.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Marjorie Lacsamana Tolentino",
+      "type": "PERSON"
+    },
+    {
+      "text": "filipina",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "español",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Al-Khoury",
+      "type": "FAMILY"
+    },
+    {
+      "text": "Küsnacht",
+      "type": "CITY"
+    },
+    {
+      "text": "5 de mayo de 2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Madrid",
+      "type": "CITY"
+    },
+    {
+      "text": "EUR 600",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Manila",
+      "type": "CITY"
+    },
+    {
+      "text": "Lacsamana",
+      "type": "PERSON"
+    },
+    {
+      "text": "+41 77 902 13 58",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 21,
+        "end": 57,
+        "text": "Fachstelle Hausangestellte Zürichsee",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 77,
+        "end": 90,
+        "text": "FHZ-2024-1187",
+        "type": "CASE_NUMBER"
+      },
+      {
+        "start": 98,
+        "end": 108,
+        "text": "29.10.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 129,
+        "end": 157,
+        "text": "Marjorie Lacsamana Tolentino",
+        "type": "PERSON"
+      },
+      {
+        "start": 159,
+        "end": 167,
+        "text": "filipina",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 182,
+        "end": 189,
+        "text": "español",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 266,
+        "end": 275,
+        "text": "Al-Khoury",
+        "type": "FAMILY"
+      },
+      {
+        "start": 279,
+        "end": 287,
+        "text": "Küsnacht",
+        "type": "CITY"
+      },
+      {
+        "start": 297,
+        "end": 314,
+        "text": "5 de mayo de 2024",
+        "type": "DATE"
+      },
+      {
+        "start": 338,
+        "end": 344,
+        "text": "Madrid",
+        "type": "CITY"
+      },
+      {
+        "start": 358,
+        "end": 367,
+        "text": "Al-Khoury",
+        "type": "FAMILY"
+      },
+      {
+        "start": 474,
+        "end": 481,
+        "text": "EUR 600",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 520,
+        "end": 526,
+        "text": "Manila",
+        "type": "CITY"
+      },
+      {
+        "start": 602,
+        "end": 611,
+        "text": "Lacsamana",
+        "type": "PERSON"
+      },
+      {
+        "start": 680,
+        "end": 696,
+        "text": "+41 77 902 13 58",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,153 @@
+{
+  "name": "test-en-174",
+  "description": "E-mail from a delivery driver about electricity cut in a company container home, English, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "From: marcin.wojtaszek88@wp.pl\nTo: beratung@vpod-ost.ch\nSent: 2 February 2026\n\nGood day,\n\nmy name is Marcin Wojtaszek, I am Polish and I work for Ostwind Kurier GmbH in Gossau SG as a driver. The company lets four drivers live in containers on the yard, Mooswiesstrasse 31. We pay 400 CHF each.\n\nSince Friday there is no electricity because the boss, Mr Daniel Rohner, says we use too much for heaters. It is minus 8 degrees at night. Can he do this? I have contract until 31.08.2026.\n\nThank you,\nMarcin\n+48 601 228 913 / 077 492 17 60"
+  ],
+  "expected": [
+    {
+      "text": "marcin.wojtaszek88@wp.pl",
+      "type": "EMAIL"
+    },
+    {
+      "text": "beratung@vpod-ost.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "2 February 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Marcin Wojtaszek",
+      "type": "PERSON"
+    },
+    {
+      "text": "Polish",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Ostwind Kurier GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Gossau SG",
+      "type": "CITY"
+    },
+    {
+      "text": "Mooswiesstrasse 31",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "400 CHF",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Daniel Rohner",
+      "type": "PERSON"
+    },
+    {
+      "text": "31.08.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Marcin",
+      "type": "PERSON"
+    },
+    {
+      "text": "+48 601 228 913",
+      "type": "PHONE"
+    },
+    {
+      "text": "077 492 17 60",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 6,
+        "end": 30,
+        "text": "marcin.wojtaszek88@wp.pl",
+        "type": "EMAIL"
+      },
+      {
+        "start": 35,
+        "end": 55,
+        "text": "beratung@vpod-ost.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 62,
+        "end": 77,
+        "text": "2 February 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 101,
+        "end": 117,
+        "text": "Marcin Wojtaszek",
+        "type": "PERSON"
+      },
+      {
+        "start": 124,
+        "end": 130,
+        "text": "Polish",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 146,
+        "end": 165,
+        "text": "Ostwind Kurier GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 169,
+        "end": 178,
+        "text": "Gossau SG",
+        "type": "CITY"
+      },
+      {
+        "start": 254,
+        "end": 272,
+        "text": "Mooswiesstrasse 31",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 281,
+        "end": 288,
+        "text": "400 CHF",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 354,
+        "end": 367,
+        "text": "Daniel Rohner",
+        "type": "PERSON"
+      },
+      {
+        "start": 473,
+        "end": 483,
+        "text": "31.08.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 497,
+        "end": 503,
+        "text": "Marcin",
+        "type": "PERSON"
+      },
+      {
+        "start": 504,
+        "end": 519,
+        "text": "+48 601 228 913",
+        "type": "PHONE"
+      },
+      {
+        "start": 522,
+        "end": 535,
+        "text": "077 492 17 60",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

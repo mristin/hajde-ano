@@ -1,0 +1,73 @@
+{
+  "name": "train-n-129",
+  "description": "Former warehouse worker proposes a joint exit inspection of the employer's flat, French SMS, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "Bonjour Mme Crelier, ici Bogdan Ivanov, l'ancien magasinier. Je peux rendre l'appartement de la Rue des Prés 14 le samedi 29 novembre à 9h? Mon nouveau patron à Delémont m'attend lundi. Je voudrais faire l'état des lieux ensemble avec vous et recevoir une copie signée. Merci, 078 451 66 20"
+  ],
+  "expected": [
+    {
+      "text": "Crelier",
+      "type": "PERSON"
+    },
+    {
+      "text": "Bogdan Ivanov",
+      "type": "PERSON"
+    },
+    {
+      "text": "Rue des Prés 14",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "29 novembre",
+      "type": "DATE"
+    },
+    {
+      "text": "Delémont",
+      "type": "CITY"
+    },
+    {
+      "text": "078 451 66 20",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 12,
+        "end": 19,
+        "text": "Crelier",
+        "type": "PERSON"
+      },
+      {
+        "start": 25,
+        "end": 38,
+        "text": "Bogdan Ivanov",
+        "type": "PERSON"
+      },
+      {
+        "start": 96,
+        "end": 111,
+        "text": "Rue des Prés 14",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 122,
+        "end": 133,
+        "text": "29 novembre",
+        "type": "DATE"
+      },
+      {
+        "start": 161,
+        "end": 169,
+        "text": "Delémont",
+        "type": "CITY"
+      },
+      {
+        "start": 277,
+        "end": 290,
+        "text": "078 451 66 20",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

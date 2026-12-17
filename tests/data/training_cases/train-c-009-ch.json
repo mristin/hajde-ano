@@ -1,0 +1,181 @@
+{
+  "name": "train-c-009-ch",
+  "description": "Fuel and phone deductions from a delivery driver's wage, Logistik. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "SMS-Verlauf von Tomasz Zielinski mit der Disponentin, abgeschrieben für die Beratung:\n\nTomasz 18:02: Hallo Frau Imboden, warum Abzug 312.40 Fr. Benzin auf Lohn Oktober? Ich fahre Firmenbus, tanke immer mit Firmenkarte.\nImboden 18:30: Die Karte war gesperrt im September, Sie haben privat getankt und wir haben bezahlt.\nTomasz 18:33: Nein ich habe Quittungen von Tankstelle in Raron, ich habe selbst bezahlt mit meine Geld!! Und noch Abzug Handy 45 Franken jeden Monat, aber Handy ist von Firma und ich muss immer erreichbar sein.\nImboden 19:05: Das ist so im Reglement der Rhonetrans. Bitte wenden Sie sich an Herrn Kalbermatten.\n\nNotiz Beraterin: Arbeitgeber Rhonetrans Logistik AG, Kantonsstrasse 50, 3930 Visp. Abzüge Oktober 2024 bis Dezember 2024 total CHF 1'072.40 zurückfordern, Reglement verlangen."
+  ],
+  "expected": [
+    {
+      "text": "Tomasz Zielinski",
+      "type": "PERSON"
+    },
+    {
+      "text": "Tomasz",
+      "type": "PERSON"
+    },
+    {
+      "text": "Imboden",
+      "type": "PERSON"
+    },
+    {
+      "text": "312.40 Fr.",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Raron",
+      "type": "CITY"
+    },
+    {
+      "text": "45 Franken",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Rhonetrans",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Kalbermatten",
+      "type": "PERSON"
+    },
+    {
+      "text": "Rhonetrans Logistik AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Kantonsstrasse 50",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "3930",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Visp",
+      "type": "CITY"
+    },
+    {
+      "text": "Oktober 2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Dezember 2024",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 1'072.40",
+      "type": "AMOUNT"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 16,
+        "end": 32,
+        "text": "Tomasz Zielinski",
+        "type": "PERSON"
+      },
+      {
+        "start": 87,
+        "end": 93,
+        "text": "Tomasz",
+        "type": "PERSON"
+      },
+      {
+        "start": 112,
+        "end": 119,
+        "text": "Imboden",
+        "type": "PERSON"
+      },
+      {
+        "start": 133,
+        "end": 143,
+        "text": "312.40 Fr.",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 219,
+        "end": 226,
+        "text": "Imboden",
+        "type": "PERSON"
+      },
+      {
+        "start": 319,
+        "end": 325,
+        "text": "Tomasz",
+        "type": "PERSON"
+      },
+      {
+        "start": 376,
+        "end": 381,
+        "text": "Raron",
+        "type": "CITY"
+      },
+      {
+        "start": 445,
+        "end": 455,
+        "text": "45 Franken",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 530,
+        "end": 537,
+        "text": "Imboden",
+        "type": "PERSON"
+      },
+      {
+        "start": 573,
+        "end": 583,
+        "text": "Rhonetrans",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 616,
+        "end": 628,
+        "text": "Kalbermatten",
+        "type": "PERSON"
+      },
+      {
+        "start": 660,
+        "end": 682,
+        "text": "Rhonetrans Logistik AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 684,
+        "end": 701,
+        "text": "Kantonsstrasse 50",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 703,
+        "end": 707,
+        "text": "3930",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 708,
+        "end": 712,
+        "text": "Visp",
+        "type": "CITY"
+      },
+      {
+        "start": 721,
+        "end": 733,
+        "text": "Oktober 2024",
+        "type": "DATE"
+      },
+      {
+        "start": 738,
+        "end": 751,
+        "text": "Dezember 2024",
+        "type": "DATE"
+      },
+      {
+        "start": 758,
+        "end": 770,
+        "text": "CHF 1'072.40",
+        "type": "AMOUNT"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "name": "test-es-243",
+  "description": "Chat between two colleagues about faking a light-duty arrangement after accident, Logistik, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "jefferson: bro el Herr Schmocker quiere que vaya a la oficina a escanear facturas aunque tengo el brazo enyesado\njefferson: dice que asi la Suva no paga y la firma ahorra\nalexis v.: eso es trabajo adaptado, si el doctor dice que puedes con la mano izquierda es legal\njefferson: el doctor no dijo nada de eso\nalexis v.: entonces pide que te lo pongan por escrito y que lo vea el medico. llama a la Unia de Schlieren 044 730 18 92"
+  ],
+  "expected": [
+    {
+      "text": "jefferson",
+      "type": "PERSON"
+    },
+    {
+      "text": "Schmocker",
+      "type": "PERSON"
+    },
+    {
+      "text": "alexis v.",
+      "type": "PERSON"
+    },
+    {
+      "text": "Suva",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Unia",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Schlieren",
+      "type": "CITY"
+    },
+    {
+      "text": "044 730 18 92",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 9,
+        "text": "jefferson",
+        "type": "PERSON"
+      },
+      {
+        "start": 23,
+        "end": 32,
+        "text": "Schmocker",
+        "type": "PERSON"
+      },
+      {
+        "start": 113,
+        "end": 122,
+        "text": "jefferson",
+        "type": "PERSON"
+      },
+      {
+        "start": 140,
+        "end": 144,
+        "text": "Suva",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 171,
+        "end": 180,
+        "text": "alexis v.",
+        "type": "PERSON"
+      },
+      {
+        "start": 267,
+        "end": 276,
+        "text": "jefferson",
+        "type": "PERSON"
+      },
+      {
+        "start": 308,
+        "end": 317,
+        "text": "alexis v.",
+        "type": "PERSON"
+      },
+      {
+        "start": 397,
+        "end": 401,
+        "text": "Unia",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 405,
+        "end": 414,
+        "text": "Schlieren",
+        "type": "CITY"
+      },
+      {
+        "start": 415,
+        "end": 428,
+        "text": "044 730 18 92",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

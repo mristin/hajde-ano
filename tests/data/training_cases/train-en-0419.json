@@ -1,0 +1,83 @@
+{
+  "name": "train-en-0419",
+  "description": "Very short SMS about appointment at the migration office, English. Written by hand, all data is fictional.",
+  "documents": [
+    "Reminder: your appointment for biometric data at the Migrationsamt Thurgau is on 18.02.2025 at 10:20, Schlossmühlestrasse 7, Frauenfeld. Bring passport and work contract. Ref. TG-BIO-77305. – Ruth, Fachstelle Integration"
+  ],
+  "expected": [
+    {
+      "text": "Migrationsamt Thurgau",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "18.02.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Schlossmühlestrasse 7",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "Frauenfeld",
+      "type": "CITY"
+    },
+    {
+      "text": "TG-BIO-77305",
+      "type": "CASE_NUMBER"
+    },
+    {
+      "text": "Ruth",
+      "type": "PERSON"
+    },
+    {
+      "text": "Fachstelle Integration",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 53,
+        "end": 74,
+        "text": "Migrationsamt Thurgau",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 81,
+        "end": 91,
+        "text": "18.02.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 102,
+        "end": 123,
+        "text": "Schlossmühlestrasse 7",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 125,
+        "end": 135,
+        "text": "Frauenfeld",
+        "type": "CITY"
+      },
+      {
+        "start": 176,
+        "end": 188,
+        "text": "TG-BIO-77305",
+        "type": "CASE_NUMBER"
+      },
+      {
+        "start": 192,
+        "end": 196,
+        "text": "Ruth",
+        "type": "PERSON"
+      },
+      {
+        "start": 198,
+        "end": 220,
+        "text": "Fachstelle Integration",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

@@ -1,71 +1,47 @@
 using HajdeAno.Core.Llm;
 using HajdeAno.Core.Storage;
-using HajdeAno.Llm;
+using HajdeAno.Ner;
 
 namespace HajdeAno.App.Services;
 
 /// <summary>
-/// Owns the single loaded model. Only one model is loaded at a time, and inference runs one
-/// operation at a time (enforced by the extractor).
+/// Owns the detection model that is bundled with the application. It is loaded once, on the
+/// first detection, and kept in memory.
 /// </summary>
 public sealed class ModelService : IDisposable
 {
     private readonly SemaphoreSlim _lock = new(1, 1);
-    private LlamaEntityExtractor? _extractor;
-    private string? _loadedKey;
-
-    public string? LoadedModelPath { get; private set; }
+    private NerEntityExtractor? _extractor;
+    private int _loadedThreads;
 
     public bool IsLoaded => _extractor is not null;
 
-    private static string KeyOf(AppSettings s, string path) =>
-        $"{path}|{s.ContextSize}|{s.Device}|{s.GpuLayerCount}|{s.Threads}";
-
     /// <summary>
-    /// Get the extractor for the current settings, loading (or reloading) the model if
-    /// needed. Throws <see cref="FileNotFoundException"/> if no model is available locally.
+    /// Get the extractor, loading the model if needed. Throws
+    /// <see cref="FileNotFoundException"/> if the model is missing from the installation.
     /// </summary>
-    public async Task<IEntityExtractor> GetAsync(
-        AppSettings settings,
-        IProgress<float>? loadProgress,
-        CancellationToken ct
-    )
+    public async Task<IEntityExtractor> GetAsync(AppSettings settings, CancellationToken ct)
     {
-        var path = AppPaths.ResolveModel(settings.ModelPath)
-            ?? throw new FileNotFoundException(
-                "No local model found. Select a GGUF file in Settings. "
-                    + "The application never downloads models by itself.",
-                settings.ModelPath
+        if (!NerEntityExtractor.IsAvailable())
+        {
+            throw new FileNotFoundException(
+                "The model is missing from the installation. Please reinstall the application.",
+                NerEntityExtractor.DefaultDirectory
             );
+        }
 
         await _lock.WaitAsync(ct);
         try
         {
-            var key = KeyOf(settings, path);
-            if (_extractor is not null && _loadedKey == key)
+            if (_extractor is not null && _loadedThreads == settings.Threads)
             {
                 return _extractor;
             }
 
-            // Never keep two models in memory.
-            _extractor?.Dispose();
-            _extractor = null;
-            LoadedModelPath = null;
-
-            _extractor = await LlamaEntityExtractor.LoadAsync(
-                new LlamaOptions
-                {
-                    ModelPath = path,
-                    ContextSize = (uint)settings.ContextSize,
-                    GpuLayerCount =
-                        settings.Device == InferenceDevice.Gpu ? settings.GpuLayerCount : 0,
-                    Threads = settings.Threads > 0 ? settings.Threads : null,
-                },
-                loadProgress,
-                ct
-            );
-            _loadedKey = key;
-            LoadedModelPath = path;
+            Unload();
+            var threads = settings.Threads;
+            _extractor = await Task.Run(() => NerEntityExtractor.Load(null, threads), ct);
+            _loadedThreads = threads;
             return _extractor;
         }
         finally
@@ -74,38 +50,20 @@ public sealed class ModelService : IDisposable
         }
     }
 
-    /// <summary>True if the model for these settings is already in memory.</summary>
-    public bool IsLoadedFor(AppSettings settings)
-    {
-        var path = AppPaths.ResolveModel(settings.ModelPath);
-        return path is not null && _extractor is not null && _loadedKey == KeyOf(settings, path);
-    }
+    /// <summary>True if the model is already in memory for these settings.</summary>
+    public bool IsLoadedFor(AppSettings settings) =>
+        _extractor is not null && _loadedThreads == settings.Threads;
 
-    /// <summary>Human-readable description of the model the settings resolve to.</summary>
-    public static string Describe(AppSettings settings)
-    {
-        var path = AppPaths.ResolveModel(settings.ModelPath);
-        if (path is null)
-        {
-            return string.IsNullOrWhiteSpace(settings.ModelPath)
-                ? "No model found. Select a GGUF model in Settings (see README for downloads)."
-                : $"Model not found: {settings.ModelPath}";
-        }
-
-        var gb = new FileInfo(path).Length / 1e9;
-        var device =
-            settings.Device == InferenceDevice.Gpu
-                ? $"GPU ({settings.GpuLayerCount} layers)"
-                : "CPU";
-        return $"Model: {Path.GetFileName(path)} ({gb:F1} GB) · {device} · context {settings.ContextSize}\n{path}";
-    }
+    /// <summary>Human-readable description of the model.</summary>
+    public static string Describe() =>
+        NerEntityExtractor.IsAvailable()
+            ? "Model: built-in (multilingual MiniLM), runs on this computer"
+            : "The model is missing from the installation. Please reinstall the application.";
 
     public void Unload()
     {
         _extractor?.Dispose();
         _extractor = null;
-        _loadedKey = null;
-        LoadedModelPath = null;
     }
 
     public void Dispose()

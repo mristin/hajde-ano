@@ -1,0 +1,93 @@
+{
+  "name": "train-d-021",
+  "description": "Fuel flat rate deducted from a courier using a company van, phone note, Logistik, Neuchâtel. Written by hand, all data is fictional.",
+  "documents": [
+    "Telefonnotiz 9.12.2025, 10:15 – Herr Youssef Lahlou (Marokko), Kurier bei der Swift Colis Neuchâtel SA, meldet, dass ihm seit September 2025 monatlich Fr. 380.– «Treibstoffpauschale» vom Lohn abgezogen werden, obwohl er ausschliesslich den Firmenwagen fährt. Rückruf vereinbart unter 077 555 40 18; er schickt die Lohnabrechnungen an beratung@example.org."
+  ],
+  "expected": [
+    {
+      "text": "9.12.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Youssef Lahlou",
+      "type": "PERSON"
+    },
+    {
+      "text": "Marokko",
+      "type": "COUNTRY"
+    },
+    {
+      "text": "Swift Colis Neuchâtel SA",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "September 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Fr. 380.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "077 555 40 18",
+      "type": "PHONE"
+    },
+    {
+      "text": "beratung@example.org",
+      "type": "EMAIL"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 13,
+        "end": 22,
+        "text": "9.12.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 37,
+        "end": 51,
+        "text": "Youssef Lahlou",
+        "type": "PERSON"
+      },
+      {
+        "start": 53,
+        "end": 60,
+        "text": "Marokko",
+        "type": "COUNTRY"
+      },
+      {
+        "start": 78,
+        "end": 102,
+        "text": "Swift Colis Neuchâtel SA",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 126,
+        "end": 140,
+        "text": "September 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 151,
+        "end": 160,
+        "text": "Fr. 380.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 284,
+        "end": 297,
+        "text": "077 555 40 18",
+        "type": "PHONE"
+      },
+      {
+        "start": 334,
+        "end": 354,
+        "text": "beratung@example.org",
+        "type": "EMAIL"
+      }
+    ]
+  ]
+}

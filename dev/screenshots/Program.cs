@@ -36,8 +36,6 @@ internal sealed class NoUi : IUiServices
 
     public Task<string?> PickTextFileAsync() => Task.FromResult<string?>(null);
 
-    public Task<string?> PickModelFileAsync() => Task.FromResult<string?>(null);
-
     public Task<string?> PickSaveTextFileAsync(string suggestedName) =>
         Task.FromResult<string?>(null);
 
@@ -148,18 +146,6 @@ internal static class Program
         {
             ExtractorOverride = new OracleExtractor(synthetic.Expected),
         };
-
-        // NOTE (mristin):
-        // The model is never loaded (see OracleExtractor), but the input screen describes
-        // the model file. A sparse file of the size of the default model takes no space.
-        var modelPath = Path.Combine(dataDir, "models", "Qwen3-8B-Q4_K_M.gguf");
-        Directory.CreateDirectory(Path.GetDirectoryName(modelPath)!);
-        using (var model = File.Create(modelPath))
-        {
-            model.SetLength(5_027_783_488);
-        }
-
-        services.Settings.ModelPath = modelPath;
 
         var window = new MainWindow { Width = Width, Height = Height };
         var main = new MainWindowViewModel(services, new NoUi());

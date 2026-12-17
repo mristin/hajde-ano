@@ -1,0 +1,93 @@
+{
+  "name": "train-es-0677-ch",
+  "description": "Short e-mail asking about water damage from the flat above, tenancy, Spanish. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "De: m.terrazas.lopez@bluewin.ch\nPara: info@asloca-fribourg.ch\nFecha: 19.08.2024\nAsunto: agua del vecino\n\nBuenos días,\nel vecino de arriba dejó la lavadora abierta y desde el techo de mi dormitorio cae agua. La régie (Gérances Pérolles SA) dice que es problema del vecino y de su seguro. Tengo el colchón y un armario estropeados, unos 900 francos. ¿Quién tiene que pagar? ¿Y puedo pedir algo por el olor a humedad?\nVivo en Route de la Glâne 23, Friburgo.\nMil gracias,\nMilagros Terrazas Lopez"
+  ],
+  "expected": [
+    {
+      "text": "m.terrazas.lopez@bluewin.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "info@asloca-fribourg.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "19.08.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Gérances Pérolles SA",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "900 francos",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Route de la Glâne 23",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "Friburgo",
+      "type": "CITY"
+    },
+    {
+      "text": "Milagros Terrazas Lopez",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 4,
+        "end": 31,
+        "text": "m.terrazas.lopez@bluewin.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 38,
+        "end": 61,
+        "text": "info@asloca-fribourg.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 69,
+        "end": 79,
+        "text": "19.08.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 217,
+        "end": 237,
+        "text": "Gérances Pérolles SA",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 335,
+        "end": 346,
+        "text": "900 francos",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 423,
+        "end": 443,
+        "text": "Route de la Glâne 23",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 445,
+        "end": 453,
+        "text": "Friburgo",
+        "type": "CITY"
+      },
+      {
+        "start": 468,
+        "end": 491,
+        "text": "Milagros Terrazas Lopez",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

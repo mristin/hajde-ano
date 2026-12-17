@@ -1,0 +1,128 @@
+{
+  "name": "train-en-0515",
+  "description": "Hotel receptionist with night shifts and no supplement, short e-mail exchange, hotel. Written by hand, all data is fictional.",
+  "documents": [
+    "From: Lakshmi Venkataraghavan\nTo: Helpline KV Schweiz\nSent: 30/01/2025 23:58\n\nHi, I am night receptionist at Hotel Bahnhof Plaza Winterthur, 5 nights a week 22:00–07:00. I get the same hourly rate as the day staff (CHF 26.10) and no extra time off. Is this legal? I am in the L-GAV I think, because it is a hotel.\nLakshmi",
+    "From: Helpline KV Schweiz\nTo: Lakshmi Venkataraghavan\nSent: 31/01/2025 10:12\n\nDear Ms Venkataraghavan,\nFor regular night work the employer must grant a time compensation of 10 %. Please send us your contract and the work schedules of the last months. You can also call us on 044 283 45 45.\nBest regards, Tobias Wenk"
+  ],
+  "expected": [
+    {
+      "text": "Lakshmi Venkataraghavan",
+      "type": "PERSON"
+    },
+    {
+      "text": "KV Schweiz",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "30/01/2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Hotel Bahnhof Plaza Winterthur",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "CHF 26.10",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Lakshmi",
+      "type": "PERSON"
+    },
+    {
+      "text": "31/01/2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Venkataraghavan",
+      "type": "PERSON"
+    },
+    {
+      "text": "044 283 45 45",
+      "type": "PHONE"
+    },
+    {
+      "text": "Tobias Wenk",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 6,
+        "end": 29,
+        "text": "Lakshmi Venkataraghavan",
+        "type": "PERSON"
+      },
+      {
+        "start": 43,
+        "end": 53,
+        "text": "KV Schweiz",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 60,
+        "end": 70,
+        "text": "30/01/2025",
+        "type": "DATE"
+      },
+      {
+        "start": 109,
+        "end": 139,
+        "text": "Hotel Bahnhof Plaza Winterthur",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 215,
+        "end": 224,
+        "text": "CHF 26.10",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 314,
+        "end": 321,
+        "text": "Lakshmi",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 15,
+        "end": 25,
+        "text": "KV Schweiz",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 30,
+        "end": 53,
+        "text": "Lakshmi Venkataraghavan",
+        "type": "PERSON"
+      },
+      {
+        "start": 60,
+        "end": 70,
+        "text": "31/01/2025",
+        "type": "DATE"
+      },
+      {
+        "start": 86,
+        "end": 101,
+        "text": "Venkataraghavan",
+        "type": "PERSON"
+      },
+      {
+        "start": 275,
+        "end": 288,
+        "text": "044 283 45 45",
+        "type": "PHONE"
+      },
+      {
+        "start": 304,
+        "end": 315,
+        "text": "Tobias Wenk",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

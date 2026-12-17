@@ -1,0 +1,98 @@
+{
+  "name": "train-es-0118",
+  "description": "Two short SMS between a dispatcher and a driver about a fine, Logistik, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Daniel: Paco te llegó una multa de radar de la Kantonspolizei Thurgau, 260 francos, la camioneta TG 48 117. Se te descuenta del sueldo de abril.",
+    "Paco: Daniel eso fue el 12.4. y yo iba con el horario que me dio Ramona, imposible llegar a tiempo a Frauenfeld sin correr. Hablamos con el sindicato primero."
+  ],
+  "expected": [
+    {
+      "text": "Daniel",
+      "type": "PERSON"
+    },
+    {
+      "text": "Paco",
+      "type": "PERSON"
+    },
+    {
+      "text": "Kantonspolizei Thurgau",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "260 francos",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "12.4.",
+      "type": "DATE"
+    },
+    {
+      "text": "Ramona",
+      "type": "PERSON"
+    },
+    {
+      "text": "Frauenfeld",
+      "type": "CITY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 6,
+        "text": "Daniel",
+        "type": "PERSON"
+      },
+      {
+        "start": 8,
+        "end": 12,
+        "text": "Paco",
+        "type": "PERSON"
+      },
+      {
+        "start": 47,
+        "end": 69,
+        "text": "Kantonspolizei Thurgau",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 71,
+        "end": 82,
+        "text": "260 francos",
+        "type": "AMOUNT"
+      }
+    ],
+    [
+      {
+        "start": 0,
+        "end": 4,
+        "text": "Paco",
+        "type": "PERSON"
+      },
+      {
+        "start": 6,
+        "end": 12,
+        "text": "Daniel",
+        "type": "PERSON"
+      },
+      {
+        "start": 24,
+        "end": 29,
+        "text": "12.4.",
+        "type": "DATE"
+      },
+      {
+        "start": 65,
+        "end": 71,
+        "text": "Ramona",
+        "type": "PERSON"
+      },
+      {
+        "start": 101,
+        "end": 111,
+        "text": "Frauenfeld",
+        "type": "CITY"
+      }
+    ]
+  ]
+}

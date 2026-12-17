@@ -1,0 +1,83 @@
+{
+  "name": "train-en-0882",
+  "description": "SMS of a Moldovan apple picker in Thurgau about a missing payslip, agriculture, English Written by hand, all data is fictional.",
+  "documents": [
+    "hello mrs Gerber its Dorin Pleșca from the apple farm in Altnau. boss Mr Hugentobler still not give me payslip for september and october. he pay 2400 cash only, contract say CHF 3'350. i finish 31.10.2025 and go home friday. can you call me 077 942 18 63 please"
+  ],
+  "expected": [
+    {
+      "text": "Gerber",
+      "type": "PERSON"
+    },
+    {
+      "text": "Dorin Pleșca",
+      "type": "PERSON"
+    },
+    {
+      "text": "Altnau",
+      "type": "CITY"
+    },
+    {
+      "text": "Hugentobler",
+      "type": "PERSON"
+    },
+    {
+      "text": "CHF 3'350",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "31.10.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "077 942 18 63",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 10,
+        "end": 16,
+        "text": "Gerber",
+        "type": "PERSON"
+      },
+      {
+        "start": 21,
+        "end": 33,
+        "text": "Dorin Pleșca",
+        "type": "PERSON"
+      },
+      {
+        "start": 57,
+        "end": 63,
+        "text": "Altnau",
+        "type": "CITY"
+      },
+      {
+        "start": 73,
+        "end": 84,
+        "text": "Hugentobler",
+        "type": "PERSON"
+      },
+      {
+        "start": 174,
+        "end": 183,
+        "text": "CHF 3'350",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 194,
+        "end": 204,
+        "text": "31.10.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 241,
+        "end": 254,
+        "text": "077 942 18 63",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

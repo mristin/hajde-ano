@@ -1,0 +1,129 @@
+{
+  "name": "test-es-132",
+  "description": "Family sharing a staff flat above a removals company, heating defects, advice note in Spanish, Logistik and Mietschutz. Written by hand, all data is fictional.",
+  "documents": [
+    "Asociación de Inquilinos de Berna Ciudad – consulta en español, 05/02/2025\n\nLa familia Choque Mamani alquila desde 2020 el piso de 4 habitaciones encima del garaje de Umzüge Aaretal GmbH en la Thunstrasse 214, 3074 Muri bei Bern. El padre trabaja allí como mozo de mudanzas; el alquiler de CHF 1'450.– se paga por transferencia al jefe, Sr. Jürg Siegenthaler.\n\nDesde noviembre la calefacción falla casi todos los días; en el cuarto de los niños hay moho. Siegenthaler dice que \"si no les gusta, que se vayan\". Los Choque Mamani temen perder el trabajo si reclaman.\n\nSe explica el derecho a reducción del alquiler y la protección contra el despido como represalia. Se prepara carta de aviso de defectos con plazo hasta el 28.02.2025."
+  ],
+  "expected": [
+    {
+      "text": "Asociación de Inquilinos de Berna Ciudad",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "05/02/2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Choque Mamani",
+      "type": "FAMILY"
+    },
+    {
+      "text": "Umzüge Aaretal GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Thunstrasse 214",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "3074",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Muri bei Bern",
+      "type": "CITY"
+    },
+    {
+      "text": "CHF 1'450.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Jürg Siegenthaler",
+      "type": "PERSON"
+    },
+    {
+      "text": "Siegenthaler",
+      "type": "PERSON"
+    },
+    {
+      "text": "28.02.2025",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 40,
+        "text": "Asociación de Inquilinos de Berna Ciudad",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 64,
+        "end": 74,
+        "text": "05/02/2025",
+        "type": "DATE"
+      },
+      {
+        "start": 87,
+        "end": 100,
+        "text": "Choque Mamani",
+        "type": "FAMILY"
+      },
+      {
+        "start": 167,
+        "end": 186,
+        "text": "Umzüge Aaretal GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 193,
+        "end": 208,
+        "text": "Thunstrasse 214",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 210,
+        "end": 214,
+        "text": "3074",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 215,
+        "end": 228,
+        "text": "Muri bei Bern",
+        "type": "CITY"
+      },
+      {
+        "start": 290,
+        "end": 301,
+        "text": "CHF 1'450.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 341,
+        "end": 358,
+        "text": "Jürg Siegenthaler",
+        "type": "PERSON"
+      },
+      {
+        "start": 455,
+        "end": 467,
+        "text": "Siegenthaler",
+        "type": "PERSON"
+      },
+      {
+        "start": 514,
+        "end": 527,
+        "text": "Choque Mamani",
+        "type": "FAMILY"
+      },
+      {
+        "start": 721,
+        "end": 731,
+        "text": "28.02.2025",
+        "type": "DATE"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "name": "test-a-126",
+  "description": "Cleaner shouted at daily and given a written warning over a streaky window, Reinigung. Written by hand, all data is fictional.",
+  "documents": [
+    "Frau Mirlinda Shehu, Reinigerin bei der Schönwetter Reinigungen GmbH in Baden, berichtet, ihr Vorarbeiter, Herr Dominic Siegrist, schreie sie fast täglich an. Am 4.12. gab er ihr eine schriftliche Verwarnung, weil sie ein Fenster «nicht streifenfrei» geputzt habe; sie fragt, ob sie die Verwarnung unterschreiben muss."
+  ],
+  "expected": [
+    {
+      "text": "Mirlinda Shehu",
+      "type": "PERSON"
+    },
+    {
+      "text": "Schönwetter Reinigungen GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Baden",
+      "type": "CITY"
+    },
+    {
+      "text": "Dominic Siegrist",
+      "type": "PERSON"
+    },
+    {
+      "text": "4.12.",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 5,
+        "end": 19,
+        "text": "Mirlinda Shehu",
+        "type": "PERSON"
+      },
+      {
+        "start": 40,
+        "end": 68,
+        "text": "Schönwetter Reinigungen GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 72,
+        "end": 77,
+        "text": "Baden",
+        "type": "CITY"
+      },
+      {
+        "start": 112,
+        "end": 128,
+        "text": "Dominic Siegrist",
+        "type": "PERSON"
+      },
+      {
+        "start": 162,
+        "end": 167,
+        "text": "4.12.",
+        "type": "DATE"
+      }
+    ]
+  ]
+}

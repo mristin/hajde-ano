@@ -1,0 +1,83 @@
+{
+  "name": "train-es-0817",
+  "description": "Hospital sterilisation assistant, salary below collective agreement, short file note in Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Nota breve, 21.03.2024 – Sr. Nelson Ayala Tito, auxiliar de esterilización en la Klinik Hirslanden-Seefeld (empleador: Sterimed Partner AG). Salario CHF 3'950.– x 12. Según él, sus colegas suizos ganan CHF 4'600.– por el mismo trabajo. Pedir contrato y organigrama. Tel. 077 418 90 25."
+  ],
+  "expected": [
+    {
+      "text": "21.03.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Nelson Ayala Tito",
+      "type": "PERSON"
+    },
+    {
+      "text": "Klinik Hirslanden-Seefeld",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Sterimed Partner AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "CHF 3'950.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 4'600.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "077 418 90 25",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 12,
+        "end": 22,
+        "text": "21.03.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 29,
+        "end": 46,
+        "text": "Nelson Ayala Tito",
+        "type": "PERSON"
+      },
+      {
+        "start": 81,
+        "end": 106,
+        "text": "Klinik Hirslanden-Seefeld",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 119,
+        "end": 138,
+        "text": "Sterimed Partner AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 149,
+        "end": 160,
+        "text": "CHF 3'950.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 202,
+        "end": 213,
+        "text": "CHF 4'600.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 271,
+        "end": 284,
+        "text": "077 418 90 25",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

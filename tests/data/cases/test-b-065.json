@@ -1,0 +1,194 @@
+{
+  "name": "test-b-065",
+  "description": "Foreman collects cash rent for rooms without any lease, worker's account and adviser's note, Logistik/Mietschutz, Liestal. Written by hand, all data is fictional.",
+  "documents": [
+    "Was mir passiert ist (aufgeschrieben von Tsegay Mebrahtu, mit Hilfe von meiner Nachbarin)\n\nIch arbeite im Lager von der Frenke Logistik AG in Liestal, Schicht 6 bis 15 Uhr. Als ich angefangen habe im Juli 2025, hatte ich keine Wohnung. Der Vorarbeiter, Herr Sandro Kistler, hat gesagt, er hat ein Zimmer für mich an der Kanonengasse 31. Ich muss jeden Monat am Zahltag 700 Franken bar ihm geben. Es gibt kein Vertrag und keine Quittung. In der Wohnung wohnen noch zwei andere von der Firma, sie bezahlen auch bar.\n\nIm Oktober habe ich gefragt, wem gehört die Wohnung. Seit dann bekomme ich weniger Schichten. Jetzt sagt Herr Kistler, ich muss bis 1. Dezember raus, weil «der Besitzer» das Zimmer braucht.",
+    "Notiz Sozialberatung Liestal, 12.11.2026: Laut Grundbuch gehört die Liegenschaft Kanonengasse 31 einer Erbengemeinschaft Tanner; Verwaltung Immo Oberbaselbiet AG. Diese weiss nichts von Untermietern, die Wohnung ist an Herrn Kistler privat vermietet (Mietzins laut Verwaltung CHF 1'480.–). Er kassiert also CHF 2'100.– von drei Arbeitskollegen. Untermiete mit missbräuchlichem Gewinn – MV Baselland einschalten, Arbeitgeberin über Vorgehen des Vorarbeiters informieren (mit Einverständnis von Herrn Mebrahtu)."
+  ],
+  "expected": [
+    {
+      "text": "Tsegay Mebrahtu",
+      "type": "PERSON"
+    },
+    {
+      "text": "Frenke Logistik AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Liestal",
+      "type": "CITY"
+    },
+    {
+      "text": "Juli 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Sandro Kistler",
+      "type": "PERSON"
+    },
+    {
+      "text": "Kanonengasse 31",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "700 Franken",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Kistler",
+      "type": "PERSON"
+    },
+    {
+      "text": "1. Dezember",
+      "type": "DATE"
+    },
+    {
+      "text": "12.11.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Tanner",
+      "type": "PERSON"
+    },
+    {
+      "text": "Immo Oberbaselbiet AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "CHF 1'480.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 2'100.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "MV Baselland",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Mebrahtu",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 41,
+        "end": 56,
+        "text": "Tsegay Mebrahtu",
+        "type": "PERSON"
+      },
+      {
+        "start": 120,
+        "end": 138,
+        "text": "Frenke Logistik AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 142,
+        "end": 149,
+        "text": "Liestal",
+        "type": "CITY"
+      },
+      {
+        "start": 200,
+        "end": 209,
+        "text": "Juli 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 258,
+        "end": 272,
+        "text": "Sandro Kistler",
+        "type": "PERSON"
+      },
+      {
+        "start": 320,
+        "end": 335,
+        "text": "Kanonengasse 31",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 369,
+        "end": 380,
+        "text": "700 Franken",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 625,
+        "end": 632,
+        "text": "Kistler",
+        "type": "PERSON"
+      },
+      {
+        "start": 647,
+        "end": 658,
+        "text": "1. Dezember",
+        "type": "DATE"
+      }
+    ],
+    [
+      {
+        "start": 21,
+        "end": 28,
+        "text": "Liestal",
+        "type": "CITY"
+      },
+      {
+        "start": 30,
+        "end": 40,
+        "text": "12.11.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 81,
+        "end": 96,
+        "text": "Kanonengasse 31",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 121,
+        "end": 127,
+        "text": "Tanner",
+        "type": "PERSON"
+      },
+      {
+        "start": 140,
+        "end": 161,
+        "text": "Immo Oberbaselbiet AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 225,
+        "end": 232,
+        "text": "Kistler",
+        "type": "PERSON"
+      },
+      {
+        "start": 276,
+        "end": 287,
+        "text": "CHF 1'480.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 307,
+        "end": 318,
+        "text": "CHF 2'100.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 386,
+        "end": 398,
+        "text": "MV Baselland",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 499,
+        "end": 507,
+        "text": "Mebrahtu",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

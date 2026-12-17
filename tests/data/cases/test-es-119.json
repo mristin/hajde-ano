@@ -1,0 +1,63 @@
+{
+  "name": "test-es-119",
+  "description": "SMS from a courier about a traffic fine deducted from wage, Spanish, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "Buenas Sra. Gisler, soy Teo Barrionuevo, el de Pakettaxi Zug. Me quitaron 260 francos del sueldo por una multa de aparcamiento en Zug, pero estaba descargando paquetes. ¿Pueden hacer eso? Gracias."
+  ],
+  "expected": [
+    {
+      "text": "Gisler",
+      "type": "PERSON"
+    },
+    {
+      "text": "Teo Barrionuevo",
+      "type": "PERSON"
+    },
+    {
+      "text": "Pakettaxi Zug",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "260 francos",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Zug",
+      "type": "CITY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 12,
+        "end": 18,
+        "text": "Gisler",
+        "type": "PERSON"
+      },
+      {
+        "start": 24,
+        "end": 39,
+        "text": "Teo Barrionuevo",
+        "type": "PERSON"
+      },
+      {
+        "start": 47,
+        "end": 60,
+        "text": "Pakettaxi Zug",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 74,
+        "end": 85,
+        "text": "260 francos",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 130,
+        "end": 133,
+        "text": "Zug",
+        "type": "CITY"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,178 @@
+{
+  "name": "test-es-070-ch",
+  "description": "Accident while cleaning windows, Suva and subcontractor dispute, two documents, Reinigung, Spanish. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "Nota de asesoría, Unia Ticino e Moesa, Lugano, 19/02/2025\n\nEl Sr. Gustavo Ibarra Penaloza, chileno, se cayó de una escalera el 03/02/2025 mientras limpiaba ventanas de un edificio en Via Cantonale 18, Manno. Se fracturó la muñeca. Trabaja para Ceresio Pulizie Sagl, que a su vez trabaja para Luganese Facility SA. Ninguna de las dos empresas ha declarado el accidente a la Suva.\n\nEl Sr. Ibarra no tiene contrato escrito. Le dicen que es «autónomo». Pedimos a Ceresio Pulizie la declaración del accidente en un plazo de 5 días.",
+    "Respuesta de Ceresio Pulizie Sagl, 24/02/2025 (traducida del italiano):\nEl Sr. Ibarra trabajaba como colaborador independiente con su propio número de IVA. No es nuestro empleado. Diríjanse a él.\nFirmado: Ivano Bernasconi-Rusca"
+  ],
+  "expected": [
+    {
+      "text": "Unia Ticino e Moesa",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Lugano",
+      "type": "CITY"
+    },
+    {
+      "text": "19/02/2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Gustavo Ibarra Penaloza",
+      "type": "PERSON"
+    },
+    {
+      "text": "chileno",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "03/02/2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Via Cantonale 18",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "Manno",
+      "type": "CITY"
+    },
+    {
+      "text": "Ceresio Pulizie Sagl",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Luganese Facility SA",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Suva",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Ibarra",
+      "type": "PERSON"
+    },
+    {
+      "text": "Ceresio Pulizie",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "24/02/2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Ivano Bernasconi-Rusca",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 18,
+        "end": 37,
+        "text": "Unia Ticino e Moesa",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 39,
+        "end": 45,
+        "text": "Lugano",
+        "type": "CITY"
+      },
+      {
+        "start": 47,
+        "end": 57,
+        "text": "19/02/2025",
+        "type": "DATE"
+      },
+      {
+        "start": 66,
+        "end": 89,
+        "text": "Gustavo Ibarra Penaloza",
+        "type": "PERSON"
+      },
+      {
+        "start": 91,
+        "end": 98,
+        "text": "chileno",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 127,
+        "end": 137,
+        "text": "03/02/2025",
+        "type": "DATE"
+      },
+      {
+        "start": 183,
+        "end": 199,
+        "text": "Via Cantonale 18",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 201,
+        "end": 206,
+        "text": "Manno",
+        "type": "CITY"
+      },
+      {
+        "start": 244,
+        "end": 264,
+        "text": "Ceresio Pulizie Sagl",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 292,
+        "end": 312,
+        "text": "Luganese Facility SA",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 373,
+        "end": 377,
+        "text": "Suva",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 387,
+        "end": 393,
+        "text": "Ibarra",
+        "type": "PERSON"
+      },
+      {
+        "start": 459,
+        "end": 474,
+        "text": "Ceresio Pulizie",
+        "type": "ORGANIZATION"
+      }
+    ],
+    [
+      {
+        "start": 13,
+        "end": 33,
+        "text": "Ceresio Pulizie Sagl",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 35,
+        "end": 45,
+        "text": "24/02/2025",
+        "type": "DATE"
+      },
+      {
+        "start": 79,
+        "end": 85,
+        "text": "Ibarra",
+        "type": "PERSON"
+      },
+      {
+        "start": 205,
+        "end": 227,
+        "text": "Ivano Bernasconi-Rusca",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

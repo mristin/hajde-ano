@@ -1,0 +1,85 @@
+{
+  "name": "train-i-086-ch",
+  "description": "Short German-French WhatsApp from a Sierre hotel manager to a housekeeper about the staff room, Gastro. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "Ruth Zumofen: Hallo Dilnoza, ab Montag brauchen wir dein Zimmer für den neuen Koch. Du kannst ins Zimmer 9 zu Ana, gleicher Preis Fr. 380.-\nDilnoza: bonjour madame, je comprends pas bien. chambre 9 c'est avec Ana Cvetkovic? on est deux dans 10m2??\nRuth Zumofen: Ja, ist nur bis Ende Saison. Sonst musst du selber suchen in Sierre."
+  ],
+  "expected": [
+    {
+      "text": "Ruth Zumofen",
+      "type": "PERSON"
+    },
+    {
+      "text": "Dilnoza",
+      "type": "PERSON"
+    },
+    {
+      "text": "Ana",
+      "type": "PERSON"
+    },
+    {
+      "text": "Fr. 380.-",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Ana Cvetkovic",
+      "type": "PERSON"
+    },
+    {
+      "text": "Sierre",
+      "type": "CITY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 12,
+        "text": "Ruth Zumofen",
+        "type": "PERSON"
+      },
+      {
+        "start": 20,
+        "end": 27,
+        "text": "Dilnoza",
+        "type": "PERSON"
+      },
+      {
+        "start": 110,
+        "end": 113,
+        "text": "Ana",
+        "type": "PERSON"
+      },
+      {
+        "start": 130,
+        "end": 139,
+        "text": "Fr. 380.-",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 140,
+        "end": 147,
+        "text": "Dilnoza",
+        "type": "PERSON"
+      },
+      {
+        "start": 209,
+        "end": 222,
+        "text": "Ana Cvetkovic",
+        "type": "PERSON"
+      },
+      {
+        "start": 248,
+        "end": 260,
+        "text": "Ruth Zumofen",
+        "type": "PERSON"
+      },
+      {
+        "start": 323,
+        "end": 329,
+        "text": "Sierre",
+        "type": "CITY"
+      }
+    ]
+  ]
+}

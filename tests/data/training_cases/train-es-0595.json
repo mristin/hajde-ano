@@ -1,0 +1,83 @@
+{
+  "name": "train-es-0595",
+  "description": "Voice message transcript of laundry worker about pay slip errors, Spanish with Swiss German words. Written by hand, all data is fictional.",
+  "documents": [
+    "Audio de WhatsApp, 18/02/2025, de \"Mayra lavandería\", transcrito por la asesora:\n\n\"Hola Inés, soy Mayra Tixi. Te mando la foto del Lohnzettel. Mira, me sacaron dos veces la Quellensteuer, una vez arriba y otra abajo, y encima 85 francos de 'Kleider'. Yo ya pagué la ropa cuando empecé en la Wäscherei Limmat-Service, en mayo. El jefe, el señor Hofmänner, dice que el programa está bien y que es culpa del Treuhand. Ya no sé con quién hablar. Bueno, besos, chao.\""
+  ],
+  "expected": [
+    {
+      "text": "18/02/2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Mayra",
+      "type": "PERSON"
+    },
+    {
+      "text": "Inés",
+      "type": "PERSON"
+    },
+    {
+      "text": "Mayra Tixi",
+      "type": "PERSON"
+    },
+    {
+      "text": "85 francos",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Wäscherei Limmat-Service",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Hofmänner",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 19,
+        "end": 29,
+        "text": "18/02/2025",
+        "type": "DATE"
+      },
+      {
+        "start": 35,
+        "end": 40,
+        "text": "Mayra",
+        "type": "PERSON"
+      },
+      {
+        "start": 88,
+        "end": 92,
+        "text": "Inés",
+        "type": "PERSON"
+      },
+      {
+        "start": 98,
+        "end": 108,
+        "text": "Mayra Tixi",
+        "type": "PERSON"
+      },
+      {
+        "start": 226,
+        "end": 236,
+        "text": "85 francos",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 291,
+        "end": 315,
+        "text": "Wäscherei Limmat-Service",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 344,
+        "end": 353,
+        "text": "Hofmänner",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

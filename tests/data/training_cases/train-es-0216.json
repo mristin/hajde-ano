@@ -1,0 +1,83 @@
+{
+  "name": "train-es-0216",
+  "description": "Short e-mail from a worker asking about his sick pay after being hospitalised, Logistik, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Asunto: pago enfermedad\n\nBuenos días Sra. Hürlimann,\nle escribe Franklin Choque de la sucursal Volketswil de Tellblitz Paketdienst AG. Estuve en el hospital del 2 al 9 de septiembre (apendicitis). En la nómina no aparece el pago de esos días. ¿Lo paga la empresa o el seguro? Mi número de personal es 118374.\nGracias,\nFranklin"
+  ],
+  "expected": [
+    {
+      "text": "Hürlimann",
+      "type": "PERSON"
+    },
+    {
+      "text": "Franklin Choque",
+      "type": "PERSON"
+    },
+    {
+      "text": "Volketswil",
+      "type": "CITY"
+    },
+    {
+      "text": "Tellblitz Paketdienst AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "9 de septiembre",
+      "type": "DATE"
+    },
+    {
+      "text": "118374",
+      "type": "CUSTOMER_NUMBER"
+    },
+    {
+      "text": "Franklin",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 42,
+        "end": 51,
+        "text": "Hürlimann",
+        "type": "PERSON"
+      },
+      {
+        "start": 64,
+        "end": 79,
+        "text": "Franklin Choque",
+        "type": "PERSON"
+      },
+      {
+        "start": 95,
+        "end": 105,
+        "text": "Volketswil",
+        "type": "CITY"
+      },
+      {
+        "start": 109,
+        "end": 133,
+        "text": "Tellblitz Paketdienst AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 166,
+        "end": 181,
+        "text": "9 de septiembre",
+        "type": "DATE"
+      },
+      {
+        "start": 301,
+        "end": 307,
+        "text": "118374",
+        "type": "CUSTOMER_NUMBER"
+      },
+      {
+        "start": 318,
+        "end": 326,
+        "text": "Franklin",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

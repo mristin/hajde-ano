@@ -1,0 +1,123 @@
+{
+  "name": "train-j-120",
+  "description": "Voice message in Dari translated by an interpreter, injured food-delivery cyclist, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "Sprachnachricht auf Dari, übersetzt von Frau Mariam Sadat (Dolmetscherin), 03.12.2025\nAbsender: Naweed Ahmadzai\n\n«Salam. Ich liefere Essen mit dem Velo für Rapidbite Delivery GmbH in Zürich. Gestern ist mein Velo kaputt gegangen bei einem Unfall, ich war verletzt am Knie. Der Koordinator, er heisst Yanick, sagt, mein Konto in der App ist blockiert und ich muss die Reparatur selbst zahlen, 380 Franken. Ich habe keine Suva-Meldung bekommen. Mein Ausweis ist N, Nummer N 2047 1186. Bitte helfen Sie mir.»\n\nBemerkung Dolmetscherin: Herr Ahmadzai hat noch Schmerzen, war im Notfall. E-Mail für Unterlagen: naweed.ahm@outlook.com"
+  ],
+  "expected": [
+    {
+      "text": "Mariam Sadat",
+      "type": "PERSON"
+    },
+    {
+      "text": "03.12.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Naweed Ahmadzai",
+      "type": "PERSON"
+    },
+    {
+      "text": "Rapidbite Delivery GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Zürich",
+      "type": "CITY"
+    },
+    {
+      "text": "Yanick",
+      "type": "PERSON"
+    },
+    {
+      "text": "380 Franken",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Suva",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "N 2047 1186",
+      "type": "PERMIT_NUMBER"
+    },
+    {
+      "text": "Ahmadzai",
+      "type": "PERSON"
+    },
+    {
+      "text": "naweed.ahm@outlook.com",
+      "type": "EMAIL"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 45,
+        "end": 57,
+        "text": "Mariam Sadat",
+        "type": "PERSON"
+      },
+      {
+        "start": 75,
+        "end": 85,
+        "text": "03.12.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 96,
+        "end": 111,
+        "text": "Naweed Ahmadzai",
+        "type": "PERSON"
+      },
+      {
+        "start": 156,
+        "end": 179,
+        "text": "Rapidbite Delivery GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 183,
+        "end": 189,
+        "text": "Zürich",
+        "type": "CITY"
+      },
+      {
+        "start": 300,
+        "end": 306,
+        "text": "Yanick",
+        "type": "PERSON"
+      },
+      {
+        "start": 392,
+        "end": 403,
+        "text": "380 Franken",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 420,
+        "end": 424,
+        "text": "Suva",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 470,
+        "end": 481,
+        "text": "N 2047 1186",
+        "type": "PERMIT_NUMBER"
+      },
+      {
+        "start": 537,
+        "end": 545,
+        "text": "Ahmadzai",
+        "type": "PERSON"
+      },
+      {
+        "start": 605,
+        "end": 627,
+        "text": "naweed.ahm@outlook.com",
+        "type": "EMAIL"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "name": "train-es-0458",
+  "description": "Short SMS from boss demanding staff room be vacated and rent arrears paid, Gastro, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Hola Josué, el cuarto lo tienes que dejar el 30.06 a mas tardar. Si no, voy a la Schlichtungsstelle. Y los 450 CHF del mes pasado todavía faltan. Saludos, Toni (Restaurant Sternen Wattwil)"
+  ],
+  "expected": [
+    {
+      "text": "Josué",
+      "type": "PERSON"
+    },
+    {
+      "text": "30.06",
+      "type": "DATE"
+    },
+    {
+      "text": "450 CHF",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Toni",
+      "type": "PERSON"
+    },
+    {
+      "text": "Restaurant Sternen Wattwil",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 5,
+        "end": 10,
+        "text": "Josué",
+        "type": "PERSON"
+      },
+      {
+        "start": 45,
+        "end": 50,
+        "text": "30.06",
+        "type": "DATE"
+      },
+      {
+        "start": 107,
+        "end": 114,
+        "text": "450 CHF",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 155,
+        "end": 159,
+        "text": "Toni",
+        "type": "PERSON"
+      },
+      {
+        "start": 161,
+        "end": 187,
+        "text": "Restaurant Sternen Wattwil",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

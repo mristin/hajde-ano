@@ -1,0 +1,93 @@
+{
+  "name": "test-a-002",
+  "description": "Courier paid only part of his wage in cash, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "WhatsApp an Syna-Sekretärin, 4.3.25, 21:14\n\nGute tag frau Tschudin, hier ist Bujar Ademi aus Schlieren. chef von Limmat Cargo Express hat mir februar lohn nicht bezahlt, nur 1200 fr bar gegeben, er sagt rest kommt später wenn kunde zahlt. Was soll ich machen?? Meine nummer 079 412 88 30"
+  ],
+  "expected": [
+    {
+      "text": "Syna",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "4.3.25",
+      "type": "DATE"
+    },
+    {
+      "text": "Tschudin",
+      "type": "PERSON"
+    },
+    {
+      "text": "Bujar Ademi",
+      "type": "PERSON"
+    },
+    {
+      "text": "Schlieren",
+      "type": "CITY"
+    },
+    {
+      "text": "Limmat Cargo Express",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "1200 fr",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "079 412 88 30",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 12,
+        "end": 16,
+        "text": "Syna",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 29,
+        "end": 35,
+        "text": "4.3.25",
+        "type": "DATE"
+      },
+      {
+        "start": 58,
+        "end": 66,
+        "text": "Tschudin",
+        "type": "PERSON"
+      },
+      {
+        "start": 77,
+        "end": 88,
+        "text": "Bujar Ademi",
+        "type": "PERSON"
+      },
+      {
+        "start": 93,
+        "end": 102,
+        "text": "Schlieren",
+        "type": "CITY"
+      },
+      {
+        "start": 113,
+        "end": 133,
+        "text": "Limmat Cargo Express",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 174,
+        "end": 181,
+        "text": "1200 fr",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 274,
+        "end": 287,
+        "text": "079 412 88 30",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

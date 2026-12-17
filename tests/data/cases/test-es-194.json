@@ -1,0 +1,153 @@
+{
+  "name": "test-es-194",
+  "description": "Union letter reporting the refund of a staff room deposit, hotel, Gastro, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Estimada Sra. Puigdomènech:\n\nMe alegra informarle que el Hotel Kastanienhof Brunnen AG aceptó nuestra reclamación. Según el correo del Sr. Dominik Inderbitzin del 12 de marzo de 2025, el hotel le transferirá:\n\n– el depósito de la habitación del personal: CHF 900.–\n– los intereses: CHF 11.25\n– la devolución del descuento por «limpieza final», que no estaba previsto en el contrato: CHF 150.–\n\nTotal: CHF 1'061.25, a su cuenta IBAN CH71 0077 7002 3145 6609 8, a más tardar el 31 de marzo de 2025.\n\nSi el dinero no llega, avíseme y presentaremos una solicitud ante la Schlichtungsbehörde des Bezirks Schwyz.\n\nUn saludo cordial,\nJosefina Albisser\nSyna – Sekretariat Innerschweiz, Brunnen"
+  ],
+  "expected": [
+    {
+      "text": "Puigdomènech",
+      "type": "PERSON"
+    },
+    {
+      "text": "Hotel Kastanienhof Brunnen AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Dominik Inderbitzin",
+      "type": "PERSON"
+    },
+    {
+      "text": "12 de marzo de 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 900.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 11.25",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 150.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 1'061.25",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CH71 0077 7002 3145 6609 8",
+      "type": "IBAN"
+    },
+    {
+      "text": "31 de marzo de 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Schlichtungsbehörde des Bezirks Schwyz",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "Josefina Albisser",
+      "type": "PERSON"
+    },
+    {
+      "text": "Syna",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Brunnen",
+      "type": "CITY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 14,
+        "end": 26,
+        "text": "Puigdomènech",
+        "type": "PERSON"
+      },
+      {
+        "start": 57,
+        "end": 86,
+        "text": "Hotel Kastanienhof Brunnen AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 139,
+        "end": 158,
+        "text": "Dominik Inderbitzin",
+        "type": "PERSON"
+      },
+      {
+        "start": 163,
+        "end": 182,
+        "text": "12 de marzo de 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 255,
+        "end": 264,
+        "text": "CHF 900.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 282,
+        "end": 291,
+        "text": "CHF 11.25",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 383,
+        "end": 392,
+        "text": "CHF 150.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 401,
+        "end": 413,
+        "text": "CHF 1'061.25",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 432,
+        "end": 458,
+        "text": "CH71 0077 7002 3145 6609 8",
+        "type": "IBAN"
+      },
+      {
+        "start": 476,
+        "end": 495,
+        "text": "31 de marzo de 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 567,
+        "end": 605,
+        "text": "Schlichtungsbehörde des Bezirks Schwyz",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 627,
+        "end": 644,
+        "text": "Josefina Albisser",
+        "type": "PERSON"
+      },
+      {
+        "start": 645,
+        "end": 649,
+        "text": "Syna",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 678,
+        "end": 685,
+        "text": "Brunnen",
+        "type": "CITY"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "name": "train-es-0485-ch",
+  "description": "Short message to employer-landlord about deposit not placed in a guarantee account, Gastro, Biel, tenancy, Spanish. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "Señor Ferrando, le recuerdo que el depósito de 1.800 francos tiene que estar en una cuenta de garantía a mi nombre, no en su cuenta personal. Si no me lo devuelve hasta el 15 de mayo voy a la Schlichtungsbehörde Seeland. Atentamente, Leidy Johana Rios"
+  ],
+  "expected": [
+    {
+      "text": "Ferrando",
+      "type": "PERSON"
+    },
+    {
+      "text": "1.800 francos",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "15 de mayo",
+      "type": "DATE"
+    },
+    {
+      "text": "Schlichtungsbehörde Seeland",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "Leidy Johana Rios",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 6,
+        "end": 14,
+        "text": "Ferrando",
+        "type": "PERSON"
+      },
+      {
+        "start": 47,
+        "end": 60,
+        "text": "1.800 francos",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 172,
+        "end": 182,
+        "text": "15 de mayo",
+        "type": "DATE"
+      },
+      {
+        "start": 192,
+        "end": 219,
+        "text": "Schlichtungsbehörde Seeland",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 234,
+        "end": 251,
+        "text": "Leidy Johana Rios",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

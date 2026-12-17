@@ -1,0 +1,53 @@
+{
+  "name": "train-es-0506",
+  "description": "Short SMS from apprentice waiter about unpaid overtime, Gastro, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Hola sra. Lüthi, soy Brayan del curso. El viernes otra vez me quedé hasta la 1 en el Bistro Aarepark, el aprendiz no puede trabajar despues de las 22h no? Que hago? 079 552 87 13"
+  ],
+  "expected": [
+    {
+      "text": "Lüthi",
+      "type": "PERSON"
+    },
+    {
+      "text": "Brayan",
+      "type": "PERSON"
+    },
+    {
+      "text": "Bistro Aarepark",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "079 552 87 13",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 10,
+        "end": 15,
+        "text": "Lüthi",
+        "type": "PERSON"
+      },
+      {
+        "start": 21,
+        "end": 27,
+        "text": "Brayan",
+        "type": "PERSON"
+      },
+      {
+        "start": 85,
+        "end": 100,
+        "text": "Bistro Aarepark",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 165,
+        "end": 178,
+        "text": "079 552 87 13",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

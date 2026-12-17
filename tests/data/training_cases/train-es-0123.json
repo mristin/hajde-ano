@@ -1,0 +1,188 @@
+{
+  "name": "train-es-0123",
+  "description": "Two documents: e-mail of a counsellor to a temp agency about missing BVG contributions, and the agency's answer, Logistik, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "De: maite.urquijo@ccsi-asesoria.ch\nPara: lohn@vitaltemp.ch\nFecha: 10/03/2025\nAsunto: Sr. Edwin Chalco Ramos – cotizaciones de previsión profesional\n\nEstimados señores:\nEl Sr. Chalco Ramos trabajó por medio de VitalTemp AG en el almacén de Reusstal Versand AG en Mellingen desde el 4 de marzo de 2024 hasta hoy, de forma continuada. En sus nóminas no aparece ninguna deducción de previsión profesional, aunque supera el umbral legal desde la semana 14. Les pedimos el certificado de la caja de pensiones o la explicación correspondiente antes del 31.03.2025.\nSaludos,\nMaite Urquijo",
+    "De: lohn@vitaltemp.ch\nFecha: 18/03/2025\n\nGuten Tag Frau Urquijo / Buenos días: tras revisar el dossier constatamos un error; el Sr. Chalco Ramos será afiliado retroactivamente a la Fondation Prévoyance Intérim y se descontarán las cotizaciones atrasadas en tres cuotas. Saludos, Nadine Gugelmann, Lohnbuchhaltung VitalTemp"
+  ],
+  "expected": [
+    {
+      "text": "maite.urquijo@ccsi-asesoria.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "lohn@vitaltemp.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "10/03/2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Edwin Chalco Ramos",
+      "type": "PERSON"
+    },
+    {
+      "text": "Chalco Ramos",
+      "type": "PERSON"
+    },
+    {
+      "text": "VitalTemp AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Reusstal Versand AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Mellingen",
+      "type": "CITY"
+    },
+    {
+      "text": "4 de marzo de 2024",
+      "type": "DATE"
+    },
+    {
+      "text": "31.03.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Maite Urquijo",
+      "type": "PERSON"
+    },
+    {
+      "text": "18/03/2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Urquijo",
+      "type": "PERSON"
+    },
+    {
+      "text": "Fondation Prévoyance Intérim",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Nadine Gugelmann",
+      "type": "PERSON"
+    },
+    {
+      "text": "VitalTemp",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 4,
+        "end": 34,
+        "text": "maite.urquijo@ccsi-asesoria.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 41,
+        "end": 58,
+        "text": "lohn@vitaltemp.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 66,
+        "end": 76,
+        "text": "10/03/2025",
+        "type": "DATE"
+      },
+      {
+        "start": 89,
+        "end": 107,
+        "text": "Edwin Chalco Ramos",
+        "type": "PERSON"
+      },
+      {
+        "start": 175,
+        "end": 187,
+        "text": "Chalco Ramos",
+        "type": "PERSON"
+      },
+      {
+        "start": 209,
+        "end": 221,
+        "text": "VitalTemp AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 239,
+        "end": 258,
+        "text": "Reusstal Versand AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 262,
+        "end": 271,
+        "text": "Mellingen",
+        "type": "CITY"
+      },
+      {
+        "start": 281,
+        "end": 299,
+        "text": "4 de marzo de 2024",
+        "type": "DATE"
+      },
+      {
+        "start": 546,
+        "end": 556,
+        "text": "31.03.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 567,
+        "end": 580,
+        "text": "Maite Urquijo",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 4,
+        "end": 21,
+        "text": "lohn@vitaltemp.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 29,
+        "end": 39,
+        "text": "18/03/2025",
+        "type": "DATE"
+      },
+      {
+        "start": 56,
+        "end": 63,
+        "text": "Urquijo",
+        "type": "PERSON"
+      },
+      {
+        "start": 132,
+        "end": 144,
+        "text": "Chalco Ramos",
+        "type": "PERSON"
+      },
+      {
+        "start": 181,
+        "end": 209,
+        "text": "Fondation Prévoyance Intérim",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 279,
+        "end": 295,
+        "text": "Nadine Gugelmann",
+        "type": "PERSON"
+      },
+      {
+        "start": 313,
+        "end": 322,
+        "text": "VitalTemp",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

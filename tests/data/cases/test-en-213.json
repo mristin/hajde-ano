@@ -1,0 +1,83 @@
+{
+  "name": "test-en-213",
+  "description": "Short e-mail from truck driver: insurer stopped daily allowance, Logistik, English. Written by hand, all data is fictional.",
+  "documents": [
+    "Dear Ms Hostettler,\nSympany stopped my sick pay on 15.04.2025, they say their doctor finds me fit for \"adapted work\". My own doctor says no. Policy 4410-883271. What can I do? I am driver at Alpentrans Ruswil GmbH.\nBest, Sanjeev Thakkar, +41 78 661 03 92"
+  ],
+  "expected": [
+    {
+      "text": "Hostettler",
+      "type": "PERSON"
+    },
+    {
+      "text": "Sympany",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "15.04.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "4410-883271",
+      "type": "CUSTOMER_NUMBER"
+    },
+    {
+      "text": "Alpentrans Ruswil GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Sanjeev Thakkar",
+      "type": "PERSON"
+    },
+    {
+      "text": "+41 78 661 03 92",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 8,
+        "end": 18,
+        "text": "Hostettler",
+        "type": "PERSON"
+      },
+      {
+        "start": 20,
+        "end": 27,
+        "text": "Sympany",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 51,
+        "end": 61,
+        "text": "15.04.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 148,
+        "end": 159,
+        "text": "4410-883271",
+        "type": "CUSTOMER_NUMBER"
+      },
+      {
+        "start": 191,
+        "end": 213,
+        "text": "Alpentrans Ruswil GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 221,
+        "end": 236,
+        "text": "Sanjeev Thakkar",
+        "type": "PERSON"
+      },
+      {
+        "start": 238,
+        "end": 254,
+        "text": "+41 78 661 03 92",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

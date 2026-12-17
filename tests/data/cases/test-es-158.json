@@ -1,0 +1,73 @@
+{
+  "name": "test-es-158",
+  "description": "Transcribed voice message about a rent increase for a room above a bakery, Gastro, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Mensaje de voz de Fredy (transcrito), 9 de enero:\nHola don Ernesto, le cuento que el patrón de la panadería quiere que pague 400 francos más por la pieza desde febrero, dice que es por la luz y la calefacción. Yo ya pago 650 francos que me descuentan del sueldo. ¿Eso es legal? Llámeme al 078 412 63 90, después de las seis."
+  ],
+  "expected": [
+    {
+      "text": "Fredy",
+      "type": "PERSON"
+    },
+    {
+      "text": "9 de enero",
+      "type": "DATE"
+    },
+    {
+      "text": "Ernesto",
+      "type": "PERSON"
+    },
+    {
+      "text": "400 francos",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "650 francos",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "078 412 63 90",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 18,
+        "end": 23,
+        "text": "Fredy",
+        "type": "PERSON"
+      },
+      {
+        "start": 38,
+        "end": 48,
+        "text": "9 de enero",
+        "type": "DATE"
+      },
+      {
+        "start": 59,
+        "end": 66,
+        "text": "Ernesto",
+        "type": "PERSON"
+      },
+      {
+        "start": 125,
+        "end": 136,
+        "text": "400 francos",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 221,
+        "end": 232,
+        "text": "650 francos",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 289,
+        "end": 302,
+        "text": "078 412 63 90",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

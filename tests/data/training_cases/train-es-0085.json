@@ -1,0 +1,62 @@
+{
+  "name": "train-es-0085",
+  "description": "SMS from employer to cleaner cancelling a shift at short notice, private household, Reinigung, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Hola Lourdes, mañana no vengas, tenemos visita. Te pago la próxima semana normal. Saludos, Beatrice Fankhauser",
+    "Lourdes: Sra. Fankhauser, es la tercera vez este mes. Yo reservé el día para ustedes, por favor pagueme las 4 horas de mañana (CHF 108)."
+  ],
+  "expected": [
+    {
+      "text": "Lourdes",
+      "type": "PERSON"
+    },
+    {
+      "text": "Beatrice Fankhauser",
+      "type": "PERSON"
+    },
+    {
+      "text": "Fankhauser",
+      "type": "PERSON"
+    },
+    {
+      "text": "CHF 108",
+      "type": "AMOUNT"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 5,
+        "end": 12,
+        "text": "Lourdes",
+        "type": "PERSON"
+      },
+      {
+        "start": 91,
+        "end": 110,
+        "text": "Beatrice Fankhauser",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 0,
+        "end": 7,
+        "text": "Lourdes",
+        "type": "PERSON"
+      },
+      {
+        "start": 14,
+        "end": 24,
+        "text": "Fankhauser",
+        "type": "PERSON"
+      },
+      {
+        "start": 127,
+        "end": 134,
+        "text": "CHF 108",
+        "type": "AMOUNT"
+      }
+    ]
+  ]
+}

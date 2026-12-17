@@ -1,0 +1,154 @@
+{
+  "name": "test-a-173-ch",
+  "description": "Departing order picker denied the pro-rata 13th monthly salary, Logistik. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "Von: Admir Begovic <admir.begovic@example.com>\nAn: Syna Frauenfeld\nDatum: 14.08.2025\nBetreff: 13. Monatslohn\n\nGuten Tag\n\nIch habe bei der Thurgau Frischdienst AG (TFD) als Kommissionierer gearbeitet, bis 31.07.2025. Im Vertrag steht: «Der Jahreslohn wird in 13 Monatslöhnen ausbezahlt.» Die Personalabteilung, Frau Regula Hafner, sagt aber, der 13. werde nur bezahlt, wenn man am 31. Dezember noch angestellt ist. Mein Monatslohn war CHF 4'380.\n\nHabe ich Anspruch auf einen Teil?\n\nDanke\nAdmir Begovic",
+    "Antwort Syna, 18.08.2025: Ja. Wenn der 13. Monatslohn vertraglich vereinbart ist, ist er Lohnbestandteil und anteilig geschuldet: 7/12 von CHF 4'380, also CHF 2'555 brutto. Wir schreiben der TFD in Ihrem Namen."
+  ],
+  "expected": [
+    {
+      "text": "Admir Begovic",
+      "type": "PERSON"
+    },
+    {
+      "text": "admir.begovic@example.com",
+      "type": "EMAIL"
+    },
+    {
+      "text": "Syna Frauenfeld",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "14.08.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Thurgau Frischdienst AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "TFD",
+      "type": "ORG_ABBREVIATION"
+    },
+    {
+      "text": "31.07.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Regula Hafner",
+      "type": "PERSON"
+    },
+    {
+      "text": "CHF 4'380",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Syna",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "18.08.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 2'555",
+      "type": "AMOUNT"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 5,
+        "end": 18,
+        "text": "Admir Begovic",
+        "type": "PERSON"
+      },
+      {
+        "start": 20,
+        "end": 45,
+        "text": "admir.begovic@example.com",
+        "type": "EMAIL"
+      },
+      {
+        "start": 51,
+        "end": 66,
+        "text": "Syna Frauenfeld",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 74,
+        "end": 84,
+        "text": "14.08.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 138,
+        "end": 161,
+        "text": "Thurgau Frischdienst AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 163,
+        "end": 166,
+        "text": "TFD",
+        "type": "ORG_ABBREVIATION"
+      },
+      {
+        "start": 204,
+        "end": 214,
+        "text": "31.07.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 315,
+        "end": 328,
+        "text": "Regula Hafner",
+        "type": "PERSON"
+      },
+      {
+        "start": 434,
+        "end": 443,
+        "text": "CHF 4'380",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 487,
+        "end": 500,
+        "text": "Admir Begovic",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 8,
+        "end": 12,
+        "text": "Syna",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 14,
+        "end": 24,
+        "text": "18.08.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 139,
+        "end": 148,
+        "text": "CHF 4'380",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 155,
+        "end": 164,
+        "text": "CHF 2'555",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 191,
+        "end": 194,
+        "text": "TFD",
+        "type": "ORG_ABBREVIATION"
+      }
+    ]
+  ]
+}

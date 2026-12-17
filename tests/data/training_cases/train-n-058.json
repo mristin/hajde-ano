@@ -1,0 +1,103 @@
+{
+  "name": "train-n-058",
+  "description": "E-mail about uniform deductions on payslip in family-run hotel, Gastro, French. Written by hand, all data is fictional.",
+  "documents": [
+    "Objet : retenues sur ma fiche de salaire\n\nBonjour Madame,\n\nJe travaille comme femme de chambre à l'Hôtel des Trois Sapins à Champéry depuis le 1er décembre 2025. L'hôtel appartient à la famille Rey-Bellet, mais c'est la gouvernante, Mme Inês Valadares, qui fait les plannings.\n\nSur ma fiche de salaire de décembre il y a une retenue de CHF 160.– « tenue de travail » et une autre de CHF 35.– « nettoyage tenue ». On m'a donné deux blouses et un tablier, déjà portés. Personne ne m'a dit que je devais les payer, et mon contrat ne parle pas de ça.\n\nEst-ce que c'est légal ? Je ne veux pas de problème avec la famille, ils me logent aussi dans la maison du personnel.\n\nMerci beaucoup,\nRoxana Ciobanu\nroxana.ciobanu88@gmail.com"
+  ],
+  "expected": [
+    {
+      "text": "Hôtel des Trois Sapins",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Champéry",
+      "type": "CITY"
+    },
+    {
+      "text": "1er décembre 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Rey-Bellet",
+      "type": "FAMILY"
+    },
+    {
+      "text": "Inês Valadares",
+      "type": "PERSON"
+    },
+    {
+      "text": "CHF 160.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 35.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Roxana Ciobanu",
+      "type": "PERSON"
+    },
+    {
+      "text": "roxana.ciobanu88@gmail.com",
+      "type": "EMAIL"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 99,
+        "end": 121,
+        "text": "Hôtel des Trois Sapins",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 124,
+        "end": 132,
+        "text": "Champéry",
+        "type": "CITY"
+      },
+      {
+        "start": 143,
+        "end": 160,
+        "text": "1er décembre 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 194,
+        "end": 204,
+        "text": "Rey-Bellet",
+        "type": "FAMILY"
+      },
+      {
+        "start": 237,
+        "end": 251,
+        "text": "Inês Valadares",
+        "type": "PERSON"
+      },
+      {
+        "start": 336,
+        "end": 345,
+        "text": "CHF 160.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 383,
+        "end": 391,
+        "text": "CHF 35.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 683,
+        "end": 697,
+        "text": "Roxana Ciobanu",
+        "type": "PERSON"
+      },
+      {
+        "start": 698,
+        "end": 724,
+        "text": "roxana.ciobanu88@gmail.com",
+        "type": "EMAIL"
+      }
+    ]
+  ]
+}

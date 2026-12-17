@@ -1,0 +1,103 @@
+{
+  "name": "train-en-0588",
+  "description": "Hospital cleaner's reference letter has hidden negative codes, e-mail in imperfect English to counselling centre. Written by hand, all data is fictional.",
+  "documents": [
+    "Subject: my work certificate\nDate: 04.11.2024\n\ndear Mr Haldimann\n\ni am Marisol Huarachi Llanque, you help me before with my contract from Reinex Spitalreinigung. Now i leave after 6 years and they give me the certificate. My friend she read it and say it is bad, they write \"she endeavoured to complete her tasks\" and \"she was always punctual in leaving\". Is this normal? My boss Mrs Steffen was always happy with me. I attach the paper. My new work in the Klinik Seeschau wants it before 15 november.\n\nthank you very much\nMarisol\n+41 78 902 33 45"
+  ],
+  "expected": [
+    {
+      "text": "04.11.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Haldimann",
+      "type": "PERSON"
+    },
+    {
+      "text": "Marisol Huarachi Llanque",
+      "type": "PERSON"
+    },
+    {
+      "text": "Reinex Spitalreinigung",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Steffen",
+      "type": "PERSON"
+    },
+    {
+      "text": "Klinik Seeschau",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "15 november",
+      "type": "DATE"
+    },
+    {
+      "text": "Marisol",
+      "type": "PERSON"
+    },
+    {
+      "text": "+41 78 902 33 45",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 35,
+        "end": 45,
+        "text": "04.11.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 55,
+        "end": 64,
+        "text": "Haldimann",
+        "type": "PERSON"
+      },
+      {
+        "start": 71,
+        "end": 95,
+        "text": "Marisol Huarachi Llanque",
+        "type": "PERSON"
+      },
+      {
+        "start": 138,
+        "end": 160,
+        "text": "Reinex Spitalreinigung",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 384,
+        "end": 391,
+        "text": "Steffen",
+        "type": "PERSON"
+      },
+      {
+        "start": 457,
+        "end": 472,
+        "text": "Klinik Seeschau",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 489,
+        "end": 500,
+        "text": "15 november",
+        "type": "DATE"
+      },
+      {
+        "start": 523,
+        "end": 530,
+        "text": "Marisol",
+        "type": "PERSON"
+      },
+      {
+        "start": 531,
+        "end": 547,
+        "text": "+41 78 902 33 45",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

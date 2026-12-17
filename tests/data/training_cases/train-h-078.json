@@ -1,0 +1,93 @@
+{
+  "name": "train-h-078",
+  "description": "Short handwritten-style note from cleaner to union with bank details for refund, Reinigung, Solothurn. Written by hand, all data is fictional.",
+  "documents": [
+    "Für Frau Tschumi, Unia Olten\n\nHier meine Bank für die Rückzahlung von Firma Putzblitz (die Fr. 410.- Abzug Arbeitskleider):\nPostFinance, IBAN CH51 0900 0000 3165 8820 4\nlautend auf Hevi Ronahi Celik\n\nDanke viel mal!\nHevi"
+  ],
+  "expected": [
+    {
+      "text": "Tschumi",
+      "type": "PERSON"
+    },
+    {
+      "text": "Unia Olten",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Putzblitz",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Fr. 410.-",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "PostFinance",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "CH51 0900 0000 3165 8820 4",
+      "type": "IBAN"
+    },
+    {
+      "text": "Hevi Ronahi Celik",
+      "type": "PERSON"
+    },
+    {
+      "text": "Hevi",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 9,
+        "end": 16,
+        "text": "Tschumi",
+        "type": "PERSON"
+      },
+      {
+        "start": 18,
+        "end": 28,
+        "text": "Unia Olten",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 76,
+        "end": 85,
+        "text": "Putzblitz",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 91,
+        "end": 100,
+        "text": "Fr. 410.-",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 124,
+        "end": 135,
+        "text": "PostFinance",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 142,
+        "end": 168,
+        "text": "CH51 0900 0000 3165 8820 4",
+        "type": "IBAN"
+      },
+      {
+        "start": 181,
+        "end": 198,
+        "text": "Hevi Ronahi Celik",
+        "type": "PERSON"
+      },
+      {
+        "start": 216,
+        "end": 220,
+        "text": "Hevi",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

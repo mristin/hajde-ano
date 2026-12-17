@@ -1,0 +1,131 @@
+{
+  "name": "train-es-0631",
+  "description": "Chat between two riders about platform tips not paid out, Logistik, Spanish with typos. Written by hand, all data is fictional.",
+  "documents": [
+    "[Signal]\nkarla: oye te pagaron las propinas de diciembre en zampa?\nRonny Cedeño: noo, en la app sale 312 chf de propinas y en la transferencia nada\nkarla: a mi igual, como 180 francos. el soporte dice q es «error técnico»\nRonny Cedeño: q error ni q nada. el 5.1 hablé con un tal Florian de la oficina de Bulle y me colgó\nkarla: vamos juntos al sindicato? la Sra. Gendre de Unia Fribourg atiende los martes"
+  ],
+  "expected": [
+    {
+      "text": "karla",
+      "type": "PERSON"
+    },
+    {
+      "text": "zampa",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Ronny Cedeño",
+      "type": "PERSON"
+    },
+    {
+      "text": "312 chf",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "180 francos",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "5.1",
+      "type": "DATE"
+    },
+    {
+      "text": "Florian",
+      "type": "PERSON"
+    },
+    {
+      "text": "Bulle",
+      "type": "CITY"
+    },
+    {
+      "text": "Gendre",
+      "type": "PERSON"
+    },
+    {
+      "text": "Unia Fribourg",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 9,
+        "end": 14,
+        "text": "karla",
+        "type": "PERSON"
+      },
+      {
+        "start": 60,
+        "end": 65,
+        "text": "zampa",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 67,
+        "end": 79,
+        "text": "Ronny Cedeño",
+        "type": "PERSON"
+      },
+      {
+        "start": 101,
+        "end": 108,
+        "text": "312 chf",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 148,
+        "end": 153,
+        "text": "karla",
+        "type": "PERSON"
+      },
+      {
+        "start": 172,
+        "end": 183,
+        "text": "180 francos",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 222,
+        "end": 234,
+        "text": "Ronny Cedeño",
+        "type": "PERSON"
+      },
+      {
+        "start": 258,
+        "end": 261,
+        "text": "5.1",
+        "type": "DATE"
+      },
+      {
+        "start": 279,
+        "end": 286,
+        "text": "Florian",
+        "type": "PERSON"
+      },
+      {
+        "start": 304,
+        "end": 309,
+        "text": "Bulle",
+        "type": "CITY"
+      },
+      {
+        "start": 321,
+        "end": 326,
+        "text": "karla",
+        "type": "PERSON"
+      },
+      {
+        "start": 363,
+        "end": 369,
+        "text": "Gendre",
+        "type": "PERSON"
+      },
+      {
+        "start": 373,
+        "end": 386,
+        "text": "Unia Fribourg",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "name": "train-es-0130",
+  "description": "SMS from a temp agency to a worker and her reply, Logistik, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Agencia Rhyfall Temporär: Hola Sra. Pineda, mañana 07:00 almacén Neuhausen, Rheinweg 14. Llevar zapatos de seguridad. Confirmar por favor.",
+    "Gissel Pineda: buenas, confirmo. pero todavía no me pagaron las horas del 3.12. y 4.12., quedamos que era el viernes. por favor revisen."
+  ],
+  "expected": [
+    {
+      "text": "Rhyfall Temporär",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Pineda",
+      "type": "PERSON"
+    },
+    {
+      "text": "Neuhausen",
+      "type": "CITY"
+    },
+    {
+      "text": "Rheinweg 14",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "Gissel Pineda",
+      "type": "PERSON"
+    },
+    {
+      "text": "3.12.",
+      "type": "DATE"
+    },
+    {
+      "text": "4.12.",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 8,
+        "end": 24,
+        "text": "Rhyfall Temporär",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 36,
+        "end": 42,
+        "text": "Pineda",
+        "type": "PERSON"
+      },
+      {
+        "start": 65,
+        "end": 74,
+        "text": "Neuhausen",
+        "type": "CITY"
+      },
+      {
+        "start": 76,
+        "end": 87,
+        "text": "Rheinweg 14",
+        "type": "ADDRESS"
+      }
+    ],
+    [
+      {
+        "start": 0,
+        "end": 13,
+        "text": "Gissel Pineda",
+        "type": "PERSON"
+      },
+      {
+        "start": 74,
+        "end": 79,
+        "text": "3.12.",
+        "type": "DATE"
+      },
+      {
+        "start": 82,
+        "end": 87,
+        "text": "4.12.",
+        "type": "DATE"
+      }
+    ]
+  ]
+}

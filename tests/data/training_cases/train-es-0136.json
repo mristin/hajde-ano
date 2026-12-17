@@ -1,0 +1,97 @@
+{
+  "name": "train-es-0136",
+  "description": "Chat between a cargo bike courier and his friend about piece-rate pay, Logistik, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "mati: che cuanto te pagan por entrega en Velopost Basel\nnico: 4.20 por parada, si llueve igual\nmati: y el seguro de la bici?\nnico: nada boludo, la bici es mía. el mes pasado hice como 2600 francos brutos y pagué yo la AHV como independiente\nmati: eso no puede ser, vos tenés horario fijo, te lo dije. andá a la Unia de Basilea\nnico: el lunes voy, me dieron cita con una tal Rahel"
+  ],
+  "expected": [
+    {
+      "text": "mati",
+      "type": "PERSON"
+    },
+    {
+      "text": "nico",
+      "type": "PERSON"
+    },
+    {
+      "text": "Velopost Basel",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "2600 francos",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Unia de Basilea",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Rahel",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 4,
+        "text": "mati",
+        "type": "PERSON"
+      },
+      {
+        "start": 41,
+        "end": 55,
+        "text": "Velopost Basel",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 56,
+        "end": 60,
+        "text": "nico",
+        "type": "PERSON"
+      },
+      {
+        "start": 95,
+        "end": 99,
+        "text": "mati",
+        "type": "PERSON"
+      },
+      {
+        "start": 125,
+        "end": 129,
+        "text": "nico",
+        "type": "PERSON"
+      },
+      {
+        "start": 184,
+        "end": 196,
+        "text": "2600 francos",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 241,
+        "end": 245,
+        "text": "mati",
+        "type": "PERSON"
+      },
+      {
+        "start": 311,
+        "end": 326,
+        "text": "Unia de Basilea",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 327,
+        "end": 331,
+        "text": "nico",
+        "type": "PERSON"
+      },
+      {
+        "start": 374,
+        "end": 379,
+        "text": "Rahel",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

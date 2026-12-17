@@ -1,0 +1,237 @@
+{
+  "name": "train-f-020",
+  "description": "Dismissal letter from burger restaurant, worker's objection and union note, three documents, Zürich Oerlikon, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "Smash & Stack Burger AG, Filiale Oerlikon, Edisonstrasse 9, 8050 Zürich\n\nFrau Liliana Andrade Quispe\nRegensbergstrasse 220\n8050 Zürich\n\nZürich, 31.07.2025\n\nKündigung des Arbeitsverhältnisses\n\nSehr geehrte Frau Andrade Quispe\nHiermit kündigen wir das Arbeitsverhältnis fristgerecht per 31.08.2025. Ihr Restguthaben an Ferien beziehen Sie während der Kündigungsfrist.\nFreundliche Grüsse\nKevin Hartmeier-Lutz, Store Manager",
+    "Herr Hartmeier-Lutz, ich bin nicht einverstanden mit Kündigung. Ich arbeite seit 4 Jahre, die Frist ist 2 Monate, nicht 1. Ich habe 11 Ferientage, ich kann nicht alles im August nehmen, weil Sie mich schon eingeteilt haben. Ich verlange Begründung schriftlich. Liliana Andrade",
+    "Notiz Unia, 06.08.2025 (Ch. Mächler): Kündigungsfrist ab 4. Dienstjahr L-GAV 2 Monate, also korrekt per 30.09.2025. Ferien Fr. 1'870.– auszahlen lassen, falls nicht bezogen. Frau Andrade vermutet Kündigung wegen Schwangerschaftsankündigung am 24.07. → Sperrfrist prüfen!"
+  ],
+  "expected": [
+    {
+      "text": "Smash & Stack Burger AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Oerlikon",
+      "type": "CITY"
+    },
+    {
+      "text": "Edisonstrasse 9",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "8050",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Zürich",
+      "type": "CITY"
+    },
+    {
+      "text": "Liliana Andrade Quispe",
+      "type": "PERSON"
+    },
+    {
+      "text": "Regensbergstrasse 220",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "31.07.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Andrade Quispe",
+      "type": "PERSON"
+    },
+    {
+      "text": "31.08.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Kevin Hartmeier-Lutz",
+      "type": "PERSON"
+    },
+    {
+      "text": "Hartmeier-Lutz",
+      "type": "PERSON"
+    },
+    {
+      "text": "Liliana Andrade",
+      "type": "PERSON"
+    },
+    {
+      "text": "Unia",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "06.08.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Ch. Mächler",
+      "type": "PERSON"
+    },
+    {
+      "text": "30.09.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Fr. 1'870.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Andrade",
+      "type": "PERSON"
+    },
+    {
+      "text": "24.07.",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 23,
+        "text": "Smash & Stack Burger AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 33,
+        "end": 41,
+        "text": "Oerlikon",
+        "type": "CITY"
+      },
+      {
+        "start": 43,
+        "end": 58,
+        "text": "Edisonstrasse 9",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 60,
+        "end": 64,
+        "text": "8050",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 65,
+        "end": 71,
+        "text": "Zürich",
+        "type": "CITY"
+      },
+      {
+        "start": 78,
+        "end": 100,
+        "text": "Liliana Andrade Quispe",
+        "type": "PERSON"
+      },
+      {
+        "start": 101,
+        "end": 122,
+        "text": "Regensbergstrasse 220",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 123,
+        "end": 127,
+        "text": "8050",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 128,
+        "end": 134,
+        "text": "Zürich",
+        "type": "CITY"
+      },
+      {
+        "start": 136,
+        "end": 142,
+        "text": "Zürich",
+        "type": "CITY"
+      },
+      {
+        "start": 144,
+        "end": 154,
+        "text": "31.07.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 210,
+        "end": 224,
+        "text": "Andrade Quispe",
+        "type": "PERSON"
+      },
+      {
+        "start": 285,
+        "end": 295,
+        "text": "31.08.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 385,
+        "end": 405,
+        "text": "Kevin Hartmeier-Lutz",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 5,
+        "end": 19,
+        "text": "Hartmeier-Lutz",
+        "type": "PERSON"
+      },
+      {
+        "start": 261,
+        "end": 276,
+        "text": "Liliana Andrade",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 6,
+        "end": 10,
+        "text": "Unia",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 12,
+        "end": 22,
+        "text": "06.08.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 24,
+        "end": 35,
+        "text": "Ch. Mächler",
+        "type": "PERSON"
+      },
+      {
+        "start": 104,
+        "end": 114,
+        "text": "30.09.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 123,
+        "end": 134,
+        "text": "Fr. 1'870.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 179,
+        "end": 186,
+        "text": "Andrade",
+        "type": "PERSON"
+      },
+      {
+        "start": 243,
+        "end": 249,
+        "text": "24.07.",
+        "type": "DATE"
+      }
+    ]
+  ]
+}

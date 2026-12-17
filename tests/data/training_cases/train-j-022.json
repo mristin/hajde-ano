@@ -1,0 +1,188 @@
+{
+  "name": "train-j-022",
+  "description": "Employer threatens debt collection over damaged pallet truck, union rejects; two documents, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "Kühne Frischdienst AG\nPersonalabteilung\n\nHerrn Bekim Haxhimustafa\nSonnenbergstrasse 5\n8610 Uster\n\nVolketswil, 03.11.2025\n\nSchaden Hubwagen vom 14.10.2025\n\nSehr geehrter Herr Haxhimustafa\n\nDurch Ihre Unachtsamkeit wurde ein elektrischer Hubwagen beschädigt. Die Reparatur kostet CHF 2'870.–. Wir fordern Sie auf, den Betrag bis 30.11.2025 zu bezahlen. Andernfalls leiten wir die Betreibung ein.\n\nFreundliche Grüsse\nSandra Gubler, HR",
+    "Sehr geehrte Frau Gubler\n\nHerr Haxhimustafa hat uns mit der Wahrung seiner Interessen beauftragt. Der Hubwagen war gemäss Meldung des Schichtleiters bereits vorher defekt; leichte Fahrlässigkeit wäre zudem nach Art. 321e OR nur eingeschränkt zu ersetzen. Wir weisen die Forderung zurück. Gegen einen allfälligen Zahlungsbefehl wird Herr Haxhimustafa Rechtsvorschlag erheben.\n\nFreundliche Grüsse\nAdrian Wyrsch, Unia Sektion Uster, 06.11.2025"
+  ],
+  "expected": [
+    {
+      "text": "Kühne Frischdienst AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Bekim Haxhimustafa",
+      "type": "PERSON"
+    },
+    {
+      "text": "Sonnenbergstrasse 5",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "8610",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Uster",
+      "type": "CITY"
+    },
+    {
+      "text": "Volketswil",
+      "type": "CITY"
+    },
+    {
+      "text": "03.11.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "14.10.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Haxhimustafa",
+      "type": "PERSON"
+    },
+    {
+      "text": "CHF 2'870.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "30.11.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Sandra Gubler",
+      "type": "PERSON"
+    },
+    {
+      "text": "Gubler",
+      "type": "PERSON"
+    },
+    {
+      "text": "Adrian Wyrsch",
+      "type": "PERSON"
+    },
+    {
+      "text": "Unia Sektion Uster",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "06.11.2025",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 21,
+        "text": "Kühne Frischdienst AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 47,
+        "end": 65,
+        "text": "Bekim Haxhimustafa",
+        "type": "PERSON"
+      },
+      {
+        "start": 66,
+        "end": 85,
+        "text": "Sonnenbergstrasse 5",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 86,
+        "end": 90,
+        "text": "8610",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 91,
+        "end": 96,
+        "text": "Uster",
+        "type": "CITY"
+      },
+      {
+        "start": 98,
+        "end": 108,
+        "text": "Volketswil",
+        "type": "CITY"
+      },
+      {
+        "start": 110,
+        "end": 120,
+        "text": "03.11.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 143,
+        "end": 153,
+        "text": "14.10.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 174,
+        "end": 186,
+        "text": "Haxhimustafa",
+        "type": "PERSON"
+      },
+      {
+        "start": 278,
+        "end": 289,
+        "text": "CHF 2'870.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 327,
+        "end": 337,
+        "text": "30.11.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 414,
+        "end": 427,
+        "text": "Sandra Gubler",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 18,
+        "end": 24,
+        "text": "Gubler",
+        "type": "PERSON"
+      },
+      {
+        "start": 31,
+        "end": 43,
+        "text": "Haxhimustafa",
+        "type": "PERSON"
+      },
+      {
+        "start": 337,
+        "end": 349,
+        "text": "Haxhimustafa",
+        "type": "PERSON"
+      },
+      {
+        "start": 395,
+        "end": 408,
+        "text": "Adrian Wyrsch",
+        "type": "PERSON"
+      },
+      {
+        "start": 410,
+        "end": 428,
+        "text": "Unia Sektion Uster",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 430,
+        "end": 440,
+        "text": "06.11.2025",
+        "type": "DATE"
+      }
+    ]
+  ]
+}

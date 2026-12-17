@@ -1,0 +1,103 @@
+{
+  "name": "test-es-168-ch",
+  "description": "E-mail of a waitress asking whether she must leave her staff studio within a week, Gastro, Spanish. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "Hola Sra. Rochat,\n\nle escribo porque el viernes 6 de diciembre me despidieron en el período de prueba de La Pergola Vevey Sàrl y el jefe me dijo que el studio de la Rue du Simplon 22 tiene que estar vacío el 13/12. Pago CHF 850 por mes y firmé un bail aparte del contrato de trabajo. ¿Me pueden echar en una semana? Soy argentina, tengo permiso L hasta marzo.\n\nGracias,\nLucia Belén Ferraro\n077 590 12 48"
+  ],
+  "expected": [
+    {
+      "text": "Rochat",
+      "type": "PERSON"
+    },
+    {
+      "text": "6 de diciembre",
+      "type": "DATE"
+    },
+    {
+      "text": "La Pergola Vevey Sàrl",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Rue du Simplon 22",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "13/12",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 850",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "argentina",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Lucia Belén Ferraro",
+      "type": "PERSON"
+    },
+    {
+      "text": "077 590 12 48",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 10,
+        "end": 16,
+        "text": "Rochat",
+        "type": "PERSON"
+      },
+      {
+        "start": 48,
+        "end": 62,
+        "text": "6 de diciembre",
+        "type": "DATE"
+      },
+      {
+        "start": 105,
+        "end": 126,
+        "text": "La Pergola Vevey Sàrl",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 165,
+        "end": 182,
+        "text": "Rue du Simplon 22",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 208,
+        "end": 213,
+        "text": "13/12",
+        "type": "DATE"
+      },
+      {
+        "start": 220,
+        "end": 227,
+        "text": "CHF 850",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 320,
+        "end": 329,
+        "text": "argentina",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 370,
+        "end": 389,
+        "text": "Lucia Belén Ferraro",
+        "type": "PERSON"
+      },
+      {
+        "start": 390,
+        "end": 403,
+        "text": "077 590 12 48",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

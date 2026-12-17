@@ -1,0 +1,73 @@
+{
+  "name": "train-es-0936",
+  "description": "Short e-mail to unemployment office reporting new job, gastronomy, Spanish with mistakes. Written by hand, all data is fictional.",
+  "documents": [
+    "Para: rav.wil@sg.ch\nAsunto: nuevo trabajo – Gutiérrez Mendoza Esteban\n\nBuenas, les escribo para informar que desde el 1.4.2025 tengo trabajo fijo como cocinero en el Landgasthof Rössli Bronschhofen, 100%. Por eso ya no nececito el paro a partir de esa fecha. Mi asesora es la Sra. Hollenstein. Adjunto el contrato.\n\nGracias por todo\nEsteban Gutiérrez Mendoza"
+  ],
+  "expected": [
+    {
+      "text": "rav.wil@sg.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "Gutiérrez Mendoza Esteban",
+      "type": "PERSON"
+    },
+    {
+      "text": "1.4.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Landgasthof Rössli Bronschhofen",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Hollenstein",
+      "type": "PERSON"
+    },
+    {
+      "text": "Esteban Gutiérrez Mendoza",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 6,
+        "end": 19,
+        "text": "rav.wil@sg.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 44,
+        "end": 69,
+        "text": "Gutiérrez Mendoza Esteban",
+        "type": "PERSON"
+      },
+      {
+        "start": 118,
+        "end": 126,
+        "text": "1.4.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 166,
+        "end": 197,
+        "text": "Landgasthof Rössli Bronschhofen",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 281,
+        "end": 292,
+        "text": "Hollenstein",
+        "type": "PERSON"
+      },
+      {
+        "start": 333,
+        "end": 358,
+        "text": "Esteban Gutiérrez Mendoza",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

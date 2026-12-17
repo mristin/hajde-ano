@@ -1,0 +1,63 @@
+{
+  "name": "test-es-305",
+  "description": "SMS of a cleaning lady in private households asking about holiday pay, domestic work, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Hola Marisol soy Gladys, la del grupo de mujeres de Ginebra. Tengo 4 casas que limpio cada semana y ninguna patrona me paga vacaciones. Una dice que ya esta incluido en los 25 francos. Es verdad eso? Mi numero nuevo es 076 338 51 07, gracias"
+  ],
+  "expected": [
+    {
+      "text": "Marisol",
+      "type": "PERSON"
+    },
+    {
+      "text": "Gladys",
+      "type": "PERSON"
+    },
+    {
+      "text": "Ginebra",
+      "type": "CITY"
+    },
+    {
+      "text": "25 francos",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "076 338 51 07",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 5,
+        "end": 12,
+        "text": "Marisol",
+        "type": "PERSON"
+      },
+      {
+        "start": 17,
+        "end": 23,
+        "text": "Gladys",
+        "type": "PERSON"
+      },
+      {
+        "start": 52,
+        "end": 59,
+        "text": "Ginebra",
+        "type": "CITY"
+      },
+      {
+        "start": 173,
+        "end": 183,
+        "text": "25 francos",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 219,
+        "end": 232,
+        "text": "076 338 51 07",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

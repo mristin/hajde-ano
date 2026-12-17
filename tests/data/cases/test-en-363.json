@@ -1,0 +1,91 @@
+{
+  "name": "test-en-363",
+  "description": "Australian ski-lift operator rostered six days straight without extra pay, WhatsApp chat between seasonal workers, English. Written by hand, all data is fictional.",
+  "documents": [
+    "[12/01/2025, 07:42] Mitch: mate they changed the roster again, im on the top lift 6 days straight and the office at Remontées Mécaniques Col des Planches SA says no extra pay cos its \"seasonal flex\"\n[12/01/2025, 07:45] Hamish Ogilvie: thats rubbish. ask Delphine at the union, she sorted my contract last year. her number is 027 721 64 18\n[12/01/2025, 07:46] Mitch: legend cheers"
+  ],
+  "expected": [
+    {
+      "text": "12/01/2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Mitch",
+      "type": "PERSON"
+    },
+    {
+      "text": "Remontées Mécaniques Col des Planches SA",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Hamish Ogilvie",
+      "type": "PERSON"
+    },
+    {
+      "text": "Delphine",
+      "type": "PERSON"
+    },
+    {
+      "text": "027 721 64 18",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 1,
+        "end": 11,
+        "text": "12/01/2025",
+        "type": "DATE"
+      },
+      {
+        "start": 20,
+        "end": 25,
+        "text": "Mitch",
+        "type": "PERSON"
+      },
+      {
+        "start": 116,
+        "end": 156,
+        "text": "Remontées Mécaniques Col des Planches SA",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 200,
+        "end": 210,
+        "text": "12/01/2025",
+        "type": "DATE"
+      },
+      {
+        "start": 219,
+        "end": 233,
+        "text": "Hamish Ogilvie",
+        "type": "PERSON"
+      },
+      {
+        "start": 254,
+        "end": 262,
+        "text": "Delphine",
+        "type": "PERSON"
+      },
+      {
+        "start": 325,
+        "end": 338,
+        "text": "027 721 64 18",
+        "type": "PHONE"
+      },
+      {
+        "start": 340,
+        "end": 350,
+        "text": "12/01/2025",
+        "type": "DATE"
+      },
+      {
+        "start": 359,
+        "end": 364,
+        "text": "Mitch",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

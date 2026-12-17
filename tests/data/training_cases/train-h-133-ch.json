@@ -1,0 +1,103 @@
+{
+  "name": "train-h-133-ch",
+  "description": "Internal e-mail from short-term rental manager announcing flat-rate pay and deductions for cleaners, Vaud, French. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "De: g.marendaz@staycity-lavaux.ch\nÀ: equipe-menage@staycity-lavaux.ch\nDate: 02.08.2025\n\nBonjour à toutes,\n\nÀ partir du 15 août, chaque appartement sera payé CHF 30.– forfait, quelle que soit la durée. Les lessives du linge seront à faire chez vous (pas de supplément). Les retards au check-in seront retenus sur le forfait (CHF 10.– par retard). Merci de votre compréhension, la saison est difficile.\n\nGaelle Marendaz\nStayCity Lavaux Sàrl, Cully"
+  ],
+  "expected": [
+    {
+      "text": "g.marendaz@staycity-lavaux.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "equipe-menage@staycity-lavaux.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "02.08.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "15 août",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 30.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 10.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Gaelle Marendaz",
+      "type": "PERSON"
+    },
+    {
+      "text": "StayCity Lavaux Sàrl",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Cully",
+      "type": "CITY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 4,
+        "end": 33,
+        "text": "g.marendaz@staycity-lavaux.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 37,
+        "end": 69,
+        "text": "equipe-menage@staycity-lavaux.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 76,
+        "end": 86,
+        "text": "02.08.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 119,
+        "end": 126,
+        "text": "15 août",
+        "type": "DATE"
+      },
+      {
+        "start": 157,
+        "end": 165,
+        "text": "CHF 30.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 324,
+        "end": 332,
+        "text": "CHF 10.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 402,
+        "end": 417,
+        "text": "Gaelle Marendaz",
+        "type": "PERSON"
+      },
+      {
+        "start": 418,
+        "end": 438,
+        "text": "StayCity Lavaux Sàrl",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 440,
+        "end": 445,
+        "text": "Cully",
+        "type": "CITY"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,225 @@
+{
+  "name": "train-m-119",
+  "description": "Filled-in claim form for unpaid hours of an Afghan dishwasher, with AHV and IBAN, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "Formular Lohnforderung – Gewerkschaft Unia, Region Aargau\n\nName, Vorname: Ahmadzai, Mohammad Nasir\nGeburtsdatum: 03.09.1998\nNationalität: afghanisch\nAufenthaltsstatus: F, Ausweis-Nr. F 0412337\nAHV-Nr.: 756.4419.2076.53\nAdresse: Kronenweg 5, 5600 Lenzburg\nTelefon: 076 233 70 18\n\nArbeitgeber: Pizzeria Vesuvio Rosso, Inhaber Salvatore Iannaccone-Lutz, Rathausgasse 2, 5600 Lenzburg\nFunktion: Abwäscher\nBeginn: 01.11.2023\n\nForderung: unbezahlte Stunden Juli–Oktober 2025 gemäss eigener Liste (Beilage), total 97 Stunden à CHF 20.55 = CHF 1'993.35, plus Ferienanteil.\nZeiterfassung Arbeitgeber: keine; Schichten werden mündlich mitgeteilt.\n\nIBAN für Auszahlung: CH62 0076 1016 0337 4821 9\n\nDatum: 06.11.2025 Unterschrift: M. N. Ahmadzai"
+  ],
+  "expected": [
+    {
+      "text": "Gewerkschaft Unia",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Ahmadzai",
+      "type": "PERSON"
+    },
+    {
+      "text": "Mohammad Nasir",
+      "type": "PERSON"
+    },
+    {
+      "text": "03.09.1998",
+      "type": "DATE_OF_BIRTH"
+    },
+    {
+      "text": "afghanisch",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "F 0412337",
+      "type": "PERMIT_NUMBER"
+    },
+    {
+      "text": "756.4419.2076.53",
+      "type": "SOCIAL_SECURITY_NUMBER"
+    },
+    {
+      "text": "Kronenweg 5",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "5600",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Lenzburg",
+      "type": "CITY"
+    },
+    {
+      "text": "076 233 70 18",
+      "type": "PHONE"
+    },
+    {
+      "text": "Pizzeria Vesuvio Rosso",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Salvatore Iannaccone-Lutz",
+      "type": "PERSON"
+    },
+    {
+      "text": "Rathausgasse 2",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "01.11.2023",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 20.55",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 1'993.35",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CH62 0076 1016 0337 4821 9",
+      "type": "IBAN"
+    },
+    {
+      "text": "06.11.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "M. N. Ahmadzai",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 25,
+        "end": 42,
+        "text": "Gewerkschaft Unia",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 74,
+        "end": 82,
+        "text": "Ahmadzai",
+        "type": "PERSON"
+      },
+      {
+        "start": 84,
+        "end": 98,
+        "text": "Mohammad Nasir",
+        "type": "PERSON"
+      },
+      {
+        "start": 113,
+        "end": 123,
+        "text": "03.09.1998",
+        "type": "DATE_OF_BIRTH"
+      },
+      {
+        "start": 138,
+        "end": 148,
+        "text": "afghanisch",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 183,
+        "end": 192,
+        "text": "F 0412337",
+        "type": "PERMIT_NUMBER"
+      },
+      {
+        "start": 202,
+        "end": 218,
+        "text": "756.4419.2076.53",
+        "type": "SOCIAL_SECURITY_NUMBER"
+      },
+      {
+        "start": 228,
+        "end": 239,
+        "text": "Kronenweg 5",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 241,
+        "end": 245,
+        "text": "5600",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 246,
+        "end": 254,
+        "text": "Lenzburg",
+        "type": "CITY"
+      },
+      {
+        "start": 264,
+        "end": 277,
+        "text": "076 233 70 18",
+        "type": "PHONE"
+      },
+      {
+        "start": 292,
+        "end": 314,
+        "text": "Pizzeria Vesuvio Rosso",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 324,
+        "end": 349,
+        "text": "Salvatore Iannaccone-Lutz",
+        "type": "PERSON"
+      },
+      {
+        "start": 351,
+        "end": 365,
+        "text": "Rathausgasse 2",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 367,
+        "end": 371,
+        "text": "5600",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 372,
+        "end": 380,
+        "text": "Lenzburg",
+        "type": "CITY"
+      },
+      {
+        "start": 409,
+        "end": 419,
+        "text": "01.11.2023",
+        "type": "DATE"
+      },
+      {
+        "start": 520,
+        "end": 529,
+        "text": "CHF 20.55",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 532,
+        "end": 544,
+        "text": "CHF 1'993.35",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 659,
+        "end": 685,
+        "text": "CH62 0076 1016 0337 4821 9",
+        "type": "IBAN"
+      },
+      {
+        "start": 694,
+        "end": 704,
+        "text": "06.11.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 719,
+        "end": 733,
+        "text": "M. N. Ahmadzai",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,178 @@
+{
+  "name": "train-c-180-ch",
+  "description": "Hospital cleaner who resigned is refused a reference and pursued for training costs, Reinigung. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "Zahlungsbefehl\nBetreibungsamt Rorschach\nBetreibung Nr. 20260311\n\nGläubigerin: Bodensee Hygiene Service AG, Hafenstrasse 3, 9400 Rorschach\nSchuldnerin: Rosangela Teixeira Brum, Signalstrasse 46, 9400 Rorschach\nForderung: Fr. 1'200.00 nebst Zins zu 5 % seit 01.01.2026\nForderungsgrund: Rückzahlung Ausbildungskosten Hygienekurs",
+    "Notiz Beratungsstelle, 19.02.2026: Frau Teixeira Brum (Brasilien) hat nach drei Jahren als Spitalreinigerin selbst gekündigt. Seither verweigert die BHS das Arbeitszeugnis und betreibt sie für einen internen Kurs, für den keine schriftliche Rückzahlungsvereinbarung existiert. → Rechtsvorschlag heute erhoben. Zeugnis schriftlich bei Frau Corinne Eberle, Leiterin Personal, verlangen."
+  ],
+  "expected": [
+    {
+      "text": "Betreibungsamt Rorschach",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "20260311",
+      "type": "DEBT_COLLECTION_REF"
+    },
+    {
+      "text": "Bodensee Hygiene Service AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Hafenstrasse 3",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "9400",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Rorschach",
+      "type": "CITY"
+    },
+    {
+      "text": "Rosangela Teixeira Brum",
+      "type": "PERSON"
+    },
+    {
+      "text": "Signalstrasse 46",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "Fr. 1'200.00",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "01.01.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "19.02.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Teixeira Brum",
+      "type": "PERSON"
+    },
+    {
+      "text": "Brasilien",
+      "type": "COUNTRY"
+    },
+    {
+      "text": "BHS",
+      "type": "ORG_ABBREVIATION"
+    },
+    {
+      "text": "Corinne Eberle",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 15,
+        "end": 39,
+        "text": "Betreibungsamt Rorschach",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 55,
+        "end": 63,
+        "text": "20260311",
+        "type": "DEBT_COLLECTION_REF"
+      },
+      {
+        "start": 78,
+        "end": 105,
+        "text": "Bodensee Hygiene Service AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 107,
+        "end": 121,
+        "text": "Hafenstrasse 3",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 123,
+        "end": 127,
+        "text": "9400",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 128,
+        "end": 137,
+        "text": "Rorschach",
+        "type": "CITY"
+      },
+      {
+        "start": 151,
+        "end": 174,
+        "text": "Rosangela Teixeira Brum",
+        "type": "PERSON"
+      },
+      {
+        "start": 176,
+        "end": 192,
+        "text": "Signalstrasse 46",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 194,
+        "end": 198,
+        "text": "9400",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 199,
+        "end": 208,
+        "text": "Rorschach",
+        "type": "CITY"
+      },
+      {
+        "start": 220,
+        "end": 232,
+        "text": "Fr. 1'200.00",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 256,
+        "end": 266,
+        "text": "01.01.2026",
+        "type": "DATE"
+      }
+    ],
+    [
+      {
+        "start": 23,
+        "end": 33,
+        "text": "19.02.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 40,
+        "end": 53,
+        "text": "Teixeira Brum",
+        "type": "PERSON"
+      },
+      {
+        "start": 55,
+        "end": 64,
+        "text": "Brasilien",
+        "type": "COUNTRY"
+      },
+      {
+        "start": 149,
+        "end": 152,
+        "text": "BHS",
+        "type": "ORG_ABBREVIATION"
+      },
+      {
+        "start": 339,
+        "end": 353,
+        "text": "Corinne Eberle",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

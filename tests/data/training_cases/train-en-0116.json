@@ -1,0 +1,93 @@
+{
+  "name": "train-en-0116",
+  "description": "E-mail of an Irish warehouse worker complaining about camera surveillance, Logistik, English. Written by hand, all data is fictional.",
+  "documents": [
+    "Subject: cameras in the break room\n\nHello Mr Kälin,\n\nmy name is Siobhán Mac Giolla Bhríde, I work in returns processing at Ostwind Fulfilment AG in Frauenfeld. Since 1 October there is a camera in the break room and also one pointing at the lockers. Our shift lead, Mr Nussbaumer, said in a meeting that he 'watches who takes long breaks'. Several colleagues feel very uncomfortable, some women change shoes and clothes there.\n\nIs this legal in Switzerland? I don't want my name used yet.\n\nKind regards,\nSiobhán\n+41 77 452 90 18"
+  ],
+  "expected": [
+    {
+      "text": "Kälin",
+      "type": "PERSON"
+    },
+    {
+      "text": "Siobhán Mac Giolla Bhríde",
+      "type": "PERSON"
+    },
+    {
+      "text": "Ostwind Fulfilment AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Frauenfeld",
+      "type": "CITY"
+    },
+    {
+      "text": "1 October",
+      "type": "DATE"
+    },
+    {
+      "text": "Nussbaumer",
+      "type": "PERSON"
+    },
+    {
+      "text": "Siobhán",
+      "type": "PERSON"
+    },
+    {
+      "text": "+41 77 452 90 18",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 45,
+        "end": 50,
+        "text": "Kälin",
+        "type": "PERSON"
+      },
+      {
+        "start": 64,
+        "end": 89,
+        "text": "Siobhán Mac Giolla Bhríde",
+        "type": "PERSON"
+      },
+      {
+        "start": 123,
+        "end": 144,
+        "text": "Ostwind Fulfilment AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 148,
+        "end": 158,
+        "text": "Frauenfeld",
+        "type": "CITY"
+      },
+      {
+        "start": 166,
+        "end": 175,
+        "text": "1 October",
+        "type": "DATE"
+      },
+      {
+        "start": 269,
+        "end": 279,
+        "text": "Nussbaumer",
+        "type": "PERSON"
+      },
+      {
+        "start": 504,
+        "end": 511,
+        "text": "Siobhán",
+        "type": "PERSON"
+      },
+      {
+        "start": 512,
+        "end": 528,
+        "text": "+41 77 452 90 18",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

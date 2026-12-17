@@ -1,0 +1,62 @@
+{
+  "name": "train-m-192",
+  "description": "Cleaner confirms agreed summer holidays by SMS and boss replies, French, Reinigung. Written by hand, all data is fictional.",
+  "documents": [
+    "Bonjour M. Kohler, je confirme mes vacances du 14 au 25 juillet comme on a dit au bureau. Merci de me le confirmer par écrit, l'année passée vous avez changé au dernier moment. Awa Ndiaye-Fall",
+    "Ok pour moi, c'est noté dans le planning. Kohler, Nettoyages Saint-Jean Sàrl"
+  ],
+  "expected": [
+    {
+      "text": "Kohler",
+      "type": "PERSON"
+    },
+    {
+      "text": "25 juillet",
+      "type": "DATE"
+    },
+    {
+      "text": "Awa Ndiaye-Fall",
+      "type": "PERSON"
+    },
+    {
+      "text": "Nettoyages Saint-Jean Sàrl",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 11,
+        "end": 17,
+        "text": "Kohler",
+        "type": "PERSON"
+      },
+      {
+        "start": 53,
+        "end": 63,
+        "text": "25 juillet",
+        "type": "DATE"
+      },
+      {
+        "start": 177,
+        "end": 192,
+        "text": "Awa Ndiaye-Fall",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 42,
+        "end": 48,
+        "text": "Kohler",
+        "type": "PERSON"
+      },
+      {
+        "start": 50,
+        "end": 76,
+        "text": "Nettoyages Saint-Jean Sàrl",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,143 @@
+{
+  "name": "test-es-398",
+  "description": "Hotel night porter in mountain resort, night supplement not paid, Spanish advice note, mountain hotel. Written by hand, all data is fictional.",
+  "documents": [
+    "Nota de asesoría – Unia, oficina de Davos, 03.02.2025\n\nCliente: Sr. Mauricio Echenique Salas, chileno, portero de noche en el Hotel Seehof Parsenn, Davos Dorf (Parsenn Hotels & Spa AG), desde el 10.12.2024.\n\nTrabaja de 22:00 a 7:00, cinco noches por semana. Según el L-GAV y la ley del trabajo le corresponde un suplemento o tiempo de compensación del 10 % por trabajo nocturno regular. La nómina de enero no muestra ningún suplemento.\n\nTambién le descuentan CHF 345.– por una habitación compartida con otro empleado, el Sr. Kamal Thapa.\n\nPedir aclaración a la jefa de personal, Sra. Flurina Bundi-Accola. Tel. cliente: 078 590 72 61."
+  ],
+  "expected": [
+    {
+      "text": "Unia",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Davos",
+      "type": "CITY"
+    },
+    {
+      "text": "03.02.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Mauricio Echenique Salas",
+      "type": "PERSON"
+    },
+    {
+      "text": "chileno",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Hotel Seehof Parsenn",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Davos Dorf",
+      "type": "CITY"
+    },
+    {
+      "text": "Parsenn Hotels & Spa AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "10.12.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 345.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Kamal Thapa",
+      "type": "PERSON"
+    },
+    {
+      "text": "Flurina Bundi-Accola",
+      "type": "PERSON"
+    },
+    {
+      "text": "078 590 72 61",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 19,
+        "end": 23,
+        "text": "Unia",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 36,
+        "end": 41,
+        "text": "Davos",
+        "type": "CITY"
+      },
+      {
+        "start": 43,
+        "end": 53,
+        "text": "03.02.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 68,
+        "end": 92,
+        "text": "Mauricio Echenique Salas",
+        "type": "PERSON"
+      },
+      {
+        "start": 94,
+        "end": 101,
+        "text": "chileno",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 126,
+        "end": 146,
+        "text": "Hotel Seehof Parsenn",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 148,
+        "end": 158,
+        "text": "Davos Dorf",
+        "type": "CITY"
+      },
+      {
+        "start": 160,
+        "end": 183,
+        "text": "Parsenn Hotels & Spa AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 195,
+        "end": 205,
+        "text": "10.12.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 459,
+        "end": 468,
+        "text": "CHF 345.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 525,
+        "end": 536,
+        "text": "Kamal Thapa",
+        "type": "PERSON"
+      },
+      {
+        "start": 584,
+        "end": 604,
+        "text": "Flurina Bundi-Accola",
+        "type": "PERSON"
+      },
+      {
+        "start": 620,
+        "end": 633,
+        "text": "078 590 72 61",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

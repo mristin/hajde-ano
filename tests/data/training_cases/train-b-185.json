@@ -1,0 +1,256 @@
+{
+  "name": "train-b-185",
+  "description": "Transport company deducts a damaged trailer from the driver's final wage, employer's lawyer's letter and the driver's lawyer's reply, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "Advokatur Leimental, lic. iur. Felix Stöcklin\n\nHerrn Bekir Özkan\nHegenheimerstrasse 77\n4055 Basel\n\nBasel, 28. Oktober 2026\n\nSchaden am Sattelauflieger BS 7741\n\nSehr geehrter Herr Özkan\n\nIm Auftrag der Birsig Transporte AG teilen wir Ihnen mit, dass unsere Mandantin den Schaden vom 9. September 2026 (Kollision mit Rampe, Reparaturkosten CHF 8'740.–) mit Ihrem Schlusslohn von CHF 5'120.– verrechnet hat. Den Restbetrag von CHF 3'620.– fordern wir bis 15. November 2026 ein.\n\nFreundliche Grüsse\nFelix Stöcklin",
+    "Rechtsanwältin Jasmin Odermatt\n\nAdvokatur Leimental\nlic. iur. Felix Stöcklin\n\nBasel, 6. November 2026\n\nBekir Özkan ./. Birsig Transporte AG\n\nSehr geehrter Herr Kollege\n\nMein Mandant bestreitet jede Haftung. Die Rampe in Pratteln war unbeleuchtet, der Einweiser fehlte; allenfalls läge leichte Fahrlässigkeit vor. Zudem darf der Lohn nur im Rahmen des Existenzminimums verrechnet werden, und eine Haftung über einen kleinen Teil des Schadens hinaus ist bei gefahrgeneigter Arbeit ausgeschlossen.\n\nWir fordern Ihre Mandantin auf, den Schlusslohn von CHF 5'120.– bis 20. November 2026 zu bezahlen. Ihre Forderung von CHF 3'620.– weisen wir zurück.\n\nFreundliche Grüsse\nJasmin Odermatt"
+  ],
+  "expected": [
+    {
+      "text": "Advokatur Leimental",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Felix Stöcklin",
+      "type": "PERSON"
+    },
+    {
+      "text": "Bekir Özkan",
+      "type": "PERSON"
+    },
+    {
+      "text": "Hegenheimerstrasse 77",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "4055",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Basel",
+      "type": "CITY"
+    },
+    {
+      "text": "28. Oktober 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Özkan",
+      "type": "PERSON"
+    },
+    {
+      "text": "Birsig Transporte AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "9. September 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 8'740.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 5'120.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 3'620.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "15. November 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Jasmin Odermatt",
+      "type": "PERSON"
+    },
+    {
+      "text": "6. November 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Pratteln",
+      "type": "CITY"
+    },
+    {
+      "text": "20. November 2026",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 19,
+        "text": "Advokatur Leimental",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 31,
+        "end": 45,
+        "text": "Felix Stöcklin",
+        "type": "PERSON"
+      },
+      {
+        "start": 53,
+        "end": 64,
+        "text": "Bekir Özkan",
+        "type": "PERSON"
+      },
+      {
+        "start": 65,
+        "end": 86,
+        "text": "Hegenheimerstrasse 77",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 87,
+        "end": 91,
+        "text": "4055",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 92,
+        "end": 97,
+        "text": "Basel",
+        "type": "CITY"
+      },
+      {
+        "start": 99,
+        "end": 104,
+        "text": "Basel",
+        "type": "CITY"
+      },
+      {
+        "start": 106,
+        "end": 122,
+        "text": "28. Oktober 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 179,
+        "end": 184,
+        "text": "Özkan",
+        "type": "PERSON"
+      },
+      {
+        "start": 201,
+        "end": 221,
+        "text": "Birsig Transporte AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 282,
+        "end": 299,
+        "text": "9. September 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 338,
+        "end": 349,
+        "text": "CHF 8'740.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 377,
+        "end": 388,
+        "text": "CHF 5'120.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 424,
+        "end": 435,
+        "text": "CHF 3'620.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 452,
+        "end": 469,
+        "text": "15. November 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 495,
+        "end": 509,
+        "text": "Felix Stöcklin",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 15,
+        "end": 30,
+        "text": "Jasmin Odermatt",
+        "type": "PERSON"
+      },
+      {
+        "start": 32,
+        "end": 51,
+        "text": "Advokatur Leimental",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 62,
+        "end": 76,
+        "text": "Felix Stöcklin",
+        "type": "PERSON"
+      },
+      {
+        "start": 78,
+        "end": 83,
+        "text": "Basel",
+        "type": "CITY"
+      },
+      {
+        "start": 85,
+        "end": 101,
+        "text": "6. November 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 103,
+        "end": 114,
+        "text": "Bekir Özkan",
+        "type": "PERSON"
+      },
+      {
+        "start": 119,
+        "end": 139,
+        "text": "Birsig Transporte AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 220,
+        "end": 228,
+        "text": "Pratteln",
+        "type": "CITY"
+      },
+      {
+        "start": 548,
+        "end": 559,
+        "text": "CHF 5'120.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 564,
+        "end": 581,
+        "text": "20. November 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 614,
+        "end": 625,
+        "text": "CHF 3'620.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 665,
+        "end": 680,
+        "text": "Jasmin Odermatt",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

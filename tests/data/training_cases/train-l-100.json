@@ -1,0 +1,239 @@
+{
+  "name": "train-l-100",
+  "description": "Hotel starts debt collection against a former seasonal worker for alleged damage to a staff room in Beatenberg, debt collection. Written by hand, all data is fictional.",
+  "documents": [
+    "Beratungsnotiz Schuldenberatung Thun, 27.06.2025, B. Hirschi\n\nFrau Jéssica Tavares Monteiro, ehemals Zimmermädchen im Hotel Niederhorn Panorama, Beatenberg (Wintersaison 2024/25), hat am 23.06.2025 einen Zahlungsbefehl erhalten.\n\nBetreibungsamt Oberland, Dienststelle Thun, Betreibung Nr. 31 245 018\nGläubigerin: Niederhorn Panorama Hotel GmbH, Spirenwaldstrasse 2, 3803 Beatenberg\nForderung: CHF 1'240.– «Reparatur Personalzimmer (Wand, Matratze)», zuzüglich Betreibungskosten CHF 73.30.\n\nFrau Tavares hatte bei Auszug am 06.04.2025 ein Abnahmeprotokoll erhalten, das nur «normale Abnutzung» festhält, unterschrieben von der Hausdame Frau Lüthi-Schmocker. Die Kaution von CHF 300.– wurde nie zurückbezahlt.\n\nRechtsvorschlag heute beim Betreibungsamt erhoben. Rückforderung der Kaution schriftlich verlangen. Wohnadresse Klientin: Frutigenstrasse 46, 3600 Thun, Tel. 076 712 89 04."
+  ],
+  "expected": [
+    {
+      "text": "Schuldenberatung Thun",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "27.06.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "B. Hirschi",
+      "type": "PERSON"
+    },
+    {
+      "text": "Jéssica Tavares Monteiro",
+      "type": "PERSON"
+    },
+    {
+      "text": "Hotel Niederhorn Panorama",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Beatenberg",
+      "type": "CITY"
+    },
+    {
+      "text": "23.06.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Betreibungsamt Oberland, Dienststelle Thun",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "31 245 018",
+      "type": "DEBT_COLLECTION_REF"
+    },
+    {
+      "text": "Niederhorn Panorama Hotel GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Spirenwaldstrasse 2",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "3803",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "CHF 1'240.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 73.30",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Tavares",
+      "type": "PERSON"
+    },
+    {
+      "text": "06.04.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Lüthi-Schmocker",
+      "type": "PERSON"
+    },
+    {
+      "text": "CHF 300.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Frutigenstrasse 46",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "3600",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Thun",
+      "type": "CITY"
+    },
+    {
+      "text": "076 712 89 04",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 15,
+        "end": 36,
+        "text": "Schuldenberatung Thun",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 38,
+        "end": 48,
+        "text": "27.06.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 50,
+        "end": 60,
+        "text": "B. Hirschi",
+        "type": "PERSON"
+      },
+      {
+        "start": 67,
+        "end": 91,
+        "text": "Jéssica Tavares Monteiro",
+        "type": "PERSON"
+      },
+      {
+        "start": 118,
+        "end": 143,
+        "text": "Hotel Niederhorn Panorama",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 145,
+        "end": 155,
+        "text": "Beatenberg",
+        "type": "CITY"
+      },
+      {
+        "start": 187,
+        "end": 197,
+        "text": "23.06.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 230,
+        "end": 272,
+        "text": "Betreibungsamt Oberland, Dienststelle Thun",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 289,
+        "end": 299,
+        "text": "31 245 018",
+        "type": "DEBT_COLLECTION_REF"
+      },
+      {
+        "start": 313,
+        "end": 343,
+        "text": "Niederhorn Panorama Hotel GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 345,
+        "end": 364,
+        "text": "Spirenwaldstrasse 2",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 366,
+        "end": 370,
+        "text": "3803",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 371,
+        "end": 381,
+        "text": "Beatenberg",
+        "type": "CITY"
+      },
+      {
+        "start": 393,
+        "end": 404,
+        "text": "CHF 1'240.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 478,
+        "end": 487,
+        "text": "CHF 73.30",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 495,
+        "end": 502,
+        "text": "Tavares",
+        "type": "PERSON"
+      },
+      {
+        "start": 523,
+        "end": 533,
+        "text": "06.04.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 640,
+        "end": 655,
+        "text": "Lüthi-Schmocker",
+        "type": "PERSON"
+      },
+      {
+        "start": 673,
+        "end": 682,
+        "text": "CHF 300.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 831,
+        "end": 849,
+        "text": "Frutigenstrasse 46",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 851,
+        "end": 855,
+        "text": "3600",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 856,
+        "end": 860,
+        "text": "Thun",
+        "type": "CITY"
+      },
+      {
+        "start": 867,
+        "end": 880,
+        "text": "076 712 89 04",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

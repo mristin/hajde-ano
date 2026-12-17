@@ -1,0 +1,43 @@
+{
+  "name": "train-en-0169",
+  "description": "Brief WhatsApp from employer about rent increase for staff room, Gastro, English. Written by hand, all data is fictional.",
+  "documents": [
+    "Hi Nimal, from 1st of next month the room is 650 not 520 because electricity more expensive. It will be on your pay slip. Thanks, Beat (Pizzeria Ponte Vecchio)"
+  ],
+  "expected": [
+    {
+      "text": "Nimal",
+      "type": "PERSON"
+    },
+    {
+      "text": "Beat",
+      "type": "PERSON"
+    },
+    {
+      "text": "Pizzeria Ponte Vecchio",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 3,
+        "end": 8,
+        "text": "Nimal",
+        "type": "PERSON"
+      },
+      {
+        "start": 130,
+        "end": 134,
+        "text": "Beat",
+        "type": "PERSON"
+      },
+      {
+        "start": 136,
+        "end": 158,
+        "text": "Pizzeria Ponte Vecchio",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

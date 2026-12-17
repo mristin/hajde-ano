@@ -1,0 +1,240 @@
+{
+  "name": "test-b-107",
+  "description": "Deposit never placed in a blocked account before the employer-landlord went bankrupt, claim filed in the bankruptcy, Reinigung/Mietschutz, Pratteln. Written by hand, all data is fictional.",
+  "documents": [
+    "Konkursamt Basel-Landschaft\nKonkurs der Pratteler Reinigungs- und Hauswartdienst AG in Liquidation\n\nForderungseingabe\n\nGläubiger: Slobodan und Vesna Tadić, Längistrasse 22, 4133 Pratteln\n\n1. Lohnforderung Slobodan Tadić (Reinigungsmitarbeiter) für August und September 2026: CHF 8'140.– brutto (Privileg 1. Klasse)\n2. Lohnforderung Vesna Tadić (Reinigungsmitarbeiterin) für September 2026: CHF 2'960.– brutto (Privileg 1. Klasse)\n3. Rückforderung Mietzinsdepot für die Wohnung Längistrasse 22, einbezahlt am 1. Februar 2022 auf ein Geschäftskonto der Konkursitin statt auf ein Sperrkonto: CHF 3'300.– (3. Klasse)\n\nBeilagen: Arbeitsverträge, Lohnabrechnungen, Mietvertrag, Einzahlungsbeleg Depot (Basellandschaftliche Kantonalbank)\n\nPratteln, 12. November 2026\nS. Tadić / V. Tadić",
+    "Begleitbemerkung MV Baselland: Das Depot ist leider nur Kurrentforderung, weil es nie gesperrt wurde. Die Wohnung selbst gehört nicht der Konkursitin, sondern einer Pensionskasse; Mietvertrag läuft direkt mit der Verwaltung Rheinpark Immobilien AG weiter. Familie Tadić muss also nicht ausziehen."
+  ],
+  "expected": [
+    {
+      "text": "Konkursamt Basel-Landschaft",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "Pratteler Reinigungs- und Hauswartdienst AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Slobodan",
+      "type": "PERSON"
+    },
+    {
+      "text": "Vesna Tadić",
+      "type": "PERSON"
+    },
+    {
+      "text": "Längistrasse 22",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "4133",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Pratteln",
+      "type": "CITY"
+    },
+    {
+      "text": "Slobodan Tadić",
+      "type": "PERSON"
+    },
+    {
+      "text": "CHF 8'140.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "September 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 2'960.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "1. Februar 2022",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 3'300.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Basellandschaftliche Kantonalbank",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "12. November 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "S. Tadić",
+      "type": "PERSON"
+    },
+    {
+      "text": "V. Tadić",
+      "type": "PERSON"
+    },
+    {
+      "text": "MV Baselland",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Rheinpark Immobilien AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Tadić",
+      "type": "FAMILY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 27,
+        "text": "Konkursamt Basel-Landschaft",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 40,
+        "end": 83,
+        "text": "Pratteler Reinigungs- und Hauswartdienst AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 130,
+        "end": 138,
+        "text": "Slobodan",
+        "type": "PERSON"
+      },
+      {
+        "start": 143,
+        "end": 154,
+        "text": "Vesna Tadić",
+        "type": "PERSON"
+      },
+      {
+        "start": 156,
+        "end": 171,
+        "text": "Längistrasse 22",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 173,
+        "end": 177,
+        "text": "4133",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 178,
+        "end": 186,
+        "text": "Pratteln",
+        "type": "CITY"
+      },
+      {
+        "start": 205,
+        "end": 219,
+        "text": "Slobodan Tadić",
+        "type": "PERSON"
+      },
+      {
+        "start": 259,
+        "end": 273,
+        "text": "September 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 275,
+        "end": 286,
+        "text": "CHF 8'140.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 332,
+        "end": 343,
+        "text": "Vesna Tadić",
+        "type": "PERSON"
+      },
+      {
+        "start": 374,
+        "end": 388,
+        "text": "September 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 390,
+        "end": 401,
+        "text": "CHF 2'960.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 477,
+        "end": 492,
+        "text": "Längistrasse 22",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 508,
+        "end": 523,
+        "text": "1. Februar 2022",
+        "type": "DATE"
+      },
+      {
+        "start": 589,
+        "end": 600,
+        "text": "CHF 3'300.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 696,
+        "end": 729,
+        "text": "Basellandschaftliche Kantonalbank",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 732,
+        "end": 740,
+        "text": "Pratteln",
+        "type": "CITY"
+      },
+      {
+        "start": 742,
+        "end": 759,
+        "text": "12. November 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 760,
+        "end": 768,
+        "text": "S. Tadić",
+        "type": "PERSON"
+      },
+      {
+        "start": 771,
+        "end": 779,
+        "text": "V. Tadić",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 17,
+        "end": 29,
+        "text": "MV Baselland",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 224,
+        "end": 247,
+        "text": "Rheinpark Immobilien AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 264,
+        "end": 269,
+        "text": "Tadić",
+        "type": "FAMILY"
+      }
+    ]
+  ]
+}

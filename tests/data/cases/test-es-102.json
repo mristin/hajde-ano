@@ -1,0 +1,149 @@
+{
+  "name": "test-es-102",
+  "description": "WhatsApp chat of a delivery driver about unpaid overtime, Spanish, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "[07:12] yesenia: hola don Ramiro, otra vez me dieron 140 paquetes en la ruta de Wohlen 😩\n[07:13] yesenia: el jefe dice q si no termino antes de las 19 no me pagan la hora extra\n[07:20] Ramiro Unia: Hola Yesenia. Anota cada día la hora de inicio y fin, y saca foto del escáner.\n[07:21] yesenia: ok. el jefe es el señor Bachofner de Kurier Freiamt GmbH\n[07:22] yesenia: me deben como 600 francos de horas del mes pasado\n[07:25] Ramiro Unia: Perfecto. Ven el jueves 13.03. a la oficina en Lenzburg."
+  ],
+  "expected": [
+    {
+      "text": "Ramiro",
+      "type": "PERSON"
+    },
+    {
+      "text": "Wohlen",
+      "type": "CITY"
+    },
+    {
+      "text": "Unia",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Yesenia",
+      "type": "PERSON"
+    },
+    {
+      "text": "yesenia",
+      "type": "PERSON"
+    },
+    {
+      "text": "Bachofner",
+      "type": "PERSON"
+    },
+    {
+      "text": "Kurier Freiamt GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "600 francos",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "13.03.",
+      "type": "DATE"
+    },
+    {
+      "text": "Lenzburg",
+      "type": "CITY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 8,
+        "end": 15,
+        "text": "yesenia",
+        "type": "PERSON"
+      },
+      {
+        "start": 26,
+        "end": 32,
+        "text": "Ramiro",
+        "type": "PERSON"
+      },
+      {
+        "start": 80,
+        "end": 86,
+        "text": "Wohlen",
+        "type": "CITY"
+      },
+      {
+        "start": 97,
+        "end": 104,
+        "text": "yesenia",
+        "type": "PERSON"
+      },
+      {
+        "start": 185,
+        "end": 191,
+        "text": "Ramiro",
+        "type": "PERSON"
+      },
+      {
+        "start": 192,
+        "end": 196,
+        "text": "Unia",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 203,
+        "end": 210,
+        "text": "Yesenia",
+        "type": "PERSON"
+      },
+      {
+        "start": 285,
+        "end": 292,
+        "text": "yesenia",
+        "type": "PERSON"
+      },
+      {
+        "start": 318,
+        "end": 327,
+        "text": "Bachofner",
+        "type": "PERSON"
+      },
+      {
+        "start": 331,
+        "end": 350,
+        "text": "Kurier Freiamt GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 359,
+        "end": 366,
+        "text": "yesenia",
+        "type": "PERSON"
+      },
+      {
+        "start": 382,
+        "end": 393,
+        "text": "600 francos",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 426,
+        "end": 432,
+        "text": "Ramiro",
+        "type": "PERSON"
+      },
+      {
+        "start": 433,
+        "end": 437,
+        "text": "Unia",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 463,
+        "end": 469,
+        "text": "13.03.",
+        "type": "DATE"
+      },
+      {
+        "start": 486,
+        "end": 494,
+        "text": "Lenzburg",
+        "type": "CITY"
+      }
+    ]
+  ]
+}

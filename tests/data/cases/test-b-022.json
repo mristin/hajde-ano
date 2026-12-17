@@ -1,0 +1,293 @@
+{
+  "name": "test-b-022",
+  "description": "Dismissal after union activity contested, employer lawyer's reply and settlement note, Logistik, Burgdorf. Written by hand, all data is fictional.",
+  "documents": [
+    "Einschreiben\n\nEmmental Frischdienst AG\nPersonalabteilung\nBuchmattstrasse 55\n3400 Burgdorf\n\nBern, 2. Juni 2026\n\nEinsprache gegen die Kündigung von Herrn Tihomir Šarić\n\nSehr geehrte Damen und Herren\n\nHerr Šarić, kroatischer Staatsangehöriger, ist seit 2017 als Kommissionierer im Kühllager der EFD tätig. Am 21. Mai 2026 hat er im Pausenraum eine Versammlung mit 23 Kolleginnen und Kollegen zur Einhaltung der Pausenregelung im Tiefkühlbereich organisiert. Am 27. Mai 2026 erhielt er die Kündigung, ohne vorherige Beanstandung seiner Arbeit.\n\nWir erachten die Kündigung als missbräuchlich, da sie wegen gewerkschaftlicher Tätigkeit ausgesprochen wurde, und erheben hiermit fristgerecht Einsprache. Wir verlangen eine schriftliche Begründung.\n\nFreundliche Grüsse\nUnia Region Bern\nJonas Wälti",
+    "Gerber Lanz Rechtsanwälte AG\nlic. iur. Simone Lanz\n\nBurgdorf, 16. Juni 2026\n\nSehr geehrter Herr Wälti\n\nDie Emmental Frischdienst AG hat Herrn Šarić aus wirtschaftlichen Gründen gekündigt, weil die Kühlkommissionierung per 1. Oktober 2026 teilweise automatisiert wird. Betroffen sind insgesamt vier Stellen. Ein Zusammenhang mit der von Ihnen erwähnten Versammlung besteht nicht; die Restrukturierung wurde bereits im Februar 2026 beschlossen.\n\nFreundliche Grüsse\nS. Lanz",
+    "Aktennotiz J. Wälti, 3.9.2026: Vergleich unterzeichnet. EFD zahlt Tihomir eine Entschädigung von CHF 14'500.– netto, Freistellung bis Ende Oktober, gutes Zeugnis gemäss Entwurf. Die übrigen drei «betroffenen» Stellen wurden laut Kollegen nie abgebaut."
+  ],
+  "expected": [
+    {
+      "text": "Emmental Frischdienst AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Buchmattstrasse 55",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "3400",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Burgdorf",
+      "type": "CITY"
+    },
+    {
+      "text": "Bern",
+      "type": "CITY"
+    },
+    {
+      "text": "2. Juni 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Tihomir Šarić",
+      "type": "PERSON"
+    },
+    {
+      "text": "Šarić",
+      "type": "PERSON"
+    },
+    {
+      "text": "kroatischer",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "EFD",
+      "type": "ORG_ABBREVIATION"
+    },
+    {
+      "text": "21. Mai 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "27. Mai 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Unia Region Bern",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Jonas Wälti",
+      "type": "PERSON"
+    },
+    {
+      "text": "Gerber Lanz Rechtsanwälte AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Simone Lanz",
+      "type": "PERSON"
+    },
+    {
+      "text": "16. Juni 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Wälti",
+      "type": "PERSON"
+    },
+    {
+      "text": "1. Oktober 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Februar 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "S. Lanz",
+      "type": "PERSON"
+    },
+    {
+      "text": "J. Wälti",
+      "type": "PERSON"
+    },
+    {
+      "text": "3.9.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Tihomir",
+      "type": "PERSON"
+    },
+    {
+      "text": "CHF 14'500.–",
+      "type": "AMOUNT"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 14,
+        "end": 38,
+        "text": "Emmental Frischdienst AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 57,
+        "end": 75,
+        "text": "Buchmattstrasse 55",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 76,
+        "end": 80,
+        "text": "3400",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 81,
+        "end": 89,
+        "text": "Burgdorf",
+        "type": "CITY"
+      },
+      {
+        "start": 91,
+        "end": 95,
+        "text": "Bern",
+        "type": "CITY"
+      },
+      {
+        "start": 97,
+        "end": 109,
+        "text": "2. Juni 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 152,
+        "end": 165,
+        "text": "Tihomir Šarić",
+        "type": "PERSON"
+      },
+      {
+        "start": 203,
+        "end": 208,
+        "text": "Šarić",
+        "type": "PERSON"
+      },
+      {
+        "start": 210,
+        "end": 221,
+        "text": "kroatischer",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 292,
+        "end": 295,
+        "text": "EFD",
+        "type": "ORG_ABBREVIATION"
+      },
+      {
+        "start": 306,
+        "end": 318,
+        "text": "21. Mai 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 458,
+        "end": 470,
+        "text": "27. Mai 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 760,
+        "end": 776,
+        "text": "Unia Region Bern",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 777,
+        "end": 788,
+        "text": "Jonas Wälti",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 0,
+        "end": 28,
+        "text": "Gerber Lanz Rechtsanwälte AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 39,
+        "end": 50,
+        "text": "Simone Lanz",
+        "type": "PERSON"
+      },
+      {
+        "start": 52,
+        "end": 60,
+        "text": "Burgdorf",
+        "type": "CITY"
+      },
+      {
+        "start": 62,
+        "end": 75,
+        "text": "16. Juni 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 96,
+        "end": 101,
+        "text": "Wälti",
+        "type": "PERSON"
+      },
+      {
+        "start": 107,
+        "end": 131,
+        "text": "Emmental Frischdienst AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 142,
+        "end": 147,
+        "text": "Šarić",
+        "type": "PERSON"
+      },
+      {
+        "start": 222,
+        "end": 237,
+        "text": "1. Oktober 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 417,
+        "end": 429,
+        "text": "Februar 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 463,
+        "end": 470,
+        "text": "S. Lanz",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 11,
+        "end": 19,
+        "text": "J. Wälti",
+        "type": "PERSON"
+      },
+      {
+        "start": 21,
+        "end": 29,
+        "text": "3.9.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 56,
+        "end": 59,
+        "text": "EFD",
+        "type": "ORG_ABBREVIATION"
+      },
+      {
+        "start": 66,
+        "end": 73,
+        "text": "Tihomir",
+        "type": "PERSON"
+      },
+      {
+        "start": 97,
+        "end": 109,
+        "text": "CHF 14'500.–",
+        "type": "AMOUNT"
+      }
+    ]
+  ]
+}

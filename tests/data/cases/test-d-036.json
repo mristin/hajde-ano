@@ -1,0 +1,53 @@
+{
+  "name": "test-d-036",
+  "description": "Work certificate not issued after dismissal of a driver, Logistik, Nyon. Written by hand, all data is fictional.",
+  "documents": [
+    "Licencié fin août par Transports Joux-Léman SA à Nyon, M. Babacar Faye attend toujours son certificat de travail. Ses trois rappels téléphoniques à la secrétaire, Mme Sabine Reymond, sont restés sans effet."
+  ],
+  "expected": [
+    {
+      "text": "Transports Joux-Léman SA",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Nyon",
+      "type": "CITY"
+    },
+    {
+      "text": "Babacar Faye",
+      "type": "PERSON"
+    },
+    {
+      "text": "Sabine Reymond",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 22,
+        "end": 46,
+        "text": "Transports Joux-Léman SA",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 49,
+        "end": 53,
+        "text": "Nyon",
+        "type": "CITY"
+      },
+      {
+        "start": 58,
+        "end": 70,
+        "text": "Babacar Faye",
+        "type": "PERSON"
+      },
+      {
+        "start": 167,
+        "end": 181,
+        "text": "Sabine Reymond",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "name": "train-en-0442",
+  "description": "E-mail of an Indian warehouse worker about losing L permit after early contract end, English. Written by hand, all data is fictional.",
+  "documents": [
+    "Dear Ms Grob,\n\nThank you for the meeting yesterday. As discussed, here are the details:\n\n– Name: Venkatesh Iyengar Subramanian\n– Date of birth: 09.12.1993\n– L permit no. ZH-L-6620391, valid until 31.07.2025\n– Agency: Prime Staffing Limmattal GmbH, contact Mr Nando Wälchli\n– Assignment: inventory scanning at Schlieren distribution centre, ended early on 14.03.2025\n\nThe agency told me I must leave Switzerland within one month because my permit is tied to this job. Is that true? I would like to look for another job.\n\nIBAN for my outstanding wages: CH15 0070 0110 0067 4529 8\n\nBest regards,\nVenkatesh"
+  ],
+  "expected": [
+    {
+      "text": "Grob",
+      "type": "PERSON"
+    },
+    {
+      "text": "Venkatesh Iyengar Subramanian",
+      "type": "PERSON"
+    },
+    {
+      "text": "09.12.1993",
+      "type": "DATE_OF_BIRTH"
+    },
+    {
+      "text": "ZH-L-6620391",
+      "type": "PERMIT_NUMBER"
+    },
+    {
+      "text": "31.07.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Prime Staffing Limmattal GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Nando Wälchli",
+      "type": "PERSON"
+    },
+    {
+      "text": "Schlieren",
+      "type": "CITY"
+    },
+    {
+      "text": "14.03.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "CH15 0070 0110 0067 4529 8",
+      "type": "IBAN"
+    },
+    {
+      "text": "Venkatesh",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 8,
+        "end": 12,
+        "text": "Grob",
+        "type": "PERSON"
+      },
+      {
+        "start": 97,
+        "end": 126,
+        "text": "Venkatesh Iyengar Subramanian",
+        "type": "PERSON"
+      },
+      {
+        "start": 144,
+        "end": 154,
+        "text": "09.12.1993",
+        "type": "DATE_OF_BIRTH"
+      },
+      {
+        "start": 170,
+        "end": 182,
+        "text": "ZH-L-6620391",
+        "type": "PERMIT_NUMBER"
+      },
+      {
+        "start": 196,
+        "end": 206,
+        "text": "31.07.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 217,
+        "end": 246,
+        "text": "Prime Staffing Limmattal GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 259,
+        "end": 272,
+        "text": "Nando Wälchli",
+        "type": "PERSON"
+      },
+      {
+        "start": 309,
+        "end": 318,
+        "text": "Schlieren",
+        "type": "CITY"
+      },
+      {
+        "start": 355,
+        "end": 365,
+        "text": "14.03.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 551,
+        "end": 577,
+        "text": "CH15 0070 0110 0067 4529 8",
+        "type": "IBAN"
+      },
+      {
+        "start": 593,
+        "end": 602,
+        "text": "Venkatesh",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

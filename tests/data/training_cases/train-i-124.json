@@ -1,0 +1,132 @@
+{
+  "name": "train-i-124",
+  "description": "French e-mail exchange: kitchen worker's employer did not pay into the AVS, compensation office reply, Gastro, French. Written by hand, all data is fictional.",
+  "documents": [
+    "De: Amadou Diallo <amadou.diallo88@gmail.com>\nÀ: info@caisseavs-vs.ch\nDate: 14 avril 2025\nObjet: cotisations manquantes\n\nBonjour,\nJ'ai travaillé comme commis de cuisine au Restaurant Le Chalet d'Anniviers à Grimentz de décembre 2022 à avril 2024. Sur mon extrait de compte il n'y a rien pour 2023. Pourtant les cotisations ont été déduites chaque mois. Mon numéro AVS: 756.3381.0562.94.\nMerci de m'aider.\nAmadou Diallo",
+    "Monsieur Diallo,\nNous avons bien reçu votre message. L'employeur, Chalet d'Anniviers Sàrl, n'a pas déclaré vos salaires pour 2023. Nous allons ouvrir une procédure de contrôle. Merci de nous envoyer vos fiches de salaire et votre contrat de travail.\nMeilleures salutations\nCaisse cantonale valaisanne de compensation, Sophie Theytaz"
+  ],
+  "expected": [
+    {
+      "text": "Amadou Diallo",
+      "type": "PERSON"
+    },
+    {
+      "text": "amadou.diallo88@gmail.com",
+      "type": "EMAIL"
+    },
+    {
+      "text": "info@caisseavs-vs.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "14 avril 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Restaurant Le Chalet d'Anniviers",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Grimentz",
+      "type": "CITY"
+    },
+    {
+      "text": "756.3381.0562.94",
+      "type": "SOCIAL_SECURITY_NUMBER"
+    },
+    {
+      "text": "Diallo",
+      "type": "PERSON"
+    },
+    {
+      "text": "Chalet d'Anniviers Sàrl",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Caisse cantonale valaisanne de compensation",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "Sophie Theytaz",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 4,
+        "end": 17,
+        "text": "Amadou Diallo",
+        "type": "PERSON"
+      },
+      {
+        "start": 19,
+        "end": 44,
+        "text": "amadou.diallo88@gmail.com",
+        "type": "EMAIL"
+      },
+      {
+        "start": 49,
+        "end": 69,
+        "text": "info@caisseavs-vs.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 76,
+        "end": 89,
+        "text": "14 avril 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 172,
+        "end": 204,
+        "text": "Restaurant Le Chalet d'Anniviers",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 207,
+        "end": 215,
+        "text": "Grimentz",
+        "type": "CITY"
+      },
+      {
+        "start": 369,
+        "end": 385,
+        "text": "756.3381.0562.94",
+        "type": "SOCIAL_SECURITY_NUMBER"
+      },
+      {
+        "start": 405,
+        "end": 418,
+        "text": "Amadou Diallo",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 9,
+        "end": 15,
+        "text": "Diallo",
+        "type": "PERSON"
+      },
+      {
+        "start": 66,
+        "end": 89,
+        "text": "Chalet d'Anniviers Sàrl",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 273,
+        "end": 316,
+        "text": "Caisse cantonale valaisanne de compensation",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 318,
+        "end": 332,
+        "text": "Sophie Theytaz",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

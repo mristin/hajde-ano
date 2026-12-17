@@ -1,0 +1,43 @@
+{
+  "name": "train-l-141",
+  "description": "Client's daughter dismisses a live-in carer by SMS late at night and orders her out of the flat. Written by hand, all data is fictional.",
+  "documents": [
+    "23:47 – Von Claudia Rothenbühler: Liebe Grażyna, nach dem heutigen Vorfall mit Mamis Medikamenten ist für uns das Vertrauen weg. Bitte packen Sie Ihre Sachen, morgen um 10 Uhr holt Sie mein Mann ab und bringt Sie zum Bahnhof Langenthal. Den Lohn bis heute überweise ich Ihnen. C. R."
+  ],
+  "expected": [
+    {
+      "text": "Claudia Rothenbühler",
+      "type": "PERSON"
+    },
+    {
+      "text": "Grażyna",
+      "type": "PERSON"
+    },
+    {
+      "text": "Langenthal",
+      "type": "CITY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 12,
+        "end": 32,
+        "text": "Claudia Rothenbühler",
+        "type": "PERSON"
+      },
+      {
+        "start": 40,
+        "end": 47,
+        "text": "Grażyna",
+        "type": "PERSON"
+      },
+      {
+        "start": 225,
+        "end": 235,
+        "text": "Langenthal",
+        "type": "CITY"
+      }
+    ]
+  ]
+}

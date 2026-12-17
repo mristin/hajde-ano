@@ -1,0 +1,169 @@
+{
+  "name": "train-l-133",
+  "description": "Agency informs a client's family about a new carer and a price increase while the carer's wage stays the same, e-mail. Written by hand, all data is fictional.",
+  "documents": [
+    "Von: disposition@zuhausewohl.ch\nAn: Familie Schwendimann\nDatum: 28.11.2025\nBetreff: Wechsel Betreuungsperson ab 6. Dezember\n\nSehr geehrte Familie Schwendimann\n\nWie telefonisch besprochen, wird Frau Mihaela ab dem 6. Dezember 2025 die Betreuung Ihres Vaters an der Thunstrasse 88 in Spiez übernehmen. Frau Radka kehrt nach Tschechien zurück.\n\nAufgrund der gestiegenen Kosten passen wir die Tagespauschale per 1. Januar 2026 von CHF 245.– auf CHF 265.– an. Die Unterkunft und Verpflegung der Betreuerin stellen wie bisher Sie zur Verfügung.\n\nIhre Kundennummer bleibt ZW-30418.\n\nFreundliche Grüsse\nZuhauseWohl Betreuungsdienste AG\nPriska Matter, Disposition"
+  ],
+  "expected": [
+    {
+      "text": "disposition@zuhausewohl.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "Schwendimann",
+      "type": "FAMILY"
+    },
+    {
+      "text": "28.11.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Mihaela",
+      "type": "PERSON"
+    },
+    {
+      "text": "6. Dezember 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Thunstrasse 88",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "Spiez",
+      "type": "CITY"
+    },
+    {
+      "text": "Radka",
+      "type": "PERSON"
+    },
+    {
+      "text": "Tschechien",
+      "type": "COUNTRY"
+    },
+    {
+      "text": "1. Januar 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 245.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 265.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "ZW-30418",
+      "type": "CUSTOMER_NUMBER"
+    },
+    {
+      "text": "ZuhauseWohl Betreuungsdienste AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Priska Matter",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 5,
+        "end": 31,
+        "text": "disposition@zuhausewohl.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 44,
+        "end": 56,
+        "text": "Schwendimann",
+        "type": "FAMILY"
+      },
+      {
+        "start": 64,
+        "end": 74,
+        "text": "28.11.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 146,
+        "end": 158,
+        "text": "Schwendimann",
+        "type": "FAMILY"
+      },
+      {
+        "start": 198,
+        "end": 205,
+        "text": "Mihaela",
+        "type": "PERSON"
+      },
+      {
+        "start": 213,
+        "end": 229,
+        "text": "6. Dezember 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 264,
+        "end": 278,
+        "text": "Thunstrasse 88",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 282,
+        "end": 287,
+        "text": "Spiez",
+        "type": "CITY"
+      },
+      {
+        "start": 305,
+        "end": 310,
+        "text": "Radka",
+        "type": "PERSON"
+      },
+      {
+        "start": 322,
+        "end": 332,
+        "text": "Tschechien",
+        "type": "COUNTRY"
+      },
+      {
+        "start": 408,
+        "end": 422,
+        "text": "1. Januar 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 427,
+        "end": 436,
+        "text": "CHF 245.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 441,
+        "end": 450,
+        "text": "CHF 265.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 565,
+        "end": 573,
+        "text": "ZW-30418",
+        "type": "CUSTOMER_NUMBER"
+      },
+      {
+        "start": 595,
+        "end": 627,
+        "text": "ZuhauseWohl Betreuungsdienste AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 628,
+        "end": 641,
+        "text": "Priska Matter",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

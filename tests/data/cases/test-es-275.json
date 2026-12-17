@@ -1,0 +1,43 @@
+{
+  "name": "test-es-275",
+  "description": "Very short SMS from employer announcing immediate dismissal, Reinigung, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Sra. Pilar, a partir de hoy ya no trabaja con nosotros. Deje la llave del edificio de la Seestrasse en el buzón. Lo que se le debe se paga el 25. — Saubermax GmbH, D. Wyrsch"
+  ],
+  "expected": [
+    {
+      "text": "Pilar",
+      "type": "PERSON"
+    },
+    {
+      "text": "Saubermax GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "D. Wyrsch",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 5,
+        "end": 10,
+        "text": "Pilar",
+        "type": "PERSON"
+      },
+      {
+        "start": 148,
+        "end": 162,
+        "text": "Saubermax GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 164,
+        "end": 173,
+        "text": "D. Wyrsch",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

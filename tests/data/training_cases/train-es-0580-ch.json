@@ -1,0 +1,161 @@
+{
+  "name": "train-es-0580-ch",
+  "description": "Chat in group of cleaners at a hotel laundry about strike meeting, Spanish. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "Grupo \"Lavandería Bürgenstock 💪\"\n\n[09.05.25 21:14] Edwin Q.: chicos mañana hay reunión con la gente del sindicato a las 14 en el Restaurant Rössli de Stansstad\n[09.05.25 21:15] Lucia Arévalo: quien viene del sindicato?\n[09.05.25 21:16] Edwin Q.: una tal Brigitte Odermatt de la Unia Zentralschweiz\n[09.05.25 21:20] Pamela: yo no puedo, tengo turno 😔 pero estoy de acuerdo con todo\n[09.05.25 21:22] Lucia Arévalo: llevad las nóminas de marzo, ahí se ve que nos bajaron de 23 a 21 francos la hora\n[09.05.25 21:25] Edwin Q.: 👍"
+  ],
+  "expected": [
+    {
+      "text": "09.05.25",
+      "type": "DATE"
+    },
+    {
+      "text": "Edwin Q.",
+      "type": "PERSON"
+    },
+    {
+      "text": "Restaurant Rössli",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Stansstad",
+      "type": "CITY"
+    },
+    {
+      "text": "Bürgenstock",
+      "type": "CITY"
+    },
+    {
+      "text": "Lucia Arévalo",
+      "type": "PERSON"
+    },
+    {
+      "text": "Brigitte Odermatt",
+      "type": "PERSON"
+    },
+    {
+      "text": "Unia Zentralschweiz",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Pamela",
+      "type": "PERSON"
+    },
+    {
+      "text": "21 francos",
+      "type": "AMOUNT"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 18,
+        "end": 29,
+        "text": "Bürgenstock",
+        "type": "CITY"
+      },
+      {
+        "start": 35,
+        "end": 43,
+        "text": "09.05.25",
+        "type": "DATE"
+      },
+      {
+        "start": 51,
+        "end": 59,
+        "text": "Edwin Q.",
+        "type": "PERSON"
+      },
+      {
+        "start": 129,
+        "end": 146,
+        "text": "Restaurant Rössli",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 150,
+        "end": 159,
+        "text": "Stansstad",
+        "type": "CITY"
+      },
+      {
+        "start": 161,
+        "end": 169,
+        "text": "09.05.25",
+        "type": "DATE"
+      },
+      {
+        "start": 177,
+        "end": 190,
+        "text": "Lucia Arévalo",
+        "type": "PERSON"
+      },
+      {
+        "start": 220,
+        "end": 228,
+        "text": "09.05.25",
+        "type": "DATE"
+      },
+      {
+        "start": 236,
+        "end": 244,
+        "text": "Edwin Q.",
+        "type": "PERSON"
+      },
+      {
+        "start": 254,
+        "end": 271,
+        "text": "Brigitte Odermatt",
+        "type": "PERSON"
+      },
+      {
+        "start": 278,
+        "end": 297,
+        "text": "Unia Zentralschweiz",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 299,
+        "end": 307,
+        "text": "09.05.25",
+        "type": "DATE"
+      },
+      {
+        "start": 315,
+        "end": 321,
+        "text": "Pamela",
+        "type": "PERSON"
+      },
+      {
+        "start": 382,
+        "end": 390,
+        "text": "09.05.25",
+        "type": "DATE"
+      },
+      {
+        "start": 398,
+        "end": 411,
+        "text": "Lucia Arévalo",
+        "type": "PERSON"
+      },
+      {
+        "start": 476,
+        "end": 486,
+        "text": "21 francos",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 496,
+        "end": 504,
+        "text": "09.05.25",
+        "type": "DATE"
+      },
+      {
+        "start": 512,
+        "end": 520,
+        "text": "Edwin Q.",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

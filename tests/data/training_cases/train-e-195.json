@@ -1,0 +1,216 @@
+{
+  "name": "train-e-195",
+  "description": "Warehouse company refuses to repair a broken boiler in a worker's company flat, emails in English and German, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "From: Kajendran Selvanayagam <kajen.selva@example.com>\nTo: info@mieterverband-luzern.example.ch\nDate: 18 November 2025\n\nDear Sir or Madam,\nI work in the warehouse of Rontal Logistikzentrum AG in Rothenburg. Since 2022 I live with my wife Priyanka and our baby Aaradhya (born 30.06.2025) in a flat of the company, Stationsstrasse 11. Since 3 November there is no hot water, the boiler is broken. I told Mr. Kurmann from facility management three times. He says the company will \"maybe repair in spring\". We wash the baby with water from the kettle. The rent CHF 1'380 is still taken from my salary.\nPlease help.\nKajendran",
+    "Von: Esther Bühlmann <info@mieterverband-luzern.example.ch>\nAn: Kajendran Selvanayagam\nDatum: 19. November 2025\n\nDear Mr Selvanayagam, kurz auf Deutsch, Ihre Tochter kann es sicher übersetzen: Fehlendes Warmwasser ist ein schwerer Mangel. Wir schreiben heute der Rontal Logistikzentrum AG und setzen eine Frist von 5 Tagen. Falls nichts geschieht, können Sie den Mietzins bei der Schlichtungsbehörde hinterlegen und eine Herabsetzung verlangen. Bitte Fotos und die Daten Ihrer Meldungen an Herrn Kurmann schicken.\nFreundliche Grüsse\nEsther Bühlmann"
+  ],
+  "expected": [
+    {
+      "text": "Kajendran Selvanayagam",
+      "type": "PERSON"
+    },
+    {
+      "text": "kajen.selva@example.com",
+      "type": "EMAIL"
+    },
+    {
+      "text": "info@mieterverband-luzern.example.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "18 November 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Rontal Logistikzentrum AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Rothenburg",
+      "type": "CITY"
+    },
+    {
+      "text": "Priyanka",
+      "type": "PERSON"
+    },
+    {
+      "text": "Aaradhya",
+      "type": "PERSON"
+    },
+    {
+      "text": "30.06.2025",
+      "type": "DATE_OF_BIRTH"
+    },
+    {
+      "text": "Stationsstrasse 11",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "3 November",
+      "type": "DATE"
+    },
+    {
+      "text": "Kurmann",
+      "type": "PERSON"
+    },
+    {
+      "text": "CHF 1'380",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Kajendran",
+      "type": "PERSON"
+    },
+    {
+      "text": "Esther Bühlmann",
+      "type": "PERSON"
+    },
+    {
+      "text": "19. November 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Selvanayagam",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 6,
+        "end": 28,
+        "text": "Kajendran Selvanayagam",
+        "type": "PERSON"
+      },
+      {
+        "start": 30,
+        "end": 53,
+        "text": "kajen.selva@example.com",
+        "type": "EMAIL"
+      },
+      {
+        "start": 59,
+        "end": 95,
+        "text": "info@mieterverband-luzern.example.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 102,
+        "end": 118,
+        "text": "18 November 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 166,
+        "end": 191,
+        "text": "Rontal Logistikzentrum AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 195,
+        "end": 205,
+        "text": "Rothenburg",
+        "type": "CITY"
+      },
+      {
+        "start": 238,
+        "end": 246,
+        "text": "Priyanka",
+        "type": "PERSON"
+      },
+      {
+        "start": 260,
+        "end": 268,
+        "text": "Aaradhya",
+        "type": "PERSON"
+      },
+      {
+        "start": 275,
+        "end": 285,
+        "text": "30.06.2025",
+        "type": "DATE_OF_BIRTH"
+      },
+      {
+        "start": 313,
+        "end": 331,
+        "text": "Stationsstrasse 11",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 339,
+        "end": 349,
+        "text": "3 November",
+        "type": "DATE"
+      },
+      {
+        "start": 406,
+        "end": 413,
+        "text": "Kurmann",
+        "type": "PERSON"
+      },
+      {
+        "start": 557,
+        "end": 566,
+        "text": "CHF 1'380",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 611,
+        "end": 620,
+        "text": "Kajendran",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 5,
+        "end": 20,
+        "text": "Esther Bühlmann",
+        "type": "PERSON"
+      },
+      {
+        "start": 22,
+        "end": 58,
+        "text": "info@mieterverband-luzern.example.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 64,
+        "end": 86,
+        "text": "Kajendran Selvanayagam",
+        "type": "PERSON"
+      },
+      {
+        "start": 94,
+        "end": 111,
+        "text": "19. November 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 121,
+        "end": 133,
+        "text": "Selvanayagam",
+        "type": "PERSON"
+      },
+      {
+        "start": 263,
+        "end": 288,
+        "text": "Rontal Logistikzentrum AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 496,
+        "end": 503,
+        "text": "Kurmann",
+        "type": "PERSON"
+      },
+      {
+        "start": 533,
+        "end": 548,
+        "text": "Esther Bühlmann",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

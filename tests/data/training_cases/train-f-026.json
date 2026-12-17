@@ -1,0 +1,156 @@
+{
+  "name": "train-f-026",
+  "description": "HR e-mail dismissing airport hotel kitchen worker during illness and worker reply, Opfikon, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "Von: hr@aerolodge-opfikon.ch\nAn: o.hrytsenko.1984@gmail.com\nDatum: 14.04.2025\nBetreff: Ihre Abwesenheit\n\nSehr geehrte Frau Hrytsenko\n\nSie sind seit dem 17.03.2025 abwesend. Ein Arztzeugnis haben wir nur bis 31.03.2025 erhalten. Da Sie sich seither nicht gemeldet haben, gehen wir von einem ungerechtfertigten Verlassen der Arbeitsstelle aus und beenden das Arbeitsverhältnis per sofort. Den Lohn für April zahlen wir nicht aus.\n\nFreundliche Grüsse\nMelanie Wyrsch, HR Business Partner\nAeroLodge Hotel Opfikon",
+    "Frau Wyrsch, das ist nicht wahr. Ich habe am 1. April neues Zeugnis von Dr. Kunz per Post geschickt, bis 30.04. Ich habe Kopie und Postquittung. Ich bin noch krank (Rücken, nach Fall in Kühlraum). Ich verlange, dass Sie Kündigung zurücknehmen. Oksana Hrytsenko, Tel. 076 545 31 09"
+  ],
+  "expected": [
+    {
+      "text": "hr@aerolodge-opfikon.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "o.hrytsenko.1984@gmail.com",
+      "type": "EMAIL"
+    },
+    {
+      "text": "14.04.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Hrytsenko",
+      "type": "PERSON"
+    },
+    {
+      "text": "17.03.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "31.03.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Melanie Wyrsch",
+      "type": "PERSON"
+    },
+    {
+      "text": "AeroLodge Hotel Opfikon",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Wyrsch",
+      "type": "PERSON"
+    },
+    {
+      "text": "1. April",
+      "type": "DATE"
+    },
+    {
+      "text": "Kunz",
+      "type": "PERSON"
+    },
+    {
+      "text": "30.04.",
+      "type": "DATE"
+    },
+    {
+      "text": "Oksana Hrytsenko",
+      "type": "PERSON"
+    },
+    {
+      "text": "076 545 31 09",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 5,
+        "end": 28,
+        "text": "hr@aerolodge-opfikon.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 33,
+        "end": 59,
+        "text": "o.hrytsenko.1984@gmail.com",
+        "type": "EMAIL"
+      },
+      {
+        "start": 67,
+        "end": 77,
+        "text": "14.04.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 123,
+        "end": 132,
+        "text": "Hrytsenko",
+        "type": "PERSON"
+      },
+      {
+        "start": 152,
+        "end": 162,
+        "text": "17.03.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 207,
+        "end": 217,
+        "text": "31.03.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 448,
+        "end": 462,
+        "text": "Melanie Wyrsch",
+        "type": "PERSON"
+      },
+      {
+        "start": 484,
+        "end": 507,
+        "text": "AeroLodge Hotel Opfikon",
+        "type": "ORGANIZATION"
+      }
+    ],
+    [
+      {
+        "start": 5,
+        "end": 11,
+        "text": "Wyrsch",
+        "type": "PERSON"
+      },
+      {
+        "start": 45,
+        "end": 53,
+        "text": "1. April",
+        "type": "DATE"
+      },
+      {
+        "start": 76,
+        "end": 80,
+        "text": "Kunz",
+        "type": "PERSON"
+      },
+      {
+        "start": 105,
+        "end": 111,
+        "text": "30.04.",
+        "type": "DATE"
+      },
+      {
+        "start": 244,
+        "end": 260,
+        "text": "Oksana Hrytsenko",
+        "type": "PERSON"
+      },
+      {
+        "start": 267,
+        "end": 280,
+        "text": "076 545 31 09",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

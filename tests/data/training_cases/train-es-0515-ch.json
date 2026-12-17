@@ -1,0 +1,133 @@
+{
+  "name": "train-es-0515-ch",
+  "description": "Debt collection against kitchen worker after employer claims loan, Gastro, Spanish advice note. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "Nota de consulta, Servicio Jurídico del Centro Hispano Zúrich-Oerlikon, Zúrich, 30.01.2026\n\nEl Sr. Gonzalo Penaranda Vaca (boliviano) trae una orden de pago de la Betreibungsamt Zürich 4, Betreibung Nr. 2026-04-118 734, por CHF 3'450.– más intereses. El acreedor es su ex empleador, Wok & Grill Seefeld GmbH, que afirma haberle prestado dinero para el depósito de su habitación.\n\nEl Sr. Penaranda dice que nunca recibió un préstamo: el dinero se descontó de su salario en cuotas de CHF 250.– entre marzo y septiembre. Tiene las nóminas.\n\nAcción: Rechtsvorschlag hoy mismo, dentro de los diez días. Cliente localizable en el 079 870 34 12."
+  ],
+  "expected": [
+    {
+      "text": "Servicio Jurídico del Centro Hispano Zúrich-Oerlikon",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Zúrich",
+      "type": "CITY"
+    },
+    {
+      "text": "30.01.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Gonzalo Penaranda Vaca",
+      "type": "PERSON"
+    },
+    {
+      "text": "boliviano",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Betreibungsamt Zürich 4",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "2026-04-118 734",
+      "type": "DEBT_COLLECTION_REF"
+    },
+    {
+      "text": "CHF 3'450.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Wok & Grill Seefeld GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Penaranda",
+      "type": "PERSON"
+    },
+    {
+      "text": "CHF 250.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "079 870 34 12",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 18,
+        "end": 70,
+        "text": "Servicio Jurídico del Centro Hispano Zúrich-Oerlikon",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 72,
+        "end": 78,
+        "text": "Zúrich",
+        "type": "CITY"
+      },
+      {
+        "start": 80,
+        "end": 90,
+        "text": "30.01.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 99,
+        "end": 121,
+        "text": "Gonzalo Penaranda Vaca",
+        "type": "PERSON"
+      },
+      {
+        "start": 123,
+        "end": 132,
+        "text": "boliviano",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 163,
+        "end": 186,
+        "text": "Betreibungsamt Zürich 4",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 203,
+        "end": 218,
+        "text": "2026-04-118 734",
+        "type": "DEBT_COLLECTION_REF"
+      },
+      {
+        "start": 224,
+        "end": 235,
+        "text": "CHF 3'450.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 283,
+        "end": 307,
+        "text": "Wok & Grill Seefeld GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 387,
+        "end": 396,
+        "text": "Penaranda",
+        "type": "PERSON"
+      },
+      {
+        "start": 482,
+        "end": 491,
+        "text": "CHF 250.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 624,
+        "end": 637,
+        "text": "079 870 34 12",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "name": "train-h-188",
+  "description": "Cleaner's own short e-mail, Bulgarian, dismissed after asking for written contract, Reinigung. Written by hand, all data is fictional.",
+  "documents": [
+    "Betreff: Hilfe bitte\n\nHallo, ich bin Desislava Tsvetanova aus Bulgarien. Ich arbeite 7 Monate bei Firma Blitzrein Ostschweiz in St. Margrethen, Reinigung von Tankstellen-Shops und Hotel. Ich habe gefragt nach Vertrag schriftlich, Chef sagt morgen, morgen. Gestern 2. Oktober er sagt ich soll nicht mehr kommen. Lohn September fehlt noch, circa 2300 Franken.\nKann ich etwas machen?\nDesislava\ndesi.tsvetanova88@abv.bg"
+  ],
+  "expected": [
+    {
+      "text": "Desislava Tsvetanova",
+      "type": "PERSON"
+    },
+    {
+      "text": "Bulgarien",
+      "type": "COUNTRY"
+    },
+    {
+      "text": "Blitzrein Ostschweiz",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "St. Margrethen",
+      "type": "CITY"
+    },
+    {
+      "text": "2. Oktober",
+      "type": "DATE"
+    },
+    {
+      "text": "2300 Franken",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Desislava",
+      "type": "PERSON"
+    },
+    {
+      "text": "desi.tsvetanova88@abv.bg",
+      "type": "EMAIL"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 37,
+        "end": 57,
+        "text": "Desislava Tsvetanova",
+        "type": "PERSON"
+      },
+      {
+        "start": 62,
+        "end": 71,
+        "text": "Bulgarien",
+        "type": "COUNTRY"
+      },
+      {
+        "start": 104,
+        "end": 124,
+        "text": "Blitzrein Ostschweiz",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 128,
+        "end": 142,
+        "text": "St. Margrethen",
+        "type": "CITY"
+      },
+      {
+        "start": 264,
+        "end": 274,
+        "text": "2. Oktober",
+        "type": "DATE"
+      },
+      {
+        "start": 344,
+        "end": 356,
+        "text": "2300 Franken",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 381,
+        "end": 390,
+        "text": "Desislava",
+        "type": "PERSON"
+      },
+      {
+        "start": 391,
+        "end": 415,
+        "text": "desi.tsvetanova88@abv.bg",
+        "type": "EMAIL"
+      }
+    ]
+  ]
+}

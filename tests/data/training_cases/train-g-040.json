@@ -1,0 +1,241 @@
+{
+  "name": "train-g-040",
+  "description": "Overtime claim calculation sent by union to a moving and storage company in Basel, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "Unia Nordwestschweiz\nRebgasse 1, 4058 Basel\n\nUmzüge Kleinbasel AG\nHerrn Felix Grieder\nErlenstrasse 60\n4058 Basel\n\nBasel, 12. August 2025\n\nForderung Überstunden Herr Gezim Berisha-Rama und Herr Nuno Pinto Vaz\n\nSehr geehrter Herr Grieder\n\nWir vertreten die beiden genannten Mitarbeiter. Gemäss ihren Aufzeichnungen ergeben sich für den Zeitraum 1. Januar bis 30. Juni 2025 folgende Überstunden:\n\n– Herr Berisha-Rama: 112 Stunden x CHF 28.40 x 1.25 = CHF 3'976.–\n– Herr Pinto Vaz: 87 Stunden x CHF 27.10 x 1.25 = CHF 2'947.15\n\nWir ersuchen Sie, die Beträge bis 31. August 2025 auszuzahlen oder uns Ihre Zeiterfassung vorzulegen.\n\nFreundliche Grüsse\nAndrea Schläfli"
+  ],
+  "expected": [
+    {
+      "text": "Unia Nordwestschweiz",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Rebgasse 1",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "4058",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Basel",
+      "type": "CITY"
+    },
+    {
+      "text": "Umzüge Kleinbasel AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Felix Grieder",
+      "type": "PERSON"
+    },
+    {
+      "text": "Erlenstrasse 60",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "12. August 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Gezim Berisha-Rama",
+      "type": "PERSON"
+    },
+    {
+      "text": "Nuno Pinto Vaz",
+      "type": "PERSON"
+    },
+    {
+      "text": "Grieder",
+      "type": "PERSON"
+    },
+    {
+      "text": "1. Januar",
+      "type": "DATE"
+    },
+    {
+      "text": "30. Juni 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Berisha-Rama",
+      "type": "PERSON"
+    },
+    {
+      "text": "CHF 28.40",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 3'976.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Pinto Vaz",
+      "type": "PERSON"
+    },
+    {
+      "text": "CHF 27.10",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 2'947.15",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "31. August 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Andrea Schläfli",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 20,
+        "text": "Unia Nordwestschweiz",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 21,
+        "end": 31,
+        "text": "Rebgasse 1",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 33,
+        "end": 37,
+        "text": "4058",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 38,
+        "end": 43,
+        "text": "Basel",
+        "type": "CITY"
+      },
+      {
+        "start": 45,
+        "end": 65,
+        "text": "Umzüge Kleinbasel AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 72,
+        "end": 85,
+        "text": "Felix Grieder",
+        "type": "PERSON"
+      },
+      {
+        "start": 86,
+        "end": 101,
+        "text": "Erlenstrasse 60",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 102,
+        "end": 106,
+        "text": "4058",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 107,
+        "end": 112,
+        "text": "Basel",
+        "type": "CITY"
+      },
+      {
+        "start": 114,
+        "end": 119,
+        "text": "Basel",
+        "type": "CITY"
+      },
+      {
+        "start": 121,
+        "end": 136,
+        "text": "12. August 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 165,
+        "end": 183,
+        "text": "Gezim Berisha-Rama",
+        "type": "PERSON"
+      },
+      {
+        "start": 193,
+        "end": 207,
+        "text": "Nuno Pinto Vaz",
+        "type": "PERSON"
+      },
+      {
+        "start": 228,
+        "end": 235,
+        "text": "Grieder",
+        "type": "PERSON"
+      },
+      {
+        "start": 343,
+        "end": 352,
+        "text": "1. Januar",
+        "type": "DATE"
+      },
+      {
+        "start": 357,
+        "end": 370,
+        "text": "30. Juni 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 401,
+        "end": 413,
+        "text": "Berisha-Rama",
+        "type": "PERSON"
+      },
+      {
+        "start": 429,
+        "end": 438,
+        "text": "CHF 28.40",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 448,
+        "end": 459,
+        "text": "CHF 3'976.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 467,
+        "end": 476,
+        "text": "Pinto Vaz",
+        "type": "PERSON"
+      },
+      {
+        "start": 491,
+        "end": 500,
+        "text": "CHF 27.10",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 510,
+        "end": 522,
+        "text": "CHF 2'947.15",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 558,
+        "end": 573,
+        "text": "31. August 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 646,
+        "end": 661,
+        "text": "Andrea Schläfli",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

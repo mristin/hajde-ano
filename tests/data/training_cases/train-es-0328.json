@@ -1,0 +1,43 @@
+{
+  "name": "train-es-0328",
+  "description": "Very short SMS from an au pair to a counsellor, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Sra Luthiger buenos dias, la familia Ochsenbein me dijo que tengo que irme el viernes. no tengo donde ir. puedo pasar hoy a las 2? Abril"
+  ],
+  "expected": [
+    {
+      "text": "Luthiger",
+      "type": "PERSON"
+    },
+    {
+      "text": "Ochsenbein",
+      "type": "FAMILY"
+    },
+    {
+      "text": "Abril",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 4,
+        "end": 12,
+        "text": "Luthiger",
+        "type": "PERSON"
+      },
+      {
+        "start": 37,
+        "end": 47,
+        "text": "Ochsenbein",
+        "type": "FAMILY"
+      },
+      {
+        "start": 131,
+        "end": 136,
+        "text": "Abril",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

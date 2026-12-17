@@ -1,0 +1,83 @@
+{
+  "name": "test-es-115",
+  "description": "Complaint to labour inspectorate about heat in a warehouse, Spanish, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "A la Oficina de Economía y Trabajo del Cantón de Zúrich – Inspección de Trabajo\n\nDenuncia anónima (redactada con ayuda de la Misión Católica de Dietikon)\n\nEn el almacén de comercio electrónico de Clickvault Logistics AG, Silbernstrasse 20, 8953 Dietikon, la temperatura en la nave superior superó los 35 grados varios días de julio de 2024. No hay agua potable en la planta, las pausas se recortan cuando hay picos de pedidos y el ritmo se controla con los escáneres de mano. Varios compañeros temporales de la agencia Jobshuttle AG se han desmayado.\n\nPedimos una inspección sin aviso previo."
+  ],
+  "expected": [
+    {
+      "text": "Oficina de Economía y Trabajo del Cantón de Zúrich",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "Misión Católica de Dietikon",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Clickvault Logistics AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Silbernstrasse 20",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "8953",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Dietikon",
+      "type": "CITY"
+    },
+    {
+      "text": "Jobshuttle AG",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 5,
+        "end": 55,
+        "text": "Oficina de Economía y Trabajo del Cantón de Zúrich",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 125,
+        "end": 152,
+        "text": "Misión Católica de Dietikon",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 196,
+        "end": 219,
+        "text": "Clickvault Logistics AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 221,
+        "end": 238,
+        "text": "Silbernstrasse 20",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 240,
+        "end": 244,
+        "text": "8953",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 245,
+        "end": 253,
+        "text": "Dietikon",
+        "type": "CITY"
+      },
+      {
+        "start": 519,
+        "end": 532,
+        "text": "Jobshuttle AG",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

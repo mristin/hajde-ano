@@ -1,0 +1,96 @@
+{
+  "name": "train-n-047",
+  "description": "Hotel receptionist dismissed after asking about her pay class, employer reply, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "Liebe Frau Zurbriggen\n\nIch habe am Montag nach meiner Lohnstufe gefragt, weil ich mit dem Hotelfachdiplom laut L-GAV in Stufe IIIa sein müsste und nicht in Stufe I. Heute, 16.07.2025, bekomme ich die Kündigung per 31.08.2025. Ich empfinde das als Strafe. Ich verlange eine schriftliche Begründung.\n\nFreundliche Grüsse\nAiyana Okafor-Lindqvist, Réception",
+    "Sehr geehrte Frau Okafor-Lindqvist\n\nDie Kündigung hat nichts mit Ihrer Frage zu tun. Wir haben die Réception neu organisiert; ab September übernimmt ein externer Nachtdienst die Spätschichten. Die Begründung erhalten Sie hiermit schriftlich.\n\nFreundliche Grüsse\nNadine Zurbriggen, Direktion\nHotel Aletsch Panorama, Riederalp"
+  ],
+  "expected": [
+    {
+      "text": "Zurbriggen",
+      "type": "PERSON"
+    },
+    {
+      "text": "16.07.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "31.08.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Aiyana Okafor-Lindqvist",
+      "type": "PERSON"
+    },
+    {
+      "text": "Okafor-Lindqvist",
+      "type": "PERSON"
+    },
+    {
+      "text": "Nadine Zurbriggen",
+      "type": "PERSON"
+    },
+    {
+      "text": "Hotel Aletsch Panorama",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Riederalp",
+      "type": "CITY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 11,
+        "end": 21,
+        "text": "Zurbriggen",
+        "type": "PERSON"
+      },
+      {
+        "start": 172,
+        "end": 182,
+        "text": "16.07.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 214,
+        "end": 224,
+        "text": "31.08.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 318,
+        "end": 341,
+        "text": "Aiyana Okafor-Lindqvist",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 18,
+        "end": 34,
+        "text": "Okafor-Lindqvist",
+        "type": "PERSON"
+      },
+      {
+        "start": 262,
+        "end": 279,
+        "text": "Nadine Zurbriggen",
+        "type": "PERSON"
+      },
+      {
+        "start": 291,
+        "end": 313,
+        "text": "Hotel Aletsch Panorama",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 315,
+        "end": 324,
+        "text": "Riederalp",
+        "type": "CITY"
+      }
+    ]
+  ]
+}

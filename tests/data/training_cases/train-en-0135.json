@@ -1,0 +1,83 @@
+{
+  "name": "train-en-0135",
+  "description": "E-mail of an American student working as a seasonal Christmas packer, asking about a contract on call, Logistik, English. Written by hand, all data is fictional.",
+  "documents": [
+    "Hey,\n\nI'm a US exchange student in Zurich and I signed a 'Rahmenvertrag' with Bescherung Versand AG for the Christmas season (their warehouse is in Volketswil). They call me the evening before when they need me. In November I worked 9 days, in the first two weeks of December zero, because 'volume is low'. They told me at the interview I'd get at least 20 hours a week.\n\nCan I ask for pay for the weeks they didn't call me? I earn CHF 23.50 an hour.\n\nThanks so much,\nMackenzie Ruhlmann\nmackenzie.ruhlmann@uzh.ch"
+  ],
+  "expected": [
+    {
+      "text": "US",
+      "type": "COUNTRY"
+    },
+    {
+      "text": "Zurich",
+      "type": "CITY"
+    },
+    {
+      "text": "Bescherung Versand AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Volketswil",
+      "type": "CITY"
+    },
+    {
+      "text": "CHF 23.50",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Mackenzie Ruhlmann",
+      "type": "PERSON"
+    },
+    {
+      "text": "mackenzie.ruhlmann@uzh.ch",
+      "type": "EMAIL"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 12,
+        "end": 14,
+        "text": "US",
+        "type": "COUNTRY"
+      },
+      {
+        "start": 35,
+        "end": 41,
+        "text": "Zurich",
+        "type": "CITY"
+      },
+      {
+        "start": 78,
+        "end": 99,
+        "text": "Bescherung Versand AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 148,
+        "end": 158,
+        "text": "Volketswil",
+        "type": "CITY"
+      },
+      {
+        "start": 432,
+        "end": 441,
+        "text": "CHF 23.50",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 468,
+        "end": 486,
+        "text": "Mackenzie Ruhlmann",
+        "type": "PERSON"
+      },
+      {
+        "start": 487,
+        "end": 512,
+        "text": "mackenzie.ruhlmann@uzh.ch",
+        "type": "EMAIL"
+      }
+    ]
+  ]
+}

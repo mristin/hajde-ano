@@ -1,0 +1,63 @@
+{
+  "name": "train-m-033",
+  "description": "Short English SMS of a night delivery courier about a pay cut per drop. Written by hand, all data is fictional.",
+  "documents": [
+    "Hello Frau Rohrbach, sorry I cannot come to the Friday meeting, I have night shift with Speedibox until 2am. They cut my pay per drop to CHF 4.90 now. Can we meet 19.12. in the morning? – Sutharsan Ravindran"
+  ],
+  "expected": [
+    {
+      "text": "Rohrbach",
+      "type": "PERSON"
+    },
+    {
+      "text": "Speedibox",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "CHF 4.90",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "19.12.",
+      "type": "DATE"
+    },
+    {
+      "text": "Sutharsan Ravindran",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 11,
+        "end": 19,
+        "text": "Rohrbach",
+        "type": "PERSON"
+      },
+      {
+        "start": 88,
+        "end": 97,
+        "text": "Speedibox",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 137,
+        "end": 145,
+        "text": "CHF 4.90",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 163,
+        "end": 169,
+        "text": "19.12.",
+        "type": "DATE"
+      },
+      {
+        "start": 188,
+        "end": 207,
+        "text": "Sutharsan Ravindran",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

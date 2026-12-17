@@ -1,0 +1,181 @@
+{
+  "name": "train-es-0527",
+  "description": "Hotel claims damages from apprentice for broken equipment, Gastro, Spanish letter from parents. Written by hand, all data is fictional.",
+  "documents": [
+    "Sion, 19 de enero de 2026\n\nHôtel-Restaurant La Channe Valaisanne\nAvenue de la Gare 33\n1950 Sion\n\nAsunto: nuestro hijo Joaquín, aprendiz de cocinero\n\nSeñora Pralong:\n\nRecibimos su carta del 12.01.2026 en la que nos exige CHF 1'480.– por una máquina de vacío que se rompió en la cocina. Nuestro hijo Joaquín Lucena Prieto tiene 16 años y estaba solo en la cocina porque el cocinero Sr. Sébastien Bonvin se había ido antes.\n\nUn aprendiz no puede responder por un aparato que nadie le enseñó a usar. Además usted no puede descontar esa suma de su salario de CHF 820.– al mes. Hemos informado al Service de la formation professionnelle.\n\nAtentamente,\nlos esposos Lucena\nRue du Scex 10, 1950 Sion"
+  ],
+  "expected": [
+    {
+      "text": "Sion",
+      "type": "CITY"
+    },
+    {
+      "text": "19 de enero de 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Hôtel-Restaurant La Channe Valaisanne",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Avenue de la Gare 33",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "1950",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Joaquín",
+      "type": "PERSON"
+    },
+    {
+      "text": "Pralong",
+      "type": "PERSON"
+    },
+    {
+      "text": "12.01.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 1'480.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Joaquín Lucena Prieto",
+      "type": "PERSON"
+    },
+    {
+      "text": "Sébastien Bonvin",
+      "type": "PERSON"
+    },
+    {
+      "text": "CHF 820.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Service de la formation professionnelle",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "Lucena",
+      "type": "FAMILY"
+    },
+    {
+      "text": "Rue du Scex 10",
+      "type": "ADDRESS"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 4,
+        "text": "Sion",
+        "type": "CITY"
+      },
+      {
+        "start": 6,
+        "end": 25,
+        "text": "19 de enero de 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 27,
+        "end": 64,
+        "text": "Hôtel-Restaurant La Channe Valaisanne",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 65,
+        "end": 85,
+        "text": "Avenue de la Gare 33",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 86,
+        "end": 90,
+        "text": "1950",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 91,
+        "end": 95,
+        "text": "Sion",
+        "type": "CITY"
+      },
+      {
+        "start": 118,
+        "end": 125,
+        "text": "Joaquín",
+        "type": "PERSON"
+      },
+      {
+        "start": 156,
+        "end": 163,
+        "text": "Pralong",
+        "type": "PERSON"
+      },
+      {
+        "start": 189,
+        "end": 199,
+        "text": "12.01.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 220,
+        "end": 231,
+        "text": "CHF 1'480.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 298,
+        "end": 319,
+        "text": "Joaquín Lucena Prieto",
+        "type": "PERSON"
+      },
+      {
+        "start": 384,
+        "end": 400,
+        "text": "Sébastien Bonvin",
+        "type": "PERSON"
+      },
+      {
+        "start": 554,
+        "end": 563,
+        "text": "CHF 820.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 591,
+        "end": 630,
+        "text": "Service de la formation professionnelle",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 658,
+        "end": 664,
+        "text": "Lucena",
+        "type": "FAMILY"
+      },
+      {
+        "start": 665,
+        "end": 679,
+        "text": "Rue du Scex 10",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 681,
+        "end": 685,
+        "text": "1950",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 686,
+        "end": 690,
+        "text": "Sion",
+        "type": "CITY"
+      }
+    ]
+  ]
+}

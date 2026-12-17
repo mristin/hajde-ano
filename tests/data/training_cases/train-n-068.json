@@ -1,0 +1,93 @@
+{
+  "name": "train-n-068",
+  "description": "Short HR e-mail refusing an employment confirmation, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "Von: hr@paletta-logistik.ch\nAn: wiktoria.zielinska@gmx.ch\nDatum: 05.08.2025\nBetreff: AW: Arbeitsbestätigung\n\nGuten Tag Frau Zielińska\n\nSie waren über die Temporärfirma Staffline Mittelland bei uns eingesetzt, nicht direkt angestellt. Eine Arbeitsbestätigung oder ein Zeugnis kann Ihnen nur Staffline ausstellen. Bitte wenden Sie sich dorthin.\n\nFreundliche Grüsse\nHR Paletta Logistik AG, Oftringen"
+  ],
+  "expected": [
+    {
+      "text": "hr@paletta-logistik.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "wiktoria.zielinska@gmx.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "05.08.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Zielińska",
+      "type": "PERSON"
+    },
+    {
+      "text": "Staffline Mittelland",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Staffline",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Paletta Logistik AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Oftringen",
+      "type": "CITY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 5,
+        "end": 27,
+        "text": "hr@paletta-logistik.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 32,
+        "end": 57,
+        "text": "wiktoria.zielinska@gmx.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 65,
+        "end": 75,
+        "text": "05.08.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 124,
+        "end": 133,
+        "text": "Zielińska",
+        "type": "PERSON"
+      },
+      {
+        "start": 168,
+        "end": 188,
+        "text": "Staffline Mittelland",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 290,
+        "end": 299,
+        "text": "Staffline",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 366,
+        "end": 385,
+        "text": "Paletta Logistik AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 387,
+        "end": 396,
+        "text": "Oftringen",
+        "type": "CITY"
+      }
+    ]
+  ]
+}

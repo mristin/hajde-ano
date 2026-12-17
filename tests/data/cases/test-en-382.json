@@ -1,0 +1,106 @@
+{
+  "name": "test-en-382",
+  "description": "Basque pastry chef asks for payout of winter-season overtime, luxury hotel HR offers less, two e-mails, Gastro, English. Written by hand, all data is fictional.",
+  "documents": [
+    "Dear Mrs Reichenbach-Oehrli,\n\naccording to my records I have 146 overtime hours from this winter season at the Grand Chalet Saanenland. Since the season ends on 23 March 2025, I would like them to be paid out with my last salary.\n\nBest regards,\nAlejandro Ibarguren Etxeberria, pastry chef",
+    "Dear Alejandro,\n\nOvertime is compensated with time off during the off-season closure, as stated in clause 9 of your contract. Our records show 88 hours, not 146. As a gesture we will pay CHF 2,174.80 for the 88 hours if you sign the attached agreement.\n\nKind regards,\nBrigitte Reichenbach-Oehrli\nHR, Saanenland Luxury Hotels AG, Gstaad"
+  ],
+  "expected": [
+    {
+      "text": "Reichenbach-Oehrli",
+      "type": "PERSON"
+    },
+    {
+      "text": "Grand Chalet Saanenland",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "23 March 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Alejandro Ibarguren Etxeberria",
+      "type": "PERSON"
+    },
+    {
+      "text": "Alejandro",
+      "type": "PERSON"
+    },
+    {
+      "text": "CHF 2,174.80",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Brigitte Reichenbach-Oehrli",
+      "type": "PERSON"
+    },
+    {
+      "text": "Saanenland Luxury Hotels AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Gstaad",
+      "type": "CITY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 9,
+        "end": 27,
+        "text": "Reichenbach-Oehrli",
+        "type": "PERSON"
+      },
+      {
+        "start": 111,
+        "end": 134,
+        "text": "Grand Chalet Saanenland",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 161,
+        "end": 174,
+        "text": "23 March 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 245,
+        "end": 275,
+        "text": "Alejandro Ibarguren Etxeberria",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 5,
+        "end": 14,
+        "text": "Alejandro",
+        "type": "PERSON"
+      },
+      {
+        "start": 187,
+        "end": 199,
+        "text": "CHF 2,174.80",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 268,
+        "end": 295,
+        "text": "Brigitte Reichenbach-Oehrli",
+        "type": "PERSON"
+      },
+      {
+        "start": 300,
+        "end": 327,
+        "text": "Saanenland Luxury Hotels AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 329,
+        "end": 335,
+        "text": "Gstaad",
+        "type": "CITY"
+      }
+    ]
+  ]
+}

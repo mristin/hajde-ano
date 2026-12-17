@@ -1,0 +1,63 @@
+{
+  "name": "train-m-052",
+  "description": "WhatsApp from a cleaner about Sunday work without surcharge, imperfect German, Reinigung. Written by hand, all data is fictional.",
+  "documents": [
+    "hallo frau imhof, hier ist thilini. chef von sparkle nord hat wieder gesagt sonntag 7 uhr spital bülach op saal putzen. ich war 3 sonntag diesen monat, auf lohnzettel nix extra. nur 23.10 wie normal. kollegin rosa sagt sonntag muss mehr geben. kann ich am mittwoch zu ihnen kommen?"
+  ],
+  "expected": [
+    {
+      "text": "imhof",
+      "type": "PERSON"
+    },
+    {
+      "text": "thilini",
+      "type": "PERSON"
+    },
+    {
+      "text": "sparkle nord",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "bülach",
+      "type": "CITY"
+    },
+    {
+      "text": "rosa",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 11,
+        "end": 16,
+        "text": "imhof",
+        "type": "PERSON"
+      },
+      {
+        "start": 27,
+        "end": 34,
+        "text": "thilini",
+        "type": "PERSON"
+      },
+      {
+        "start": 45,
+        "end": 57,
+        "text": "sparkle nord",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 97,
+        "end": 103,
+        "text": "bülach",
+        "type": "CITY"
+      },
+      {
+        "start": 209,
+        "end": 213,
+        "text": "rosa",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

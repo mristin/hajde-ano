@@ -1,0 +1,93 @@
+{
+  "name": "test-en-392",
+  "description": "Hungarian receptionist's staff room in Davos entered by the manager without notice, short e-mail, seasonal hotel tenancy, English. Written by hand, all data is fictional.",
+  "documents": [
+    "Hi Mr Pfister,\nthe hotel manager Mrs Kessler-Valär enters my staff room when I am not there, two times, 4.2. and 9.2., she says \"control of cleanliness\". Is this ok? I pay CHF 520 rent for this room.\nRegards\nZsófia Halmágyi-Kertész, Hotel Weissfluh Bergrast, Davos"
+  ],
+  "expected": [
+    {
+      "text": "Pfister",
+      "type": "PERSON"
+    },
+    {
+      "text": "Kessler-Valär",
+      "type": "PERSON"
+    },
+    {
+      "text": "4.2.",
+      "type": "DATE"
+    },
+    {
+      "text": "9.2.",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 520",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Zsófia Halmágyi-Kertész",
+      "type": "PERSON"
+    },
+    {
+      "text": "Hotel Weissfluh Bergrast",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Davos",
+      "type": "CITY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 6,
+        "end": 13,
+        "text": "Pfister",
+        "type": "PERSON"
+      },
+      {
+        "start": 37,
+        "end": 50,
+        "text": "Kessler-Valär",
+        "type": "PERSON"
+      },
+      {
+        "start": 104,
+        "end": 108,
+        "text": "4.2.",
+        "type": "DATE"
+      },
+      {
+        "start": 113,
+        "end": 117,
+        "text": "9.2.",
+        "type": "DATE"
+      },
+      {
+        "start": 172,
+        "end": 179,
+        "text": "CHF 520",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 208,
+        "end": 231,
+        "text": "Zsófia Halmágyi-Kertész",
+        "type": "PERSON"
+      },
+      {
+        "start": 233,
+        "end": 257,
+        "text": "Hotel Weissfluh Bergrast",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 259,
+        "end": 264,
+        "text": "Davos",
+        "type": "CITY"
+      }
+    ]
+  ]
+}

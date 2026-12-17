@@ -1,0 +1,73 @@
+{
+  "name": "test-es-206",
+  "description": "Transcribed voice message from a construction-cleaning worker whose sick pay was stopped, Reinigung, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Transcripción de mensaje de voz (recibido el 02.12.2024, 19:47)\n\n«Sí, hola, buenas tardes, le habla Yesica Arone Ccahuana, eh, la del caso de la caída en la escalera, ¿se acuerda? Mire, me llegó una carta de la Suva en alemán, que no entiendo bien, pero creo que dicen que desde el uno de diciembre ya no me pagan, que el dolor de la rodilla ya no es del accidente sino que es de, eh, de desgaste. Y la empresa, Putzteam Aarau GmbH, me dice que entonces tengo que volver el lunes. Yo no puedo ni subir al tranvía, señora. Mi número de siniestro creo que es 21.48917.24.3. Llámeme por favor al 076 239 50 18. Gracias, chao.»"
+  ],
+  "expected": [
+    {
+      "text": "02.12.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Yesica Arone Ccahuana",
+      "type": "PERSON"
+    },
+    {
+      "text": "Suva",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Putzteam Aarau GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "21.48917.24.3",
+      "type": "CASE_NUMBER"
+    },
+    {
+      "text": "076 239 50 18",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 45,
+        "end": 55,
+        "text": "02.12.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 100,
+        "end": 121,
+        "text": "Yesica Arone Ccahuana",
+        "type": "PERSON"
+      },
+      {
+        "start": 211,
+        "end": 215,
+        "text": "Suva",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 412,
+        "end": 431,
+        "text": "Putzteam Aarau GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 557,
+        "end": 570,
+        "text": "21.48917.24.3",
+        "type": "CASE_NUMBER"
+      },
+      {
+        "start": 593,
+        "end": 606,
+        "text": "076 239 50 18",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

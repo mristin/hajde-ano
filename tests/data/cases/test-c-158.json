@@ -1,0 +1,93 @@
+{
+  "name": "test-c-158",
+  "description": "Part of the last wage withheld until keys are returned although they were, Reinigung, Interlaken. Written by hand, all data is fictional.",
+  "documents": [
+    "Kurz: Raisa Pavlenko, 61, Ukrainerin, bis Februar 2026 Reinigerin bei der Rugen Facility GmbH in Interlaken. Die Firma hält CHF 600.– vom letzten Lohn zurück, „bis alle Schlüssel und der Badge zurück sind“. Sie hat am 28.2.2026 alles im Büro abgegeben, eine Quittung hat sie aber nicht bekommen, und Herr Studer bestreitet nun die Rückgabe."
+  ],
+  "expected": [
+    {
+      "text": "Raisa Pavlenko",
+      "type": "PERSON"
+    },
+    {
+      "text": "Ukrainerin",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Februar 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Rugen Facility GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Interlaken",
+      "type": "CITY"
+    },
+    {
+      "text": "CHF 600.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "28.2.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Studer",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 6,
+        "end": 20,
+        "text": "Raisa Pavlenko",
+        "type": "PERSON"
+      },
+      {
+        "start": 26,
+        "end": 36,
+        "text": "Ukrainerin",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 42,
+        "end": 54,
+        "text": "Februar 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 74,
+        "end": 93,
+        "text": "Rugen Facility GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 97,
+        "end": 107,
+        "text": "Interlaken",
+        "type": "CITY"
+      },
+      {
+        "start": 124,
+        "end": 133,
+        "text": "CHF 600.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 218,
+        "end": 227,
+        "text": "28.2.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 305,
+        "end": 311,
+        "text": "Studer",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "name": "test-es-337",
+  "description": "Family hires Honduran woman as cleaner and carer through informal network, wages below minimum, domestic work, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Hola, buenas, soy Dilcia Maradiaga, me dio su número una señora de la iglesia en Olten. Trabajo con la familia Probst-Hägi en Trimbach desde febrero, limpio la casa y cuido a la abuela que está en silla de ruedas. Me pagan 15 francos la hora y la señora dice que es mucho porque no tengo papeles. Trabajo como 35 horas a la semana. Una amiga me dijo que hay un salario mínimo para las trabajadoras de casa. ¿Cuánto es? ¿Me pueden ayudar sin que me denuncien? Gracias, Dios le bendiga."
+  ],
+  "expected": [
+    {
+      "text": "Dilcia Maradiaga",
+      "type": "PERSON"
+    },
+    {
+      "text": "Olten",
+      "type": "CITY"
+    },
+    {
+      "text": "Probst-Hägi",
+      "type": "FAMILY"
+    },
+    {
+      "text": "Trimbach",
+      "type": "CITY"
+    },
+    {
+      "text": "15 francos",
+      "type": "AMOUNT"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 18,
+        "end": 34,
+        "text": "Dilcia Maradiaga",
+        "type": "PERSON"
+      },
+      {
+        "start": 81,
+        "end": 86,
+        "text": "Olten",
+        "type": "CITY"
+      },
+      {
+        "start": 111,
+        "end": 122,
+        "text": "Probst-Hägi",
+        "type": "FAMILY"
+      },
+      {
+        "start": 126,
+        "end": 134,
+        "text": "Trimbach",
+        "type": "CITY"
+      },
+      {
+        "start": 223,
+        "end": 233,
+        "text": "15 francos",
+        "type": "AMOUNT"
+      }
+    ]
+  ]
+}

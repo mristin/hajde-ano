@@ -1,0 +1,178 @@
+{
+  "name": "test-c-040",
+  "description": "Hours cut after a waitress went to the union, Gastro, Sargans. Written by hand, all data is fictional.",
+  "documents": [
+    "[18.09.24 14:03] Boss Andi: Tsvetelina, ich habe gehört du warst bei der Gewerkschaft. Stimmt das?\n[18.09.24 14:20] Tsveti: ich war bei Unia für frage wegen überstunden, das ist mein recht\n[18.09.24 14:22] Boss Andi: Ab nächster Woche brauchen wir dich nur noch am Wochenende. Wer nicht loyal ist, kriegt keine Stunden.\n[18.09.24 14:25] Tsveti: im vertrag stehen 42 stunden pro woche\n[18.09.24 15:10] Boss Andi: Dann lies den Vertrag nochmal.",
+    "Ergänzung der Beraterin, 20.9.2024: Tsvetelina Yordanova, Bulgarin, Serviceangestellte im Gasthof Gonzenblick in Sargans. Arbeitgeber ist Andreas Hidber, Einzelfirma „Gonzenblick Hidber“. Der Vertrag garantiert 42 Wochenstunden. Wenn er sie nicht einsetzt, schuldet er den Lohn trotzdem. Sie soll ihre Arbeit schriftlich anbieten; Muster gegeben."
+  ],
+  "expected": [
+    {
+      "text": "18.09.24",
+      "type": "DATE"
+    },
+    {
+      "text": "Andi",
+      "type": "PERSON"
+    },
+    {
+      "text": "Tsvetelina",
+      "type": "PERSON"
+    },
+    {
+      "text": "Tsveti",
+      "type": "PERSON"
+    },
+    {
+      "text": "Unia",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "20.9.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Tsvetelina Yordanova",
+      "type": "PERSON"
+    },
+    {
+      "text": "Bulgarin",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Gasthof Gonzenblick",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Sargans",
+      "type": "CITY"
+    },
+    {
+      "text": "Andreas Hidber",
+      "type": "PERSON"
+    },
+    {
+      "text": "Gonzenblick Hidber",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 1,
+        "end": 9,
+        "text": "18.09.24",
+        "type": "DATE"
+      },
+      {
+        "start": 22,
+        "end": 26,
+        "text": "Andi",
+        "type": "PERSON"
+      },
+      {
+        "start": 28,
+        "end": 38,
+        "text": "Tsvetelina",
+        "type": "PERSON"
+      },
+      {
+        "start": 100,
+        "end": 108,
+        "text": "18.09.24",
+        "type": "DATE"
+      },
+      {
+        "start": 116,
+        "end": 122,
+        "text": "Tsveti",
+        "type": "PERSON"
+      },
+      {
+        "start": 136,
+        "end": 140,
+        "text": "Unia",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 190,
+        "end": 198,
+        "text": "18.09.24",
+        "type": "DATE"
+      },
+      {
+        "start": 211,
+        "end": 215,
+        "text": "Andi",
+        "type": "PERSON"
+      },
+      {
+        "start": 321,
+        "end": 329,
+        "text": "18.09.24",
+        "type": "DATE"
+      },
+      {
+        "start": 337,
+        "end": 343,
+        "text": "Tsveti",
+        "type": "PERSON"
+      },
+      {
+        "start": 385,
+        "end": 393,
+        "text": "18.09.24",
+        "type": "DATE"
+      },
+      {
+        "start": 406,
+        "end": 410,
+        "text": "Andi",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 25,
+        "end": 34,
+        "text": "20.9.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 36,
+        "end": 56,
+        "text": "Tsvetelina Yordanova",
+        "type": "PERSON"
+      },
+      {
+        "start": 58,
+        "end": 66,
+        "text": "Bulgarin",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 90,
+        "end": 109,
+        "text": "Gasthof Gonzenblick",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 113,
+        "end": 120,
+        "text": "Sargans",
+        "type": "CITY"
+      },
+      {
+        "start": 138,
+        "end": 152,
+        "text": "Andreas Hidber",
+        "type": "PERSON"
+      },
+      {
+        "start": 167,
+        "end": 185,
+        "text": "Gonzenblick Hidber",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

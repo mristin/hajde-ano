@@ -1,0 +1,155 @@
+{
+  "name": "test-es-265",
+  "description": "Unemployment fund letter on sanction after summary dismissal, Reinigung, Spanish translation. Written by hand, all data is fictional.",
+  "documents": [
+    "Traducción – Caja de desempleo Unia, oficina de Lausanne\n\nLausanne, 12 de diciembre de 2024\nN.º de asegurado: 756.4471.2093.58\n\nSra. Gladys Montenegro Arce\nAvenue de Morges 64\n1004 Lausanne\n\nEstimada Sra. Montenegro:\n\nSu empleadora, Nettoyages Riponne Sàrl, indica que usted fue despedida con efecto inmediato el 22.11.2024 por abandono del puesto. Antes de decidir sobre una suspensión de las indemnizaciones por desempleo culpable, le damos la oportunidad de explicarse por escrito hasta el 27.12.2024.\n\nSi usted impugna el despido ante el Tribunal de prud'hommes de l'Arrondissement de Lausanne, envíenos una copia de la demanda.\n\nAtentamente,\nCaroline Jaquier"
+  ],
+  "expected": [
+    {
+      "text": "Caja de desempleo Unia",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Lausanne",
+      "type": "CITY"
+    },
+    {
+      "text": "12 de diciembre de 2024",
+      "type": "DATE"
+    },
+    {
+      "text": "756.4471.2093.58",
+      "type": "SOCIAL_SECURITY_NUMBER"
+    },
+    {
+      "text": "Gladys Montenegro Arce",
+      "type": "PERSON"
+    },
+    {
+      "text": "Avenue de Morges 64",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "1004",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Montenegro",
+      "type": "PERSON"
+    },
+    {
+      "text": "Nettoyages Riponne Sàrl",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "22.11.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "27.12.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Tribunal de prud'hommes de l'Arrondissement de Lausanne",
+      "type": "COURT"
+    },
+    {
+      "text": "Caroline Jaquier",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 13,
+        "end": 35,
+        "text": "Caja de desempleo Unia",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 48,
+        "end": 56,
+        "text": "Lausanne",
+        "type": "CITY"
+      },
+      {
+        "start": 58,
+        "end": 66,
+        "text": "Lausanne",
+        "type": "CITY"
+      },
+      {
+        "start": 68,
+        "end": 91,
+        "text": "12 de diciembre de 2024",
+        "type": "DATE"
+      },
+      {
+        "start": 110,
+        "end": 126,
+        "text": "756.4471.2093.58",
+        "type": "SOCIAL_SECURITY_NUMBER"
+      },
+      {
+        "start": 133,
+        "end": 155,
+        "text": "Gladys Montenegro Arce",
+        "type": "PERSON"
+      },
+      {
+        "start": 156,
+        "end": 175,
+        "text": "Avenue de Morges 64",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 176,
+        "end": 180,
+        "text": "1004",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 181,
+        "end": 189,
+        "text": "Lausanne",
+        "type": "CITY"
+      },
+      {
+        "start": 205,
+        "end": 215,
+        "text": "Montenegro",
+        "type": "PERSON"
+      },
+      {
+        "start": 233,
+        "end": 256,
+        "text": "Nettoyages Riponne Sàrl",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 313,
+        "end": 323,
+        "text": "22.11.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 493,
+        "end": 503,
+        "text": "27.12.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 542,
+        "end": 597,
+        "text": "Tribunal de prud'hommes de l'Arrondissement de Lausanne",
+        "type": "COURT"
+      },
+      {
+        "start": 647,
+        "end": 663,
+        "text": "Caroline Jaquier",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

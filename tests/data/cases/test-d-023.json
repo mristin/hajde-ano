@@ -1,0 +1,153 @@
+{
+  "name": "test-d-023",
+  "description": "Temp agency withholds last wages claiming the client has not paid, Logistik, Geneva airport area. Written by hand, all data is fictional.",
+  "documents": [
+    "Permanence SIT, 14.10.2026 – M. Abdirashid Nuur Jama, Somalien, a été placé par Interim Plus Léman SA comme manutentionnaire chez Fretlog Cointrin Sàrl (route de Pré-Bois 29, 1215 Genève 15). La mission s'est arrêtée le 25 septembre ; les heures des deux dernières semaines (71,5 h, environ CHF 1'790.–) ne lui ont pas été payées. L'agence (Mme Coralie Sauthier) lui explique que « le client n'a pas encore réglé la facture ». Expliqué à M. Jama que c'est l'agence qui est son employeur et qu'elle doit payer quoi qu'il arrive. Mise en demeure envoyée par e-mail à c.sauthier@interimplus.example."
+  ],
+  "expected": [
+    {
+      "text": "SIT",
+      "type": "ORG_ABBREVIATION"
+    },
+    {
+      "text": "14.10.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Abdirashid Nuur Jama",
+      "type": "PERSON"
+    },
+    {
+      "text": "Somalien",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Interim Plus Léman SA",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Fretlog Cointrin Sàrl",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "route de Pré-Bois 29",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "1215",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Genève",
+      "type": "CITY"
+    },
+    {
+      "text": "25 septembre",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 1'790.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Coralie Sauthier",
+      "type": "PERSON"
+    },
+    {
+      "text": "Jama",
+      "type": "PERSON"
+    },
+    {
+      "text": "c.sauthier@interimplus.example",
+      "type": "EMAIL"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 11,
+        "end": 14,
+        "text": "SIT",
+        "type": "ORG_ABBREVIATION"
+      },
+      {
+        "start": 16,
+        "end": 26,
+        "text": "14.10.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 32,
+        "end": 52,
+        "text": "Abdirashid Nuur Jama",
+        "type": "PERSON"
+      },
+      {
+        "start": 54,
+        "end": 62,
+        "text": "Somalien",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 80,
+        "end": 101,
+        "text": "Interim Plus Léman SA",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 130,
+        "end": 151,
+        "text": "Fretlog Cointrin Sàrl",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 153,
+        "end": 173,
+        "text": "route de Pré-Bois 29",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 175,
+        "end": 179,
+        "text": "1215",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 180,
+        "end": 186,
+        "text": "Genève",
+        "type": "CITY"
+      },
+      {
+        "start": 220,
+        "end": 232,
+        "text": "25 septembre",
+        "type": "DATE"
+      },
+      {
+        "start": 291,
+        "end": 302,
+        "text": "CHF 1'790.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 345,
+        "end": 361,
+        "text": "Coralie Sauthier",
+        "type": "PERSON"
+      },
+      {
+        "start": 441,
+        "end": 445,
+        "text": "Jama",
+        "type": "PERSON"
+      },
+      {
+        "start": 565,
+        "end": 595,
+        "text": "c.sauthier@interimplus.example",
+        "type": "EMAIL"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,204 @@
+{
+  "name": "train-g-074",
+  "description": "Two documents: worker's e-mail in English about apartment from airport handling agency, and agency reply, Mietschutz. Written by hand, all data is fictional.",
+  "documents": [
+    "Subject: room in Kloten – deposit\n\nDear Ms Huber,\n\nmy name is Nimal Jayasuriya Perera, I worked for Crewbase Staffing AG as baggage loader until 31 May 2025. The company rented me a shared room at Schaffhauserstrasse 88, 8302 Kloten, for CHF 850 per month. When I moved out they kept my deposit of CHF 1'700 and say I have to pay cleaning. The room was dirty when I moved in, I have photos from 2 June 2024.\n\nCan you help me? My phone: +41 76 238 90 14.\n\nBest regards,\nNimal",
+    "Sehr geehrte Frau Huber\n\nDie Kaution von Herrn Jayasuriya wird mit der Endreinigung (CHF 480.–) und einer defekten Matratze (CHF 290.–) verrechnet. Der Rest von CHF 930.– wird überwiesen.\n\nFreundliche Grüsse\nCrewbase Staffing AG, Liegenschaften\nPascal Vonlanthen"
+  ],
+  "expected": [
+    {
+      "text": "Huber",
+      "type": "PERSON"
+    },
+    {
+      "text": "Nimal Jayasuriya Perera",
+      "type": "PERSON"
+    },
+    {
+      "text": "Crewbase Staffing AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "31 May 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 850",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Schaffhauserstrasse 88",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "8302",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Kloten",
+      "type": "CITY"
+    },
+    {
+      "text": "CHF 1'700",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "2 June 2024",
+      "type": "DATE"
+    },
+    {
+      "text": "+41 76 238 90 14",
+      "type": "PHONE"
+    },
+    {
+      "text": "Nimal",
+      "type": "PERSON"
+    },
+    {
+      "text": "Jayasuriya",
+      "type": "PERSON"
+    },
+    {
+      "text": "CHF 480.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 290.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 930.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Pascal Vonlanthen",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 17,
+        "end": 23,
+        "text": "Kloten",
+        "type": "CITY"
+      },
+      {
+        "start": 43,
+        "end": 48,
+        "text": "Huber",
+        "type": "PERSON"
+      },
+      {
+        "start": 62,
+        "end": 85,
+        "text": "Nimal Jayasuriya Perera",
+        "type": "PERSON"
+      },
+      {
+        "start": 100,
+        "end": 120,
+        "text": "Crewbase Staffing AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 145,
+        "end": 156,
+        "text": "31 May 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 197,
+        "end": 219,
+        "text": "Schaffhauserstrasse 88",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 221,
+        "end": 225,
+        "text": "8302",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 226,
+        "end": 232,
+        "text": "Kloten",
+        "type": "CITY"
+      },
+      {
+        "start": 238,
+        "end": 245,
+        "text": "CHF 850",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 298,
+        "end": 307,
+        "text": "CHF 1'700",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 395,
+        "end": 406,
+        "text": "2 June 2024",
+        "type": "DATE"
+      },
+      {
+        "start": 436,
+        "end": 452,
+        "text": "+41 76 238 90 14",
+        "type": "PHONE"
+      },
+      {
+        "start": 469,
+        "end": 474,
+        "text": "Nimal",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 18,
+        "end": 23,
+        "text": "Huber",
+        "type": "PERSON"
+      },
+      {
+        "start": 47,
+        "end": 57,
+        "text": "Jayasuriya",
+        "type": "PERSON"
+      },
+      {
+        "start": 85,
+        "end": 94,
+        "text": "CHF 480.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 125,
+        "end": 134,
+        "text": "CHF 290.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 161,
+        "end": 170,
+        "text": "CHF 930.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 208,
+        "end": 228,
+        "text": "Crewbase Staffing AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 245,
+        "end": 262,
+        "text": "Pascal Vonlanthen",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

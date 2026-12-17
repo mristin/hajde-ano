@@ -1,0 +1,103 @@
+{
+  "name": "train-f-118",
+  "description": "Italian voice message transcription of a pizzaiolo in Neuchâtel to a union official, Italian, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "Trascrizione messaggio vocale, 05.05.2025\n\nCiao Sandro, sono Salvatore Iacobellis. Ti chiamo per la storia della Pizzeria Da Mimmo a La Chaux-de-Fonds. Il titolare, il signor Cataldo, mi deve ancora lo stipendio di marzo e aprile, sono circa 8'400 franchi. Dice che il locale va male e che mi paga a rate di 500 franchi. Io non sono d'accordo. Ho le buste paga e il contratto. Richiamami al 076 218 44 90, grazie, ciao."
+  ],
+  "expected": [
+    {
+      "text": "05.05.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Sandro",
+      "type": "PERSON"
+    },
+    {
+      "text": "Salvatore Iacobellis",
+      "type": "PERSON"
+    },
+    {
+      "text": "Pizzeria Da Mimmo",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "La Chaux-de-Fonds",
+      "type": "CITY"
+    },
+    {
+      "text": "Cataldo",
+      "type": "PERSON"
+    },
+    {
+      "text": "8'400 franchi",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "500 franchi",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "076 218 44 90",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 31,
+        "end": 41,
+        "text": "05.05.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 48,
+        "end": 54,
+        "text": "Sandro",
+        "type": "PERSON"
+      },
+      {
+        "start": 61,
+        "end": 81,
+        "text": "Salvatore Iacobellis",
+        "type": "PERSON"
+      },
+      {
+        "start": 113,
+        "end": 130,
+        "text": "Pizzeria Da Mimmo",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 133,
+        "end": 150,
+        "text": "La Chaux-de-Fonds",
+        "type": "CITY"
+      },
+      {
+        "start": 175,
+        "end": 182,
+        "text": "Cataldo",
+        "type": "PERSON"
+      },
+      {
+        "start": 242,
+        "end": 255,
+        "text": "8'400 franchi",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 308,
+        "end": 319,
+        "text": "500 franchi",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 391,
+        "end": 404,
+        "text": "076 218 44 90",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,226 @@
+{
+  "name": "test-es-395",
+  "description": "Plumber dismissed after asking for wage statement, Spanish advice note and draft letter, construction, two documents. Written by hand, all data is fictional.",
+  "documents": [
+    "Nota – Syna, Bern, 27.11.2024\n\nSr. Eusebio Chirinos Pardo, cubano con permiso B, fontanero en Sanitär Gürbetal GmbH, Wabern, desde el 01.09.2023. El 05.11.2024 pidió por escrito sus nóminas detalladas porque el salario variaba cada mes. El 08.11.2024 recibió el despido para el 31.12.2024 «por reorganización». Ningún otro empleado fue despedido.\n\nSospecha de despido abusivo (art. 336 CO). Indemnización posible hasta 6 meses de salario (CHF 5'720.– mensuales). Hacer oposición escrita antes del fin del plazo de preaviso.",
+    "Borrador:\n\nSanitär Gürbetal GmbH\nSr. Matthias Glauser\nSeftigenstrasse 300, 3084 Wabern\n\nBerna, 28.11.2024\n\nOposición al despido del Sr. Eusebio Chirinos Pardo\n\nPor la presente, nuestro afiliado se opone formalmente al despido del 08.11.2024, que consideramos abusivo.\n\nEdurne Gorostiaga, Syna"
+  ],
+  "expected": [
+    {
+      "text": "Syna",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Bern",
+      "type": "CITY"
+    },
+    {
+      "text": "27.11.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Eusebio Chirinos Pardo",
+      "type": "PERSON"
+    },
+    {
+      "text": "cubano",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Sanitär Gürbetal GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Wabern",
+      "type": "CITY"
+    },
+    {
+      "text": "01.09.2023",
+      "type": "DATE"
+    },
+    {
+      "text": "05.11.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "08.11.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "31.12.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 5'720.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Matthias Glauser",
+      "type": "PERSON"
+    },
+    {
+      "text": "Seftigenstrasse 300",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "3084",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Berna",
+      "type": "CITY"
+    },
+    {
+      "text": "28.11.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Edurne Gorostiaga",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 7,
+        "end": 11,
+        "text": "Syna",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 13,
+        "end": 17,
+        "text": "Bern",
+        "type": "CITY"
+      },
+      {
+        "start": 19,
+        "end": 29,
+        "text": "27.11.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 35,
+        "end": 57,
+        "text": "Eusebio Chirinos Pardo",
+        "type": "PERSON"
+      },
+      {
+        "start": 59,
+        "end": 65,
+        "text": "cubano",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 94,
+        "end": 115,
+        "text": "Sanitär Gürbetal GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 117,
+        "end": 123,
+        "text": "Wabern",
+        "type": "CITY"
+      },
+      {
+        "start": 134,
+        "end": 144,
+        "text": "01.09.2023",
+        "type": "DATE"
+      },
+      {
+        "start": 149,
+        "end": 159,
+        "text": "05.11.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 240,
+        "end": 250,
+        "text": "08.11.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 278,
+        "end": 288,
+        "text": "31.12.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 439,
+        "end": 450,
+        "text": "CHF 5'720.–",
+        "type": "AMOUNT"
+      }
+    ],
+    [
+      {
+        "start": 11,
+        "end": 32,
+        "text": "Sanitär Gürbetal GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 37,
+        "end": 53,
+        "text": "Matthias Glauser",
+        "type": "PERSON"
+      },
+      {
+        "start": 54,
+        "end": 73,
+        "text": "Seftigenstrasse 300",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 75,
+        "end": 79,
+        "text": "3084",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 80,
+        "end": 86,
+        "text": "Wabern",
+        "type": "CITY"
+      },
+      {
+        "start": 88,
+        "end": 93,
+        "text": "Berna",
+        "type": "CITY"
+      },
+      {
+        "start": 95,
+        "end": 105,
+        "text": "28.11.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 136,
+        "end": 158,
+        "text": "Eusebio Chirinos Pardo",
+        "type": "PERSON"
+      },
+      {
+        "start": 230,
+        "end": 240,
+        "text": "08.11.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 269,
+        "end": 286,
+        "text": "Edurne Gorostiaga",
+        "type": "PERSON"
+      },
+      {
+        "start": 288,
+        "end": 292,
+        "text": "Syna",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

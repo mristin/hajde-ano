@@ -1,0 +1,103 @@
+{
+  "name": "train-en-0194-ch",
+  "description": "E-mail from Kenyan cleaner asking about final electricity bill for staff flat, Reinigung, English. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "Subject: electricity bill??\n\nHello Mrs Sorensen,\n\nI got a letter from Brillant Reinigung AG that I must pay CHF 612.35 for electricity and heating for the flat on Seestrasse 301 in Meilen for the whole year 2024. But in my contract it says rent CHF 890 \"all inclusive\". I never got any bill before. Do I really have to pay this? I attach the contract and the letter of 8 May 2025.\n\nThank you so much\nJoyce Kipruto\njoyce.kipruto@gmx.ch"
+  ],
+  "expected": [
+    {
+      "text": "Sorensen",
+      "type": "PERSON"
+    },
+    {
+      "text": "Brillant Reinigung AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "CHF 612.35",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Seestrasse 301",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "Meilen",
+      "type": "CITY"
+    },
+    {
+      "text": "CHF 890",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "8 May 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Joyce Kipruto",
+      "type": "PERSON"
+    },
+    {
+      "text": "joyce.kipruto@gmx.ch",
+      "type": "EMAIL"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 39,
+        "end": 47,
+        "text": "Sorensen",
+        "type": "PERSON"
+      },
+      {
+        "start": 70,
+        "end": 91,
+        "text": "Brillant Reinigung AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 108,
+        "end": 118,
+        "text": "CHF 612.35",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 163,
+        "end": 177,
+        "text": "Seestrasse 301",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 181,
+        "end": 187,
+        "text": "Meilen",
+        "type": "CITY"
+      },
+      {
+        "start": 245,
+        "end": 252,
+        "text": "CHF 890",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 369,
+        "end": 379,
+        "text": "8 May 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 400,
+        "end": 413,
+        "text": "Joyce Kipruto",
+        "type": "PERSON"
+      },
+      {
+        "start": 414,
+        "end": 434,
+        "text": "joyce.kipruto@gmx.ch",
+        "type": "EMAIL"
+      }
+    ]
+  ]
+}

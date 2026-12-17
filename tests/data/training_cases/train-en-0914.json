@@ -1,0 +1,63 @@
+{
+  "name": "train-en-0914",
+  "description": "Two-line SMS from a social worker to a client about a missing document, social assistance, English. Written by hand, all data is fictional.",
+  "documents": [
+    "Dear Mr Thapa, for the decision on your support we still need the October payslip from Hotel Gugelmann Langenthal. Please bring it by 14.11. Regards, D. Kohler, Sozialdienst Langenthal"
+  ],
+  "expected": [
+    {
+      "text": "Thapa",
+      "type": "PERSON"
+    },
+    {
+      "text": "Hotel Gugelmann Langenthal",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "14.11.",
+      "type": "DATE"
+    },
+    {
+      "text": "D. Kohler",
+      "type": "PERSON"
+    },
+    {
+      "text": "Sozialdienst Langenthal",
+      "type": "GOVERNMENT_AGENCY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 8,
+        "end": 13,
+        "text": "Thapa",
+        "type": "PERSON"
+      },
+      {
+        "start": 87,
+        "end": 113,
+        "text": "Hotel Gugelmann Langenthal",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 134,
+        "end": 140,
+        "text": "14.11.",
+        "type": "DATE"
+      },
+      {
+        "start": 150,
+        "end": 159,
+        "text": "D. Kohler",
+        "type": "PERSON"
+      },
+      {
+        "start": 161,
+        "end": 184,
+        "text": "Sozialdienst Langenthal",
+        "type": "GOVERNMENT_AGENCY"
+      }
+    ]
+  ]
+}

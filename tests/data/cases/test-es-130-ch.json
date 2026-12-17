@@ -1,0 +1,125 @@
+{
+  "name": "test-es-130-ch",
+  "description": "Couple of seasonal warehouse helpers, unpaid Christmas peak shifts, advice note in Spanish, Logistik. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "Consulta del 13.01.2025 – Unia Ticino e Moesa, sede de Lugano (atención en español)\n\nLos esposos Echeverria Bustos trabajaron en diciembre como ayudantes temporales en el centro de envíos de Spedizioni Ceresio SA en Mezzovico, contratados por la agencia Lavoro Rapido Sagl de Lugano.\n\nCada uno hizo unas 60 horas extra durante el pico de Navidad. Las nóminas solo muestran las horas normales. La agencia les dice que reclamen al centro de envíos, y el centro les dice que reclamen a la agencia.\n\nSe explica a los Echeverria Bustos que el empleador es la agencia. Importe estimado: CHF 2'900.– entre los dos. Se escribe a la agencia con plazo al 31.01.2025; si no, demanda ante la Pretura di Lugano."
+  ],
+  "expected": [
+    {
+      "text": "13.01.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Unia Ticino e Moesa",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Lugano",
+      "type": "CITY"
+    },
+    {
+      "text": "Echeverria Bustos",
+      "type": "FAMILY"
+    },
+    {
+      "text": "Spedizioni Ceresio SA",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Mezzovico",
+      "type": "CITY"
+    },
+    {
+      "text": "Lavoro Rapido Sagl",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "CHF 2'900.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "31.01.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Pretura di Lugano",
+      "type": "COURT"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 13,
+        "end": 23,
+        "text": "13.01.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 26,
+        "end": 45,
+        "text": "Unia Ticino e Moesa",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 55,
+        "end": 61,
+        "text": "Lugano",
+        "type": "CITY"
+      },
+      {
+        "start": 97,
+        "end": 114,
+        "text": "Echeverria Bustos",
+        "type": "FAMILY"
+      },
+      {
+        "start": 191,
+        "end": 212,
+        "text": "Spedizioni Ceresio SA",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 216,
+        "end": 225,
+        "text": "Mezzovico",
+        "type": "CITY"
+      },
+      {
+        "start": 254,
+        "end": 272,
+        "text": "Lavoro Rapido Sagl",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 276,
+        "end": 282,
+        "text": "Lugano",
+        "type": "CITY"
+      },
+      {
+        "start": 513,
+        "end": 530,
+        "text": "Echeverria Bustos",
+        "type": "FAMILY"
+      },
+      {
+        "start": 581,
+        "end": 592,
+        "text": "CHF 2'900.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 645,
+        "end": 655,
+        "text": "31.01.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 680,
+        "end": 697,
+        "text": "Pretura di Lugano",
+        "type": "COURT"
+      }
+    ]
+  ]
+}

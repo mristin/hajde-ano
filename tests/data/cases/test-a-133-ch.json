@@ -1,0 +1,113 @@
+{
+  "name": "test-a-133-ch",
+  "description": "Son writes about monthly deductions for cleaning products, a time-clock app and laundry from his mother's wage, Reinigung. Written by hand, all data is fictional. Names respelled without non-Swiss diacritics.",
+  "documents": [
+    "Betreff: Abzüge bei meiner Mutter\n\nSehr geehrte Damen und Herren\n\nMeine Mutter, Gülsüm Aktas, arbeitet als Reinigerin bei der Hygienix AG in Uster. Seit Juni 2025 zieht die Firma ihr jeden Monat CHF 25.– für «Reinigungsmittel», CHF 30.– für das «Diensthandy» – das ist eine App zum Einstempeln auf ihrem eigenen Handy! – und CHF 15.– für «Kleiderreinigung» ab.\n\nAuf Nachfrage sagte die Teamleiterin, Frau Simone Rauber, das stehe im Personalreglement. Meine Mutter hat nie ein Reglement bekommen oder unterschrieben.\n\nMit freundlichen Grüssen\nMert Aktas\nTel. 076 819 25 40"
+  ],
+  "expected": [
+    {
+      "text": "Gülsüm Aktas",
+      "type": "PERSON"
+    },
+    {
+      "text": "Hygienix AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Uster",
+      "type": "CITY"
+    },
+    {
+      "text": "Juni 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 25.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 30.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 15.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Simone Rauber",
+      "type": "PERSON"
+    },
+    {
+      "text": "Mert Aktas",
+      "type": "PERSON"
+    },
+    {
+      "text": "076 819 25 40",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 80,
+        "end": 92,
+        "text": "Gülsüm Aktas",
+        "type": "PERSON"
+      },
+      {
+        "start": 126,
+        "end": 137,
+        "text": "Hygienix AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 141,
+        "end": 146,
+        "text": "Uster",
+        "type": "CITY"
+      },
+      {
+        "start": 153,
+        "end": 162,
+        "text": "Juni 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 195,
+        "end": 203,
+        "text": "CHF 25.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 228,
+        "end": 236,
+        "text": "CHF 30.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 325,
+        "end": 333,
+        "text": "CHF 15.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 405,
+        "end": 418,
+        "text": "Simone Rauber",
+        "type": "PERSON"
+      },
+      {
+        "start": 543,
+        "end": 553,
+        "text": "Mert Aktas",
+        "type": "PERSON"
+      },
+      {
+        "start": 559,
+        "end": 572,
+        "text": "076 819 25 40",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

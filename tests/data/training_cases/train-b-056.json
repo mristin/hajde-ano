@@ -1,0 +1,183 @@
+{
+  "name": "train-b-056",
+  "description": "Cleaning company charges its own former cleaner for final cleaning and painting from the deposit, son's e-mail, Reinigung, Mietschutz. Written by hand, all data is fictional.",
+  "documents": [
+    "Betreff: Mietkaution meiner Mutter – Aare Clean Team\n\nSehr geehrte Damen und Herren\n\nMeine Mutter, Ljiljana Bulatović, hat bis Ende Juli 2026 als Reinigerin bei der Aare Clean Team GmbH gearbeitet und in einer Firmenwohnung an der Effingerstrasse 101 in Bern gewohnt. Sie hat beim Auszug am 31. Juli 2026 alles selbst geputzt; die Chefin, Frau Bettina Rohrbach, hat die Wohnung abgenommen und nichts beanstandet.\n\nJetzt kam eine Abrechnung: Von der Kaution von CHF 2'100.– werden CHF 1'350.– für «professionelle Endreinigung durch ACT» und CHF 400.– für «Malerarbeiten» abgezogen. Meine Mutter hat dort nur zwei Jahre gewohnt. Ausbezahlt werden sollen nur CHF 350.–.\n\nKönnen Sie uns helfen? Meine Mutter ist seit dem 15.03.2025 Mitglied, Mitgliedernummer 88-21407.\n\nFreundliche Grüsse\nNikola Bulatović\nnikola.bulatovic@example.net"
+  ],
+  "expected": [
+    {
+      "text": "Aare Clean Team",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Ljiljana Bulatović",
+      "type": "PERSON"
+    },
+    {
+      "text": "Juli 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Aare Clean Team GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Effingerstrasse 101",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "Bern",
+      "type": "CITY"
+    },
+    {
+      "text": "31. Juli 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Bettina Rohrbach",
+      "type": "PERSON"
+    },
+    {
+      "text": "CHF 2'100.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 1'350.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "ACT",
+      "type": "ORG_ABBREVIATION"
+    },
+    {
+      "text": "CHF 400.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 350.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "15.03.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "88-21407",
+      "type": "CUSTOMER_NUMBER"
+    },
+    {
+      "text": "Nikola Bulatović",
+      "type": "PERSON"
+    },
+    {
+      "text": "nikola.bulatovic@example.net",
+      "type": "EMAIL"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 37,
+        "end": 52,
+        "text": "Aare Clean Team",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 99,
+        "end": 117,
+        "text": "Ljiljana Bulatović",
+        "type": "PERSON"
+      },
+      {
+        "start": 132,
+        "end": 141,
+        "text": "Juli 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 165,
+        "end": 185,
+        "text": "Aare Clean Team GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 231,
+        "end": 250,
+        "text": "Effingerstrasse 101",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 254,
+        "end": 258,
+        "text": "Bern",
+        "type": "CITY"
+      },
+      {
+        "start": 291,
+        "end": 304,
+        "text": "31. Juli 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 344,
+        "end": 360,
+        "text": "Bettina Rohrbach",
+        "type": "PERSON"
+      },
+      {
+        "start": 461,
+        "end": 472,
+        "text": "CHF 2'100.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 480,
+        "end": 491,
+        "text": "CHF 1'350.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 531,
+        "end": 534,
+        "text": "ACT",
+        "type": "ORG_ABBREVIATION"
+      },
+      {
+        "start": 540,
+        "end": 549,
+        "text": "CHF 400.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 656,
+        "end": 665,
+        "text": "CHF 350.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 717,
+        "end": 727,
+        "text": "15.03.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 755,
+        "end": 763,
+        "text": "88-21407",
+        "type": "CUSTOMER_NUMBER"
+      },
+      {
+        "start": 785,
+        "end": 801,
+        "text": "Nikola Bulatović",
+        "type": "PERSON"
+      },
+      {
+        "start": 802,
+        "end": 830,
+        "text": "nikola.bulatovic@example.net",
+        "type": "EMAIL"
+      }
+    ]
+  ]
+}

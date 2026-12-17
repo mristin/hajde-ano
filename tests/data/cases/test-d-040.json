@@ -1,0 +1,189 @@
+{
+  "name": "test-d-040",
+  "description": "Dishwasher locked out of his staff room after claiming Sunday supplements, Gastro and tenancy, Delémont. Written by hand, all data is fictional.",
+  "documents": [
+    "Permanence ASLOCA Transjurane, Delémont, 2 décembre 2026\n\nM. Drissa Touré-Kanga, Ivoirien, plongeur à l'Hôtel-Restaurant du Cerf Doré (Cerf Doré Sàrl), occupe depuis son engagement en mai 2025 une chambre à l'étage du personnel, rue du 23-Juin 12, 2800 Delémont. CHF 450.– sont retenus chaque mois sur son salaire.\n\nLe 25 novembre, il a réclamé par écrit les suppléments du dimanche, jamais payés (environ 40 dimanches travaillés). Trois jours plus tard, la propriétaire, Mme Évelyne Montavon, a fait changer le code d'accès de l'étage. Ses vêtements, son passeport et son ordinateur sont restés dans la chambre. Depuis, il dort chez un ami à Porrentruy.\n\nMesures : courrier immédiat à Mme Montavon exigeant la réintégration dans les 24 heures ; à défaut, requête de mesures superprovisionnelles. Le volet salarial est transmis à Syna. Contact : drissa.toure@example.org"
+  ],
+  "expected": [
+    {
+      "text": "ASLOCA Transjurane",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Delémont",
+      "type": "CITY"
+    },
+    {
+      "text": "2 décembre 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Drissa Touré-Kanga",
+      "type": "PERSON"
+    },
+    {
+      "text": "Ivoirien",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Hôtel-Restaurant du Cerf Doré",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Cerf Doré Sàrl",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "mai 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "rue du 23-Juin 12",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "2800",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "CHF 450.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "25 novembre",
+      "type": "DATE"
+    },
+    {
+      "text": "Évelyne Montavon",
+      "type": "PERSON"
+    },
+    {
+      "text": "Porrentruy",
+      "type": "CITY"
+    },
+    {
+      "text": "Montavon",
+      "type": "PERSON"
+    },
+    {
+      "text": "Syna",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "drissa.toure@example.org",
+      "type": "EMAIL"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 11,
+        "end": 29,
+        "text": "ASLOCA Transjurane",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 31,
+        "end": 39,
+        "text": "Delémont",
+        "type": "CITY"
+      },
+      {
+        "start": 41,
+        "end": 56,
+        "text": "2 décembre 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 61,
+        "end": 79,
+        "text": "Drissa Touré-Kanga",
+        "type": "PERSON"
+      },
+      {
+        "start": 81,
+        "end": 89,
+        "text": "Ivoirien",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 104,
+        "end": 133,
+        "text": "Hôtel-Restaurant du Cerf Doré",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 135,
+        "end": 149,
+        "text": "Cerf Doré Sàrl",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 184,
+        "end": 192,
+        "text": "mai 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 229,
+        "end": 246,
+        "text": "rue du 23-Juin 12",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 248,
+        "end": 252,
+        "text": "2800",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 253,
+        "end": 261,
+        "text": "Delémont",
+        "type": "CITY"
+      },
+      {
+        "start": 263,
+        "end": 272,
+        "text": "CHF 450.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 319,
+        "end": 330,
+        "text": "25 novembre",
+        "type": "DATE"
+      },
+      {
+        "start": 476,
+        "end": 492,
+        "text": "Évelyne Montavon",
+        "type": "PERSON"
+      },
+      {
+        "start": 643,
+        "end": 653,
+        "text": "Porrentruy",
+        "type": "CITY"
+      },
+      {
+        "start": 690,
+        "end": 698,
+        "text": "Montavon",
+        "type": "PERSON"
+      },
+      {
+        "start": 830,
+        "end": 834,
+        "text": "Syna",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 846,
+        "end": 870,
+        "text": "drissa.toure@example.org",
+        "type": "EMAIL"
+      }
+    ]
+  ]
+}

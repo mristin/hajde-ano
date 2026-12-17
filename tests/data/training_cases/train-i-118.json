@@ -1,0 +1,142 @@
+{
+  "name": "train-i-118",
+  "description": "Employer letter refusing the BVG pension fund enrolment for a part-time hotel worker, and union reply, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "Sehr geehrte Frau Haxhiu\n\nSie haben uns gefragt, warum auf Ihrer Lohnabrechnung kein BVG-Abzug erscheint. Ihr Jahreslohn liegt mit CHF 21'600.– unter der Eintrittsschwelle. Sie sind daher nicht bei unserer Pensionskasse versichert.\n\nFreundliche Grüsse\nHotel Urmiberg Brunnen\nPersonalabteilung, Iris Gisler",
+    "Sehr geehrte Frau Gisler\n\nFrau Valbona Haxhiu arbeitet nach unseren Unterlagen seit 1. Februar 2025 parallel zu 50 % in Ihrem Hotel und zu 40 % im Schwesterbetrieb Gasthaus Rütliblick, der derselben Waldstätter Hotels AG gehört. Zusammen liegt der Lohn bei rund CHF 39'400.–, also deutlich über der Schwelle. Zudem sieht der L-GAV die BVG-Pflicht ab einem tieferen Lohn vor.\n\nWir ersuchen Sie, Frau Haxhiu rückwirkend bei der Pensionskasse anzumelden.\n\nFreundliche Grüsse\nReto Zgraggen, Syna Schwyz"
+  ],
+  "expected": [
+    {
+      "text": "Haxhiu",
+      "type": "PERSON"
+    },
+    {
+      "text": "CHF 21'600.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Hotel Urmiberg Brunnen",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Iris Gisler",
+      "type": "PERSON"
+    },
+    {
+      "text": "Gisler",
+      "type": "PERSON"
+    },
+    {
+      "text": "Valbona Haxhiu",
+      "type": "PERSON"
+    },
+    {
+      "text": "1. Februar 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Gasthaus Rütliblick",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Waldstätter Hotels AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "CHF 39'400.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Reto Zgraggen",
+      "type": "PERSON"
+    },
+    {
+      "text": "Syna Schwyz",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 18,
+        "end": 24,
+        "text": "Haxhiu",
+        "type": "PERSON"
+      },
+      {
+        "start": 131,
+        "end": 143,
+        "text": "CHF 21'600.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 252,
+        "end": 274,
+        "text": "Hotel Urmiberg Brunnen",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 294,
+        "end": 305,
+        "text": "Iris Gisler",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 18,
+        "end": 24,
+        "text": "Gisler",
+        "type": "PERSON"
+      },
+      {
+        "start": 31,
+        "end": 45,
+        "text": "Valbona Haxhiu",
+        "type": "PERSON"
+      },
+      {
+        "start": 84,
+        "end": 99,
+        "text": "1. Februar 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 164,
+        "end": 183,
+        "text": "Gasthaus Rütliblick",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 199,
+        "end": 220,
+        "text": "Waldstätter Hotels AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 262,
+        "end": 274,
+        "text": "CHF 39'400.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 399,
+        "end": 405,
+        "text": "Haxhiu",
+        "type": "PERSON"
+      },
+      {
+        "start": 472,
+        "end": 485,
+        "text": "Reto Zgraggen",
+        "type": "PERSON"
+      },
+      {
+        "start": 487,
+        "end": 498,
+        "text": "Syna Schwyz",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

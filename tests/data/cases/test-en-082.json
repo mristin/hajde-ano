@@ -1,0 +1,109 @@
+{
+  "name": "test-en-082",
+  "description": "E-mail of a Filipina household cleaner listing her unpaid extra hours with a family, English, Reinigung. Written by hand, all data is fictional.",
+  "documents": [
+    "Subject: question about my hours\n\nDear Mrs Zumstein,\n\nthank you for meeting me last week. As you asked, I write down my hours with the Rüegsegger family in Muri bei Bern. I work there Monday, Wednesday and Friday from 8 to 13, so 15 hours per week, CHF 27 per hour cash. Since 1 October 2024 Mr and Mrs Rüegsegger also ask me to stay until 15:00 on Fridays when they have guests, but they pay only CHF 50 extra, not the hours.\n\nThey also never registered me for social insurance, I think. The mother said it is not needed under 20 hours. Is that right?\n\nI am also cleaning for the Okoro-Bianchi family two hours each Tuesday, they pay correctly with payslip.\n\nKind regards,\nJhoanna Lacsamana-Ybañez\n079 344 81 57"
+  ],
+  "expected": [
+    {
+      "text": "Zumstein",
+      "type": "PERSON"
+    },
+    {
+      "text": "Rüegsegger",
+      "type": "FAMILY"
+    },
+    {
+      "text": "Muri bei Bern",
+      "type": "CITY"
+    },
+    {
+      "text": "CHF 27",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "1 October 2024",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 50",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Okoro-Bianchi",
+      "type": "FAMILY"
+    },
+    {
+      "text": "Jhoanna Lacsamana-Ybañez",
+      "type": "PERSON"
+    },
+    {
+      "text": "079 344 81 57",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 43,
+        "end": 51,
+        "text": "Zumstein",
+        "type": "PERSON"
+      },
+      {
+        "start": 135,
+        "end": 145,
+        "text": "Rüegsegger",
+        "type": "FAMILY"
+      },
+      {
+        "start": 156,
+        "end": 169,
+        "text": "Muri bei Bern",
+        "type": "CITY"
+      },
+      {
+        "start": 249,
+        "end": 255,
+        "text": "CHF 27",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 277,
+        "end": 291,
+        "text": "1 October 2024",
+        "type": "DATE"
+      },
+      {
+        "start": 303,
+        "end": 313,
+        "text": "Rüegsegger",
+        "type": "FAMILY"
+      },
+      {
+        "start": 398,
+        "end": 404,
+        "text": "CHF 50",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 581,
+        "end": 594,
+        "text": "Okoro-Bianchi",
+        "type": "FAMILY"
+      },
+      {
+        "start": 674,
+        "end": 698,
+        "text": "Jhoanna Lacsamana-Ybañez",
+        "type": "PERSON"
+      },
+      {
+        "start": 699,
+        "end": 712,
+        "text": "079 344 81 57",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

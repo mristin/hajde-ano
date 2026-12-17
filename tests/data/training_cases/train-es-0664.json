@@ -1,0 +1,123 @@
+{
+  "name": "train-es-0664",
+  "description": "Landlord blames tenant for mould and charges repainting, translated e-mail, tenancy, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Traducción del correo de la Sra. Monika Zurfluh, Pilatus Wohnbau AG, 3 de junio de 2025:\n\n«Estimado Sr. Ccori: Durante la inspección del 28.05.2025 constatamos moho en el dormitorio y en la cocina de su piso de la Gerliswilstrasse 66 en Emmenbrücke. Según nuestro pintor, la causa es que usted seca la ropa dentro del piso y no ventila lo suficiente. Por eso le facturamos los trabajos de pintura de CHF 1'250.–. Encontrará la factura n.º 2025-0617 adjunta, pagadera en 30 días.»\n\nComentario del Sr. Giancarlo Ccori Tito al traducir: no tenemos balcón ni sala de secado; el moho estaba ya cuando nos mudamos, está en el protocolo de entrega del 01.10.2022."
+  ],
+  "expected": [
+    {
+      "text": "Monika Zurfluh",
+      "type": "PERSON"
+    },
+    {
+      "text": "Pilatus Wohnbau AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "3 de junio de 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Ccori",
+      "type": "PERSON"
+    },
+    {
+      "text": "28.05.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Gerliswilstrasse 66",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "Emmenbrücke",
+      "type": "CITY"
+    },
+    {
+      "text": "CHF 1'250.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "2025-0617",
+      "type": "CUSTOMER_NUMBER"
+    },
+    {
+      "text": "Giancarlo Ccori Tito",
+      "type": "PERSON"
+    },
+    {
+      "text": "01.10.2022",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 33,
+        "end": 47,
+        "text": "Monika Zurfluh",
+        "type": "PERSON"
+      },
+      {
+        "start": 49,
+        "end": 67,
+        "text": "Pilatus Wohnbau AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 69,
+        "end": 87,
+        "text": "3 de junio de 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 104,
+        "end": 109,
+        "text": "Ccori",
+        "type": "PERSON"
+      },
+      {
+        "start": 137,
+        "end": 147,
+        "text": "28.05.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 214,
+        "end": 233,
+        "text": "Gerliswilstrasse 66",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 237,
+        "end": 248,
+        "text": "Emmenbrücke",
+        "type": "CITY"
+      },
+      {
+        "start": 400,
+        "end": 411,
+        "text": "CHF 1'250.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 439,
+        "end": 448,
+        "text": "2025-0617",
+        "type": "CUSTOMER_NUMBER"
+      },
+      {
+        "start": 500,
+        "end": 520,
+        "text": "Giancarlo Ccori Tito",
+        "type": "PERSON"
+      },
+      {
+        "start": 645,
+        "end": 655,
+        "text": "01.10.2022",
+        "type": "DATE"
+      }
+    ]
+  ]
+}

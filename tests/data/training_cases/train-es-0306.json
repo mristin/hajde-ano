@@ -1,0 +1,63 @@
+{
+  "name": "train-es-0306",
+  "description": "Short SMS from a cleaning lady in private households about missing payment, domestic work, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Hola Don Ignacio, soy Mirta de la limpieza. La familia Brunschwiler todavía no me pagó noviembre, son CHF 640. Usted me dijo que ellos pagan siempre el día 5. Me puede ayudar? Gracias. Mirta Gauto"
+  ],
+  "expected": [
+    {
+      "text": "Ignacio",
+      "type": "PERSON"
+    },
+    {
+      "text": "Mirta",
+      "type": "PERSON"
+    },
+    {
+      "text": "Brunschwiler",
+      "type": "FAMILY"
+    },
+    {
+      "text": "CHF 640",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Mirta Gauto",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 9,
+        "end": 16,
+        "text": "Ignacio",
+        "type": "PERSON"
+      },
+      {
+        "start": 22,
+        "end": 27,
+        "text": "Mirta",
+        "type": "PERSON"
+      },
+      {
+        "start": 55,
+        "end": 67,
+        "text": "Brunschwiler",
+        "type": "FAMILY"
+      },
+      {
+        "start": 102,
+        "end": 109,
+        "text": "CHF 640",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 185,
+        "end": 196,
+        "text": "Mirta Gauto",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

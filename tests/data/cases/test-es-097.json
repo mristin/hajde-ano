@@ -1,0 +1,109 @@
+{
+  "name": "test-es-097",
+  "description": "Employer reply about surcharge for cleaning after events, Reinigung, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "De: Event Clean Basel GmbH <info@eventclean-basel.ch>\nPara: Sra. Lucero Zambrano\nFecha: 15.10.2024\n\nEstimada Sra. Zambrano:\n\nRespecto a su pregunta: la limpieza después de los partidos en el estadio se paga a CHF 26.– por hora. Esta tarifa ya está aumentada y contiene el suplemento de noche. Por lo tanto la diferencia de CHF 312.– que usted reclama para el mes de septiembre no se debe.\n\nSi lo desea, puede venir a hablar con nuestro director, Sr. Reto Gysin-Brodbeck, el lunes 21 de octubre.\n\nSaludos cordiales\nEvent Clean Basel GmbH"
+  ],
+  "expected": [
+    {
+      "text": "Event Clean Basel GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "info@eventclean-basel.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "Lucero Zambrano",
+      "type": "PERSON"
+    },
+    {
+      "text": "15.10.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Zambrano",
+      "type": "PERSON"
+    },
+    {
+      "text": "CHF 26.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 312.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Reto Gysin-Brodbeck",
+      "type": "PERSON"
+    },
+    {
+      "text": "21 de octubre",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 4,
+        "end": 26,
+        "text": "Event Clean Basel GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 28,
+        "end": 52,
+        "text": "info@eventclean-basel.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 65,
+        "end": 80,
+        "text": "Lucero Zambrano",
+        "type": "PERSON"
+      },
+      {
+        "start": 88,
+        "end": 98,
+        "text": "15.10.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 114,
+        "end": 122,
+        "text": "Zambrano",
+        "type": "PERSON"
+      },
+      {
+        "start": 209,
+        "end": 217,
+        "text": "CHF 26.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 323,
+        "end": 332,
+        "text": "CHF 312.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 450,
+        "end": 469,
+        "text": "Reto Gysin-Brodbeck",
+        "type": "PERSON"
+      },
+      {
+        "start": 480,
+        "end": 493,
+        "text": "21 de octubre",
+        "type": "DATE"
+      },
+      {
+        "start": 514,
+        "end": 536,
+        "text": "Event Clean Basel GmbH",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

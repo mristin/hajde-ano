@@ -1,0 +1,106 @@
+{
+  "name": "train-g-032",
+  "description": "Employer's warning letter to a warehouse worker and his handwritten response in imperfect German, two documents, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "Verwarnung\n\nHerr Ahmet Yıldırım\nLagerist, Abteilung Retouren\n\nAm 8. Juli 2025 haben Sie während der Arbeitszeit in Halle B Ihr Mobiltelefon benutzt, obwohl dies gemäss Betriebsreglement verboten ist. Im Wiederholungsfall müssen Sie mit der Kündigung rechnen.\n\nPratteln, 10. Juli 2025\nSalina Retail Logistik AG\nCorinne Häring, Abteilungsleiterin",
+    "Sehr geehrte Frau Häring, ich habe telefon benutzt weil Kindergarten hat angerufen, mein Sohn ist krank gewesen. Ich habe vorher Kollege Gianluca gesagt. Das war 2 minuten. Ich finde verwarnung nicht korrekt. Freundliche gruss A. Yıldırım"
+  ],
+  "expected": [
+    {
+      "text": "Ahmet Yıldırım",
+      "type": "PERSON"
+    },
+    {
+      "text": "8. Juli 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Pratteln",
+      "type": "CITY"
+    },
+    {
+      "text": "10. Juli 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Salina Retail Logistik AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Corinne Häring",
+      "type": "PERSON"
+    },
+    {
+      "text": "Häring",
+      "type": "PERSON"
+    },
+    {
+      "text": "Gianluca",
+      "type": "PERSON"
+    },
+    {
+      "text": "A. Yıldırım",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 17,
+        "end": 31,
+        "text": "Ahmet Yıldırım",
+        "type": "PERSON"
+      },
+      {
+        "start": 65,
+        "end": 77,
+        "text": "8. Juli 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 260,
+        "end": 268,
+        "text": "Pratteln",
+        "type": "CITY"
+      },
+      {
+        "start": 270,
+        "end": 283,
+        "text": "10. Juli 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 284,
+        "end": 309,
+        "text": "Salina Retail Logistik AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 310,
+        "end": 324,
+        "text": "Corinne Häring",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 18,
+        "end": 24,
+        "text": "Häring",
+        "type": "PERSON"
+      },
+      {
+        "start": 137,
+        "end": 145,
+        "text": "Gianluca",
+        "type": "PERSON"
+      },
+      {
+        "start": 227,
+        "end": 238,
+        "text": "A. Yıldırım",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

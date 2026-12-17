@@ -1,0 +1,92 @@
+{
+  "name": "train-es-0627",
+  "description": "Cargo-bike courier with rented bike charged for repairs, e-mail exchange, Logistik, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "De: Valentina Sosa Irigoyen\nPara: Cargo Velo Kollektiv Bern\nFecha: 18.09.2025\n\nHola:\n\nMe han descontado CHF 380.– de mi última liquidación por la «reparación del freno hidráulico» de la bici de carga n.º 14. La bici ya frenaba mal cuando me la dieron, lo avisé por el chat el 02.09.2025 y nadie hizo nada. Además nunca firmé que yo pagaba las reparaciones. Pido que me devuelvan el dinero.\n\nValentina",
+    "Hola Valentina,\nsegún tu contrato de colaboración como mensajera autónoma, el mantenimiento corre a tu cargo. No vamos a devolver nada.\nSaludos, Silvan Imfeld (coordinación)"
+  ],
+  "expected": [
+    {
+      "text": "Valentina Sosa Irigoyen",
+      "type": "PERSON"
+    },
+    {
+      "text": "Cargo Velo Kollektiv Bern",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "18.09.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 380.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "02.09.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Valentina",
+      "type": "PERSON"
+    },
+    {
+      "text": "Silvan Imfeld",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 4,
+        "end": 27,
+        "text": "Valentina Sosa Irigoyen",
+        "type": "PERSON"
+      },
+      {
+        "start": 34,
+        "end": 59,
+        "text": "Cargo Velo Kollektiv Bern",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 67,
+        "end": 77,
+        "text": "18.09.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 104,
+        "end": 113,
+        "text": "CHF 380.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 276,
+        "end": 286,
+        "text": "02.09.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 391,
+        "end": 400,
+        "text": "Valentina",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 5,
+        "end": 14,
+        "text": "Valentina",
+        "type": "PERSON"
+      },
+      {
+        "start": 145,
+        "end": 158,
+        "text": "Silvan Imfeld",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

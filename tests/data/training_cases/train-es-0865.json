@@ -1,0 +1,97 @@
+{
+  "name": "train-es-0865",
+  "description": "Short chat between two apple pickers about a missing payment, agriculture, Spanish with spelling mistakes. Written by hand, all data is fictional.",
+  "documents": [
+    "yuli: oye ya te pagaron lo de las manzanas??\nfredy: no nada, la señora Wüthrich dice q el banco tarda\nyuli: mentira, a mi me dijo lo mismo y ya es 15 de octubre\nfredy: son 2300 franco cada uno no es poco\nyuli: vamos el lunes a la Unia de Thun juntos\nfredy: dale"
+  ],
+  "expected": [
+    {
+      "text": "yuli",
+      "type": "PERSON"
+    },
+    {
+      "text": "fredy",
+      "type": "PERSON"
+    },
+    {
+      "text": "Wüthrich",
+      "type": "PERSON"
+    },
+    {
+      "text": "15 de octubre",
+      "type": "DATE"
+    },
+    {
+      "text": "2300 franco",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Unia de Thun",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 4,
+        "text": "yuli",
+        "type": "PERSON"
+      },
+      {
+        "start": 45,
+        "end": 50,
+        "text": "fredy",
+        "type": "PERSON"
+      },
+      {
+        "start": 71,
+        "end": 79,
+        "text": "Wüthrich",
+        "type": "PERSON"
+      },
+      {
+        "start": 102,
+        "end": 106,
+        "text": "yuli",
+        "type": "PERSON"
+      },
+      {
+        "start": 147,
+        "end": 160,
+        "text": "15 de octubre",
+        "type": "DATE"
+      },
+      {
+        "start": 161,
+        "end": 166,
+        "text": "fredy",
+        "type": "PERSON"
+      },
+      {
+        "start": 172,
+        "end": 183,
+        "text": "2300 franco",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 204,
+        "end": 208,
+        "text": "yuli",
+        "type": "PERSON"
+      },
+      {
+        "start": 230,
+        "end": 242,
+        "text": "Unia de Thun",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 250,
+        "end": 255,
+        "text": "fredy",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

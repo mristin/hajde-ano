@@ -1,0 +1,229 @@
+{
+  "name": "train-f-024",
+  "description": "Disputed payslip of catering employee with unexplained deductions, Schlieren, Gastro. Written by hand, all data is fictional.",
+  "documents": [
+    "LOHNABRECHNUNG September 2025\nGourmet-Box Eventcatering AG, Rütistrasse 31, 8952 Schlieren\n\nMitarbeiterin: Goretti Nshimiyimana       Personal-Nr.: GB-00417\nAHV-Nr.: 756.2208.4519.63                    Eintritt: 01.06.2024\nFunktion: Mitarbeiterin Bankett, Stundenlohn\n\nStunden 138.5 à CHF 23.80                 CHF 3'296.30\nFerienentschädigung 10.64 %               CHF 350.73\nBruttolohn                                CHF 3'647.03\nAHV/IV/EO/ALV                             CHF 235.24\nNBU                                       CHF 45.95\nAbzug Uniform                             CHF 180.00\nAbzug «Fehlbestand Bankett 12.09.»        CHF 420.00\nNettolohn                                 CHF 2'765.84\n\nAuszahlung auf CH52 0070 0110 0058 3920 7 am 30.09.2025\n\nHandschriftlich von Frau Nshimiyimana: «Fehlbestand? Ich war am 12.09. gar nicht eingeteilt! Uniform schon im Juni bezahlt.»"
+  ],
+  "expected": [
+    {
+      "text": "Gourmet-Box Eventcatering AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Rütistrasse 31",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "8952",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Schlieren",
+      "type": "CITY"
+    },
+    {
+      "text": "Goretti Nshimiyimana",
+      "type": "PERSON"
+    },
+    {
+      "text": "GB-00417",
+      "type": "CUSTOMER_NUMBER"
+    },
+    {
+      "text": "756.2208.4519.63",
+      "type": "SOCIAL_SECURITY_NUMBER"
+    },
+    {
+      "text": "01.06.2024",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 23.80",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 3'296.30",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 350.73",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 3'647.03",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 235.24",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 45.95",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 180.00",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "12.09.",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 420.00",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 2'765.84",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CH52 0070 0110 0058 3920 7",
+      "type": "IBAN"
+    },
+    {
+      "text": "30.09.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Nshimiyimana",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 30,
+        "end": 58,
+        "text": "Gourmet-Box Eventcatering AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 60,
+        "end": 74,
+        "text": "Rütistrasse 31",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 76,
+        "end": 80,
+        "text": "8952",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 81,
+        "end": 90,
+        "text": "Schlieren",
+        "type": "CITY"
+      },
+      {
+        "start": 107,
+        "end": 127,
+        "text": "Goretti Nshimiyimana",
+        "type": "PERSON"
+      },
+      {
+        "start": 148,
+        "end": 156,
+        "text": "GB-00417",
+        "type": "CUSTOMER_NUMBER"
+      },
+      {
+        "start": 166,
+        "end": 182,
+        "text": "756.2208.4519.63",
+        "type": "SOCIAL_SECURITY_NUMBER"
+      },
+      {
+        "start": 212,
+        "end": 222,
+        "text": "01.06.2024",
+        "type": "DATE"
+      },
+      {
+        "start": 285,
+        "end": 294,
+        "text": "CHF 23.80",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 311,
+        "end": 323,
+        "text": "CHF 3'296.30",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 366,
+        "end": 376,
+        "text": "CHF 350.73",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 419,
+        "end": 431,
+        "text": "CHF 3'647.03",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 474,
+        "end": 484,
+        "text": "CHF 235.24",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 527,
+        "end": 536,
+        "text": "CHF 45.95",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 579,
+        "end": 589,
+        "text": "CHF 180.00",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 617,
+        "end": 623,
+        "text": "12.09.",
+        "type": "DATE"
+      },
+      {
+        "start": 632,
+        "end": 642,
+        "text": "CHF 420.00",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 685,
+        "end": 697,
+        "text": "CHF 2'765.84",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 714,
+        "end": 740,
+        "text": "CH52 0070 0110 0058 3920 7",
+        "type": "IBAN"
+      },
+      {
+        "start": 744,
+        "end": 754,
+        "text": "30.09.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 781,
+        "end": 793,
+        "text": "Nshimiyimana",
+        "type": "PERSON"
+      },
+      {
+        "start": 820,
+        "end": 826,
+        "text": "12.09.",
+        "type": "DATE"
+      }
+    ]
+  ]
+}

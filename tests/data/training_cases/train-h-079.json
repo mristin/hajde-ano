@@ -1,0 +1,107 @@
+{
+  "name": "train-h-079",
+  "description": "Bilingual chat in a hotel housekeeping team group in Biel, schedule and sick colleague, German and French. Written by hand, all data is fictional.",
+  "documents": [
+    "Gruppe «Housekeeping Hotel Strandboden»\n\nVéronique Guenat (Gouvernante): Bonjour à toutes / Guten Morgen. Heute 64 Abreisen, wir sind nur 5. Teodora ist krank.\nTeodora: sorry, j'ai 39 de fièvre, certificat suit\nJoy Cabrera: ok ich mache 3. Stock\nVéronique Guenat: Merci Joy. Herr Lüthi sagt Überstunden werden ausbezahlt, nicht kompensiert.\nSaranya: c'est écrit où ça? la dernière fois rien sur la fiche\nVéronique Guenat: je demande à la direction, promis\nSaranya: 👍"
+  ],
+  "expected": [
+    {
+      "text": "Hotel Strandboden",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Véronique Guenat",
+      "type": "PERSON"
+    },
+    {
+      "text": "Teodora",
+      "type": "PERSON"
+    },
+    {
+      "text": "Joy Cabrera",
+      "type": "PERSON"
+    },
+    {
+      "text": "Joy",
+      "type": "PERSON"
+    },
+    {
+      "text": "Lüthi",
+      "type": "PERSON"
+    },
+    {
+      "text": "Saranya",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 21,
+        "end": 38,
+        "text": "Hotel Strandboden",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 41,
+        "end": 57,
+        "text": "Véronique Guenat",
+        "type": "PERSON"
+      },
+      {
+        "start": 141,
+        "end": 148,
+        "text": "Teodora",
+        "type": "PERSON"
+      },
+      {
+        "start": 160,
+        "end": 167,
+        "text": "Teodora",
+        "type": "PERSON"
+      },
+      {
+        "start": 211,
+        "end": 222,
+        "text": "Joy Cabrera",
+        "type": "PERSON"
+      },
+      {
+        "start": 246,
+        "end": 262,
+        "text": "Véronique Guenat",
+        "type": "PERSON"
+      },
+      {
+        "start": 270,
+        "end": 273,
+        "text": "Joy",
+        "type": "PERSON"
+      },
+      {
+        "start": 280,
+        "end": 285,
+        "text": "Lüthi",
+        "type": "PERSON"
+      },
+      {
+        "start": 341,
+        "end": 348,
+        "text": "Saranya",
+        "type": "PERSON"
+      },
+      {
+        "start": 404,
+        "end": 420,
+        "text": "Véronique Guenat",
+        "type": "PERSON"
+      },
+      {
+        "start": 456,
+        "end": 463,
+        "text": "Saranya",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

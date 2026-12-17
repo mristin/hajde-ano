@@ -1,0 +1,93 @@
+{
+  "name": "train-en-0202",
+  "description": "WhatsApp from cleaner with back pain asking about sick pay, Reinigung, English chat. Written by hand, all data is fictional.",
+  "documents": [
+    "[08:12] Marisol: hi Ms Brändli its Marisol from the cleaning, my back is very bad since saturday, doctor say 2 weeks no work. boss at Sprinklo say if i am sick more than 3 days they dont pay because i am hourly. is this true??\n[08:40] Ms Brändli: Hi Marisol, no, that's not correct. After 3 months of work you have a right to sick pay also on an hourly wage. Please send me the doctor's certificate and your contract. When did you start at Sprinklo Facility Services?\n[08:43] Marisol: 1 february this year\n[08:44] Marisol: certificate i send photo now"
+  ],
+  "expected": [
+    {
+      "text": "Marisol",
+      "type": "PERSON"
+    },
+    {
+      "text": "Brändli",
+      "type": "PERSON"
+    },
+    {
+      "text": "Sprinklo",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Sprinklo Facility Services",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "1 february",
+      "type": "DATE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 8,
+        "end": 15,
+        "text": "Marisol",
+        "type": "PERSON"
+      },
+      {
+        "start": 23,
+        "end": 30,
+        "text": "Brändli",
+        "type": "PERSON"
+      },
+      {
+        "start": 35,
+        "end": 42,
+        "text": "Marisol",
+        "type": "PERSON"
+      },
+      {
+        "start": 134,
+        "end": 142,
+        "text": "Sprinklo",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 238,
+        "end": 245,
+        "text": "Brändli",
+        "type": "PERSON"
+      },
+      {
+        "start": 250,
+        "end": 257,
+        "text": "Marisol",
+        "type": "PERSON"
+      },
+      {
+        "start": 440,
+        "end": 466,
+        "text": "Sprinklo Facility Services",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 476,
+        "end": 483,
+        "text": "Marisol",
+        "type": "PERSON"
+      },
+      {
+        "start": 485,
+        "end": 495,
+        "text": "1 february",
+        "type": "DATE"
+      },
+      {
+        "start": 514,
+        "end": 521,
+        "text": "Marisol",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,133 @@
+{
+  "name": "train-c-165",
+  "description": "Temp warehouse worker told to declare a work accident as a sports injury, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "Sehr geehrte Damen und Herren\n\nIch schreibe für meinen Vater Petro Hlushko, er spricht noch wenig Deutsch. Wir kommen aus der Ukraine und wohnen in Ingenbohl. Mein Vater arbeitet über die Personalpool Innerschweiz GmbH im Lager der Waldstätter Lagerservice AG in Brunnen.\nAm 22. Januar 2026 hat er sich beim Abladen von Paletten am Rücken verletzt und war danach zwei Wochen krankgeschrieben. Der Vorarbeiter, Herr Niederöst, hat ihm gesagt, er solle dem Arzt sagen, es sei beim Sport passiert. Jetzt bekommt mein Vater kein Taggeld, und die Agentur sagt, eine Unfallmeldung sei «nicht nötig». Versichert ist er über die Agentur bei der Suva, Personalnummer 40-1187.\nKönnen Sie uns helfen? Sie erreichen mich unter sofiia.hlushko@example.com.\n\nFreundliche Grüsse\nSofiia Hlushko"
+  ],
+  "expected": [
+    {
+      "text": "Petro Hlushko",
+      "type": "PERSON"
+    },
+    {
+      "text": "Ukraine",
+      "type": "COUNTRY"
+    },
+    {
+      "text": "Ingenbohl",
+      "type": "CITY"
+    },
+    {
+      "text": "Personalpool Innerschweiz GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Waldstätter Lagerservice AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Brunnen",
+      "type": "CITY"
+    },
+    {
+      "text": "22. Januar 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Niederöst",
+      "type": "PERSON"
+    },
+    {
+      "text": "Suva",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "40-1187",
+      "type": "CUSTOMER_NUMBER"
+    },
+    {
+      "text": "sofiia.hlushko@example.com",
+      "type": "EMAIL"
+    },
+    {
+      "text": "Sofiia Hlushko",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 61,
+        "end": 74,
+        "text": "Petro Hlushko",
+        "type": "PERSON"
+      },
+      {
+        "start": 126,
+        "end": 133,
+        "text": "Ukraine",
+        "type": "COUNTRY"
+      },
+      {
+        "start": 148,
+        "end": 157,
+        "text": "Ingenbohl",
+        "type": "CITY"
+      },
+      {
+        "start": 188,
+        "end": 218,
+        "text": "Personalpool Innerschweiz GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 232,
+        "end": 259,
+        "text": "Waldstätter Lagerservice AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 263,
+        "end": 270,
+        "text": "Brunnen",
+        "type": "CITY"
+      },
+      {
+        "start": 275,
+        "end": 290,
+        "text": "22. Januar 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 415,
+        "end": 424,
+        "text": "Niederöst",
+        "type": "PERSON"
+      },
+      {
+        "start": 637,
+        "end": 641,
+        "text": "Suva",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 658,
+        "end": 665,
+        "text": "40-1187",
+        "type": "CUSTOMER_NUMBER"
+      },
+      {
+        "start": 715,
+        "end": 741,
+        "text": "sofiia.hlushko@example.com",
+        "type": "EMAIL"
+      },
+      {
+        "start": 763,
+        "end": 777,
+        "text": "Sofiia Hlushko",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

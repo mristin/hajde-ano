@@ -1,0 +1,148 @@
+{
+  "name": "test-en-064",
+  "description": "Employer reply refusing holiday pay supplement for hourly cleaner, two documents, English, Reinigung. Written by hand, all data is fictional.",
+  "documents": [
+    "Dear Sir or Madam\n\nI am writing on behalf of my colleague Ms Mariela Condori Yupanqui, who has been cleaning for you at the Bürozentrum Wiesental since 2022 on an hourly basis. Her payslips show CHF 22.40 per hour but no holiday supplement of 8.33 %. Please pay the missing amount for the last five years.\n\nRegards\nDavid Okonkwo-Brunner, Unia volunteer\nSt. Gallen, 7 November 2024",
+    "Dear Mr Okonkwo-Brunner\n\nThe holiday pay is included in the hourly wage of CHF 22.40, as is customary in our company. We therefore reject the claim.\n\nBest regards\nPatrizia Hollenstein\nHR, Saubermax Ostschweiz AG, Fürstenlandstrasse 52, 9014 St. Gallen"
+  ],
+  "expected": [
+    {
+      "text": "Mariela Condori Yupanqui",
+      "type": "PERSON"
+    },
+    {
+      "text": "Bürozentrum Wiesental",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "CHF 22.40",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "David Okonkwo-Brunner",
+      "type": "PERSON"
+    },
+    {
+      "text": "Unia",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "St. Gallen",
+      "type": "CITY"
+    },
+    {
+      "text": "7 November 2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Okonkwo-Brunner",
+      "type": "PERSON"
+    },
+    {
+      "text": "Patrizia Hollenstein",
+      "type": "PERSON"
+    },
+    {
+      "text": "Saubermax Ostschweiz AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Fürstenlandstrasse 52",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "9014",
+      "type": "POSTAL_CODE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 61,
+        "end": 85,
+        "text": "Mariela Condori Yupanqui",
+        "type": "PERSON"
+      },
+      {
+        "start": 124,
+        "end": 145,
+        "text": "Bürozentrum Wiesental",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 195,
+        "end": 204,
+        "text": "CHF 22.40",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 315,
+        "end": 336,
+        "text": "David Okonkwo-Brunner",
+        "type": "PERSON"
+      },
+      {
+        "start": 338,
+        "end": 342,
+        "text": "Unia",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 353,
+        "end": 363,
+        "text": "St. Gallen",
+        "type": "CITY"
+      },
+      {
+        "start": 365,
+        "end": 380,
+        "text": "7 November 2024",
+        "type": "DATE"
+      }
+    ],
+    [
+      {
+        "start": 8,
+        "end": 23,
+        "text": "Okonkwo-Brunner",
+        "type": "PERSON"
+      },
+      {
+        "start": 75,
+        "end": 84,
+        "text": "CHF 22.40",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 163,
+        "end": 183,
+        "text": "Patrizia Hollenstein",
+        "type": "PERSON"
+      },
+      {
+        "start": 188,
+        "end": 211,
+        "text": "Saubermax Ostschweiz AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 213,
+        "end": 234,
+        "text": "Fürstenlandstrasse 52",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 236,
+        "end": 240,
+        "text": "9014",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 241,
+        "end": 251,
+        "text": "St. Gallen",
+        "type": "CITY"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,179 @@
+{
+  "name": "test-a-111",
+  "description": "Hotel housekeeper of a subcontractor paid per room below the minimum wage, lodged in a sublet staff room, Reinigung. Written by hand, all data is fictional.",
+  "documents": [
+    "Beratungsnotiz 21.04.2026\n\nFrau Nadia Benkirane, marokkanische Staatsangehörige (Ausweis B), reinigt Zimmer im Hotel Thurpark in Frauenfeld. Angestellt ist sie nicht beim Hotel, sondern bei der Roomshine Housekeeping GmbH mit Sitz in Winterthur.\n\n– Bezahlt wird pro Zimmer: CHF 6.50 für ein Bleibe-Zimmer, CHF 9.– für ein Abreisezimmer. An normalen Tagen schafft sie 14 bis 16 Zimmer in sieben bis acht Stunden; das liegt klar unter dem Mindestlohn.\n– Sie wohnt in einem Zimmer, das die Roomshine im Personalhaus des Hotels an der Thundorferstrasse 30, 8500 Frauenfeld, zumietet. Abzug: CHF 520 pro Monat.\n– Seit sie die Objektleiterin, Frau Mirjana Kovačević, am 10.04.2026 nach einem Stundenlohn gefragt hat, teilt man ihr fast nur noch Bleibe-Zimmer zu.\n\nVorgehen: Frau Benkirane schreibt ab sofort Beginn, Ende und Anzahl Zimmer auf. Meldung an die paritätische Kommission prüfen. Untermiete: Kopie einer Vereinbarung verlangen."
+  ],
+  "expected": [
+    {
+      "text": "21.04.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Nadia Benkirane",
+      "type": "PERSON"
+    },
+    {
+      "text": "marokkanische",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Hotel Thurpark",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Frauenfeld",
+      "type": "CITY"
+    },
+    {
+      "text": "Roomshine Housekeeping GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Winterthur",
+      "type": "CITY"
+    },
+    {
+      "text": "CHF 6.50",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 9.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Roomshine",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Thundorferstrasse 30",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "8500",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "CHF 520",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Mirjana Kovačević",
+      "type": "PERSON"
+    },
+    {
+      "text": "10.04.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Benkirane",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 15,
+        "end": 25,
+        "text": "21.04.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 32,
+        "end": 47,
+        "text": "Nadia Benkirane",
+        "type": "PERSON"
+      },
+      {
+        "start": 49,
+        "end": 62,
+        "text": "marokkanische",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 111,
+        "end": 125,
+        "text": "Hotel Thurpark",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 129,
+        "end": 139,
+        "text": "Frauenfeld",
+        "type": "CITY"
+      },
+      {
+        "start": 194,
+        "end": 221,
+        "text": "Roomshine Housekeeping GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 234,
+        "end": 244,
+        "text": "Winterthur",
+        "type": "CITY"
+      },
+      {
+        "start": 274,
+        "end": 282,
+        "text": "CHF 6.50",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 306,
+        "end": 313,
+        "text": "CHF 9.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 487,
+        "end": 496,
+        "text": "Roomshine",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 531,
+        "end": 551,
+        "text": "Thundorferstrasse 30",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 553,
+        "end": 557,
+        "text": "8500",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 558,
+        "end": 568,
+        "text": "Frauenfeld",
+        "type": "CITY"
+      },
+      {
+        "start": 587,
+        "end": 594,
+        "text": "CHF 520",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 642,
+        "end": 659,
+        "text": "Mirjana Kovačević",
+        "type": "PERSON"
+      },
+      {
+        "start": 664,
+        "end": 674,
+        "text": "10.04.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 773,
+        "end": 782,
+        "text": "Benkirane",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

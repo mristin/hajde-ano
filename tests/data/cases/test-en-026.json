@@ -1,0 +1,113 @@
+{
+  "name": "test-en-026",
+  "description": "Counsellor e-mail to a British chef de partie about a non-compete clause and unpaid last month, Gastro, English. Written by hand, all data is fictional.",
+  "documents": [
+    "Dear Oliver,\n\nThanks for sending the contract. Two points:\n\n1. The non-compete clause (no work in any restaurant within 20 km of Zug for 12 months) is very likely not enforceable for a chef de partie, since you had no access to client lists or trade secrets. You can accept the offer from Brasserie Zugerberg.\n\n2. Your last salary of CHF 5,050 for November is due. Restaurant Kolinplatz 7 GmbH cannot withhold it because of the clause. If nothing arrives by 20 December 2024, we will send a formal reminder to Mr Thomas Iten.\n\nBest regards,\nSabrina Kündig-Okeke\nGastro Rechtsberatung Zug, +41 41 711 28 90"
+  ],
+  "expected": [
+    {
+      "text": "Oliver",
+      "type": "PERSON"
+    },
+    {
+      "text": "Zug",
+      "type": "CITY"
+    },
+    {
+      "text": "Brasserie Zugerberg",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "CHF 5,050",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Restaurant Kolinplatz 7 GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "20 December 2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Thomas Iten",
+      "type": "PERSON"
+    },
+    {
+      "text": "Sabrina Kündig-Okeke",
+      "type": "PERSON"
+    },
+    {
+      "text": "Gastro Rechtsberatung Zug",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "+41 41 711 28 90",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 5,
+        "end": 11,
+        "text": "Oliver",
+        "type": "PERSON"
+      },
+      {
+        "start": 129,
+        "end": 132,
+        "text": "Zug",
+        "type": "CITY"
+      },
+      {
+        "start": 289,
+        "end": 308,
+        "text": "Brasserie Zugerberg",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 334,
+        "end": 343,
+        "text": "CHF 5,050",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 365,
+        "end": 393,
+        "text": "Restaurant Kolinplatz 7 GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 458,
+        "end": 474,
+        "text": "20 December 2024",
+        "type": "DATE"
+      },
+      {
+        "start": 513,
+        "end": 524,
+        "text": "Thomas Iten",
+        "type": "PERSON"
+      },
+      {
+        "start": 541,
+        "end": 561,
+        "text": "Sabrina Kündig-Okeke",
+        "type": "PERSON"
+      },
+      {
+        "start": 562,
+        "end": 587,
+        "text": "Gastro Rechtsberatung Zug",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 589,
+        "end": 605,
+        "text": "+41 41 711 28 90",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

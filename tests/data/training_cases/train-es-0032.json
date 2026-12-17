@@ -1,0 +1,43 @@
+{
+  "name": "train-es-0032",
+  "description": "Very short chat message about a staff room key withheld, Gastro, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "mili: la señora Brunner me cambio la cerradura del cuarto del personal y mis cosas siguen adentro!!! q hago?? estoy en la estacion de Interlaken"
+  ],
+  "expected": [
+    {
+      "text": "mili",
+      "type": "PERSON"
+    },
+    {
+      "text": "Brunner",
+      "type": "PERSON"
+    },
+    {
+      "text": "Interlaken",
+      "type": "CITY"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 4,
+        "text": "mili",
+        "type": "PERSON"
+      },
+      {
+        "start": 16,
+        "end": 23,
+        "text": "Brunner",
+        "type": "PERSON"
+      },
+      {
+        "start": 134,
+        "end": 144,
+        "text": "Interlaken",
+        "type": "CITY"
+      }
+    ]
+  ]
+}

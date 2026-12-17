@@ -1,0 +1,43 @@
+{
+  "name": "train-a-036",
+  "description": "Phone costs deducted from courier's salary, short note, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "Pratheepan Yogarajah (Kurier, Kuriertempo Zürich GmbH) zeigt Abrechnung Oktober: «Handy-Pauschale» Fr. 65.– abgezogen, obwohl er sein privates Natel für die Firmen-App nutzen muss. Gehört umgekehrt: Arbeitgeber muss Spesen ersetzen."
+  ],
+  "expected": [
+    {
+      "text": "Pratheepan Yogarajah",
+      "type": "PERSON"
+    },
+    {
+      "text": "Kuriertempo Zürich GmbH",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Fr. 65.–",
+      "type": "AMOUNT"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 20,
+        "text": "Pratheepan Yogarajah",
+        "type": "PERSON"
+      },
+      {
+        "start": 30,
+        "end": 53,
+        "text": "Kuriertempo Zürich GmbH",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 99,
+        "end": 107,
+        "text": "Fr. 65.–",
+        "type": "AMOUNT"
+      }
+    ]
+  ]
+}

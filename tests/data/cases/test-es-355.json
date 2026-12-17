@@ -1,0 +1,149 @@
+{
+  "name": "test-es-355",
+  "description": "Couple working as seasonal staff in mountain hotel, family room deduction, Spanish file note, mountain hotel. Written by hand, all data is fictional.",
+  "documents": [
+    "Nota de expediente – SIT Ginebra, antena Martigny\nFecha: 12.02.2025\n\nSe presentan los esposos Villarroel, bolivianos, ambos con permiso B. Él trabaja en la cocina y ella en la lavandería del Hôtel Le Grand Combin en Verbier, gestionado por Combin Hospitality SA. Desde la temporada pasada viven con su hija de 4 años en una habitación doble del edificio del personal.\n\nA cada uno le descuentan CHF 690.– por alojamiento, en total CHF 1'380.– por una sola habitación. La directora de recursos humanos, Sra. Ophélie Bruchez, les dijo que «es el precio por persona».\n\nAcuerdo: carta a la empresa reclamando que el alojamiento se descuente solo una vez. Los Villarroel temen perder el puesto para la próxima temporada; se les explica la protección contra el despido abusivo.\n\nContacto: villarroel.familia@gmx.ch"
+  ],
+  "expected": [
+    {
+      "text": "SIT",
+      "type": "ORG_ABBREVIATION"
+    },
+    {
+      "text": "Ginebra",
+      "type": "CITY"
+    },
+    {
+      "text": "Martigny",
+      "type": "CITY"
+    },
+    {
+      "text": "12.02.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Villarroel",
+      "type": "FAMILY"
+    },
+    {
+      "text": "bolivianos",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Hôtel Le Grand Combin",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Verbier",
+      "type": "CITY"
+    },
+    {
+      "text": "Combin Hospitality SA",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "CHF 690.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 1'380.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Ophélie Bruchez",
+      "type": "PERSON"
+    },
+    {
+      "text": "villarroel.familia@gmx.ch",
+      "type": "EMAIL"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 21,
+        "end": 24,
+        "text": "SIT",
+        "type": "ORG_ABBREVIATION"
+      },
+      {
+        "start": 25,
+        "end": 32,
+        "text": "Ginebra",
+        "type": "CITY"
+      },
+      {
+        "start": 41,
+        "end": 49,
+        "text": "Martigny",
+        "type": "CITY"
+      },
+      {
+        "start": 57,
+        "end": 67,
+        "text": "12.02.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 94,
+        "end": 104,
+        "text": "Villarroel",
+        "type": "FAMILY"
+      },
+      {
+        "start": 106,
+        "end": 116,
+        "text": "bolivianos",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 191,
+        "end": 212,
+        "text": "Hôtel Le Grand Combin",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 216,
+        "end": 223,
+        "text": "Verbier",
+        "type": "CITY"
+      },
+      {
+        "start": 240,
+        "end": 261,
+        "text": "Combin Hospitality SA",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 394,
+        "end": 403,
+        "text": "CHF 690.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 430,
+        "end": 441,
+        "text": "CHF 1'380.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 506,
+        "end": 521,
+        "text": "Ophélie Bruchez",
+        "type": "PERSON"
+      },
+      {
+        "start": 654,
+        "end": 664,
+        "text": "Villarroel",
+        "type": "FAMILY"
+      },
+      {
+        "start": 782,
+        "end": 807,
+        "text": "villarroel.familia@gmx.ch",
+        "type": "EMAIL"
+      }
+    ]
+  ]
+}

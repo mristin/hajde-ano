@@ -1,0 +1,53 @@
+{
+  "name": "train-g-046",
+  "description": "Short employer SMS dismissing a parcel courier without notice. Written by hand, all data is fictional.",
+  "documents": [
+    "Hallo Bogdan. Ab morge bruuchsch nüm cho, Tour wird neu vergeh. Schlüssel vom Bus bitte bis Fritig im Depot Oberwil abgeh. Gruess Stefan / Leimentaler Paketdienst"
+  ],
+  "expected": [
+    {
+      "text": "Bogdan",
+      "type": "PERSON"
+    },
+    {
+      "text": "Oberwil",
+      "type": "CITY"
+    },
+    {
+      "text": "Stefan",
+      "type": "PERSON"
+    },
+    {
+      "text": "Leimentaler Paketdienst",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 6,
+        "end": 12,
+        "text": "Bogdan",
+        "type": "PERSON"
+      },
+      {
+        "start": 108,
+        "end": 115,
+        "text": "Oberwil",
+        "type": "CITY"
+      },
+      {
+        "start": 130,
+        "end": 136,
+        "text": "Stefan",
+        "type": "PERSON"
+      },
+      {
+        "start": 139,
+        "end": 162,
+        "text": "Leimentaler Paketdienst",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

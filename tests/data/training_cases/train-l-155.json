@@ -1,0 +1,33 @@
+{
+  "name": "train-l-155",
+  "description": "Short SMS from household help cancelled without notice. Written by hand, all data is fictional.",
+  "documents": [
+    "Frau Gutknecht hat heute gesagt ich muss nicht mehr kommen, ab sofort. Sie zahlt nur bis gestern. 6 Jahre ich putze bei ihr!! Was kann ich machen? Gruss Sevdije"
+  ],
+  "expected": [
+    {
+      "text": "Gutknecht",
+      "type": "PERSON"
+    },
+    {
+      "text": "Sevdije",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 5,
+        "end": 14,
+        "text": "Gutknecht",
+        "type": "PERSON"
+      },
+      {
+        "start": 153,
+        "end": 160,
+        "text": "Sevdije",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

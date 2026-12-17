@@ -1,0 +1,163 @@
+{
+  "name": "train-j-045",
+  "description": "E-mail in imperfect German from a driver about a partially paid settlement, Logistik. Written by hand, all data is fictional.",
+  "documents": [
+    "Von: radu.ciobanu88@yahoo.com\nAn: rechtsberatung@syna.ch\nDatum: 03.03.2026\nBetreff: Vergleich geld nicht komplett\n\nGuten tag Herr Wenger\n\nIch habe heute auf mein Konto bei PostFinance nur 2'000 Franken bekommen von Firma Alpentrans Gotthard AG. Im Vergleich beim Gericht in Altdorf am 9. Februar steht 3'500 Franken bis 28. Februar. Wo ist rest 1'500? Ich habe angerufen, die Frau im Büro sagt Chef ist in Rumänien bis Ende März.\n\nWas kann ich machen? Meine IBAN ist CH05 0900 0000 1547 2283 6 falls Sie brauchen.\n\nDanke\nRadu Ciobanu\n079 371 26 44"
+  ],
+  "expected": [
+    {
+      "text": "radu.ciobanu88@yahoo.com",
+      "type": "EMAIL"
+    },
+    {
+      "text": "rechtsberatung@syna.ch",
+      "type": "EMAIL"
+    },
+    {
+      "text": "03.03.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Wenger",
+      "type": "PERSON"
+    },
+    {
+      "text": "PostFinance",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "2'000 Franken",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Alpentrans Gotthard AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Altdorf",
+      "type": "CITY"
+    },
+    {
+      "text": "9. Februar",
+      "type": "DATE"
+    },
+    {
+      "text": "3'500 Franken",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "28. Februar",
+      "type": "DATE"
+    },
+    {
+      "text": "Rumänien",
+      "type": "COUNTRY"
+    },
+    {
+      "text": "CH05 0900 0000 1547 2283 6",
+      "type": "IBAN"
+    },
+    {
+      "text": "Radu Ciobanu",
+      "type": "PERSON"
+    },
+    {
+      "text": "079 371 26 44",
+      "type": "PHONE"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 5,
+        "end": 29,
+        "text": "radu.ciobanu88@yahoo.com",
+        "type": "EMAIL"
+      },
+      {
+        "start": 34,
+        "end": 56,
+        "text": "rechtsberatung@syna.ch",
+        "type": "EMAIL"
+      },
+      {
+        "start": 64,
+        "end": 74,
+        "text": "03.03.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 130,
+        "end": 136,
+        "text": "Wenger",
+        "type": "PERSON"
+      },
+      {
+        "start": 172,
+        "end": 183,
+        "text": "PostFinance",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 188,
+        "end": 201,
+        "text": "2'000 Franken",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 221,
+        "end": 243,
+        "text": "Alpentrans Gotthard AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 274,
+        "end": 281,
+        "text": "Altdorf",
+        "type": "CITY"
+      },
+      {
+        "start": 285,
+        "end": 295,
+        "text": "9. Februar",
+        "type": "DATE"
+      },
+      {
+        "start": 302,
+        "end": 315,
+        "text": "3'500 Franken",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 320,
+        "end": 331,
+        "text": "28. Februar",
+        "type": "DATE"
+      },
+      {
+        "start": 406,
+        "end": 414,
+        "text": "Rumänien",
+        "type": "COUNTRY"
+      },
+      {
+        "start": 467,
+        "end": 493,
+        "text": "CH05 0900 0000 1547 2283 6",
+        "type": "IBAN"
+      },
+      {
+        "start": 521,
+        "end": 533,
+        "text": "Radu Ciobanu",
+        "type": "PERSON"
+      },
+      {
+        "start": 534,
+        "end": 547,
+        "text": "079 371 26 44",
+        "type": "PHONE"
+      }
+    ]
+  ]
+}

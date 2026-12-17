@@ -1,0 +1,187 @@
+{
+  "name": "test-en-309",
+  "description": "WhatsApp chat between a Polish carer and the agency dispatcher about a changed assignment, care and domestic work, English. Written by hand, all data is fictional.",
+  "documents": [
+    "12/02/2025 07:55 – Dispatcher Kasia (Pflegeengel Ostschweiz): Good morning Agnieszka, change of plan. Mrs Frischknecht in Herisau is in hospital since yesterday. You go to Mr Rohner in Teufen from Friday.\n12/02/2025 08:10 – Agnieszka W.: Morning. And what about the days between? I am here, I came from Kraków for this.\n12/02/2025 08:12 – Dispatcher Kasia (Pflegeengel Ostschweiz): Those are unpaid, sorry, no client.\n12/02/2025 08:15 – Agnieszka W.: That is not ok. My contract is monthly CHF 3,400. I want this in writing please.\n12/02/2025 08:31 – Dispatcher Kasia (Pflegeengel Ostschweiz): I will ask Mr Zellweger."
+  ],
+  "expected": [
+    {
+      "text": "12/02/2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Kasia",
+      "type": "PERSON"
+    },
+    {
+      "text": "Pflegeengel Ostschweiz",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Agnieszka",
+      "type": "PERSON"
+    },
+    {
+      "text": "Frischknecht",
+      "type": "PERSON"
+    },
+    {
+      "text": "Herisau",
+      "type": "CITY"
+    },
+    {
+      "text": "Rohner",
+      "type": "PERSON"
+    },
+    {
+      "text": "Teufen",
+      "type": "CITY"
+    },
+    {
+      "text": "Agnieszka W.",
+      "type": "PERSON"
+    },
+    {
+      "text": "Kraków",
+      "type": "CITY"
+    },
+    {
+      "text": "CHF 3,400",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Zellweger",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 10,
+        "text": "12/02/2025",
+        "type": "DATE"
+      },
+      {
+        "start": 30,
+        "end": 35,
+        "text": "Kasia",
+        "type": "PERSON"
+      },
+      {
+        "start": 37,
+        "end": 59,
+        "text": "Pflegeengel Ostschweiz",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 75,
+        "end": 84,
+        "text": "Agnieszka",
+        "type": "PERSON"
+      },
+      {
+        "start": 106,
+        "end": 118,
+        "text": "Frischknecht",
+        "type": "PERSON"
+      },
+      {
+        "start": 122,
+        "end": 129,
+        "text": "Herisau",
+        "type": "CITY"
+      },
+      {
+        "start": 175,
+        "end": 181,
+        "text": "Rohner",
+        "type": "PERSON"
+      },
+      {
+        "start": 185,
+        "end": 191,
+        "text": "Teufen",
+        "type": "CITY"
+      },
+      {
+        "start": 205,
+        "end": 215,
+        "text": "12/02/2025",
+        "type": "DATE"
+      },
+      {
+        "start": 224,
+        "end": 236,
+        "text": "Agnieszka W.",
+        "type": "PERSON"
+      },
+      {
+        "start": 303,
+        "end": 309,
+        "text": "Kraków",
+        "type": "CITY"
+      },
+      {
+        "start": 320,
+        "end": 330,
+        "text": "12/02/2025",
+        "type": "DATE"
+      },
+      {
+        "start": 350,
+        "end": 355,
+        "text": "Kasia",
+        "type": "PERSON"
+      },
+      {
+        "start": 357,
+        "end": 379,
+        "text": "Pflegeengel Ostschweiz",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 418,
+        "end": 428,
+        "text": "12/02/2025",
+        "type": "DATE"
+      },
+      {
+        "start": 437,
+        "end": 449,
+        "text": "Agnieszka W.",
+        "type": "PERSON"
+      },
+      {
+        "start": 490,
+        "end": 499,
+        "text": "CHF 3,400",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 532,
+        "end": 542,
+        "text": "12/02/2025",
+        "type": "DATE"
+      },
+      {
+        "start": 562,
+        "end": 567,
+        "text": "Kasia",
+        "type": "PERSON"
+      },
+      {
+        "start": 569,
+        "end": 591,
+        "text": "Pflegeengel Ostschweiz",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 608,
+        "end": 617,
+        "text": "Zellweger",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "name": "train-h-178",
+  "description": "Very short SMS reminder from a union secretary to a window cleaner, Reinigung. Written by hand, all data is fictional.",
+  "documents": [
+    "Grüezi Herr Haile, Erinnerung: morgen 10 Uhr Schlichtungsverhandlung im Bezirksgebäude Aarau, Raum 2.14. Bitte Ausweis und Lohnabrechnungen mitnehmen. Gruss Jonas Wernli, Unia"
+  ],
+  "expected": [
+    {
+      "text": "Haile",
+      "type": "PERSON"
+    },
+    {
+      "text": "Aarau",
+      "type": "CITY"
+    },
+    {
+      "text": "Jonas Wernli",
+      "type": "PERSON"
+    },
+    {
+      "text": "Unia",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 12,
+        "end": 17,
+        "text": "Haile",
+        "type": "PERSON"
+      },
+      {
+        "start": 87,
+        "end": 92,
+        "text": "Aarau",
+        "type": "CITY"
+      },
+      {
+        "start": 157,
+        "end": 169,
+        "text": "Jonas Wernli",
+        "type": "PERSON"
+      },
+      {
+        "start": 171,
+        "end": 175,
+        "text": "Unia",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

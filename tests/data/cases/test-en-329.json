@@ -1,0 +1,118 @@
+{
+  "name": "test-en-329",
+  "description": "Kenyan nanny's SMS and a counsellor's note on holiday pay refused by a couple, care and domestic work, English. Written by hand, all data is fictional.",
+  "documents": [
+    "Good evening Mr and Mrs Oberholzer. I wanted to remind you I am on holiday 4–18 August as agreed in spring. Mrs Oberholzer said today the holiday will be unpaid. In my contract it says 4 weeks paid holiday. Please can we talk tomorrow? Wambui",
+    "Note, Gewerkschaftsbund Basel advice hour, 31.07.2025, M. Kunz: Ms Wambui Gathoni Mwangi, nanny for the Oberholzer couple in Binningen since 2023, CHF 3,950 gross. Employers refuse to pay her summer holiday because \"the children are away too\". Holiday pay is mandatory. Sent her a template letter."
+  ],
+  "expected": [
+    {
+      "text": "Oberholzer",
+      "type": "FAMILY"
+    },
+    {
+      "text": "4–18 August",
+      "type": "DATE"
+    },
+    {
+      "text": "Wambui",
+      "type": "PERSON"
+    },
+    {
+      "text": "Gewerkschaftsbund Basel",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "31.07.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "M. Kunz",
+      "type": "PERSON"
+    },
+    {
+      "text": "Wambui Gathoni Mwangi",
+      "type": "PERSON"
+    },
+    {
+      "text": "Binningen",
+      "type": "CITY"
+    },
+    {
+      "text": "CHF 3,950",
+      "type": "AMOUNT"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 24,
+        "end": 34,
+        "text": "Oberholzer",
+        "type": "FAMILY"
+      },
+      {
+        "start": 75,
+        "end": 86,
+        "text": "4–18 August",
+        "type": "DATE"
+      },
+      {
+        "start": 112,
+        "end": 122,
+        "text": "Oberholzer",
+        "type": "FAMILY"
+      },
+      {
+        "start": 236,
+        "end": 242,
+        "text": "Wambui",
+        "type": "PERSON"
+      }
+    ],
+    [
+      {
+        "start": 6,
+        "end": 29,
+        "text": "Gewerkschaftsbund Basel",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 43,
+        "end": 53,
+        "text": "31.07.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 55,
+        "end": 62,
+        "text": "M. Kunz",
+        "type": "PERSON"
+      },
+      {
+        "start": 67,
+        "end": 88,
+        "text": "Wambui Gathoni Mwangi",
+        "type": "PERSON"
+      },
+      {
+        "start": 104,
+        "end": 114,
+        "text": "Oberholzer",
+        "type": "FAMILY"
+      },
+      {
+        "start": 125,
+        "end": 134,
+        "text": "Binningen",
+        "type": "CITY"
+      },
+      {
+        "start": 147,
+        "end": 156,
+        "text": "CHF 3,950",
+        "type": "AMOUNT"
+      }
+    ]
+  ]
+}

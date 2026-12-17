@@ -1,0 +1,188 @@
+{
+  "name": "train-l-028",
+  "description": "Electrician apprentice paid as helper, letter and company reply, Elektro, two documents. Written by hand, all data is fictional.",
+  "documents": [
+    "Sehr geehrte Frau Kälin\n\nIch schreibe Ihnen wegen meinem Sohn Luan Gërguri-Mehmeti, geboren 19.05.2007. Er macht bei Ihrer Firma Elektro Sihltal AG seit August 2024 die Lehre als Montage-Elektriker. Seit Monaten muss er allein auf Baustellen in Adliswil und Thalwil arbeiten, auch Überstunden bis 19 Uhr, ohne Berufsbildner. Sein Lehrlingslohn ist CHF 850.– im zweiten Lehrjahr.\n\nIch bitte um ein Gespräch.\n\nFreundliche Grüsse\nFlorentina Mehmeti\nAlbisstrasse 72, 8134 Adliswil",
+    "Sehr geehrte Frau Mehmeti\n\nLuan arbeitet immer unter Aufsicht unseres Monteurs Herrn Patrick Saxer. Überstunden werden kompensiert. Wir laden Sie gerne am 10.12.2025 um 16 Uhr zu einem Gespräch ein.\n\nFreundliche Grüsse\nBarbara Kälin, Personal, Elektro Sihltal AG"
+  ],
+  "expected": [
+    {
+      "text": "Kälin",
+      "type": "PERSON"
+    },
+    {
+      "text": "Luan Gërguri-Mehmeti",
+      "type": "PERSON"
+    },
+    {
+      "text": "19.05.2007",
+      "type": "DATE_OF_BIRTH"
+    },
+    {
+      "text": "Elektro Sihltal AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "August 2024",
+      "type": "DATE"
+    },
+    {
+      "text": "Adliswil",
+      "type": "CITY"
+    },
+    {
+      "text": "Thalwil",
+      "type": "CITY"
+    },
+    {
+      "text": "CHF 850.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Florentina Mehmeti",
+      "type": "PERSON"
+    },
+    {
+      "text": "Albisstrasse 72",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "8134",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Mehmeti",
+      "type": "PERSON"
+    },
+    {
+      "text": "Luan",
+      "type": "PERSON"
+    },
+    {
+      "text": "Patrick Saxer",
+      "type": "PERSON"
+    },
+    {
+      "text": "10.12.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Barbara Kälin",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 18,
+        "end": 23,
+        "text": "Kälin",
+        "type": "PERSON"
+      },
+      {
+        "start": 62,
+        "end": 82,
+        "text": "Luan Gërguri-Mehmeti",
+        "type": "PERSON"
+      },
+      {
+        "start": 92,
+        "end": 102,
+        "text": "19.05.2007",
+        "type": "DATE_OF_BIRTH"
+      },
+      {
+        "start": 129,
+        "end": 147,
+        "text": "Elektro Sihltal AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 153,
+        "end": 164,
+        "text": "August 2024",
+        "type": "DATE"
+      },
+      {
+        "start": 245,
+        "end": 253,
+        "text": "Adliswil",
+        "type": "CITY"
+      },
+      {
+        "start": 258,
+        "end": 265,
+        "text": "Thalwil",
+        "type": "CITY"
+      },
+      {
+        "start": 348,
+        "end": 357,
+        "text": "CHF 850.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 427,
+        "end": 445,
+        "text": "Florentina Mehmeti",
+        "type": "PERSON"
+      },
+      {
+        "start": 446,
+        "end": 461,
+        "text": "Albisstrasse 72",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 463,
+        "end": 467,
+        "text": "8134",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 468,
+        "end": 476,
+        "text": "Adliswil",
+        "type": "CITY"
+      }
+    ],
+    [
+      {
+        "start": 18,
+        "end": 25,
+        "text": "Mehmeti",
+        "type": "PERSON"
+      },
+      {
+        "start": 27,
+        "end": 31,
+        "text": "Luan",
+        "type": "PERSON"
+      },
+      {
+        "start": 85,
+        "end": 98,
+        "text": "Patrick Saxer",
+        "type": "PERSON"
+      },
+      {
+        "start": 155,
+        "end": 165,
+        "text": "10.12.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 219,
+        "end": 232,
+        "text": "Barbara Kälin",
+        "type": "PERSON"
+      },
+      {
+        "start": 244,
+        "end": 262,
+        "text": "Elektro Sihltal AG",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

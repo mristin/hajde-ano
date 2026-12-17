@@ -1,0 +1,188 @@
+{
+  "name": "test-b-089",
+  "description": "French letter from the compensation office about unpaid contributions for a warehouse worker, with a short union note, Logistik, Tavannes. Written by hand, all data is fictional.",
+  "documents": [
+    "Caisse de compensation du canton de Berne\n\nMadame Dubravka Jurić\nRue de la Gare 19\n2710 Tavannes\n\nBerne, le 14 octobre 2026\nN° AVS : 756.7741.0385.29\n\nVotre demande d'extrait de compte individuel\n\nMadame,\n\nNous vous remettons en annexe l'extrait de votre compte individuel. Pour la période de janvier 2025 à juin 2026, aucun revenu n'y figure de la part de votre employeur, Logistique Pierre-Pertuis SA, à Tavannes. L'employeur n'a pas déposé de déclaration de salaires pour l'année 2025. Une procédure de recouvrement a été ouverte à son encontre.\n\nNous vous prions de nous faire parvenir vos fiches de salaire de la période concernée.\n\nAvec nos salutations distinguées\nCaisse de compensation du canton de Berne",
+    "Note Syna, 21.10.2026 : Mme Jurić (Croate, préparatrice de commandes) a des fiches de salaire avec déduction AVS chaque mois. Le directeur, M. Laurent Houriet, lui a dit que « tout est en ordre ». Signaler aussi au Ministère public pour détournement de cotisations ? À discuter avec elle."
+  ],
+  "expected": [
+    {
+      "text": "Caisse de compensation du canton de Berne",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "Dubravka Jurić",
+      "type": "PERSON"
+    },
+    {
+      "text": "Rue de la Gare 19",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "2710",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Tavannes",
+      "type": "CITY"
+    },
+    {
+      "text": "Berne",
+      "type": "CITY"
+    },
+    {
+      "text": "14 octobre 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "756.7741.0385.29",
+      "type": "SOCIAL_SECURITY_NUMBER"
+    },
+    {
+      "text": "janvier 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "juin 2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Logistique Pierre-Pertuis SA",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Syna",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "21.10.2026",
+      "type": "DATE"
+    },
+    {
+      "text": "Jurić",
+      "type": "PERSON"
+    },
+    {
+      "text": "Croate",
+      "type": "NATIONALITY"
+    },
+    {
+      "text": "Laurent Houriet",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 41,
+        "text": "Caisse de compensation du canton de Berne",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 50,
+        "end": 64,
+        "text": "Dubravka Jurić",
+        "type": "PERSON"
+      },
+      {
+        "start": 65,
+        "end": 82,
+        "text": "Rue de la Gare 19",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 83,
+        "end": 87,
+        "text": "2710",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 88,
+        "end": 96,
+        "text": "Tavannes",
+        "type": "CITY"
+      },
+      {
+        "start": 98,
+        "end": 103,
+        "text": "Berne",
+        "type": "CITY"
+      },
+      {
+        "start": 108,
+        "end": 123,
+        "text": "14 octobre 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 133,
+        "end": 149,
+        "text": "756.7741.0385.29",
+        "type": "SOCIAL_SECURITY_NUMBER"
+      },
+      {
+        "start": 293,
+        "end": 305,
+        "text": "janvier 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 308,
+        "end": 317,
+        "text": "juin 2026",
+        "type": "DATE"
+      },
+      {
+        "start": 374,
+        "end": 402,
+        "text": "Logistique Pierre-Pertuis SA",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 406,
+        "end": 414,
+        "text": "Tavannes",
+        "type": "CITY"
+      },
+      {
+        "start": 671,
+        "end": 712,
+        "text": "Caisse de compensation du canton de Berne",
+        "type": "GOVERNMENT_AGENCY"
+      }
+    ],
+    [
+      {
+        "start": 5,
+        "end": 9,
+        "text": "Syna",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 11,
+        "end": 21,
+        "text": "21.10.2026",
+        "type": "DATE"
+      },
+      {
+        "start": 28,
+        "end": 33,
+        "text": "Jurić",
+        "type": "PERSON"
+      },
+      {
+        "start": 35,
+        "end": 41,
+        "text": "Croate",
+        "type": "NATIONALITY"
+      },
+      {
+        "start": 143,
+        "end": 158,
+        "text": "Laurent Houriet",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

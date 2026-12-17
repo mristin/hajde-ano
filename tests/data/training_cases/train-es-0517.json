@@ -1,0 +1,205 @@
+{
+  "name": "train-es-0517",
+  "description": "Holiday pay on variable wages, banquet waiter, Gastro, Spanish lawyer letter. Written by hand, all data is fictional.",
+  "documents": [
+    "Bufete Arnold & Kägi Rechtsanwälte\nLöwenstrasse 40, 8001 Zúrich\n\nZúrich, 12 de noviembre de 2025\n\nEventgastro Limmat AG\nA la atención de la Sra. Bettina Stucki\nHardturmstrasse 161\n8005 Zúrich\n\nNuestro mandante: Sr. Ignacio Barbosa Quintero\nRef.: AK-2025-0938\n\nEstimada Sra. Stucki:\n\nNuestro mandante trabajó para ustedes como camarero de banquetes con salario por hora entre el 1.3.2023 y el 31.8.2025. El suplemento por vacaciones del 10,64 % se calculó solo sobre el salario base, sin las horas extra y los suplementos de domingo. La diferencia asciende a CHF 1'587.30 bruto.\n\nLes pedimos pagar esta suma hasta el 30.11.2025 en la cuenta CH93 0483 5012 7766 0100 0 de nuestro mandante.\n\nAtentamente,\nlic. iur. Tobias Kägi"
+  ],
+  "expected": [
+    {
+      "text": "Arnold & Kägi Rechtsanwälte",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Löwenstrasse 40",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "8001",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Zúrich",
+      "type": "CITY"
+    },
+    {
+      "text": "12 de noviembre de 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Eventgastro Limmat AG",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Bettina Stucki",
+      "type": "PERSON"
+    },
+    {
+      "text": "Hardturmstrasse 161",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "8005",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Ignacio Barbosa Quintero",
+      "type": "PERSON"
+    },
+    {
+      "text": "AK-2025-0938",
+      "type": "CASE_NUMBER"
+    },
+    {
+      "text": "Stucki",
+      "type": "PERSON"
+    },
+    {
+      "text": "1.3.2023",
+      "type": "DATE"
+    },
+    {
+      "text": "31.8.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 1'587.30",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "30.11.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "CH93 0483 5012 7766 0100 0",
+      "type": "IBAN"
+    },
+    {
+      "text": "Tobias Kägi",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 7,
+        "end": 34,
+        "text": "Arnold & Kägi Rechtsanwälte",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 35,
+        "end": 50,
+        "text": "Löwenstrasse 40",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 52,
+        "end": 56,
+        "text": "8001",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 57,
+        "end": 63,
+        "text": "Zúrich",
+        "type": "CITY"
+      },
+      {
+        "start": 65,
+        "end": 71,
+        "text": "Zúrich",
+        "type": "CITY"
+      },
+      {
+        "start": 73,
+        "end": 96,
+        "text": "12 de noviembre de 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 98,
+        "end": 119,
+        "text": "Eventgastro Limmat AG",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 145,
+        "end": 159,
+        "text": "Bettina Stucki",
+        "type": "PERSON"
+      },
+      {
+        "start": 160,
+        "end": 179,
+        "text": "Hardturmstrasse 161",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 180,
+        "end": 184,
+        "text": "8005",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 185,
+        "end": 191,
+        "text": "Zúrich",
+        "type": "CITY"
+      },
+      {
+        "start": 215,
+        "end": 239,
+        "text": "Ignacio Barbosa Quintero",
+        "type": "PERSON"
+      },
+      {
+        "start": 246,
+        "end": 258,
+        "text": "AK-2025-0938",
+        "type": "CASE_NUMBER"
+      },
+      {
+        "start": 274,
+        "end": 280,
+        "text": "Stucki",
+        "type": "PERSON"
+      },
+      {
+        "start": 378,
+        "end": 386,
+        "text": "1.3.2023",
+        "type": "DATE"
+      },
+      {
+        "start": 392,
+        "end": 401,
+        "text": "31.8.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 558,
+        "end": 570,
+        "text": "CHF 1'587.30",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 616,
+        "end": 626,
+        "text": "30.11.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 640,
+        "end": 666,
+        "text": "CH93 0483 5012 7766 0100 0",
+        "type": "IBAN"
+      },
+      {
+        "start": 712,
+        "end": 723,
+        "text": "Tobias Kägi",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

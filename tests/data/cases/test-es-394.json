@@ -1,0 +1,63 @@
+{
+  "name": "test-es-394",
+  "description": "Very short SMS from apple picker about pay, Spanish, harvest. Written by hand, all data is fictional.",
+  "documents": [
+    "Don Rodrigo, el señor Stäheli de Obsthof Eggli nos paga 16 francos la hora, no 19 como dijo. Mañana hablamos? Jessenia"
+  ],
+  "expected": [
+    {
+      "text": "Rodrigo",
+      "type": "PERSON"
+    },
+    {
+      "text": "Stäheli",
+      "type": "PERSON"
+    },
+    {
+      "text": "Obsthof Eggli",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "16 francos",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Jessenia",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 4,
+        "end": 11,
+        "text": "Rodrigo",
+        "type": "PERSON"
+      },
+      {
+        "start": 22,
+        "end": 29,
+        "text": "Stäheli",
+        "type": "PERSON"
+      },
+      {
+        "start": 33,
+        "end": 46,
+        "text": "Obsthof Eggli",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 56,
+        "end": 66,
+        "text": "16 francos",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 110,
+        "end": 118,
+        "text": "Jessenia",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}

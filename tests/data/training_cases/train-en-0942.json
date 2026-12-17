@@ -1,0 +1,151 @@
+{
+  "name": "train-en-0942",
+  "description": "Chat between a Ghanaian warehouse worker and his counsellor about unemployment benefits after illness, logistics, English. Written by hand, all data is fictional.",
+  "documents": [
+    "Kofi: Good evening sir. The Kasse said I am not \"vermittlungsfähig\" because I was sick in March. What it means?\nRaphael (Caritas Luzern): Hi Kofi, it means they think you cannot work, so they don't pay. But you have a certificate from 31 March that you are fit again?\nKofi: yes from Dr Hofstetter, 100% fit from 1 April\nRaphael (Caritas Luzern): Good. Send it to the Arbeitslosenkasse Luzern with your file number, and also to the RAV Kriens. Then they must pay from 1 April.\nKofi: my number is 2025-LU-44812\nRaphael (Caritas Luzern): perfect. If no answer in 10 days, tell me."
+  ],
+  "expected": [
+    {
+      "text": "Kofi",
+      "type": "PERSON"
+    },
+    {
+      "text": "Raphael",
+      "type": "PERSON"
+    },
+    {
+      "text": "Caritas Luzern",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "31 March",
+      "type": "DATE"
+    },
+    {
+      "text": "Hofstetter",
+      "type": "PERSON"
+    },
+    {
+      "text": "1 April",
+      "type": "DATE"
+    },
+    {
+      "text": "Arbeitslosenkasse Luzern",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "RAV Kriens",
+      "type": "GOVERNMENT_AGENCY"
+    },
+    {
+      "text": "2025-LU-44812",
+      "type": "CASE_NUMBER"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 4,
+        "text": "Kofi",
+        "type": "PERSON"
+      },
+      {
+        "start": 112,
+        "end": 119,
+        "text": "Raphael",
+        "type": "PERSON"
+      },
+      {
+        "start": 121,
+        "end": 135,
+        "text": "Caritas Luzern",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 141,
+        "end": 145,
+        "text": "Kofi",
+        "type": "PERSON"
+      },
+      {
+        "start": 235,
+        "end": 243,
+        "text": "31 March",
+        "type": "DATE"
+      },
+      {
+        "start": 268,
+        "end": 272,
+        "text": "Kofi",
+        "type": "PERSON"
+      },
+      {
+        "start": 286,
+        "end": 296,
+        "text": "Hofstetter",
+        "type": "PERSON"
+      },
+      {
+        "start": 312,
+        "end": 319,
+        "text": "1 April",
+        "type": "DATE"
+      },
+      {
+        "start": 320,
+        "end": 327,
+        "text": "Raphael",
+        "type": "PERSON"
+      },
+      {
+        "start": 329,
+        "end": 343,
+        "text": "Caritas Luzern",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 367,
+        "end": 391,
+        "text": "Arbeitslosenkasse Luzern",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 431,
+        "end": 441,
+        "text": "RAV Kriens",
+        "type": "GOVERNMENT_AGENCY"
+      },
+      {
+        "start": 467,
+        "end": 474,
+        "text": "1 April",
+        "type": "DATE"
+      },
+      {
+        "start": 476,
+        "end": 480,
+        "text": "Kofi",
+        "type": "PERSON"
+      },
+      {
+        "start": 495,
+        "end": 508,
+        "text": "2025-LU-44812",
+        "type": "CASE_NUMBER"
+      },
+      {
+        "start": 509,
+        "end": 516,
+        "text": "Raphael",
+        "type": "PERSON"
+      },
+      {
+        "start": 518,
+        "end": 532,
+        "text": "Caritas Luzern",
+        "type": "ORGANIZATION"
+      }
+    ]
+  ]
+}

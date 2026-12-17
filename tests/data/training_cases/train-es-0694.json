@@ -1,0 +1,225 @@
+{
+  "name": "train-es-0694",
+  "description": "Counsellor letter to a landlord about the Saldarriaga family's unusable balcony and rent reduction, tenancy, Spanish. Written by hand, all data is fictional.",
+  "documents": [
+    "Caritas St. Gallen-Appenzell – Sozialberatung\nZürcherstrasse 26, 9000 St. Gallen\n\nA: Sr. Albert Zellweger\nSpeicherstrasse 3\n9053 Teufen\n\nSt. Gallen, 2 de julio de 2025\n\nAsunto: piso de la familia Saldarriaga, Bahnhofstrasse 47, 9100 Herisau\n\nEstimado Sr. Zellweger:\nLe escribo en nombre de la familia Saldarriaga, inquilina suya desde el 01.03.2021. Desde abril de 2025 el balcón está cerrado con cinta por peligro de derrumbe, según el informe del ingeniero que usted mismo encargó. El balcón es parte del objeto arrendado.\n\nLa familia pide una reducción del 8 % del alquiler neto de CHF 1'650.–, es decir CHF 132.– al mes, desde el 15.04.2025 hasta la reparación, y le ruega comunicar una fecha para las obras.\n\nAtentamente,\nMarisol Ledesma Barahona, asesora social\nmarisol.ledesma@caritas-sga.ch"
+  ],
+  "expected": [
+    {
+      "text": "Caritas St. Gallen-Appenzell",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Zürcherstrasse 26",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "9000",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "St. Gallen",
+      "type": "CITY"
+    },
+    {
+      "text": "Albert Zellweger",
+      "type": "PERSON"
+    },
+    {
+      "text": "Speicherstrasse 3",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "9053",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Teufen",
+      "type": "CITY"
+    },
+    {
+      "text": "2 de julio de 2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Saldarriaga",
+      "type": "FAMILY"
+    },
+    {
+      "text": "Bahnhofstrasse 47",
+      "type": "ADDRESS"
+    },
+    {
+      "text": "9100",
+      "type": "POSTAL_CODE"
+    },
+    {
+      "text": "Herisau",
+      "type": "CITY"
+    },
+    {
+      "text": "Zellweger",
+      "type": "PERSON"
+    },
+    {
+      "text": "01.03.2021",
+      "type": "DATE"
+    },
+    {
+      "text": "CHF 1'650.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "CHF 132.–",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "15.04.2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Marisol Ledesma Barahona",
+      "type": "PERSON"
+    },
+    {
+      "text": "marisol.ledesma@caritas-sga.ch",
+      "type": "EMAIL"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 0,
+        "end": 28,
+        "text": "Caritas St. Gallen-Appenzell",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 46,
+        "end": 63,
+        "text": "Zürcherstrasse 26",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 65,
+        "end": 69,
+        "text": "9000",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 70,
+        "end": 80,
+        "text": "St. Gallen",
+        "type": "CITY"
+      },
+      {
+        "start": 89,
+        "end": 105,
+        "text": "Albert Zellweger",
+        "type": "PERSON"
+      },
+      {
+        "start": 106,
+        "end": 123,
+        "text": "Speicherstrasse 3",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 124,
+        "end": 128,
+        "text": "9053",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 129,
+        "end": 135,
+        "text": "Teufen",
+        "type": "CITY"
+      },
+      {
+        "start": 137,
+        "end": 147,
+        "text": "St. Gallen",
+        "type": "CITY"
+      },
+      {
+        "start": 149,
+        "end": 167,
+        "text": "2 de julio de 2025",
+        "type": "DATE"
+      },
+      {
+        "start": 196,
+        "end": 207,
+        "text": "Saldarriaga",
+        "type": "FAMILY"
+      },
+      {
+        "start": 209,
+        "end": 226,
+        "text": "Bahnhofstrasse 47",
+        "type": "ADDRESS"
+      },
+      {
+        "start": 228,
+        "end": 232,
+        "text": "9100",
+        "type": "POSTAL_CODE"
+      },
+      {
+        "start": 233,
+        "end": 240,
+        "text": "Herisau",
+        "type": "CITY"
+      },
+      {
+        "start": 255,
+        "end": 264,
+        "text": "Zellweger",
+        "type": "PERSON"
+      },
+      {
+        "start": 301,
+        "end": 312,
+        "text": "Saldarriaga",
+        "type": "FAMILY"
+      },
+      {
+        "start": 338,
+        "end": 348,
+        "text": "01.03.2021",
+        "type": "DATE"
+      },
+      {
+        "start": 585,
+        "end": 596,
+        "text": "CHF 1'650.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 607,
+        "end": 616,
+        "text": "CHF 132.–",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 634,
+        "end": 644,
+        "text": "15.04.2025",
+        "type": "DATE"
+      },
+      {
+        "start": 727,
+        "end": 751,
+        "text": "Marisol Ledesma Barahona",
+        "type": "PERSON"
+      },
+      {
+        "start": 768,
+        "end": 798,
+        "text": "marisol.ledesma@caritas-sga.ch",
+        "type": "EMAIL"
+      }
+    ]
+  ]
+}

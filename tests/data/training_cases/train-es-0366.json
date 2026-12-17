@@ -1,0 +1,73 @@
+{
+  "name": "train-es-0366",
+  "description": "Very short email of seasonal bartender asking for her missing holiday pay, Spanish, Gastro seasonal. Written by hand, all data is fictional.",
+  "documents": [
+    "Asunto: vacaciones temporada\n\nBuenas tardes Sra. Gurtner,\nterminé el 13/04/2025 en el Après-Ski Bar Schneehase de Adelboden y en la última nómina no están pagadas mis vacaciones (8,33 %). Son unos CHF 920. ¿Me lo pueden revisar?\nGracias,\nMilagros Ccahuana"
+  ],
+  "expected": [
+    {
+      "text": "Gurtner",
+      "type": "PERSON"
+    },
+    {
+      "text": "13/04/2025",
+      "type": "DATE"
+    },
+    {
+      "text": "Après-Ski Bar Schneehase",
+      "type": "ORGANIZATION"
+    },
+    {
+      "text": "Adelboden",
+      "type": "CITY"
+    },
+    {
+      "text": "CHF 920",
+      "type": "AMOUNT"
+    },
+    {
+      "text": "Milagros Ccahuana",
+      "type": "PERSON"
+    }
+  ],
+  "spans": [
+    [
+      {
+        "start": 49,
+        "end": 56,
+        "text": "Gurtner",
+        "type": "PERSON"
+      },
+      {
+        "start": 69,
+        "end": 79,
+        "text": "13/04/2025",
+        "type": "DATE"
+      },
+      {
+        "start": 86,
+        "end": 110,
+        "text": "Après-Ski Bar Schneehase",
+        "type": "ORGANIZATION"
+      },
+      {
+        "start": 114,
+        "end": 123,
+        "text": "Adelboden",
+        "type": "CITY"
+      },
+      {
+        "start": 197,
+        "end": 204,
+        "text": "CHF 920",
+        "type": "AMOUNT"
+      },
+      {
+        "start": 238,
+        "end": 255,
+        "text": "Milagros Ccahuana",
+        "type": "PERSON"
+      }
+    ]
+  ]
+}
