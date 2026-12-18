@@ -233,7 +233,7 @@ def main() -> int:
         default=[native_rid()],
         help="Runtime identifiers to publish (default: this machine)",
     )
-    parser.add_argument("--version", default="1.2.0", help="Version to stamp")
+    parser.add_argument("--version", default="1.2.1", help="Version to stamp")
     parser.add_argument(
         "--output",
         type=pathlib.Path,

@@ -115,7 +115,7 @@ jobs:
             echo "PACKAGE_VERSION=${tag}" >> "$GITHUB_ENV"
             echo "RELEASE_TAG=${tag}" >> "$GITHUB_ENV"
           else
-            echo "PACKAGE_VERSION=1.2.0-dev.$(git rev-parse --short HEAD)" >> "$GITHUB_ENV"
+            echo "PACKAGE_VERSION=1.2.1-dev.$(git rev-parse --short HEAD)" >> "$GITHUB_ENV"
             echo "RELEASE_TAG=" >> "$GITHUB_ENV"
           fi
 
