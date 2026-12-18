@@ -400,6 +400,42 @@ public sealed class PdfAnonymizerTests
         }
     }
 
+    /// <summary>All image streams stored in a PDF (drawn or not), as their raw data.</summary>
+    private static List<byte[]> StoredImages(byte[] pdf)
+    {
+        using var document = PdfDocument.Open(pdf);
+        var scanner = document.Structure.TokenScanner;
+        var images = new List<byte[]>();
+        foreach (var reference in document.Structure.CrossReferenceTable.ObjectOffsets.Keys)
+        {
+            if (
+                scanner.Get(reference)?.Data is UglyToad.PdfPig.Tokens.StreamToken stream
+                && stream.StreamDictionary.Data.GetValueOrDefault("Subtype")
+                    is UglyToad.PdfPig.Tokens.NameToken { Data: "Image" }
+            )
+            {
+                images.Add(stream.Data.ToArray());
+            }
+        }
+
+        return images;
+    }
+
+    [Theory]
+    [MemberData(nameof(ScanKinds))]
+    public void The_original_scan_is_not_stored_in_the_file(string kind, string pageExtra)
+    {
+        // Regression: the erased copy was drawn, but the original stayed in the resources
+        // of the page, so tools that extract all images found it.
+        var pdf = Scan([("Frau", 72, 700), ("Zora", 108, 700)], 14, kind, pageExtra);
+        var original = Assert.Single(StoredImages(pdf));
+
+        var (output, _) = Anonymize(pdf, ("Zora", "[PERSON_1]"));
+
+        var stored = Assert.Single(StoredImages(output));
+        Assert.NotEqual(original, stored);
+    }
+
     /// <summary>Decode the (single) image of the first page as 8-bit gray, row 0 on top.</summary>
     private static (byte[] Pixels, int Width, int Height) Image(byte[] pdf)
     {

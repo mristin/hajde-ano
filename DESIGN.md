@@ -719,6 +719,12 @@ span (from the character map) and, per line, the area they occupy. Then, per pag
    Flate, LZW, RunLength, ASCII hex/85, CCITT fax and JPEG (DCT). An image in another
    encoding (JBIG2, JPEG 2000) that overlaps a removed area makes the document fail
    with a clear message; it is never left as it is.
+   The erased copy replaces the original in the page's resources: the resources of
+   the written page (and of changed forms) keep only the images and forms that its
+   content still draws, so the original is not stored in the file (a page draws the
+   copy, but tools that extract all images would find an original left in the
+   resources). After writing, the anonymizer checks that no original image or form that
+   was replaced is anywhere in the output, unless another page still draws it unchanged.
 3. **Write the placeholder.** For each removed span, the placeholder is drawn as normal,
    visible black text where the span started on its line: Helvetica (a standard PDF font,
    no embedding needed; placeholders are ASCII), the font size of the removed text. A

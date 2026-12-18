@@ -95,8 +95,9 @@ public static class PdfAnonymizer
         }
 
         var plans = Plan(document, text, replacements, codes);
-        var output = Write(document, plans, out var fontNumber);
+        var output = Write(document, plans, out var fontNumber, out var replaced);
         Verify(output, text, replacements, plans, fontNumber);
+        VerifyReplacedObjectsAreGone(output, replaced);
         VerifyCodes(output, codes);
         return new PdfAnonymizationResult(output, replacements.Count);
     }
@@ -790,9 +791,12 @@ public static class PdfAnonymizer
     private static byte[] Write(
         PdfDocument document,
         Dictionary<int, PagePlan> plans,
-        out long fontNumber
+        out long fontNumber,
+        out HashSet<string> replaced
     )
     {
+        replaced = [];
+        var kept = new HashSet<string>();
         var scanner = document.Structure.TokenScanner;
         var writer = new PdfObjectWriter(scanner);
         var font = writer.Add(
@@ -814,8 +818,12 @@ public static class PdfAnonymizer
         {
             var page = document.GetPage(number);
             var plan = plans.TryGetValue(number, out var p) ? p : new PagePlan();
-            kids.Add(WritePage(document, page, plan, writer, pagesRef, font));
+            kids.Add(WritePage(document, page, plan, writer, pagesRef, font, replaced, kept));
         }
+
+        // An original still drawn unchanged elsewhere (a form shared by pages, changed
+        // on one of them only) stays, as it must.
+        replaced.ExceptWith(kept);
 
         writer.Set(
             pagesRef,
@@ -846,7 +854,9 @@ public static class PdfAnonymizer
         PagePlan plan,
         PdfObjectWriter writer,
         IndirectReferenceToken parent,
-        IndirectReferenceToken font
+        IndirectReferenceToken font,
+        HashSet<string> replaced,
+        HashSet<string> kept
     )
     {
         var scanner = document.Structure.TokenScanner;
@@ -856,6 +866,8 @@ public static class PdfAnonymizer
         var rewriter = new ContentRewriter(page, plan, scanner);
         var (ops, extra) = rewriter.Process(page.Operations, resources, new TextGraphicsState());
         rewriter.CheckAllRemoved();
+        replaced.UnionWith(rewriter.Replaced);
+        kept.UnionWith(rewriter.Kept);
 
         using var content = new MemoryStream();
         content.Write("q\n"u8);
@@ -866,7 +878,7 @@ public static class PdfAnonymizer
 
         content.Write("\nQ\n"u8);
 
-        resources = WithXObjects(resources, extra, scanner);
+        resources = WithXObjects(resources, extra, scanner, rewriter.Invoked(resources));
         if (plan.Placeholders.Count > 0)
         {
             var fonts = PdfObjectWriter.Resolve<DictionaryToken>(
@@ -939,27 +951,43 @@ public static class PdfAnonymizer
         return null;
     }
 
+    /// <summary>
+    /// The resources with the new images and forms (<paramref name="extra"/>), and with
+    /// only those of the others that the content still draws (<paramref name="invoked"/>):
+    /// an image that was replaced by its erased copy must not stay in the file, where it
+    /// would not be seen on the page but could be extracted.
+    /// </summary>
     private static DictionaryToken WithXObjects(
         DictionaryToken resources,
         Dictionary<string, IToken> extra,
-        IPdfTokenScanner scanner
+        IPdfTokenScanner scanner,
+        HashSet<string> invoked
     )
     {
-        if (extra.Count == 0)
+        var original = PdfObjectWriter.Resolve<DictionaryToken>(
+            resources.Data.GetValueOrDefault(NameToken.Xobject.Data),
+            scanner
+        );
+        if (original is null && extra.Count == 0)
         {
             return resources;
         }
 
-        var xobjects = PdfObjectWriter.Resolve<DictionaryToken>(
-            resources.Data.GetValueOrDefault(NameToken.Xobject.Data),
-            scanner
-        ) ?? new DictionaryToken(new Dictionary<NameToken, IToken>());
-        foreach (var (name, token) in extra)
+        var xobjects = new Dictionary<NameToken, IToken>();
+        foreach (var (name, token) in original?.Data ?? new Dictionary<string, IToken>())
         {
-            xobjects = xobjects.With(name, token);
+            if (invoked.Contains(name))
+            {
+                xobjects[NameToken.Create(name)] = token;
+            }
         }
 
-        return resources.With(NameToken.Xobject, xobjects);
+        foreach (var (name, token) in extra)
+        {
+            xobjects[NameToken.Create(name)] = token;
+        }
+
+        return resources.With(NameToken.Xobject, new DictionaryToken(xobjects));
     }
 
     private static string UniqueName(DictionaryToken dictionary, string stem)
@@ -1055,6 +1083,21 @@ public static class PdfAnonymizer
         private int _sequence;
         private int _renamed;
 
+        /// <summary>The names of images and forms drawn, per resources (content stream).</summary>
+        private readonly Dictionary<DictionaryToken, HashSet<string>> _invoked = new(
+            ReferenceEqualityComparer.Instance
+        );
+
+        /// <summary>SHA-256 of the data of the images and forms replaced by changed copies.</summary>
+        public HashSet<string> Replaced { get; } = [];
+
+        /// <summary>SHA-256 of the data of the images and forms still drawn unchanged.</summary>
+        public HashSet<string> Kept { get; } = [];
+
+        /// <summary>The images and forms drawn by content that uses these resources.</summary>
+        public HashSet<string> Invoked(DictionaryToken resources) =>
+            _invoked.TryGetValue(resources, out var names) ? names : [];
+
         public void CheckAllRemoved()
         {
             if (!plan.Removed.IsSubsetOf(_done))
@@ -1118,7 +1161,19 @@ public static class PdfAnonymizer
                         output.AddRange(RewriteShow(op, state));
                         break;
                     case InvokeNamedXObject xobject:
-                        output.Add(InvokeXObject(xobject, resources, state, extra));
+                        var invoked = InvokeXObject(xobject, resources, state, extra);
+                        if (!_invoked.TryGetValue(resources, out var names))
+                        {
+                            _invoked[resources] = names = [];
+                        }
+
+                        names.Add(invoked.Name.Data);
+                        if (ReferenceEquals(invoked, xobject))
+                        {
+                            KeepHash(xobject, resources);
+                        }
+
+                        output.Add(invoked);
                         break;
                     case EndInlineImage:
                         CheckInlineImage(state);
@@ -1353,6 +1408,7 @@ public static class PdfAnonymizer
                 }
 
                 var erased = PdfImageEraser.Erase(stream, rects, scanner);
+                Replaced.Add(Hash(stream));
                 return Rename(op, erased, extra);
             }
 
@@ -1420,9 +1476,26 @@ public static class PdfAnonymizer
 
             var dictionary = stream.StreamDictionary.With(
                 NameToken.Resources,
-                WithXObjects(formResources, formExtra, scanner)
+                WithXObjects(formResources, formExtra, scanner, Invoked(formResources))
             );
+            Replaced.Add(Hash(stream));
             return Rename(op, PdfObjectWriter.FlateStream(dictionary, content.ToArray()), extra);
+        }
+
+        private void KeepHash(InvokeNamedXObject op, DictionaryToken resources)
+        {
+            var xobjects = PdfObjectWriter.Resolve<DictionaryToken>(
+                resources.Data.GetValueOrDefault(NameToken.Xobject.Data),
+                scanner
+            );
+            if (
+                xobjects is not null
+                && xobjects.TryGet(op.Name, out var token)
+                && PdfObjectWriter.Resolve(token, scanner) is StreamToken stream
+            )
+            {
+                Kept.Add(Hash(stream));
+            }
         }
 
         private InvokeNamedXObject Rename(
@@ -1607,6 +1680,38 @@ public static class PdfAnonymizer
                         $"A code (QR code or barcode) on page {page} could not be erased: it is not part of an image. Right-click it and choose \"Remove\" to leave it in the PDF."
                     );
                 }
+            }
+        }
+    }
+
+    /// <summary>The SHA-256 of the (encoded) data of a stream.</summary>
+    private static string Hash(StreamToken stream) =>
+        Convert.ToHexString(System.Security.Cryptography.SHA256.HashData(stream.Data.Span));
+
+    /// <summary>
+    /// No image or form that was replaced by a changed copy (an erased image, a form with
+    /// removed text) may remain anywhere in the file, even if no page draws it: tools
+    /// that extract all images would find it.
+    /// </summary>
+    private static void VerifyReplacedObjectsAreGone(byte[] output, HashSet<string> replaced)
+    {
+        if (replaced.Count == 0)
+        {
+            return;
+        }
+
+        using var document = PdfTextReader.Open(output);
+        var scanner = document.Structure.TokenScanner;
+        foreach (var reference in document.Structure.CrossReferenceTable.ObjectOffsets.Keys)
+        {
+            if (
+                scanner.Get(reference)?.Data is StreamToken stream
+                && replaced.Contains(Hash(stream))
+            )
+            {
+                throw new PdfAnonymizationException(
+                    "An original image that had to be erased would remain in the PDF; it is not saved."
+                );
             }
         }
     }
