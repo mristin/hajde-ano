@@ -13,7 +13,9 @@ When the answer comes back, Hajde Ano puts the original values back in.
 
 No private text, name or mapping ever leaves your computer.
 
-![Review: original and anonymized text side by side, with every detection highlighted](docs/screenshots/review.png)
+![Review of a PDF invoice: the detections are marked on the original page, next to the anonymized PDF exactly as it will be saved; the QR code of the payment slip is marked green and erased](docs/screenshots/review.png)
+
+*All screenshots show a fictional case (a fee dispute with a music school), made up for this README: a call note as text and an invoice and a reminder as PDFs.*
 
 ## How it works
 
@@ -29,7 +31,9 @@ No private text, name or mapping ever leaves your computer.
    Then click *Detect private information*: all documents of the case are checked together, so a name found in one document is anonymized in all of them, with the same placeholder.
    For a PDF, the text is read from the PDF itself (born-digital PDFs and scans with an OCR text layer); scanned pages without a text layer are reported, since they cannot be checked.
 
-   ![Input: the documents of the case, the text of the selected one, and the local model below](docs/screenshots/input.png)
+   In the example, a call note (`Gesprächsnotiz.txt`), an invoice (`Rechnung RG-2024-5531.pdf`) and a reminder (`Mahnung.pdf`) were opened at once.
+
+   ![Input: the three documents of the case (a text and two PDFs), with the pages of the selected invoice](docs/screenshots/input.png)
 
 4. **Detection** runs completely on your computer:
    * regular expressions for structured data (e-mail, phone, IBAN with checksum, AHV number, dates, amounts, Swiss addresses, debt-collection and court references),
@@ -51,13 +55,17 @@ No private text, name or mapping ever leaves your computer.
    You can select any text to anonymize it manually.
    Exporting is only possible after you confirm the review: *Copy anonymized text*, *Save anonymized PDF…* (for a PDF) or *Save all anonymized…* (every document of the case into a folder, with neutral file names such as `document-1-anonymized.pdf`).
    If you click the copy button too early, it tells you what is still missing.
-   (See the screenshot at the top.)
+   The screenshot at the top shows the invoice; below is the call note of the same case.
+   Jonas Brändli is `[PERSON_1]` in the note, on the invoice, on its payment slip and in the reminder (*5× in 3 doc.*).
+
+   ![Review of a text document: original and anonymized text side by side, with the same placeholders as in the PDFs](docs/screenshots/review-text.png)
 6. **Restore.** Paste the AI's answer, or open it as a text, Markdown or Word file (`.docx`).
    Known placeholders are replaced by the original values.
    Unknown or modified placeholders (e.g. `[PERSON 1]`) are reported, never guessed.
-   A Word document is restored into a copy that keeps its formatting, including headers, footers and footnotes.
+   A Word document is restored into a copy that keeps its formatting, including headers, footers and footnotes (*Save restored Word document…*).
+   In the example, the AI drafted an objection to the invoice as a Word document (`Einsprache.docx`); the names, the address, the amounts and the IBAN come back, and `[EMAIL 1]`, which the AI changed, is flagged.
 
-   ![Restore: placeholders in the AI's answer are replaced by the original values; modified placeholders are flagged](docs/screenshots/restore.png)
+   ![Restore: a Word answer of the AI with its placeholders replaced by the original values; a modified placeholder is flagged](docs/screenshots/restore.png)
 
 7. **Entities.** The *Entities* tab lists the dictionary of the case.
    You can correct values, add aliases and other spellings, or add entities by hand, so that they are found in the next documents of the case.
@@ -135,7 +143,7 @@ Use it only with synthetic data:
 ```sh
 dotnet run --project src/HajdeAno.Cli -- extract case.txt
 dotnet run --project src/HajdeAno.Cli -- anonymize --save-dictionary case.dict case.txt
-dotnet run --project src/HajdeAno.Cli -- anonymize --output-dir out --save-dictionary case.dict note.txt letter.pdf
+dotnet run --project src/HajdeAno.Cli -- anonymize --output-dir out --save-dictionary case.dict note.txt invoice.pdf reminder.pdf
 dotnet run --project src/HajdeAno.Cli -- pdf-text letter.pdf
 dotnet run --project src/HajdeAno.Cli -- restore --dictionary case.dict answer.txt
 dotnet run --project src/HajdeAno.Cli -- evaluate

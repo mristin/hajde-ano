@@ -32,10 +32,15 @@ internal sealed class OracleExtractor(IReadOnlyList<ExpectedEntity> expected) : 
 
 internal sealed class NoUi : IUiServices
 {
+    /// <summary>What the "Add files…" dialog returns.</summary>
+    public IReadOnlyList<string> FilesToOpen { get; set; } = [];
+
+    /// <summary>What the "Open answer…" dialog returns.</summary>
+    public string? AnswerPath { get; set; }
+
     public Task SetClipboardTextAsync(string text) => Task.CompletedTask;
 
-    public Task<IReadOnlyList<string>> PickInputFilesAsync() =>
-        Task.FromResult<IReadOnlyList<string>>([]);
+    public Task<IReadOnlyList<string>> PickInputFilesAsync() => Task.FromResult(FilesToOpen);
 
     public Task<string?> PickSavePdfFileAsync(string suggestedName) =>
         Task.FromResult<string?>(null);
@@ -43,23 +48,18 @@ internal sealed class NoUi : IUiServices
     public Task<string?> PickSaveTextFileAsync(string suggestedName) =>
         Task.FromResult<string?>(null);
 
-    public Task<string?> PickAnswerFileAsync()
-    {
-        throw new NotImplementedException();
-    }
+    public Task<string?> PickAnswerFileAsync() => Task.FromResult(AnswerPath);
 
-    public Task<string?> PickSaveWordFileAsync(string suggestedName)
-    {
-        throw new NotImplementedException();
-    }
+    public Task<string?> PickSaveWordFileAsync(string suggestedName) =>
+        Task.FromResult<string?>(null);
 
     public Task<string?> PickFolderAsync(string title) => Task.FromResult<string?>(null);
 }
 
 internal static class Program
 {
-    private const int Width = 1280;
-    private const int Height = 780;
+    private const int Width = 1600;
+    private const int Height = 960;
 
     public static int Main(string[] args)
     {
@@ -143,16 +143,45 @@ internal static class Program
         Console.WriteLine($"Wrote {path}");
     }
 
+    /// <summary>Let background work (drawing pages) finish until the condition holds.</summary>
+    private static async Task Until(Func<bool> condition, string what)
+    {
+        for (var i = 0; i < 500 && !condition(); i++)
+        {
+            await Task.Delay(20);
+            Pump();
+        }
+
+        if (!condition())
+        {
+            throw new TimeoutException($"Timed out waiting for {what}");
+        }
+    }
+
     private static async Task Run(string outDir, string casePath, string dataDir)
     {
         var synthetic = SyntheticCase.FromJson(await File.ReadAllTextAsync(casePath));
         var services = new AppServices(dataDir)
         {
-            ExtractorOverride = new OracleExtractor(synthetic.Expected),
+            ExtractorOverride = new OracleExtractor([
+                .. synthetic.Expected,
+                .. SyntheticDocuments.Expected,
+            ]),
         };
 
+        // The documents that are "opened" from disk.
+        var files = Path.Combine(dataDir, "Downloads");
+        Directory.CreateDirectory(files);
+        var note = Path.Combine(files, SyntheticDocuments.NoteName);
+        await File.WriteAllTextAsync(note, SyntheticDocuments.Note(synthetic));
+        var invoice = Path.Combine(files, SyntheticDocuments.InvoiceName);
+        await File.WriteAllBytesAsync(invoice, SyntheticDocuments.Invoice());
+        var reminder = Path.Combine(files, SyntheticDocuments.ReminderName);
+        await File.WriteAllBytesAsync(reminder, SyntheticDocuments.Reminder());
+
+        var ui = new NoUi();
         var window = new MainWindow { Width = Width, Height = Height };
-        var main = new MainWindowViewModel(services, new NoUi());
+        var main = new MainWindowViewModel(services, ui);
         window.DataContext = main;
         window.Show();
 
@@ -172,11 +201,16 @@ internal static class Program
             services.Settings.AddRecentSession(Path.Combine(sessionsRoot, name));
         }
 
-        main.Current = new SessionPickerViewModel(services, new NoUi(), () => { });
+        // The start screen is small: a smaller window keeps it from being mostly empty.
+        window.Width = 1100;
+        window.Height = 600;
+        main.Current = new SessionPickerViewModel(services, ui, () => { });
         Capture(window, Path.Combine(outDir, "sessions.png"));
+        window.Width = Width;
+        window.Height = Height;
 
         services.Session = Session.Open(Path.Combine(sessionsRoot, "Mietrecht 2026"));
-        var workspace = new WorkspaceViewModel(services, new NoUi(), main.CloseSession);
+        var workspace = new WorkspaceViewModel(services, ui, main.CloseSession);
         main.Current = workspace;
 
         foreach (var name in new[] { "Beispiel – Velodiebstahl", "Muster – Musikschule" })
@@ -189,37 +223,71 @@ internal static class Program
             c.Name.Contains("Musikschule", StringComparison.Ordinal)
         );
 
-        // 2. Input screen.
-        workspace.Input.Text = synthetic.Documents[0];
+        // 2. Input screen: a note, the invoice and the reminder, all opened at once.
+        var input = workspace.Input;
+        ui.FilesToOpen = [note, invoice, reminder];
+        await input.OpenFileCommand.ExecuteAsync(null);
+        input.SelectedDocument = input.Documents.First(d =>
+            d.Name == SyntheticDocuments.InvoiceName
+        );
+        await Until(
+            () => input.SelectedDocument?.Pages?.Pages.FirstOrDefault()?.Image is not null,
+            "the pages on the Input tab"
+        );
         Capture(window, Path.Combine(outDir, "input.png"));
 
-        // 3. Review screen.
-        await workspace.Input.DetectCommand.ExecuteAsync(null);
+        // 3. Review of the invoice (PDF), with some entities still to decide.
+        await input.DetectCommand.ExecuteAsync(null);
         Pump();
-        foreach (var g in workspace.Review.Groups.Take(3))
+        var review = workspace.Review;
+        review.SelectedDocument = review.Documents.First(d =>
+            d.Name == SyntheticDocuments.InvoiceName
+        );
+        Pump();
+        foreach (var g in review.Groups.Where(g => g.IsPendingReview).Skip(2))
         {
             g.ApproveCommand.Execute(null);
         }
 
+        await review.UpdateAnonymizedPdfAsync();
+        await Until(
+            () =>
+                review.OriginalPages?.Pages[0].Image is not null
+                && review.AnonymizedPages?.Pages[0].Image is not null,
+            "the pages on the Review tab"
+        );
         Capture(window, Path.Combine(outDir, "review.png"));
 
-        // Commit the mappings so that restoration works.
-        workspace.Review.ApproveAllCommand.Execute(null);
-        workspace.Review.Confirmed = true;
-        await workspace.Review.CopyCommand.ExecuteAsync(null);
+        // 4. Review of the note (text), the same entities with the same placeholders.
+        review.SelectedDocument = review.Documents.First(d =>
+            d.Name == SyntheticDocuments.NoteName
+        );
+        Capture(window, Path.Combine(outDir, "review-text.png"));
 
-        // 4. Restore screen with an answer from an "online service".
-        workspace.Restore.Input =
-            "Sehr geehrte Damen und Herren der [ORG_1]\n\n"
-            + "Hiermit bestreite ich, [PERSON_1], Ihre Rechnung [CUSTOMER_ID_1] über [AMOUNT_1]. "
-            + "Meine Tochter [PERSON_2_FIRST] hat von [PERSON_3] nur vier von zwölf Lektionen erhalten. "
-            + "Ich habe bereits [AMOUNT_2] überwiesen und betrachte die Forderung damit als beglichen.\n\n"
-            + "Freundliche Grüsse\n[PERSON_1]\n[ADDRESS_1]\n\nPS: Bitte antworten Sie an [EMAIL 1].";
-        workspace.Restore.RestoreCommand.Execute(null);
+        // Commit the mappings so that restoration works.
+        var placeholders = review
+            .Groups.GroupBy(g => g.Text, StringComparer.Ordinal)
+            .ToDictionary(g => g.Key, g => g.First().Placeholder, StringComparer.Ordinal);
+        review.ApproveAllCommand.Execute(null);
+        review.Confirmed = true;
+        await review.CopyCommand.ExecuteAsync(null);
+
+        // 5. Restore screen with a Word answer from an "online service".
+        var answer = Path.Combine(files, SyntheticDocuments.AnswerName);
+        await File.WriteAllBytesAsync(
+            answer,
+            SyntheticDocuments.Answer(value =>
+                placeholders.TryGetValue(value, out var p)
+                    ? p
+                    : throw new InvalidOperationException($"No placeholder for {value}")
+            )
+        );
+        ui.AnswerPath = answer;
+        await workspace.Restore.OpenAnswerCommand.ExecuteAsync(null);
         workspace.SelectedTab = WorkspaceViewModel.RestoreTab;
         Capture(window, Path.Combine(outDir, "restore.png"));
 
-        // 5. Entities of the case.
+        // 6. Entities of the case.
         workspace.SelectedTab = WorkspaceViewModel.EntitiesTab;
         Capture(window, Path.Combine(outDir, "entities.png"));
 

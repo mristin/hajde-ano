@@ -19,7 +19,7 @@ sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 
 from dotnet_env import dotnet_env
 
-MAX_WIDTH = 1280
+MAX_WIDTH = 1600
 COLORS = 128
 
 
