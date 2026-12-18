@@ -854,8 +854,11 @@ public sealed partial class ReviewViewModel(WorkspaceViewModel workspace) : View
     /// <summary>Set while a review is loaded: nothing to save yet.</summary>
     private bool _loading;
 
-    /// <summary>How long after a change the review is saved (changes come in bursts).</summary>
-    public static readonly TimeSpan AutosaveDelay = TimeSpan.FromSeconds(1);
+    /// <summary>
+    /// Unsaved changes of the review are saved this long after the first of them (so at
+    /// most every 5 seconds); nothing is written while nothing changes.
+    /// </summary>
+    public static readonly TimeSpan AutosaveDelay = TimeSpan.FromSeconds(5);
 
     private DispatcherTimer? _autosave;
 
@@ -874,8 +877,10 @@ public sealed partial class ReviewViewModel(WorkspaceViewModel workspace) : View
             _autosave.Tick += (_, _) => FlushReview();
         }
 
-        _autosave.Stop();
-        _autosave.Start();
+        if (!_autosave.IsEnabled)
+        {
+            _autosave.Start(); // Not restarted by later changes: saved within 5 s.
+        }
     }
 
     /// <summary>

@@ -796,8 +796,8 @@ The extracted text of a PDF is not stored; it is recomputed from the PDF.
 The **review in progress** is saved in the case file as well (`review`): the review's
 dictionary, the ids of the entities that existed before it, whether it was exported,
 and per document its id, the SHA-256 of the text the detections refer to, the
-detections with their decisions, and the warnings. It is saved about a second after each
-change, right after a detection, when the case is switched, and when the session or the
+detections with their decisions, and the warnings. It is saved at most every 5 seconds
+when it changed (5 seconds after the first unsaved change), right after a detection, when the case is switched, and when the session or the
 program is closed. Opening a case restores it, so that nothing has to be detected again;
 if a document changed since (another hash, another list of documents), the review does
 not fit any more and the user is asked to detect again.

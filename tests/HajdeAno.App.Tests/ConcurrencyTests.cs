@@ -97,9 +97,9 @@ public sealed class ConcurrencyTests : IDisposable
     }
 
     /// <summary>Wait for background work (on other threads) while the UI thread keeps running.</summary>
-    private static async Task Until(Window window, Func<bool> condition)
+    private static async Task Until(Window window, Func<bool> condition, int seconds = 6)
     {
-        for (var i = 0; i < 300 && !condition(); i++)
+        for (var i = 0; i < seconds * 50 && !condition(); i++)
         {
             await Task.Delay(20);
             Settle(window);
@@ -468,16 +468,20 @@ public sealed class ConcurrencyTests : IDisposable
                 review.RemoveOccurrence(zora.Detections[^1]);
 
                 // Saved by the timer, without closing anything (as before a crash).
-                await Until(f.Window, () =>
-                {
-                    using var other = Session.Open(sessionDir);
-                    var saved = Assert.Single(other.LoadAll().Cases).Review;
-                    return saved is not null
-                        && saved.HasUnexportedDecisions
-                        && saved
-                            .Documents.SelectMany(d => d.Detections)
-                            .Count(d => d.Text == Names[0]) == 1;
-                });
+                await Until(
+                    f.Window,
+                    () =>
+                    {
+                        using var other = Session.Open(sessionDir);
+                        var saved = Assert.Single(other.LoadAll().Cases).Review;
+                        return saved is not null
+                            && saved.HasUnexportedDecisions
+                            && saved
+                                .Documents.SelectMany(d => d.Detections)
+                                .Count(d => d.Text == Names[0]) == 1;
+                    },
+                    seconds: 10
+                );
 
                 // Close the session and open it again: the review is back, not detected again.
                 var calls = f.Extractor.Calls;

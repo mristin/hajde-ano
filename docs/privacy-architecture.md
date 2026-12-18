@@ -121,11 +121,11 @@ then renamed over the old file. A crash or power loss therefore leaves either th
 the new file, never a mix. In an encrypted session, the temporary files contain only
 ciphertext. Leftover temporary files are removed when the session is opened.
 
-The text of the case is saved automatically 1 second after you stop typing, and at least
-every 10 seconds while you keep typing, but only if it actually changed. A case file is
-a few kilobytes up to some tens of kilobytes, so this is negligible for the disk: a
-20 KB case saved every 10 seconds during 8 hours of continuous typing is about 60 MB a
-day, while SSDs are rated for hundreds of terabytes written.
+The texts and the review of a case are saved automatically at most every 5 seconds, and
+only if they changed (5 seconds after the first unsaved change); nothing is written while
+nothing changes. A case file is a few kilobytes up to some hundreds of kilobytes (with a
+review of long documents), so this is negligible for the disk: a 200 KB case saved every
+5 seconds during 8 hours of continuous work is about 1 GB a day, while SSDs are rated for hundreds of terabytes written.
 
 **Deletion.** Deleting a case deletes its file. Copies may remain in free disk blocks,
 file system snapshots, backups or the sync history of cloud folders.

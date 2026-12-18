@@ -63,13 +63,12 @@ public sealed partial class InputViewModel : ViewModelBase, IDisposable
     private CaseFile? _draftCase;
     private bool _dirty;
     private bool _loadingDraft;
-    private DateTime _firstUnsavedChange;
 
-    /// <summary>Save after this pause in typing…</summary>
-    public static readonly TimeSpan AutosaveDelay = TimeSpan.FromSeconds(1);
-
-    /// <summary>…but at least this often while typing continuously.</summary>
-    public static readonly TimeSpan AutosaveMaxDelay = TimeSpan.FromSeconds(10);
+    /// <summary>
+    /// Unsaved changes are saved this long after the first of them (so, while typing,
+    /// every few seconds); nothing is written while nothing changes.
+    /// </summary>
+    public static readonly TimeSpan AutosaveDelay = TimeSpan.FromSeconds(5);
 
     public InputViewModel(WorkspaceViewModel workspace)
     {
@@ -236,21 +235,12 @@ public sealed partial class InputViewModel : ViewModelBase, IDisposable
             return;
         }
 
-        if (!_dirty)
-        {
-            _dirty = true;
-            _firstUnsavedChange = DateTime.UtcNow;
-        }
-
+        _dirty = true;
         DraftStatus = "Unsaved changes…";
-        if (DateTime.UtcNow - _firstUnsavedChange >= AutosaveMaxDelay)
+        if (!_autosave.IsEnabled)
         {
-            FlushDraft();
-            return;
+            _autosave.Start(); // Not restarted by later changes: saved within 5 s.
         }
-
-        _autosave.Stop();
-        _autosave.Start();
     }
 
     private CaseDocument NewTextDocument()
