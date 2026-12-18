@@ -462,11 +462,14 @@ public sealed class SessionTests : IDisposable
         Assert.Equal("new", File.ReadAllText(path));
 
         // The target cannot be replaced (it is a folder): fails, nothing is left over.
+        // (Windows reports this as an access error, Unix as an I/O error; the app
+        // handles both.)
         var folder = Path.Combine(_dir, "folder");
         Directory.CreateDirectory(folder);
-        Assert.ThrowsAny<IOException>(() =>
+        var error = Record.Exception(() =>
             AtomicFile.Write(folder, "x"u8.ToArray(), ownerOnly: true)
         );
+        Assert.True(error is IOException or UnauthorizedAccessException, error?.GetType().Name);
         Assert.Equal(["file.json"], Directory.GetFiles(_dir).Select(Path.GetFileName));
         if (!OperatingSystem.IsWindows())
         {
