@@ -767,8 +767,21 @@ public sealed partial class ReviewViewModel(WorkspaceViewModel workspace) : View
         nameof(NextUndecidedCommand),
         nameof(PreviousUndecidedCommand)
     )]
-    [NotifyPropertyChangedFor(nameof(ReviewSummary))]
+    [NotifyPropertyChangedFor(
+        nameof(ReviewSummary),
+        nameof(UndecidedLabel),
+        nameof(HasUndecidedEntities)
+    )]
     private int _pendingCount;
+
+    /// <summary>Whether entities still need a decision (orange indicator), else green.</summary>
+    public bool HasUndecidedEntities => PendingCount > 0;
+
+    /// <summary>How many entities still need a decision, shown above Previous/Next.</summary>
+    public string UndecidedLabel =>
+        Groups.Count == 0 ? ""
+        : PendingCount == 0 ? $"✓ All {Groups.Count} entities decided"
+        : $"{PendingCount} of {Groups.Count} entities to decide";
 
     private bool HasUndecided() => PendingCount > 0;
 
@@ -1086,6 +1099,7 @@ public sealed partial class ReviewViewModel(WorkspaceViewModel workspace) : View
         ScheduleSave();
         PendingCount = Groups.Count(g => g.IsPendingReview);
         OnPropertyChanged(nameof(ReviewSummary));
+        OnPropertyChanged(nameof(UndecidedLabel));
         UpdateCopyHint();
         RefreshDocument();
     }

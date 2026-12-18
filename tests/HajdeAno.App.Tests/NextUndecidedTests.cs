@@ -87,6 +87,20 @@ public sealed class NextUndecidedTests : IDisposable
                     .Single(b => b.Content as string == "Next ›");
                 Assert.True(button.IsEffectivelyEnabled);
 
+                // The indicator above the buttons: how many are left, in orange.
+                var indicator = window
+                    .GetVisualDescendants()
+                    .OfType<Border>()
+                    .Single(b => b.Name == "UndecidedIndicator");
+                var total = review.Groups.Count;
+                Assert.True(indicator.IsEffectivelyVisible);
+                Assert.Equal($"2 of {total} entities to decide", review.UndecidedLabel);
+                Assert.Contains(
+                    $"2 of {total} entities to decide",
+                    indicator.GetVisualDescendants().OfType<TextBlock>().Select(t => t.Text)
+                );
+                Assert.Contains("undecided", indicator.Classes);
+
                 // From nothing selected: the first undecided one, shown in the text.
                 review.NextUndecidedCommand.Execute(null);
                 Assert.Same(undecided[0], review.SelectedGroup);
@@ -108,6 +122,7 @@ public sealed class NextUndecidedTests : IDisposable
                 // A decided entity is skipped; from a decided one, the next undecided one.
                 undecided[0].IsKept = true;
                 Assert.Equal(1, review.PendingCount);
+                Assert.Equal($"1 of {total} entities to decide", review.UndecidedLabel);
                 review.SelectedGroup = review.Groups[0];
                 review.NextUndecidedCommand.Execute(null);
                 Assert.Same(undecided[1], review.SelectedGroup);
@@ -118,6 +133,9 @@ public sealed class NextUndecidedTests : IDisposable
                 Assert.False(review.PreviousUndecidedCommand.CanExecute(null));
                 Dispatcher.UIThread.RunJobs();
                 Assert.False(button.IsEffectivelyEnabled);
+                Assert.Equal($"✓ All {total} entities decided", review.UndecidedLabel);
+                Assert.Contains("decided", indicator.Classes);
+                Assert.DoesNotContain("undecided", indicator.Classes);
 
                 window.Close();
                 services.Dispose();

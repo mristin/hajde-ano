@@ -46,6 +46,14 @@
         <Style Selector="ListBox.entities ListBoxItem:selected Border.entity">
             <Setter Property="BorderBrush" Value="#1D4ED8" />
         </Style>
+        <Style Selector="Border.undecided">
+            <Setter Property="Background" Value="#88F5A623" />
+            <Setter Property="BorderBrush" Value="#F5A623" />
+        </Style>
+        <Style Selector="Border.decided">
+            <Setter Property="Background" Value="#552EA043" />
+            <Setter Property="BorderBrush" Value="#2EA043" />
+        </Style>
     </UserControl.Styles>
     <Grid RowDefinitions="Auto,*,Auto" Margin="4,8">
         <StackPanel Grid.Row="0" Spacing="4" Margin="0,0,0,8">
@@ -214,6 +222,21 @@
                 </Border>
             </DockPanel>
             <DockPanel Grid.Column="4">
+                <Border
+                    x:Name="UndecidedIndicator"
+                    DockPanel.Dock="Top"
+                    HorizontalAlignment="Right"
+                    BorderThickness="1"
+                    CornerRadius="10"
+                    Padding="10,2"
+                    Margin="0,0,0,4"
+                    IsVisible="{Binding HasDocument}"
+                    Classes.undecided="{Binding HasUndecidedEntities}"
+                    Classes.decided="{Binding !HasUndecidedEntities}"
+                    ToolTip.Tip="Entities (orange) that still need your decision: anonymize or keep in clear. Export is possible when none is left."
+                >
+                    <TextBlock Text="{Binding UndecidedLabel}" FontWeight="SemiBold" />
+                </Border>
                 <DockPanel DockPanel.Dock="Top" Margin="0,0,0,4">
                     <Button
                         DockPanel.Dock="Right"

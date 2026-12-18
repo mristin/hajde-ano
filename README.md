@@ -41,7 +41,7 @@ No private text, name or mapping ever leaves your computer.
    All replacements are done deterministically by the application, never by the model.
 5. **Review.** Original and anonymized text appear side by side; with several documents, you choose the document to show, and every decision applies to all documents of the case.
    A PDF is shown as pages: the detected names are marked on the original, and next to it you see the anonymized PDF exactly as it will be saved, with the placeholders marked (switch to *Text* to select something by hand).
-   Double-click an entity in the list to jump to its first occurrence, and use ‹ › to go to the previous or next one; *‹ Previous* and *Next ›* above the list go through the entities that still need a decision.
+   Double-click an entity in the list to jump to its first occurrence, and use ‹ › to go to the previous or next one; *‹ Previous* and *Next ›* above the list go through the entities that still need a decision, and the badge above them shows how many are left (orange; green when all are decided).
    Right-click a mark on a PDF page to *Copy* its text or *Remove* that one occurrence (it then stays as it is there, while the entity's other occurrences keep their decision).
    QR codes, Data Matrix codes and barcodes on the pages are found too (they often hold the address or a customer number) and are erased in the anonymized PDF; they are marked green. Right-click one to *Copy* its content (if it can be read) or *Remove* it to leave it in the PDF.
    The review is saved with the case as you go: when you open the case again (even after a crash), it is back without detecting again.
